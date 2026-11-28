@@ -3,7 +3,7 @@ layout: default
 title: "alzheimer (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alzheimer (dementia). 51 articles, 8 related drugs."
+description: "Health news about alzheimer (dementia). 52 articles, 8 related drugs."
 permalink: /news/dementia/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about alzheimer (dementia)?">
-<strong>alzheimer (dementia)</strong> currently has <strong>51 news articles</strong> and 8 related drugs.
+<strong>alzheimer (dementia)</strong> currently has <strong>52 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “alzheimer” and lists
 </ul>
 </div>
 
-## Related News (51)
+## Related News (52)
+
+### [Plasma p-tau217, neurodegenerative and cognitive trajectories in early Alzheimer’s disease stages](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbUtGR25xamQteHhvVEZmQTI1ZEVlTWtwVFp4cTE0U2Z2Sm9mQklpQnEtR2R0U0xPTEpqdHY1Vk1NMF9iTFI4TEdWaXFzZ0ZlZWtlVUdnbzRMZEV1ODZn?oc=5)
+
+2026-11-28
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbUtGR25xamQteHhvVEZmQTI1ZEVlTWtwVFp4cTE0U2Z2Sm9mQklpQnEtR2R0U0xPTEpqdHY1Vk1NMF9iTFI4TEdWaXFzZ0ZlZWtlVUdnbzRMZEV1ODZn?oc=5)
+
+---
 
 ### [Nasal mRNA Improves Cognition in Aging and Alzheimer’s Mice - Lifespan Research Institute](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmxoNTBjLVZfYjVMa1ZaUjVXZGtvVlU5ZjdOM1p4bEVDUDc3dUM1em1kb2plUHpGV3lVbmtIRDQtTFpPalBocnhMM2xBaDVBLVRDam9hWE8tZUJLOWxzVjV4cUxpMU5kNk5fYnB6RXc5TGpjbjZKbU1pWFpYYlBFUURBMFFBUQ?oc=5)
 

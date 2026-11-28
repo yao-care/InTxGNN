@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 11 articles, 2 related drugs."
+description: "Health news about malaria. 12 articles, 2 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>malaria</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
 
 2026-11-28
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
+
+---
+
+### [Gene variant helps malaria mosquito adapt to high temperatures, study finds - Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
+
+2026-11-28
+
+Source: [Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
 
 ---
 

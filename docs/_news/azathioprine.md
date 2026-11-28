@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # Azathioprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about Azathioprine?">
-<strong>Azathioprine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Azathioprine</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Can Childhood Diet Impact IBD Risk? New Data](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PLXAzRldNc1dHTnZtaGhReGg3SlpNUk8xUXRxdm5JT2xIWndXTDA5R1dVSHFaVzhsb2RXWC1aZ2ltbjlaTWNxaWZoNXQtLWIySHZNRkdTMi1LazQ5MmFVOXhZXzcyX1BNdF9WNng4TWhTSUJPeDF1X2RIRGw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PLXAzRldNc1dHTnZtaGhReGg3SlpNUk8xUXRxdm5JT2xIWndXTDA5R1dVSHFaVzhsb2RXWC1aZ2ltbjlaTWNxaWZoNXQtLWIySHZNRkdTMi1LazQ5MmFVOXhZXzcyX1BNdF9WNng4TWhTSUJPeDF1X2RIRGw?oc=5)
+
+---
 
 ### [Teen Salty Snack Lovers May Face Higher Gut Disease Risk](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRMndISzFucXViWkZ2TFI5RmhJTzlUSldFMzEzT1NUY3RyYmdwNjU5MlJiYzhVTnNsazlXX0M5ZVRnYnV1TVhsV2F2aDdQYTFoM3hxZWVkQ2s0Wi1tWk5WNmFUaGY?oc=5)
 

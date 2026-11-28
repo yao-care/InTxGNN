@@ -3,9 +3,9 @@ layout: default
 title: "liver cancer (liver sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver cancer (liver sarcoma). 2 articles, 1 related drugs."
+description: "Health news about liver cancer (liver sarcoma). 3 articles, 1 related drugs."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # liver cancer (liver sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about liver cancer (liver sarcoma)?">
-<strong>liver cancer (liver sarcoma)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>liver cancer (liver sarcoma)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “liver cancer” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Achyut Saroj: cfDNA Methylation Advances Early Detection of Liver Cancer](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
+
+2026-11-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
+
+---
 
 ### [Milk Consumption Linked to Increased Liver Cancer Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5)
 

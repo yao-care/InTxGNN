@@ -3,7 +3,7 @@ layout: default
 title: "pancreatic cancer (pancreas cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatic cancer (pancreas cancer). 31 articles, 1 related drugs."
+description: "Health news about pancreatic cancer (pancreas cancer). 32 articles, 1 related drugs."
 permalink: /news/pancreas-cancer/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatic cancer (pancreas cancer)?">
-<strong>pancreatic cancer (pancreas cancer)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>pancreatic cancer (pancreas cancer)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “pancreatic cancer” a
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
 
@@ -45,6 +45,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2Vzb
 2026-11-28
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+---
+
+### [Pancreatic Cancer Warning Sign: Why Can Jaundice Appear Without Any Pain?](https://news.google.com/rss/articles/CBMioAFBVV95cUxPanNSNkJfUGNsTUV6VzFWRmduSm9DMmFjQjR6US1sTEZ6Z2hiNnFnYVM0aTFRRnl5NF9ReU5ieHAzRnJnQW5MUU8zekplaEdiaGpSNWtRVVU5YnY4N3dDMWowQVNHVVZ6eTd2QWNxNlhvY3phaGljcTgzY0tqU21mOENDcVFJUEhKTlZXWW9QSXByN1ZFaTVFSHpWdk5RczBa?oc=5)
+
+2026-11-28
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMioAFBVV95cUxPanNSNkJfUGNsTUV6VzFWRmduSm9DMmFjQjR6US1sTEZ6Z2hiNnFnYVM0aTFRRnl5NF9ReU5ieHAzRnJnQW5MUU8zekplaEdiaGpSNWtRVVU5YnY4N3dDMWowQVNHVVZ6eTd2QWNxNlhvY3phaGljcTgzY0tqU21mOENDcVFJUEhKTlZXWW9QSXByN1ZFaTVFSHpWdk5RczBa?oc=5)
 
 ---
 
