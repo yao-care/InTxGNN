@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (cardiovascular) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (cardiovascular). 28 articles, 31 related drugs."
+description: "Health news about heart disease (cardiovascular). 30 articles, 31 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # heart disease (cardiovascular) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (cardiovascular)?">
-<strong>heart disease (cardiovascular)</strong> currently has <strong>28 news articles</strong> and 31 related drugs.
+<strong>heart disease (cardiovascular)</strong> currently has <strong>30 news articles</strong> and 31 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -58,7 +58,23 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Pediatric Marfan Syndrome With Cardiovascular Manifestations and Dural Ectasia: A Case Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
+
+2026-11-28
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
+
+---
+
+### [Scientists Find Early 'Red Flags' That Can Predict Cardiovascular Events Decades Ahead](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2STFtM2hMdzVTQ1FvR3hKR0I2X0k3V3hWTUVUSHJ2MFhoLUNRa3dBMDFrYVVyYWphTzN4OFhiVEJUUnlWZ01kV1dlajY0QTBvSk4wUlI1d1FfOHM3RUNpS180QmVyVlNseTNsT0ZhR0k0QW5hMnBldWlQbjQ3cG5OMzkzb1lobkpRdkM4Q1hselNfWXNuaDc0dUV6bUV2SG13SmJJN2NGNkV6b0NfcVNENkJteE1HM09EdEltMHE4alJ6S0gyVE9WR2c?oc=5)
+
+2026-11-27
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2STFtM2hMdzVTQ1FvR3hKR0I2X0k3V3hWTUVUSHJ2MFhoLUNRa3dBMDFrYVVyYWphTzN4OFhiVEJUUnlWZ01kV1dlajY0QTBvSk4wUlI1d1FfOHM3RUNpS180QmVyVlNseTNsT0ZhR0k0QW5hMnBldWlQbjQ3cG5OMzkzb1lobkpRdkM4Q1hselNfWXNuaDc0dUV6bUV2SG13SmJJN2NGNkV6b0NfcVNENkJteE1HM09EdEltMHE4alJ6S0gyVE9WR2c?oc=5)
+
+---
 
 ### [Can Clinicians Predict Heart Attacks Decades Before?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHJObWhsSWJiWHloUDJqOW5GQ2FGRVU2U0VMcU9MVnZjMWNkSUh2ZXBhUVdEc0kzRlpYRkppODRsSDRUMEpTb0tqNUlOQkFLOFRaeE5oaWFzR0x6VWpuVjEzTElmTy1ULS1lZVdRaDh1bzZmMUE5N3doaFlhYmJiRlMzZnVEWlBWMGttb0w2R1NzM05ObGJoZ1EyOA?oc=5)
 

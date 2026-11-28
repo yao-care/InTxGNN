@@ -3,7 +3,7 @@ layout: default
 title: "pancreatic cancer (pancreas cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatic cancer (pancreas cancer). 29 articles, 1 related drugs."
+description: "Health news about pancreatic cancer (pancreas cancer). 31 articles, 1 related drugs."
 permalink: /news/pancreas-cancer/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatic cancer (pancreas cancer)?">
-<strong>pancreatic cancer (pancreas cancer)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>pancreatic cancer (pancreas cancer)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pancreatic cancer” a
 </ul>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+---
+
+### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+2026-11-28
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+---
 
 ### [High price may deny pancreatic cancer patients ‘breakthrough’ drug - The Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0x6d1NVOE4tQ2k2TTl0WndNVXRuYUdvbE10UTNUenlBRmNqVXFCbnFBc2hLZ1htOUpiOFRxUnFZZ2cxbmRLZzZqUEYxemZudGZiTTRScDFxM3hsUnA3QW82Y2pUZkg4MldGRXlNVmJSRVJXLVkzWXViWW1jQjBMbENlMk9MNVBRdlZ2TDFrVmw0MGhLbnc?oc=5)
 

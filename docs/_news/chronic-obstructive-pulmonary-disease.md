@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 16 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 18 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Research on the current situation and associated factors of kinesiophobia among hospitalized patients with COPD in high-altitude areas: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vZjltSlZqVTdPckcyeTNPNHZ0WlM0bWd4cGplanNuc0tmVmFlV2d1dTNsMXBWeWZndmRKRWpQWUlkdV9oc3RiSHA2bXFzaGR4bXdXZklhdXZwMVE5Vmlj?oc=5)
+
+2026-11-28
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vZjltSlZqVTdPckcyeTNPNHZ0WlM0bWd4cGplanNuc0tmVmFlV2d1dTNsMXBWeWZndmRKRWpQWUlkdV9oc3RiSHA2bXFzaGR4bXdXZklhdXZwMVE5Vmlj?oc=5)
+
+---
+
+### [Odisha: Experts warn against rising COPD incidence - The New Indian Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUtjMldxN2NzVnNEbjRlbVIyOE80VVZ1ZnVrRElaVlpicmtjRURiQnYwMTdBWk10QllIMXBJYUNPcG13eVppR045SWt3Q2gtVGp4SmJRQmtLMGlvMDFyYU1aR0NCM1pPRG1PeW1BeDY3c1hxV1ZwTTRwYTk4dkNtZ1pISGhXYjc3REZWRFl0VmZVN1duMlZ3Z0RXSVRqN3hSVFZEWXZhT0Q5QjhK0gG6AUFVX3lxTFBXNFFZcHNveElaNnhvQVZybHRkekVpYVJtM2txM1hycXRJY3pFNXdFc0syUkxDeWxTbWE0a3E3WVFPcS04dW1oOWx6TExIX1VSMVlVWWZGVXJnNWs0ak8wS2VMcS1sVE1XaXdKYnAyRTRHSHhhbEx3SjJhYXkyWlc4S05DTHhFVVRjMVhrdkg4Y0l1bm52SW1oWnRNTVFFOWpuZGZfUllENml1ckk2cFM5RDd2eDJ6aGdJZw?oc=5)
+
+2026-11-28
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUtjMldxN2NzVnNEbjRlbVIyOE80VVZ1ZnVrRElaVlpicmtjRURiQnYwMTdBWk10QllIMXBJYUNPcG13eVppR045SWt3Q2gtVGp4SmJRQmtLMGlvMDFyYU1aR0NCM1pPRG1PeW1BeDY3c1hxV1ZwTTRwYTk4dkNtZ1pISGhXYjc3REZWRFl0VmZVN1duMlZ3Z0RXSVRqN3hSVFZEWXZhT0Q5QjhK0gG6AUFVX3lxTFBXNFFZcHNveElaNnhvQVZybHRkekVpYVJtM2txM1hycXRJY3pFNXdFc0syUkxDeWxTbWE0a3E3WVFPcS04dW1oOWx6TExIX1VSMVlVWWZGVXJnNWs0ak8wS2VMcS1sVE1XaXdKYnAyRTRHSHhhbEx3SjJhYXkyWlc4S05DTHhFVVRjMVhrdkg4Y0l1bm52SW1oWnRNTVFFOWpuZGZfUllENml1ckk2cFM5RDd2eDJ6aGdJZw?oc=5)
+
+---
 
 ### [Pericapsular Nerve Block for Proximal Humerus Surgery in a Patient With Severe Kyphoscoliosis and Chronic Obstructive Pulmonary Disease: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxPVzRnWGlaLXBjM2swV1Y2aXBkYVlDcGtRRERwSTlYZzE1cFVUUmtuS1JMbExQUDlLcVpIVmVxNG53RWJOOG9nWm9IRzl1Q3JlUlNER1VuOHIyY1lDQzZFeXo2eWNtclhxS1dmV0QtUElPbEJzeEs4RDBTb2VsSVNodTJqNUJqeUIwNnA1YW1wcjVxMnFldC16czFDZjZVeHNkRGNIYndXZlJ6YTFRcnRmeEhBNzlTb1F4OWphRy0tQkcyTmdaQXIwblRHN1kyWk5qcTVmZmhsQ3Zrdm1jNlhCU3dVUHdBTE52TklEWGZ5MkRwcXA5Z3c0NUh4ZzRMWVBCcnd5cjhOXzVRUGRWbEphQmxKNTFaOTQ?oc=5)
 

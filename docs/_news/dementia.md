@@ -3,7 +3,7 @@ layout: default
 title: "alzheimer (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alzheimer (dementia). 50 articles, 8 related drugs."
+description: "Health news about alzheimer (dementia). 51 articles, 8 related drugs."
 permalink: /news/dementia/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about alzheimer (dementia)?">
-<strong>alzheimer (dementia)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
+<strong>alzheimer (dementia)</strong> currently has <strong>51 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “alzheimer” and lists
 </ul>
 </div>
 
-## Related News (50)
+## Related News (51)
+
+### [Nasal mRNA Improves Cognition in Aging and Alzheimer’s Mice - Lifespan Research Institute](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmxoNTBjLVZfYjVMa1ZaUjVXZGtvVlU5ZjdOM1p4bEVDUDc3dUM1em1kb2plUHpGV3lVbmtIRDQtTFpPalBocnhMM2xBaDVBLVRDam9hWE8tZUJLOWxzVjV4cUxpMU5kNk5fYnB6RXc5TGpjbjZKbU1pWFpYYlBFUURBMFFBUQ?oc=5)
+
+2026-11-27
+
+Source: [Lifespan Research Institute](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmxoNTBjLVZfYjVMa1ZaUjVXZGtvVlU5ZjdOM1p4bEVDUDc3dUM1em1kb2plUHpGV3lVbmtIRDQtTFpPalBocnhMM2xBaDVBLVRDam9hWE8tZUJLOWxzVjV4cUxpMU5kNk5fYnB6RXc5TGpjbjZKbU1pWFpYYlBFUURBMFFBUQ?oc=5)
+
+---
 
 ### [The role of circadian clock dysfunction in Alzheimer disease pathogenesis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cHhHOTBxcUU5SGR5YXo2QzI2c0owMEt4bS1tUk9hUXJCTUplSHpIZERuTDVWSUg5WndkNThhbVA5dWk5SEh5NnpXcTB2Q3RYd1ZScDJmQ296dWJKMTl3?oc=5)
 

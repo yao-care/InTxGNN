@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Glucagon?">
-<strong>Glucagon</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Glucagon</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page combines the AI-predicted indications for Glucagon with the latest hea
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Access to Glucagon-Like Peptide-1 Receptor Agonists for Obesity Treatment in Severe Mental Illness: A Question of Therapeutic Equity](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
+
+2026-11-28 <span class="news-drug-tag">Glucagon</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
+
+---
 
 ### [High price may deny pancreatic cancer patients ‘breakthrough’ drug - The Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0x6d1NVOE4tQ2k2TTl0WndNVXRuYUdvbE10UTNUenlBRmNqVXFCbnFBc2hLZ1htOUpiOFRxUnFZZ2cxbmRLZzZqUEYxemZudGZiTTRScDFxM3hsUnA3QW82Y2pUZkg4MldGRXlNVmJSRVJXLVkzWXViWW1jQjBMbENlMk9MNVBRdlZ2TDFrVmw0MGhLbnc?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ascorbic Acid?">
-<strong>Ascorbic Acid</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
+<strong>Ascorbic Acid</strong> currently has <strong>9 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,23 @@ This page combines the AI-predicted indications for Ascorbic Acid with the lates
 <p><a href="{{ '/drugs/ascorbic-acid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [The Injured Donor Heart: A Narrative Review of Post-traumatic Myocardial Injury Mechanisms and Emerging Therapeutic Technologies](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOXBURU5Fc0lrUFB6ODVRX1d5S2FTN2trSHNkdWJVLWl6aEVvZ2U5MFBTYXlrN1VVX3BOZTJhckk0MGhYZXZtRjZ1VEVMMlJZYmREMW4yR2JENUVHdFl1N2JsbktlOGhTUVBkaWpMVUktTW44Wk9Xd2NHbmV2bkxGcFZFaUJ2dUJPQmFWY0N1VFp5XzY1aERXbmR5cU9wWmEtSGhEMWlwX1dFM0cxM0RmTUs0djA5Vk8zSDhkQVhNTE83d0w4SWhYSFhrMUlfTktZUk1MTHg0UjRsQjlCQUkzZHRNUi1aekctV1cxRllwSnBaQ0dyblZRWDNR?oc=5)
+
+2026-11-28 <span class="news-indication-tag">injury</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOXBURU5Fc0lrUFB6ODVRX1d5S2FTN2trSHNkdWJVLWl6aEVvZ2U5MFBTYXlrN1VVX3BOZTJhckk0MGhYZXZtRjZ1VEVMMlJZYmREMW4yR2JENUVHdFl1N2JsbktlOGhTUVBkaWpMVUktTW44Wk9Xd2NHbmV2bkxGcFZFaUJ2dUJPQmFWY0N1VFp5XzY1aERXbmR5cU9wWmEtSGhEMWlwX1dFM0cxM0RmTUs0djA5Vk8zSDhkQVhNTE83d0w4SWhYSFhrMUlfTktZUk1MTHg0UjRsQjlCQUkzZHRNUi1aekctV1cxRllwSnBaQ0dyblZRWDNR?oc=5)
+
+---
+
+### [Occupational Maxillofacial Injuries: A Five-Year Retrospective Analysis of Epidemiological Characteristics, Injury Severity, and Management](https://news.google.com/rss/articles/CBMihgJBVV95cUxPelFhcjNaQVdyNkF1MF92WC1VaE9ZTWU5WFRNQVhXd053MExJdkJMMGl4Y29PbTlraDFuRmUxWl9CY0J5ZFFxYlZsbnlMdTQyYzQ3LWJsdDZHYUJBMG0xMGd5aF9YTHoxLThhM0c1NTVEWEJUUmttNGZ6UEhQYWtXazNWMTMycW1fbnJhc3VBNEhJb1FnWTVSWG96cXQ5OTlYN3o0QksyaFFaTlNLOTBwRlBjTHVNQVE3WHZ1UDY1TDA4M1NCYlMzNXUwRmNJZnJKVnVsanZwVDdNVWw0UzU4QVJremVmWWN4RlNRXzNsMncyM2VlYzhNZTRVS3JONEluVjdOeVNn?oc=5)
+
+2026-11-28 <span class="news-indication-tag">injury</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxPelFhcjNaQVdyNkF1MF92WC1VaE9ZTWU5WFRNQVhXd053MExJdkJMMGl4Y29PbTlraDFuRmUxWl9CY0J5ZFFxYlZsbnlMdTQyYzQ3LWJsdDZHYUJBMG0xMGd5aF9YTHoxLThhM0c1NTVEWEJUUmttNGZ6UEhQYWtXazNWMTMycW1fbnJhc3VBNEhJb1FnWTVSWG96cXQ5OTlYN3o0QksyaFFaTlNLOTBwRlBjTHVNQVE3WHZ1UDY1TDA4M1NCYlMzNXUwRmNJZnJKVnVsanZwVDdNVWw0UzU4QVJremVmWWN4RlNRXzNsMncyM2VlYzhNZTRVS3JONEluVjdOeVNn?oc=5)
+
+---
 
 ### [Protective effects and underlying mechanisms of chlorogenic acid, ginsenoside Rg3, and dendrobium polysaccharides in LPS + CS-induced acute lung injury](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWTFMcFRtT3lTa1JOOGFCVjI1aVVKNmdiUHJZb2U4RWFacG5TSWQ2ZVI5SnllU2MybjhPNGJOckVQOEdWWjBtajA0YUJpY1RVRnRldDJXUFZqaGRuSUMw?oc=5)
 

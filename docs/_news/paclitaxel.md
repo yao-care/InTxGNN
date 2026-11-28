@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # Paclitaxel News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 
 ### [Life-saving cancer drug pumped out by a plant](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOeEgyN3N1Tk01V3J4amdwVWJzNTR0RTJQTnU5ck9TRk9XV0cxdGlCNUdKV0FDeEZ4Ny1aWUhBYjJseWhYREJpWnRCUWJMOENfUV95SEQxazl0Qm9TZjRv?oc=5)
 
-2026-11-27 <span class="news-drug-tag">PACLITAXEL</span> <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-drug-tag">PACLITAXEL</span> <span class="news-drug-tag">Paclitaxel</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOeEgyN3N1Tk01V3J4amdwVWJzNTR0RTJQTnU5ck9TRk9XV0cxdGlCNUdKV0FDeEZ4Ny1aWUhBYjJseWhYREJpWnRCUWJMOENfUV95SEQxazl0Qm9TZjRv?oc=5)
 

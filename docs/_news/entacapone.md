@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Nasal mRNA Improves Cognition in Aging and Alzheimer’s Mice - Lifespan Research Institute](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmxoNTBjLVZfYjVMa1ZaUjVXZGtvVlU5ZjdOM1p4bEVDUDc3dUM1em1kb2plUHpGV3lVbmtIRDQtTFpPalBocnhMM2xBaDVBLVRDam9hWE8tZUJLOWxzVjV4cUxpMU5kNk5fYnB6RXc5TGpjbjZKbU1pWFpYYlBFUURBMFFBUQ?oc=5)
+
+2026-11-27 <span class="news-indication-tag">alzheimer</span>
+
+Source: [Lifespan Research Institute](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmxoNTBjLVZfYjVMa1ZaUjVXZGtvVlU5ZjdOM1p4bEVDUDc3dUM1em1kb2plUHpGV3lVbmtIRDQtTFpPalBocnhMM2xBaDVBLVRDam9hWE8tZUJLOWxzVjV4cUxpMU5kNk5fYnB6RXc5TGpjbjZKbU1pWFpYYlBFUURBMFFBUQ?oc=5)
+
+---
 
 ### [The role of circadian clock dysfunction in Alzheimer disease pathogenesis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cHhHOTBxcUU5SGR5YXo2QzI2c0owMEt4bS1tUk9hUXJCTUplSHpIZERuTDVWSUg5WndkNThhbVA5dWk5SEh5NnpXcTB2Q3RYd1ZScDJmQ296dWJKMTl3?oc=5)
 

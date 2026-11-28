@@ -3,7 +3,7 @@ layout: default
 title: "cancer (generic_cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cancer (generic_cancer). 180 articles, 228 related drugs."
+description: "Health news about cancer (generic_cancer). 186 articles, 228 related drugs."
 permalink: /news/generic-cancer/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about cancer (generic_cancer)?">
-<strong>cancer (generic_cancer)</strong> currently has <strong>180 news articles</strong> and 228 related drugs.
+<strong>cancer (generic_cancer)</strong> currently has <strong>186 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,47 @@ This page brings together the latest health news about “cancer” and lists th
 </ul>
 </div>
 
-## Related News (180)
+## Related News (186)
+
+### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+---
+
+### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+2026-11-28
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+---
+
+### [WHO congratulates India on administering over 10 million HPV vaccine doses - News On AIR](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVyald1MUstZlhfZHdLVThyLUUxTkpXZHBQbHVlb0xrUWVlcmNWTjdtZDk3eXRuMTdCTHJqenFFRnFoTzVmaEFXRFRxYW1UbHBHMVY5T3FHbV9kQWN1aktrSkFDZEdXYWs2ZWZTV1BXSGtfMmdJVW5CUTBNWkhUNlZmeXRvQ3Mta3pxLU1GUTYzT3dRM0w4ZEQwNi1BSEdSTXc?oc=5)
+
+2026-11-27
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVyald1MUstZlhfZHdLVThyLUUxTkpXZHBQbHVlb0xrUWVlcmNWTjdtZDk3eXRuMTdCTHJqenFFRnFoTzVmaEFXRFRxYW1UbHBHMVY5T3FHbV9kQWN1aktrSkFDZEdXYWs2ZWZTV1BXSGtfMmdJVW5CUTBNWkhUNlZmeXRvQ3Mta3pxLU1GUTYzT3dRM0w4ZEQwNi1BSEdSTXc?oc=5)
+
+---
+
+### [Deep learning dose prediction from free breathing CT to triage deep inspiration breath hold in left breast cancer radiotherapy](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlVWhBU3ktUGREelN4Sy1zSm4xWnl5R2o2ZGhTam1mUmpUcmp6MGJKXzlPUGZja18tRkwyQnplSFZod2g5ZzY1MWxDTWxWZWVFalhNdHhoVVkxTzNubzZB?oc=5)
+
+2026-11-27
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlVWhBU3ktUGREelN4Sy1zSm4xWnl5R2o2ZGhTam1mUmpUcmp6MGJKXzlPUGZja18tRkwyQnplSFZod2g5ZzY1MWxDTWxWZWVFalhNdHhoVVkxTzNubzZB?oc=5)
+
+---
+
+### [Sociodemographic characteristics, reproductive risk factors and cervical cancer screening outcomes among women participating in community-based screening in rural Ebonyi State, Nigeria](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzI5UTFQamUzMlp5OWk5NlVHTUJCOHh1N2hZYmZjVVZQVjd2cVpob3hmNms1VDM2X2pDQlVEcWVkMnVtQWdMeFEzbkFJQ0hQLW1KSm5uTm9XUjRyc0VNUXliMmVENXM5STZzSmM2eldBaTUtX19CT24yTDVmUFRXa3hvWEdYZGxJV3JYVERwQ25jREhDR1BQT0txcjI2SUNSbG1xZ2ZaUQ?oc=5)
+
+2026-11-27
+
+Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzI5UTFQamUzMlp5OWk5NlVHTUJCOHh1N2hZYmZjVVZQVjd2cVpob3hmNms1VDM2X2pDQlVEcWVkMnVtQWdMeFEzbkFJQ0hQLW1KSm5uTm9XUjRyc0VNUXliMmVENXM5STZzSmM2eldBaTUtX19CT24yTDVmUFRXa3hvWEdYZGxJV3JYVERwQ25jREhDR1BQT0txcjI2SUNSbG1xZ2ZaUQ?oc=5)
+
+---
 
 ### [High price may deny pancreatic cancer patients ‘breakthrough’ drug - The Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0x6d1NVOE4tQ2k2TTl0WndNVXRuYUdvbE10UTNUenlBRmNqVXFCbnFBc2hLZ1htOUpiOFRxUnFZZ2cxbmRLZzZqUEYxemZudGZiTTRScDFxM3hsUnA3QW82Y2pUZkg4MldGRXlNVmJSRVJXLVkzWXViWW1jQjBMbENlMk9MNVBRdlZ2TDFrVmw0MGhLbnc?oc=5)
 
@@ -350,6 +390,14 @@ Source: [Healthshots](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzRsb
 
 ---
 
+### [Sugar restriction during first 1000 days of life reduces cancer incidence, pace of ageing: study - The Hindu](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2RUSFFrZTBiU1F5Tlo3X0FWdmpyREVqSG9rY0JsS3lZT0xWdVN4MjFlUEg4ak1sMktybmd3ZmZidlI5dFBJa2I2a1RzeXFSS3NjekJHQ1I3RGhhUUVxMjNQa3F2VVp2eU9xRjE4dGZuOXM4UlRCX1hJbXd0RThTcC1kUFJiYlpDZ1NsUnh0dU1rRVZWa1otdnJiZV9xVlBvajhnVjNxalUwSnJ3TUZvdXdISi00V3hGUFRpUEZuaFplWExJbHVwOWppb00wRVZPVVFBLTU5d2FNU1l3SjdudVNaaEhiSmREclhJ0gHyAUFVX3lxTE5ZVEViLV9yQjdlUGpmc0dXVmRNeXB4b2FfRDdZUWFlWHRvZmJuUWFyY2Zrc1VTQkF3Nl9QdjFJVTB0TzU0bEhrcHFoZXA0SmxRQTlQbjlxQkJIV0dkQzFGRmtvX3NPNFJlUzdfVldsWDFFQVQ5SzdVcDRYNV9VY1pVMHpVT0wtQmF6NThpYWxjcVFLNy1nZTJWUmM3SFVOUFB4NkxwRjJDRzVZNVlCU1pKVnJ2Y0FsdmVjZjB1WVNTYjJiRUVTdWRWNXBLT3ZkQkZMcDAtcEYxWGUtbG1TQlA1bURyWGd1NlZ1T0J3RVRIdFRR?oc=5)
+
+2026-11-27
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2RUSFFrZTBiU1F5Tlo3X0FWdmpyREVqSG9rY0JsS3lZT0xWdVN4MjFlUEg4ak1sMktybmd3ZmZidlI5dFBJa2I2a1RzeXFSS3NjekJHQ1I3RGhhUUVxMjNQa3F2VVp2eU9xRjE4dGZuOXM4UlRCX1hJbXd0RThTcC1kUFJiYlpDZ1NsUnh0dU1rRVZWa1otdnJiZV9xVlBvajhnVjNxalUwSnJ3TUZvdXdISi00V3hGUFRpUEZuaFplWExJbHVwOWppb00wRVZPVVFBLTU5d2FNU1l3SjdudVNaaEhiSmREclhJ0gHyAUFVX3lxTE5ZVEViLV9yQjdlUGpmc0dXVmRNeXB4b2FfRDdZUWFlWHRvZmJuUWFyY2Zrc1VTQkF3Nl9QdjFJVTB0TzU0bEhrcHFoZXA0SmxRQTlQbjlxQkJIV0dkQzFGRmtvX3NPNFJlUzdfVldsWDFFQVQ5SzdVcDRYNV9VY1pVMHpVT0wtQmF6NThpYWxjcVFLNy1nZTJWUmM3SFVOUFB4NkxwRjJDRzVZNVlCU1pKVnJ2Y0FsdmVjZjB1WVNTYjJiRUVTdWRWNXBLT3ZkQkZMcDAtcEYxWGUtbG1TQlA1bURyWGd1NlZ1T0J3RVRIdFRR?oc=5)
+
+---
+
 ### [How Regulatory Reliance Can Help Expand Access to Cancer Medicines and Diagnostics? - UICC](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IejRuOTI1c1Nfd0h2SzEzdDZWWnljT1dOTUtCU0pSc09XVTMwbUVMZDBwbURrdm5JSW1naEJSTmd2Nk9qelI4X3hWbHJVakZzY1Vv?oc=5)
 
 2026-11-27
@@ -363,6 +411,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IejRuOTI
 2026-11-27
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiugJBVV95cUxPeU55d21JWEdvNmIwNFMzVy1WMDUxYmJ5RmlLT0NOZjFFd0hLcWJiRDNleUxUdlZBSENXNkdpQ09ubXMxaTRmZjRBa1Y5RHoxVVNYY1NkeEFGcGpDbGt1S0owYUh4Q2ljUU1rVGpuWXJrcTR1a1p2aEhFbTNSaWk4WDJqZGZwVEI5VE1SVm42UG9aZkgxNUpuRXkzWmtNNWFaQWladWYxVVRwaFRHRl9VcXZxQk9MdEZxTjVkUUphbzRuTHF0Z0FLTUFQajNndWFIMFVDcXF4V04zamFYdlY0X2ZWdHFyX2pRRDktX0dLQTMyRG0zZ1RnLTliYUNuQnVvNWpNSXMxSzNWV0M0SlVGaGpDYjJtMHBnWFRVeHdPbmtheXBVQXZlVlJJNXpRUFUxdm9YQkU2MTlZd9IBvwJBVV95cUxPSEZNN2VRd1hvT1FVOHRGMUZmNndYTU5BNmZpM0dUaWEwNnVpRFhfS0pvTzdjSUIyVXlEcjhPbzFyUWJtN21TVTg0SEJwUEZfb0lJYmNoYnFmWVYwU0N3SXk0ZjRsTDFIQmd5aF93SVRCbmtCUHJYYmhwOHhpbVk4QjkxTjJqZVFPRndKdWhBRjcyb0NYT0FvLWdyWVpSbFJrME5OQ3N2Z052ZDZBZDFHaFQyZlY3c2hrR2w1WWdIYmdIcE5SQ0EycUQtX0ZYVVZmMk1PX0lQcmpCNFlpTDRXUDE2di1VbXQ3WUZuT2IwZWJRZmU2WTdiREphdzBwSUwzcGowUVNNZnFSVEczWDZ6TlpnUW9JX0s4R3dnSjVQMkZPWUp2UkVLRFhHby0yWWg0SmFVR1NCM09EaDRPQzY4?oc=5)
+
+---
+
+### [Men's Health Awareness Month 2026 highlights why men delay check-ups; a physician warns that ignoring health can have dire consequences | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQVzBueFRiNUN2X3JyZUtlNjd2bENOWHJuNDhZTGtFLVBHejFKQXdaWFZNeDJ2SEJtZjZEQmxWUE1QbjlmRkRoTWpnaVdzVXNKMjY1b3l0QUVKaC03cWFIdTZma2NpNjc3V2JLdEM4bTFod3owYklnSFFQOTlpSzdCTGo4UUpnaG5TYnFZNWRVenRBSWNscFB2ODR2ZzNQeXFPaVNEYS1jWlF2Z1FjLTV6ZGFBYVVXQ3VtVWxlWFltS1poZVdTN2c5eXlfRHRTNXhJYzJxQVhXbldfOEFLVjhScUpxdDZEOHFid0kwcUgzZkhLTnBDZUJHd3dNNDJ2ZUxxUVBUSkpFeENWLTdFQmRSWnpR0gGXAkFVX3lxTE8tOUk4TUdJbURzTXJBVWRlazVUa0FWQ3pFajFUcDRJekVSWGNCU1hVZWxnVDVxcmtMZkpINHU4bXptMlVFcnE0dkdRYlBLOVo1RVdHd1IxekNPWDBlNmp1SXpRLUlGbVAyTndBaEVCX2EwdnItNHZKYkE3Vkx1T0NiVFpXbktaMzg4M3VKQWNTRXBrMjM5THptSlBGN2oyazE1dUpQZEd0bks2eWI1TnpvRzdNNWxKdk9qU2VRYnIyRUxqckQ0M3F3MVJhTjktcWdTY29ra3VHSS1xVTlPM1N3dmltMEF1MXh3dnNfZWVqaWtJM0UyQ1NXWVVnMEZiLVZ0bExoNG5FcUF0bWktSEdIQW1UcDhvNA?oc=5)
+
+2026-11-27
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQVzBueFRiNUN2X3JyZUtlNjd2bENOWHJuNDhZTGtFLVBHejFKQXdaWFZNeDJ2SEJtZjZEQmxWUE1QbjlmRkRoTWpnaVdzVXNKMjY1b3l0QUVKaC03cWFIdTZma2NpNjc3V2JLdEM4bTFod3owYklnSFFQOTlpSzdCTGo4UUpnaG5TYnFZNWRVenRBSWNscFB2ODR2ZzNQeXFPaVNEYS1jWlF2Z1FjLTV6ZGFBYVVXQ3VtVWxlWFltS1poZVdTN2c5eXlfRHRTNXhJYzJxQVhXbldfOEFLVjhScUpxdDZEOHFid0kwcUgzZkhLTnBDZUJHd3dNNDJ2ZUxxUVBUSkpFeENWLTdFQmRSWnpR0gGXAkFVX3lxTE8tOUk4TUdJbURzTXJBVWRlazVUa0FWQ3pFajFUcDRJekVSWGNCU1hVZWxnVDVxcmtMZkpINHU4bXptMlVFcnE0dkdRYlBLOVo1RVdHd1IxekNPWDBlNmp1SXpRLUlGbVAyTndBaEVCX2EwdnItNHZKYkE3Vkx1T0NiVFpXbktaMzg4M3VKQWNTRXBrMjM5THptSlBGN2oyazE1dUpQZEd0bks2eWI1TnpvRzdNNWxKdk9qU2VRYnIyRUxqckQ0M3F3MVJhTjktcWdTY29ra3VHSS1xVTlPM1N3dmltMEF1MXh3dnNfZWVqaWtJM0UyQ1NXWVVnMEZiLVZ0bExoNG5FcUF0bWktSEdIQW1UcDhvNA?oc=5)
 
 ---
 
@@ -451,14 +507,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cU
 2026-11-25
 
 Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakVaZmRIRWE4TTdYZEhNdWxHWjRqOXVOTm1CVEhEM0pGUjc3R1JVR1g2WUtscU1FZDVFd3BmZ25LV3ZScHpLeWdMYjJRbXJ4YXU1bU1GbkxMWmQ0NS00YUk5dWVQWXBpQ2pDUDFuS3dXZjNLb3BRVHliNnlPN05PVzd0N3pDVGpXeGNnVWRfdTNINkluYmZtU0syNDBjallIdXBKVFI0RQ?oc=5)
-
----
-
-### [WHO congratulates India on administering over 10 million HPV vaccine doses - News On AIR](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVyald1MUstZlhfZHdLVThyLUUxTkpXZHBQbHVlb0xrUWVlcmNWTjdtZDk3eXRuMTdCTHJqenFFRnFoTzVmaEFXRFRxYW1UbHBHMVY5T3FHbV9kQWN1aktrSkFDZEdXYWs2ZWZTV1BXSGtfMmdJVW5CUTBNWkhUNlZmeXRvQ3Mta3pxLU1GUTYzT3dRM0w4ZEQwNi1BSEdSTXc?oc=5)
-
-2026-11-25
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVyald1MUstZlhfZHdLVThyLUUxTkpXZHBQbHVlb0xrUWVlcmNWTjdtZDk3eXRuMTdCTHJqenFFRnFoTzVmaEFXRFRxYW1UbHBHMVY5T3FHbV9kQWN1aktrSkFDZEdXYWs2ZWZTV1BXSGtfMmdJVW5CUTBNWkhUNlZmeXRvQ3Mta3pxLU1GUTYzT3dRM0w4ZEQwNi1BSEdSTXc?oc=5)
 
 ---
 

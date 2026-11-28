@@ -3,9 +3,9 @@ layout: default
 title: "tumor News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor. 8 articles, 228 related drugs."
+description: "Health news about tumor. 9 articles, 228 related drugs."
 permalink: /news/tumor/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-28
 ---
 
 # tumor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about tumor?">
-<strong>tumor</strong> currently has <strong>8 news articles</strong> and 228 related drugs.
+<strong>tumor</strong> currently has <strong>9 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,15 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+---
 
 ### [Experimental Drug Corin Shows Promise in Treating Aggressive Brain Tumours in Infants - The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBVV95cUxONk8wV2RydU53ekZldnVPNHg5c2k1Q0tCUUthd21NQnoyUGVpYnlIMEVkRkwtN1FERVBLVkpDSDBnaFZtSHlJOTlUY20tUzJJT0ZrWkVJS1BtTDM1Q0ljYzJhOEVWcEMzd2NVaXNMOERrcmQ5eFZCVFpablExRWVuRER4N3JvcVdJcXJHOWxuX0JoTDhUTXAyYzVIaU1HYkNvQ3VGakNhRDVUdE1semx6VkxzZUxZTGZEMmVONA?oc=5)
 
