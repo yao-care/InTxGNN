@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ciprofloxacin. 9 predicted indications."
 permalink: /news/ciprofloxacin/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Ciprofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ciprofloxacin?">
-<strong>Ciprofloxacin</strong> currently has <strong>195 news articles</strong>, with 9 predicted indications.
+<strong>Ciprofloxacin</strong> currently has <strong>197 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page combines the AI-predicted indications for Ciprofloxacin with the lates
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (195)
+## Related News (197)
+
+### [Docs flag late stomach cancer detection concern - The Times of India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHZobEprb0lwU21vOVFtMHZ6dzNDX3czYWowbzZpLUw3UzJwc21zQlVpZWNUdEdSdWRmelR2bHB1ZkNBLUpPZ0ZxQ01TUDBIaUVpYXdjcFluREZxZWk4TUZRUnk3eTZ0VW9wYlI0d1BMZGRtLVc5NzhYeTNLaXBpblh0Y3BKWURHOUYtdVRKcVZ5SHA4ZFRxSzlJY2l3RVdyZmNraUtLcG5kWU1lTF90azM1MGo2N0l5UWFxT1I4Z9IBxAFBVV95cUxQMUlLcHA5QjN5LTlpR3p6bkcwb1J2UVJQU1VLZ1VseEoyUWV4SmNwTDJLTks0N19CR2NKdjB1U21aMXNNbzdwYXY4OVBNaUxzZkxTejZtUHAyUlFkcjV5S0I0VHpKUXZ2b0VXRHhfc2Y2VmdGMTlVN1Radlg2Z3NDLWZtS0hJREhIVktpS1VFN0k5OXFEUDNfSFlPQ0RGLVhhVUw5OXY5Rl9mclQyd1ktZ0dKYlpCbTVVaXFJV3ByN3FIX0Rv?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHZobEprb0lwU21vOVFtMHZ6dzNDX3czYWowbzZpLUw3UzJwc21zQlVpZWNUdEdSdWRmelR2bHB1ZkNBLUpPZ0ZxQ01TUDBIaUVpYXdjcFluREZxZWk4TUZRUnk3eTZ0VW9wYlI0d1BMZGRtLVc5NzhYeTNLaXBpblh0Y3BKWURHOUYtdVRKcVZ5SHA4ZFRxSzlJY2l3RVdyZmNraUtLcG5kWU1lTF90azM1MGo2N0l5UWFxT1I4Z9IBxAFBVV95cUxQMUlLcHA5QjN5LTlpR3p6bkcwb1J2UVJQU1VLZ1VseEoyUWV4SmNwTDJLTks0N19CR2NKdjB1U21aMXNNbzdwYXY4OVBNaUxzZkxTejZtUHAyUlFkcjV5S0I0VHpKUXZ2b0VXRHhfc2Y2VmdGMTlVN1Radlg2Z3NDLWZtS0hJREhIVktpS1VFN0k5OXFEUDNfSFlPQ0RGLVhhVUw5OXY5Rl9mclQyd1ktZ0dKYlpCbTVVaXFJV3ByN3FIX0Rv?oc=5)
+
+---
 
 ### [Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
 
@@ -75,6 +83,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cU
 
 ---
 
+### [Pancreatic cancer: The silent disease Goans should not ignore - The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
+
+Source: [The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
+
+---
+
 ### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
 
 2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
@@ -93,7 +109,7 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVBaSUZ2c
 
 ### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
 
-2026-11-28 <span class="news-indication-tag">cancer</span>
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
 

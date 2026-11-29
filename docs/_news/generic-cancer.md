@@ -3,9 +3,9 @@ layout: default
 title: "cancer (generic_cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cancer (generic_cancer). 195 articles, 228 related drugs."
+description: "Health news about cancer (generic_cancer). 197 articles, 228 related drugs."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # cancer (generic_cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about cancer (generic_cancer)?">
-<strong>cancer (generic_cancer)</strong> currently has <strong>195 news articles</strong> and 228 related drugs.
+<strong>cancer (generic_cancer)</strong> currently has <strong>197 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,15 @@ This page brings together the latest health news about “cancer” and lists th
 </ul>
 </div>
 
-## Related News (195)
+## Related News (197)
+
+### [Docs flag late stomach cancer detection concern - The Times of India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHZobEprb0lwU21vOVFtMHZ6dzNDX3czYWowbzZpLUw3UzJwc21zQlVpZWNUdEdSdWRmelR2bHB1ZkNBLUpPZ0ZxQ01TUDBIaUVpYXdjcFluREZxZWk4TUZRUnk3eTZ0VW9wYlI0d1BMZGRtLVc5NzhYeTNLaXBpblh0Y3BKWURHOUYtdVRKcVZ5SHA4ZFRxSzlJY2l3RVdyZmNraUtLcG5kWU1lTF90azM1MGo2N0l5UWFxT1I4Z9IBxAFBVV95cUxQMUlLcHA5QjN5LTlpR3p6bkcwb1J2UVJQU1VLZ1VseEoyUWV4SmNwTDJLTks0N19CR2NKdjB1U21aMXNNbzdwYXY4OVBNaUxzZkxTejZtUHAyUlFkcjV5S0I0VHpKUXZ2b0VXRHhfc2Y2VmdGMTlVN1Radlg2Z3NDLWZtS0hJREhIVktpS1VFN0k5OXFEUDNfSFlPQ0RGLVhhVUw5OXY5Rl9mclQyd1ktZ0dKYlpCbTVVaXFJV3ByN3FIX0Rv?oc=5)
+
+2026-11-28
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHZobEprb0lwU21vOVFtMHZ6dzNDX3czYWowbzZpLUw3UzJwc21zQlVpZWNUdEdSdWRmelR2bHB1ZkNBLUpPZ0ZxQ01TUDBIaUVpYXdjcFluREZxZWk4TUZRUnk3eTZ0VW9wYlI0d1BMZGRtLVc5NzhYeTNLaXBpblh0Y3BKWURHOUYtdVRKcVZ5SHA4ZFRxSzlJY2l3RVdyZmNraUtLcG5kWU1lTF90azM1MGo2N0l5UWFxT1I4Z9IBxAFBVV95cUxQMUlLcHA5QjN5LTlpR3p6bkcwb1J2UVJQU1VLZ1VseEoyUWV4SmNwTDJLTks0N19CR2NKdjB1U21aMXNNbzdwYXY4OVBNaUxzZkxTejZtUHAyUlFkcjV5S0I0VHpKUXZ2b0VXRHhfc2Y2VmdGMTlVN1Radlg2Z3NDLWZtS0hJREhIVktpS1VFN0k5OXFEUDNfSFlPQ0RGLVhhVUw5OXY5Rl9mclQyd1ktZ0dKYlpCbTVVaXFJV3ByN3FIX0Rv?oc=5)
+
+---
 
 ### [Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
 
@@ -267,6 +275,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rbnhFNFB
 2026-11-28
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
+
+---
+
+### [Pancreatic cancer: The silent disease Goans should not ignore - The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
+
+2026-11-28
+
+Source: [The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
 
 ---
 

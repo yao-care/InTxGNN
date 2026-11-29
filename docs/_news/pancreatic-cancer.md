@@ -3,9 +3,9 @@ layout: default
 title: "pancreatic cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatic cancer. 42 articles, 1 related drugs."
+description: "Health news about pancreatic cancer. 44 articles, 1 related drugs."
 permalink: /news/pancreatic-cancer/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # pancreatic cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatic cancer?">
-<strong>pancreatic cancer</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
+<strong>pancreatic cancer</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “pancreatic cancer” a
 </ul>
 </div>
 
-## Related News (42)
+## Related News (44)
+
+### [Pancreatic cancer: The silent disease Goans should not ignore - The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
+
+2026-11-28
+
+Source: [The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
+
+---
 
 ### [AI Model Advances Pancreatic Cancer Risk Prediction](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
 
 2026-11-28
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzVBMmg4N2VzbWlBSGZIZ2RkNVh0VDlSQW9felc1RF9Ta0VsWU5ldXhZUGhJNzc5VXdmQUVZUndDOHJEUjdlcUhncmVEeXNnTEZxdkhCSnZJcDA5dk1MV1VfZzgxQzJtQlV2RlRCWTJtM242TGljU3dNaFo0ZlVZT2MwcVhrbUc0SjZYVkZKaXpfS1ZIMGtDNFcxWU8tWDZ2Wm1V?oc=5)
+
+---
+
+### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
+
+2026-11-28
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
 
 ---
 
