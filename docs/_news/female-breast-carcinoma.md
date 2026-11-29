@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 16 articles, 9 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 17 articles, 9 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>16 news articles</strong> and 9 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>17 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+2026-11-29
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+---
 
 ### [Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
 

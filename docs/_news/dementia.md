@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "alzheimer (dementia) News"
+title: "memory loss (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alzheimer (dementia). 58 articles, 8 related drugs."
+description: "Health news about memory loss (dementia). 59 articles, 8 related drugs."
 permalink: /news/dementia/
 last_modified_at: 2026-11-29
 ---
 
-# alzheimer (dementia) News
+# memory loss (dementia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about alzheimer (dementia)?">
-<strong>alzheimer (dementia)</strong> currently has <strong>58 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about memory loss (dementia)?">
+<strong>memory loss (dementia)</strong> currently has <strong>59 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “alzheimer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “memory loss” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “alzheimer” and lists
 </ul>
 </div>
 
-## Related News (58)
+## Related News (59)
+
+### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
+
+2026-11-29
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
+
+---
 
 ### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
 

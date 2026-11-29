@@ -3,7 +3,7 @@ layout: default
 title: "cancer (generic_cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cancer (generic_cancer). 203 articles, 228 related drugs."
+description: "Health news about cancer (generic_cancer). 207 articles, 228 related drugs."
 permalink: /news/generic-cancer/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about cancer (generic_cancer)?">
-<strong>cancer (generic_cancer)</strong> currently has <strong>203 news articles</strong> and 228 related drugs.
+<strong>cancer (generic_cancer)</strong> currently has <strong>207 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,23 @@ This page brings together the latest health news about “cancer” and lists th
 </ul>
 </div>
 
-## Related News (203)
+## Related News (207)
+
+### [Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+2026-11-29
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+---
+
+### [Bladder Cancer and Positive Urine Culture History in Men: A Retrospective Case-Control Study](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUtzZElRcmpGLU5mMGVFUHlNR2VXNGdMaXh4Nnp0MmVCNTBETGZ3UmdYUFRmNWZWTDRya0lyOEsxSHdSbGVON09DVmtpYklOemt6QmM2R1BUNXQ1NU82NF9Zb0ktS3lqVE9NZkNad1RmRVIybm15UjJvakJPbXdyN3VWbEVUV0NZc1RkNVJpSjFjUTdyelFZejliS2UwQ3EydlJac0JabnJPajFySktnMkxlZ2NSVWdUTkh4djYya21nTWcweTFfQjh3?oc=5)
+
+2026-11-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUtzZElRcmpGLU5mMGVFUHlNR2VXNGdMaXh4Nnp0MmVCNTBETGZ3UmdYUFRmNWZWTDRya0lyOEsxSHdSbGVON09DVmtpYklOemt6QmM2R1BUNXQ1NU82NF9Zb0ktS3lqVE9NZkNad1RmRVIybm15UjJvakJPbXdyN3VWbEVUV0NZc1RkNVJpSjFjUTdyelFZejliS2UwQ3EydlJac0JabnJPajFySktnMkxlZ2NSVWdUTkh4djYya21nTWcweTFfQjh3?oc=5)
+
+---
 
 ### [In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
 
@@ -366,6 +382,14 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZE
 
 ---
 
+### [Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy - Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxNN21zZ3FDNzNCbmpsd0pzYVlLamRaTDRLdHI1MmI2d3ludU95SzNUWHJ6dmJtcW1PX29BbGtWQVpCbzBnUjRISVVMTi1PdWpwZTZESi1mZjZQUHZwbTVERUVBSXFJTDQwc09pYTV6aFJOZmpoeG44TFFFNzU3Uk9xQkJoOFJfTG1XRm5fNkpqeW40SHdadEM3c0hCYXlwRlVxeWtkRWJQVFlyUHNWWndPOWNzUXVsTURuMHcxa3pDekZTbk1iLUE1RTM3TGpLM09RbW9RSXpNNGRpTkhfTUpTT0lHbV9PSXlvSm9IVjBFZTZyLThyUkgxVVF5WVItWWxzZk9qbkh0bG9Wc0dCdWZRNg?oc=5)
+
+2026-11-28
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxNN21zZ3FDNzNCbmpsd0pzYVlLamRaTDRLdHI1MmI2d3ludU95SzNUWHJ6dmJtcW1PX29BbGtWQVpCbzBnUjRISVVMTi1PdWpwZTZESi1mZjZQUHZwbTVERUVBSXFJTDQwc09pYTV6aFJOZmpoeG44TFFFNzU3Uk9xQkJoOFJfTG1XRm5fNkpqeW40SHdadEM3c0hCYXlwRlVxeWtkRWJQVFlyUHNWWndPOWNzUXVsTURuMHcxa3pDekZTbk1iLUE1RTM3TGpLM09RbW9RSXpNNGRpTkhfTUpTT0lHbV9PSXlvSm9IVjBFZTZyLThyUkgxVVF5WVItWWxzZk9qbkh0bG9Wc0dCdWZRNg?oc=5)
+
+---
+
 ### [Nearly 700,000 women to be involved in a trial that could change breast cancer diagnosis - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlBvT0Uyb3E3VG5OcXpDRlg5UGRGd2hsNHdKLWN0dUVFR3hxNVNFMXpzajFsNS1rZXdva19NQjZVWUh2NmhwWnkyZmU5eWVQcWFCNS01MTNuSUhvWWRZMWc1YTgyNTVaRV9MWmxVdThjWFpRZGZxZjEwc0xIRkVFeXFvVW5iTXR4WWhLVGZ3OFJFc0x4c0NCSG5Eb24tWWJpQ1Bwc2p1NUNlTFRLXzRr0gGuAUFVX3lxTE16a1JlcFcxWXV2TDJieXUzNG94M2M1Sk54R2xRVU9sQ1o1NzFFT1VEMEIwemFYSk01MndtZjRpdmJDeXIyWTJQQXE5aHNHWFViUmxZYUl4dmZUSWJpeVNMb3YwVmM0d3UwckVBcktkWHg5eWs3RF82U0s2WUpiOUtURHRhX2FZTGRwdXM5MXZTbEktak9iWlVZeFc4X29wTXZXSTRUeXhwWm04cWhYQQ?oc=5)
 
 2026-11-28
@@ -403,6 +427,14 @@ Source: [The Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0x6d1N
 2026-11-27
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPZzRoOE9JTTZ2YWZmTEtTR190UW5rNVJnM3kwdzNIeHctMk5wdTJJZ3JKa0hid01YSFlQZW5iaTJiV1Jody1JQVhRa2hBSFc3V3BqaXd6RklRSkFXSDBJelV3MThMOHN0a0xkaVJqV3hSNGczMlI3d0JoNllycDJhNmM2c2owX2pWUkxibHVMVHBvcWJmanZVZmZCc1Y5UjQzY19ycEdsTUhMVlZBdzl5dHdjMExzT0RyNjJ6RjZfNEl2a2pCeW5HTzNfa0l3QldzczlvalVEaUtnT0lQZHQ0dVNINHpzOS1DalpGZWhsdGZEalFDMmVvY0YyLXZlVUtoNE92RkJYTFVVN1pwLXMyNVlSNE9ER1Vq?oc=5)
+
+---
+
+### [ATOM Coalition Urges Regulatory Reliance for Cancer Drugs](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2tkUmJ4aTF3M1BERklUUEhOSjFFXzFXcURpTHJYbzlVZVRFMjdGcDlyY1NKM3JuTmNSZEhxYnlpVnRvZXZmYW9DdVNNN1FFcGtuQy1wa3lQdEh2OGxrSmx4Yy1WVk4tQlgtUnVfa3dCMEtBeGFFbW93SHRuT3JKUTk2LV9WU1d6SHV2ak5MWmE2bTE3?oc=5)
+
+2026-11-27
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2tkUmJ4aTF3M1BERklUUEhOSjFFXzFXcURpTHJYbzlVZVRFMjdGcDlyY1NKM3JuTmNSZEhxYnlpVnRvZXZmYW9DdVNNN1FFcGtuQy1wa3lQdEh2OGxrSmx4Yy1WVk4tQlgtUnVfa3dCMEtBeGFFbW93SHRuT3JKUTk2LV9WU1d6SHV2ak5MWmE2bTE3?oc=5)
 
 ---
 

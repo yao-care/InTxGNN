@@ -3,7 +3,7 @@ layout: default
 title: "stroke (brain attack) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke (brain attack). 21 articles, 15 related drugs."
+description: "Health news about stroke (brain attack). 22 articles, 15 related drugs."
 permalink: /news/brain-attack/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about stroke (brain attack)?">
-<strong>stroke (brain attack)</strong> currently has <strong>21 news articles</strong> and 15 related drugs.
+<strong>stroke (brain attack)</strong> currently has <strong>22 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Run, walkathon spread message on recognising stroke symptoms - The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
+
+2026-11-29
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
+
+---
 
 ### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 

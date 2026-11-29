@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Run, walkathon spread message on recognising stroke symptoms - The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
+
+---
 
 ### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 
@@ -98,7 +106,7 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cU
 
 ### [Early warning signs predict heart attack and stroke decades ahead](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
 
-2026-11-23 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
+2026-11-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
 

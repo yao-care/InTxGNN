@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Albendazole?">
-<strong>Albendazole</strong> currently has <strong>246 news articles</strong>, with 1 predicted indications.
+<strong>Albendazole</strong> currently has <strong>251 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ This page combines the AI-predicted indications for Albendazole with the latest 
 <p><a href="{{ '/drugs/albendazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (246)
+## Related News (251)
+
+### [Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+2026-11-29 <span class="news-drug-tag">TRASTUZUMAB</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
+
+---
+
+### [Bladder Cancer and Positive Urine Culture History in Men: A Retrospective Case-Control Study](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUtzZElRcmpGLU5mMGVFUHlNR2VXNGdMaXh4Nnp0MmVCNTBETGZ3UmdYUFRmNWZWTDRya0lyOEsxSHdSbGVON09DVmtpYklOemt6QmM2R1BUNXQ1NU82NF9Zb0ktS3lqVE9NZkNad1RmRVIybm15UjJvakJPbXdyN3VWbEVUV0NZc1RkNVJpSjFjUTdyelFZejliS2UwQ3EydlJac0JabnJPajFySktnMkxlZ2NSVWdUTkh4djYya21nTWcweTFfQjh3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUtzZElRcmpGLU5mMGVFUHlNR2VXNGdMaXh4Nnp0MmVCNTBETGZ3UmdYUFRmNWZWTDRya0lyOEsxSHdSbGVON09DVmtpYklOemt6QmM2R1BUNXQ1NU82NF9Zb0ktS3lqVE9NZkNad1RmRVIybm15UjJvakJPbXdyN3VWbEVUV0NZc1RkNVJpSjFjUTdyelFZejliS2UwQ3EydlJac0JabnJPajFySktnMkxlZ2NSVWdUTkh4djYya21nTWcweTFfQjh3?oc=5)
+
+---
+
+### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">memory loss</span> <span class="news-indication-tag">alzheimer</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
+
+---
 
 ### [In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
 
@@ -149,7 +173,7 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVBaSUZ2c
 
 ### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
 
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
+2026-11-28 <span class="news-indication-tag">cancer</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWkFfMndVRnBRaHdZTGVPSm44Wi0tOXBYOEFFT0F1Qk1JTjJCRGRjcmdSSDhIa3Z3U0M1akY2S0Iyak92NWZtd2xza0RobWd1bUZ1dkNQMHNMZEN3N25DblNCSUk3dzVXUEkzWXpB?oc=5)
 
@@ -192,6 +216,14 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnV
 2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
+
+---
+
+### [Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy - Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxNN21zZ3FDNzNCbmpsd0pzYVlLamRaTDRLdHI1MmI2d3ludU95SzNUWHJ6dmJtcW1PX29BbGtWQVpCbzBnUjRISVVMTi1PdWpwZTZESi1mZjZQUHZwbTVERUVBSXFJTDQwc09pYTV6aFJOZmpoeG44TFFFNzU3Uk9xQkJoOFJfTG1XRm5fNkpqeW40SHdadEM3c0hCYXlwRlVxeWtkRWJQVFlyUHNWWndPOWNzUXVsTURuMHcxa3pDekZTbk1iLUE1RTM3TGpLM09RbW9RSXpNNGRpTkhfTUpTT0lHbV9PSXlvSm9IVjBFZTZyLThyUkgxVVF5WVItWWxzZk9qbkh0bG9Wc0dCdWZRNg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxNN21zZ3FDNzNCbmpsd0pzYVlLamRaTDRLdHI1MmI2d3ludU95SzNUWHJ6dmJtcW1PX29BbGtWQVpCbzBnUjRISVVMTi1PdWpwZTZESi1mZjZQUHZwbTVERUVBSXFJTDQwc09pYTV6aFJOZmpoeG44TFFFNzU3Uk9xQkJoOFJfTG1XRm5fNkpqeW40SHdadEM3c0hCYXlwRlVxeWtkRWJQVFlyUHNWWndPOWNzUXVsTURuMHcxa3pDekZTbk1iLUE1RTM3TGpLM09RbW9RSXpNNGRpTkhfTUpTT0lHbV9PSXlvSm9IVjBFZTZyLThyUkgxVVF5WVItWWxzZk9qbkh0bG9Wc0dCdWZRNg?oc=5)
 
 ---
 
@@ -248,6 +280,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPZzRoOE9JTT
 2026-11-27 <span class="news-indication-tag">alzheimer</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cHhHOTBxcUU5SGR5YXo2QzI2c0owMEt4bS1tUk9hUXJCTUplSHpIZERuTDVWSUg5WndkNThhbVA5dWk5SEh5NnpXcTB2Q3RYd1ZScDJmQ296dWJKMTl3?oc=5)
+
+---
+
+### [ATOM Coalition Urges Regulatory Reliance for Cancer Drugs](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2tkUmJ4aTF3M1BERklUUEhOSjFFXzFXcURpTHJYbzlVZVRFMjdGcDlyY1NKM3JuTmNSZEhxYnlpVnRvZXZmYW9DdVNNN1FFcGtuQy1wa3lQdEh2OGxrSmx4Yy1WVk4tQlgtUnVfa3dCMEtBeGFFbW93SHRuT3JKUTk2LV9WU1d6SHV2ak5MWmE2bTE3?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2tkUmJ4aTF3M1BERklUUEhOSjFFXzFXcURpTHJYbzlVZVRFMjdGcDlyY1NKM3JuTmNSZEhxYnlpVnRvZXZmYW9DdVNNN1FFcGtuQy1wa3lQdEh2OGxrSmx4Yy1WVk4tQlgtUnVfa3dCMEtBeGFFbW93SHRuT3JKUTk2LV9WU1d6SHV2ak5MWmE2bTE3?oc=5)
 
 ---
 

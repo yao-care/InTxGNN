@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Pazopanib?">
-<strong>Pazopanib</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Pazopanib</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Pazopanib with the latest he
 <p><a href="{{ '/drugs/pazopanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Prognostic value of baseline circulating EMMPRIN in patients with metastatic soft tissue sarcoma treated with pazopanib: an exploratory single-centre study](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UTJrdDRqemdKel95YkpjLWpoaHlLalh4MHRQRTdRdHRZaHlBVENITHZuamgtQkFzN1dIMnlKNWRNMGxEWnkxam81U0tEallEaVZWWE1xQXpmY0dUQmgwUnFLNDk?oc=5)
+
+2026-11-29 <span class="news-drug-tag">PAZOPANIB</span> <span class="news-drug-tag">Pazopanib</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UTJrdDRqemdKel95YkpjLWpoaHlLalh4MHRQRTdRdHRZaHlBVENITHZuamgtQkFzN1dIMnlKNWRNMGxEWnkxam81U0tEallEaVZWWE1xQXpmY0dUQmgwUnFLNDk?oc=5)
+
+---
 
 ### [Prognostic value of baseline circulating EMMPRIN in patients with metastatic soft tissue sarcoma treated with pazopanib: an exploratory single-centre study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qb0lNSWtmRkhfRmFQRVNUTVB4a0dTM3NPSG5FNWNYd2psZTJrdVc0TEpTRnJncl9KX2F2Y2lNYnlSUEtvRldCU1dJSnN4emZuVDAwZ3hiMWZibHVYamVn?oc=5)
 
