@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tulobuterol. 4 predicted indications."
 permalink: /news/tulobuterol/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Tulobuterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Tulobuterol?">
-<strong>Tulobuterol</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
+<strong>Tulobuterol</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page combines the AI-predicted indications for Tulobuterol with the latest 
 <p><a href="{{ '/drugs/tulobuterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
+
+2026-11-29 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">respiratory failure</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
+
+---
 
 ### [Research on the current situation and associated factors of kinesiophobia among hospitalized patients with COPD in high-altitude areas: a cross-sectional study](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSjI0ZURuWGUwSWlDenZKRG5NMzY3S0NUUnZDWWRJWWhMN3lvOG1iVVlPMlJpRVZNZVcxbE9KWUpBbWFUcW5iWU9BYm1XV2x6RUo4blJBdjVlbUQwNzZ5Q1FZX20?oc=5)
 

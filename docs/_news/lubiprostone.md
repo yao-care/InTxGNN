@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lubiprostone. 10 predicted indications."
 permalink: /news/lubiprostone/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Lubiprostone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Lubiprostone?">
-<strong>Lubiprostone</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Lubiprostone</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,21 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 <p><a href="{{ '/drugs/lubiprostone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Pediatric Marfan Syndrome With Cardiovascular Manifestations and Dural Ectasia: A Case Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
 
 2026-11-28 <span class="news-indication-tag">cardiovascular</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
+
+---
+
+### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 
 ---
 

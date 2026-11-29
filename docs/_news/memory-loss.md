@@ -3,9 +3,9 @@ layout: default
 title: "dementia (memory loss) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (memory loss). 17 articles, 8 related drugs."
+description: "Health news about dementia (memory loss). 20 articles, 8 related drugs."
 permalink: /news/memory-loss/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-29
 ---
 
 # dementia (memory loss) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (memory loss)?">
-<strong>dementia (memory loss)</strong> currently has <strong>17 news articles</strong> and 8 related drugs.
+<strong>dementia (memory loss)</strong> currently has <strong>20 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,31 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+2026-11-29
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+---
+
+### [EEG microstate temporal and transition dynamics in frontotemporal dementia and Alzheimer’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+2026-11-29
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+---
+
+### [Blood Biomarker Identifies Early Alzheimer’s Disease Changes](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+---
 
 ### [How Air Pollution and Alzheimer’s Disease Interact in the Brain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWjBMZ05vaWxiX3l1VWZ5TlFzQi0wSmFNY01WbF9lY0RoWno3cmpLYzZqSVpKYlNoek5Oa2wxbThSTXJmNWo1WlViWmFUTm5HZi1YVmRvQU9WcnF4VmxSOGdLWHJIQU1FeFNSVjBvVlBEb0RGNElocHZabDkyMUsyVERkYk5GTjJtSHU4c3NxSlZwdjBfeGpSOUxIV3V2Q1JLOUFSVUxvN2w?oc=5)
 

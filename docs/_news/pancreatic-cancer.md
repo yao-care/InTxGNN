@@ -3,7 +3,7 @@ layout: default
 title: "pancreatic cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatic cancer. 44 articles, 1 related drugs."
+description: "Health news about pancreatic cancer. 46 articles, 1 related drugs."
 permalink: /news/pancreatic-cancer/
 last_modified_at: 2026-11-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatic cancer?">
-<strong>pancreatic cancer</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
+<strong>pancreatic cancer</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “pancreatic cancer” a
 </ul>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
+
+2026-11-29
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
+
+---
+
+### [That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and - The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5)
+
+2026-11-29
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5)
+
+---
 
 ### [Pancreatic cancer: The silent disease Goans should not ignore - The Goan](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHNzWHZLeTM5OWNkZWRYNVFKMkI0ZzlzM185bUlkRlc0cWZtai1HVVlnZkNveGh1czdFRnZvcV80QkV4Q0RHX1l3V2NISF9YSkJXbGVGaEIxTVFGbWRUYlhFbmVXMEZHYTlLQ0h3dWJ5WmozWjM0X3N3TmthSE9qdEt5ZG1vQ3lTcnh0NDlpTzZiSks2dk1ER0FOQ2IzREtRMHhIb2dpc3M0WGk5UHc?oc=5)
 

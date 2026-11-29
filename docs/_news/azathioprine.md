@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Azathioprine News
@@ -41,11 +41,11 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 
 ## Related News (8)
 
-### [Can Childhood Diet Impact IBD Risk? New Data](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PLXAzRldNc1dHTnZtaGhReGg3SlpNUk8xUXRxdm5JT2xIWndXTDA5R1dVSHFaVzhsb2RXWC1aZ2ltbjlaTWNxaWZoNXQtLWIySHZNRkdTMi1LazQ5MmFVOXhZXzcyX1BNdF9WNng4TWhTSUJPeDF1X2RIRGw?oc=5)
+### [Scientists Find A Way To Repair Ageing Joints, Offering New Hope For Arthritis Patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
 
-2026-11-28 <span class="news-indication-tag">inflammatory bowel disease</span>
+2026-11-29 <span class="news-indication-tag">osteoarthritis</span>
 
-Source: [HCPLive](https://news.google.com/rss/articles/CBMifEFVX3lxTE1PLXAzRldNc1dHTnZtaGhReGg3SlpNUk8xUXRxdm5JT2xIWndXTDA5R1dVSHFaVzhsb2RXWC1aZ2ltbjlaTWNxaWZoNXQtLWIySHZNRkdTMi1LazQ5MmFVOXhZXzcyX1BNdF9WNng4TWhTSUJPeDF1X2RIRGw?oc=5)
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
 
 ---
 

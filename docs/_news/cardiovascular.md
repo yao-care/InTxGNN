@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (cardiovascular) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (cardiovascular). 30 articles, 31 related drugs."
+description: "Health news about heart disease (cardiovascular). 31 articles, 31 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # heart disease (cardiovascular) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (cardiovascular)?">
-<strong>heart disease (cardiovascular)</strong> currently has <strong>30 news articles</strong> and 31 related drugs.
+<strong>heart disease (cardiovascular)</strong> currently has <strong>31 news articles</strong> and 31 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -58,13 +58,21 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Pediatric Marfan Syndrome With Cardiovascular Manifestations and Dural Ectasia: A Case Report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
 
 2026-11-28
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjczUGtZWFNROGtOaEhpWjZ6RnJsalBrQXZZTHRtczRhX3NqNlhnRHZTQXFuWGJOVGg0eENINk9iUHBRZ3d3X0M2b1UwaDRqTTZzdGhScjlja3VqcDFNanV5WVNWRVhIeEpveDNJTU00QnJCR1hHekZRVHlxSHlJdzJUdlFkXzFFRDBxOGFPQk5SM3VFTjBDUmZPSXlXV2pxQ1BOY21NanlneTQyaVo4aEFGRHFQQm1aeXJDUENyeDZ6ODhldklqWnp3OA?oc=5)
+
+---
+
+### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
+
+2026-11-27
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 
 ---
 

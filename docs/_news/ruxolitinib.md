@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ruxolitinib. 10 predicted indications."
 permalink: /news/ruxolitinib/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # Ruxolitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ruxolitinib?">
-<strong>Ruxolitinib</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Ruxolitinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Ruxolitinib with the latest 
 <p><a href="{{ '/drugs/ruxolitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [From Plant Pathogen to Opportunistic Infection: A Case Report of Rare Subcutaneous Colletotrichum Infection in a Patient Receiving Ruxolitinib](https://news.google.com/rss/articles/CBMijAJBVV95cUxNN2ZjRGpUZDliVHY0UUNIck0xd2gwZXBaSzI3SW5fN1F3bWVMeWpHcVQ2Y2hIeGY0Tk1IY3o0RjJrMjhvX3pMZ3Z5ZHdaeXNXY0hNRGt3dDk0a2tkak5seXNmNjJFWkU0OWxSTUh0NmlUdy1JYTkzdng1QnVtUUs5SmRFTnZEY1o2TDYzcVVXM3BZajFfU3I0VGRIeGp0VzFHOFBndUN1eWdGWEhIbU5zMW95Y2tfLWs5X0pRWVlqd1JSbmRDQkpuY2JIeTJtV2ZYM2d0Y0NCWWxTZWZ3eWljMzdReTBCX1BacFV3bzBWTFB6UzRwdHpGOXlMU2psbHJkTjRXdWQzNjVuaG5x?oc=5)
+
+2026-11-29 <span class="news-drug-tag">RUXOLITINIB</span> <span class="news-drug-tag">Ruxolitinib</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijAJBVV95cUxNN2ZjRGpUZDliVHY0UUNIck0xd2gwZXBaSzI3SW5fN1F3bWVMeWpHcVQ2Y2hIeGY0Tk1IY3o0RjJrMjhvX3pMZ3Z5ZHdaeXNXY0hNRGt3dDk0a2tkak5seXNmNjJFWkU0OWxSTUh0NmlUdy1JYTkzdng1QnVtUUs5SmRFTnZEY1o2TDYzcVVXM3BZajFfU3I0VGRIeGp0VzFHOFBndUN1eWdGWEhIbU5zMW95Y2tfLWs5X0pRWVlqd1JSbmRDQkpuY2JIeTJtV2ZYM2d0Y0NCWWxTZWZ3eWljMzdReTBCX1BacFV3bzBWTFB6UzRwdHpGOXlMU2psbHJkTjRXdWQzNjVuaG5x?oc=5)
+
+---
 
 ### [Noninfectious Pneumonitis Associated With Ruxolitinib Therapy in a Patient With Polycythemia Vera: A Rare Adverse Event](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMjQ4VHhubWpqTmI2cm12VEFzYnpZQjlPSGNSLXpQcGxJeG1kNWsyZXNlMF9fall3eXIxM0dUOTNGaXRlNi13NGlrY0Q2akQ2bC1kMTZud0dDaGItWV9seFVzNmRXazRIQm1TWFhYakVFemF6VTRMUkxsWXhPcmhoRmNrTDZoZFAyam45YWpTN3kwQmQ5alZlbjNQbk1yUlJNQzVNOGpXaTd1a19nMzNZSVc1LWlZWXoyd0VKM2J3ZHFLMmJYakkxNEFyNVpRQVpkXzR0elNXRVJiTDd0dXlHNUhiSHVhSWtWQ2g1cGdR?oc=5)
 

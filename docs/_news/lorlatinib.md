@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Lorlatinib?">
-<strong>Lorlatinib</strong> currently has <strong>237 news articles</strong>, with 9 predicted indications.
+<strong>Lorlatinib</strong> currently has <strong>246 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Lorlatinib with the latest h
 <p><a href="{{ '/drugs/lorlatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (237)
+## Related News (246)
+
+### [In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5)
+
+---
+
+### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+2026-11-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+---
+
+### [EEG microstate temporal and transition dynamics in frontotemporal dementia and Alzheimer’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+2026-11-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+---
+
+### [Machine Learning Refines Liver Cancer Risk Prediction](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
+
+---
+
+### [That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and - The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">pancreatic cancer</span> <span class="news-indication-tag">pancreatic cancer</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5)
+
+---
 
 ### [Docs flag late stomach cancer detection concern - The Times of India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHZobEprb0lwU21vOVFtMHZ6dzNDX3czYWowbzZpLUw3UzJwc21zQlVpZWNUdEdSdWRmelR2bHB1ZkNBLUpPZ0ZxQ01TUDBIaUVpYXdjcFluREZxZWk4TUZRUnk3eTZ0VW9wYlI0d1BMZGRtLVc5NzhYeTNLaXBpblh0Y3BKWURHOUYtdVRKcVZ5SHA4ZFRxSzlJY2l3RVdyZmNraUtLcG5kWU1lTF90azM1MGo2N0l5UWFxT1I4Z9IBxAFBVV95cUxQMUlLcHA5QjN5LTlpR3p6bkcwb1J2UVJQU1VLZ1VseEoyUWV4SmNwTDJLTks0N19CR2NKdjB1U21aMXNNbzdwYXY4OVBNaUxzZkxTejZtUHAyUlFkcjV5S0I0VHpKUXZ2b0VXRHhfc2Y2VmdGMTlVN1Radlg2Z3NDLWZtS0hJREhIVktpS1VFN0k5OXFEUDNfSFlPQ0RGLVhhVUw5OXY5Rl9mclQyd1ktZ0dKYlpCbTVVaXFJV3ByN3FIX0Rv?oc=5)
 
@@ -139,11 +179,27 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMioAFBVV95cUxPanNS
 
 ---
 
+### [Blood Biomarker Identifies Early Alzheimer’s Disease Changes](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+2026-11-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+---
+
 ### [Unseen Carcinogens: Biomass Smoke and Domestic Air Hazards as Non-Tobacco Cancer Drivers - Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
 
 2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
+
+---
+
+### [Drinking Three Glasses of Milk a Week? Study Examines a Possible Link With Liver Cancer Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
 
 ---
 
@@ -515,6 +571,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiqgJBVV95cU
 
 ---
 
+### [PACE-NODES Trial: Early Safety of Prostate and Pelvic Nodal SBRT in High-Risk Prostate Cancer](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
+
+---
+
 ### [Novel oral kinase inhibitor CTX 439 suppresses cancer proliferation by disrupting DNA repair](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVVJcjVKYzNzSmVtVFRvaGJJYzIwZ1paV0lsYTBlYUpYVDZ4MzJveE9ya3dKOW14YU5lZF9rdDBwVUZ2Tk1WYzNQdVpESVVmeVptS1RIaXRuVjZjTUVvYy1KZi0xS1pXTEoyT3VyZnNnVS11eDY2MzZvSmx1X0M4b1h2ZHo2eDNWTHJJMFQ5MDFyTnVaR3JzOFFadldZTmRHVXRFS0FGNmRvOUFFYUU2Nk01Y2xXUkZXaER1cjRlUGVrN0JDQ0EwQnlJd0p6RW02SVExUzloRQ?oc=5)
 
 2026-11-25 <span class="news-indication-tag">cancer</span>
@@ -784,6 +848,14 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxPakF
 2026-11-23 <span class="news-indication-tag">cancer</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB1YThtUWZrckRhLUF0Yk11amlteDY3OGNyb01ZME1XbWRHczRqcm1NMnQ4eG5kVGh3RkRRcDdmdmEyb2hyMlNlSEJldTNBYmdXckdGRHJLUDhsNDRfQlVDWURKUlYzem9CTGNwV2o5NA?oc=5)
+
+---
+
+### [Complete biosynthesis and production of paclitaxel in a plant host](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZE1PNm5jdlJCV3JrLUdKR201X1ZhTDVnamhITUR1UktJbHZleXJIaGp1UE5wT0pQWVJRUFdFcEY2Y2pNOGx4N2R2WG1VT3hQUzJNRlBvY2E3cVpJcTU4?oc=5)
+
+2026-11-23 <span class="news-drug-tag">PACLITAXEL</span> <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZE1PNm5jdlJCV3JrLUdKR201X1ZhTDVnamhITUR1UktJbHZleXJIaGp1UE5wT0pQWVJRUFdFcEY2Y2pNOGx4N2R2WG1VT3hQUzJNRlBvY2E3cVpJcTU4?oc=5)
 
 ---
 

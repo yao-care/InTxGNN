@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-11-29
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-17
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Comparative efficacy of Budesonide and Fexofenadine in seasonal allergic rhinitis: a randomized clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Budesonide</span> <span class="news-drug-tag">FEXOFENADINE</span> <span class="news-drug-tag">BUDESONIDE</span> <span class="news-drug-tag">DESONIDE</span> <span class="news-drug-tag">Desonide</span> <span class="news-drug-tag">Fexofenadine</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
+
+---
 
 ### [Surgical Management of a Large Congenital Granular Cell Epulis Arising From the Anterior Maxillary Alveolar Ridge in a Newborn: A Case Report](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcXRnSXQ0T3REVzJ2eEItc0lWZjIzUHhJdG9pWm5fZjBNYzVPMzF3R3REdnlZTWp6SXJzZW1CVDNXczRwR01tbWx5eUI4NFlIYjNORG1GMm1kQUNMYmI4SklvN2g4a2NiRVJoQnh6ZjlGNjd0ajBtZkZlOTJ4R0NSTGdzTlVvdkVSb2cxVHQ2WW9yc3pVbmMtMXJJV1BGVUo0R0JoOWlzbXdRWTlCdGVJa2hsd24zNnNFSTBnYXJZRWxpdWNBc1JFY1BQbE11aERkUXlXRC1fTGlXNk9LOG1acjVIYVBXcllEcmlyTkUyNmFNYUdoY2x2cm54ZHFxbWQ2SGFfY2RzY1VabUU?oc=5)
 

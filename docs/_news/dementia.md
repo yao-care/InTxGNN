@@ -3,9 +3,9 @@ layout: default
 title: "alzheimer (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alzheimer (dementia). 52 articles, 8 related drugs."
+description: "Health news about alzheimer (dementia). 58 articles, 8 related drugs."
 permalink: /news/dementia/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # alzheimer (dementia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about alzheimer (dementia)?">
-<strong>alzheimer (dementia)</strong> currently has <strong>52 news articles</strong> and 8 related drugs.
+<strong>alzheimer (dementia)</strong> currently has <strong>58 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,13 +37,61 @@ This page brings together the latest health news about “alzheimer” and lists
 </ul>
 </div>
 
-## Related News (52)
+## Related News (58)
+
+### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+2026-11-29
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+---
+
+### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+2026-11-29
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
+
+---
+
+### [EEG microstate temporal and transition dynamics in frontotemporal dementia and Alzheimer’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+2026-11-29
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+---
+
+### [EEG microstate temporal and transition dynamics in frontotemporal dementia and Alzheimer’s disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+2026-11-29
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTjVEYVY5SV9QRXhJSXA4UjVLSEo4d0c4dEUwSHJHY0tBZ25JbURQTFNJSXF3eUpFb0hiRUFWMk1MNkhXREljV1BTcDhNMXFsUEc1Smg3dUlBNTlyQVdj?oc=5)
+
+---
 
 ### [Plasma p-tau217, neurodegenerative and cognitive trajectories in early Alzheimer’s disease stages](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbUtGR25xamQteHhvVEZmQTI1ZEVlTWtwVFp4cTE0U2Z2Sm9mQklpQnEtR2R0U0xPTEpqdHY1Vk1NMF9iTFI4TEdWaXFzZ0ZlZWtlVUdnbzRMZEV1ODZn?oc=5)
 
 2026-11-28
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbUtGR25xamQteHhvVEZmQTI1ZEVlTWtwVFp4cTE0U2Z2Sm9mQklpQnEtR2R0U0xPTEpqdHY1Vk1NMF9iTFI4TEdWaXFzZ0ZlZWtlVUdnbzRMZEV1ODZn?oc=5)
+
+---
+
+### [Blood Biomarker Identifies Early Alzheimer’s Disease Changes](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+---
+
+### [Blood Biomarker Identifies Early Alzheimer’s Disease Changes](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJia3RGMDFvODBjc2xGcDNQRnJiUUZCcTRmZzNTS3dZSzk4NjBtSFZhQnZCOUh0TGFxY2RZeU43dHVsRWtRdmhxR2xVZDRpdzdzZjJDZmFQMURCa2VNemZncEpsMkNObU42cl9KaExubHNuTDhTdk5ZS01jY1pvSzdpQXdHZGNsYldSQVVyNWtMQi1uX0g3VlVROVFOY1dhaV9kWg?oc=5)
 
 ---
 
