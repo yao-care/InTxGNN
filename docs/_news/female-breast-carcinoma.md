@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 17 articles, 9 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 18 articles, 9 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>17 news articles</strong> and 9 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>18 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [200 Most Influential Cancer Papers Suggested by Sendurai Mani: How the 21-Gene Recurrence Score Predicts Breast Cancer Outcomes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5)
+
+2026-11-30
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5)
+
+---
 
 ### [Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
 

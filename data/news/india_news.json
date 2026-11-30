@@ -1,31 +1,151 @@
 {
   "source": "india_news",
-  "fetched_at": "2026-11-29T23:23:21.941109+00:00",
+  "fetched_at": "2026-11-30T04:38:08.674012+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 79,
+  "health_related_count": 80,
   "news": [
     {
-      "id": "4916dd45add2",
-      "title": "Stargazers eye the skies ahead of Geminids meteor shower’s peak in Dec - The Times of India",
-      "published": "2026-11-29T22:32:00+00:00",
-      "summary": "Stargazers eye the skies ahead of Geminids meteor shower’s peak in Dec&nbsp;&nbsp;The Times of India6 Night Sky Events to See in December, From Colorful Meteors to the Decade’s Biggest Full Moon&nbsp;&nbsp;National GeographicMinnesota Starwatch for December&nbsp;&nbsp;Brainerd DispatchSkywatch: December … ‘Tis the season to be under the stars!&nbsp;&nbsp;Pioneer PressThe Laurel Inner Space: December’s night sky offers celestial wonders&nbsp;&nbsp;Streetcar Suburbs Publishing",
+      "id": "509f4c48dbb8",
+      "title": "A Rare Case of Postoperative Intracranial Coinfection With Cladosporium spp. and Candida parapsilosis Presenting as Subdural Empyema and Ventriculitis - Cureus",
+      "published": "2026-11-30T04:15:18+00:00",
+      "summary": "A Rare Case of Postoperative Intracranial Coinfection With Cladosporium spp. and Candida parapsilosis Presenting as Subdural Empyema and Ventriculitis&nbsp;&nbsp;Cureus",
       "sources": [
         {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUU9sQmlmZWRpcUxwWFVOQWlRdDNtMG41cURtNEl5bVJ0b1VPeVpqSkRBUHNVeXQwTzRsWkpKVFVvcVR4Y21tdmZDWU5rSmFSbVAzVGVFLUxCOWF1VkJvN3ZhMTFTVzJTM3RoekJlTFhyODBBa2xQWDZ1T013enhEZllFZlpEMVZqWkZhQ3FWZTQwYW03NmRRZWN1NXliUXA2VG9UWkRIamV4d05QQUVXTXAyZWNwYndhZmc1WkFtM0lTNnRHQkF6bmZ2Y0ZlYXpjN0JGalZubVnSAd4BQVVfeXFMTmNSSG9POUVmMUYxSUtERFVwQnFYNnVvenAzX1FoRlRmanZsZWU4cnJwUDB3aU80ZGctOXlpTHJIWjZNZU5KejN6MmF1b2tMaVBaNXNLV25OQ2x2Z05mZGtHYWVmc2RkUFV0UFUtVkpDQjczRmdSVi1KaUdYSDdlQmNPNUdXeF9tZlJ2cXh4bkdNeG05QW9lNFRKRllMUkFxQkdkS0xHMlU5STV6aUVsQVNfdlFqLU9SWURRRjNLOFRPTjh2RlBibXFYNzBvZGxIcEJ6VmVuSHhVZHBfRU53?oc=5"
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNT3oxZ2VLYXVUQXpDc3lIczJqVjh4Ty1GQUQxcENDQWF3OWJZZ2NtcFpjUFBUZ2cwblUxaGxyZHdtc0FLcmo5cU9WdWo0N3kydDBrY0lMS2ZFd3FZTUNGU2tMLTBNQ3BsS090RFA5cU9rTThFWkdnLW9VWGwydTJiVjluOUFfZVlGZ3diM0pKQWRIcno2Yk9BMDA3QnpKVFIxOVBVejdmaFp0WlMxdnloTWdQNGpKbVpicWtrLWgzdmVqV0NXd2QxenlJcFljbUlFc1JGaTA4WkU2U1BfbmF4N2ZlaG5jUmdaOW5wb2t4Z24weGlEcURBRGhxT0xqem1lcFpHQ09sMlVpUU5KQ1VYcEEzc1pDNlk?oc=5"
         }
       ]
     },
     {
-      "id": "24669441744e",
-      "title": "Lockheed Martin (LMT) Launches $9.1M In-Space Welding Test - TradingView",
-      "published": "2026-11-29T20:34:00+00:00",
-      "summary": "Lockheed Martin (LMT) Launches $9.1M In-Space Welding Test&nbsp;&nbsp;TradingViewLockheed Martin-developed JOINS to Test Robotic In-Space Welding&nbsp;&nbsp;PR NewswireLockheed Martin Sends Robotic Welding Payload to Space Station&nbsp;&nbsp;Unite.AINASA expands the Weld-ASSIST project to weld in space&nbsp;&nbsp;Foro3DLockheed Martin sends robotic welding hardware to ISS ahead of 2027 in-orbit trials&nbsp;&nbsp;Defence Industry Europe",
+      "id": "4594dabf8327",
+      "title": "A clinical urine metabolomics dataset for urological malignancies - Nature",
+      "published": "2026-11-30T03:46:16+00:00",
+      "summary": "A clinical urine metabolomics dataset for urological malignancies&nbsp;&nbsp;Nature",
       "sources": [
         {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3NuTkFzVGVVSHdFZjlYcFZISUQ4T2gzbEEtd2tmTmFWX2JfZ2YyX0NBOVRGTWlBTGc0TnI0am5GMzZlNnFyZVJIUFY2bTdYQ3pyR2hZYlEtVWs3T0haTW5TWlVXME5iVTBWVWZveWMwZTdqVEVsQnZaM3ZKYThWczVtNG45Nk9mOEUzbmJiX09wbUNieXFuTXY4dW4xblNVdmZ4SUdaMWlSRjRVckJndm9Fc2wwRjU5?oc=5"
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52WkZCeHViakQ3aUJQeUNTbWRhQzhlQlpuMzRWYmp3YTIxZFBQc2JLX1ZtWkRSUG14QzNMYnBCTEtLbE9MOU5rNWdWM29kWXVwUXdFSVl0YUx5TVgwM2pB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "453d2a4e1ac1",
+      "title": "Ebola outbreak death toll in DR Congo surpasses 6,000 - chinadailyhk",
+      "published": "2026-11-30T03:44:29+00:00",
+      "summary": "Ebola outbreak death toll in DR Congo surpasses 6,000&nbsp;&nbsp;chinadailyhkEbola deaths in Congo exceed 6,000, government data show&nbsp;&nbsp;ReutersThe perfect storm behind Congo’s deadliest Ebola outbreak&nbsp;&nbsp;Al JazeeraDRC Ebola death tally tops 6,000&nbsp;&nbsp;Outbreak News TodayWHO updates Ebola response recommendations, urging better security and faster research&nbsp;&nbsp;China Daily Global Edition",
+      "sources": [
+        {
+          "name": "chinadailyhk",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uajlHOVRjOWtia3BrSXExZnd1YUhWZF9sWVBLeG1Ta0hKc3NZdlVpQkRpT0RiN3BsdFlXYmhDWUtMbFl4R1hhQVk5Sm90Sy1tR2N3bzBPdVg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5bee45309157",
+      "title": "Five-year trends in Malaria prevalence, Plasmodium species distribution, demographic patterns, and seasonal variation at Yejube health center, Baso Liben district, East Gojjam zone, Ethiopia, 2020-2024: Implications for Malaria elimination - National Institutes of Health (NIH) | (.gov)",
+      "published": "2026-11-30T02:55:07+00:00",
+      "summary": "Five-year trends in Malaria prevalence, Plasmodium species distribution, demographic patterns, and seasonal variation at Yejube health center, Baso Liben district, East Gojjam zone, Ethiopia, 2020-2024: Implications for Malaria elimination&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
+      "sources": [
+        {
+          "name": "National Institutes of Health (NIH) | (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e1368a5896c6",
+      "title": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders - Medscape",
+      "published": "2026-11-30T02:11:51+00:00",
+      "summary": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmhtLWVOeGZneWVyT1JxVXlhTjhuNHBuY3lid0loVGVKeHczMzRXVkFOQlQtX0xwWFJRMFdYR1p3aDJoeHdITmVMSVQ1R2Y3Q0tvcE5ZcHdWRFRvYWF1QjdjMllVakd3ejNhNkc3d0w1UWtNNVhZR1M2ZmRMVFI5dVlSemJpa1oxUHh6THdqZWNEbzRHMXFsYlkyQ2Z1WnRSeTdqajBrM3dMVV80cXJR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3e8aaf59ed3d",
+      "title": "Does the solar system have a ‘planet nine’? - The Hindu",
+      "published": "2026-11-30T02:00:00+00:00",
+      "summary": "Does the solar system have a ‘planet nine’?&nbsp;&nbsp;The HinduAstronomers Suggest Hidden Earth-Like Planet May Exist Beyond Neptune&nbsp;&nbsp;NDTVNew Model Suggests Earth-Class Planet Lurks Beyond Pluto&nbsp;&nbsp;Universe TodayA hidden planet twice Earth’s mass could be lurking beyond Neptune&nbsp;&nbsp;Tech ExploristStudy Proposes Earth-Mass Planet Beyond Neptune&nbsp;&nbsp;GK Today",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSWRYcy1wbGp3ZF9uM2lqV0lXTXFSbkFnRWhXLVY0WVdHTVMxc2luZ25uTVJ1LXNwbXN3UzNYbzFKT3ZyV3d4ZFdmUjhZWjdFNFpQQ1BYWDBuMmFPOGVqbERIdXgtMEYwOWU0bXdBdEltY0d3b3ZUbkM0TVRHTnpaTGdsN2VBWHpNWDV5S2pVSVAxc000RG01OGk5Nk5JcGhJdVJCZ9IBqwFBVV95cUxPVWJaeEZOZ1JPS0FIWDlfcHZrTEZ3ajVWT05QZkVaODJBTTRFVmFyN0NCWFhRMVpnNFoxbW50UzF3cE5ieXY0NWJzWnRNWU14NXl4b1otdDdickp0cmctbjFvczJBalVNNkNSTENUVWxFTm1yaTdtMHEwT0UwWDFUTkhxeHlGc1ZNSF90WHlCVEQyaWNfcXhhcURGM19palJZYVVyakZyejdIUUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16b727ac7c97",
+      "title": "Nature’s health warning - BusinessLine",
+      "published": "2026-11-30T01:16:00+00:00",
+      "summary": "Nature’s health warning&nbsp;&nbsp;BusinessLineEarly warning signs predict heart attack and stroke decades ahead&nbsp;&nbsp;News-MedicalMajor Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors&nbsp;&nbsp;ScienceAlertYour risk of heart attack and stroke could be forecasted 30 years in advance, study suggests&nbsp;&nbsp;Live ScienceScientists track heart health for 34 years—find risk signals decades before an event&nbsp;&nbsp;Yahoo Health",
+      "sources": [
+        {
+          "name": "BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "29fb83b6ad20",
+      "title": "A multivalent subunit vaccine augments pre-existing immunity to protect against T3SS-positive Pseudomonas aeruginosa but reveals immunological interference against ExlA-positive strains - National Institutes of Health (NIH) | (.gov)",
+      "published": "2026-11-30T00:54:14+00:00",
+      "summary": "A multivalent subunit vaccine augments pre-existing immunity to protect against T3SS-positive Pseudomonas aeruginosa but reveals immunological interference against ExlA-positive strains&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
+      "sources": [
+        {
+          "name": "National Institutes of Health (NIH) | (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNcS1ZOWN3UG5Fa1RWbFd6UDF2bXJFbzl6bU1WNzF1S1dBeko2WFl5UFE5Yy1qSDFsNTQ0bGRkVUNlVFZpWUdvRkNWc3Y1NlVkbHJHenh4aXRFVEw4STBzeWsxZXh6WHFxUEp5X2RDS0t3QlRMLTFUZHdJaExDclNaLXRNUmJaVVlvbW1Oa3lTc0RoYy1qUW5VU2FUbFM2STdvLV94R2lEX3B3dG9aampzcHY0UXZ6b0JKN0QtZUY0bWppZDRKS21rYVFQazhFOFY3MnRWTC1nZmZyQVRKa3dnS1cwcVVDbndnT25HTF9VUzMxMTU0R3dBRmxTdkg5MGwxemRxWnQwVFdkMEpjY2ZDMFN1N0Z5bXlEQTlhLXZ6NkxjUVE1cFI4VzZtUm1IV3RoR1Qw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e35f67bb39d",
+      "title": "Improvement in Trigger Finger Following Treatment of Severe Obstructive Sleep Apnea - Cureus",
+      "published": "2026-11-30T00:45:18+00:00",
+      "summary": "Improvement in Trigger Finger Following Treatment of Severe Obstructive Sleep Apnea&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDNSNzV4b01wMjkwZG1kdzl2bWdrbVl4Sm5KUzRsT25xdlNzX1QwWVpYczZISzFIT1VGOTRMbm1DS0tUa1M1aFhUSm1aVUVmeFhZMWdhNkJUdW1sVUtIYXU1bUVCTmRQYUFhc2lUb3VWOXFqT0RDdlAyZTFzR2tKVDNLTDNYSUM1RXpfNUV1OWViQURRWl9MeTJYbUlxbWY3SE9ERm5uUmhVb1lRMG5WTGNueU52UjVmUEhGbmFkbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "17656090f71c",
+      "title": "200 Most Influential Cancer Papers Suggested by Sendurai Mani: How the 21-Gene Recurrence Score Predicts Breast Cancer Outcomes - Oncodaily",
+      "published": "2026-11-30T00:24:17+00:00",
+      "summary": "200 Most Influential Cancer Papers Suggested by Sendurai Mani: How the 21-Gene Recurrence Score Predicts Breast Cancer Outcomes&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a1b355b29324",
+      "title": "Utility of the Albumin-Bilirubin Score for Identifying Hypozincemia in Patients With Chronic Kidney Disease: A Single-Center Cross-Sectional Study - Cureus",
+      "published": "2026-11-29T23:45:18+00:00",
+      "summary": "Utility of the Albumin-Bilirubin Score for Identifying Hypozincemia in Patients With Chronic Kidney Disease: A Single-Center Cross-Sectional Study&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRC0zOUNDQ1E0OVV0aURaTHF1dVVRTkFBa29XSzFmMFVwaFBudzdWZWRDUkdOb3JCejdObWFmYVVJblNBVGxoS3A1ODdTOFk0OFJVTnRiTGF0YVpvdWpyQWVXVUY0XzNPeFF6SEpscGczXzhETDFEbXJ2T2FQMUFaS2JhYjR0UmJIRUl2OW9CN195WWp2dUZJanhsMXB4Q2VrME5jUGRUT0lCdV8zNm5JNGt5OEREWUxfbVliOG5kUkh5ZUc1YVY0dExBRmN5eUVxcU5ucWV1c3JaRTU0azhNb0JZckxJZkx2b0NGYXJ6ODhTQTVmYTN5dWpVdjJ2X0JNeWJIZTBidWc5VzdYMl8yWVh3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4916dd45add2",
+      "title": "Stargazers eye the skies ahead of Geminids meteor shower’s peak in Dec - The Times of India",
+      "published": "2026-11-29T22:32:00+00:00",
+      "summary": "Stargazers eye the skies ahead of Geminids meteor shower’s peak in Dec&nbsp;&nbsp;The Times of India6 Night Sky Events to See in December, From Colorful Meteors to the Decade’s Biggest Full Moon&nbsp;&nbsp;National GeographicMinnesota Starwatch for December&nbsp;&nbsp;Brainerd DispatchSkywatch: December … ‘Tis the season to be under the stars!&nbsp;&nbsp;Pioneer PressHong Kong To Experience The Geminid Meteor Shower This December With Peak Activity On The 14th&nbsp;&nbsp;The HK HUB",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUU9sQmlmZWRpcUxwWFVOQWlRdDNtMG41cURtNEl5bVJ0b1VPeVpqSkRBUHNVeXQwTzRsWkpKVFVvcVR4Y21tdmZDWU5rSmFSbVAzVGVFLUxCOWF1VkJvN3ZhMTFTVzJTM3RoekJlTFhyODBBa2xQWDZ1T013enhEZllFZlpEMVZqWkZhQ3FWZTQwYW03NmRRZWN1NXliUXA2VG9UWkRIamV4d05QQUVXTXAyZWNwYndhZmc1WkFtM0lTNnRHQkF6bmZ2Y0ZlYXpjN0JGalZubVnSAd4BQVVfeXFMTmNSSG9POUVmMUYxSUtERFVwQnFYNnVvenAzX1FoRlRmanZsZWU4cnJwUDB3aU80ZGctOXlpTHJIWjZNZU5KejN6MmF1b2tMaVBaNXNLV25OQ2x2Z05mZGtHYWVmc2RkUFV0UFUtVkpDQjczRmdSVi1KaUdYSDdlQmNPNUdXeF9tZlJ2cXh4bkdNeG05QW9lNFRKRllMUkFxQkdkS0xHMlU5STV6aUVsQVNfdlFqLU9SWURRRjNLOFRPTjh2RlBibXFYNzBvZGxIcEJ6VmVuSHhVZHBfRU53?oc=5"
         }
       ]
     },
@@ -38,18 +158,6 @@
         {
           "name": "Oncodaily",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2RlcjRqclZnbjZrd0xDRzNNVERhSlVqN2wzcXd6SVBjVlZibzZxNU5DX19rUk5nWEJJOEItVm44d2Z6U0FBUmlYYVRhM1VIMktRQ3B0bzdjN1RvU3ZFaFpfb25ZaVExNktKT3JB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e6bbefb49a99",
-      "title": "Public Awareness and Acceptance of Human Papillomavirus (HPV) Vaccination in Saudi Arabia - Cureus",
-      "published": "2026-11-29T19:30:14+00:00",
-      "summary": "Public Awareness and Acceptance of Human Papillomavirus (HPV) Vaccination in Saudi Arabia&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVZHVlNCRFdUdGlJdy1JbzQ2Z3p1VTRRTUN0X0FGMTlOTklRWjc2T0J5NEt0bkxRU1RvTC05MWd4Vi1BaEVLTTFZUmRXcjgzOTlVUFJPbGNFaHFDaGRnUThaY2pmQVRvYkkzTWdLT3o1XzhKUnJZQXNQYkduTEk0NjlWY2NQMzMwbUsxeDdFY3BLZXBfMVA0cmN0N2ZPdUtYQ3NuRmdWbzlxUk5pcnZZWm1ZSnpNdDdZSzVOTEtTSmlsVUJk?oc=5"
         }
       ]
     },
@@ -81,23 +189,11 @@
       "id": "8136bb24ad87",
       "title": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment - The Hindu",
       "published": "2026-11-29T18:57:17+00:00",
-      "summary": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment&nbsp;&nbsp;The HinduWe Can Still End AIDS in America&nbsp;&nbsp;Time MagazineTo end HIV epidemic, meet people where they are&nbsp;&nbsp;Hindustan TimesMinistry of Health Observes World AIDS Day 2026: “Ending AIDS Starts with Access”&nbsp;&nbsp;The Voice St. Lucia NewsWorld AIDS Day 2026 events in Philly&nbsp;&nbsp;Philadelphia Gay News",
+      "summary": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment&nbsp;&nbsp;The HinduWe Can Still End AIDS in America&nbsp;&nbsp;Time MagazineEquitable access is vital to ending AIDS&nbsp;&nbsp;BusinessLineTo end HIV epidemic, meet people where they are&nbsp;&nbsp;Hindustan TimesSouthern Nevada health officials urge HIV testing and care access for World AIDS Day&nbsp;&nbsp;KSNV",
       "sources": [
         {
           "name": "The Hindu",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVmRQMGxuQzNBYWN5N29vNF84VDAwU1NxUGpBejZYdGpYUTkzSEdhS0FHR0xoaEI2YUVPNVhmQkRNb21QSDRBa2hJVkg4T1pzR3BxckxMaGU4SUtHWndrR3Y0bXhwZTRrTkxhUGJFbUdOazk0Z3BfRnJVWnVDZW1ZRWRDSzlQVnlyV1hjXzE2aUxtVDVjUVpJeHFMYk11VG0xM2Y3OVpEeW16b0h6Y2FrUG92bk5hZkV1QW9aYUZlaXNBaFZWakRUVlN5eVlQdHR2dlItQmRXLU1wZ9IB4AFBVV95cUxQdF92cXBBOVpRc2hhLTUwck9EbllWNUZvWlctTTF2T0UxY2RhZ2dRcG5ZN0dlbEFfb0lHaXY0OTRpYUNGVnVFOFFQOG5tZ3NaZGFLXzlTdmZhTGV5NE9pUC1wakZfZFVLdUw5V01ESTlZbGtMc25ZcVMxUW4yclhCNEZBVGhVeFhSSjg2Xzl6QjN2Zm4wa1NPQ0pVMUdNN2hIS1liY3hBSG54OG5RWGV2NU9Ndy1oMXVubU01RV9pMjJnREtjZUhxMURtWElLOGN5U0RubmxFT0puaW1rR2ZHcg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7e35f67bb39d",
-      "title": "Improvement in Trigger Finger Following Treatment of Severe Obstructive Sleep Apnea - Cureus",
-      "published": "2026-11-29T18:50:42+00:00",
-      "summary": "Improvement in Trigger Finger Following Treatment of Severe Obstructive Sleep Apnea&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDNSNzV4b01wMjkwZG1kdzl2bWdrbVl4Sm5KUzRsT25xdlNzX1QwWVpYczZISzFIT1VGOTRMbm1DS0tUa1M1aFhUSm1aVUVmeFhZMWdhNkJUdW1sVUtIYXU1bUVCTmRQYUFhc2lUb3VWOXFqT0RDdlAyZTFzR2tKVDNLTDNYSUM1RXpfNUV1OWViQURRWl9MeTJYbUlxbWY3SE9ERm5uUmhVb1lRMG5WTGNueU52UjVmUEhGbmFkbw?oc=5"
         }
       ]
     },
@@ -158,6 +254,18 @@
         {
           "name": "Nature",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUHVBbzRYcDE4SmxvaExITjBVNjJtdmFsLVFDckRLeEdWUzA2eXJjTGRvWm1IU2pjWVdYbVk5ai0ySUR5R0hEZW8yN095aHBISWNKYkR1aFJYVFlrZkVV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "56ad1107c71f",
+      "title": "Carbapenem-Resistant Pseudomonas aeruginosa Infection and Persistent Colonization After Primary Rhinoplasty With Local Cartilage Only: A Case Report - Cureus",
+      "published": "2026-11-29T15:55:14+00:00",
+      "summary": "Carbapenem-Resistant Pseudomonas aeruginosa Infection and Persistent Colonization After Primary Rhinoplasty With Local Cartilage Only: A Case Report&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeDNhN3pmWTIwZ1BaR0lfZllwcFBhNm9QMlY5TUw0NVdLVVduYnVSaTNWcnVuYzVLZWE5eGlwMGtIakZCZDFvVWZPczAwdEZCRWx4WjhXQkNLUkQ1ZWd6eVRyQXdRb0VQa2xXWUMxamtycVlqa1ctLXRNN0QweWJLdG1xM1FBa0JKb2FsODlyZTdSbnRNRGZ6Q1BEVHhDUVNQM3BPemIzbzBRTTd2MkMwaVhIR1NUNGk3bjBDNjVqOHZBUW5wMnRwRGhjRkZwX3BNUXpWTW5pVjRyd0hyR0hENUZrQXNudmZ5RXVFYUltXzdCNzVKVDRNRmRBeFBtWXBRVW84bTFWbEc4Q2s1SklWZW9iS0k?oc=5"
         }
       ]
     },
@@ -249,35 +357,11 @@
       "id": "57297be5a94b",
       "title": "Memory loss may not be the first warning sign of Alzheimer’s - Science Daily",
       "published": "2026-11-29T13:18:47+00:00",
-      "summary": "Memory loss may not be the first warning sign of Alzheimer’s&nbsp;&nbsp;Science DailyTeam finds earlier signs of Alzheimer’s&nbsp;&nbsp;FuturityWhy Memory Loss Is Not Always the First Symptom of Alzheimer’s&nbsp;&nbsp;Being Patient",
+      "summary": "Memory loss may not be the first warning sign of Alzheimer’s&nbsp;&nbsp;Science DailyTeam finds earlier signs of Alzheimer’s&nbsp;&nbsp;Futurity",
       "sources": [
         {
           "name": "Science Daily",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ee24c01f61db",
-      "title": "In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News",
-      "published": "2026-11-29T13:03:17+00:00",
-      "summary": "In the Room for RASolute 302: Daraxonrasib's ASCO Moment&nbsp;&nbsp;Oncology Nursing News​Pancreatic cancer breakthrough: Daily pill Daraxonrasib combined with chemotherapy makes tumours disappear; 5 things to know​&nbsp;&nbsp;The Times of IndiaNew Drug Combination Delivers Remarkable Results Against Pancreatic Cancer&nbsp;&nbsp;SciTechDailyWhat went right this week: the good news that matters&nbsp;&nbsp;Positive NewsBreakthrough drug gives doctors new tool to fight pancreatic cancer&nbsp;&nbsp;",
-      "sources": [
-        {
-          "name": "Oncology Nursing News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9dd1350d64fe",
-      "title": "Ebola deaths in Congo exceed 6,000, government data shows - www.marketscreener.com",
-      "published": "2026-11-29T11:54:20+00:00",
-      "summary": "Ebola deaths in Congo exceed 6,000, government data shows&nbsp;&nbsp;www.marketscreener.comEbola deaths surpass 6,000 in DR Congo’s worst outbreak&nbsp;&nbsp;Al JazeeraDR Congo restricts funerals to contain Ebola transmission&nbsp;&nbsp;Anadolu AjansıWHO issues updated Ebola response recommendations, calling for improved security and accelerated research&nbsp;&nbsp;World Health Organization (WHO)Breaking News Live November 29: Ebola outbreak kills over 6,000 people in DR Congo, as per govt data&",
-      "sources": [
-        {
-          "name": "www.marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3VlSlJjVVNDZVhWYzBncXVXR1FfZ2RWaEpUcVZrTW55Q3BHczltQmNJRFYzaldUYjQzYzhpc0hoTWYxaXBKX01wU0lFMEVMTUI5MzNRMU1sR05kMnpuWkY4dDZMRDB2Tlk4UEFubUtFUTMtVkZhTVBqMlVPRS1KNVBfdlItcG1URVhOX01ndG0weTJLNXk3UVZadDdfaHJ6UEN1YWk2b1U3S3BjU1E?oc=5"
         }
       ]
     },
@@ -390,18 +474,6 @@
       ]
     },
     {
-      "id": "80ad64218bdc",
-      "title": "Calculated remnant cholesterol is associated with metabolic syndrome in a cross sectional study of diagnostic performance and dose response - Nature",
-      "published": "2026-11-29T09:44:03+00:00",
-      "summary": "Calculated remnant cholesterol is associated with metabolic syndrome in a cross sectional study of diagnostic performance and dose response&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CWTdNazgxWko3U3JUcUpad2I5bWZXbXl3VEtTV3p5YmFWSlhaTEZjUVNKaDlyMXRvWHljNVhzMWxxYWxhTTEyNEpMZkJhM0x3RW5uQ09vUGtPR3hZVVY4?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7a57af93fbee",
       "title": "Clinical, endoscopic findings and factors associated with recurrent acute otitis media in children: a prospective cross-sectional study - Nature",
       "published": "2026-11-29T09:44:03+00:00",
@@ -410,18 +482,6 @@
         {
           "name": "Nature",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qQTl5ZHZ3cm1mZ3RyNGUxTWtUN3pLdjZVUXNhRTJweDVPMkU4MUkwSXNlWkRpZjlHNl9sdnV3djhmbTh3YnUxbGQ1Tk1PVDFyYnQtYWRCbE96R1ZEbmg0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9f507936e9c8",
-      "title": "Preconception smoking and alcohol consumption in relation to placenta previa: a nationwide cohort study - Nature",
-      "published": "2026-11-29T09:44:03+00:00",
-      "summary": "Preconception smoking and alcohol consumption in relation to placenta previa: a nationwide cohort study&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xVVVsSWJQd3o5UjljVnBlLUZLX1RSLUxTNDU0a2o0dHJ0cXBwZWQ5ZXVlMlNPMnM5c3lDZkVrcm5DT0FSS0VGbzB1YmZFWF84YWE2dTV0Yk1CQ0VUM3FN?oc=5"
         }
       ]
     },
@@ -450,14 +510,14 @@
       ]
     },
     {
-      "id": "4f84e72142b0",
-      "title": "Six-month sperm DNA fragmentation normalization predicts clinical pregnancy during months 6–12 after microsurgical varicocelectomy in infertile men - Nature",
-      "published": "2026-11-29T08:45:50+00:00",
-      "summary": "Six-month sperm DNA fragmentation normalization predicts clinical pregnancy during months 6–12 after microsurgical varicocelectomy in infertile men&nbsp;&nbsp;Nature",
+      "id": "98f630a60926",
+      "title": "Chinese researchers build prototype to produce oxygen on Mars - TRT World",
+      "published": "2026-11-29T09:19:44+00:00",
+      "summary": "Chinese researchers build prototype to produce oxygen on Mars&nbsp;&nbsp;TRT WorldChinese prototype could make oxygen on Mars at room temperature&nbsp;&nbsp;Latest news from Azerbaijan‘Strategic significance’: Chinese device breaks efficiency limit for making oxygen on Mars&nbsp;&nbsp;South China Morning PostChinese prototype breaks efficiency ceiling for making oxygen on Mars&nbsp;&nbsp;NST Online",
       "sources": [
         {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MR2tQVFlFYWIxRVExY3JqTjVJX2ZWaE51QmVyNUFjQ05ET3FRSW5GYTd0RlBuNjNGUU5sQ1IzNE9lWVNlQnBSWk5oMF9GWkwydU5vV0tERGc4Ym1Kb2FZ?oc=5"
+          "name": "TRT World",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IU3RhaFRnT1lLbWJrLXFLM0M0QlpnM04yWlVCc3pKOWhBY3ZNbXEzc3RRRXk3eGlLSG1lYU1JUjRwTk1yX25hRDM2OGVUVXFpMzdJWm5kakM?oc=5"
         }
       ]
     },
@@ -522,6 +582,18 @@
       ]
     },
     {
+      "id": "02a8add6d1ef",
+      "title": "Matisse Pharma Doses First Patient in Phase 2 Sepsis Trial - Voice of Healthcare",
+      "published": "2026-11-29T07:00:00+00:00",
+      "summary": "Matisse Pharma Doses First Patient in Phase 2 Sepsis Trial&nbsp;&nbsp;Voice of Healthcare",
+      "sources": [
+        {
+          "name": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzhvN1pjS0NRRVBvUElTckw0b1BUZGRfRENpdkM0V1BiQlVZRFpYUGo1emN3cnE1WVFybHJYQUtuaElGOTh5am1MTzA4Y0lJajFnbDlpeEZqcHRmN2dSZ1M5MHZNMk55STRiX1RhX0xOWXVzY3VLaDZJa0xxWmZPcE9EMmR5X092SHctTUxyb1NYS1Et?oc=5"
+        }
+      ]
+    },
+    {
       "id": "7e25bf13c751",
       "title": "LPS-Induced Inflammatory Microenvironment Aggravates Urothelial Cell Damage and MAP Crystal Adhesion - National Institutes of Health (NIH) | (.gov)",
       "published": "2026-11-29T02:08:37+00:00",
@@ -558,30 +630,6 @@
       ]
     },
     {
-      "id": "f22f66152a73",
-      "title": "FViT: A Foundation-Tokenized Vision Transformer with Retrieval-Augmented Multi-Scale Ensembling for Deep Learning-Based Spatial Gene Expression Prediction from Histopathology - National Institutes of Health (NIH) | (.gov)",
-      "published": "2026-11-28T19:42:10+00:00",
-      "summary": "FViT: A Foundation-Tokenized Vision Transformer with Retrieval-Augmented Multi-Scale Ensembling for Deep Learning-Based Spatial Gene Expression Prediction from Histopathology&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
-      "sources": [
-        {
-          "name": "National Institutes of Health (NIH) | (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNVVWSVRCMlBoaDVRbHk4R2loT3ZCcDFfcU9yMmxsUlEzMExKVnUtRU9TQl9sRDl5VVpNT2p1aW10SWNPYWFZaUJUS09jN3ZwNXJGdmhYR0VUSkk4cnFJempPSTRLWVdtTk5wTlJJN0ZRdzBEYXhOMnFnRzZHR2R5QnZTaTE3QkpFYXJvYmNVajlYc0Z4blUyVTg5VHBtQ3dVckpLbThWT2lFMUFHNUUxT19mMjdGbTVfV0dUeWJ2SG85eDZiLXNRbUhsYVp3V1BnZFVnbHZ2UFBzQkRiWmNPM3VVQW40ZkgwNTRUZzI2YVBxcnVOY19xNURONVk5a1lwSUFVajRUaG11aG5DSVpzbVhuMWM3U21ENFBoNXIzNlJKbTd0Mzh0c1RzTktUSDVUQk5R?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "46e98e0105d8",
-      "title": "Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu",
-      "published": "2026-11-28T19:24:48+00:00",
-      "summary": "Environmental conditions could contribute to breast cancer risk: Annamalai&nbsp;&nbsp;The Hindu",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "3de811f44964",
       "title": "Turned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his - The Times of India",
       "published": "2026-11-28T18:25:00+00:00",
@@ -594,58 +642,10 @@
       ]
     },
     {
-      "id": "81d4bff26af4",
-      "title": "Hematological Profile and Prevalence of Anemia Among Antenatal Women Attending a Tertiary Care Hospital: A Cross-Sectional Study - Cureus",
-      "published": "2026-11-28T17:35:13+00:00",
-      "summary": "Hematological Profile and Prevalence of Anemia Among Antenatal Women Attending a Tertiary Care Hospital: A Cross-Sectional Study&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNDF3SmlPcS1lN0k2QVFCLTIyU0pGS3hoSjBLSjQ2VVhsTFVXdUdXZVJZdlU0b19TRWdKZjNEdG5sUnhPWnB4UTRmV0pFR25ZRnVERFhTSGN4QXg2QXhyaHJzXy1aSklvVy1ZalpTRV9YQ2M2a1U0UzV2M09qMmxzdk5TY1hYWG9MbE1COThHaW1MS1o1Z0o2SUFjZGpYQ0oxUmh2UHdRVWpHN2w1RldvUldsc3ZYOWtXYnFRTk5RM3dMbGMxUUllNUZ4UE9tcVJaLWNZbFVlb3E2UTkxZHp6aVExazJzRE01T2l1dE81UGtzVEVKYVUzcjdR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eadc8726585c",
-      "title": "Ultrasonographic Evaluation of Atherosclerotic Changes in the Carotid Arteries in Patients With Well-Controlled and Poorly Controlled Type 2 Diabetes Mellitus: A Comparative Study - Cureus",
-      "published": "2026-11-28T16:45:13+00:00",
-      "summary": "Ultrasonographic Evaluation of Atherosclerotic Changes in the Carotid Arteries in Patients With Well-Controlled and Poorly Controlled Type 2 Diabetes Mellitus: A Comparative Study&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZ0F2UFladUZlR2JXMFU2dkN1TjhKT0M2SHh0UHlKUGNwN2dzaGRxcVNpNHlWZm5Kb2FnMndiNGRySHI3eW8zNmd2Q00tWnViWUU1ZG12Z2MxTnRucXdUY25tRER6T0pIalkzeklNY2RPTmRCcWVXelJkTjYyVHBzS0QzY0M3dVFrbXBGUF9EWjBqM2V6emcwdFNCQ01na0lYT2R1UEhfRlViWDlEZk1JOU5DZl83ZHVfRV8tNDFPbzhic3pYYWpMOFpPTkJMWllueWlGTTBnaUlDZGpmRnNabS1DTmY1cTJzbmVzbDlWamRXSXpqcWhFekhnNVhDUnNUV1NDa2pWSzBwTzdXRmRkUVZUZWU1cW5CaTlyaWtEM3luY3l4dDktUGNOUWptTzM5eFU2U1poSHMwMUJ5cFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3adb96a049bb",
-      "title": "Men’s Health in November: What Every Indian Man Should Know | THE WEEK India - news - Magzter",
-      "published": "2026-11-28T13:55:53+00:00",
-      "summary": "Men’s Health in November: What Every Indian Man Should Know | THE WEEK India - news&nbsp;&nbsp;MagzterMen's Health Awareness Month 2026 highlights why men delay check-ups; a physician warns that ignoring health can have dire consequences&nbsp;&nbsp;Hindustan TimesMovember: Advocates highlight importance of men’s health & mental health even after November ends&nbsp;&nbsp;CTV NewsSilence over cancer could cost men their lives, urologist warns&nbsp;&nbsp;The Witness | Your compass in the communityM",
-      "sources": [
-        {
-          "name": "Magzter",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVBaSUZ2czA2RlVFOHd2RHZQRmU5NUJ3b3ctOUhEQXJOZHk5WWx3aWhKWnZnZTJhOUpRR2MwcTdYaTZjakNRUVllQ05VWkVTeFlFUERVelZTaDFaNzVTYUZNaXlpdUFaNUpMQ2JsWGVMd09uMlJlSnYxNnB2Nzh2Nmw4OVpfT0MxQ2pOUkROYk5HNVpDMDFOeElRR3pvVTNVVVF2LU5IS3c2bVdlYXc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8bfccb1d2f73",
-      "title": "Man’s quest to live forever | THE WEEK India - news - Magzter",
-      "published": "2026-11-28T13:55:53+00:00",
-      "summary": "Man’s quest to live forever | THE WEEK India - news&nbsp;&nbsp;MagzterCan money buy immortality? The science, risks, reality of anti-ageing regimens&nbsp;&nbsp;THE WEEKReject the longevity industry and embrace aging&nbsp;&nbsp;Inquirer.comViewpoint: Embrace aging and reject the longevity industry’s eternal-life delusion&nbsp;&nbsp;Genetic Literacy ProjectBusting Biggest Myths About Longevity&nbsp;&nbsp;Outlook India",
-      "sources": [
-        {
-          "name": "Magzter",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVU4zX3V3OWdtU1lDYXQxRFJTOW9iSDNTUFdqbUxNa2docW1zd1N6QTZ4S05jVWs5QWRTWkpHS2RLSHh4VG85dEstQkFXbm02Z2x1bDk1UXI1eDlsb1pTQ1ByZUlvNkVFem0tMlgxZDhweEN3YnJRak5QTmhpV09FQ0xTcUw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e2c08d572530",
       "title": "Can Childhood Diet Impact IBD Risk? New Data - HCPLive",
       "published": "2026-11-28T13:07:05+00:00",
-      "summary": "Can Childhood Diet Impact IBD Risk? New Data&nbsp;&nbsp;HCPLiveChildhood diet high in fruit and fish linked to lower Crohn's disease risk&nbsp;&nbsp;Medical XpressChips and pretzels may raise teens' risk of Crohn's and Colitis, study&nbsp;&nbsp;The News InternationalHow Certain Foods in Adolescence Are Linked to IBD Risk&nbsp;&nbsp;MedPage TodayTeens Who Love Salty Snacks Have Higher Odds For Bowel Disorders&nbsp;&nbsp;U.S. News & World Report",
+      "summary": "Can Childhood Diet Impact IBD Risk? New Data&nbsp;&nbsp;HCPLivePopular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life&nbsp;&nbsp;SciTechDailyChips and pretzels may raise teens' risk of Crohn's and Colitis, study&nbsp;&nbsp;The News InternationalChildhood Fruit and Fish Linked to Lower Crohn's Risk&nbsp;&nbsp;WisevoterDiet in youth linked to inflammatory bowel disease&nbsp;&nbsp;Göteborgs universitet",
       "sources": [
         {
           "name": "HCPLive",
@@ -657,7 +657,7 @@
       "id": "8bfb16b1ab7e",
       "title": "New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily",
       "published": "2026-11-28T12:56:32+00:00",
-      "summary": "New cancer drug tears down tumors’ walls and unleashes the immune system&nbsp;&nbsp;Science DailySee more headlines and perspectives on Google News",
+      "summary": "New cancer drug tears down tumors’ walls and unleashes the immune system&nbsp;&nbsp;Science Daily​Pancreatic cancer breakthrough: Daily pill Daraxonrasib combined with chemotherapy makes tumours disappear; 5 things to know​&nbsp;&nbsp;The Times of IndiaWhat went right this week: the good news that matters&nbsp;&nbsp;Positive NewsUAE’s Cancer Care Introduces Burjeel Cancer Institute Administers Rasonque&nbsp;&nbsp;intlbmFDA-Approved Pancreatic Cancer Drug Shrinks Tumors in New Trial&nbsp;&nbsp;EM",
       "sources": [
         {
           "name": "Science Daily",
@@ -674,18 +674,6 @@
         {
           "name": "NDTV",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOFBUOVNzVFFOLXlWNlFBS2FqYzdfckV5QURqak5veGNxUXVwM0RIdEpuS0d6ckF4R3FsUUVLT1V1clhLdl9aRG5taG5PZlNhMENPemxLWERSckYyZHUyUlg2WXdaSjNLbWxBdndHb211U2JIS0hIUmpfRllWUzJGT2hMY1FYLVFmTTFnb1NEalgwWWdDZVJpckE0T0dQemFUeVZMTTJVX1BsaTBqQmlMejFBbEg3VmFfOHhKOEhjQlhJOVlQVk5JZ0lxaw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "68f4ad37cde7",
-      "title": "Matisse Pharma doses first patient in phase 2 SHIELDS-1 clinical study of isupartob to treat option for patients with sepsis - Pharmabiz.com",
-      "published": "2026-11-28T12:29:32+00:00",
-      "summary": "Matisse Pharma doses first patient in phase 2 SHIELDS-1 clinical study of isupartob to treat option for patients with sepsis&nbsp;&nbsp;Pharmabiz.com",
-      "sources": [
-        {
-          "name": "Pharmabiz.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2WUh1dWtoaDFuYWM2ZlRmVkVoMHFJeEYzWUY4X0lnRjJLQ2dTM2YtSllGZGd2NTZJemhoZHBWbElqVkNULVRnaThCMG5TODBYd1UzNVZpRzdkOTVUajVxVDVhSEVHZzRLUGxR?oc=5"
         }
       ]
     },
@@ -774,6 +762,18 @@
       ]
     },
     {
+      "id": "7d8773727ecd",
+      "title": "Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy | Health - Hindustan Times",
+      "published": "2026-11-28T08:24:01+00:00",
+      "summary": "Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy | Health&nbsp;&nbsp;Hindustan TimesHPV vaccine: Everything you need to know before taking it&nbsp;&nbsp;Udayavani‘Vaccination can help prevent cervical cancer’&nbsp;&nbsp;The News PakistanCervical cancer: The cancer we can largely prevent, yet still ignore&nbsp;&nbsp;THE WEEKHow to prevent cervical cancer: HPV vaccine and screening in Nigeria&nbsp;&nbsp;Head Topics",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNN21zZ3FDNzNCbmpsd0pzYVlLamRaTDRLdHI1MmI2d3ludU95SzNUWHJ6dmJtcW1PX29BbGtWQVpCbzBnUjRISVVMTi1PdWpwZTZESi1mZjZQUHZwbTVERUVBSXFJTDQwc09pYTV6aFJOZmpoeG44TFFFNzU3Uk9xQkJoOFJfTG1XRm5fNkpqeW40SHdadEM3c0hCYXlwRlVxeWtkRWJQVFlyUHNWWndPOWNzUXVsTURuMHcxa3pDekZTbk1iLUE1RTM3TGpLM09RbW9RSXpNNGRpTkhfTUpTT0lHbV9PSXlvSm9IVjBFZTZyLThyUkgxVVF5WVItWWxzZk9qbkh0bG9Wc0dCdWZRNtIBlgJBVV95cUxOODBRWWJ2TVpKZUhNRkpnX09vcGxHNlhzTmVXUEl2WTFOZzFCaUVwUTZrckUwZDEtRWRxX25teHF4dlQ1QWNmQmcxZU9zT3EwczhjRVhjdl8tY2NBRnBzc0lFdk5qMFFQM2hsWUhoSDByZzBZSTZtcnZJUHE2OXRDZVpyRjJBeUd5bTRwVGx1ekZYeV9KZks1UlduQ2xpUUZobXVUYmI1WUdZT0VpSmhzNmoxSjZRSVpTZzRUakhRVmltTUt0c3M1YlZrSi0tLWJfSUtPY2xJcll1MHIyRVh3SDRqVnA5d1E1NkpxVUlITDBneXJPY1BzbWFERnF2Y21ta1R6aUZxRUhCeGxBUFJ6UGxBckpQQQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a6379edd7f32",
       "title": "Heart Attack and Circadian Rhythm: Why Mornings Carry More Risk - EMJ",
       "published": "2026-11-28T08:02:19+00:00",
@@ -810,18 +810,6 @@
       ]
     },
     {
-      "id": "69390b0f9d40",
-      "title": "Nearly 700,000 women to be involved in a trial that could change breast cancer diagnosis - Українські Національні Новини (УНН)",
-      "published": "2026-11-28T01:56:13+00:00",
-      "summary": "Nearly 700,000 women to be involved in a trial that could change breast cancer diagnosis&nbsp;&nbsp;Українські Національні Новини (УНН)Can AI spot breast cancer earlier? NHS launches world's largest trial to find out&nbsp;&nbsp;BBCFaster breast cancer screening: Can AI decide who gets a mammogram first?&nbsp;&nbsp;The Indian ExpressLoizos G. Loizou: Breast Cancer and Artificial Intelligence Bring New Hope for Saving Lives&nbsp;&nbsp;OncodailyWorld’s largest imaging AI trial launches with $13M in",
-      "sources": [
-        {
-          "name": "Українські Національні Новини (УНН)",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlBvT0Uyb3E3VG5OcXpDRlg5UGRGd2hsNHdKLWN0dUVFR3hxNVNFMXpzajFsNS1rZXdva19NQjZVWUh2NmhwWnkyZmU5eWVQcWFCNS01MTNuSUhvWWRZMWc1YTgyNTVaRV9MWmxVdThjWFpRZGZxZjEwc0xIRkVFeXFvVW5iTXR4WWhLVGZ3OFJFc0x4c0NCSG5Eb24tWWJpQ1Bwc2p1NUNlTFRLXzRr0gGuAUFVX3lxTE16a1JlcFcxWXV2TDJieXUzNG94M2M1Sk54R2xRVU9sQ1o1NzFFT1VEMEIwemFYSk01MndtZjRpdmJDeXIyWTJQQXE5aHNHWFViUmxZYUl4dmZUSWJpeVNMb3YwVmM0d3UwckVBcktkWHg5eWs3RF82U0s2WUpiOUtURHRhX2FZTGRwdXM5MXZTbEktak9iWlVZeFc4X29wTXZXSTRUeXhwWm04cWhYQQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "15f32569769f",
       "title": "Life-saving cancer drug pumped out by a plant - Nature",
       "published": "2026-11-27T12:58:56+00:00",
@@ -834,26 +822,14 @@
       ]
     },
     {
-      "id": "8b693b1582a2",
-      "title": "Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies - Nature",
-      "published": "2026-11-27T10:21:10+00:00",
-      "summary": "Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies&nbsp;&nbsp;NatureBacterial colonies turn themselves inside out when oxygen is scarce&nbsp;&nbsp;Phys.orgWhen oxygen runs low, bacteria turn themselves inside out&nbsp;&nbsp;Tech ExploristHow Oxygen-Starved Bacterial Colonies Turn Inside Out&nbsp;&nbsp;Scientific FrontlineChemical gradients turn bacterial aggregates inside out&nbsp;&nbsp;Nature",
+      "id": "ad2524ba7467",
+      "title": "Does drinking raw milk actually deliver extra health benefits? Here’s the science - The Conversation",
+      "published": "2026-11-26T19:15:56+00:00",
+      "summary": "Does drinking raw milk actually deliver extra health benefits? Here’s the science&nbsp;&nbsp;The Conversation",
       "sources": [
         {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oQzR2YWpUUnhvcmt2VFh3SjJ0dlJoWUR0b0dOdFpPMjlEQ3BtaDIwRjVSUF96a1lzYzU2UFBET19SU2dZdFdORUxRVjl0QWU3OTkxemp3dlN2VlBYMHRZ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2142fba92e11",
-      "title": "How Regulatory Reliance Can Help Expand Access to Cancer Medicines and Diagnostics? - UICC - Oncodaily",
-      "published": "2026-11-27T06:31:52+00:00",
-      "summary": "How Regulatory Reliance Can Help Expand Access to Cancer Medicines and Diagnostics? - UICC&nbsp;&nbsp;OncodailyCancer clinical trials: What determines patient access to new treatments?&nbsp;&nbsp;Express HealthcareATOM Coalition Urges Regulatory Reliance for Cancer Drugs&nbsp;&nbsp;Wisevoter",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IejRuOTI1c1Nfd0h2SzEzdDZWWnljT1dOTUtCU0pSc09XVTMwbUVMZDBwbURrdm5JSW1naEJSTmd2Nk9qelI4X3hWbHJVakZzY1Vv?oc=5"
+          "name": "The Conversation",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWxYUVVZdjRzemNJXzFyODBnQXFKY0ViR2tveFM3MDJaRDc4TTRId3hCN3BCQmFlTExxWHlEZG9fWl9JcEJ2M3hPTG0xZ2lTUV9oZ0oyalduaF96eVplTzJqS3J6MG1CMDhMSVRiNUVyQWRkUjkxLWp5ck9KZDFGWE43SXZaVjZybEZQbnVHX2NsRGRjSnFyQVZpdDhSVFdIMEJ6V0lkT0lsSkE1eFQyY3MtZXc?oc=5"
         }
       ]
     },
@@ -870,14 +846,38 @@
       ]
     },
     {
-      "id": "a41a3d02a13c",
-      "title": "Gavi Deals Secures Access to Ebola Bundibugyo Candidate Vaccine – Should Trial be Successful - Health Policy Watch",
-      "published": "2026-11-26T11:47:36+00:00",
-      "summary": "Gavi Deals Secures Access to Ebola Bundibugyo Candidate Vaccine – Should Trial be Successful&nbsp;&nbsp;Health Policy WatchGavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines&nbsp;&nbsp;Gavi, the Vaccine AllianceGlobal vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo&nbsp;&nbsp;The Straits TimesVaccine alliance buys 1.5m doses of experimental Ebola jab&nbsp;&nbsp;AFP.comQuick takes: Advance access to Ebola vaccine, ch",
+      "id": "8ecce69d2ff7",
+      "title": "Remibrutinib a promising ‘high-efficacy oral treatment’ for relapsing multiple sclerosis - springermedicine.com",
+      "published": "2026-11-26T11:22:02+00:00",
+      "summary": "Remibrutinib a promising ‘high-efficacy oral treatment’ for relapsing multiple sclerosis&nbsp;&nbsp;springermedicine.comRemibrutinib reduces relapse rates in Phase 3 clinical trials in relapsing MS&nbsp;&nbsp;MS Australia",
       "sources": [
         {
-          "name": "Health Policy Watch",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTFRjUzZuT25BeV9tSnkyWkFuWFhTN2ZyMk9HWGh6UVVCemtqYURWQUtlaUtuRlBNUG1OVHh0M2ZKX2tUMFk5amxfWU13aGNVTlRnWFhuWEozRUp6d0hDWTcyY09hYThyeDNRVm50TlNHcmd6MlVjcFM0czJNcFp6VW9DYU43R0VTUmkzMUItaV9xbzFwTmtGcVE1MkRlREpkYjlYOW9MV0F5eVlSY3l2Y2lHZmNUSXczUlFJeVhYd2I?oc=5"
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWUyZE8xdGZ0ZFd4aFNJQ0tGOExzd2dLMnhPV0QyajYtdkMwekllZGVlcjhhMnJjV0NNWEVaNUZuVHhPX3VrV2thYVgtdFF3Mmd2X2pha0tBZVlkQlJWZm4wWlFZS1ZELU5QdzN5OHVTZjdsLTBfVEYyU1o4bzNzUUtodUVZRlVyQ01ZdU10WWZWTW4yX0xkaGdqSEEzcGlEbmFlUXY3UVItUXRtc2phYUl3ZXdoeDMxTG51MjFDcjA5ZmY5elJiUjdoaHlDMFI4LWdtOXIzSTk3TzdsWFByT3pVbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "323ebb04b5b0",
+      "title": "Is the future stomach cancer care changing? - Express Healthcare",
+      "published": "2026-11-26T09:16:23+00:00",
+      "summary": "Is the future stomach cancer care changing?&nbsp;&nbsp;Express Healthcare",
+      "sources": [
+        {
+          "name": "Express Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGFTaUE1RExrb2szZWRBeGpYdjlmSEdTX1YtRTE5UU51MFM1Y24tWEJrTm1GeVU1dmdmc3hhazI0UFZuQWh6cV9hNXhENHRVQy1MQ3dYdkxfWlA1Mm8xdjhabXJ1T0RQZFJocjZJVkh5czBzcnNGVEpWU1NiZUlyRHRRTUducDFaaFpDOHZPWUt5QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7e45973ba529",
+      "title": "Morphea and SSc Both Linked to Higher Cancer Incidence - Medscape",
+      "published": "2026-11-25T14:33:15+00:00",
+      "summary": "Morphea and SSc Both Linked to Higher Cancer Incidence&nbsp;&nbsp;MedscapeMorphea and Systemic Sclerosis Linked to Increased Cancer Risk&nbsp;&nbsp;EMJ",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzhJX05GNEVkX1pSSGtXUWJFb1hFZEVmQjVVTnplQ2h1WXpwV2lTYTNiTGZwTlRYZGZ6cG5fVU9fT05tQ3V3ekJ6cUVvam16RDctYk45cXFjS2Q1VmRSekFORnl1X2ZyZ2ROS3JULUNGYmpNY2lrT3I0MTl4NnJ1Qm5lSWpvQ200ajdyaFlLTE1SclJaWDFuOURhMHFJejhUTDdvY3MwaDcxX0NfYnc?oc=5"
         }
       ]
     },
@@ -894,6 +894,18 @@
       ]
     },
     {
+      "id": "b268e4ab4969",
+      "title": "Ignoring Early Warning Signs Can Put Men’s Health at Serious Risk: CARE Hospitals Doctors - India Technology News",
+      "published": "2026-11-25T10:21:16+00:00",
+      "summary": "Ignoring Early Warning Signs Can Put Men’s Health at Serious Risk: CARE Hospitals Doctors&nbsp;&nbsp;India Technology NewsMen's Health Awareness Month 2026 highlights why men delay check-ups; a physician warns that ignoring health can have dire consequences&nbsp;&nbsp;Hindustan TimesMovember: Advocates highlight importance of men’s health & mental health even after November ends&nbsp;&nbsp;CTV NewsSilence over cancer could cost men their lives, urologist warns&nbsp;&nbsp;The Witness | Your compa",
+      "sources": [
+        {
+          "name": "India Technology News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUU3V2k0YmE5bFRidVdSTlVWN190ZU0wQ3V6V2w1SFBCeDVwSGt0SzRHeVl5Zmk5Um5LQ0syT3JSWFE2Q1BQQnA3TE9fN0Z3QmtGMDRjbDd3LXRnYXJMemNOYzEycGVxR0RfaUt6TVphOHo3YnZweWlJYnVHbWJULU9YSWhSbmZjVG5CQTFkaTR3SF96b2JHdDMzYWVBT3gyN1MyYTFBNUhwR1B3bFlrTUFJcUQxX00zU2NR?oc=5"
+        }
+      ]
+    },
+    {
       "id": "1858e8ed11c0",
       "title": "2 white dwarfs and a red dwarf: Astronomers discover unusual star system near Earth - The Indian Express",
       "published": "2026-11-25T03:06:00+00:00",
@@ -906,38 +918,38 @@
       ]
     },
     {
-      "id": "9e4f2aa77ab6",
-      "title": "Can AI Accurately Estimate Nutrition From a Food Photo? - Journal of Medical Internet Research (JMIR)",
-      "published": "2026-11-24T22:07:54+00:00",
-      "summary": "Can AI Accurately Estimate Nutrition From a Food Photo?&nbsp;&nbsp;Journal of Medical Internet Research (JMIR)AI-driven nutrition must combine cultural relevance with scientific validation: Experts&nbsp;&nbsp;ETHealthworld.comIs AI's Diet Advice Effective? Studies Show Mixed Results&nbsp;&nbsp;조선일보GastroSym2026 to explore the future of food through AI and Science&nbsp;&nbsp;SpiritzCan an AI-guided diet beat healthy eating when taking metformin?&nbsp;&nbsp;News-Medical",
-      "sources": [
-        {
-          "name": "Journal of Medical Internet Research (JMIR)",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zcDltTVI3U3haVTRXNjNwN1pQd0ZrOUx2eTZObVBDUUNVdVhqZVdSanRudU5mYjVmb3llSnozd2JxOHZKdi1mak1fbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "719c2713348c",
-      "title": "Early warning signs predict heart attack and stroke decades ahead - News-Medical",
-      "published": "2026-11-23T20:05:00+00:00",
-      "summary": "Early warning signs predict heart attack and stroke decades ahead&nbsp;&nbsp;News-MedicalScientists Find Early 'Red Flags' That Can Predict Cardiovascular Events Decades Ahead&nbsp;&nbsp;NDTVMajor Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors&nbsp;&nbsp;ScienceAlertScientists Track Heart Health for 34 Years—Find Risk Decades Before Event&nbsp;&nbsp;NewsweekCan Clinicians Predict Heart Attacks Decades Before?&nbsp;&nbsp;EMJ",
+      "id": "9ed6a7513d18",
+      "title": "Eating healthy isn't enough if you're not eating enough - News-Medical",
+      "published": "2026-11-25T00:02:00+00:00",
+      "summary": "Eating healthy isn't enough if you're not eating enough&nbsp;&nbsp;News-Medical",
       "sources": [
         {
           "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXVKVjZhcDJBcXI1YjlnMmFoYTZKNGNJTVdKTGk3NUVxX3hYVWJLY1kxaG5ubzQ5clVhZTdnME1Wd0tud2lmR01iT0V4UnBDUnFFUFVyZTR0TzJHMU1kaUNPQXVPLWdNUV9SM1JLaGQ1RGYwQTdMMkd2dTZBNV9ua3NZUDRzeVpJekwwQUpyb20xYVZnRXJJU1RtV1BaUEtrbk1V?oc=5"
         }
       ]
     },
     {
-      "id": "66cc20c80bcc",
-      "title": "TIFR Hyderabad, CMC Vellore join hands to advance metabolic health research - The Hindu",
-      "published": "2026-11-23T13:57:55+00:00",
-      "summary": "TIFR Hyderabad, CMC Vellore join hands to advance metabolic health research&nbsp;&nbsp;The HinduDo Indian bodies burn calories differently? Country’s 1st advanced metabolic chamber seeks answers&nbsp;&nbsp;ThePrintIndia's first dedicated human metabolic chamber inaugurated | It has been jointly established by TIFR and CMC | Inshorts&nbsp;&nbsp;InshortsUnion Health Secretary Smt. Punya Salila Srivastava inaugurates India’s first dedicated Human Metabolic Chamber Facility at Christian Medical Coll",
+      "id": "a2f8d7a9f002",
+      "title": "India’s First Dedicated Human Metabolic Chamber Inaugurated at CMC Vellore - DD News",
+      "published": "2026-11-23T11:44:00+00:00",
+      "summary": "India’s First Dedicated Human Metabolic Chamber Inaugurated at CMC Vellore&nbsp;&nbsp;DD NewsDo Indian bodies burn calories differently? Country’s 1st advanced metabolic chamber seeks answers&nbsp;&nbsp;ThePrintIndia's first dedicated human metabolic chamber inaugurated | It has been jointly established by TIFR and CMC | Inshorts&nbsp;&nbsp;InshortsUnion Health Secretary Smt. Punya Salila Srivastava inaugurates India’s first dedicated Human Metabolic Chamber Facility at Christian Medical College",
       "sources": [
         {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb2FBRWdIVTRpLTlEa3dudFoxVEdiUjFKeU1BeXJDWkd3VEUxWDlCVEppZVV6d2c3ZVhQTy1lZTdnaXdoMnlLMWhobUU5SUFCYjVEckFvSnMwQWh6azdYVGNjLW5sQmI3WVBNcnNpbVVKRzVscEE5bnduT1lQRS0zcWVvYk9TR25NNTlVcVlIVkRSUHpWQ3EtMWhsRXlkcDB2WW5PRUp5Q2dNWXN4M2tjclRubUlwMF8zeE8zN3VobjRiLUVmWGdYVUhVb0V0bE9OYkZ2a1N1cUbSAd8BQVVfeXFMTUhsZGFOT2RMNWVsUHNNZWZ3QnFMVXdjOXRfWjBRZ1pfZlQ5Q3JZM21nQWpIeUktV19tMWtUSzhRajRUd1VIYVpyaUZxWEF2Z3kzRjZndUs5R3hESkRfTURXY1FKX1pwbVloUFcxLVh6eFB6WXBxdVduWnhZdW1rLVlkdDZpYjZ4QW9kMDFFQ2dGN1EwanJTTE16UlMzdnE1TmRPSUV6eU1MMkE1emQzV1d4S0RQNGVBQnUwYmpzWERkTW9qTV9wZUZnR0l3dF85TUJmcmttaW5xQjR0SEczNA?oc=5"
+          "name": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmQyWVhFWWZoSzdMZGMtOGZKQm9aekJ5VVRnbjRJUlhYOG5GY09VcU5lbUxYZk5Ubnc1TlVxanVKZ096WHRZbF9hLV9lZEJBQnkxSndOTEpDVlM4eGVWWjd1NGd5b0MzNm9zWHhoTHdBWXlVQjl3Z1VjdjFaWV94R2l4ZFFsMnFYMk43aWZSekJzOWR0SjYtZ1RoRGFrZmhj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16d5cf660e3a",
+      "title": "Can AI help detect breast cancer faster? Major new trial will find out - Euronews.com",
+      "published": "2026-11-23T11:16:41+00:00",
+      "summary": "Can AI help detect breast cancer faster? Major new trial will find out&nbsp;&nbsp;Euronews.comFaster breast cancer screening: Can AI decide who gets a mammogram first?&nbsp;&nbsp;The Indian ExpressLoizos G. Loizou: Breast Cancer and Artificial Intelligence Bring New Hope for Saving Lives&nbsp;&nbsp;OncodailyWorld’s largest imaging AI trial launches with $13M in government support&nbsp;&nbsp;Radiology BusinessA Disciplined Test for AI in Breast Screening&nbsp;&nbsp;Distilled Post",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2x6VnJvcWNyZHpLWU9VVjhBUnBGX0lDRlVkcnM0bkxKZU9zVVZXTDFsdlJPUF9TOG1aMjNIVnBRZHU4NlpMSWcyeVFzeFFiWGplU3ZPcnBaZlZLdVZiOWM5SW5BcmNIS0NMWndpQzBiTU54WkRRLXcwY0hPc3JPZnNmNmZmSFpsZW5CZjAzeXladTdzVmN6ZEhzMUYzaHRDM0pYUzVaN3c?oc=5"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Nature’s health warning](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5)
+
+2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5)
+
+---
 
 ### [Run, walkathon spread message on recognising stroke symptoms - The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
 

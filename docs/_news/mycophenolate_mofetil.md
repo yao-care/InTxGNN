@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mycophenolate Mofetil. 0 predicted indications."
 permalink: /news/mycophenolate_mofetil/
-last_modified_at: 2026-11-20
+last_modified_at: 2026-11-30
 ---
 
 # Mycophenolate Mofetil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-20
 ---
 
 <p class="key-answer" data-question="What news is there about Mycophenolate Mofetil?">
-<strong>Mycophenolate Mofetil</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Mycophenolate Mofetil</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,15 @@ This page combines the AI-predicted indications for Mycophenolate Mofetil with t
 <p><a href="{{ '/drugs/mycophenolate-mofetil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Remibrutinib a promising ‘high-efficacy oral treatment’ for relapsing multiple sclerosis](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWUyZE8xdGZ0ZFd4aFNJQ0tGOExzd2dLMnhPV0QyajYtdkMwekllZGVlcjhhMnJjV0NNWEVaNUZuVHhPX3VrV2thYVgtdFF3Mmd2X2pha0tBZVlkQlJWZm4wWlFZS1ZELU5QdzN5OHVTZjdsLTBfVEYyU1o4bzNzUUtodUVZRlVyQ01ZdU10WWZWTW4yX0xkaGdqSEEzcGlEbmFlUXY3UVItUXRtc2phYUl3ZXdoeDMxTG51MjFDcjA5ZmY5elJiUjdoaHlDMFI4LWdtOXIzSTk3TzdsWFByT3pVbw?oc=5)
+
+2026-11-26 <span class="news-drug-tag">IBRUTINIB</span> <span class="news-indication-tag">multiple sclerosis</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWUyZE8xdGZ0ZFd4aFNJQ0tGOExzd2dLMnhPV0QyajYtdkMwekllZGVlcjhhMnJjV0NNWEVaNUZuVHhPX3VrV2thYVgtdFF3Mmd2X2pha0tBZVlkQlJWZm4wWlFZS1ZELU5QdzN5OHVTZjdsLTBfVEYyU1o4bzNzUUtodUVZRlVyQ01ZdU10WWZWTW4yX0xkaGdqSEEzcGlEbmFlUXY3UVItUXRtc2phYUl3ZXdoeDMxTG51MjFDcjA5ZmY5elJiUjdoaHlDMFI4LWdtOXIzSTk3TzdsWFByT3pVbw?oc=5)
+
+---
 
 ### [Pregnancy causes temporary brain volume loss in multiple sclerosis patientsy](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVJKM0pZQ3gxX3hpLS10T1BGWnR5RUZtOGJXX0szV1VLaVNQSDNaVk9OWkxYeGtleGViMUpWc1BUQ1NMZnBiNVAwM21CdVIzd2VYZDdjWXRNNzh4MHZiLTlPS3BFcVFscGc1dE1aLUYtQ0hxSVdmcGszc1BvX2F1ZFhrclZUdkFmRUdPUVh1eTh6WEdvWmF3Tl83ZjN2azNNdmhrMWF2N18zQTc2S1BmdTJ5OE92LWUxOFZJdWxBYjlMZw?oc=5)
 
