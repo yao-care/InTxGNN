@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-11-30
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-25
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Why cold and flu affects more than just our health](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cold</span>
+
+Source: [Reckitt.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5)
+
+---
+
+### [Can cold weather affect your appetite? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cold</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5)
+
+---
 
 ### [As Cold Winds Blow, Knees Ache... '5 Ways' to Manage Arthritis in Winter](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1FNZUktZVM5eFZoUUdKVTgyd2d0REg0b29YWXFjVloyWFV6Z01SbW95QWhPajRhZy1GRjRtY0Y5N1JFc2psOVFwQjdzU0JTcGJWSmtIWjdrYkdmWDJtT085ZGZjVnNrZFFWcmJsMzdrSFNzcV8zTlRETDlTQWpldg?oc=5)
 

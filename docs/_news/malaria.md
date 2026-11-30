@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 13 articles, 2 related drugs."
+description: "Health news about malaria. 14 articles, 2 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-11-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>malaria</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
+
+2026-11-30
+
+Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
+
+---
 
 ### [Five-year trends in Malaria prevalence, Plasmodium species distribution, demographic patterns, and seasonal variation at Yejube health center, Baso Liben district, East Gojjam zone, Ethiopia, 2020-2024: Implications for Malaria elimination - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "memory loss (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about memory loss (dementia). 59 articles, 8 related drugs."
+description: "Health news about memory loss (dementia). 62 articles, 8 related drugs."
 permalink: /news/dementia/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # memory loss (dementia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about memory loss (dementia)?">
-<strong>memory loss (dementia)</strong> currently has <strong>59 news articles</strong> and 8 related drugs.
+<strong>memory loss (dementia)</strong> currently has <strong>62 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,31 @@ This page brings together the latest health news about “memory loss” and lis
 </ul>
 </div>
 
-## Related News (59)
+## Related News (62)
+
+### [Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+2026-11-30
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+---
+
+### [Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+2026-11-30
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+---
+
+### [Alzheimer's may impair brain flexibility before memory loss, study finds](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5)
+
+2026-11-30
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5)
+
+---
 
 ### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
 

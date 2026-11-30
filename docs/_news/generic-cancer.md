@@ -3,7 +3,7 @@ layout: default
 title: "cancer (generic_cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cancer (generic_cancer). 210 articles, 228 related drugs."
+description: "Health news about cancer (generic_cancer). 215 articles, 228 related drugs."
 permalink: /news/generic-cancer/
 last_modified_at: 2026-11-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about cancer (generic_cancer)?">
-<strong>cancer (generic_cancer)</strong> currently has <strong>210 news articles</strong> and 228 related drugs.
+<strong>cancer (generic_cancer)</strong> currently has <strong>215 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,47 @@ This page brings together the latest health news about “cancer” and lists th
 </ul>
 </div>
 
-## Related News (210)
+## Related News (215)
+
+### [Mayo Clinic cancer center receives $35M - Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
+
+2026-11-30
+
+Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
+
+---
+
+### [mtDNA Crosslinking Induces Potent Cytotoxicity Through Metabolic Disruption and Immune Activation in Cancer Therapy - Wiley Online Library](https://news.google.com/rss/articles/CBMibEFVX3lxTE9jd3Q3MHpubkJRVWFLdmxiMklnMENmeEN5S05Fcnk1aUMyWlk0LW56M05zYTNqLWRfTE5FTW5OeTRZMldqWXdTanFRRFFZMlhxWVlIY3BmREN6QnI5SzNWZ3FPZmt4aG1EMEd5UA?oc=5)
+
+2026-11-30
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMibEFVX3lxTE9jd3Q3MHpubkJRVWFLdmxiMklnMENmeEN5S05Fcnk1aUMyWlk0LW56M05zYTNqLWRfTE5FTW5OeTRZMldqWXdTanFRRFFZMlhxWVlIY3BmREN6QnI5SzNWZ3FPZmt4aG1EMEd5UA?oc=5)
+
+---
+
+### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
+
+2026-11-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
+
+---
+
+### [Nickel(II) complex effects on apoptosis and caspase gene expression in prostate cancer cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
+
+2026-11-30
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
+
+---
+
+### [It’s Time To Set A Global Target Date For Cervical Cancer Elimination - Health Policy Watch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQckloaE15Q0VxUXVvcUZEc2h5M1JBamY1NmlaU3EzaWhMR2lQRWZjaVVBSUtESWVFUWltbV8tODVDN01LLV9EMFhxWVhMT2l3WXBQM1JEVnFuMXZCRWluWUR2YzIxd18yZWhvOGhQWldFUGo5bU41ZVQwLTF0Y2x1TGxHSks1VkxfU3V3WDlNaG55bEp5cTZ1OUlXend2WWxEMWhB?oc=5)
+
+2026-11-30
+
+Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQckloaE15Q0VxUXVvcUZEc2h5M1JBamY1NmlaU3EzaWhMR2lQRWZjaVVBSUtESWVFUWltbV8tODVDN01LLV9EMFhxWVhMT2l3WXBQM1JEVnFuMXZCRWluWUR2YzIxd18yZWhvOGhQWldFUGo5bU41ZVQwLTF0Y2x1TGxHSks1VkxfU3V3WDlNaG55bEp5cTZ1OUlXend2WWxEMWhB?oc=5)
+
+---
 
 ### [200 Most Influential Cancer Papers Suggested by Sendurai Mani: How the 21-Gene Recurrence Score Predicts Breast Cancer Outcomes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5)
 

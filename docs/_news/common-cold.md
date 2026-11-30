@@ -3,9 +3,9 @@ layout: default
 title: "cold (common cold) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cold (common cold). 12 articles, 1 related drugs."
+description: "Health news about cold (common cold). 14 articles, 1 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-11-30
 ---
 
 # cold (common cold) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-25
 ---
 
 <p class="key-answer" data-question="What news is there about cold (common cold)?">
-<strong>cold (common cold)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>cold (common cold)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cold” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Why cold and flu affects more than just our health](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5)
+
+2026-11-30
+
+Source: [Reckitt.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5)
+
+---
+
+### [Can cold weather affect your appetite? - Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5)
+
+2026-11-30
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5)
+
+---
 
 ### [As Cold Winds Blow, Knees Ache... '5 Ways' to Manage Arthritis in Winter](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1FNZUktZVM5eFZoUUdKVTgyd2d0REg0b29YWXFjVloyWFV6Z01SbW95QWhPajRhZy1GRjRtY0Y5N1JFc2psOVFwQjdzU0JTcGJWSmtIWjdrYkdmWDJtT085ZGZjVnNrZFFWcmJsMzdrSFNzcV8zTlRETDlTQWpldg?oc=5)
 

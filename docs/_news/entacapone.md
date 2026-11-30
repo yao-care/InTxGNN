@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+2026-11-30 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
+
+---
+
+### [Alzheimer's may impair brain flexibility before memory loss, study finds](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">memory loss</span> <span class="news-indication-tag">alzheimer</span>
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5)
+
+---
 
 ### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
 
