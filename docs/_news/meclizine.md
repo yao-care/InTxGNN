@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [AI apps for skin cancer detection disappoint in new study](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cold</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
+
+---
 
 ### [Why cold and flu affects more than just our health](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5)
 
@@ -53,6 +61,14 @@ Source: [Reckitt.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqW
 2026-11-30 <span class="news-indication-tag">cold</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5)
+
+---
+
+### [Why respiratory infections tend to rise in winter and how to protect your lungs - The Times of India](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPREZCY2FBT2dpcGtsSGQ1cDl3aThLUEZMS1FlYnV5aXNnQVpYeXRrUTBfZXR2bFl4VzhDem1ieG10V1YxVk9oTEFUblBjUTNVVTNpbHNIZVhTLWswUU5lUU9UU2F3QVVSZl85SGE0aHhpRm5hSGJLUHJqQlFHMWx5NldoaVJGd2ZhM1RtOHN6Z0hmZUItYmVGLXQtUFJ6anl3TVV2M1NaUzdBcWtCTDh6Vlh3QjNRdmd5N1phbVRYS0t0SjVJUm1sSHV6c0pRbmpQNzdFLWhVbmdKaTByTlFhaDRXZ0JGUDQ3b1BfVnFR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cold</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPREZCY2FBT2dpcGtsSGQ1cDl3aThLUEZMS1FlYnV5aXNnQVpYeXRrUTBfZXR2bFl4VzhDem1ieG10V1YxVk9oTEFUblBjUTNVVTNpbHNIZVhTLWswUU5lUU9UU2F3QVVSZl85SGE0aHhpRm5hSGJLUHJqQlFHMWx5NldoaVJGd2ZhM1RtOHN6Z0hmZUItYmVGLXQtUFJ6anl3TVV2M1NaUzdBcWtCTDh6Vlh3QjNRdmd5N1phbVRYS0t0SjVJUm1sSHV6c0pRbmpQNzdFLWhVbmdKaTByTlFhaDRXZ0JGUDQ3b1BfVnFR?oc=5)
 
 ---
 

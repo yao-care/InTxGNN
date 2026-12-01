@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Albendazole. 1 predicted indications."
 permalink: /news/albendazole/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Albendazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Albendazole?">
-<strong>Albendazole</strong> currently has <strong>261 news articles</strong>, with 1 predicted indications.
+<strong>Albendazole</strong> currently has <strong>271 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,79 @@ This page combines the AI-predicted indications for Albendazole with the latest 
 <p><a href="{{ '/drugs/albendazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (261)
+## Related News (271)
+
+### [From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
+
+---
+
+### [AI apps for skin cancer detection disappoint in new study](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cold</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
+
+---
+
+### [Abdominal Actinomycosis Mimicking an Intra-abdominal Malignancy in a 13-Year-Old Girl](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUpEREZlVlhpel94eHNTNlFuVHhucXVSX05Xb0NNUzZ1T1kyRTZlUHRDM2dNRDRFcjBBY29yelRDYk9GWFcwTTluVXN0NVpRSmU2dk9IVDhSM0pNOUd5SEhjSkpPNkwyMFpWaE40bGFsTEJaSVlyamtrR0ZaeG41ckZNMFdqS21yU2NqVmkyR1g3WkR2SDZXbk5XYUlFYnN1WHJhdVNkVjRTRXFtQ1BETnJVX25xVFpQdkZxeUEwNmwydw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">malignancy</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUpEREZlVlhpel94eHNTNlFuVHhucXVSX05Xb0NNUzZ1T1kyRTZlUHRDM2dNRDRFcjBBY29yelRDYk9GWFcwTTluVXN0NVpRSmU2dk9IVDhSM0pNOUd5SEhjSkpPNkwyMFpWaE40bGFsTEJaSVlyamtrR0ZaeG41ckZNMFdqS21yU2NqVmkyR1g3WkR2SDZXbk5XYUlFYnN1WHJhdVNkVjRTRXFtQ1BETnJVX25xVFpQdkZxeUEwNmwydw?oc=5)
+
+---
+
+### [AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure - The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
+
+---
+
+### [Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
+
+---
+
+### [Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times - Retraction Watch](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmxUODByS0NheG5NUVI3dkc2cmNrWVZrSEt3SWN5NzFvbXlBZFE5Y1cwM0RNQlpUd1htMGhHRFNRM2UzcVJYQ1otRTE4VGRsX2lETVNJcW9VWEdtMFR2TmVZamU1cmlfTnZOZUg0aFo3U05YbzdaWFBKci1WQ0Z4TDNKX0xIeTJXQzZZU1lDaS1YRGhTOFZiRzNBdjFKOXBEb3ZBdTFzdE12NU9qeHVxUF9mTm5DT1d6bWxZY1owVC03SWpGeHNzbg?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+Source: [Retraction Watch](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmxUODByS0NheG5NUVI3dkc2cmNrWVZrSEt3SWN5NzFvbXlBZFE5Y1cwM0RNQlpUd1htMGhHRFNRM2UzcVJYQ1otRTE4VGRsX2lETVNJcW9VWEdtMFR2TmVZamU1cmlfTnZOZUg0aFo3U05YbzdaWFBKci1WQ0Z4TDNKX0xIeTJXQzZZU1lDaS1YRGhTOFZiRzNBdjFKOXBEb3ZBdTFzdE12NU9qeHVxUF9mTm5DT1d6bWxZY1owVC03SWpGeHNzbg?oc=5)
+
+---
+
+### [Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h - The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMF9GSHdZM3gzOGJ4Rm52ai1FWTRNemFrZGI4YkdUbXVrcmtERFdCd2hOQktWZncyeXZ3ZFFLWHVaeDRtckpFVzEtZGZ5dVBpUTNReDdvd3ZueHI2T2l2aWNHZmpwbXEzWnAzQ3JoMkY5aXBibWJ3SVpkYkxQT3o5OC14R0hOZnU4aFoxTE9tNEd0OVRMNkNNNE9WMkZXYjVUWWVVY242SE9qZnBSdHc4WVNIbm9WNGxRNjA1ZUhNZUFrQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">tumor</span>
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMF9GSHdZM3gzOGJ4Rm52ai1FWTRNemFrZGI4YkdUbXVrcmtERFdCd2hOQktWZncyeXZ3ZFFLWHVaeDRtckpFVzEtZGZ5dVBpUTNReDdvd3ZueHI2T2l2aWNHZmpwbXEzWnAzQ3JoMkY5aXBibWJ3SVpkYkxQT3o5OC14R0hOZnU4aFoxTE9tNEd0OVRMNkNNNE9WMkZXYjVUWWVVY242SE9qZnBSdHc4WVNIbm9WNGxRNjA1ZUhNZUFrQQ?oc=5)
+
+---
+
+### [Rising blood sugar in young adults linked to memory problems - Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
+
+2026-11-30 <span class="news-indication-tag">alzheimer</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
+
+---
+
+### [Roche Diagnostics India launches Elecsys® Phospho-Tau (217P) Plasma assay for Alzheimer's - BioSpectrum India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BQNGtQaE1jQTBhRHpyNXh5Vlp2N3JuMXlZQW5qeEZ1eXZoNHBncWQ1RGRHTk9JRThkd0k2NmFBbExsQnlKMFJTMkthejZkQUFHcnBPcGFYcEN6dTZKUWZpeGdXWUg3VEVLUFNGRlBmaTN2UWh1ZlUySl95Z2xRaXcwbVJpVHVXZzItbTk5S3RnbUp1WUgtMGs5Tmx2ZU02d08wNjBpUnJKN1hBT2dRZ2g3S1JwcnFTd05sUHhLdVRSRzNyaTNpUUhDUGVvRDVpRS13?oc=5)
+
+2026-11-30 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+
+Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BQNGtQaE1jQTBhRHpyNXh5Vlp2N3JuMXlZQW5qeEZ1eXZoNHBncWQ1RGRHTk9JRThkd0k2NmFBbExsQnlKMFJTMkthejZkQUFHcnBPcGFYcEN6dTZKUWZpeGdXWUg3VEVLUFNGRlBmaTN2UWh1ZlUySl95Z2xRaXcwbVJpVHVXZzItbTk5S3RnbUp1WUgtMGs5Tmx2ZU02d08wNjBpUnJKN1hBT2dRZ2g3S1JwcnFTd05sUHhLdVRSRzNyaTNpUUhDUGVvRDVpRS13?oc=5)
+
+---
 
 ### [Mayo Clinic cancer center receives $35M - Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
 
@@ -133,7 +205,7 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMilgFBVV9
 
 ### [Toxic air raises concerns over skin and mental health in India's metros - Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
 
-2026-11-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">alzheimer</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
+2026-11-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">dementia</span>
 
 Source: [Business Standard](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5)
 
@@ -480,6 +552,14 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2RUSFF
 2026-11-27 <span class="news-indication-tag">cancer</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IejRuOTI1c1Nfd0h2SzEzdDZWWnljT1dOTUtCU0pSc09XVTMwbUVMZDBwbURrdm5JSW1naEJSTmd2Nk9qelI4X3hWbHJVakZzY1Vv?oc=5)
+
+---
+
+### [Cancer clinical trials: What determines patient access to new treatments? - Express Healthcare](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXpTWlBLRUpDbmlLZ09JRWdfLXhwR05YTWRoekJJU1ZHWU9VdTZiZi1VREpndldfNXhfS3FPYWpUZFhJTDZlVkRiSnNfQnhrZDQtTlR2b1NDa3c5MTFQNjBLT0V0aFNJVVZNbGxTQlZZdV9kaGRSVmhvWkhCSkVLQnJLNmlPV25CUVpSLUU4RUdYZU14cEhqeV9DbjBKVWJ2U2dBWDFJZHMtbGZoSkdGQWJEUng4cWRl?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span>
+
+Source: [Express Healthcare](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXpTWlBLRUpDbmlLZ09JRWdfLXhwR05YTWRoekJJU1ZHWU9VdTZiZi1VREpndldfNXhfS3FPYWpUZFhJTDZlVkRiSnNfQnhrZDQtTlR2b1NDa3c5MTFQNjBLT0V0aFNJVVZNbGxTQlZZdV9kaGRSVmhvWkhCSkVLQnJLNmlPV25CUVpSLUU4RUdYZU14cEhqeV9DbjBKVWJ2U2dBWDFJZHMtbGZoSkdGQWJEUng4cWRl?oc=5)
 
 ---
 

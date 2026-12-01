@@ -3,9 +3,9 @@ layout: default
 title: "dementia (bhoolne ki bimari) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (bhoolne ki bimari). 21 articles, 8 related drugs."
+description: "Health news about dementia (bhoolne ki bimari). 22 articles, 8 related drugs."
 permalink: /news/bhoolne-ki-bimari/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # dementia (bhoolne ki bimari) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (bhoolne ki bimari)?">
-<strong>dementia (bhoolne ki bimari)</strong> currently has <strong>21 news articles</strong> and 8 related drugs.
+<strong>dementia (bhoolne ki bimari)</strong> currently has <strong>22 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Roche Diagnostics India launches Elecsys® Phospho-Tau (217P) Plasma assay for Alzheimer's - BioSpectrum India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BQNGtQaE1jQTBhRHpyNXh5Vlp2N3JuMXlZQW5qeEZ1eXZoNHBncWQ1RGRHTk9JRThkd0k2NmFBbExsQnlKMFJTMkthejZkQUFHcnBPcGFYcEN6dTZKUWZpeGdXWUg3VEVLUFNGRlBmaTN2UWh1ZlUySl95Z2xRaXcwbVJpVHVXZzItbTk5S3RnbUp1WUgtMGs5Tmx2ZU02d08wNjBpUnJKN1hBT2dRZ2g3S1JwcnFTd05sUHhLdVRSRzNyaTNpUUhDUGVvRDVpRS13?oc=5)
+
+2026-11-30
+
+Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BQNGtQaE1jQTBhRHpyNXh5Vlp2N3JuMXlZQW5qeEZ1eXZoNHBncWQ1RGRHTk9JRThkd0k2NmFBbExsQnlKMFJTMkthejZkQUFHcnBPcGFYcEN6dTZKUWZpeGdXWUg3VEVLUFNGRlBmaTN2UWh1ZlUySl95Z2xRaXcwbVJpVHVXZzItbTk5S3RnbUp1WUgtMGs5Tmx2ZU02d08wNjBpUnJKN1hBT2dRZ2g3S1JwcnFTd05sUHhLdVRSRzNyaTNpUUhDUGVvRDVpRS13?oc=5)
+
+---
 
 ### [Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "stroke (lakwa) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke (lakwa). 23 articles, 15 related drugs."
+description: "Health news about stroke (lakwa). 24 articles, 15 related drugs."
 permalink: /news/lakwa/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # stroke (lakwa) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about stroke (lakwa)?">
-<strong>stroke (lakwa)</strong> currently has <strong>23 news articles</strong> and 15 related drugs.
+<strong>stroke (lakwa)</strong> currently has <strong>24 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [BE-FAST Initiative Promotes Stroke Awareness in Mysuru - India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5)
+
+2026-11-30
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5)
+
+---
 
 ### [Nature’s health warning](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5)
 

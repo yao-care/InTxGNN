@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [Can BP-Lowering Treatment Benefit Low-Risk CV Patients?](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWZMYV9TZkFBSW1VMTdLN2twWEhKaVVwTnBlcFMtcFozMmFCRF9oV3VMNG81WExZei0xYmFuNERZbDJRN2xfa3pvMy1yN2FKYU4tOXY3YVV0SzEwVWJjOVB4N3lFejZlejdOQkwyemlZQzFreENPY0VQVW5LR0taRHpMSkhnRE01UEhwd0NyWm0zQ3YwanI0TmgzMm11Tk1wbEc5U2ZRcw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cardiovascular</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWZMYV9TZkFBSW1VMTdLN2twWEhKaVVwTnBlcFMtcFozMmFCRF9oV3VMNG81WExZei0xYmFuNERZbDJRN2xfa3pvMy1yN2FKYU4tOXY3YVV0SzEwVWJjOVB4N3lFejZlejdOQkwyemlZQzFreENPY0VQVW5LR0taRHpMSkhnRE01UEhwd0NyWm0zQ3YwanI0TmgzMm11Tk1wbEc5U2ZRcw?oc=5)
+
+---
+
+### [Cardiovascular disease imposes €362 billion economic burden across Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWNPX2NSSi1Takt0bzJHbFJqX0tkNWFDTGRnNmZGTVZoaDRDaURfalhnZ3hUM0VpSFJ3WUcxZ3E3dW5kUXZRXzRHbG44N25NbVZFVVhXYUhzTTJnQmdRX2FWZ2VVMDR1Qm5XU1hueHNEZE5NRXkzOEprd2RLd3RWVG90T1c5eWxWLWE2UUQwMnE2WDZsZ0tBcDRNbXdsMTVaY296Zkc0YVhPQTRwVGF2bUd3alB2aWozbTRBdkNTV0VGVkJq?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">vascular disease</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWNPX2NSSi1Takt0bzJHbFJqX0tkNWFDTGRnNmZGTVZoaDRDaURfalhnZ3hUM0VpSFJ3WUcxZ3E3dW5kUXZRXzRHbG44N25NbVZFVVhXYUhzTTJnQmdRX2FWZ2VVMDR1Qm5XU1hueHNEZE5NRXkzOEprd2RLd3RWVG90T1c5eWxWLWE2UUQwMnE2WDZsZ0tBcDRNbXdsMTVaY296Zkc0YVhPQTRwVGF2bUd3alB2aWozbTRBdkNTV0VGVkJq?oc=5)
+
+---
 
 ### [Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
 

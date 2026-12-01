@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vascular disease. 2 articles, 3 related drugs."
+description: "Health news about vascular disease. 3 articles, 3 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-01
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-22
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>vascular disease</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “vascular disease” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Cardiovascular disease imposes €362 billion economic burden across Europe](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWNPX2NSSi1Takt0bzJHbFJqX0tkNWFDTGRnNmZGTVZoaDRDaURfalhnZ3hUM0VpSFJ3WUcxZ3E3dW5kUXZRXzRHbG44N25NbVZFVVhXYUhzTTJnQmdRX2FWZ2VVMDR1Qm5XU1hueHNEZE5NRXkzOEprd2RLd3RWVG90T1c5eWxWLWE2UUQwMnE2WDZsZ0tBcDRNbXdsMTVaY296Zkc0YVhPQTRwVGF2bUd3alB2aWozbTRBdkNTV0VGVkJq?oc=5)
+
+2026-12-01
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWNPX2NSSi1Takt0bzJHbFJqX0tkNWFDTGRnNmZGTVZoaDRDaURfalhnZ3hUM0VpSFJ3WUcxZ3E3dW5kUXZRXzRHbG44N25NbVZFVVhXYUhzTTJnQmdRX2FWZ2VVMDR1Qm5XU1hueHNEZE5NRXkzOEprd2RLd3RWVG90T1c5eWxWLWE2UUQwMnE2WDZsZ0tBcDRNbXdsMTVaY296Zkc0YVhPQTRwVGF2bUd3alB2aWozbTRBdkNTV0VGVkJq?oc=5)
+
+---
 
 ### [Artificial Intelligence for Cardiovascular Disease Prevention in Resource-Limited Settings: A Review of the Literature](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTG5BY2Z1dkVOVE8wNkZtTkpnUjMwZjFENkJLNHVISElCVDJXbzdmbS1qTmhwMHJQY3BFelEzUWJ2UmRiVVNjdnVRYkIyY3p2SWpFZS12cWFqTkMtcUFPNDdIdTQ2VEdXdjNNOEhpN0NxUDI0WUZvVXhEa2JnNTN3MWJWa3V2WFRYc3lnY1hDX01mVk00dDdsZjl0X3R0NWZhS2MyYzg1SGc2QlVraTZUZEZ3cWxKUHQ5TVVldHFFZmFIZ25xMHFFdXdmakJMa25GSXZObzhiblpxNE5tSjZEdDdpUUh3SXJwa3c0Ug?oc=5)
 

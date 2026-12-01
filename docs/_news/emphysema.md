@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (emphysema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (emphysema). 2 articles, 1 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (emphysema). 3 articles, 1 related drugs."
 permalink: /news/emphysema/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-01
 ---
 
 # chronic obstructive pulmonary disease (emphysema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (emphysema)?">
-<strong>chronic obstructive pulmonary disease (emphysema)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>chronic obstructive pulmonary disease (emphysema)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5)
 
 2026-11-29
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5)
+
+---
+
+### [COPD as a life-course disorder: possibilities and practicalities - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5)
+
+2026-11-28
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5)
 
 ---
 

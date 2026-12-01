@@ -1,17 +1,65 @@
 {
   "source": "google_rss",
-  "fetched_at": "2026-11-30T17:30:41.633854+00:00",
+  "fetched_at": "2026-12-01T07:56:48.193157+00:00",
   "count": 70,
   "news": [
     {
-      "id": "64ec368a488a",
-      "title": "Anupriya Patel to lead World AIDS Day 2026 observance as 10 states, 250 districts achieve 95-95-95 targets - DD News",
-      "published": "2026-11-30T10:19:17+00:00",
-      "summary": "Anupriya Patel to lead World AIDS Day 2026 observance as 10 states, 250 districts achieve 95-95-95 targets&nbsp;&nbsp;DD NewsAIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment&nbsp;&nbsp;The HinduKarnataka Among 10 States Recognised As Surakshit Under AIDS Prevention Programme&nbsp;&nbsp;NDTVNorth Tripura Achieves ‘Safe Status’ in AIDS Control; District to Be Felicitated in Delhi&nbsp;&nbsp;Northeast Today10 states, 250 districts achieve global 95-95-95 HIV targets; ",
+      "id": "c8a8bd5a116d",
+      "title": "AHF marks World AIDS Day 2026 with events in 45 countries and a Ricky Martin concert - Dealroom",
+      "published": "2026-11-30T23:07:07+00:00",
+      "summary": "AHF marks World AIDS Day 2026 with events in 45 countries and a Ricky Martin concert&nbsp;&nbsp;DealroomAccess, inclusion and rights must drive AIDS response&nbsp;&nbsp;The HinduEquitable access report 2026: medicines and diagnostics for HIV, tuberculosis, viral hepatitis, and sexually transmitted infections&nbsp;&nbsp;ReliefWebWorld AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS&nbsp;&nbsp;UNAIDSWorld AIDS Day: Funding Opportunities for HIV/AIDS Research, Prevention ",
       "sources": [
         {
-          "name": "DD News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeUd6SlBiVlhjUVR6VHFqVmVPaDJuVjdyMlFmWmRNRFZ1S3ZYOXVLNHZ5MGFidnRaNjZWaU9JYmpEdGpWaTFweGtWWm1MUHQtd0tVb2xDYlR2RVJsMWF2dEtSdHFOOHhjZ01jWnRUMkFCQXdjQVVWcTVWZ2RJc0x4RzcydXRWaHBDY003OE9TVTRrR3RZS0ttbm5jcS1ybF9Zb0szVEpTTlFseENkYnRwaklJalhKSDhKT2owYU5NT05CbDBJWWJxaTd0VQ?oc=5"
+          "name": "Dealroom",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUhDS09lcWFoaFI5Vm94TkZRNUtnQmFnaVhqUldCR0lzMXpKVUF1OFFxTndnZ1Nob1B1R3dVbm9XRklCS1FnT0JIRWgyaUJaeFhqTkZ2X1FfS0NqRG1UaXZpby13QXR3QjBQcTFNTU9QMl8zYXFKYURvUzNLdUxNMFlkbzd4cnpPMDc0MkNDb09tcXg5a0J3cDIzazJRWDlndFloamJpV3FabHhPc1I1cDdZWnNyQ2wxZ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7efdf7b37115",
+      "title": "India records 89.1% decline in AIDS-related deaths since 2010: Union Health Minister - News On AIR",
+      "published": "2026-12-01T05:52:00+00:00",
+      "summary": "India records 89.1% decline in AIDS-related deaths since 2010: Union Health Minister&nbsp;&nbsp;News On AIRThe fight against HIV needs renewed vigilance&nbsp;&nbsp;The HinduHow India's Four-Decade Fight Against AIDS Made HIV Treatment Affordable For Millions&nbsp;&nbsp;NDTVDaily Editorial Analysis 1 December 2026&nbsp;&nbsp;Vajiram & Ravi17 Karnataka districts ‘Surakshit’ under HIV, AIDS programme&nbsp;&nbsp;The New Indian Express",
+      "sources": [
+        {
+          "name": "News On AIR",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFk4bTJVUk5MZnhTM0RlQVdDUFZOYl9SLUp1cGxUNzJNZGNaT1NnVks3ZFlid3J5elA2RFJHbmJiTjFIZlZQczFTTmZGdjBrbXdSdzdIR1J5dVlJSzJfWHhLb2piNHBxWC1OdkppdGVGZTNzUzNnNGNBdEFLOFlrTndVcmV5NjJHRUYzSi1BOWNIQzVFS1kwbXR3eWMyMTllRVpWWEVRRFJJaG1B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3fc619fda4e1",
+      "title": "Safety of Helicobacter pylori Eradication Therapies: An Analysis of 59,000 Patients from the European Registry on H. pylori Management (Hp-EuReg) - EMJ",
+      "published": "2026-12-01T07:34:44+00:00",
+      "summary": "Safety of Helicobacter pylori Eradication Therapies: An Analysis of 59,000 Patients from the European Registry on H. pylori Management (Hp-EuReg)&nbsp;&nbsp;EMJ",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQU3g2aW9abW1Udk9tbzk0MnhEck9kSVVyYmdaZXVTMG9IVG9RRnZEUXp5WWE0a2ticTVDR0NwcGVHamp1clRhcDk4RnBNck9RRkoyWGg0eU9tbWdKUnM4X1I4UHFfRGJhcUFLcXdwVGRVcjk5OVotOUlYcDFXdUpRRU4wazVMT1VnMHVoQjJmZ2h2eklTOFNicEJ2aUs0azVUN29ZbXU2RVZzTllabVA0RGctS2VBcWhRbmtHOHB5QTVNOU9ZaFpDWUZXamRLc0pzNFhzLUw0cUltUVBrOWhsZ0NqNzMxNUxvQkRHc0FiblN0b0swNEVDaWZEeDhZS3hIVGRrbkJGcTc2Z0Z4TU1sZ1NpbG41SXhfRkgtVEx6SEJXdkwtRXBlVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9fa1ef71a247",
+      "title": "From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection - EMJ",
+      "published": "2026-12-01T07:34:54+00:00",
+      "summary": "From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection&nbsp;&nbsp;EMJ",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4d375a0c4d91",
+      "title": "AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure - The Hindu",
+      "published": "2026-12-01T02:30:00+00:00",
+      "summary": "AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure&nbsp;&nbsp;The HinduCan HIV Be Cured? Montreal Virologist Available to Discuss the Hunt for HIV's Hidden Reservoirs | Newswise&nbsp;&nbsp;NewswiseBeyond HIV: How AIDS research is preparing us for the next pandemic&nbsp;&nbsp;UCLA HealthWhatever happened to AIDS?&nbsp;&nbsp;American Council on Science and HealthHIV Research Saved My Life. It Could Save Yours, Too | Opinion&nbsp;&nbsp;Newsweek",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5"
         }
       ]
     },
@@ -28,14 +76,122 @@
       ]
     },
     {
-      "id": "13e5b650b164",
-      "title": "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV - ReliefWeb",
-      "published": "2026-11-30T10:33:13+00:00",
-      "summary": "World AIDS Day at the United Nations in New York highlights access to testing, treatment and prevention as key to progress against HIV&nbsp;&nbsp;ReliefWebWe Can Still End AIDS in America&nbsp;&nbsp;Time MagazineEquitable access is vital to ending AIDS&nbsp;&nbsp;BusinessLineLancet commentary calls for renewed action on advanced HIV disease&nbsp;&nbsp;Stellenbosch UniversitySouthern Nevada health officials urge HIV testing and care access for World AIDS Day&nbsp;&nbsp;KSNV",
+      "id": "e47df2723a69",
+      "title": "Funding cuts threaten global progress against HIV and tuberculosis - News-Medical",
+      "published": "2026-12-01T03:14:00+00:00",
+      "summary": "Funding cuts threaten global progress against HIV and tuberculosis&nbsp;&nbsp;News-MedicalHIV infections could rise from historic lows starting next year, UN says&nbsp;&nbsp;ReutersEnding AIDS by 2030: five essential reads on Africa’s progress and challenges&nbsp;&nbsp;The ConversationGlobal Funding Cuts Threaten TB and HIV Care&nbsp;&nbsp;Respiratory TherapyDecades of HIV progress are threatened by barriers to access - but governments and communities can prevent a resurgence, warns UNAIDS&nbsp;",
       "sources": [
         {
-          "name": "ReliefWeb",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ0xEZHdLQXo0Y21QTmo1QS1XQVVNU053YUtTNFNseFcwbUM4OVRnQmw3cl9FMzgtQzdQRS00MEJjdFZfWHFnT0w1cTJtR0NuSVBhZmtMMTZ6MFFGaXVSMWk4RWdjOTl3c2Z4OXROM1pHSDhQRlAwdjJHcUFxRndBWndRREw0ckFYbXB3UG1QU184NF9YVHVDRllKWU43YU12Zi1nQXFZZUJCcFdXSXg2Q3NUaDY4WnVJOGZDMUx3enhZWjRyeHZLTDR6eE1fZERwOENzS3JRM0NSWmNrekxISWJvMA?oc=5"
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "441085aa1d29",
+      "title": "First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC - FirstWord Pharma",
+      "published": "2026-12-01T00:27:20+00:00",
+      "summary": "First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC&nbsp;&nbsp;FirstWord PharmaNew Ebola Vaccine Trial Begins In Congo As Health Authorities Aim To Curb Deadly Outbreak&nbsp;&nbsp;NDTVFirst vaccine targeting Bundibugyo Ebola virus enters efficacy trial in DR Congo&nbsp;&nbsp;XinhuaEbola Bundibugyo treatment and prevention trials could deliver results in three weeks&nbsp;&nbsp;ReutersUganda starts mRNA Ebola vaccine trial in first for Africa&nbsp;&nbsp;Al Jazeera",
+      "sources": [
+        {
+          "name": "FirstWord Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PcTZaa0dJSl9iTmNMTnMxZTVtQUVyRF9DNWF0alJPMlpUZ2c1QjVwT3hQWUVGaU1Fa0RRYWhFQ29wNUc5YUxxUjZheUZXV1FHWnhz?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b35f714f6a11",
+      "title": "Alzheimer's may impair brain flexibility before memory loss, study finds - BusinessLine",
+      "published": "2026-11-30T02:58:48+00:00",
+      "summary": "Alzheimer's may impair brain flexibility before memory loss, study finds&nbsp;&nbsp;BusinessLineMemory Loss May Not Be First Warning Sign Of Alzheimer's: Study&nbsp;&nbsp;NDTVThe Alzheimer’s sign that shows up long before memory loss revealed&nbsp;&nbsp;The IndependentThe first warning sign of Alzheimer’s may have nothing to do with memory&nbsp;&nbsp;Tech ExploristMemory Loss May Not Be The First Warning Sign Of Alzheimer’s, New Study&nbsp;&nbsp;Times Now",
+      "sources": [
+        {
+          "name": "BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "257643afb491",
+      "title": "Anemia linked to higher heart failure risk in pregnancy - Managed Healthcare Executive",
+      "published": "2026-11-30T22:11:55+00:00",
+      "summary": "Anemia linked to higher heart failure risk in pregnancy&nbsp;&nbsp;Managed Healthcare Executive",
+      "sources": [
+        {
+          "name": "Managed Healthcare Executive",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmN3dExHREZkem9oMXctS3RFa1VQXzJtY2tVYmVWckQzcUlOSUp0bTYwVTg2ZC01YXl3ci1PRmY4STBvTDIxR0l4amJpLVY2TXRQT1ZVdmZqS05FRWg2a05DTTM4c1pJcnNRU3B4S0dDSlllZFpKei1UUHdoaGI1MUVXdC03OUg4QXd2d01HWDlRUDZxZ0JwdGZtU1d2OXB6amVlcXdR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8c9adb53be9c",
+      "title": "Lung cancer: Doctors call for risk-based screening as cases rise - Healthshots",
+      "published": "2026-11-27T07:30:25+00:00",
+      "summary": "Lung cancer: Doctors call for risk-based screening as cases rise&nbsp;&nbsp;HealthshotsI’m a lung cancer specialist. You don’t have to be a smoker to be at risk&nbsp;&nbsp;The TelegraphCommentary: Lung cancer remains major health concern; awareness is crucial&nbsp;&nbsp;MyRGV.comLung cancer five-year survival rate increases, Aurora Health Care says&nbsp;&nbsp;WBAYPower of early detection: Advanced lung cancer care saves lives in Humboldt County | Health Matters&nbsp;&nbsp;Times-Standard",
+      "sources": [
+        {
+          "name": "Healthshots",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzRsbXdQeWFhM1hNU1Uwb0VieHYzNVgyRkI1RzdWY2M3YnQzcGFvRjJMb3dIbDZjS1RLWUhNTC1YV1FDN2pYY21RWWNIRmZLRHRLT3Y4X0ExcnJHLVkxY0ZrQllrZ0tVR1pwUUk5MVd5VEYxMEhaTVZvcFNidmJ2cm0wN09FSTF2Z0HSAY4BQVVfeXFMTXlXUlVQWmExS0h0MUV6TnlKUVV2Zk9XNERvdG5DVUo1OEhNOG1xMjh3cnNaSmRNMDJ0NHBSR1dtLVpBNDRGMVhZUEo1UVNSc2g2TGl1MzdYdWY5ZVVkUW9rbDYyRVVDZlpSWmNXeWtOVGdfZ3JSVExNVVd5bkxITk9pYVA2NTRLdm9pY2VkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "94c6f3bab95f",
+      "title": "Historic low in measles deaths, but immunization gaps threaten progress - Pan American Health Organization (PAHO)",
+      "published": "2026-11-30T21:18:00+00:00",
+      "summary": "Historic low in measles deaths, but immunization gaps threaten progress&nbsp;&nbsp;Pan American Health Organization (PAHO)See more headlines and perspectives on Google News",
+      "sources": [
+        {
+          "name": "Pan American Health Organization (PAHO)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FoRW9CcGlKSVhLVk1vTEFZYUlxeUgzRmxmRTdBelRqNzJPS2Nqb2NhX0xpUXYzY2d2bGpEb2F0ZlhMTmhvUll3c2hNOXdMWGl4d0VGVTZXZTZWZFU0UlB5UTdRUlJxUDdabmNKd085SlN3eXcwNnVYMG05RGVMQUVyT0psSHE1azJHLWE0MWVwaFVJcV9JbWNmYXY5ald2TXRkMzVn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "655e5d88948a",
+      "title": "World AIDS Day 2026: The 72-Hour Window That Could Prevent HIV Infection - Health and Me",
+      "published": "2026-12-01T00:30:00+00:00",
+      "summary": "World AIDS Day 2026: The 72-Hour Window That Could Prevent HIV Infection&nbsp;&nbsp;Health and MeWorld AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections&nbsp;&nbsp;Hindustan TimesWorld AIDS Day... \"HIV Infection and AIDS Are Not the Same Thing\"&nbsp;&nbsp;스포츠조선Timely ART Treatment Can Prevent HIV From Progressing to AIDS: Surguja Health Official&nbsp;&nbsp;CGKhabarWorld AIDS Day 2026: Can You Share A Meal, Hug Or Workspace With Som",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcHBHR0ZJZ1llRWU5SFhTbmtJYWpiU0dJQV8xOTZSaTNpRDBnaVc2M0pVbEJiM25kT0dVVW1rdXh3UVJtNktUcjNYQm4xZm9OaXphS2ZOd3JyakNjbXBLODlxUktfWTNRc0JFSnJQM1pKSnJUWlIyako4S3M3ZlFNdGtXN1hrWDVYbFgzUEhYQXd3aW1BS0ZvQndwaVZTaU1WTjRZYk1PamVfSU5udjJpcmVueEs5bnVrOEM0dS1LMkhtQjZYRE9kVzJNLXNOZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "58a27c6dacd5",
+      "title": "Roche Diagnostics India launches Elecsys® Phospho-Tau (217P) Plasma assay for Alzheimer's - BioSpectrum India",
+      "published": "2026-11-30T17:48:15+00:00",
+      "summary": "Roche Diagnostics India launches Elecsys® Phospho-Tau (217P) Plasma assay for Alzheimer's&nbsp;&nbsp;BioSpectrum IndiaRoche Diagnostics India brings its single biomarker blood test used in assessing Alzheimer’s disease&nbsp;&nbsp;BusinessLineBlood Biomarker Identifies Early Alzheimer’s Disease Changes&nbsp;&nbsp;EMJStaged Digital Screening and Blood Tests Reduce Invasive Alzheimer’s Diagnostic Procedures&nbsp;&nbsp;Bioengineer.orgHow a brain care test can help reduce occurrences of dementia&nbsp",
+      "sources": [
+        {
+          "name": "BioSpectrum India",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BQNGtQaE1jQTBhRHpyNXh5Vlp2N3JuMXlZQW5qeEZ1eXZoNHBncWQ1RGRHTk9JRThkd0k2NmFBbExsQnlKMFJTMkthejZkQUFHcnBPcGFYcEN6dTZKUWZpeGdXWUg3VEVLUFNGRlBmaTN2UWh1ZlUySl95Z2xRaXcwbVJpVHVXZzItbTk5S3RnbUp1WUgtMGs5Tmx2ZU02d08wNjBpUnJKN1hBT2dRZ2g3S1JwcnFTd05sUHhLdVRSRzNyaTNpUUhDUGVvRDVpRS13?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "72f359116426",
+      "title": "Cancer clinical trials: What determines patient access to new treatments? - Express Healthcare",
+      "published": "2026-11-27T05:55:18+00:00",
+      "summary": "Cancer clinical trials: What determines patient access to new treatments?&nbsp;&nbsp;Express Healthcare'It is really, really important': The push to expand access to cancer clinical trials&nbsp;&nbsp;KOMOCancer Groups Push Clinical Trial Modernization Act&nbsp;&nbsp;WisevoterThis family wanted to try an experimental cancer treatment. Here’s why they couldn’t get access&nbsp;&nbsp;KTBS 3",
+      "sources": [
+        {
+          "name": "Express Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXpTWlBLRUpDbmlLZ09JRWdfLXhwR05YTWRoekJJU1ZHWU9VdTZiZi1VREpndldfNXhfS3FPYWpUZFhJTDZlVkRiSnNfQnhrZDQtTlR2b1NDa3c5MTFQNjBLT0V0aFNJVVZNbGxTQlZZdV9kaGRSVmhvWkhCSkVLQnJLNmlPV25CUVpSLUU4RUdYZU14cEhqeV9DbjBKVWJ2U2dBWDFJZHMtbGZoSkdGQWJEUng4cWRl?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e1368a5896c6",
+      "title": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders - Medscape",
+      "published": "2026-11-30T02:11:51+00:00",
+      "summary": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmhtLWVOeGZneWVyT1JxVXlhTjhuNHBuY3lid0loVGVKeHczMzRXVkFOQlQtX0xwWFJRMFdYR1p3aDJoeHdITmVMSVQ1R2Y3Q0tvcE5ZcHdWRFRvYWF1QjdjMllVakd3ejNhNkc3d0w1UWtNNVhZR1M2ZmRMVFI5dVlSemJpa1oxUHh6THdqZWNEbzRHMXFsYlkyQ2Z1WnRSeTdqajBrM3dMVV80cXJR?oc=5"
         }
       ]
     },
@@ -64,158 +220,14 @@
       ]
     },
     {
-      "id": "148ca5d17b86",
-      "title": "Schizophrenia was never just a brain disease - Psyche",
-      "published": "2026-11-30T11:00:00+00:00",
-      "summary": "Schizophrenia was never just a brain disease&nbsp;&nbsp;Psyche",
+      "id": "7c169bf67753",
+      "title": "Calcium isn't just about bones. What about your mental health? - News-Medical",
+      "published": "2026-11-29T23:34:00+00:00",
+      "summary": "Calcium isn't just about bones. What about your mental health?&nbsp;&nbsp;News-Medical",
       "sources": [
         {
-          "name": "Psyche",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b35f714f6a11",
-      "title": "Alzheimer's may impair brain flexibility before memory loss, study finds - BusinessLine",
-      "published": "2026-11-30T02:58:48+00:00",
-      "summary": "Alzheimer's may impair brain flexibility before memory loss, study finds&nbsp;&nbsp;BusinessLineMemory loss may not be the first warning sign of Alzheimer’s&nbsp;&nbsp;Science DailyThe Alzheimer’s sign that shows up long before memory loss revealed&nbsp;&nbsp;The IndependentTeam finds earlier signs of Alzheimer’s&nbsp;&nbsp;FuturityMemory Loss May Not Be The First Warning Sign Of Alzheimer’s, New Study&nbsp;&nbsp;Times Now",
-      "sources": [
-        {
-          "name": "BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2lManNuUFVITWNWSDYwdUx0Wk9KSHh1aEJKRVpOZUtBOWpOZXlaWWlNUV9ZRU9oWGNXTXRfdDhicnR0OG5BTDdnWXBVcmVSWGduOWhOUVdxM3lTZEV1WnZNMXl6c0h6cmhwMW1IV0ZQSi1RLWpNT3RWRWpZa0FpS21nQUR4aWEwREVXTDBOdWpWMlJIN2NUVW82OGhGOHdnYjRjSWE1MEVxUFdGcXVvWlRVRWdwUXB1MzVIMzJDMENrZU9DRVZ2Ny11R0RLT0xtOFhzRElXTGp3NmtPZ0p30gHmAUFVX3lxTFBJTkgwMXlHM3RLMllBcHFlSE12a0dfTElyMUxOUjRiblJFUmhoWlk4cnhCcW10QVBRNlVXMGJfMnM1WEZtMnhtRTdIbjRrRDY1RjREa1lZUjkyQnEzZlpWSm9DVUFhaWRmVFc3dGt5Qzk3U2NfS2hQd1EwMjAxWjl3Vmg3bHBOM3R1NlRkZXBCc1hzY3BqV2JoQW5kUWVFWmQ1S2FrSF9MazVIaFpCU2UxRlZ6UzJvMUplUDBwX2FlTGtvcXhmM3V5NnZsbFdMREZsc3l4MVZWblNHTlRPbTlwbEZsSTN3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "55ed78583acb",
-      "title": "Pakistan measles cases rise as WHO warns of vaccination gaps - The Hindu",
-      "published": "2026-11-29T07:12:45+00:00",
-      "summary": "Pakistan measles cases rise as WHO warns of vaccination gaps&nbsp;&nbsp;The HinduHistoric low in measles deaths, but immunization gaps threaten progress&nbsp;&nbsp;World Health Organization (WHO)Thousands of children infected: Why Pakistan is failing to contain measles&nbsp;&nbsp;The Times of IndiaMeasles deaths hit historic low, but US, Mexico and Bolivia lose elimination status&nbsp;&nbsp;Welcome to the United NationsAs measles surge in the U.S., global numbers continue to drop&nbsp;&nbsp;Scie",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFdtdDA5YWRWR2NRNU9ZbWd6MWp3UTlvOFp1SXZyUWpmWVhRbGtybmViOXRYb3RZMDdaRFFPYWRhb1lLREVZanVpR1Yxbk5La2tMenk3ajZMdTdxSUt5elBMa1VGVkFrNmhfTU8wMThaWE44UFVwODFmdUxOTlU3bFl4TEQ5aE1OU1YyUmNUTS0tVE9zclFlZkZOY1N5YlhVX2NKTE4xS3pTZVUxUDlnS1dDQnpJRTNtZFgzRS02TGpEQdIByAFBVV95cUxQWVlWVjBfWEVxTnF3RnNFYUJrb3U3ZHJNNnBZT3Z5YU01SXRfSlUzYUN3eEJ5Z2ZfUTI0Rmx6QlRUa0VBUW9RT25mZnJyTnc5QS1XMnQ2WEF5eVc4eU45MHU0V1JMTTYtZm15WDAwb2E0XzdyQkRFSmZUSm83MzBCczVJdDhvVGVZcXU2NkpKX3FlTmprSllFZXM0R09DaUU1Rzk4TldaVVJMbkJMaTRsdEcwU0pDVFJCZ2dGQ0ZUYnptSFNqazZUYg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e1368a5896c6",
-      "title": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders - Medscape",
-      "published": "2026-11-30T02:11:51+00:00",
-      "summary": "New Electrode Could Aid in Vocal Rehabilitation, Voice Disorders&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmhtLWVOeGZneWVyT1JxVXlhTjhuNHBuY3lid0loVGVKeHczMzRXVkFOQlQtX0xwWFJRMFdYR1p3aDJoeHdITmVMSVQ1R2Y3Q0tvcE5ZcHdWRFRvYWF1QjdjMllVakd3ejNhNkc3d0w1UWtNNVhZR1M2ZmRMVFI5dVlSemJpa1oxUHh6THdqZWNEbzRHMXFsYlkyQ2Z1WnRSeTdqajBrM3dMVV80cXJR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "db8c2c065ba5",
-      "title": "Ebola Death Toll Tops 6,000 in DR Congo’s Worst Outbreak on Record - Tasnim",
-      "published": "2026-11-30T08:56:21+00:00",
-      "summary": "Ebola Death Toll Tops 6,000 in DR Congo’s Worst Outbreak on Record&nbsp;&nbsp;TasnimEbola deaths in Congo exceed 6,000, government data show&nbsp;&nbsp;The HinduEbola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate&nbsp;&nbsp;AP NewsUNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026&nbsp;&nbsp;ReliefWebAs Ebola spreads in Congo, faith leaders reach communities health workers struggle to access&nbsp;&nbsp;Anabaptist World",
-      "sources": [
-        {
-          "name": "Tasnim",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGx2SmR0Q1JYMWRxZm1mSENUQk12OERlTXJMMzUwcXpTTS1EYzVSaXNLRVpjMk9oVThNVGRpWXFGMGhRZ1UtRGxqLUh4Y1ZoU2p2THliWjlZRm5rd2tGYmVxTUZKc2N3a2JINFkzUGp2VzIteXEzTkRJZWl5am8tZm8ydG9Fc2p0T1FXUDQ1RWVyYUZQTjA3Wi1McVpkTmFoSFNzWWNiM3NBcmxQUG43SVctVU9xcDZNYnRR0gHAAUFVX3lxTE9YOGFvTm1vMTJnMzhOakRCT0NRMUs3cnhQMjZBajJfRV9oWExMVlRyMW5CN2tkblE4ZHdieGliaWt6VWdHM0YyZDF6dDlJUUJkWVJXbGJKTWl3bm1ibWh3Vjl5NnVpR2g5OGZiRkozQTV1TUxMaXg2bVVXZUdjR0ZSc1Y2YkFYZ0h5UzFWR0RXMktpTEg0N0V2bExubVhsNjVUSjNkcUlucVBBV3Ffck1jSHQtVDJHV205YzdNZGNMeA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6472b45169f7",
-      "title": "Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker - Pharmabiz.com",
-      "published": "2026-11-30T12:23:57+00:00",
-      "summary": "Roche sets new diagnostic standard in Alzheimer’s Care in India with US FDA- approved blood-based biomarker&nbsp;&nbsp;Pharmabiz.comRoche Diagnostics India brings its single biomarker blood test used in assessing Alzheimer’s disease&nbsp;&nbsp;BusinessLineSequential digital cognitive screening and plasma biomarkers for detection of Alzheimer’s disease&nbsp;&nbsp;NatureHow a brain care test can help reduce occurrences of dementia&nbsp;&nbsp;WBURStark neurologist using blood test to screen for dem",
-      "sources": [
-        {
-          "name": "Pharmabiz.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EcDRaS1RwbU4zaVNvcGFMVTBBZEJwa0hMWVdtUzJQSG5tU0MxTVQ1dF9OWFJ1YWd2Z0w3bENWTElMR2psakNDYjZqOHlFS2NsTVNPTmM3dTJNa25MeU9oeGJmMjhsWEN1Uks4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c3e9e6e538a9",
-      "title": "Plasma p-tau217, neurodegenerative and cognitive trajectories in early Alzheimer’s disease stages - Nature",
-      "published": "2026-11-28T17:47:14+00:00",
-      "summary": "Plasma p-tau217, neurodegenerative and cognitive trajectories in early Alzheimer’s disease stages&nbsp;&nbsp;NatureAmyloid Measurement Methods Differ in Links to Brain and Cognitive Outcomes&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbUtGR25xamQteHhvVEZmQTI1ZEVlTWtwVFp4cTE0U2Z2Sm9mQklpQnEtR2R0U0xPTEpqdHY1Vk1NMF9iTFI4TEdWaXFzZ0ZlZWtlVUdnbzRMZEV1ODZn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "94466eaac8c5",
-      "title": "Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds - Livemint",
-      "published": "2026-11-30T14:11:34+00:00",
-      "summary": "Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds&nbsp;&nbsp;LivemintRecord Gold Prices Are Fueling Deadly Disease Outbreaks&nbsp;&nbsp;The New York TimesIllegal Gold Mining Fuels Malaria and Tuberculosis&nbsp;&nbsp;WisevoterGold prices are booming. An unexpected health crisis is growing with them&nbsp;&nbsp;Cleveland.com",
-      "sources": [
-        {
-          "name": "Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "619b74ea003d",
-      "title": "Nanoparticle Allergy Vaccines Offer New Treatment Potential - EMJ",
-      "published": "2026-11-29T15:02:22+00:00",
-      "summary": "Nanoparticle Allergy Vaccines Offer New Treatment Potential&nbsp;&nbsp;EMJ",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV1VjOUZFMllGVHFINnJzZ2dkMUhjcDI3a05qdlJpT2RQY2JRS1J1OGxCWm9NSGhHZzFldkRsWXFNRFpXVl84Y0k5OWhqSnFNbVJacDBIaHZIcTFRMk81d2lYeU9FbmNsMjJPc19xMHFpeUFZZ3MweFVCazA1T1RCYkVnTlFWMlZuRFUzUl85dnNXeTRZUURqRC10TUFPQkdrZVdVdjJiZEdOUWcwZWNSMA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "da015e2eb44e",
-      "title": "Importance of Preventive Healthcare for Sustained Wellbeing - India News Network",
-      "published": "2026-11-30T07:10:50+00:00",
-      "summary": "Importance of Preventive Healthcare for Sustained Wellbeing&nbsp;&nbsp;India News NetworkWhy India’s preventive health conversation must shift from lifespan to healthspan&nbsp;&nbsp;Express HealthcarePrevention: The True Dharma of Healthcare&nbsp;&nbsp;The Indian EYEWhy Preventive Healthcare Matters Even When You Feel Healthy&nbsp;&nbsp;Hindustan TimesIndia's Shift Towards Preventive Healthcare: Why Awareness Isn't Yet Translating into Action&nbsp;&nbsp;ANI News",
-      "sources": [
-        {
-          "name": "India News Network",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmxvd0pUX2xJS1lSd1QtTkp2NmFqS0lqR3dxR3Q0SS12Uk8zWk5QQm5HR3R1RGhaRVJBUGdtbTRBQlR6RGw1aEh5czZHMW5mUkxhR2ZnY1laVzZNZ0tLTDZWdDlKN1ZaX3FhR0RFMkJScVdwSXJqSmtFM3RRd2xxYzRSbnpqS01md21xNzE1ajhKWXIyaUptaWh4MHdGdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0e5f16b69630",
-      "title": "Run, walkathon spread message on recognising stroke symptoms - The Hindu",
-      "published": "2026-11-29T14:12:12+00:00",
-      "summary": "Run, walkathon spread message on recognising stroke symptoms&nbsp;&nbsp;The HinduManipal Hospital’s BE-FAST creates awareness on stroke-readiness&nbsp;&nbsp;Star of MysoreBE-FAST Initiative Promotes Stroke Awareness in Mysuru&nbsp;&nbsp;India News NetworkFrom slurred speech to an uneven smile: Doctor shares mini-stroke warning signs and when to call an ambulance&nbsp;&nbsp;Hindustan TimesHealth experts highlight how anyone can get affected by stroke&nbsp;&nbsp;Mid-Day",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "29a88cb5bd88",
-      "title": "High adult blood sugar linked to midlife cognitive decline - The Shillong Times",
-      "published": "2026-11-27T01:38:15+00:00",
-      "summary": "High adult blood sugar linked to midlife cognitive decline&nbsp;&nbsp;The Shillong TimesStudy Links Rising Blood Sugar To Poorer Memory And Cognitive Decline By Age 55&nbsp;&nbsp;NDTVAcute Hyperglycaemia May Impair Cognition in Diabetes Type 1 and 2&nbsp;&nbsp;EMJRising Glucose Levels in Early Adulthood Linked to Midlife Cognitive Decline&nbsp;&nbsp;Technology NetworksThis \"Normal\" Blood Test Result May Be Hiding An Early Brain Health Warning&nbsp;&nbsp;Yahoo Health",
-      "sources": [
-        {
-          "name": "The Shillong Times",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFdQZWZnSWpaTzNyMThVMmJjbDg2UEhxXzNTYXNSS0R1UHhOaTItdjM1TnRZY2dCelp3LXNyRG5CN2ZiVmFJYlREc0dmNFJzRk5zMmxFMVVmcnFuMk1mQ29HRUxHdU1NMUtVUVFrbmFJcnhsRXFiSXlJS1htYVZ2OUZZX3BoNDI5aGpEMEZnb1Jld21kLWJQUUxpMWtHYVNq?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5aa76be3e03a",
-      "title": "Half Of Long Covid Patients Struggle With Dysfunctional Breathing 4 Years Later, Study Finds - NDTV",
-      "published": "2026-11-27T08:15:15+00:00",
-      "summary": "Half Of Long Covid Patients Struggle With Dysfunctional Breathing 4 Years Later, Study Finds&nbsp;&nbsp;NDTVHalf of adults in long COVID study report difficulty breathing 4 years later&nbsp;&nbsp;Medical XpressLong Covid: Breathing difficulties persist four years after diagnosis, study reveals&nbsp;&nbsp;Deccan HeraldLong COVID Breathing Issues Persist 4 Years&nbsp;&nbsp;Respiratory TherapyLong COVID: Half Of Adults Report Breathing Problems More Than 4 Years After Infection, Study Finds&nbsp;&n",
-      "sources": [
-        {
-          "name": "NDTV",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUpRZ2JhMWNyeDFyS3BoN0NCQjhHZkVJYWNreW5RVEJGZnVWb3ZIX01RLW12czBwZUVOWGlZNzVnNlJObkxvVzlQQld1UkVPTWo3bnF4OGRZdXJyZUVXREZZN21XMUZydzdtNVl1d2VJQ1RmMjFXVFdBWXdWMS1JSzZZX0tFZEFBcklWamtYTFRYRTdTNlR0VXdjWGFaenRoV21oZFZxeG42ck40Mm93cks0aVJJZUc2a1haNk8tNjRwMFR6bGp3?oc=5"
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX19yLVJVMHl0d1E0MHZhMm1fLVByWW1RTHRTWl9sZllLelpIbmtMUXdHZjViTXpBNmxTSTl1bnV3UUFVSE9DLTNYLUtwWm1RNi04Z24xSUlHeUhEU3hkRFktMk1sM2dQNmNFUVdIVkZxTzhnRTdkVE4yMGJhUUNaYVhVd3VVZ2pMU2daQmQyWjROeExmelNiTnVHa2xVc2NaeE1pRWFoYUVmaFk?oc=5"
         }
       ]
     },
@@ -232,38 +244,230 @@
       ]
     },
     {
-      "id": "d4a01d62a4e9",
-      "title": "Combination EECP and HBOT Improves Cardiac Function, Functional Capacity in HF - HCPLive",
-      "published": "2026-11-30T17:02:20+00:00",
-      "summary": "Combination EECP and HBOT Improves Cardiac Function, Functional Capacity in HF&nbsp;&nbsp;HCPLive",
+      "id": "92026709f61e",
+      "title": "Kidney disease often goes undetected even though there are simple tests for it - The Straits Times",
+      "published": "2026-12-01T03:33:00+00:00",
+      "summary": "Kidney disease often goes undetected even though there are simple tests for it&nbsp;&nbsp;The Straits TimesKidney Disease Goes Undetected in Millions&nbsp;&nbsp;WisevoterFoamy urine or puffy eyes after waking up? When these everyday changes could be a warning sign that your kidneys need attention, doctors explain&nbsp;&nbsp;The Times of IndiaDiabetes silently damages kidneys for years: One yearly urine test can catch it early and help prevent dialysis&nbsp;&nbsp;The Times of India",
       "sources": [
         {
-          "name": "HCPLive",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcENRRmlPQkpIODZtTGlOOXhHeV9FZTZIT3NyNlNiWE5ZcFNYcTEwTjBvZHBhWmRhMGZ0WEFpdFMxbGNqbXRTcjRsbG1zUlQ5R25wbTh0UGFPSDNtU0tmQkpNWDFrQXBfZ0VxTV9mSzBTeXZQVm5ueXZ4eWdDNGJNSjVpdWJ3RUhYSnkyVDgxV0xJbTdURDZRTWhXLWRrWldIZkc0cFZ2SHhkZw?oc=5"
+          "name": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUhSV01rWllYcWNEallRNl92UEFEMnVNX0g1VGVDNTRLZ2U2Vmt4amNFSnJ5QVY0b3U4MVJxVEt6UkFsZy1iVDU5d0NENDNpUkdJeHIyV1ktWjkzVnFOUF80cmh6YXl6Q0ZQZ09TT083RW5lNGpSVy1jUkg5d3lDUlRmNHJYV2EydVNoUThjNExvNGFWVTBpUW0yamdoeWdleHprZ0tERkFHRE5VRGtzaEV3?oc=5"
         }
       ]
     },
     {
-      "id": "01683f1c4aac",
-      "title": "Why Are More Women Giving Up Birth Control Pills? - Наша Ніва",
-      "published": "2026-11-29T15:32:10+00:00",
-      "summary": "Why Are More Women Giving Up Birth Control Pills?&nbsp;&nbsp;Наша НіваComing off the pill: Why it's no longer the automatic choice when it comes to contraception&nbsp;&nbsp;BBCI am staunchly pro-choice – but abortion statistics in the latest sexual attitudes survey shocked even me | Zoe Williams&nbsp;&nbsp;The GuardianProportion of women who have had abortions almost doubles in Britain’s poorest areas&nbsp;&nbsp;spuc.org.ukDecline in women using hormonal contraception, national survey shows&nbsp",
+      "id": "32ac3768805b",
+      "title": "BE-FAST Initiative Promotes Stroke Awareness in Mysuru - India News Network",
+      "published": "2026-11-30T07:10:50+00:00",
+      "summary": "BE-FAST Initiative Promotes Stroke Awareness in Mysuru&nbsp;&nbsp;India News NetworkRun, walkathon spread message on recognising stroke symptoms&nbsp;&nbsp;The HinduManipal Hospital’s BE-FAST creates awareness on stroke-readiness&nbsp;&nbsp;Star of MysoreWhat stroke survivors should know about preventing another stroke&nbsp;&nbsp;KEYEFrom slurred speech to an uneven smile: Doctor shares mini-stroke warning signs and when to call an ambulance&nbsp;&nbsp;Hindustan Times",
       "sources": [
         {
-          "name": "Наша Ніва",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jTF9iWHZOWGJza1RiVFFqV3IwWl9XM1laemdxUlR3M010bHh1UzFNcGVfUzdrM1FCZjFCSk9hU0RNa1plVlHSAUtBVV95cUxOYmE3RnczQ3FsWnZ1MjltRmVrWUNJMWFhSHhZM2IyejY0VE5OcFZJUzlPVEV4S1prVUo0T252QmtDekhJMWt0OUhTSDA?oc=5"
+          "name": "India News Network",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5"
         }
       ]
     },
     {
-      "id": "0a11c5b8d57a",
-      "title": "More girls receive HPV vaccine in Kozhikode district - The Hindu",
-      "published": "2026-11-29T14:56:57+00:00",
-      "summary": "More girls receive HPV vaccine in Kozhikode district&nbsp;&nbsp;The Hinduৰাষ্ট্ৰীয় এইচপিভি টিকাকৰণ অভিযানক প্ৰশংসা প্ৰধানমন্ত্ৰীৰ&nbsp;&nbsp;NarendraModi.inAssam achieves 97.2 per cent HPV vaccination coverage, says CM Himanta Sarma&nbsp;&nbsp;TripuratimesWHO Applauds India for Administering Over 10 Million HPV Vaccines&nbsp;&nbsp;India News Network",
+      "id": "218941df320f",
+      "title": "Vitamin B12 may be far more important for healthy aging than we thought - Science Daily",
+      "published": "2026-11-30T11:58:23+00:00",
+      "summary": "Vitamin B12 may be far more important for healthy aging than we thought&nbsp;&nbsp;Science DailyThe next battery breakthrough could come from an unlikely source: Vitamin B12&nbsp;&nbsp;Deccan HeraldScientists discover previously unknown roles of vitamin B12 linked to metabolism and ageing&nbsp;&nbsp;Mid-DayWhy Vitamin B12 May Matter More as We Get Older&nbsp;&nbsp;The Animal Rescue Site",
       "sources": [
         {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVV5dGpYNC1HekJNQ3Qyc3ItMWM2cEFDVnctWU5KOWdTbnpVR0hDTWtCMjluM1ZGclliZmVJMTlQZnlodjVKN09INmhoMHFVOVdQWFY1ZlN0YjFiS283X1lsUUpSNFQxanROU3JKdHBSUkd2UTR0Yk5EUlk3Qkx6V09Rbm93Skt4RTd2MjNJdkwxSDJnUnZKeDVuUnNuVUl4dVl5TXZROGx1WHhsSERONG04d1VXdE5FeFHSAcABQVVfeXFMTjdjSFh2WEtNMFhzcXlod04tTWF6cDVGQ0FFbktaTTY1NThFRTc1SE9zTlNidDFjOGplM1llRzQ3LU8tM29BYV9yYTlKRDQ0akxmN2pEN0Rhbkk4dkl3ODdfbnNrNG8wdVJ5clF2M2U5NjVqbWNENjRwTGVkUXpiUDlqVkc0b24wUmttT3ctWTM0SGlFN2l4WmpQbUpiRUtyOE1ta0lpU2FnSUhCWjJ4cEVjdlQ0c1I4a3RLYXBiQXI0?oc=5"
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16TXZmSjBtRTBZanlIbXlJaGh2SXI2X012WHY2amM4eXhtLUVsTjdKVWpNSHJRSGU2SmNNcXJEYXduY290STlCWjl6YnpYSTdnZDV2WlhVaXVyalpkdmFHeGlhNXJJdzhhcF9Ncm1qdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c5fb5c1c2aab",
+      "title": "Pregnancy alters the brain’s waste-clearance system for years after birth - News-Medical",
+      "published": "2026-11-30T17:08:00+00:00",
+      "summary": "Pregnancy alters the brain’s waste-clearance system for years after birth&nbsp;&nbsp;News-Medical'Pregnancy Brain' Effects May Continue Two Years After Delivery&nbsp;&nbsp;Radiological Society of North America | RSNAPregnancy Alters Brain Waste Clearance for 2 Years Postpartum&nbsp;&nbsp;Neuroscience NewsMRI shows how pregnancy reroutes brain fluid flow&nbsp;&nbsp;AuntMinniePregnancy Brain Changes May Persist For 2 Years After Birth&nbsp;&nbsp;U.S. News & World Report",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzRycy1xSllId1ZDR01CMVNJaFUxdXFKbVR2enpSWmFfRm96VFZfZE1LeDhialpiRHFUUmpDT05LRW45aHlkaUNPY3J6Zjd6QnRNenhsODlxeVJ5dDI0M3YySzNfLVVTdy1LUTVvZnByU1Ywa3B2aWplbzBoVFlxWDRHQTRnNmpRV1N2a2oyTUhOY2dXQ25kcHFLNEQ2NTh2ek5icXIyd0NhOHVCX1kzb0E2STFiNWtJY2Jma05ZcVZJa0NX?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "da015e2eb44e",
+      "title": "Importance of Preventive Healthcare for Sustained Wellbeing - India News Network",
+      "published": "2026-11-30T07:10:50+00:00",
+      "summary": "Importance of Preventive Healthcare for Sustained Wellbeing&nbsp;&nbsp;India News NetworkWhy India’s preventive health conversation must shift from lifespan to healthspan&nbsp;&nbsp;Express HealthcareWhy Preventive Healthcare Matters Even When You Feel Healthy&nbsp;&nbsp;Hindustan TimesBusiness leaders urged to prioritise personal health as preventative screening gains importance&nbsp;&nbsp;Ticker NewsIndia's Shift Towards Preventive Healthcare: Why Awareness Isn't Yet Translating into Action&nb",
+      "sources": [
+        {
+          "name": "India News Network",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmxvd0pUX2xJS1lSd1QtTkp2NmFqS0lqR3dxR3Q0SS12Uk8zWk5QQm5HR3R1RGhaRVJBUGdtbTRBQlR6RGw1aEh5czZHMW5mUkxhR2ZnY1laVzZNZ0tLTDZWdDlKN1ZaX3FhR0RFMkJScVdwSXJqSmtFM3RRd2xxYzRSbnpqS01md21xNzE1ajhKWXIyaUptaWh4MHdGdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ed788fb93f7b",
+      "title": "World AIDS Day: We’re living in the golden age of HIV science and squandering It - American Council on Science and Health",
+      "published": "2026-12-01T05:00:00+00:00",
+      "summary": "World AIDS Day: We’re living in the golden age of HIV science and squandering It&nbsp;&nbsp;American Council on Science and HealthHetero close to securing Indian approval for generic Gilead HIV-prevention drug, sources say&nbsp;&nbsp;ETPharmaLenacapavir: Uganda and Zambia lead rollout of low-cost HIV prevention jab&nbsp;&nbsp;BBCScientists have cracked HIV's hidden hub — two Lenacapavir shots a year can block the virus&nbsp;&nbsp;DW.comFreddie and Clinton Health Access Initiative’s “PrEP Onwards",
+      "sources": [
+        {
+          "name": "American Council on Science and Health",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1FFem4wcHF6VjFCeFBVaTg1Z3p0NFc4OEF5VTY3ek5ZOUdMcmR6RFc1VklVUlNPSS1oaVdSMlZLU3hsdjdGR3p0R3NkNkpzRjJBZjlGY0dqbndPVW5GLXkxTTZlOXNNX0lmcEVPUHpibmZma0ZnRXFmMU9vdmYtYV9FTE5qdGRNMktXS29pY190eklmX0lzOXYtLU5sUTVsbWExSDV3ZUs4VU1yRjRkWg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "42e74a06862a",
+      "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research - Pharmabiz.com",
+      "published": "2026-11-30T09:09:52+00:00",
+      "summary": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research&nbsp;&nbsp;Pharmabiz.comEbola deaths in Congo exceed 6,000, government data show&nbsp;&nbsp;The HinduEbola Deaths In Democratic Republic Of Congo Top 6,000: Health Authorities&nbsp;&nbsp;NDTVEbola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate&nbsp;&nbsp;AP NewsUNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026&nbsp;&",
+      "sources": [
+        {
+          "name": "Pharmabiz.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KUkNkSFRXRGJ4OEtLR0U5OG55QzUtRmtpbXBUQjFGeEJFOHM0dWFJQlJRU2dRTW9fcWNJVFBFU09USHNsNzJpdS1abUl5QzlrZlRfY3ZTaWNncUh2emZkWGdmOFFwYjF6Y3c4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "148ca5d17b86",
+      "title": "Schizophrenia was never just a brain disease - Psyche",
+      "published": "2026-11-30T11:00:00+00:00",
+      "summary": "Schizophrenia was never just a brain disease&nbsp;&nbsp;Psyche",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "928596753832",
+      "title": "Why respiratory infections tend to rise in winter and how to protect your lungs - The Times of India",
+      "published": "2026-11-30T08:01:00+00:00",
+      "summary": "Why respiratory infections tend to rise in winter and how to protect your lungs&nbsp;&nbsp;The Times of IndiaGP explains why so many people get sick at this time of year&nbsp;&nbsp;The IndependentWhy cold and flu affects more than just our health&nbsp;&nbsp;Reckitt.comFlu and other winter viruses can hit older adults harder – here’s what you need to know&nbsp;&nbsp;The ConversationCan cold weather make you ill?&nbsp;&nbsp;Patient.info",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPREZCY2FBT2dpcGtsSGQ1cDl3aThLUEZMS1FlYnV5aXNnQVpYeXRrUTBfZXR2bFl4VzhDem1ieG10V1YxVk9oTEFUblBjUTNVVTNpbHNIZVhTLWswUU5lUU9UU2F3QVVSZl85SGE0aHhpRm5hSGJLUHJqQlFHMWx5NldoaVJGd2ZhM1RtOHN6Z0hmZUItYmVGLXQtUFJ6anl3TVV2M1NaUzdBcWtCTDh6Vlh3QjNRdmd5N1phbVRYS0t0SjVJUm1sSHV6c0pRbmpQNzdFLWhVbmdKaTByTlFhaDRXZ0JGUDQ3b1BfVnFR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b6fd2caaf96d",
+      "title": "Comparison of the Number of Organ Dysfunction (NOD) Score With Established Severity Scores for Predicting Clinical Outcomes and Healthcare Resource Utilization in Acute Pancreatitis - Cureus",
+      "published": "2026-12-01T07:15:21+00:00",
+      "summary": "Comparison of the Number of Organ Dysfunction (NOD) Score With Established Severity Scores for Predicting Clinical Outcomes and Healthcare Resource Utilization in Acute Pancreatitis&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMTh1Zzh0TjhPM0dIN3IwOExvbzNfZkR4UnVMZXJ1a3ZyUEVDTXFhUjNLWmduUXFrV3loQzBrMWRyejRTNnJsbU1nazZocTlEZmlubU12aXN3ZUYweVhmRUdCZlctcEJnNVR1aWhRaGRMRThCVmt5cnQ1eHlRXzhBM1paVE85cWxiZ0l1eHBLaHdwY2pONUZ3b1BudmRFVXE5RjJBeFd0OUt3VTlZV2E0LTF6bEx6QWpHQVYyRUpOUEk2cmtOUkJMN0NpYWRrMjg2aUJSTEdwZHJpVWl1bnJGUnc4NDhocW1LUGJJX0NlclBTQ1Z0NnowYjRSVU81V2VMeko0NFN0ZVh3Wmw1Q0dpZ29KQUhkZXQ3TG9WOUZvWGtWVWhzN3o2a3M5VDgzNlNyajRtSFpabG1GWFRTeks4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "122b562453ba",
+      "title": "Beyond needle-sharing: Unprotected sex drives 75% of new HIV infections among Mizoram youth - Deccan Herald",
+      "published": "2026-12-01T04:53:11+00:00",
+      "summary": "Beyond needle-sharing: Unprotected sex drives 75% of new HIV infections among Mizoram youth&nbsp;&nbsp;Deccan Herald‘Sensiari II’ awareness film to throw light on changing pattern of HIV transmission in Mizoram&nbsp;&nbsp;ThePrintOver 85,000 People Tested For HIV In Mizoram Between April And October 2026&nbsp;&nbsp;NDTVMizoram records decline in new HIV infections, cases fall to 1,628 in 2025-26&nbsp;&nbsp;m.nenow.inMizoram Reports Declining HIV Cases, 85,479 People Screened in Seven Months&nbsp",
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2tyVGdOU0x6dTlKN0tIMEtlMmo5V3QycDVxejFpbGp6YlBUQUMtMUgzQU1aVktaU1dLSURQVnRNaFNDNWw5Q2hRYmZJSHRYelhBaklGczBWbVV4NFVXOFR5QWJ3V0VmQVRpeHRKWEpHY0lwdXlqZVRMMk91bUNWSHhaR3g2MlFMcjFBbXdkYzM4UFdGUkJGSDRqcGFBcXhNVzdreTRWQnVsOEEwN2NfR1JnX0J2WXVqVkxMbzZyWjJoX0VjbE1yYVRHQTNsZTh6YkFEby1RUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "608844c80a78",
+      "title": "Chemotherapy vs Immunotherapy vs Targeted Therapy: How Are Treatment Decisions Made? - webindia123",
+      "published": "2026-11-30T10:41:23+00:00",
+      "summary": "Chemotherapy vs Immunotherapy vs Targeted Therapy: How Are Treatment Decisions Made?&nbsp;&nbsp;webindia123",
+      "sources": [
+        {
+          "name": "webindia123",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90N2IyYm1PWVpvSW93dXhpa3A5ZkJ4dDdZa3lNUDhZbXByN1g0YzMyNXJLVWdHN3FxUVBUWFJXV0o5aUd1RU1YMkJ1TFRCSHc2aUZ2dWltaWdjbkZuU3BXZ0NtR1NkRlM4LXV2QkdoSWRWQmhMMWdWYW4wSjBzUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a2f614655d7f",
+      "title": "A single injection could help stop osteoarthritis in its tracks - Science Daily",
+      "published": "2026-11-30T10:28:23+00:00",
+      "summary": "A single injection could help stop osteoarthritis in its tracks&nbsp;&nbsp;Science DailySingle Injection May Help Protect Cartilage and Slow Osteoarthritis, shows Nature Study&nbsp;&nbsp;Medical DialoguesBreakthrough That Restores Aging Joints May Help Treat Osteoarthritis&nbsp;&nbsp;ScienceAlertStanford team regrows cartilage in older mice by blocking 15-PGDH&nbsp;&nbsp;NewsBytesRegenerating Cartilage with Skeletal Stem Cells&nbsp;&nbsp;RegMedNet",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7fd21583f15b",
+      "title": "Long Covid: Breathing Difficulties Persist Four Years Post-Infection - India News Network",
+      "published": "2026-11-27T08:00:35+00:00",
+      "summary": "Long Covid: Breathing Difficulties Persist Four Years Post-Infection&nbsp;&nbsp;India News NetworkHalf Of Long Covid Patients Struggle With Dysfunctional Breathing 4 Years Later, Study Finds&nbsp;&nbsp;NDTVHalf of adults in long COVID study report difficulty breathing 4 years later&nbsp;&nbsp;Medical XpressLong Covid: Breathing difficulties persist four years after diagnosis, study reveals&nbsp;&nbsp;Deccan HeraldLong COVID Breathing Issues Persist 4 Years&nbsp;&nbsp;Respiratory Therapy",
+      "sources": [
+        {
+          "name": "India News Network",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDZCX3pTUkpYV0FERUdMWU1CXzVUMmp5YVI3WXFvUTlCQ2g0VVlYN1h5dmJROUxOZ0pJNzdfN19JVWh6b3RRbVRTNnNvYTVESzhIakF2OXZ3UHpyZ2xUSnAyelJjM0k2aVNtaWhzVWE2WU5vRzIzMU1PakpsRi1QRHNTNXI0em9WMGh2b2ZsQmc4SEpqbXB6cUdrdU1ZNUd0X3cwQUtic0lUc1NhWWh3bU5R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "058abedff320",
+      "title": "World AIDS Day 2026: Can people with HIV date, get married and have children? - شبكة تواصل الإخبارية",
+      "published": "2026-12-01T03:17:05+00:00",
+      "summary": "World AIDS Day 2026: Can people with HIV date, get married and have children?&nbsp;&nbsp;شبكة تواصل الإخباريةSee more headlines and perspectives on Google News",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bW9FSXRBQ2pnMXZHMWM3LU02c2ZmSVdSMnFJMXNUdzNPQU05aXdPcW9lZlRqaURJYTRub0lvMFRlRjZBUkZ5bkw1d2N4Um1Fd1dj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "12814c48d149",
+      "title": "Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First",
+      "published": "2026-12-01T01:32:08+00:00",
+      "summary": "Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked?&nbsp;&nbsp;The South FirstTurned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his doctor before putting it off for another year&nbsp;&nbsp;The Times of IndiaPSA Screening at 20 Years: Fewer Deaths, but More Overdiagnosis&nbsp;&nbsp;The American Journal of Managed CareAmerican Cancer Society updates prostate cancer screening guidel",
+      "sources": [
+        {
+          "name": "The South First",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e4165b4e7d7f",
+      "title": "That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and - The Times of India",
+      "published": "2026-11-29T09:30:00+00:00",
+      "summary": "That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and&nbsp;&nbsp;The Times of India'There is hope on the horizon' - Plymesser raises pancreatic cancer awareness&nbsp;&nbsp;Oregon ObserverPancreatic Cancer Warning Sign: Why Can Jaundice Appear Without Any Pain?&nbsp;&nbsp;OnlymyhealthDoctors urge early screenings to catch pancreatic cancer&nbsp;&nbsp;WWBTHonoring World Pancreatic Cancer Day&nbsp;&nbsp;Sullivan County Democrat",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "818d83ae09f0",
+      "title": "Toxic air raises concerns over skin and mental health in India's metros - Business Standard",
+      "published": "2026-11-29T11:11:23+00:00",
+      "summary": "Toxic air raises concerns over skin and mental health in India's metros&nbsp;&nbsp;Business StandardAir pollution accelerates dementia by reprogramming brain's immune cells: study&nbsp;&nbsp;The HinduDelhi Smog Is Affecting Children’s Brains, Mood And Learning; 77% Report Fear And Distress, Studies Find&nbsp;&nbsp;ETV BharatNeed for a cleaner air&nbsp;&nbsp;Kashmir VisionClearing out the brain smog&nbsp;&nbsp;The Economic Times",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "30cd6b4509d8",
+      "title": "US updates cholesterol advice: Why a normal test may not mean your heart is safe - The Indian Express",
+      "published": "2026-11-30T07:05:43+00:00",
+      "summary": "US updates cholesterol advice: Why a normal test may not mean your heart is safe&nbsp;&nbsp;The Indian ExpressASCVD Risk Reclassification, Statin Recommendations With 2026 Dyslipidemia Guideline&nbsp;&nbsp;American College of CardiologyHow to Lower Your Cholesterol Now&nbsp;&nbsp;Consumer ReportsUS Cardiologists Issued New Guidelines For How to Manage Cholesterol&nbsp;&nbsp;ScienceAlertCholesterol Guidelines Push Earlier Screening and Treatment&nbsp;&nbsp;Wisevoter",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHc1V0JtdW9WMkxwYjd4eWJPM202aUdWc1U1OW1iX294Y2p2cWRocDUyeHlnTVUybF9Ta0tKSm9iZ0U4Wk9tdGdReTRNNGRNbG1vOURKeDZrUGxPaDhFUzFQeHQwQ2pzT2YwYnBMbXpVdkRKbzdjZE82VVN6UWdXVG9QREZ2cVNCS3oyLVptdEVIT09EWFFfOVN0RHZQUEp3Yjd1OHJOY2FER29LMWxWVjloWmVZY1FhaEVWcEJ1akZ0MFVKOWfSAcwBQVVfeXFMTVZOUGlBeEFKQV9DNDZGUW4wVUhBMmhWeUU4TXp3TEpUZkRCS0ZCS0NVanVWcVFpZDl1VlY4QmdrLUZWemFFdnZlZGJRZ1VxYjRzQUJMWXZlU2phcE9hR1d5aXlJQzdOZHBUNkdvM2hUaTVNWnhLU0c0bm00UHhuWHRjWTZNOEtIRkJaYnRhaHBBRjRxMEpVTUtWc3YxMUc3NkpVZ25CSkxyRmR2REM1RVJrTXhDUUxpQUFwd1ZheFVyNDhnbHlNUm52WGpv?oc=5"
         }
       ]
     },
@@ -280,14 +484,14 @@
       ]
     },
     {
-      "id": "818d83ae09f0",
-      "title": "Toxic air raises concerns over skin and mental health in India's metros - Business Standard",
-      "published": "2026-11-29T11:11:23+00:00",
-      "summary": "Toxic air raises concerns over skin and mental health in India's metros&nbsp;&nbsp;Business StandardDelhi Smog Is Affecting Children’s Brains, Mood And Learning; 77% Report Fear And Distress, Studies Find&nbsp;&nbsp;ETV BharatHow Air Pollution and Alzheimer’s Disease Interact in the Brain&nbsp;&nbsp;EMJAir pollution accelerates dementia by reprogramming brain's immune cells: Study&nbsp;&nbsp;ET HealthWorldClearing out the brain smog&nbsp;&nbsp;The Economic Times",
+      "id": "044c4529690f",
+      "title": "Rising blood sugar in young adults linked to memory problems - Fulton Neighbor",
+      "published": "2026-11-30T18:52:57+00:00",
+      "summary": "Rising blood sugar in young adults linked to memory problems&nbsp;&nbsp;Fulton NeighborStudy Links Rising Blood Sugar To Poorer Memory And Cognitive Decline By Age 55&nbsp;&nbsp;NDTVRising Glucose Levels in Early Adulthood Linked to Midlife Cognitive Decline&nbsp;&nbsp;Technology NetworksType 2 Diabetes Linked to 53% Higher Alzheimer's Risk, but What Does That Really Mean?&nbsp;&nbsp;Yahoo HealthMemory problems in middle age may be linked to prolonged high blood sugar levels&nbsp;&nbsp;www.yours",
       "sources": [
         {
-          "name": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEIweG1xZXRxSUVHWk9jNkJJdXg5cFI1QnpJVU1XNUpjMUI3QVgtenFfQ1pXVHJKXzhaYVpFTEsydXJqVmFaNDFqSWR5TGNHOF90bmVHTmxIMVh4cnpmVjN2cy1RdElfb3djaE5qLTlxYm82VDhVMTdMWFhZUGI5c2JrQkNqQXpydmlldWRYQ1FNOS1UVkhmdUhDUFFhZkJGa0NSS0hOam1pOER0aXVhTHJ6a0ktMGFKT1p3TjUzSU1UdnFzbmRabEJrcUrSAdIBQVVfeXFMT3ZoRVNqVWR3eW1kRjZCMzRPNW1pOTNaSE5SOVlEM0R5Sk50UTRyOFV0Qk1LbGZwdGViMVVzaGx3d2xhTDdyX2gzUGF3UjM5WmRnSE55bldLaG5MM0Q1bFZaNzZOU09ZYzZ4RkVlOG5aQXVEUE5aRjdyVVktVGtLMURPcVVQRjdESzVlVEY3aWhjRnVCTDctUzlReGYyUFVjdkY0WlNIcjZlVnZXQmpiZ0prdDBaY19qZUpOOFZFZkw0OW95azgyV1dsRVc0WWVuWnln?oc=5"
+          "name": "Fulton Neighbor",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5"
         }
       ]
     },
@@ -295,7 +499,7 @@
       "id": "9457dd36cea0",
       "title": "Salty snacks in teens linked to 32% higher IBD risk: Study - Inshorts",
       "published": "2026-11-30T11:04:58+00:00",
-      "summary": "Salty snacks in teens linked to 32% higher IBD risk: Study&nbsp;&nbsp;InshortsPopular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life&nbsp;&nbsp;SciTechDailyCan Childhood Diet Impact IBD Risk? New Data&nbsp;&nbsp;HCPLiveChips and pretzels may raise teens' risk of Crohn's and Colitis, study&nbsp;&nbsp;The News InternationalChildhood Fruit and Fish Linked to Lower Crohn's Risk&nbsp;&nbsp;Wisevoter",
+      "summary": "Salty snacks in teens linked to 32% higher IBD risk: Study&nbsp;&nbsp;InshortsPopular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life&nbsp;&nbsp;SciTechDaily\"Should've Listened to Mom\"... Teens Who Ate Potato Chips and Popcorn Had a 32% Higher Risk of IBD as Adults&nbsp;&nbsp;아시아경제Can Childhood Diet Impact IBD Risk? New Data&nbsp;&nbsp;HCPLiveChildhood Fruit and Fish Linked to Lower Crohn's Risk&nbsp;&nbsp;Wisevoter",
       "sources": [
         {
           "name": "Inshorts",
@@ -304,86 +508,14 @@
       ]
     },
     {
-      "id": "c5fb5c1c2aab",
-      "title": "Pregnancy alters the brain’s waste-clearance system for years after birth - News-Medical",
-      "published": "2026-11-30T17:08:00+00:00",
-      "summary": "Pregnancy alters the brain’s waste-clearance system for years after birth&nbsp;&nbsp;News-Medical'Pregnancy Brain' Effects May Continue Two Years After Delivery&nbsp;&nbsp;PR NewswirePregnancy Brain Changes May Persist For 2 Years After Birth&nbsp;&nbsp;U.S. News & World ReportRSNA: MRI shows how pregnancy reroutes brain fluid flow&nbsp;&nbsp;AuntMinniePregnancy Reshapes Brain Fluid Spaces, MRI Study Finds&nbsp;&nbsp;Wisevoter",
+      "id": "74fad0a7bc2c",
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks | The Statesman Kolkata - newspaper - Magzter",
+      "published": "2026-12-01T00:06:44+00:00",
+      "summary": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks | The Statesman Kolkata - newspaper&nbsp;&nbsp;MagzterSee more headlines and perspectives on Google News",
       "sources": [
         {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzRycy1xSllId1ZDR01CMVNJaFUxdXFKbVR2enpSWmFfRm96VFZfZE1LeDhialpiRHFUUmpDT05LRW45aHlkaUNPY3J6Zjd6QnRNenhsODlxeVJ5dDI0M3YySzNfLVVTdy1LUTVvZnByU1Ywa3B2aWplbzBoVFlxWDRHQTRnNmpRV1N2a2oyTUhOY2dXQ25kcHFLNEQ2NTh2ek5icXIyd0NhOHVCX1kzb0E2STFiNWtJY2Jma05ZcVZJa0NX?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8ecce69d2ff7",
-      "title": "Remibrutinib a promising ‘high-efficacy oral treatment’ for relapsing multiple sclerosis - springermedicine.com",
-      "published": "2026-11-26T11:22:02+00:00",
-      "summary": "Remibrutinib a promising ‘high-efficacy oral treatment’ for relapsing multiple sclerosis&nbsp;&nbsp;springermedicine.comRemibrutinib reduces relapse rates in Phase 3 clinical trials in relapsing MS&nbsp;&nbsp;MS Australia",
-      "sources": [
-        {
-          "name": "springermedicine.com",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWUyZE8xdGZ0ZFd4aFNJQ0tGOExzd2dLMnhPV0QyajYtdkMwekllZGVlcjhhMnJjV0NNWEVaNUZuVHhPX3VrV2thYVgtdFF3Mmd2X2pha0tBZVlkQlJWZm4wWlFZS1ZELU5QdzN5OHVTZjdsLTBfVEYyU1o4bzNzUUtodUVZRlVyQ01ZdU10WWZWTW4yX0xkaGdqSEEzcGlEbmFlUXY3UVItUXRtc2phYUl3ZXdoeDMxTG51MjFDcjA5ZmY5elJiUjdoaHlDMFI4LWdtOXIzSTk3TzdsWFByT3pVbw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2d8232b866e6",
-      "title": "Despite ‘Extraordinary Gains In Immunisation’, India's Measles Elimination Goal Delayed To 2029: Gaps Explained - Health and Me",
-      "published": "2026-11-29T13:30:00+00:00",
-      "summary": "Despite ‘Extraordinary Gains In Immunisation’, India's Measles Elimination Goal Delayed To 2029: Gaps Explained&nbsp;&nbsp;Health and MeIndia's Measles Vaccination Coverage Reaches 98%, But 2026 Elimination Goal Out Of Reach, Says WHO&nbsp;&nbsp;NDTVIndia Likely to Miss 2026 Measles Rubella Elimination Target&nbsp;&nbsp;Vajiram & RaviWhy measles is a bigger killer among India’s marginalised indigenous people&nbsp;&nbsp;Gavi, the Vaccine AllianceIndia should eliminate measles&nbsp;&nbsp;Hindustan",
-      "sources": [
-        {
-          "name": "Health and Me",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNanpuU3UzLW5MZmRHbzZVQlFNX18yVjZvTXNEc2E2UGF5U1lhQktZOTNuS040MzBYM2xMV2czeGJzX0ZNa1hwWFRiSzNMMnFhWWwtS3JtUk96SXcxWmhTZG8xUkN4aUVGVy0ybXRPZnFlVll5Mjc4dHRnd2hIc2lLOTdsc0NxMHVoYlloTmFUdGVzbzN6REVCQmw1LWszNkthOGFTdU13UklfQjRmaGxZUUZHd1VBQllOMkdCN0ExZVZ4YnNzem1FU2laN1Btbm1hWXpYR05OUnVCNy1lYmFlOVhTWkZiZldwdW1oOVhORnBlRmVnMnlF?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "168cbe5c06ed",
-      "title": "Hetero close to securing Indian approval for generic Gilead HIV-prevention drug, sources say - ETPharma",
-      "published": "2026-11-30T04:02:47+00:00",
-      "summary": "Hetero close to securing Indian approval for generic Gilead HIV-prevention drug, sources say&nbsp;&nbsp;ETPharmaLenacapavir: Uganda and Zambia lead rollout of low-cost HIV prevention jab&nbsp;&nbsp;BBCIndia's Hetero begins shipments of generic HIV prevention drug to Africa&nbsp;&nbsp;ReutersWhat twice-yearly HIV prevention means for patients and clinics&nbsp;&nbsp;The Pharma LetterScientists have cracked HIV's hidden hub — two Lenacapavir shots a year can block the virus&nbsp;&nbsp;DW.com",
-      "sources": [
-        {
-          "name": "ETPharma",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQi04MGVodnk0cG1hTi13WGNuTHJmVW1tZlRXX2F4YUJxVHNsdFpnYS1fNXJBdm4wa0I3QTMwMTctS0R0Vk5yTVUzRkdYbjRPVnYzd3hXMWJwV3RUdjl6dGs1VUl2RElWa2JHWVE4WE82VUd6STBBSUJWS3Y1ckhOVUphT05XcVBkSEtTUFFCb0o0WTN1bndjR1dZZFdkdnJuUDdpMzVqVjMyZ3A3Q1ptaWJKZVM0empXWHl5RVk0aUI1aWFVR0hQQ044bUtQcEVjUHFidzRueG52amNENEQ2cGR0ODQ4b1J6UUFzekwzVWU1SW5WRFNwZ1JR0gH_AUFVX3lxTE1NcjBqX2dBVHdRbEluUXNkZEpyblczM1J5N0htY1VtQnlvWDJmdWhxa25zWjF5OUNrTnFwUU4xNWFjNEo0Qkh1aVJJSndjb0hMTkN4eTlwRGJxaC1JbXJrN0tzS3RKalczQzFLZjZLRl9GTmsxYWxVeXk3bUtPbVdnMHlhXzZtaV9zU1B1Sm53Wk54azdJenBIb1NNbzV2LVRpR19qc21yRThvXzMzQXJ6LXdMYmN0d2hFdEI0VTF6SjIzY0pJR20wbDg5ZVY3NkhoRS1NVG91TG1BV0dNVE8ybmNzREtWaF9QRXIzeVFlYWc1VUtGaHlJSWpyeW9rdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "46e98e0105d8",
-      "title": "Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu",
-      "published": "2026-11-28T19:24:48+00:00",
-      "summary": "Environmental conditions could contribute to breast cancer risk: Annamalai&nbsp;&nbsp;The Hindu",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b268e4ab4969",
-      "title": "Ignoring Early Warning Signs Can Put Men’s Health at Serious Risk: CARE Hospitals Doctors - India Technology News",
-      "published": "2026-11-25T10:21:16+00:00",
-      "summary": "Ignoring Early Warning Signs Can Put Men’s Health at Serious Risk: CARE Hospitals Doctors&nbsp;&nbsp;India Technology NewsMovember: Advocates highlight importance of men’s health & mental health even after November ends&nbsp;&nbsp;CTV NewsMOVEMBER | Silent cancer threat | Late oral diagnosis puts more patients at risk&nbsp;&nbsp;The Fiji TimesMen's Health Awareness Month 2026 highlights why men delay check-ups; a physician warns that ignoring health can have dire consequences&nbsp;&nbsp;Hindusta",
-      "sources": [
-        {
-          "name": "India Technology News",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUU3V2k0YmE5bFRidVdSTlVWN190ZU0wQ3V6V2w1SFBCeDVwSGt0SzRHeVl5Zmk5Um5LQ0syT3JSWFE2Q1BQQnA3TE9fN0Z3QmtGMDRjbDd3LXRnYXJMemNOYzEycGVxR0RfaUt6TVphOHo3YnZweWlJYnVHbWJULU9YSWhSbmZjVG5CQTFkaTR3SF96b2JHdDMzYWVBT3gyN1MyYTFBNUhwR1B3bFlrTUFJcUQxX00zU2NR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e4165b4e7d7f",
-      "title": "That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and - The Times of India",
-      "published": "2026-11-29T09:30:00+00:00",
-      "summary": "That 'acidity' that never goes away? Pancreatic cancer in India often hides behind everyday symptoms, and&nbsp;&nbsp;The Times of IndiaPancreatic Cancer Warning Sign: Why Can Jaundice Appear Without Any Pain?&nbsp;&nbsp;Onlymyhealth'There is hope on the horizon' - Plymesser raises pancreatic cancer awareness&nbsp;&nbsp;Oregon ObserverPancreatic cancer: The warning signs that are easy to miss&nbsp;&nbsp;Trinidad GuardianNovember is Pancreatic Cancer Awareness Month&nbsp;&nbsp;Gold Mountain Califo",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOUy01TWI1RGlCRVhEdEMyQW5xdGtrQ1dyZFRxcjdGaGNsdXo2VEttYzVFUXVNU1NyT1owQWhFa0loc0Vja2NZRW96WUphS194aE96UVlhcXdJTENrX0JVQmx0RTJMOFg1NjdzSGIzeHVoeWFsOWxPS3RKSWJfbjVXR1RSb0l2aWYyQ1lFeE1YZ0k2bjNJTkFEQzVlOGIxMS1nMnhBTEp6WlY3OTloZkwtcXAwZGVfTDVlMUhTRFJoLUl4WFBGanEwYnkwU3h0QmE0X1BMWFRrTWlHRGFHclhaY1RlVk5vRFlmb05jN2xiU2JsUkdiTkR2OVpadk9jdEgxc24zZ2lXNU9WWHhrQUUwOTFZUEluU2hHckZ2TnVvdVF3eS1NdnE1b3BNeVo2TzN3M1JZNDB3UdIBvAJBVV95cUxQNWdNLTZsNUk1TEl6LUZfcUJMVFVCMmNhRnlEcWZ3VktVMlNRbzhBNzhjYmstbmI1NW5SUkpxam44TFpDNG5wc0xJaXltY2dGTUFROXR4dDlldERNU095elYxNnZ3Nzk5M0JTYjRmVGtDbW0yWEREaElURkZSc0lDdFdQMnV6UlpxSE41RWZaaVRLV1ROX0tfYnhHWFdMQzVMU3k1VHZmVjBzN1RZOFEwRWRMdGlaZFlnaG1lb0NZWm45bFVHbkx0OGhPak5aSTVqaXpYanFub0ZhWTBKb2Y1MXZMUXZpME44NXFqRk54V1BzLWMxaWdBOV9uQnlScFM3Nnp2R3BHRGJ2a0oxYTgxVFVQTlkwNXAwVXpWd2QtNFdvMUgyY2tDeXJiMlpKOHBJLTF0NlJrUzhxU25w?oc=5"
+          "name": "Magzter",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGlpUUI0YWYxeGFLTkJwZVNpaHU2SUEwZzVmUExHRERkYnVZNUVnZWhCTTNBNGlndWRJVU1hOHFRRUtEM2gteUp2TFR1cHU2ZDUxb2dZTGVFbUUzREFOOENhT01yREVGcG5qbFJZYnVEYUFuMl94c1JpSFRiakVIeUo2cmVQck54TzZEVXlNbW1DMU1fdEVtVFdoUHB6WUtrY2hUMXFGbERCWlhhODVPMDktVU9nOHNNUXhwcUNuNmRRSXExV0M5ck1UVXNLcGpadEl3T2VB?oc=5"
         }
       ]
     },
@@ -391,7 +523,7 @@
       "id": "16b727ac7c97",
       "title": "Nature’s health warning - BusinessLine",
       "published": "2026-11-30T01:16:00+00:00",
-      "summary": "Nature’s health warning&nbsp;&nbsp;BusinessLineCan Clinicians Predict Heart Attacks Decades Before?&nbsp;&nbsp;EMJEarly warning signs predict heart attack and stroke decades ahead&nbsp;&nbsp;News-MedicalMajor Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors&nbsp;&nbsp;ScienceAlertHeart attack study reveals red flag ‘symptoms’ 10 years before it happens&nbsp;&nbsp;Daily Express",
+      "summary": "Nature’s health warning&nbsp;&nbsp;BusinessLineCan Clinicians Predict Heart Attacks Decades Before?&nbsp;&nbsp;EMJMajor Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors&nbsp;&nbsp;ScienceAlertHeart attack study reveals red flag ‘symptoms’ 10 years before it happens&nbsp;&nbsp;Daily ExpressScientists Track Heart Health for 34 Years—Find Risk Decades Before Event&nbsp;&nbsp;Newsweek",
       "sources": [
         {
           "name": "BusinessLine",
@@ -400,14 +532,110 @@
       ]
     },
     {
-      "id": "f277cf1368f3",
-      "title": "Milk Consumption Linked to Increased Liver Cancer Risk - EMJ",
-      "published": "2026-11-27T14:52:05+00:00",
-      "summary": "Milk Consumption Linked to Increased Liver Cancer Risk&nbsp;&nbsp;EMJ",
+      "id": "6cbb4c462fbe",
+      "title": "Highlights from ESMO Congress 2026 - Nature",
+      "published": "2026-11-30T13:11:44+00:00",
+      "summary": "Highlights from ESMO Congress 2026&nbsp;&nbsp;NatureSee more headlines and perspectives on Google News",
       "sources": [
         {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5"
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDSklKRFYwUFZ2LW5XMVR1T2o1MlIwdnBMVEYzQUFCcUFEQmpwUWZkZTJ5RlFFY3JxbnQ4YmlONW5CY3lKdEhTSlhDMlNkQ2lNN1JBekozQWtRTl9ReUVr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0af5bad272d6",
+      "title": "Warming world and growing cities have widened dengue's reach. India bears a huge chunk of it, Lancet study says | HT Explainers - Hindustan Times",
+      "published": "2026-12-01T06:50:39+00:00",
+      "summary": "Warming world and growing cities have widened dengue's reach. India bears a huge chunk of it, Lancet study says | HT Explainers&nbsp;&nbsp;Hindustan TimesResearchers estimate 34-fold rise in global dengue cases in past 35 years&nbsp;&nbsp;CIDRAPDengue Becomes Only Major Infectious Disease Growing Since 2000&nbsp;&nbsp;WisevoterNumber of reported dengue cases worldwide rose 34-fold — Nature&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmx2R0NUN2JrRzBkSWdWaFFSTFJ5a0JoX3lPR054c00xa184VVNIS1c4a3BvblFNRFJNYm5uYjhydTVWRHd0czhvb2pPOWFwbGgxVjlGNUJwTUpIQzhlci1hSXJEZHhvOWg3M08yd0VWV2RlUU1YMXdiUkd3YWt3SVJZR00zVnhsMEZSQm1HRFhaTElkM1RCY3hScENsRG9pZFFtd1RNdGtSMmF1cVZQbXYxQlZTWTJ0TllZN2V1dEFSRjhLSTMtbXhINFQtZ9IB0wFBVV95cUxQN1BiTlliUnRtVk1jYmU4TENJYktENkpZaGdVX0M1ZEx2dlFYQjB3SjhjVUQtVGE2RWtib194VHJxUFVjVXlkMGZxY3FZTkQ3ckp0amNEcWJiaVFLblgwQ3Rud1dkbUptWXROem9NUE51UWRMYzVKTDZoeURia2lBbmVaUC1kTV9LTkE2SzdnallHRURtYmpPODdGVTR4R0JjVld0OGJjb1VSQk1MLXJfemxBXzI1TG51eGFoTi1WUk5PTFNKZmwzR3I2RlJiSjB2V3ZN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1dd89eb2b4b",
+      "title": "COPD as a life-course disorder: possibilities and practicalities - The Lancet",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "COPD as a life-course disorder: possibilities and practicalities&nbsp;&nbsp;The LancetOdisha: Experts warn against rising COPD incidence&nbsp;&nbsp;The New Indian ExpressCOPD Is No Longer Just An Older Adult's Disease: Why Respiratory Health Needs Attention At Every Age&nbsp;&nbsp;Health and MeDisease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care&nbsp;&nbsp;CureusYatharth Hospital, Model Town, marks World COPD Day",
+      "sources": [
+        {
+          "name": "The Lancet",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1654e46451b4",
+      "title": "Pakistan reports 11th polio case of 2026 - Xinhua",
+      "published": "2026-12-01T05:55:00+00:00",
+      "summary": "Pakistan reports 11th polio case of 2026&nbsp;&nbsp;XinhuaKP’s Karak reports 'first polio case in 6 years', taking countrywide 2026 tally to 10&nbsp;&nbsp;DawnPakistan reports 11th wild poliovirus type 1 case of 2026&nbsp;&nbsp;Abb Takk NewsLower Kohistan reviews preparations for December polio vaccination campaign&nbsp;&nbsp;UrduPointPakistan reports its 11th polio case this year in Khyber dis&nbsp;&nbsp;Pakistan Today",
+      "sources": [
+        {
+          "name": "Xinhua",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ENHNtRG5Jei1JT0FDSjlMWlY0SVJDb2xpekF5VXJxaGU2elpheW1yQ2F6TkVvaHdMTW5XRl9GQWZvWXlxN0E3dW5sM25FcHNsQ01PbGVIUkp0d3VuY0c4elgwUmRIeDdrT1JIRjlybEpoVmJkLW5ucW00Z1o?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fc65e8ff1941",
+      "title": "Gut-brain neural circuit reveals how the brain controls food intake - News-Medical",
+      "published": "2026-12-01T02:40:00+00:00",
+      "summary": "Gut-brain neural circuit reveals how the brain controls food intake&nbsp;&nbsp;News-MedicalA gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila&nbsp;&nbsp;NatureBibliometric analysis maps gut-brain axis links in bowel disorders and depression&nbsp;&nbsp;Bioengineer.orgWhat is the gut-brain connection?&nbsp;&nbsp;UT Physicians",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbzc3amU2UUtRS3F6Tjc1cWM0elpLUjlvWEFHYTQ4aDUxQThmczJlU1lTRmhWUzlXeTVNMUhBUzFBRXQzWXZWU3FQd0JtZlVuakdPbDZ0WERQZFROVXFCRG1OcThDeWNhOExQT1NRSjNWRnZBQ09ScWdkRmN0TVdaak9vUFp0XzJXVTlUcW9fWW9udVlaZlhXNUViU3M4R2YzVUloelV1NjdXWFdzODdEUTBhWjlOQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d4a01d62a4e9",
+      "title": "Combination EECP and HBOT Improves Cardiac Function, Functional Capacity in HF - HCPLive",
+      "published": "2026-11-30T17:08:48+00:00",
+      "summary": "Combination EECP and HBOT Improves Cardiac Function, Functional Capacity in HF&nbsp;&nbsp;HCPLive",
+      "sources": [
+        {
+          "name": "HCPLive",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcENRRmlPQkpIODZtTGlOOXhHeV9FZTZIT3NyNlNiWE5ZcFNYcTEwTjBvZHBhWmRhMGZ0WEFpdFMxbGNqbXRTcjRsbG1zUlQ5R25wbTh0UGFPSDNtU0tmQkpNWDFrQXBfZ0VxTV9mSzBTeXZQVm5ueXZ4eWdDNGJNSjVpdWJ3RUhYSnkyVDgxV0xJbTdURDZRTWhXLWRrWldIZkc0cFZ2SHhkZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ef94a6b78efb",
+      "title": "Pregnancy or childhood: When does diet matter most for later metabolic health? - News-Medical",
+      "published": "2026-11-27T02:11:00+00:00",
+      "summary": "Pregnancy or childhood: When does diet matter most for later metabolic health?&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXFkSzg0UnVrOW1HaUM1S0ZZb0lqN0xsMkIxeEJiUmhXNTJQQzJBYjdQRk5JZ2ZnYzlVUWw5UEg2RFZRRnJGN25pUERBeUh3bkFneGpCaFRxYzRXZ0J1QXlEN25sOFlQaXlQR2ZfZHNYZWFtQWVGMGdfSS03VmVITlRKbl9FVFByT0VfSF9PX2V1b1ZXVFBqUG1rWXRCaFR2RXhtb0xnNmN0WHdlQnl4LW5pOEd3Q1JULU0ybklDTmo2dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "15f32569769f",
+      "title": "Life-saving cancer drug pumped out by a plant - Nature",
+      "published": "2026-11-27T12:58:56+00:00",
+      "summary": "Life-saving cancer drug pumped out by a plant&nbsp;&nbsp;NatureScientists Used Tobacco to Affordably Grow Anti-Cancer Drug Taxol&nbsp;&nbsp;GizmodoResearchers Uncover Nature’s Blueprint for Critical Cancer Drug&nbsp;&nbsp;LabcompareModified tobacco plant makes common cancer drug&nbsp;&nbsp;The StarCommon Cancer Drug Could Be Made In Tobacco Plants&nbsp;&nbsp;Forbes",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOeEgyN3N1Tk01V3J4amdwVWJzNTR0RTJQTnU5ck9TRk9XV0cxdGlCNUdKV0FDeEZ4Ny1aWUhBYjJseWhYREJpWnRCUWJMOENfUV95SEQxazl0Qm9TZjRv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b97a5dce23ab",
+      "title": "Unpredictable tap water schedules sharply increase childhood diarrhea risks - News-Medical",
+      "published": "2026-11-30T17:41:00+00:00",
+      "summary": "Unpredictable tap water schedules sharply increase childhood diarrhea risks&nbsp;&nbsp;News-MedicalUnpredictable access to tap water affects child health far more than previously thought, new study shows&nbsp;&nbsp;Medical XpressUnpredictable Tap Water Schedules Increase Child Diarrhea Risk by 47 Percent&nbsp;&nbsp;Bioengineer.orgUnpredictable water supply in India linked to diarrhea in children — News-Medical&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkdBWi1rcWpWTjFPZ2pZSTVMRFJsYzB2RFRhVWdLNk9QVVMySldrT2U5bkhuazYtcnRsREl6OVBwWGFFT280S3loczdqMVd2RGxnTTM4Sjh2MmJPNW1TYmNfUTVDcFZzRlFHb1NySk00blpCamN6ZjVpN3hXaTBsT3FIekhhUmkxemRSalNsWldzTmRDbmV1eFB4Q3hCX2JVXzlfa1d2VEtLVkgtZlpxUGt5Q0kwa1BMY3hoS29RZXQ?oc=5"
         }
       ]
     },
@@ -436,410 +664,182 @@
       ]
     },
     {
-      "id": "8c9adb53be9c",
-      "title": "Lung cancer: Doctors call for risk-based screening as cases rise - Healthshots",
-      "published": "2026-11-27T07:30:25+00:00",
-      "summary": "Lung cancer: Doctors call for risk-based screening as cases rise&nbsp;&nbsp;HealthshotsI’m a lung cancer specialist. You don’t have to be a smoker to be at risk&nbsp;&nbsp;The TelegraphAndrew Beck: Machine Learning and Routine Health Records Can Close the Lung Cancer Screening Gap&nbsp;&nbsp;OncodailyUnseen Carcinogens: Biomass Smoke and Domestic Air Hazards as Non-Tobacco Cancer Drivers&nbsp;&nbsp;Health and MeWho Should Get Screened for Lung Cancer? Guidelines and What to Expect&nbsp;&nbsp;Uni",
+      "id": "480b6a6ba7a0",
+      "title": "World Health Organization etiology-specific estimates of the global, regional, and national burden of diarrheal diseases transmissible via food from 2000 to 2021: A systematic review and meta-analytical modeling study | PLOS Medicine - PLOS",
+      "published": "2026-11-30T19:13:18+00:00",
+      "summary": "World Health Organization etiology-specific estimates of the global, regional, and national burden of diarrheal diseases transmissible via food from 2000 to 2021: A systematic review and meta-analytical modeling study | PLOS Medicine&nbsp;&nbsp;PLOS",
       "sources": [
         {
-          "name": "Healthshots",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzRsbXdQeWFhM1hNU1Uwb0VieHYzNVgyRkI1RzdWY2M3YnQzcGFvRjJMb3dIbDZjS1RLWUhNTC1YV1FDN2pYY21RWWNIRmZLRHRLT3Y4X0ExcnJHLVkxY0ZrQllrZ0tVR1pwUUk5MVd5VEYxMEhaTVZvcFNidmJ2cm0wN09FSTF2Z0HSAY4BQVVfeXFMTXlXUlVQWmExS0h0MUV6TnlKUVV2Zk9XNERvdG5DVUo1OEhNOG1xMjh3cnNaSmRNMDJ0NHBSR1dtLVpBNDRGMVhZUEo1UVNSc2g2TGl1MzdYdWY5ZVVkUW9rbDYyRVVDZlpSWmNXeWtOVGdfZ3JSVExNVVd5bkxITk9pYVA2NTRLdm9pY2VkZw?oc=5"
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTJvSGdmYXhVQjVNTjBQaVpUdEZuN0hOOUNFb0V6SnEzWVdOVWhGbUszaFNWQk1iQ3lBbVhfSTkwQWNicmNUbDItSVBON3owbktkeGJQNXJmZFpBRkFjZVVITTRjN3RtX2hFeVBTSjNyeC0tNFBvSWctalNsY1ZWVmJtY3M?oc=5"
         }
       ]
     },
     {
-      "id": "cb06bf1a93d2",
-      "title": "Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care - Cureus",
-      "published": "2026-11-29T15:40:14+00:00",
-      "summary": "Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care&nbsp;&nbsp;CureusOdisha: Experts warn against rising COPD incidence&nbsp;&nbsp;The New Indian ExpressCOPD Is No Longer Just An Older Adult's Disease: Why Respiratory Health Needs Attention At Every Age&nbsp;&nbsp;Health and MeYatharth Hospital Launches ₹888 COPD Screening Package to Promote Early Lung Disease Detection&nbsp;&nbsp;The Indian PractitionerYatharth",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "02a8add6d1ef",
-      "title": "Matisse Pharma Doses First Patient in Phase 2 Sepsis Trial - Voice of Healthcare",
-      "published": "2026-11-29T07:00:00+00:00",
-      "summary": "Matisse Pharma Doses First Patient in Phase 2 Sepsis Trial&nbsp;&nbsp;Voice of Healthcare",
-      "sources": [
-        {
-          "name": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzhvN1pjS0NRRVBvUElTckw0b1BUZGRfRENpdkM0V1BiQlVZRFpYUGo1emN3cnE1WVFybHJYQUtuaElGOTh5am1MTzA4Y0lJajFnbDlpeEZqcHRmN2dSZ1M5MHZNMk55STRiX1RhX0xOWXVzY3VLaDZJa0xxWmZPcE9EMmR5X092SHctTUxyb1NYS1Et?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d4eccddb0ba9",
-      "title": "Major Weight Loss and Brain Health: Early Findings in Obesity - EMJ",
-      "published": "2026-11-29T08:02:22+00:00",
-      "summary": "Major Weight Loss and Brain Health: Early Findings in Obesity&nbsp;&nbsp;EMJExperts have found an unexpected way weight-loss drugs change your brain&nbsp;&nbsp;BBC Science Focus Magazine",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdDJUVUJWMFpvbGZ3LVBJU1VRVGQ5cWxEa3ZRX3QxelZLandxUTRHNEU5MjJfQmZmMlF0NmxIV0VSQUpyRjF5UERpT0g1VjNhRWlraS14WGhPbktxUThCdFBwQW0wLUR2dTNlOGh1d0c1enctVldjUkxPWG85Q25scUNjS2V3ZTBsQVFRN2NOU3lJb2RWbGZocjduNURJX0hiTVNjN1lB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "68a355df3949",
-      "title": "Higher Mindfulness Linked to Healthier Social Media Use - Medscape",
-      "published": "2026-11-30T13:34:21+00:00",
-      "summary": "Higher Mindfulness Linked to Healthier Social Media Use&nbsp;&nbsp;MedscapeAnxious After Scrolling? This May Soften Social Media's Toll On Mental Health&nbsp;&nbsp;MindBodyGreenMindfulness may change how social media affects mental health—but the evidence does not prove cause and effect&nbsp;&nbsp;Medical DailyMindfulness may protect mental health from social media harms&nbsp;&nbsp;News-MedicalMindful People Show Healthier Social Media Habits, Review Finds&nbsp;&nbsp;StudyFinds",
+      "id": "ad6eba558e91",
+      "title": "Can BP-Lowering Treatment Benefit Low-Risk CV Patients? - Medscape",
+      "published": "2026-12-01T06:18:06+00:00",
+      "summary": "Can BP-Lowering Treatment Benefit Low-Risk CV Patients?&nbsp;&nbsp;MedscapeBP Meds May Cut Fall Risk in Older Patients&nbsp;&nbsp;MedscapeBlood pressure control decreases risk of heart events even for those at low risk&nbsp;&nbsp;SubstackAntihypertensives Still Worth It for the Healthiest 10%, Large Study Suggests&nbsp;&nbsp;MedPage TodayBlood Pressure Reduction Lowers Cardiovascular Risk Across All Risk Groups: NEJM&nbsp;&nbsp;Medical Dialogues",
       "sources": [
         {
           "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDQ5bnAxNmM2ZWpEUk1SVmlZQ1l1Y2otWkxJbjJCYkEzZTVGUUNocHludExkak9wUXQ1S0Z5c0xESF85YkxyTFJnaUZEbmNUYWM3b29xZzZrMy1hLTQxZG9hUWs0a01Xd3RNclNER0ZGdm1PV3NUSmFabE9CNGhXUU5FczdGc1RZbXM2TXhtNllLQXFNMEhzejFaOFA3dFVFcGwtOXkxTmU1UlB3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWZMYV9TZkFBSW1VMTdLN2twWEhKaVVwTnBlcFMtcFozMmFCRF9oV3VMNG81WExZei0xYmFuNERZbDJRN2xfa3pvMy1yN2FKYU4tOXY3YVV0SzEwVWJjOVB4N3lFejZlejdOQkwyemlZQzFreENPY0VQVW5LR0taRHpMSkhnRE01UEhwd0NyWm0zQ3YwanI0TmgzMm11Tk1wbEc5U2ZRcw?oc=5"
         }
       ]
     },
     {
-      "id": "093a7e464883",
-      "title": "Mythbuster: Sex During Pregnancy Does NOT Harm The Baby - Rediff.com",
-      "published": "2026-11-25T06:53:17+00:00",
-      "summary": "Mythbuster: Sex During Pregnancy Does NOT Harm The Baby&nbsp;&nbsp;Rediff.com",
-      "sources": [
-        {
-          "name": "Rediff.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDViaU9SbXUweUEzMlJEUGZESDM1Y2pGejdUMG1zVkdHYVNPY1dYaTdjbHRLMjU3Wm5HTjg2eHZla3IyVUk4TU8yR2NBbGRja3oxdU5Nd19kTlBqX2phejF5UDJXMDdCQ0NKLWhpSUFKeDdxazFKTVJlVndaUXNxOUNMU1RzLUJZMHR6elN3UGNfbnpXMHpMcVhUWFRSeUJsWjV4WWJTWdIBrAFBVV95cUxOY0RnSEw0X3lsbkJ4NlByRVQ1eHJZenRpazZxVlFFbVVHOHlOQWtBNWJaaGhac2kyZjNhd1J4di1hdGlpTGFTUkRaZWFUM2Y3d2k1dDRUUXhYYVM4Y2J6bVZyVEpaTE40SzVsX2ttWmVGRklOR3BHcHg3R19DSmliUFZCc2xzMXJHaThDM1RWbWdNTWI0NnIxZWZfOWNnSGJmNUt5VGx2V0hna0FY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "dc611ccac810",
-      "title": "Why cold and flu affects more than just our health - Reckitt.com",
-      "published": "2026-11-30T13:08:47+00:00",
-      "summary": "Why cold and flu affects more than just our health&nbsp;&nbsp;Reckitt.comWhy respiratory infections tend to rise in winter and how to protect your lungs&nbsp;&nbsp;The Times of IndiaGP explains why so many people get sick at this time of year&nbsp;&nbsp;The IndependentCan cold weather make you ill?&nbsp;&nbsp;Patient.infoFlu and other winter viruses can hit older adults harder – here’s what you need to know&nbsp;&nbsp;The Conversation",
-      "sources": [
-        {
-          "name": "Reckitt.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDhqWkN0dVJDLUNydUFkbnlaM2txS0tBOWVVbmtXcHhDdFBYYTBQYVRNTFlGQzhsMXdFWC16Sy1WaUc3SGNubERHOExGQUhsNC1sZFhWUzd0aHpIdmhITllIUks4WU9uUXlLTlA1UFVhX2g2ZVNrZUU5ZHpFUEY5d0Y5NkZwa0k?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2599840b6488",
-      "title": "Unpredictable access to tap water affects child health far more than previously thought, new study shows - Medical Xpress",
-      "published": "2026-11-30T10:00:03+00:00",
-      "summary": "Unpredictable access to tap water affects child health far more than previously thought, new study shows&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSklKeGJMY1VSRkZ4TW55RllRMHBYVmtxaGYzaGFZZDV1b1JtRW1kelAwWTlXSHhsWEVNYUY5Z0lnQ2RaRkdNdVE3ZTZkZ2lfWVpTV3dMN19kVXZKZ0tPRlFqWUNoS3FadnQxalZjNEg1UlJMMmJVc0N5c0F1cEZJZHJ2c1p6cks5cHdxbXJ3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "30cd6b4509d8",
-      "title": "US updates cholesterol advice: Why a normal test may not mean your heart is safe - The Indian Express",
-      "published": "2026-11-30T07:05:43+00:00",
-      "summary": "US updates cholesterol advice: Why a normal test may not mean your heart is safe&nbsp;&nbsp;The Indian ExpressHow to Lower Your Cholesterol Now&nbsp;&nbsp;Consumer ReportsASCVD Risk Reclassification, Statin Recommendations With 2026 Dyslipidemia Guideline&nbsp;&nbsp;American College of CardiologyACC and AHA issue 2026 dyslipidemia guideline with new risk equations and LDL-C goals&nbsp;&nbsp;2 Minute MedicineUS Cardiologists Issued New Guidelines For How to Manage Cholesterol&nbsp;&nbsp;ScienceAl",
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHc1V0JtdW9WMkxwYjd4eWJPM202aUdWc1U1OW1iX294Y2p2cWRocDUyeHlnTVUybF9Ta0tKSm9iZ0U4Wk9tdGdReTRNNGRNbG1vOURKeDZrUGxPaDhFUzFQeHQwQ2pzT2YwYnBMbXpVdkRKbzdjZE82VVN6UWdXVG9QREZ2cVNCS3oyLVptdEVIT09EWFFfOVN0RHZQUEp3Yjd1OHJOY2FER29LMWxWVjloWmVZY1FhaEVWcEJ1akZ0MFVKOWfSAcwBQVVfeXFMTVZOUGlBeEFKQV9DNDZGUW4wVUhBMmhWeUU4TXp3TEpUZkRCS0ZCS0NVanVWcVFpZDl1VlY4QmdrLUZWemFFdnZlZGJRZ1VxYjRzQUJMWXZlU2phcE9hR1d5aXlJQzdOZHBUNkdvM2hUaTVNWnhLU0c0bm00UHhuWHRjWTZNOEtIRkJaYnRhaHBBRjRxMEpVTUtWc3YxMUc3NkpVZ25CSkxyRmR2REM1RVJrTXhDUUxpQUFwd1ZheFVyNDhnbHlNUm52WGpv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "98a5a785cbf0",
-      "title": "Can cold weather affect your appetite? - Yahoo Health",
-      "published": "2026-11-30T10:25:52+00:00",
-      "summary": "Can cold weather affect your appetite?&nbsp;&nbsp;Yahoo Health",
-      "sources": [
-        {
-          "name": "Yahoo Health",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXZTZVRLdDZoa2FtR2RWenFnODV6bVV4ZHpESkFSVWZZa0xheUZJczBFSFBWWXJzUkVkOExtNjZWdWx0elVOcjh1T3pVMHVoVGpiekRtNURGZFp0ZGJVdkRMOUc5ZXFoSUdjTkVUMTdMbkE2LXNsakdFd1oxMkRsc2stclVfY2o4ZVVNdElJRm5oOVNoT1o4Q2pXT3pWQ0F4TC01NGE0aFNzbTEwSFZ4Qg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3de811f44964",
-      "title": "Turned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his - The Times of India",
-      "published": "2026-11-28T18:25:00+00:00",
-      "summary": "Turned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his&nbsp;&nbsp;The Times of IndiaMen, check your prostrate regularly&nbsp;&nbsp;The Standard Media GroupPSA Screening at 20 Years: Fewer Deaths, but More Overdiagnosis&nbsp;&nbsp;The American Journal of Managed CareWhat you need to know about the new prostate cancer screening guidelines&nbsp;&nbsp;www.kera.orgCommentary: New prostate cancer testing guidelines are a public health win&nbsp;&nbsp;Be",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3b61a4c9d932",
-      "title": "5 Fruits to Eat Before Bed That May Help You Sleep Better - Martha Stewart",
-      "published": "2026-11-28T20:00:00+00:00",
-      "summary": "5 Fruits to Eat Before Bed That May Help You Sleep Better&nbsp;&nbsp;Martha StewartThe 5 Best Magnesium-Rich Foods to Eat Before Bed, According to Nutrition Experts&nbsp;&nbsp;Real SimpleA Better Night’s Sleep Could Start With Your Bedtime Snack—Here’s What Nutritionists Recommend&nbsp;&nbsp;AOL.comThe $1 Fruit Elite Athletes Ate Before Bed for Better Sleep&nbsp;&nbsp;Men's FitnessDiet and sleep quality are linked. Here's how&nbsp;&nbsp;KGOU",
-      "sources": [
-        {
-          "name": "Martha Stewart",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjhncUhaQVFyT0Q0aDZoemZLT2R6M1drLTZYYXFCUXludWhwcENlLXNubXVjRm0xX2J0V3d6alVfWU5xaURPY3Z6ZzM5UHdmeHNzZGNhX25DeUdQRXctWUdtUC1LcVZoWU16WjFGcXE0MDB3Q05qVjRSZ25NaFhmNEhyY1Y?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c83914dc0d3b",
-      "title": "Decentralised HIV-1 viral load testing using GeneXpert platform: a programmatic evaluation of feasibility, turnaround time, and impact on tuberculosis diagnostic services in India - Nature",
-      "published": "2026-11-30T11:29:59+00:00",
-      "summary": "Decentralised HIV-1 viral load testing using GeneXpert platform: a programmatic evaluation of feasibility, turnaround time, and impact on tuberculosis diagnostic services in India&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44eXpyNjU4YUNFN1lRZjVzVXZGa0ZOaUlVQWhSaFpyWEVCeW52NW01ZnpJSXNTaktFTzFVcDVVaEdBTlFoMUdncDQ0WGNEYndqSzRicXJCaFdKZG1xQW40?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a41a3d02a13c",
-      "title": "Gavi Deals Secures Access to Ebola Bundibugyo Candidate Vaccine – Should Trial be Successful - Health Policy Watch",
-      "published": "2026-11-26T11:47:36+00:00",
-      "summary": "Gavi Deals Secures Access to Ebola Bundibugyo Candidate Vaccine – Should Trial be Successful&nbsp;&nbsp;Health Policy WatchGavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines&nbsp;&nbsp;Gavi, the Vaccine AllianceAfrica built the vaccine plants. Now it can’t fill them&nbsp;&nbsp;The Africa ReportFirst vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC&nbsp;&nbsp;CEPIGavi to buy Ebola vaccine, hasn’t disclosed the price&nbsp;&nbsp",
-      "sources": [
-        {
-          "name": "Health Policy Watch",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTFRjUzZuT25BeV9tSnkyWkFuWFhTN2ZyMk9HWGh6UVVCemtqYURWQUtlaUtuRlBNUG1OVHh0M2ZKX2tUMFk5amxfWU13aGNVTlRnWFhuWEozRUp6d0hDWTcyY09hYThyeDNRVm50TlNHcmd6MlVjcFM0czJNcFp6VW9DYU43R0VTUmkzMUItaV9xbzFwTmtGcVE1MkRlREpkYjlYOW9MV0F5eVlSY3l2Y2lHZmNUSXczUlFJeVhYd2I?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ac8407a9e9cf",
-      "title": "UKHSA | UK: New HIV diagnoses decrease again but late diagnosis remains a concern - European AIDS Treatment Group",
-      "published": "2026-11-29T23:47:23+00:00",
-      "summary": "UKHSA | UK: New HIV diagnoses decrease again but late diagnosis remains a concern&nbsp;&nbsp;European AIDS Treatment GroupHIV testing, PrEP, new HIV diagnoses and care outcomes for people accessing HIV services: 2026 report&nbsp;&nbsp;GOV.UKLate HIV diagnoses spark call for wider pharmacy role in prevention&nbsp;&nbsp;Pharmacy BusinessLate diagnosis of HIV is a concern despite fall in new diagnosis’&nbsp;&nbsp;Open Access GovernmentNew HIV diagnoses fall across UK but late diagnosis remains a co",
-      "sources": [
-        {
-          "name": "European AIDS Treatment Group",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHg1bkdQSmJVeTM4Qm9uamJRWjJoYURnX0d4RlVJUjB1Qzg2OEpCbWYzUi1jMHVxOXhyS3lNSW5McmlwRjdNcWZjQWhRV0p6VlFaMndJVkZDeU8tRXlZc2x3d2owSW9ndWpzelZ6clU3UXVpQmNLTFRzX0xNTkM2MlZickhyeUFIYlIxRlhvOC11eXlyeFpoUWZHcTdyYmEzZGhWa2FxX2Y3UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cde72d04c3a0",
-      "title": "De-escalating Adjuvant Treatment: Should We Omit Radiotherapy By Default? | Breast Cancers Today - DocWireNews",
-      "published": "2026-11-30T16:57:10+00:00",
-      "summary": "De-escalating Adjuvant Treatment: Should We Omit Radiotherapy By Default? | Breast Cancers Today&nbsp;&nbsp;DocWireNews",
-      "sources": [
-        {
-          "name": "DocWireNews",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWo0ampkZGl4ODJwZHlWZ2c3Y2JocXVtTXdFdWNLQTMtUnFta1hNczJWQUdpVUk3cXhJRkJpamJtTmZhcG42X1ZEMG5hcnFZd3J2VktaaFBYVWxaVGlITE5UX3lVMlYyMzkxaFpZVk1HcjBTWTBLZmRBWUp1cnh3QUdubHVRYVltRHBBTFZ2YXQ2NFBRMURtQ0lfYXI?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0d9178a89402",
-      "title": "Mayo Clinic cancer center receives $35M - Becker's Oncology",
-      "published": "2026-11-30T16:40:11+00:00",
-      "summary": "Mayo Clinic cancer center receives $35M&nbsp;&nbsp;Becker's OncologyPaul Angell Foundation grants $35M to Mayo Clinic for AI lung cancer research&nbsp;&nbsp;DealroomPaul Angell Foundation Gives $35M to Mayo Clinic&nbsp;&nbsp;Wisevoter",
-      "sources": [
-        {
-          "name": "Becker's Oncology",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b5f115a2b6af",
-      "title": "Delayed-Onset Hemiballismus Following Diabetic Ketoacidosis: A Case of Diabetic Striatopathy - Cureus",
-      "published": "2026-11-30T15:50:18+00:00",
-      "summary": "Delayed-Onset Hemiballismus Following Diabetic Ketoacidosis: A Case of Diabetic Striatopathy&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNakhLdG9NRXNQeFJIa0lGak9nUlhqTUswSXVEcFBwVE9wdnNpaklHM2NvZmIwNnhpZm1zenFTVVFGdllBN25sa3NzQjFBazlMb1VYWU9kaHhUR1M5MV91QzVsQzdiOFRZYWZLQkQ2dXdYa1hiYzJTRjlVZVIzRklyaUt6alJFTC1NUTRnWmJadjNQcWdIWTNXalZuc09SQjBlbEpjMGF3UkkyazF3Ny0yNXRxZG1mdGQtRW45ZDVzSnRRX0dWemt1NDVn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7c56f8e223da",
-      "title": "Factors associated with durable immunological recovery among people with HIV-1 receiving antiretroviral therapy in Tigray, Ethiopia: A retrospective cohort study - Nature",
-      "published": "2026-11-30T15:28:54+00:00",
-      "summary": "Factors associated with durable immunological recovery among people with HIV-1 receiving antiretroviral therapy in Tigray, Ethiopia: A retrospective cohort study&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tSmFiX0pacWc3MndWYzM4TF83YTZzbHBNeEJMYjcyeVRLeDN6Y213bnFFX016WjVUVG1seW90UjVmYlVEOU5BYktMLW4tdWNRd21ON0NpbVBGS0h4alc0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d07a93b418b3",
-      "title": "A Study on Current Trends in Multidrug-Resistant Bacteria in Endotracheal Aspirates With Special Reference to Colistin Susceptibility - Cureus",
-      "published": "2026-11-30T15:05:26+00:00",
-      "summary": "A Study on Current Trends in Multidrug-Resistant Bacteria in Endotracheal Aspirates With Special Reference to Colistin Susceptibility&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSGZGOHFKNkNuQm9wckh1ZV9yV1ktVVBvQWItaFZVeW1zQ2RYWnZkRnIyX0czUC01RnpyN044dHRoQlZIaHZ0alBQdW9CallUSTUwUDJhSUpxZm9UU2U2Qm9oa0RYc19aT0x0aWlFaVdSRHJGUE1KNDhEcVVqNVNpd1puNHQxaEtsT3JTRzcxTVVZRmhSZkVrWHJ3NjQ2TWtCeFVDdXNZbnd1bElLRy1FT3l4REI4TEp1RUNhZ2ttSzkweVE5aWFpMUdmSlJUNWR4THZ2bnFhbk9idmtoWmMzQjdXdU5ZSlJWbm52dXZUaXNyQXkyUm1aN1Y1RDZKNHZfelVyUFZFZEpqRE4zYjNyMHdVNmpNUEV4UXA4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "79171b8e2ac3",
-      "title": "Unilateral Pleural Effusion as the Initial Manifestation of Systemic Lupus Erythematosus: A Diagnostic Challenge With Initially Negative Serology and Elevated Pleural Adenosine Deaminase - Cureus",
-      "published": "2026-11-30T15:50:53+00:00",
-      "summary": "Unilateral Pleural Effusion as the Initial Manifestation of Systemic Lupus Erythematosus: A Diagnostic Challenge With Initially Negative Serology and Elevated Pleural Adenosine Deaminase&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxObmFjb2dIWW1rUnRzbDRnemJtV3VXbl9sbFNPQld5Y25FYmt2Z2Jkd21GQXRZQ0xWTnQ1Y3psQXdwcnUxczFWb3QzT2FCZ1oyY2tjV0xhOGx5eU1XMzVKVTU5WXVEbmxRb2pvV2UyWW81RFprMmNBWUs4VkloN0VHQ1dfYjRXTU5Ed2lQeGtRR1M5SjlMOGJ0TjhIS1JnRXBfWHJ4Vkp2YXVIX2paQ1B4QnJFS1R3QkxrdFZLX0otcGI5NjFtbGZxVjgtczROQ3VTYUtvT3hMb0FrQWJOTzRxZzVJTVBjYXZ1TWxBSDhEVHhvYWFLSUdiZ2tUMm8zNy1HYkN2eWN1S1RteVd4cjAxVG5PUEo0eW9pVXg2aTZqZHpxT3dlOEc2THNtMzhtdTVBMkVCS3U3dUpuZGE1cm43SzF4ZDliNHM?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7ded5ab5d445",
-      "title": "Intrapartum Symphysiotomy for Shoulder Dystocia: A Case Report - Cureus",
-      "published": "2026-11-30T17:10:20+00:00",
-      "summary": "Intrapartum Symphysiotomy for Shoulder Dystocia: A Case Report&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzhsU1JOM01zNy03cWRiZ3ppZnd1amhnWUhCS1NYVmctcHdSVHA1WmJ0bmowX0tJUW9hdmUwOGUxb3VhVXU0blllY1hJalVibFpkcHAzS0wtdWZCTElZM0otejZwU2RNekhJalpEZWFUWmNvVE1FalNUWE8za1p6S081UGlDR3FhamhVVE5pb0N1WTVoU0oteV90Ym9ycDdQN1E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2c37e10eae59",
-      "title": "Partial tonsil surgery relieves chronic symptoms with fewer side effects - News-Medical",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "Partial tonsil surgery relieves chronic symptoms with fewer side effects&nbsp;&nbsp;News-MedicalPartial tonsil removal reduced surgical side effects — News-Medical&nbsp;&nbsp;UA.NEWSTonsil surgery for chronic tonsil-related symptoms in adults (the Tonni Trial)&nbsp;&nbsp;CMAJ.ca",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbW9jbjBxS096bjBDLVB0UXg4QVhsV09ibTJyTGJWSXg5cFY1bTFPaGpOaUZPWGtZdTRYQ0NVS25aZDhiSFRmdkFTRmphSmhLd2Y0VWF0M3ppaXJNdm1TM1pEczVkR0lKTzJQTnNzRzh3U3JWMGt4cjFtc0Z0YlJsTHc1ZUZ0Q2tRbHkyaFBiVFNTVFY5Q2ZOU0ZHMmtaU0tqQWs2LVNEajhzRzluTXNPbnVfaTlralRJRDJrVA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "49cdd454938c",
-      "title": "Clinical, haematological and flow-cytometric profile of classical chronic lymphocytic leukaemia with matutes score-based subgroup analysis: a single-centre study - Nature",
-      "published": "2026-11-30T13:13:46+00:00",
-      "summary": "Clinical, haematological and flow-cytometric profile of classical chronic lymphocytic leukaemia with matutes score-based subgroup analysis: a single-centre study&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iallaTzFFSnBuQjRhMk1INE5DRmJEZmtRbWgzdVpVRHJqOHNhOFNWTXN4eTJENzVuUlNJNmJPVUF1bnhEa214RDFNRWZ3czVQMEZOT3FsYndMR0Fyc2Zv?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4a9976a8b4b6",
-      "title": "Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis - Spectroscopy Online",
-      "published": "2026-11-30T13:07:30+00:00",
-      "summary": "Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis&nbsp;&nbsp;Spectroscopy Online",
-      "sources": [
-        {
-          "name": "Spectroscopy Online",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQU0yWVVDRmRlUU5hU1hZc0NzUVg5OGIyeUhHdHExQmFabUlBX0hiTWpObXlVMEVtUDMwdkZWWUxsZWFHd1ZNOHdzLVV6NENuTHRmNTVfT3JhSlUzOEFPdV81Q0ViZEVlb3dBU1AwMHJTd040OUluVjJ4M1RPWW5rc3BrQnBWX2ZrUTFfaldGRjFoeFdNdWNVQXI4ZEJpNlVZMWt2d2t2VktaODNwY3JKdkdtVjlFU0NrTEZheVVmemR0cnNCb0kwOXQ1T0NoWDJ2ZFZyNg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6ef963b331f8",
-      "title": "It’s Time To Set A Global Target Date For Cervical Cancer Elimination - Health Policy Watch",
-      "published": "2026-11-30T11:44:09+00:00",
-      "summary": "It’s Time To Set A Global Target Date For Cervical Cancer Elimination&nbsp;&nbsp;Health Policy WatchGlobal Cervical Cancer Elimination Faces Persistent Implementation Gaps Across Health Systems&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Health Policy Watch",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckloaE15Q0VxUXVvcUZEc2h5M1JBamY1NmlaU3EzaWhMR2lQRWZjaVVBSUtESWVFUWltbV8tODVDN01LLV9EMFhxWVhMT2l3WXBQM1JEVnFuMXZCRWluWUR2YzIxd18yZWhvOGhQWldFUGo5bU41ZVQwLTF0Y2x1TGxHSks1VkxfU3V3WDlNaG55bEp5cTZ1OUlXend2WWxEMWhB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cb72a9ff3351",
-      "title": "Effect of microscopic magnification on deep learning–based classification of odontogenic pathologies - Nature",
-      "published": "2026-11-30T12:08:11+00:00",
-      "summary": "Effect of microscopic magnification on deep learning–based classification of odontogenic pathologies&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wd1R2VGVpd3BvRHh5djR4ZWRFTHYwZUY2VTNSM2E4eVlGZ3ZzbmNKNEQwYzA3d01nQ0J4ektEQ1lhSDNQeDVpQ0tlUElkNEtmdWVJWHNybmhMQjFlQm1V?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6e8d3fc47f71",
-      "title": "Dengue-Associated Opsoclonus-Myoclonus Syndrome in a Child: A Rare Case Report and Literature Review - Cureus",
-      "published": "2026-11-30T15:50:18+00:00",
-      "summary": "Dengue-Associated Opsoclonus-Myoclonus Syndrome in a Child: A Rare Case Report and Literature Review&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYUcxTU1VSHZCYUp3WU5aeXBaM01WcnA5bncwZjFUSnlmSlpVMW5UUlgxT0JtVUFBVGFRQnB1SFIzdnVKb01oQVQ2UTVPWW5KTUxoWTh6ZFk4NTFqMm5CcUljRUsxQ3d2V0YydWNfWTEwcTUyOWt1WF9jcmhXTTBxamJEVEMzQWZEaWVpNmJqUENuV1pwU0wybzY4aEh0TURNY3pyYlAxZ3lxTjVPX0syY2hZT2ZaTFZGZVJpcXpVT3g3VGo4X1MzR1RpTm90UUJJRjNNRw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7d1373601287",
-      "title": "Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed - Cureus",
-      "published": "2026-11-30T12:30:18+00:00",
-      "summary": "Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c955058d33b8",
-      "title": "Hyaluronic Acid Enhances Tranexamic Acid Treatment for Melasma - EMJ",
-      "published": "2026-11-30T11:44:10+00:00",
-      "summary": "Hyaluronic Acid Enhances Tranexamic Acid Treatment for Melasma&nbsp;&nbsp;EMJ",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2dVaDBFWlNuSHNhV3VQUU9yNWFGZDlDdXVRZmRreDhMZ09NTWZmMzZiOVowTUxqckNHdWVqVFMtaE1PSDZUOTVZZ3Vra05iS0xmcUNCeGxfSk56dkVsejJtdUVYdXQyT0JXLVA3UjBCeVVtalh6ckpPeVhzWFp3eGhrbG1FVHFOeHAzU0FaWEJkWjIxUjM3NGo1LUZhMV8xZG9hMnppcnlQNEE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e06221d7efc5",
-      "title": "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers - Retraction Watch",
-      "published": "2026-11-30T11:29:04+00:00",
-      "summary": "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers&nbsp;&nbsp;Retraction Watch",
-      "sources": [
-        {
-          "name": "Retraction Watch",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXBZeEl1Wk5oSGZubHRUSmVYR0NoMng0MXpkVXpTUUUzY25oOUh0UDdUTllvQmYyU2dlZ2tJTE9YclNET1FIV2N5NS1xLVF3b0J4QkoyNllxN0d6SGxZdGNpZmFaaWx0LWlwcDZYVlBYSTZsWDZwdDBGb05qVDdIVGpRYUoyTjdPaXBXNllBOXRvLWFZYTJ3X2Y1cjR5eWxrNk1ub2xySDJLeTJDUHJoVjkwWFhtbm5qcHl5TGF4amNONVlwdzMzWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d7c20e38002a",
-      "title": "Bee Venom-Loaded Nanoliposomes: In Vitro Antioxidant and Erythroprotective Activities and Behavior During Simulated Gastrointestinal Digestion - National Institutes of Health (NIH) | (.gov)",
-      "published": "2026-11-30T11:15:00+00:00",
-      "summary": "Bee Venom-Loaded Nanoliposomes: In Vitro Antioxidant and Erythroprotective Activities and Behavior During Simulated Gastrointestinal Digestion&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
-      "sources": [
-        {
-          "name": "National Institutes of Health (NIH) | (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPejJhN2lodmktZElRVXVkOWNnaGV4WWQ4YjQ3VTBxUjNFVUhVcENTS1g0YkJzb3pvS3ptYUYyOXowU25ybWVtZnQ4aHVpWUxqTW12eGNMNlF2dTBueU12NWhaeHBUaHlWellHazg0TDhVUThMeTRLVjBXUWdMQ2VGTDl4WV8zc2NIOTFwcmE0ckFDZG9ZWHBieVFNaWsyU1N0SkM0MU1DeWtGamNXZ0Zqei02NjdiTENHdm1vS3BXclc0UTY1TlVNTlZHOC13N1puTWl4akpIaFoyNllYVndHUEMzbkxIRW5jUlRPdXNmb3F2a3NwM2duWERZNlZuekpUSEVuT0Z0Z0dMc1pEZENSMm1uVmI5cFpjdXMtNlBZRzFZTnlpNFRDMkFwdkpwdC1yTVdJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fbd37c14f747",
-      "title": "AI model predicts disease risk from just the body shape - healthcare-in-europe.com",
-      "published": "2026-11-30T12:03:33+00:00",
-      "summary": "AI model predicts disease risk from just the body shape&nbsp;&nbsp;healthcare-in-europe.comUsing Only Body Shape, AI Model Predicts Disease Risk&nbsp;&nbsp;PR NewswireSmartphone-powered tech lets doctors gauge heart failure risk using only a 3D scan of your belly&nbsp;&nbsp;Digital TrendsCan AI-Enabled Volumetric Tissue Segmentation Be an Alternative to CT Biomarkers for Disease Risk Prediction?&nbsp;&nbsp;Diagnostic ImagingAI Model Predicts CT Biomarkers and Disease Risk From 3D Body Shape&nbsp",
+      "id": "4379712201b2",
+      "title": "AI apps for skin cancer detection disappoint in new study - healthcare-in-europe.com",
+      "published": "2026-12-01T07:01:32+00:00",
+      "summary": "AI apps for skin cancer detection disappoint in new study&nbsp;&nbsp;healthcare-in-europe.comStudy Dumps Cold Water on AI Apps for Skin Cancer Detection&nbsp;&nbsp;MedPage TodayAI Skin Cancer Apps Miss Too Many Dangerous Lesions to Reliably Screen Users | Newswise&nbsp;&nbsp;NewswiseCan AI Dermatology Apps Accurately Tell a Benign Mole From a Cancerous One?&nbsp;&nbsp;Everyday HealthCan you trust AI to detect skin cancer?&nbsp;&nbsp;EurekAlert!",
       "sources": [
         {
           "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRlVKREh0Y0JOQnNQWmxEY05faVFFRm9fYzYxbThJS2ZaTFpicVFUYUo0NGYzYTVrMjAzbmRxUUpiWGt2aEJXejRQYjBiMXJ6M1pVOExzMjJnT3hUWHdlclcxemFKdFBMcWlwUUw1RWRMSEhTNnV6eXN3eEVBeGxpV1lfNl9fZnM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5"
         }
       ]
     },
     {
-      "id": "59c417304583",
-      "title": "Dolutegravir Regimen Tied to Higher Metabolic Syndrome Odds Than Protease Inhibitor Regimens Over 144 Weeks - Medscape",
-      "published": "2026-11-30T09:46:15+00:00",
-      "summary": "Dolutegravir Regimen Tied to Higher Metabolic Syndrome Odds Than Protease Inhibitor Regimens Over 144 Weeks&nbsp;&nbsp;Medscape",
+      "id": "86ffb0bd4b8d",
+      "title": "Cardiovascular disease imposes €362 billion economic burden across Europe - News-Medical",
+      "published": "2026-12-01T03:31:00+00:00",
+      "summary": "Cardiovascular disease imposes €362 billion economic burden across Europe&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWNPX2NSSi1Takt0bzJHbFJqX0tkNWFDTGRnNmZGTVZoaDRDaURfalhnZ3hUM0VpSFJ3WUcxZ3E3dW5kUXZRXzRHbG44N25NbVZFVVhXYUhzTTJnQmdRX2FWZ2VVMDR1Qm5XU1hueHNEZE5NRXkzOEprd2RLd3RWVG90T1c5eWxWLWE2UUQwMnE2WDZsZ0tBcDRNbXdsMTVaY296Zkc0YVhPQTRwVGF2bUd3alB2aWozbTRBdkNTV0VGVkJq?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e47561068f2b",
+      "title": "SGLT2 Drugs Aren’t Linked to Excess Risk in Frail Patients - Medscape",
+      "published": "2026-12-01T04:34:10+00:00",
+      "summary": "SGLT2 Drugs Aren’t Linked to Excess Risk in Frail Patients&nbsp;&nbsp;Medscape",
       "sources": [
         {
           "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFFBMzNjUE5MQ2I1WU9qTTNlbUhIbVFhRXdUT0xzVmFRRFFNNktkX1VTNzZ4NFlKYkh5RkR5NXhOR2JPY1RJT1AweDVJcUZDWEtfMUptdTZIbUx1bFFGbmU3WkIxM3d2bjRuMUpVcktqRzU0dF9ha0p6QnNwNEs4Y3Y5SFRqa2IyMHBWOVZIdEk3MjlrZ1diZE1sM0xrMTNiZWxkQ0FYTmJvZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVVNLMHQ3U2NBZG9XYllyLUZsdTZmRnFoUnFPYXZGMXNBUDRXM1B3b0FGanFLLUhLclBaVlFQcGtwbVVWT1hLVWJSZDdpT2xaOWpyN0hrZ3hpQlNETWtocHdYSUFwZWUyVlZXdVQ0ZFVnSzEtU0tmYkJTQnI4VmFYV1ZCb1BCMmcyV3BzNExYYk14MWFfbHJYckl5M3BSUDVXQ0tUYlNn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "24809718009f",
+      "title": "Abdominal Actinomycosis Mimicking an Intra-abdominal Malignancy in a 13-Year-Old Girl - Cureus",
+      "published": "2026-12-01T04:05:21+00:00",
+      "summary": "Abdominal Actinomycosis Mimicking an Intra-abdominal Malignancy in a 13-Year-Old Girl&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUpEREZlVlhpel94eHNTNlFuVHhucXVSX05Xb0NNUzZ1T1kyRTZlUHRDM2dNRDRFcjBBY29yelRDYk9GWFcwTTluVXN0NVpRSmU2dk9IVDhSM0pNOUd5SEhjSkpPNkwyMFpWaE40bGFsTEJaSVlyamtrR0ZaeG41ckZNMFdqS21yU2NqVmkyR1g3WkR2SDZXbk5XYUlFYnN1WHJhdVNkVjRTRXFtQ1BETnJVX25xVFpQdkZxeUEwNmwydw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "659cb5a75253",
+      "title": "Exploring the sexual health demands of older Iranian couples - Nature",
+      "published": "2026-12-01T03:38:13+00:00",
+      "summary": "Exploring the sexual health demands of older Iranian couples&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xb2NKMFI5bzgwRFczZ3h2Vkc2Z2hHQ3VPSG1uWlozU2l3OFZEMnlmRTNNb1FRSzFoR3RuMk5McUdWcEl4ZDJ4TTlzUW5fNjNPd09BRm1vNnI2dF9VVHJr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "91da84b451bd",
+      "title": "Double Trouble: Synchronous Duodenal and Distal Jejunal Gallstones Causing Gallstone Ileus - Cureus",
+      "published": "2026-12-01T04:05:21+00:00",
+      "summary": "Double Trouble: Synchronous Duodenal and Distal Jejunal Gallstones Causing Gallstone Ileus&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnNPYW5zc005Zm9yZlVRYXFMYWFqeTI2SWFLT2JkM0lwZGdGZ0dnal93c3pTeFdobmVjRGM3MmtzUnpzdDl5eGUtZzJST0paNkYyd292a2Y3OWk5UkVpSFVkM2tRZUpyV25YY0Q2LWhzeGZYWHNQek12eGZSb1BtQ2k5X1NWNEhPNVF6bF9UVktIejIzQi02OVU2SXd3dW5RLTJxd2lxdE1XX1M2bDZ2ZGI1TFRZeVIzWjNwWms1VHdyR2ZhVjA4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "334a3ee4c2dc",
+      "title": "New questionnaire captures everyday impact of diabetic retinal disease - News-Medical",
+      "published": "2026-12-01T03:10:00+00:00",
+      "summary": "New questionnaire captures everyday impact of diabetic retinal disease&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZGUybm5iTWZ3MzN1bmZadGxvQWo0d2RWSjY4dHFBc29pbm1HZHBCWWVXd290R1QwVmxOQURmbFVkMUhDUkhlTkFUVGxCMy00ckJHWlNHQVNuTkNxdXdDOTdvUkotTUlXczRnbzNMdllZZ3NSbmtIQkRwVzdOVWVTa2F5RHhfQmluMk9ySW9KV2YySXpHY0pBM0x1Unp5dXgwYWl1QVQ3RFNqMW9qRVF0R0hHbTFBLWtQMVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b21f5846fde5",
+      "title": "Body mass index-mediated estimated glucose disposal rate as a predictive biomarker for gastrointestinal cancers: A cross-sectional study of the 1999-2018 National Health and Nutrition Examination Survey Data - National Institutes of Health (NIH) | (.gov)",
+      "published": "2026-12-01T00:08:18+00:00",
+      "summary": "Body mass index-mediated estimated glucose disposal rate as a predictive biomarker for gastrointestinal cancers: A cross-sectional study of the 1999-2018 National Health and Nutrition Examination Survey Data&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
+      "sources": [
+        {
+          "name": "National Institutes of Health (NIH) | (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWFl6c3ZMa0lBMzEwNll6cWxud0JJRk1PR0JzZWdnTTg4TkdNVHRhZzAxNm5pNTVwTVRWZVVueGJxZGJQU3d0aWw0TllfWG96TWNjZmJFU2Z4MWF0eHdVT29IQUpKVzRhSlNSS3c3Q09adXlwVXhkQl9SX0lLcDVmT2V4U3dobHZZVTcwd1I2T3hBUmNYclpKM2haVVViUy1ITm1Ea29uR1p1bUFDR1FWUDdRZHZlYk9HWUZHVllPaDQ3Wmx6RS1VcVFwRk5WbjlUVVlIOG5NblhUYTgtclBVcDN3bFptWW5zQW43N3FkSnlXMTlJNGx1ZnJZM0VmNkJjZ2w5bFNBNzNxTjlpNjctYTVmR3dseS00NWRmcHlrNG9sWHlXQkVZYmFFT2dGTWhGc29sdXE3WDQ4dUZvNVA0eUl3Nk9EYktD?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "236e5df391ca",
+      "title": "What the gut says about tirzepatide and semaglutide - Asia Research News |",
+      "published": "2026-12-01T05:03:41+00:00",
+      "summary": "What the gut says about tirzepatide and semaglutide&nbsp;&nbsp;Asia Research News |",
+      "sources": [
+        {
+          "name": "Asia Research News |",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGoxb1dlSU9hNFFvSi1iZVR5cFpuaEd0Vkw5RHpnVE5ZRzFJUTAwajV4R0N6YzZFYVc4XzFlYWl6bWRpTVBnQzZFYlU2ZDU0MnRNVWdNTzRldE5Zc0k3OEw0OGJuejN3R0FFX2duWHNLV1lfbHBvNVBxcFpwaUtjUVpuNkEyWEROR3UwTl8wNE1GQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "24996d2069f5",
+      "title": "Colonic Perforation in a Young Patient With Systemic Sclerosis-Systemic Lupus Erythematosus Overlap Syndrome: Importance of Early Recognition of Gastrointestinal Involvement - Cureus",
+      "published": "2026-11-30T21:25:20+00:00",
+      "summary": "Colonic Perforation in a Young Patient With Systemic Sclerosis-Systemic Lupus Erythematosus Overlap Syndrome: Importance of Early Recognition of Gastrointestinal Involvement&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPY2ZhWUw3c0E5dFQyMV9QT2Jkd2c2SjVkOVdMOU1LOF9fQ2YtMjF3RFZKUUU2Nm5SQnpHbEd5dE9IbTh3WUtzNnhScElKOTJSUWJpRGpKLU5MWE1ia1gwQ0NUOFN4REJ2Q3d3blZDT0tJNFl1YnBwY3d5cEdJMzdnaVhDWU1YOTVsZ1M1ZjAyN3ByQVpweVJoXzRfXzQwaVdrT0kyekgyUFNPbUs2dkl2UGJnXzdlcjlGa3NWRURWRXdRR0JCNy1adnZuX20yeGplaE5DOUdiQUM4V21BZk5vcl9qUGlKUHpMX1NYN1diYUMtU3pYd1lIUEFtRWdMMHVXM1piZjltaFBvV1pwOGkwWWh4SGNtRE1QT0hHa054ejZMSG1uRjRQaHVMc09reUNXWmZENzJR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d3282991a0a9",
+      "title": "Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times - Retraction Watch",
+      "published": "2026-11-30T21:11:19+00:00",
+      "summary": "Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times&nbsp;&nbsp;Retraction Watch",
+      "sources": [
+        {
+          "name": "Retraction Watch",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmxUODByS0NheG5NUVI3dkc2cmNrWVZrSEt3SWN5NzFvbXlBZFE5Y1cwM0RNQlpUd1htMGhHRFNRM2UzcVJYQ1otRTE4VGRsX2lETVNJcW9VWEdtMFR2TmVZamU1cmlfTnZOZUg0aFo3U05YbzdaWFBKci1WQ0Z4TDNKX0xIeTJXQzZZU1lDaS1YRGhTOFZiRzNBdjFKOXBEb3ZBdTFzdE12NU9qeHVxUF9mTm5DT1d6bWxZY1owVC03SWpGeHNzbg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6d4a32bea46f",
+      "title": "Divergent ROR signaling in fish: Grass carp reovirus hijacks the RORγa-SREBP1-LDLR cascade to remodel host lipid metabolism and immunity for pathogenesis | PLOS Pathogens - PLOS",
+      "published": "2026-11-30T20:41:10+00:00",
+      "summary": "Divergent ROR signaling in fish: Grass carp reovirus hijacks the RORγa-SREBP1-LDLR cascade to remodel host lipid metabolism and immunity for pathogenesis | PLOS Pathogens&nbsp;&nbsp;PLOS",
+      "sources": [
+        {
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnkxcG1rZjlZUThQZFliRXg1R3lfOERfc01EdVd3b3VsbHVRRklyd29COE9oZTdYRzZvR3B2ZGhON29Gakx4TGNxZTktdE1yT0o0SDduR3hvU1JzWnJObTZralduNlRqRkdsM1IzT2JFbFNqd0l2c2JGOGFyemZkODBCVlVqUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7c1c3777e89a",
+      "title": "Reactive Eccrine Syringofibroadenoma Arising Within an Extensive Post-burn Scar in a Patient Living With Human Immunodeficiency Virus: A Case Report - Cureus",
+      "published": "2026-11-30T20:35:37+00:00",
+      "summary": "Reactive Eccrine Syringofibroadenoma Arising Within an Extensive Post-burn Scar in a Patient Living With Human Immunodeficiency Virus: A Case Report&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbHhqTk5meG4zQ2EyVktfYk5SclRMNk5uMWhHNTNHVENvMjJ2NW45QTF3Uko4RkY1WG1jUElhTFRmaWtmSmE2UzZfdlA4ZG43cU1XUk1LeWt3TC0wVjctOWlFamY3QmRGYWI4M1BYTUhUVUZreGN5dVVmRXFNM09JTXZ4aTVyeGk4aXRNdlZwWlRVcWtLQXUxbVZOd3NINU9vRWtXQkw5WnJodFcwS3hkMHpQNVFHZmVpY2FzcXJWWGhia25vNksxQ3prY1kzVUpEeTJlNmVIaU1ZMTdjWVgzMk1saFFTaW9MdS0yVThEMDUwVzk0MWo0cjNuODVoX3B3cmRMYU1Da1Bfd0pQWXFPakZIbjhHeVJfdnRpalItVm5XOFdxV3pvTkYtZEtHZw?oc=5"
         }
       ]
     }
