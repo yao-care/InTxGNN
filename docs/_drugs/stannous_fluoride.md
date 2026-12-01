@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Stannous fluoride is a topical oral-care ingredient, marketed in India in a toothpaste.
+Stannous fluoride is a topical oral-care ingredient, listed in the Indian Medicine Dataset in a toothpaste.
 The TxGNN model predicts it may be effective for **meningococcal infection**, but the prediction rests on the model score alone, with **0 clinical trials** and **0 publications** supporting it.
+
+<!-- review:begin in-lic-20261201s-stannous_fluoride-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Stannous fluoride is a topical oral-care ingredient, marketed in India in a toothpaste." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-stannous_fluoride-2 -->
 
 ## Quick Overview
 
@@ -55,7 +61,13 @@ The TxGNN model predicts it may be effective for **meningococcal infection**, bu
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Stannous fluoride is a topical oral-care agent with known antibacterial and antiplaque activity against oral bacteria, and it is marketed in India as a toothpaste. No original indication is listed in the data compiled for this report.
+Currently, detailed mechanism of action data is not available. Stannous fluoride is a topical oral-care agent with known antibacterial and antiplaque activity against oral bacteria, and it is listed in the Indian Medicine Dataset as a toothpaste. No original indication is listed in the data compiled for this report.
+
+<!-- review:begin in-lic-20261201s-stannous_fluoride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Stannous fluoride is a topical oral-care agent with known antibacterial and antiplaque activity against oral bacteria, and it is marketed in India as a toothpaste." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-stannous_fluoride-1 -->
 
 Meningococcal infection is caused by *Neisseria meningitidis*, which produces invasive systemic disease. No data show that the drug's antibacterial activity against oral bacteria extends to this organism. The drug is not used systemically, so any link would be speculative. The high prediction score may reflect TxGNN model (deep learning) artifacts rather than a real pharmacological relationship, and the connection cannot be verified from the available data.
 
@@ -90,6 +102,20 @@ The only support is a high model score. There are no clinical trials or literatu
 - In vitro antibacterial data against *Neisseria meningitidis*
 - Route compatibility assessment, since invasive meningococcal disease needs systemic exposure and the current product is topical
 - Clarification of the original approved indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Stannous fluoride is a topical oral-care agent with known antibacterial and antiplaque act" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Stannous fluoride is a topical oral-care ingredient, marketed in India in a toothpaste." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

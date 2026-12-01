@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Becaplermin is a recombinant human platelet-derived growth factor (PDGF-BB) applied topically as a gel to promote wound healing, and it is marketed in India.
+Becaplermin is a recombinant human platelet-derived growth factor (PDGF-BB) applied topically as a gel to promote wound healing, and it is listed in the Indian Medicine Dataset (Plermin Gel).
 The TxGNN model predicts it may be effective for **amenorrhea**, but **no clinical trials** and **no directly relevant publications** currently support this prediction.
 The prediction rests on the TxGNN model (deep learning) alone and has no plausible biological support. The score may reflect similarities the model learned between related diseases, not biological evidence.
+
+<!-- review:begin in-lic-20261201s-becaplermin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Becaplermin is a recombinant human platelet-derived growth factor (PDGF-BB) applied topically as a gel to promote wound healing, and it is marketed in India." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-becaplermin-1 -->
 
 ---
 
@@ -134,11 +140,12 @@ The prediction is supported only by a TxGNN model (deep learning) score, which m
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201556 (becaplermin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201556) |
+| 2026-12-01 | "Becaplermin is a recombinant human platelet-derived growth factor (PDGF-BB) applied topica" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

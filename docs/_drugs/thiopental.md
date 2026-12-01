@@ -103,7 +103,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All 12 registrations are valid single-ingredient injectable or infusion products.
+In the Indian Medicine Dataset, thiopental is recorded as injectable and infusion products. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-thiopental-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 12 registrations are valid single-ingredient injectable or infusion products." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-thiopental-1 -->
 
 ## Safety Considerations
 
@@ -128,6 +134,19 @@ The trichotillomania prediction rests on a model score alone, with no trials, no
 - For frontal lobe epilepsy, a focused review of controlled evidence on thiopental in refractory seizures, which could be treated as a research question
 - Confirmation of the approved indications on the India registrations, as the licence records carry no indication text
 - Route and dosing compatibility assessment, since all products are injectable and any chronic indication would need a suitable formulation
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 12 registrations are valid single-ingredient injectable or infusion products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

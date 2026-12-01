@@ -100,11 +100,11 @@ Evidence for migraine disorder (rank 4) is also thin. One N/A-phase topical anal
 
 ## India Market Information
 
-All registrations are valid products, mainly topical creams, gels and an ointment. No approved indication text is recorded for any of them.
+In the Indian Medicine Dataset, prilocaine is recorded as topical creams, gels and an ointment. The Quick Overview and the product table under India Market Information show the current number and status of the product records. No approved indication text is recorded for any of them.
 
 <!-- review:begin in-lic-20261106-prilocaine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All 19 registrations are valid single-ingredient products, mainly topical creams, gels and an ointment." Removed: it described the products as single-ingredient or combination products in a way that did not match the Indian medicine data (the Indian Medicine Dataset as of 2026-11-06). Revised 2026-11-24: the hard-coded number of records and the wording about the old table were dropped; the Quick Overview and the product table under India Market Information show the current figures. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "All 19 registrations are valid single-ingredient products, mainly topical creams, gels and an ointment." Removed: it described the products as single-ingredient or combination products in a way that did not match the Indian medicine data (the Indian Medicine Dataset as of 2026-11-06). Revised 2026-11-24: the hard-coded number of records and the wording about the old table were dropped; the Quick Overview and the product table under India Market Information show the current figures. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261106-prilocaine-1 -->
 
@@ -180,7 +180,7 @@ Below is the review log for this page: statements checked against the Indian med
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "single-ingredient" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Citanest Plain (prilocaine hydrochloride) prescribing information, Dentsply Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=db23a56f-1e41-4843-9220-1b2e3059db41) |
 
 <!-- review:end log -->

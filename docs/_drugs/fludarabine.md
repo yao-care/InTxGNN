@@ -123,11 +123,11 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All registrations are valid single-ingredient products, as listed in the table above.
+In the Indian Medicine Dataset, fludarabine is recorded as injections and oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
 
 <!-- review:begin in-lic-20261124b-fludarabine-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Nine valid single-ingredient registrations exist in total. Four more are not listed here: Fludacel, Fludarither, Fludocyte and Lymfuda." Revised: the sentence referred to the earlier table on this page, which showed only some of the products, and described other products as additional, further, remaining or not shown. The product table under India Market Information now lists every product held in the data, so that relative wording and the hard-coded counts were dropped; current figures are in the Quick Overview and that table. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Nine valid single-ingredient registrations exist in total. Four more are not listed here: Fludacel, Fludarither, Fludocyte and Lymfuda." Revised: the sentence referred to the earlier table on this page, which showed only some of the products, and described other products as additional, further, remaining or not shown. The product table under India Market Information now lists every product held in the data, so that relative wording and the hard-coded counts were dropped; current figures are in the Quick Overview and that table. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124b-fludarabine-1 -->
 
@@ -166,12 +166,18 @@ Please refer to the package insert for warnings and contraindications.
 Fludarabine has a well-established role as a lymphodepleting and conditioning agent in myeloma transplant and CAR-T regimens, supported by phase 1 to 3 trials. There is also preclinical evidence of direct antimyeloma activity. However, no trial tests fludarabine as a stand-alone myeloma therapy. Any repurposing should therefore be framed as use within conditioning or lymphodepletion regimens.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications for the Indian products, plus the approved indication text, which is missing for all nine registrations
+- Package insert warnings and contraindications for the Indian products, plus the approved indication text, which is missing from the registration records
 - Detailed mechanism of action data
 - Exposure-toxicity data for fludarabine lymphodepletion, given the toxicity association reported with ide-cel
 - Dose adjustment guidance for renal impairment and age
 - A neurotoxicity and myelosuppression monitoring plan
 - A review of the drug interaction list, since many entries are unclassified
+
+<!-- review:begin in-lic-20261201s-fludarabine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Package insert warnings and contraindications for the Indian products, plus the approved indication text, which is missing for all nine registrations" Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-fludarabine-1 -->
 
 <!-- review:begin log -->
 
@@ -182,7 +188,8 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
-| 2026-11-24 | Revised: wording about the earlier partial table and hard-coded counts | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Revised: wording about the earlier partial table and hard-coded counts | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "- Package insert warnings and contraindications for the Indian products, plus the approved" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

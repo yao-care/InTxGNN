@@ -38,8 +38,14 @@ Evidence Level: **L2** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Trimebutine is a peripheral opioid-receptor agonist that regulates gastrointestinal motility, and it is marketed in India as an oral tablet.
+Trimebutine is a peripheral opioid-receptor agonist that regulates gastrointestinal motility, and it is listed in the Indian Medicine Dataset as an oral tablet.
 The TxGNN model predicts it may be useful for **migraine disorder**, but the support is limited: **no registered clinical trials** and **3 publications**, only one of which is a randomized trial (an add-on to a triptan).
+
+<!-- review:begin in-lic-20261201s-trimebutine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Trimebutine is a peripheral opioid-receptor agonist that regulates gastrointestinal motility, and it is marketed in India as an oral tablet." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-trimebutine-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ The high TxGNN score is a computational prediction only. The sole direct evidenc
 - Detailed mechanism-of-action data, to test the proposed gut-brain or motility link
 - Critical appraisal of the 2006 trial (sample size, endpoints, effect size), and ideally a larger confirmatory trial of trimebutine as a triptan add-on
 - Confirmation of the approved indication for the Indian product
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Trimebutine is a peripheral opioid-receptor agonist that regulates gastrointestinal motili" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

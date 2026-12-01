@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Alteplase is a clot-dissolving (thrombolytic) injectable that is currently marketed in India under two valid licences.
+Alteplase is a clot-dissolving (thrombolytic) injectable that is listed in the Indian Medicine Dataset (Actilyse); the Quick Overview and the product table under India Market Information show the current number and status of the product records.
 The TxGNN model predicts it may be useful for **heparin cofactor 2 deficiency**, but **no clinical trials and no publications** were found for this indication, so the prediction rests on the model score alone.
+
+<!-- review:begin in-lic-20261201s-alteplase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Alteplase is a clot-dissolving (thrombolytic) injectable that is currently marketed in India under two valid licences." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-alteplase-1 -->
 
 ## Quick Overview
 
@@ -82,7 +88,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-Both licences are for the single-ingredient product, are currently valid, and are held by Boehringer Ingelheim.
+In the Indian Medicine Dataset, alteplase is recorded as Actilyse injectable products. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-alteplase-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are for the single-ingredient product, are currently valid, and are held by Boehringer Ingelheim." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-alteplase-2 -->
 
 ## Safety Considerations
 
@@ -116,11 +128,13 @@ The prediction has no supporting clinical trials or publications (Evidence Level
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cathflo Activase (alteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91ecdef2-95ff-42dd-a31c-c8a09cab3ad9) |
+| 2026-12-01 | "Alteplase is a clot-dissolving (thrombolytic) injectable that is currently marketed in Ind" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Both licences are for the single-ingredient product, are currently valid, and are held by " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

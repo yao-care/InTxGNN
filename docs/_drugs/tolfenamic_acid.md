@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Tolfenamic acid is an NSAID marketed in India as Clotan Capsule. The approved indication text is not available in the data compiled for this report, but its published use is in migraine and rheumatic disease. The TxGNN model predicts it may be effective for **headache disorder**, with **no registered clinical trials** but **19 publications** (including several randomised double-blind studies in migraine) supporting this direction.
+Tolfenamic acid is an NSAID listed in the Indian Medicine Dataset as Clotan Capsule. The approved indication text is not available in the data compiled for this report, but its published use is in migraine and rheumatic disease. The TxGNN model predicts it may be effective for **headache disorder**, with **no registered clinical trials** but **19 publications** (including several randomised double-blind studies in migraine) supporting this direction.
+
+<!-- review:begin in-lic-20261201s-tolfenamic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tolfenamic acid is an NSAID marketed in India as Clotan Capsule." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-tolfenamic_acid-1 -->
 
 ---
 
@@ -134,6 +140,19 @@ Multiple randomised, double-blind studies show tolfenamic acid is effective in a
 ## Other Predicted Indications (Brief Note)
 
 Rheumatoid arthritis also has L1-level literature support, including randomised double-blind comparisons with phenylbutazone, aspirin and ibuprofen. It would support symptomatic relief only, not disease modification, and is a candidate for separate evaluation. The other predictions (tendinitis, trigeminal autonomic cephalalgia, myositis variants, fibromyalgia, exostosis, osteoarthritis susceptibility) have no supporting evidence and remain on Hold.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Tolfenamic acid is an NSAID marketed in India as Clotan Capsule." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

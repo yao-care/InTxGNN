@@ -94,7 +94,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All three licences are valid single-ingredient oral products from Intas Pharmaceuticals Ltd.
+In the Indian Medicine Dataset, tiapride is recorded as oral tablets (Tiaprex). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-tiapride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three licences are valid single-ingredient oral products from Intas Pharmaceuticals Ltd." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-tiapride-1 -->
 
 ## Safety Considerations
 
@@ -113,6 +119,19 @@ The mechanistic fit and literature signal are encouraging, and the TxGNN score i
 - Full-text appraisal of the 2022 tiapride vs topiramate RCT and the controlled studies from the 1980s
 - A safety review for long-term use in migraine prophylaxis, including dopamine-antagonist class effects
 - Evaluation of whether a confirmatory, adequately powered randomised trial in migraine is justified
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three licences are valid single-ingredient oral products from Intas Pharmaceuticals Lt" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

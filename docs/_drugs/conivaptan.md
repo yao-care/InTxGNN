@@ -39,9 +39,15 @@ Evidence Level: **L4** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Conivaptan is an injectable vasopressin V1A/V2 receptor antagonist, marketed in India under the brand Hyponat 20 mg Injection.
+Conivaptan is an injectable vasopressin V1A/V2 receptor antagonist, listed in the Indian Medicine Dataset under the brand Hyponat 20 mg Injection.
 The TxGNN model predicts it may be effective for **pulmonary hypertension**, but the supporting evidence is thin: **1 clinical trial** (withdrawn, no participants enrolled) and **1 review article** on hyponatremia in heart failure.
 At this stage the prediction is a research question, not an evidence-backed indication.
+
+<!-- review:begin in-lic-20261201s-conivaptan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Conivaptan is an injectable vasopressin V1A/V2 receptor antagonist, marketed in India under the brand Hyponat 20 mg Injection." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-conivaptan-1 -->
 
 ## Quick Overview
 
@@ -126,6 +132,7 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The only trial was withdrawn without enrolling anyone, and the literature consists of reviews on heart-failure hyponatremia and animal pharm" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Conivaptan is an injectable vasopressin V1A/V2 receptor antagonist, marketed in India unde" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

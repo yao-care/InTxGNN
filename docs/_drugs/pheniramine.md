@@ -88,7 +88,13 @@ None of these publications provides direct efficacy evidence for pheniramine in 
 
 ## India Market Information
 
-Pheniramine is marketed in India with 16 valid single-ingredient registrations and no cancelled ones. Dosage forms include injections, tablets and syrup. The indication text is empty in the registration records.
+Pheniramine is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. Dosage forms include injections, tablets and syrup. The indication text is empty in the registration records.
+
+<!-- review:begin in-lic-20261201s-pheniramine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pheniramine is marketed in India with 16 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-pheniramine-1 -->
 
 <!-- licenses:begin -->
 
@@ -147,6 +153,19 @@ The predicted indication of allergic urticaria largely overlaps with pheniramine
 - Controlled clinical evidence for pheniramine in urticaria (or confirmation that the existing indication already covers it)
 - Review of the knowledge-graph contraindications against the label, and of the reported hypersensitivity and intravenous administration safety signals
 - Confirmation of whether any new route or formulation would be needed (route compatibility has not yet been assessed)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Pheniramine is marketed in India with 16 valid single-ingredient registrations and no canc" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

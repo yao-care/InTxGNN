@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Alpelisib is a PI3K-alpha inhibitor marketed in India as Pivikto 200 mg tablets. The approved indication text is not recorded in the data compiled for this report, but the drug's clinical program is in PIK3CA-mutated breast cancer.
+Alpelisib is a PI3K-alpha inhibitor listed in the Indian Medicine Dataset as Pivikto 200 mg tablets. The approved indication text is not recorded in the data compiled for this report, but the drug's clinical program is in PIK3CA-mutated breast cancer.
 The TxGNN model predicts it may be effective for **pulmonary hypertension**, but there are **no clinical trials** and only **1 publication** for this indication. That publication is a case report of alpelisib-induced interstitial lung disease, which is a safety signal and not support for benefit.
 Evidence for this prediction is essentially model-derived.
+
+<!-- review:begin in-lic-20261201s-alpelisib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Alpelisib is a PI3K-alpha inhibitor marketed in India as Pivikto 200 mg tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-alpelisib-1 -->
 
 ---
 
@@ -138,11 +144,12 @@ The prediction rests on a high model score and a plausible but unproven PI3K-rel
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-01 | "Alpelisib is a PI3K-alpha inhibitor marketed in India as Pivikto 200 mg tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

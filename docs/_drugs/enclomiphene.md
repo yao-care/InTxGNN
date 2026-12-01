@@ -85,7 +85,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Enclomiphene has 17 valid single-ingredient registrations in India and none cancelled. The approved indication text is not available for any of them.
+In the Indian Medicine Dataset, enclomiphene is recorded as oral tablets and capsules. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not available for any of them.
+
+<!-- review:begin in-lic-20261201s-enclomiphene-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Enclomiphene has 17 valid single-ingredient registrations in India and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-enclomiphene-1 -->
 
 <!-- licenses:begin -->
 
@@ -132,6 +138,19 @@ The prediction rests only on a computational score. There are no clinical trials
 - A mechanistic and preclinical rationale linking selective estrogen receptor modulation to heme biosynthesis or porphyria attacks
 - A literature and trial search to confirm that no relevant studies exist
 - A route-of-administration and formulation compatibility assessment for the target disease
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Enclomiphene has 17 valid single-ingredient registrations in India and none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

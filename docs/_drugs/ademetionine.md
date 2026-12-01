@@ -90,7 +90,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-There are 14 valid single-ingredient registrations in total, all oral tablets (200 mg and 400 mg strengths).
+In the Indian Medicine Dataset, ademetionine is recorded as oral tablets (200 mg and 400 mg strengths). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-ademetionine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 14 valid single-ingredient registrations in total, all oral tablets (200 mg and 400 mg strengths)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-ademetionine-1 -->
 
 ## Safety Considerations
 
@@ -111,6 +117,19 @@ The prediction for acne (and for every other ranked disease) is supported only b
 - A literature and trial search for ademetionine/SAMe in acne, and in colonic neoplasia if that direction is pursued
 - Review of the knowledge-graph contraindication signals (hypertension, diabetes, hyperlipidemia) against the target population
 - Drug interaction data (none were found)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "There are 14 valid single-ingredient registrations in total, all oral tablets (200 mg and " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

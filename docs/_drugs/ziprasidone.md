@@ -72,7 +72,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Ziprasidone is marketed in India. All 14 recorded licences are valid single-ingredient products, and none are cancelled. The licence records carry no approved-indication text.
+Ziprasidone is listed in the Indian Medicine Dataset as oral capsules and tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no approved-indication text.
+
+<!-- review:begin in-lic-20261201s-ziprasidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ziprasidone is marketed in India. All 14 recorded licences are valid single-ingredient products, and none are cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-ziprasidone-1 -->
 
 <!-- licenses:begin -->
 
@@ -125,11 +131,12 @@ The prediction score is high, but no trials or publications on trichotillomania 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ziprasidone is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ziprasidone Mesylate 20 Mg/Ml (ziprasidone mesylate) prescribing information, Armas Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5c27f0f-4e45-4bca-bb9a-2d3f1c243348) |
+| 2026-12-01 | "Ziprasidone is marketed in India. All 14 recorded licences are valid single-ingredient pro" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

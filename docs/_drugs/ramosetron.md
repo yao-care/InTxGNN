@@ -77,7 +77,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All three are single-ingredient products from Zydus Cadila and are currently valid.
+In the Indian Medicine Dataset, ramosetron is recorded as oral tablets and an injection. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-ramosetron-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three are single-ingredient products from Zydus Cadila and are currently valid." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-ramosetron-1 -->
 
 ## Safety Considerations
 
@@ -96,6 +102,19 @@ The insomnia prediction has a high model score but no clinical trials or publica
 - Mechanism of action data for ramosetron
 - Literature and trial searches specific to ramosetron in insomnia (and migraine)
 - Assessment of whether the available routes (oral, injectable) suit the intended use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three are single-ingredient products from Zydus Cadila and are currently valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

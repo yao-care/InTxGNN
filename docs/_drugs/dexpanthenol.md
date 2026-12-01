@@ -98,7 +98,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All five licenses are valid single-ingredient ophthalmic gels. No oral, rectal, or other topical dermatological forms are registered, which matters for any anorectal use.
+In the Indian Medicine Dataset, dexpanthenol is recorded as ophthalmic gels. The Quick Overview and the product table under India Market Information show the current number and status of the product records. No oral, rectal, or other topical dermatological forms are registered, which matters for any anorectal use.
+
+<!-- review:begin in-lic-20261201s-dexpanthenol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five licenses are valid single-ingredient ophthalmic gels." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-dexpanthenol-1 -->
 
 ## Safety Considerations
 
@@ -121,6 +127,19 @@ The anorectal stricture prediction rests on the model score alone (L5), with no 
 - Confirmation of the actual target condition and results of NCT01136005, to decide whether the exanthem or radiation/treatment-induced skin reaction direction (currently L4) deserves priority
 - A route and formulation assessment, since no rectal or suitable topical product is currently registered
 - Clarification of the hemophilia contraindication signal
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All five licenses are valid single-ingredient ophthalmic gels." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

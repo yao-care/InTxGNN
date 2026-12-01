@@ -39,9 +39,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Glycolic acid is currently marketed in India as an ingredient of a topical face wash, and no approved medical indication is recorded for it.
+Glycolic acid is listed in the Indian Medicine Dataset as an ingredient of a topical face wash, and no approved medical indication is recorded for it.
 The TxGNN model (deep learning) predicts it may be relevant to **atypical coarctation of aorta**, but this score may reflect similarities the model learned between related diseases, not biological evidence, and it is supported by **0 clinical trials** and only **indirect preclinical literature**.
 The retrieved papers concern glycolic acid-containing polymers (PGA, PLGA) used as biomaterials, not glycolic acid as an active drug.
+
+<!-- review:begin in-lic-20261201s-glycolic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Glycolic acid is currently marketed in India as an ingredient of a topical face wash, and no approved medical indication is recorded for it." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-glycolic_acid-1 -->
 
 ---
 
@@ -123,8 +129,28 @@ The predictions rest on TxGNN model (deep learning) scores alone, which may refl
 - Mechanism of action data for glycolic acid
 - Package insert warnings and contraindications
 - Evidence that glycolic acid itself, rather than PGA/PLGA materials, has activity in the predicted disease
-- Assessment of route compatibility, since the only marketed form is topical and the predicted indications would likely require a different route
+- Assessment of route compatibility, since the form recorded in the Indian Medicine Dataset is topical and the predicted indications would likely require a different route
 - Preclinical studies to test any plausible mechanistic hypothesis before further evaluation
+
+<!-- review:begin in-lic-20261201s-glycolic_acid-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of route compatibility, since the only marketed form is topical and the predicted indications would likely require a different route" Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-glycolic_acid-2 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Glycolic acid is currently marketed in India as an ingredient of a topical face wash, and " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "- Assessment of route compatibility, since the only marketed form is topical and the predi" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

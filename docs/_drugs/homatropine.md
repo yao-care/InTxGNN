@@ -86,7 +86,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-All 12 valid licences are single-ingredient eye drops. The records contain no approved indication text.
+In the Indian Medicine Dataset, homatropine is recorded as eye drops. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The records contain no approved indication text.
+
+<!-- review:begin in-lic-20261201s-homatropine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 12 valid licences are single-ingredient eye drops." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-homatropine-1 -->
 
 <!-- licenses:begin -->
 
@@ -142,6 +148,19 @@ The 0.9989 TxGNN score is a computational prediction only, with no clinical tria
 - A literature and trial search specific to homatropine in bladder dysfunction
 - An assessment of whether a systemic or suitable route and formulation exists, since only eye drops are marketed
 - A comparison against established antimuscarinics for overactive bladder and neurogenic bladder, to judge whether homatropine adds any value
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 12 valid licences are single-ingredient eye drops." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

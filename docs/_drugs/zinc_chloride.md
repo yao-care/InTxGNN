@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Zinc chloride is marketed in India as an injectable (Zincshot Injection), but the data compiled for this report do not record an approved indication.
+Zinc chloride is listed in the Indian Medicine Dataset as an injectable (Zincshot Injection), but the data compiled for this report do not record an approved indication.
 The TxGNN model predicts it may be effective for **severe nonproliferative diabetic retinopathy**, and also ranks **Sjogren syndrome** and **dry eye syndrome** highly.
 Currently there are **0 clinical trials** and **0 publications** supporting any of these predictions, so this is a computational prediction only.
+
+<!-- review:begin in-lic-20261201s-zinc_chloride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zinc chloride is marketed in India as an injectable (Zincshot Injection), but the data compiled for this report do not record an approved indication." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-zinc_chloride-1 -->
 
 ## Quick Overview
 
@@ -108,11 +114,12 @@ All three predictions rest on model scores alone (L5), with no registered clinic
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
+| 2026-12-01 | "Zinc chloride is marketed in India as an injectable (Zincshot Injection), but the data com" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

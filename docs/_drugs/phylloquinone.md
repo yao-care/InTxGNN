@@ -81,7 +81,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Phylloquinone has 14 valid single-ingredient registrations in India and none cancelled. Approved indication text is not listed for these products.
+In the Indian Medicine Dataset, phylloquinone is recorded as injections and oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not listed for these products.
+
+<!-- review:begin in-lic-20261201s-phylloquinone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Phylloquinone has 14 valid single-ingredient registrations in India and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-phylloquinone-1 -->
 
 <!-- licenses:begin -->
 
@@ -130,6 +136,19 @@ The prediction rests only on a model score, with no registered clinical trials o
 - A literature and trial search specific to vitamin K in renal tubular acidosis, especially its effect on nephrocalcinosis
 - Review of the knowledge-graph contraindications (kidney disease, hypercalcemia, nephrocalcinosis) against the target population
 - Assessment of similarity to the original indications and of route compatibility
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Phylloquinone has 14 valid single-ingredient registrations in India and none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

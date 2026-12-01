@@ -82,7 +82,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-Felbinac is available in India only as a topical gel.
+In the Indian Medicine Dataset, felbinac is recorded as a topical gel (Felbimax Gel). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-felbinac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Felbinac is available in India only as a topical gel." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-felbinac-1 -->
 
 ## Safety Considerations
 
@@ -103,6 +109,19 @@ The prediction is supported only by a score from the TxGNN model (deep learning)
 - Any preclinical or clinical evidence linking felbinac to this syndrome
 - Route-compatibility and disease-similarity assessments, which are still pending
 - If a repurposing direction is wanted, consider the more plausible symptomatic candidates (spondyloarthropathy, juvenile idiopathic arthritis) for literature review first, with pediatric safety and dosing established for the JIA subtypes
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Felbinac is available in India only as a topical gel." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

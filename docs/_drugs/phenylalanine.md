@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Phenylalanine is an essential aromatic amino acid, marketed in India as a single-ingredient oral tablet, but no approved indication is recorded for it in the data compiled for this report.
+Phenylalanine is an essential aromatic amino acid, listed in the Indian Medicine Dataset as an oral tablet (Melaroc Tablet), but no approved indication is recorded for it in the data compiled for this report.
 The TxGNN model predicts it may be effective for **sclerosing cholangitis**, but there are **0 clinical trials** and only **3 indirect publications** (none showing a therapeutic effect), so this is a computational hypothesis only.
+
+<!-- review:begin in-lic-20261201s-phenylalanine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Phenylalanine is an essential aromatic amino acid, marketed in India as a single-ingredient oral tablet, but no approved indication is recorded for it in the data compiled for this report." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-phenylalanine-1 -->
 
 ## Quick Overview
 
@@ -110,6 +116,19 @@ The prediction for sclerosing cholangitis rests on a high model score and indire
 - Preclinical or mechanistic studies testing phenylalanine or its metabolites in sclerosing cholangitis models
 - Evaluation of route and formulation suitability (currently only an oral tablet is registered)
 - A safety review of the knowledge-graph contraindications, especially renal, cardiac and phenylalanine-metabolism disorders, for the likely patient population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Phenylalanine is an essential aromatic amino acid, marketed in India as a single-ingredien" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

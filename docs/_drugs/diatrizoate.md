@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Diatrizoate is an iodinated, high-osmolar radiographic contrast agent, marketed in India as an infusion product. The TxGNN model predicts it may be relevant to **rheumatoid arthritis**, but **no clinical trials** and only **1 publication** exist, and that publication is a laboratory methods paper rather than a treatment study. The prediction is a model output without real-world therapeutic support.
+Diatrizoate is an iodinated, high-osmolar radiographic contrast agent, listed in the Indian Medicine Dataset as an infusion product. The TxGNN model predicts it may be relevant to **rheumatoid arthritis**, but **no clinical trials** and only **1 publication** exist, and that publication is a laboratory methods paper rather than a treatment study. The prediction is a model output without real-world therapeutic support.
+
+<!-- review:begin in-lic-20261201s-diatrizoate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Diatrizoate is an iodinated, high-osmolar radiographic contrast agent, marketed in India as an infusion product." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-diatrizoate-1 -->
 
 ---
 
@@ -122,6 +128,19 @@ The prediction rests only on a model score. The single publication is a laborato
 - Preclinical or clinical studies that test diatrizoate directly in rheumatoid arthritis
 - Package insert warnings, contraindications and approved indication text for the Indian licence
 - Assessment of whether an iodinated contrast agent is a feasible therapeutic candidate, including route and renal safety
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Diatrizoate is an iodinated, high-osmolar radiographic contrast agent, marketed in India a" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

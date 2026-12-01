@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Phenazopyridine is an oral urinary tract analgesic that is marketed in India under 2 valid registrations.
+Phenazopyridine is an oral urinary tract analgesic that is listed in the Indian Medicine Dataset (Pyridium and Phenodyne tablets).
 The TxGNN model predicts it may be effective for **bronchitis**,
 but currently there are **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model score alone.
+
+<!-- review:begin in-lic-20261201s-phenazopyridine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Phenazopyridine is an oral urinary tract analgesic that is marketed in India under 2 valid registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-phenazopyridine-1 -->
 
 ## Quick Overview
 
@@ -75,7 +81,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-Both registrations are valid single-ingredient oral products (manufacturers: Remedial Healthcare; A. Menarini India Pvt Ltd).
+In the Indian Medicine Dataset, phenazopyridine is recorded as oral tablets (Pyridium and Phenodyne). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-phenazopyridine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both registrations are valid single-ingredient oral products (manufacturers: Remedial Healthcare; A. Menarini India Pvt Ltd)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-phenazopyridine-2 -->
 
 ## Safety Considerations
 
@@ -98,6 +110,20 @@ The prediction is supported only by a model score. There are no clinical trials 
 - Preclinical or observational evidence showing any benefit in bronchitis
 - Review of route and formulation compatibility for a respiratory indication
 - A safety assessment covering methemoglobinemia, hemolysis and renal/hepatic risks in the target population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Phenazopyridine is an oral urinary tract analgesic that is marketed in India under 2 valid" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Both registrations are valid single-ingredient oral products (manufacturers: Remedial Heal" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

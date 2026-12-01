@@ -78,7 +78,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All three registrations are valid single-ingredient oral products (Akumentis Healthcare Ltd for Cetislim and Kilfat; Oldmed Healthcare Pvt Ltd for Belishape).
+In the Indian Medicine Dataset, cetilistat is recorded as oral tablets (Belishape, Cetislim and Kilfat). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-cetilistat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three registrations are valid single-ingredient oral products (Akumentis Healthcare Ltd for Cetislim and Kilfat; Oldmed Healthcare Pvt Ltd for Belishape)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-cetilistat-1 -->
 
 ## Safety Considerations
 
@@ -99,6 +105,19 @@ The prediction is supported only by the TxGNN score, with no clinical trials or 
 - Preclinical or observational data on whether lipase inhibition meaningfully lowers fat-soluble vitamin levels in hypervitaminosis
 - Evidence of a clinical benefit that would outweigh the risk of vitamin deficiency from reduced absorption
 - A reassessment of whether the 16p11.2 microdeletion prediction merits follow-up as an obesity-related indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All three registrations are valid single-ingredient oral products (Akumentis Healthcare Lt" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -21,11 +21,11 @@
   "items_current": 2843
  },
  "reviews": {
-  "records": 969,
-  "pages": 733,
-  "public_pages_with_records": 730,
+  "records": 1206,
+  "pages": 792,
+  "public_pages_with_records": 781,
   "by_action": {
-   "correct": 302,
+   "correct": 539,
    "mechanism": 667
   }
  },
@@ -40,7 +40,7 @@
    "l": "L2",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "migraine disorder"
   },
   {
@@ -49,7 +49,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "faciodigitogenital syndrome"
   },
   {
@@ -67,7 +67,7 @@
    "l": "L4",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 3,
    "i": "HIV infectious disease"
   },
   {
@@ -76,7 +76,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "visceral calciphylaxis"
   },
   {
@@ -85,7 +85,7 @@
    "l": "L1",
    "lt": 20,
    "lv": 20,
-   "r": 1,
+   "r": 2,
    "i": "chronic hepatitis B virus infection"
   },
   {
@@ -138,6 +138,24 @@
    "i": "thrombotic disease"
   },
   {
+   "t": "Alteplase",
+   "u": "/drugs/alteplase/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 3,
+   "i": "heparin cofactor 2 deficiency"
+  },
+  {
+   "t": "Aminophylline",
+   "u": "/drugs/aminophylline/",
+   "l": "L4",
+   "lt": 7,
+   "lv": 7,
+   "r": 3,
+   "i": "migraine disorder"
+  },
+  {
    "t": "Ampicillin",
    "u": "/drugs/ampicillin/",
    "l": "L5",
@@ -145,24 +163,6 @@
    "lv": 20,
    "r": 3,
    "i": "laryngitis"
-  },
-  {
-   "t": "Artemether",
-   "u": "/drugs/artemether/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 3,
-   "i": "acquired angioedema"
-  },
-  {
-   "t": "Calcitriol",
-   "u": "/drugs/calcitriol/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 19,
-   "r": 3,
-   "i": "obsolete vitamin D deficiency"
   }
  ],
  "example": {
@@ -171,203 +171,203 @@
   "l": "L1",
   "lt": 20,
   "lv": 20,
-  "r": 1,
+  "r": 2,
   "i": "chronic hepatitis B virus infection"
  },
  "recent_reviews": [
   {
-   "t": "Voglibose",
-   "u": "/drugs/voglibose/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "\"All three licences are valid single-ingredient injectable products from Lundbeck India Pvt\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "\"There are 13 valid single-ingredient registrations in total, in oral capsule and tablet fo\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valdecoxib",
-   "u": "/drugs/valdecoxib/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "\"Ziprasidone is marketed in India. All 14 recorded licences are valid single-ingredient pro\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trihexyphenidyl",
-   "u": "/drugs/trihexyphenidyl/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "\"All four licences are valid single-ingredient topical creams.\" → no fixed status/count; points to the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tranexamic Acid",
-   "u": "/drugs/tranexamic-acid/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
+   "s": "\"All 9 registrations are valid single-ingredient products.\" → no fixed status/count; points to the overview…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tolperisone",
-   "u": "/drugs/tolperisone/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "\"Zinc chloride is marketed in India as an injectable (Zincshot Injection), but the data com\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tinidazole",
-   "u": "/drugs/tinidazole/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zaltoprofen",
+   "u": "/drugs/zaltoprofen/",
+   "s": "\"Zaltoprofen is a nonsteroidal anti-inflammatory drug (NSAID) with one valid single-ingredi\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zafirlukast",
+   "u": "/drugs/zafirlukast/",
+   "s": "\"The drug is marketed in India, but that does not support this new use.\" → no fixed status/count; points to…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Thiamine",
-   "u": "/drugs/thiamine/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Xylitol",
+   "u": "/drugs/xylitol/",
+   "s": "\"Both products are single-ingredient oral tablets with valid status.\" → no fixed status/count; points to the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "\"18 valid single-ingredient registrations exist.\" → no fixed status/count; points to the overview and the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Vinpocetine",
+   "u": "/drugs/vinpocetine/",
+   "s": "\"There are 13 valid single-ingredient registrations in total, all oral tablets.\" → no fixed status/count…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tenofovir Disoproxil",
-   "u": "/drugs/tenofovir-disoproxil/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "\"The data compiled for this report show 13 valid single-ingredient injectable registrations\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Teneligliptin",
-   "u": "/drugs/teneligliptin/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "\"All four registrations are valid single-ingredient injectable products.\" → no fixed status/count; points to…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "\"Verapamil has 17 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sulfamethoxazole",
-   "u": "/drugs/sulfamethoxazole/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "\"Eight valid single-ingredient registrations exist in total.\" → no fixed status/count; points to the overview…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sucralfate",
-   "u": "/drugs/sucralfate/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "\"Varenicline is a nicotinic acetylcholine receptor partial agonist, marketed in India as No\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sofosbuvir",
-   "u": "/drugs/sofosbuvir/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Tulobuterol",
+   "u": "/drugs/tulobuterol/",
+   "s": "\"All 9 single-ingredient licences are valid.\" → no fixed status/count; points to the overview and the table",
+   "d": "2026-12-01"
   },
   {
-   "t": "Simvastatin",
-   "u": "/drugs/simvastatin/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Troxipide",
+   "u": "/drugs/troxipide/",
+   "s": "\"All three registrations are valid single-ingredient oral products.\" → no fixed status/count; points to the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Silodosin",
-   "u": "/drugs/silodosin/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "\"All five are valid single-ingredient oral tablets.\" → no fixed status/count; points to the overview and the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Secnidazole",
-   "u": "/drugs/secnidazole/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Trimebutine",
+   "u": "/drugs/trimebutine/",
+   "s": "\"Trimebutine is a peripheral opioid-receptor agonist that regulates gastrointestinal motili\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salicylic Acid",
-   "u": "/drugs/salicylic-acid/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Triclofos",
+   "u": "/drugs/triclofos/",
+   "s": "\"Triclofos is marketed in India with 18 valid single-ingredient registrations.\" → no fixed status/count…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "\"Treosulfan is an alkylating agent marketed in India as an injectable.\" → no fixed status/count; points to…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Roxithromycin",
-   "u": "/drugs/roxithromycin/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Tolfenamic Acid",
+   "u": "/drugs/tolfenamic-acid/",
+   "s": "\"Tolfenamic acid is an NSAID marketed in India as Clotan Capsule.\" → no fixed status/count; points to the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Rofecoxib",
-   "u": "/drugs/rofecoxib/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Tofisopam",
+   "u": "/drugs/tofisopam/",
+   "s": "\"All 11 registrations are valid single-ingredient oral tablets (strips of 10 tablets).\" → no fixed…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Voglibose",
-   "u": "/drugs/voglibose/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "\"All three licences are valid single-ingredient injectable products from Lundbeck India Pvt\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "\"There are 13 valid single-ingredient registrations in total, in oral capsule and tablet fo\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valdecoxib",
-   "u": "/drugs/valdecoxib/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "\"Ziprasidone is marketed in India. All 14 recorded licences are valid single-ingredient pro\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trihexyphenidyl",
-   "u": "/drugs/trihexyphenidyl/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Oxide",
+   "u": "/drugs/zinc-oxide/",
+   "s": "\"All four licences are valid single-ingredient topical creams.\" → no fixed status/count; points to the…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tranexamic Acid",
-   "u": "/drugs/tranexamic-acid/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
+   "s": "\"All 9 registrations are valid single-ingredient products.\" → no fixed status/count; points to the overview…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tolperisone",
-   "u": "/drugs/tolperisone/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zinc Chloride",
+   "u": "/drugs/zinc-chloride/",
+   "s": "\"Zinc chloride is marketed in India as an injectable (Zincshot Injection), but the data com\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tinidazole",
-   "u": "/drugs/tinidazole/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zaltoprofen",
+   "u": "/drugs/zaltoprofen/",
+   "s": "\"Zaltoprofen is a nonsteroidal anti-inflammatory drug (NSAID) with one valid single-ingredi\" → no fixed…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "Removed: the single-ingredient claim",
-   "d": "2026-11-24"
+   "t": "Zafirlukast",
+   "u": "/drugs/zafirlukast/",
+   "s": "\"The drug is marketed in India, but that does not support this new use.\" → no fixed status/count; points to…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

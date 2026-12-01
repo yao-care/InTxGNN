@@ -72,7 +72,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-Digoxin is marketed in India. All 19 single-ingredient licences in the data compiled for this report are valid, and none are cancelled. No approved indication text is recorded for them.
+Digoxin is listed in the Indian Medicine Dataset as tablets, syrups, an oral solution, an elixir and injections. The Quick Overview and the product table under India Market Information show the current number and status of the product records. No approved indication text is recorded for them.
+
+<!-- review:begin in-lic-20261201s-digoxin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Digoxin is marketed in India. All 19 single-ingredient licences in the data compiled for this report are valid, and none are cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-digoxin-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,11 +134,12 @@ The prediction rests on a model score alone. No trials exist, the single linked 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
+| 2026-12-01 | "Digoxin is marketed in India. All 19 single-ingredient licences in the data compiled for t" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

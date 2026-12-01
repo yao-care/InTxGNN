@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Chloroprocaine is a short-acting ester local anaesthetic, marketed in India as an injectable.
+Chloroprocaine is a short-acting ester local anaesthetic, listed in the Indian Medicine Dataset as an injectable.
 The TxGNN model predicts **Cauda Equina Syndrome** with a very high score, but the data compiled for this report show **no clinical trials** and only **4 publications**, which describe the syndrome as a *complication* of local anaesthetics, not a condition they treat.
 The prediction most likely reflects a drug-harm association and not a therapeutic opportunity.
+
+<!-- review:begin in-lic-20261201s-chloroprocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Chloroprocaine is a short-acting ester local anaesthetic, marketed in India as an injectable." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-chloroprocaine-1 -->
 
 ---
 
@@ -131,11 +137,12 @@ The prediction has no clinical trial support and no plausible therapeutic mechan
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data from DrugBank is not available in the compiled data, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nesacaine (chloroprocaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a844e68a-1462-40e4-be5e-f56214906eb9) |
+| 2026-12-01 | "Chloroprocaine is a short-acting ester local anaesthetic, marketed in India as an injectab" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -110,7 +110,26 @@ The prediction for retinal dystrophy has a high model score but no supporting tr
 - Preclinical or retinal-model studies testing dopamine agonists in retinal dystrophy
 - The package insert (warnings, contraindications, approved indication text) to complete the safety screening, which is currently blocked
 - Drug interaction and safety data relevant to the target population
-- Route and formulation assessment for any ocular indication, since the only marketed form is an oral sustained-release tablet
+- Route and formulation assessment for any ocular indication, since the form recorded in the Indian Medicine Dataset is an oral sustained-release tablet
+
+<!-- review:begin in-lic-20261201s-piribedil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Route and formulation assessment for any ocular indication, since the only marketed form is an oral sustained-release tablet" Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-piribedil-1 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "- Route and formulation assessment for any ocular indication, since the only marketed form" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

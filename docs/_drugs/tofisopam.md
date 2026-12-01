@@ -73,7 +73,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-All 11 registrations are valid single-ingredient oral tablets (strips of 10 tablets). Approved indication text is not recorded for any of them.
+In the Indian Medicine Dataset, tofisopam is recorded as oral tablets (strips of 10 tablets). The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not recorded for any of them.
+
+<!-- review:begin in-lic-20261201s-tofisopam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 11 registrations are valid single-ingredient oral tablets (strips of 10 tablets)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-tofisopam-1 -->
 
 <!-- licenses:begin -->
 
@@ -111,6 +117,19 @@ The prediction rests only on a model score, with no clinical trials or publicati
 - Mechanism of action data (for example from DrugBank) to test whether any plausible link to sleep regulation exists
 - A targeted search of trials and literature on tofisopam in insomnia and sleep outcomes
 - Preclinical or exploratory clinical data on sleep effects before reconsidering the decision
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 11 registrations are valid single-ingredient oral tablets (strips of 10 tablets)." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

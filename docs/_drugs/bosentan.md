@@ -97,7 +97,13 @@ Several retrieved papers (for example, IL-17 and IL-15 hypernociception mouse st
 
 ## India Market Information
 
-Bosentan has 9 valid single-ingredient registrations, all oral tablets (strip of 10 tablets). The approved-indication text is not available in the registration records.
+In the Indian Medicine Dataset, bosentan is recorded as oral tablets (strips of 10 tablets). The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved-indication text is not available in the registration records.
+
+<!-- review:begin in-lic-20261201s-bosentan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bosentan has 9 valid single-ingredient registrations, all oral tablets (strip of 10 tablets)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-bosentan-1 -->
 
 <!-- licenses:begin -->
 
@@ -146,11 +152,12 @@ The RA prediction has a high model score but no human trials and only mouse-mode
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
+| 2026-12-01 | "Bosentan has 9 valid single-ingredient registrations, all oral tablets (strip of 10 tablet" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Sorbitol is a sugar alcohol used as an osmotic agent, laxative and excipient. In India it is marketed as an infusion product, but no approved indication text is available.
+Sorbitol is a sugar alcohol used as an osmotic agent, laxative and excipient. In the Indian Medicine Dataset it is listed as an infusion product (Celemix Infusion), but no approved indication text is available.
 The TxGNN model predicts it may be effective for **exercise-induced malignant hyperthermia**, but there are currently **0 clinical trials** and **0 publications** supporting this direction. The prediction rests on the model score alone.
+
+<!-- review:begin in-lic-20261201s-sorbitol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In India it is marketed as an infusion product, but no approved indication text is available." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-sorbitol-1 -->
 
 ## Quick Overview
 
@@ -100,6 +106,19 @@ The only support is a high model prediction score. There are no clinical trials 
 - The approved indication and the package insert warnings and contraindications for the Indian product (Registration No. 38111)
 - Preclinical or literature evidence supporting any effect in malignant hyperthermia
 - Assessment of whether the TxGNN model (deep learning) prediction reflects similarities learned between related diseases, not biological evidence, given sorbitol's role as an excipient or osmotic agent
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "In India it is marketed as an infusion product, but no approved indication text is availab" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

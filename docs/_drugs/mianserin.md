@@ -127,7 +127,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All four registrations are valid single-ingredient oral tablets. Depnon is made by Infar India Ltd and Tetradep by Torrent Pharmaceuticals Ltd.
+In the Indian Medicine Dataset, mianserin is recorded as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Depnon is made by Infar India Ltd and Tetradep by Torrent Pharmaceuticals Ltd.
+
+<!-- review:begin in-lic-20261201s-mianserin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four registrations are valid single-ingredient oral tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-mianserin-1 -->
 
 ## Safety Considerations
 
@@ -151,6 +157,19 @@ The top-ranked prediction (benign paroxysmal torticollis of infancy) has a high 
 - Any mianserin-specific controlled trials in dysthymia or other chronic mild depression
 - Confirmation of the approved indication text for the four India registrations
 - For the paediatric candidate, a specific mechanistic hypothesis and a paediatric safety assessment before any further work
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All four registrations are valid single-ingredient oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

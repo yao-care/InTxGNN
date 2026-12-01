@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Tipiracil is a thymidine phosphorylase inhibitor that is marketed in combination with trifluridine to protect trifluridine from breakdown.
+Tipiracil is a thymidine phosphorylase inhibitor that is used in combination with trifluridine to protect trifluridine from breakdown.
 The TxGNN model predicts it may be relevant to **cecum villous adenoma**, with a score of 0.9999, but **no clinical trials and no publications** currently support this direction.
+
+<!-- review:begin in-lic-20261201s-tipiracil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tipiracil is a thymidine phosphorylase inhibitor that is marketed in combination with trifluridine to protect trifluridine from breakdown." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-tipiracil-1 -->
 
 ## Quick Overview
 
@@ -102,11 +108,12 @@ The prediction rests on the model score alone. There are no trials or publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lonsurf (trifluridine and tipiracil) prescribing information, Taiho Pharmaceutical Co., Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f5beed22-d71d-4c0d-8dca-2c7317d65d85) |
+| 2026-12-01 | "Tipiracil is a thymidine phosphorylase inhibitor that is marketed in combination with trif" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

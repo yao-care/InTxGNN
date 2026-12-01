@@ -90,7 +90,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-Ripasudil is available in India only as an ophthalmic preparation. This suits the ophthalmic predictions but not systemic conditions such as hyperprolactinemia or platelet disorders, for which route compatibility has not been assessed.
+In the Indian Medicine Dataset, ripasudil is recorded as an ophthalmic preparation (Ripatec Eye Drop). The Quick Overview and the product table under India Market Information show the current number and status of the product records. This suits the ophthalmic predictions but not systemic conditions such as hyperprolactinemia or platelet disorders, for which route compatibility has not been assessed.
+
+<!-- review:begin in-lic-20261201s-ripasudil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ripasudil is available in India only as an ophthalmic preparation." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-ripasudil-1 -->
 
 ## Safety Considerations
 
@@ -115,6 +121,19 @@ The top-ranked prediction, hyperprolactinemia, has no trials, no literature, and
 - Direct preclinical or clinical evidence testing ripasudil in the predicted disease; for hyperprolactinemia, a plausible biological pathway first
 - For the ophthalmic candidates, paediatric safety and efficacy data and a comparison against standard surgical care
 - Route-of-administration compatibility assessment, since only an ophthalmic formulation is registered
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Ripasudil is available in India only as an ophthalmic preparation." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

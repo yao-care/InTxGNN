@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Varenicline is a nicotinic acetylcholine receptor partial agonist, marketed in India as Nocrav 1mg Tablet. The TxGNN model predicts it may be effective for **migraine disorder**, but this is a model prediction only. There are **no clinical trials** and **no publications** showing efficacy for this indication. The single retrieved publication is a case report of cardiac arrest, which is a safety signal.
+Varenicline is a nicotinic acetylcholine receptor partial agonist, listed in the Indian Medicine Dataset as Nocrav 1mg Tablet. The TxGNN model predicts it may be effective for **migraine disorder**, but this is a model prediction only. There are **no clinical trials** and **no publications** showing efficacy for this indication. The single retrieved publication is a case report of cardiac arrest, which is a safety signal.
+
+<!-- review:begin in-lic-20261201s-varenicline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Varenicline is a nicotinic acetylcholine receptor partial agonist, marketed in India as Nocrav 1mg Tablet." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-varenicline-1 -->
 
 ## Quick Overview
 
@@ -103,6 +109,19 @@ The prediction rests only on the TxGNN model score (evidence level L5). There ar
 - Preclinical or mechanistic evidence linking nicotinic receptor modulation to migraine
 - Any clinical signal for migraine, such as exploratory trials or observational data
 - A review of the headache adverse-event signal and the cardiovascular safety profile
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Varenicline is a nicotinic acetylcholine receptor partial agonist, marketed in India as No" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

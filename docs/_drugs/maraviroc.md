@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Maraviroc is a CCR5 antagonist marketed in India as a single-ingredient oral tablet, but the data compiled for this report do not list an approved indication.
+Maraviroc is a CCR5 antagonist listed in the Indian Medicine Dataset as an oral tablet (Axentri 150mg Tablet), but the data compiled for this report do not list an approved indication.
 The TxGNN model ranks **multiple endocrine neoplasia** as its top prediction (score 0.9982), yet there are **0 clinical trials** and **0 publications** supporting it.
 Among the ten predicted indications, the best-grounded hypothesis is **HER2-positive breast carcinoma**, which has one preclinical study on the CCL5–CCR5 pathway.
+
+<!-- review:begin in-lic-20261201s-maraviroc-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Maraviroc is a CCR5 antagonist marketed in India as a single-ingredient oral tablet, but the data compiled for this report do not list an approved indication." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-maraviroc-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ The top prediction, multiple endocrine neoplasia, rests on a computational score
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
+| 2026-12-01 | "Maraviroc is a CCR5 antagonist marketed in India as a single-ingredient oral tablet, but t" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

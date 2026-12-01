@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Sirolimus is an mTOR inhibitor that is currently marketed in India under 15 valid licences. The TxGNN model predicts it may be useful for **liposarcoma**. Only **1 completed single-arm Phase 2 trial** (a sirolimus combination) is linked, and it has no posted results. No published study directly tests sirolimus in liposarcoma, so the evidence is classed as model prediction only.
+Sirolimus is an mTOR inhibitor that is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The TxGNN model predicts it may be useful for **liposarcoma**. Only **1 completed single-arm Phase 2 trial** (a sirolimus combination) is linked, and it has no posted results. No published study directly tests sirolimus in liposarcoma, so the evidence is classed as model prediction only.
+
+<!-- review:begin in-lic-20261201s-sirolimus-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sirolimus is an mTOR inhibitor that is currently marketed in India under 15 valid licences." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-sirolimus-1 -->
 
 ## Quick Overview
 
@@ -78,7 +84,13 @@ None of these publications reports a test of sirolimus in liposarcoma. They are 
 
 ## India Market Information
 
-Sirolimus has 15 valid licences, all for single-ingredient products. The approved-indication text is not recorded in the local data.
+In the Indian Medicine Dataset, sirolimus is recorded as oral tablets, a capsule and an injection. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved-indication text is not recorded in the local data.
+
+<!-- review:begin in-lic-20261201s-sirolimus-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sirolimus has 15 valid licences, all for single-ingredient products." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-sirolimus-2 -->
 
 <!-- licenses:begin -->
 
@@ -128,11 +140,13 @@ The only supporting study is an unpublished single-arm Phase 2 combination trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for sirolimus are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
+| 2026-12-01 | "Sirolimus is an mTOR inhibitor that is currently marketed in India under 15 valid licences" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Sirolimus has 15 valid licences, all for single-ingredient products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

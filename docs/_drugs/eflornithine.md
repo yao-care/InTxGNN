@@ -85,7 +85,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All five registrations are valid single-ingredient topical creams. The available injectable and oral uses of eflornithine are not represented among the Indian registrations in the data. Reference sources describe the topical use as treatment of facial hirsutism.
+In the Indian Medicine Dataset, eflornithine is recorded as topical creams. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The available injectable and oral uses of eflornithine are not represented among the Indian registrations in the data. Reference sources describe the topical use as treatment of facial hirsutism.
+
+<!-- review:begin in-lic-20261201s-eflornithine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five registrations are valid single-ingredient topical creams." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-eflornithine-1 -->
 
 ## Safety Considerations
 
@@ -118,11 +124,12 @@ The esotropia prediction rests only on a model score, with no trials, no literat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iwilfin (eflornithine hydrochloride) prescribing information, USWM, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6716d8cc-66e6-4cee-935c-ccb85ed984f5) |
+| 2026-12-01 | "All five registrations are valid single-ingredient topical creams." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

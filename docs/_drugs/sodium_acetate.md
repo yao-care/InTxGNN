@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Sodium acetate is an electrolyte and alkalinizing agent, supplying sodium and an acetate/bicarbonate source, and it is marketed in India as an infusion product.
+Sodium acetate is an electrolyte and alkalinizing agent, supplying sodium and an acetate/bicarbonate source, and it is listed in the Indian Medicine Dataset as an infusion product.
 The TxGNN model predicts it may be effective for **congenital prothrombin deficiency**, but this is a model prediction only, with **no clinical trials** and **no publications** supporting it.
 Overall evidence is very weak, and the prediction currently looks like a network artifact.
+
+<!-- review:begin in-lic-20261201s-sodium_acetate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sodium acetate is an electrolyte and alkalinizing agent, supplying sodium and an acetate/bicarbonate source, and it is marketed in India as an infusion product." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-sodium_acetate-1 -->
 
 ## Quick Overview
 
@@ -95,6 +101,19 @@ The prediction is supported only by a score from the TxGNN model (deep learning)
 - Mechanism of action data from DrugBank to allow a proper mechanistic-link analysis
 - Any preclinical or clinical evidence linking acetate to coagulation factor II biology
 - Reassessment of whether lower-ranked predictions (for example urinary alkalinization in urinary tract infection) merit evaluation, given that none currently has supporting evidence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Sodium acetate is an electrolyte and alkalinizing agent, supplying sodium and an acetate/b" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

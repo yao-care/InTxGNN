@@ -122,13 +122,32 @@ Package insert warnings and contraindications were not available in the compiled
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Multiple completed Phase 3 trials and randomised studies support DHA-piperaquine in vivax malaria, and the drug is already marketed in India for malaria. Piperaquine does not clear the dormant liver stage, so it is a blood-stage partner and not a stand-alone radical cure. All other predictions (including cystic echinococcosis, which has the same top score) are unsupported by trial evidence and should remain on Hold.
+Multiple completed Phase 3 trials and randomised studies support DHA-piperaquine in vivax malaria, and the drug is already listed in the Indian Medicine Dataset (Fal-DP Capsule). Piperaquine does not clear the dormant liver stage, so it is a blood-stage partner and not a stand-alone radical cure. All other predictions (including cystic echinococcosis, which has the same top score) are unsupported by trial evidence and should remain on Hold.
+
+<!-- review:begin in-lic-20261201s-piperaquine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Multiple completed Phase 3 trials and randomised studies support DHA-piperaquine in vivax malaria, and the drug is already marketed in India for malaria." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-piperaquine-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings, contraindications and approved indication text for the Indian product (Fal-DP)
 - Detailed mechanism of action data
 - A protocol pairing piperaquine with an 8-aminoquinoline, with G6PD testing and QTc monitoring
 - Review of local chloroquine- and piperaquine-resistance patterns and of use in pregnancy
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Multiple completed Phase 3 trials and randomised studies support DHA-piperaquine in vivax " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -95,7 +95,13 @@ For the fourth-ranked prediction (pulmonary hypertension due to lung disease/hyp
 
 ## India Market Information
 
-Verapamil has 17 valid single-ingredient registrations and no cancelled ones. Approved-indication text is not recorded for any of them.
+In the Indian Medicine Dataset, verapamil is recorded as oral tablets (including sustained-release tablets) and injections. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved-indication text is not recorded for any of them.
+
+<!-- review:begin in-lic-20261201s-verapamil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Verapamil has 17 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-verapamil-1 -->
 
 <!-- licenses:begin -->
 
@@ -161,11 +167,12 @@ All seven predictions are supported by model scores only, with no clinical trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c) |
+| 2026-12-01 | "Verapamil has 17 valid single-ingredient registrations and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

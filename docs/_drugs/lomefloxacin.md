@@ -98,7 +98,13 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
-All 15 registrations are valid single-ingredient products. Most are 400 mg oral tablets, with additional drop and eye drop formulations.
+In the Indian Medicine Dataset, lomefloxacin is recorded mostly as 400 mg oral tablets, with additional drop and eye drop formulations. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201s-lomefloxacin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 15 registrations are valid single-ingredient products. Most are 400 mg oral tablets, with additional drop and eye drop formulations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-lomefloxacin-1 -->
 
 ## Safety Considerations
 
@@ -130,6 +136,19 @@ The prediction is supported only by the model score, with no clinical trials or 
 - Mechanism of action data from DrugBank
 - Literature and trial searches on fluoroquinolone use in bacterial tracheitis or laryngotracheobronchitis
 - A comparison against current standard-of-care antibacterials for respiratory infections, plus a benefit-risk review given the class safety signals
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 15 registrations are valid single-ingredient products. Most are 400 mg oral tablets, w" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

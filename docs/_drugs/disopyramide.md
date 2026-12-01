@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Disopyramide is a class Ia antiarrhythmic (sodium channel blocker with anticholinergic activity) marketed in India as Norpace New Capsule. The TxGNN model (deep learning) predicts it may be effective for **Tourette syndrome**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction. The score comes from the TxGNN model and may reflect similarities the model learned between related diseases, not biological evidence, and there is no pharmacological rationale behind it.
+Disopyramide is a class Ia antiarrhythmic (sodium channel blocker with anticholinergic activity) listed in the Indian Medicine Dataset as Norpace New Capsule. The TxGNN model (deep learning) predicts it may be effective for **Tourette syndrome**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction. The score comes from the TxGNN model and may reflect similarities the model learned between related diseases, not biological evidence, and there is no pharmacological rationale behind it.
+
+<!-- review:begin in-lic-20261201s-disopyramide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Disopyramide is a class Ia antiarrhythmic (sodium channel blocker with anticholinergic activity) marketed in India as Norpace New Capsule." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-disopyramide-1 -->
 
 ## Quick Overview
 
@@ -121,11 +127,12 @@ The Tourette syndrome prediction rests only on a TxGNN model (deep learning) sco
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norpace (disopyramide phosphate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2aa1642-d262-4520-bc6a-9fd3ad795677) |
+| 2026-12-01 | "Disopyramide is a class Ia antiarrhythmic (sodium channel blocker with anticholinergic act" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -97,11 +97,11 @@ The other top predictions (HIV, hepatitis E, hepatitis A, Omsk hemorrhagic fever
 
 ## India Market Information
 
-Daclatasvir is marketed in India as an oral tablet, with 17 valid registrations from many manufacturers. The registration records include no approved-indication text.
+In the Indian Medicine Dataset, daclatasvir is recorded as oral tablets from many manufacturers; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The registration records include no approved-indication text.
 
 <!-- review:begin in-lic-20261124b-daclatasvir-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Daclatasvir is marketed in India as a single-agent oral tablet, with 17 valid registrations from many manufacturers." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the recorded products are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Daclatasvir is marketed in India as a single-agent oral tablet, with 17 valid registrations from many manufacturers." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the recorded products are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124b-daclatasvir-1 -->
 
@@ -163,7 +163,7 @@ Below is the review log for this page: statements checked against the Indian med
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: "single-ingredient" | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

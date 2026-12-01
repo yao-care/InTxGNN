@@ -72,7 +72,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Raloxifene has 14 valid single-ingredient registrations in India and none cancelled. The approved-indication text is not recorded for any of them.
+In the Indian Medicine Dataset, raloxifene is recorded as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved-indication text is not recorded for any of them.
+
+<!-- review:begin in-lic-20261201s-raloxifene-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Raloxifene has 14 valid single-ingredient registrations in India and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-raloxifene-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,11 +129,12 @@ The prediction rests on model score alone (L5), with no clinical trials or liter
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
+| 2026-12-01 | "Raloxifene has 14 valid single-ingredient registrations in India and none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -83,7 +83,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Famciclovir has 18 valid registrations in India, all single-ingredient oral tablets. The data compiled for this report does not include approved indication text for these products.
+In the Indian Medicine Dataset, famciclovir is recorded as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report does not include approved indication text for these products.
+
+<!-- review:begin in-lic-20261201s-famciclovir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Famciclovir has 18 valid registrations in India, all single-ingredient oral tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-famciclovir-1 -->
 
 <!-- licenses:begin -->
 
@@ -142,11 +148,12 @@ For context, the same data shows stronger support for famciclovir in the related
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: famciclovir prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c44b8d2-3b70-4e8b-af03-2e917178f761) |
+| 2026-12-01 | "Famciclovir has 18 valid registrations in India, all single-ingredient oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

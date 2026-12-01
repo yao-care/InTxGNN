@@ -48,7 +48,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## India Market Information
 
-Triclofos is marketed in India with 18 valid single-ingredient registrations. Indication text is blank on all of them.
+Triclofos is listed in the Indian Medicine Dataset as oral syrups, solutions, drops and a suspension. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Indication text is blank on all of them.
+
+<!-- review:begin in-lic-20261201s-triclofos-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Triclofos is marketed in India with 18 valid single-ingredient registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201s-triclofos-1 -->
 
 <!-- licenses:begin -->
 
@@ -86,6 +92,18 @@ Please refer to the package insert for safety information. Warnings and contrain
 It also notes that sedation could confound neurological assessment in acute encephalopathy.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Triclofos is marketed in India with 18 valid single-ingredient registrations." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 
