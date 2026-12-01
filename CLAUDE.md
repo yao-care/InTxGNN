@@ -590,3 +590,11 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - B. 整頁沒有市場段落的公開頁（chlorpheniramine、docusate、ranolazine）：`scripts/sync_license_tables.py` 加 add_section（照 JpTxGNN 第二輪），在「## Safety Considerations」之前（沒有就 Conclusion and Next Steps、Disclaimer 之前）補「## India Market Information」與程式表；noindex 頁（nicotinamide、urea）與證據包沒有紀錄的頁不補。PAGE_NOTE 放行段落標題行；gate（licenses.py page_problems，第 18 項）擋「公開頁有證據包紀錄卻沒有市場段落」。
 - C. 待查清單「部分收錄頁的單方說法」147 句（136 頁）：照 2026-11-06 做法只刪「single-ingredient」字樣（「as a single-ingredient product」等片語一併拿掉），其他文字與數字不動（部分收錄頁照 B 規則不改張數），每句一筆 `in-lic-20261124c-<藥>-N`，待查標 resolved（附 record_ids）。calcitriol 那句因 A 存下的紀錄剩 19 筆，改成不寫張數（「show no cancelled licences」）。
 - 驗證：apply --check 0、rewrite_license_counts --check 0、sync_license_tables --check 0、checker 全量前後 0、gate exit 0；寬偵測（公開頁正文 single-ingredient／no combination 字樣、證據包存下紀錄有複方）剩 9 句，都是藥理概述（「a single-ingredient vitamin」）、有保留的句子（ofloxacin、salbutamol、norfloxacin）、clonazepam「single-ingredient and combination-containing products」或已判定的 diatrizoate，不改。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：模擬 174 句、寬掃另 133 句；新紀錄 `in-lic-20261201s-*` 237 筆、既有紀錄同 id 重發 70 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。部分收錄頁另有約 317 句「20 張有效／全部有效」（講存下的 20 筆）這次沒動，待用戶決定。
+- 驗證：同一支模擬重掃 0 句（另註明者除外）；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
