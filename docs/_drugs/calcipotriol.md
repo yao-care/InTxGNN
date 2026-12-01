@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 131
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: predicted new indication Seborrheic keratosis (evidence level L3). Approved use: Not stated in the licence records (calcipotriol is generally known as…"
 monitor_inn: "Calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -54,7 +54,7 @@ Calcipotriol is a topical vitamin D3 analogue that is widely marketed in India i
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on known pharmacology, calcipotriol is a vitamin D3 analogue that binds the vitamin D receptor in keratinocytes. This inhibits cell proliferation, promotes differentiation and can induce apoptosis. These are the effects that make it useful in psoriasis, a disease of excessive keratinocyte growth.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcipotriol: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), label version 2024-05-09; accessed 2026-12-01.) Based on known pharmacology, calcipotriol is a vitamin D3 analogue that binds the vitamin D receptor in keratinocytes. This inhibits cell proliferation, promotes differentiation and can induce apoptosis. These are the effects that make it useful in psoriasis, a disease of excessive keratinocyte growth.
 
 Seborrheic keratosis is a common, benign, slow-growing epidermal tumour of keratinocytes, mostly in older adults. Because both conditions involve excess keratinocyte proliferation, a mechanistic link is plausible. Japanese reports on topical active vitamin D3 in "senile warts" (an older term for seborrheic keratosis) suggest apoptosis induction as a possible mechanism.
 
@@ -141,11 +141,12 @@ The prediction score is very high and there is a plausible keratinocyte-based me
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

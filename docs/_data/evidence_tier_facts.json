@@ -128,7 +128,7 @@
     "i": "hypertensive disorder",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
@@ -645,7 +645,7 @@
     "i": "seborrheic keratosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -997,7 +997,7 @@
     "i": "gastroparesis (disease)",
     "lt": 11,
     "lv": 11,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
@@ -1426,7 +1426,7 @@
     "i": "renal tubular acidosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -1603,7 +1603,7 @@
   "with_current": 698,
   "none_current": 0,
   "without_data": 344,
-  "with_reviews": 662,
+  "with_reviews": 663,
   "rows": [
    {
     "t": "Acarbose",
@@ -3702,7 +3702,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: the single-ingredient claim",
     "x": 9
    },
@@ -3955,7 +3955,7 @@
     "i": "hypertrichosis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"There are 20 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count; points…",
     "x": 0
    },
@@ -4307,7 +4307,7 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"Twenty valid registrations are listed.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
@@ -4450,8 +4450,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -4549,7 +4549,7 @@
     "i": "familial visceral myopathy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -7343,7 +7343,7 @@
     "i": "calcium-alkali syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "\"All four licences are valid single-ingredient oral products.\" → no fixed status/count; points to the…",
     "x": 0
    },

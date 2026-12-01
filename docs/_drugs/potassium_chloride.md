@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 689
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). Approved use: Potassium deficiency disease"
 monitor_inn: "Potassium chloride"
 predicted_indications: ["renal tubular acidosis"]
@@ -56,7 +56,7 @@ Any benefit is likely supportive (correcting low potassium) rather than a treatm
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium chloride is an electrolyte replacement, its use in potassium deficiency is well established, and it may be applicable to renal tubular acidosis through potassium repletion.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium chloride: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on known information, potassium chloride is an electrolyte replacement, its use in potassium deficiency is well established, and it may be applicable to renal tubular acidosis through potassium repletion.
 
 Distal renal tubular acidosis (dRTA) commonly causes urinary potassium loss and low blood potassium (hypokalaemia). Potassium replacement therefore addresses a real clinical consequence of the disease. The very high TxGNN score most likely reflects this established link between potassium deficiency and renal tubular acidosis, rather than a new repurposing mechanism. The original indication (potassium deficiency) already overlaps with this use.
 
@@ -148,11 +148,12 @@ The high TxGNN score mainly reflects the known link between RTA and hypokalaemia
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

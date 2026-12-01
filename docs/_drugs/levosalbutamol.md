@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 490
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Levosalbutamol"
 predicted_indications: ["nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "bronchitis", "anorectal stricture", "proctitis", "anal polyp", "tracheal disease", "allergic urticaria"]
 description: "Levosalbutamol: predicted new indication Nasal cavity disease (evidence level L5). In India: at least 20 listed products"
@@ -54,7 +54,7 @@ Levosalbutamol is a selective beta-2 adrenergic agonist bronchodilator. The TxGN
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Levosalbutamol is known as a selective beta-2 adrenergic agonist, the class that relaxes airway smooth muscle.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for levosalbutamol: "Activation of beta 2 -adrenergic receptors on airway smooth muscle leads to the activation of adenylate cyclase and to an increase in the intracellular concentration of cyclic-3', 5'-adenosine monophosphate (cyclic AMP). The increase in cyclic AMP is associated with the activation of protein kinase A, which in turn, inhibits the phosphorylation of myosin and lowers intracellular ionic calcium concentrations, resulting in muscle relaxation. […] Levalbuterol relaxes the smooth muscles of all airways, from the trachea to the terminal bronchioles." ([DailyMed: Xopenex Hfa (levalbuterol tartrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=70a35706-d7a8-4a48-98c6-1cab1c42fe8d), label version 2025-06-02; accessed 2026-12-01.) Levosalbutamol is known as a selective beta-2 adrenergic agonist, the class that relaxes airway smooth muscle.
 
 For the nasal cavity, a link is only speculative. Beta-2 agonism might affect mucosal blood vessels and produce a decongestant-like effect, but no study in the compiled data tests this. The high score therefore reflects a pattern found by the model, not demonstrated benefit. It should be treated as a hypothesis for early exploration only.
 
@@ -130,12 +130,13 @@ The prediction score is very high (0.9999), but it is not backed by any trial or
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "Its only registered trial was withdrawn with no participants, so no completed Phase 3 trial confirms it" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xopenex Hfa (levalbuterol tartrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=70a35706-d7a8-4a48-98c6-1cab1c42fe8d) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Potassium citrate"
 predicted_indications: ["familial visceral myopathy", "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Pendred syndrome", "cystinosis", "autosomal recessive nonsyndromic deafness", "exocrine pancreatic insufficiency", "leukocyte adhesion deficiency", "adult Fanconi syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Citrate: predicted new indication Familial visceral myopathy (evidence level L5). In India: at least 20 listed products"
 ---
 
@@ -60,7 +60,7 @@ The TxGNN model predicts it may be effective for **familial visceral myopathy**,
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium citrate is an oral alkalinizing agent and potassium source. It is used in conditions involving potassium loss or acid-base imbalance, and mechanistically it might be applicable to familial visceral myopathy only in a limited, supportive way.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium citrate: "When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate." ([DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94), label version 2025-10-23; accessed 2026-12-01.) Based on known information, potassium citrate is an oral alkalinizing agent and potassium source. It is used in conditions involving potassium loss or acid-base imbalance, and mechanistically it might be applicable to familial visceral myopathy only in a limited, supportive way.
 
 Familial visceral myopathy is a genetic disorder of visceral smooth muscle, mainly affecting gut motility. No plausible mechanism connects potassium citrate to the underlying muscle pathology. The only conceivable link is symptomatic correction of low potassium (hypokalemia), which can impair gut motility.
 
@@ -158,11 +158,12 @@ It is a far stronger candidate and should be evaluated as a separate report. Cau
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
 
 <!-- review:end log -->
 

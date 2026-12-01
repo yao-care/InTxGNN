@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 539
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methylergometrine: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not stated in the licence data compiled for this report"
 monitor_inn: "Methylergometrine"
 drugbank_id: DB00353
@@ -74,7 +74,7 @@ The ten predictions all score between 0.9957 and 0.9987. The table below shows h
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, methylergometrine is an ergot-derived uterotonic acting on serotonin, dopamine and alpha-adrenergic receptors.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for methylergometrine: "Methylergonovine maleate acts directly on the smooth muscle of the uterus and increases the tone, rate, and amplitude of rhythmic contractions. Thus, it induces a rapid and sustained tetanic uterotonic effect which shortens the third stage of labor and reduces blood loss." ([DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8), label version 2026-10-23; accessed 2026-12-01.) Based on known pharmacology, methylergometrine is an ergot-derived uterotonic acting on serotonin, dopamine and alpha-adrenergic receptors.
 
 **Hypertrichosis (rank 1):** No plausible mechanistic link was identified. Hypertrichosis is a hair growth disorder, and it is a known adverse effect of some other drugs (for example minoxidil). The high score may therefore reflect artifacts of the knowledge network rather than therapeutic potential.
 
@@ -179,11 +179,12 @@ Package insert warnings and contraindications were not available for this report
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "There are 20 valid single-ingredient registrations and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methylergonovine maleate prescribing information, Breckenridge Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bccff44-2a39-400a-b8a4-2eb5249fdbc8) |
 
 <!-- review:end log -->
 

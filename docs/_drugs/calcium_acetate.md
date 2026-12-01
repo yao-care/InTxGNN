@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Calcium acetate"
 predicted_indications: ["calcium-alkali syndrome", "primary bone dysplasia with defective bone mineralization"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcium Acetate: predicted new indication calcium-alkali syndrome (evidence level L5). In India: 4 listed products (4 not discontinued)"
 ---
 
@@ -56,7 +56,7 @@ Because calcium acetate supplies calcium, it could plausibly contribute to this 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, calcium acetate is a calcium salt that binds phosphate in the gut and is used to lower phosphate in kidney disease.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcium acetate: "Calcium acetate, when taken with meals, combines with dietary phosphate to form an insoluble calcium phosphate complex, which is excreted in the feces, resulting in decreased serum phosphorus concentration." ([DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5), label version 2026-11-11; accessed 2026-12-01.) Based on general pharmacology, calcium acetate is a calcium salt that binds phosphate in the gut and is used to lower phosphate in kidney disease.
 
 Calcium-alkali (milk-alkali) syndrome is caused by excess calcium intake, usually together with absorbable alkali. It leads to high blood calcium, metabolic alkalosis and acute kidney injury. Since calcium acetate delivers a calcium load, the biological link points toward causing or worsening the condition, not treating it.
 
@@ -128,11 +128,12 @@ The prediction is supported only by the model score. There are no trials or publ
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All four licences are valid single-ingredient oral products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5) |
 
 <!-- review:end log -->
 
