@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **Rasmussen subacute encephalit
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, procyclidine is a muscarinic antagonist (anticholinergic) whose efficacy in parkinsonian disorders and dystonia is established. It reduces the relative excess of cholinergic activity in the basal ganglia.
+ChEMBL (EMBL-EBI) records the mechanism of action of procyclidine as: Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, procyclidine is a muscarinic antagonist (anticholinergic) whose efficacy in parkinsonian disorders and dystonia is established. It reduces the relative excess of cholinergic activity in the basal ganglia.
 
 Rasmussen encephalitis is an immune-mediated, T-cell-driven chronic encephalitis that causes focal epilepsy. No established link exists between muscarinic blockade and this pathology. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -141,11 +141,12 @@ The prediction is supported only by the TxGNN model score (0.9974), with no clin
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761) |
 
 <!-- review:end log -->
 

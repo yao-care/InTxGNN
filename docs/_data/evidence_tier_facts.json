@@ -603,7 +603,7 @@
   "with_current": 89,
   "none_current": 0,
   "without_data": 41,
-  "with_reviews": 84,
+  "with_reviews": 85,
   "rows": [
    {
     "t": "Abatacept",
@@ -678,7 +678,7 @@
     "i": "hepatitis B virus infection",
     "lt": 17,
     "lv": 17,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
@@ -964,7 +964,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solut\" → no fixed…",
     "x": 0
    },
@@ -1107,7 +1107,7 @@
     "i": "pulmonary hypertension",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "\"Conivaptan is an injectable vasopressin V1A/V2 receptor antagonist, marketed in India unde\" → no fixed…",
     "x": 7
    },
@@ -1294,7 +1294,7 @@
     "i": "rheumatoid arthritis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "\"All five registrations are valid single-ingredient products, covering oral and injectable \" → no fixed…",
     "x": 0
    },
@@ -1514,8 +1514,8 @@
     "i": "conjunctivitis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -1603,7 +1603,7 @@
   "with_current": 698,
   "none_current": 0,
   "without_data": 344,
-  "with_reviews": 663,
+  "with_reviews": 673,
   "rows": [
    {
     "t": "Acarbose",
@@ -2140,7 +2140,7 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"There are 20 valid registrations, all injectable.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
@@ -2305,7 +2305,7 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -2327,7 +2327,7 @@
     "i": "gastrojejunal ulcer",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 4
    },
@@ -2360,8 +2360,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -2437,8 +2437,8 @@
     "i": "postinfectious vasculitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -2624,7 +2624,7 @@
     "i": "syndromic lymphedema",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -2888,8 +2888,8 @@
     "i": "epiglottitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -2987,7 +2987,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"Fexofenadine has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
@@ -3196,8 +3196,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -3647,8 +3647,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -4175,7 +4175,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -4461,7 +4461,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -4494,7 +4494,7 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -4626,7 +4626,7 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "\"Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
@@ -4659,7 +4659,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -5264,7 +5264,7 @@
     "i": "manic bipolar affective disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
@@ -5539,7 +5539,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 18,
     "lv": 18,
-    "r": 1,
+    "r": 2,
     "rs": "\"There are 18 valid single-ingredient licences.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
@@ -5737,7 +5737,7 @@
     "i": "nasal cavity disease",
     "lt": 16,
     "lv": 16,
-    "r": 1,
+    "r": 2,
     "rs": "\"Pheniramine is marketed in India with 16 valid single-ingredient registrations and no canc\" → no fixed…",
     "x": 0
    },
@@ -5836,7 +5836,7 @@
     "i": "laryngotracheitis",
     "lt": 15,
     "lv": 15,
-    "r": 1,
+    "r": 2,
     "rs": "\"All 15 registrations are valid single-ingredient products. Most are 400 mg oral tablets, w\" → no fixed…",
     "x": 0
    },
@@ -5880,7 +5880,7 @@
     "i": "lymph node palisaded myofibroblastoma",
     "lt": 15,
     "lv": 15,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
@@ -6144,7 +6144,7 @@
     "i": "trichotillomania",
     "lt": 12,
     "lv": 12,
-    "r": 1,
+    "r": 2,
     "rs": "\"All 12 registrations are valid single-ingredient injectable or infusion products.\" → no fixed status/count…",
     "x": 0
    },
@@ -6408,7 +6408,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 9,
     "lv": 9,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"single-ingredient\"",
     "x": 0
    },
@@ -6650,7 +6650,7 @@
     "i": "migraine disorder",
     "lt": 8,
     "lv": 8,
-    "r": 1,
+    "r": 2,
     "rs": "\"All 8 registrations are valid single-ingredient oral products. None are cancelled or combi\" → no fixed…",
     "x": 0
    },
@@ -6727,8 +6727,8 @@
     "i": "gout",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -6969,7 +6969,7 @@
     "i": "gastroduodenitis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"single-ingredient\"",
     "x": 2
    },
@@ -6980,7 +6980,7 @@
     "i": "postural orthostatic tachycardia syndrome",
     "lt": 6,
     "lv": 6,
-    "r": 1,
+    "r": 2,
     "rs": "Revised: wording about the earlier partial table and hard-coded counts",
     "x": 4
    },
@@ -7332,7 +7332,7 @@
     "i": "endothrix infectious disease",
     "lt": 4,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "\"All four licences are single-ingredient topical creams and are currently valid.\" → no fixed status/count…",
     "x": 0
    },
@@ -7871,7 +7871,7 @@
     "i": "cauda equina syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "\"All three registrations are valid single-ingredient injectable products.\" → no fixed status/count; points to…",
     "x": 0
    },
@@ -7882,7 +7882,7 @@
     "i": "insomnia (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "\"All three are single-ingredient products from Zydus Cadila and are currently valid.\" → no fixed…",
     "x": 2
    },
@@ -7981,8 +7981,8 @@
     "i": "pulmonary hypertension",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -8069,7 +8069,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "\"Both licences are valid single-ingredient products from Lyka Labs.\" → no fixed status/count; points to the…",
     "x": 7
    },
@@ -8333,7 +8333,7 @@
     "i": "bronchitis",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "\"Both registrations are valid single-ingredient oral products (manufacturers: Remedial Heal\" → no fixed…",
     "x": 0
    },
@@ -8520,8 +8520,8 @@
     "i": "epiglottitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -8773,8 +8773,8 @@
     "i": "hypervitaminosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -8927,8 +8927,8 @@
     "i": "irritable bowel syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
     "x": 1
    },
    {

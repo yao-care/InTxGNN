@@ -55,7 +55,7 @@ The TxGNN model predicts it for **Prinzmetal angina**, but there are **no clinic
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. As a salicylate, it is generally expected to inhibit prostaglandin synthesis, which explains its anti-inflammatory and analgesic use.
+ChEMBL (EMBL-EBI) records the mechanism of action of choline salicylate as: Diagnostic agent ([ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207), CC BY-SA 3.0; accessed 2026-12-01.) As a salicylate, it is generally expected to inhibit prostaglandin synthesis, which explains its anti-inflammatory and analgesic use.
 
 No clear mechanistic link to Prinzmetal angina was identified. This condition is driven by coronary vasospasm, and its standard therapies are calcium channel blockers and nitrates. Salicylates are not established vasodilators, and high-dose NSAID-type drugs can have adverse cardiovascular or renal effects.
 
@@ -136,11 +136,12 @@ The prediction has a very high model score (0.9984) but no clinical trials, no p
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
 
 <!-- review:end log -->
 

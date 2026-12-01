@@ -60,7 +60,7 @@ Note: The data compiled for this report predicted 10 candidate indications. Bron
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the compiled data. From known pharmacology, indacaterol is an ultra-long-acting beta2-adrenergic agonist. It relaxes airway smooth muscle through cAMP-mediated signalling, which produces sustained bronchodilation with once-daily dosing.
+ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.) From known pharmacology, indacaterol is an ultra-long-acting beta2-adrenergic agonist. It relaxes airway smooth muscle through cAMP-mediated signalling, which produces sustained bronchodilation with once-daily dosing.
 
 Bronchial disease is a broad category that includes obstructive airway conditions such as asthma and COPD. Bronchodilation is a direct mechanistic fit for these conditions, so the prediction is biologically plausible. Phase 3 trials of indacaterol-containing combinations (indacaterol/mometasone, and indacaterol/glycopyrronium/mometasone) in asthma, together with Phase 2 dose-finding studies, support the link.
 
@@ -168,12 +168,13 @@ Multiple completed Phase 2 and Phase 3 trials, plus a Phase 3 RCT publication, s
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-24 | Revised: wording about the earlier partial table and hard-coded counts | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

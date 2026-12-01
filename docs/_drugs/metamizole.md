@@ -61,7 +61,7 @@ The evidence for this prediction is therefore weak. The only migraine-related pr
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on general knowledge, metamizole is a non-opioid analgesic and antipyretic with weak anti-inflammatory activity. It is thought to act through central COX inhibition and possibly through cannabinoid and opioidergic pathways.
+ChEMBL (EMBL-EBI) records the mechanism of action of metamizole as: Cyclooxygenase inhibitor ([ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803), CC BY-SA 3.0; accessed 2026-12-01.) Based on general knowledge, metamizole is a non-opioid analgesic and antipyretic with weak anti-inflammatory activity. It is thought to act through central COX inhibition and possibly through cannabinoid and opioidergic pathways.
 
 This could plausibly give symptomatic pain relief in rheumatic disease. However, there is no evidence that it modifies the course of rheumatoid arthritis. The retrieved literature is about safety (agranulocytosis when used alongside methotrexate, drug interactions, hypersensitivity) and prescribing patterns, not about efficacy. The high TxGNN score is not supported by clinical data.
 
@@ -147,11 +147,12 @@ For rheumatoid arthritis, there are no registered trials and no efficacy studies
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All five registrations are valid single-ingredient products, covering oral and injectable " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803) |
 
 <!-- review:end log -->
 

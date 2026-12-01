@@ -21,12 +21,12 @@
   "items_current": 2843
  },
  "reviews": {
-  "records": 1421,
-  "pages": 818,
-  "public_pages_with_records": 801,
+  "records": 1461,
+  "pages": 829,
+  "public_pages_with_records": 812,
   "by_action": {
    "correct": 744,
-   "mechanism": 677
+   "mechanism": 717
   }
  },
  "fhir": {

@@ -57,7 +57,7 @@ The India approved-indication text was not available in the data compiled for th
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, ticarcillin is a beta-lactam antibacterial that acts on bacterial cell wall synthesis. Its efficacy in bacterial infections is established.
+ChEMBL (EMBL-EBI) records the mechanism of action of ticarcillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, ticarcillin is a beta-lactam antibacterial that acts on bacterial cell wall synthesis. Its efficacy in bacterial infections is established.
 
 **Rank 1 (lymph node palisaded myofibroblastoma):** This is a benign mesenchymal neoplasm, and no mechanistic link to an antibacterial was identified. The high score is a computational prediction only, with no trial or literature support.
 
@@ -155,11 +155,12 @@ The top-ranked prediction (lymph node palisaded myofibroblastoma) has no mechani
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200855 (ticarcillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200855) |
 
 <!-- review:end log -->
 

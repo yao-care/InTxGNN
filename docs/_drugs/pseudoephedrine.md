@@ -56,7 +56,7 @@ This prediction largely overlaps with the drug's existing uses, so it is better 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on known pharmacology, pseudoephedrine is an indirect sympathomimetic with alpha-adrenergic agonist activity. It constricts blood vessels in the nasal mucosa, which reduces swelling and congestion.
+ChEMBL (EMBL-EBI) records the mechanism of action of pseudoephedrine as: Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, pseudoephedrine is an indirect sympathomimetic with alpha-adrenergic agonist activity. It constricts blood vessels in the nasal mucosa, which reduces swelling and congestion.
 
 Nasal cavity disease is a broad category that includes the rhinitis conditions already among pseudoephedrine's original indications. The mechanism (reducing mucosal swelling) therefore applies directly. The high TxGNN score is likely driven by this close similarity to approved rhinitis uses.
 
@@ -144,11 +144,12 @@ Nasal cavity disease overlaps substantially with pseudoephedrine's existing rhin
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

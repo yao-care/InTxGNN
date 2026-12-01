@@ -60,7 +60,7 @@ There are **no clinical trials and no publications** on this disease, so the pre
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Clidinium is known as a quaternary anticholinergic that blocks muscarinic receptors, which reduces smooth muscle spasm and secretion in the gut.
+ChEMBL (EMBL-EBI) records the mechanism of action of clidinium as: Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950), CC BY-SA 3.0; accessed 2026-12-01.) Clidinium is known as a quaternary anticholinergic that blocks muscarinic receptors, which reduces smooth muscle spasm and secretion in the gut.
 
 Cauda equina syndrome involves nerve root compression that often leads to bladder and bowel dysfunction. In principle, an antimuscarinic could ease detrusor or bowel overactivity symptoms. This would be symptom relief only. It would not treat the underlying compression, which needs urgent decompression.
 
@@ -139,6 +139,19 @@ The prediction score is very high (0.9993), but no trial or publication studies 
 - Mechanism of action data for clidinium
 - Package insert warnings and contraindications
 - A comparison against established antimuscarinic options and a plan to monitor for urinary retention
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

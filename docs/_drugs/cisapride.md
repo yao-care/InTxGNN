@@ -55,7 +55,7 @@ The TxGNN model predicts it may be useful for **gastrojejunal ulcer**, but the d
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the compiled data. From the literature, cisapride is a substituted benzamide that enhances acetylcholine release from the enteric nervous system. This stimulates motility along the gastrointestinal tract, improving gastric emptying and oesophageal clearance.
+ChEMBL (EMBL-EBI) records the mechanism of action of cisapride as: Serotonin 4 (5-HT4) receptor agonist ([ChEMBL CHEMBL1200788 (cisapride monohydrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200788), CC BY-SA 3.0; accessed 2026-12-01.) From the literature, cisapride is a substituted benzamide that enhances acetylcholine release from the enteric nervous system. This stimulates motility along the gastrointestinal tract, improving gastric emptying and oesophageal clearance.
 
 Gastrojejunal (anastomotic or marginal) ulcers occur after gastric surgery. A prokinetic could plausibly reduce acid and bile exposure of the anastomotic mucosa by speeding emptying and limiting reflux. This link is indirect. A rat study (PMID 9304418) found cisapride influenced ulcer formation and gastric secretion, but it was preclinical and did not study this disease.
 
@@ -146,11 +146,12 @@ No clinical trial or publication directly studies cisapride in gastrojejunal ulc
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200788 (cisapride monohydrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200788) |
 
 <!-- review:end log -->
 

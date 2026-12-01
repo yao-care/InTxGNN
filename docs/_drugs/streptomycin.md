@@ -60,7 +60,7 @@ The evidence is therefore at the level of a research question, not a development
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Streptomycin is known to be a bactericidal aminoglycoside that inhibits the 30S ribosomal subunit. It is active against *Mycobacterium tuberculosis*, *Francisella tularensis* and *Brucella*.
+ChEMBL (EMBL-EBI) records the mechanism of action of streptomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; accessed 2026-12-01.) Streptomycin is known to be a bactericidal aminoglycoside that inhibits the 30S ribosomal subunit. It is active against *Mycobacterium tuberculosis*, *Francisella tularensis* and *Brucella*.
 
 The most plausible link to conjunctivitis is through these pathogens. Tularemia can present as Parinaud oculoglandular syndrome (a granulomatous conjunctivitis), and brucellosis has been reported to cause keratoconjunctivitis. Older reports also describe tuberculous conjunctivitis treated with streptomycin.
 
@@ -150,6 +150,19 @@ The conjunctivitis prediction has a high model score but no clinical trials, and
 - A decision on whether the conjunctivitis use is wanted at all, given that it largely overlaps with existing indications (tularemia, brucellosis, tuberculosis)
 - If pursued, a review of ocular safety and an appropriate topical formulation, since only oral and injectable products are marketed in India
 - Systematic confirmation that no better-supported comparators (for example, tobramycin and other standard topical agents) already cover the use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

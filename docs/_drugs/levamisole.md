@@ -59,7 +59,7 @@ The TxGNN model predicts it may be useful for **drug-induced osteoporosis**, but
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, levamisole is an anthelmintic with immunomodulatory and cholinergic agonist activity. Its known use is for roundworm and hookworm infections.
+ChEMBL (EMBL-EBI) records the mechanism of action of levamisole as: Nicotinic acetylcholine receptor alpha subunit agonist ([ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, levamisole is an anthelmintic with immunomodulatory and cholinergic agonist activity. Its known use is for roundworm and hookworm infections.
 
 No plausible mechanism linking levamisole to bone metabolism is supported by the data compiled for this report. The high TxGNN score (1.0000) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. Any connection between the original indications (parasitic infections) and drug-induced osteoporosis remains speculative.
 
@@ -144,6 +144,19 @@ The prediction rests only on a model score. No trials or publications address dr
 - Preclinical studies of levamisole in bone loss models, such as glucocorticoid-induced osteoporosis
 - Package insert warnings and contraindications from the India regulatory source
 - Review of the immunosuppressant and bone-marrow-related interactions before any use in osteoporosis populations
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

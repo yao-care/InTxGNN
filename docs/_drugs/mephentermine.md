@@ -56,7 +56,7 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on general pharmacology, mephentermine is an indirect sympathomimetic that releases endogenous norepinephrine and has alpha- and beta-adrenergic effects. This raises blood pressure and vascular tone, which is why it is used for low blood pressure.
+ChEMBL (EMBL-EBI) records the mechanism of action of mephentermine as: Adrenergic receptor agonist ([ChEMBL CHEMBL3184799 (mephentermine sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184799), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, mephentermine is an indirect sympathomimetic that releases endogenous norepinephrine and has alpha- and beta-adrenergic effects. This raises blood pressure and vascular tone, which is why it is used for low blood pressure.
 
 In POTS, standing up causes blood to pool in the lower body and the heart rate rises sharply. Raising vascular tone could, in theory, counter the pooling and the orthostatic blood pressure component. This is the main reason the prediction looks plausible.
 
@@ -120,11 +120,12 @@ The prediction has a very high model score but no supporting clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Revised: wording about the earlier partial table and hard-coded counts | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3184799 (mephentermine sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184799) |
 
 <!-- review:end log -->
 

@@ -62,7 +62,7 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Phenazopyridine is generally understood as a urinary tract analgesic that acts locally on the urothelium, but its exact mechanism is not well characterized.
+ChEMBL (EMBL-EBI) records the mechanism of action of phenazopyridine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022), CC BY-SA 3.0; accessed 2026-12-01.) Phenazopyridine is generally understood as a urinary tract analgesic that acts locally on the urothelium, but its exact mechanism is not well characterized.
 
 A credible mechanistic link to bronchitis has not been established. The drug has no known anti-inflammatory, antimicrobial, mucolytic or bronchodilatory activity relevant to bronchial disease, and its original use (symptomatic relief of urinary tract discomfort) is unrelated to respiratory illness.
 
@@ -115,12 +115,13 @@ The prediction is supported only by a model score. There are no clinical trials 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Phenazopyridine is an oral urinary tract analgesic that is marketed in India under 2 valid" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "Both registrations are valid single-ingredient oral products (manufacturers: Remedial Heal" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022) |
 
 <!-- review:end log -->
 

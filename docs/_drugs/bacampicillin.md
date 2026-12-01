@@ -56,7 +56,7 @@ The only study found among the top-ranked predictions is a small 1989 pilot stud
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, bacampicillin is an ampicillin prodrug (a penicillin-class beta-lactam antibacterial). Its efficacy in upper respiratory and urinary tract bacterial infections is established, and it may mechanistically be applicable to epiglottitis.
+ChEMBL (EMBL-EBI) records the mechanism of action of bacampicillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, bacampicillin is an ampicillin prodrug (a penicillin-class beta-lactam antibacterial). Its efficacy in upper respiratory and urinary tract bacterial infections is established, and it may mechanistically be applicable to epiglottitis.
 
 Epiglottitis is a bacterial infection of the upper airway, historically caused mainly by *Haemophilus influenzae* type b. It is related to the existing indications of pharyngitis and sinusitis, so an indirect antibacterial link is plausible.
 
@@ -111,6 +111,19 @@ The prediction for epiglottitis is supported only by a plausible antibacterial l
 - Detailed mechanism of action data
 - Clinical or observational evidence of bacampicillin use in epiglottitis, or a formal assessment of whether an oral route is clinically acceptable
 - Confirmation of the approved indication text for the registered product
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

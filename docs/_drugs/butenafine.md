@@ -54,7 +54,7 @@ Butenafine is a topical antifungal cream. The TxGNN model predicts it may be use
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Butenafine belongs to the benzylamine class of antifungals, which are generally understood to inhibit squalene epoxidase, an enzyme in fungal ergosterol synthesis. This class description comes from general pharmacological knowledge, not from the compiled data.
+ChEMBL (EMBL-EBI) records the mechanism of action of butenafine as: Squalene monooxygenase inhibitor ([ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397), CC BY-SA 3.0; accessed 2026-12-01.) Butenafine belongs to the benzylamine class of antifungals, which are generally understood to inhibit squalene epoxidase, an enzyme in fungal ergosterol synthesis. This class description comes from general pharmacological knowledge, not from the compiled data.
 
 Endothrix infections occur when dermatophytes such as *Trichophyton tonsurans* invade the inside of the hair shaft. These organisms are plausibly susceptible to squalene epoxidase inhibition in vitro, so a mechanistic link is reasonable.
 
@@ -112,11 +112,12 @@ No clinical trials or publications address endothrix infection, so the evidence 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All four licences are single-ingredient topical creams and are currently valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397) |
 
 <!-- review:end log -->
 

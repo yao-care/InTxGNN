@@ -60,7 +60,7 @@ The mechanism is also doubtful, because Ureaplasma bacteria have no cell wall fo
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available in the data compiled for this report. Based on its drug class, carbenicillin is a beta-lactam that inhibits bacterial cell wall synthesis, and it has activity against many urinary-tract bacteria.
+ChEMBL (EMBL-EBI) records the mechanism of action of carbenicillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL606260 (carbenicillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL606260), CC BY-SA 3.0; accessed 2026-12-01.) Based on its drug class, carbenicillin is a beta-lactam that inhibits bacterial cell wall synthesis, and it has activity against many urinary-tract bacteria.
 
 For Ureaplasma urethritis, however, this mechanism does not fit. Ureaplasma species lack a cell wall, so beta-lactams are expected to be intrinsically ineffective. The high TxGNN score most likely reflects the drug's general association with urogenital infections rather than a real pharmacological link. The prediction should therefore be treated as a weak, unsupported signal.
 
@@ -126,11 +126,12 @@ For other safety information, please refer to the package insert.
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Both licences are valid single-ingredient products from Lyka Labs." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL606260 (carbenicillin disodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL606260) |
 
 <!-- review:end log -->
 

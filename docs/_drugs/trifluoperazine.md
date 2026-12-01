@@ -56,7 +56,7 @@ but currently there are **no registered clinical trials** and only indirect lite
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacological knowledge, trifluoperazine is a high-potency phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism.
+ChEMBL (EMBL-EBI) records the mechanism of action of trifluoperazine as: Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacological knowledge, trifluoperazine is a high-potency phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism.
 
 Blocking D2 receptors is the shared mechanism behind the efficacy of antipsychotics in acute mania. Schizophrenia and the manic phase of bipolar disorder are both psychotic or mood-disorder conditions treated with this drug class, so the link is biologically plausible. This helps explain the very high TxGNN score.
 
@@ -152,11 +152,12 @@ The prediction is mechanistically plausible, because D2 antagonism underlies ant
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

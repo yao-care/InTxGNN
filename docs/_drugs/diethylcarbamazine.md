@@ -60,7 +60,7 @@ The prediction most likely reflects network proximity to the approved filarial l
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. The literature does describe diethylcarbamazine as predominantly a microfilaricide that affects the parasite's neuromuscular system and promotes immune-mediated cellular cytotoxicity. Its benefit in filarial lymphedema comes from killing microfilariae and reducing parasite-driven lymphatic damage.
+ChEMBL (EMBL-EBI) records the mechanism of action of diethylcarbamazine as: Nematode GABA-A receptor positive modulator ([ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937), CC BY-SA 3.0; accessed 2026-12-01.) The literature does describe diethylcarbamazine as predominantly a microfilaricide that affects the parasite's neuromuscular system and promotes immune-mediated cellular cytotoxicity. Its benefit in filarial lymphedema comes from killing microfilariae and reducing parasite-driven lymphatic damage.
 
 Syndromic lymphedema is a genetic condition caused by developmental defects in lymphatic vessels. It has no parasitic cause, so the antiparasitic mechanism does not apply. The two retrieved publications concern tropical pulmonary eosinophilia and filariasis with chyluria. Both are infectious conditions and give only indirect support.
 
@@ -158,11 +158,12 @@ The prediction rests on model output and a shared lymphedema label. There are no
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937) |
 
 <!-- review:end log -->
 

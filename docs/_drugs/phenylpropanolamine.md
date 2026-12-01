@@ -60,7 +60,7 @@ Its serious safety history (hemorrhagic stroke risk) calls for strong caution.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the compiled data. Based on known pharmacology, phenylpropanolamine is a direct- and indirect-acting sympathomimetic. It causes alpha-adrenergic vasoconstriction of nasal mucosal blood vessels, which reduces swelling and congestion.
+ChEMBL (EMBL-EBI) records the mechanism of action of phenylpropanolamine as: Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, phenylpropanolamine is a direct- and indirect-acting sympathomimetic. It causes alpha-adrenergic vasoconstriction of nasal mucosal blood vessels, which reduces swelling and congestion.
 
 Its original indications (allergic and vasomotor rhinitis, nasopharyngitis, the common cold) are largely nasal conditions. "Nasal cavity disease" is a broad category that overlaps heavily with them, so this prediction looks more like a natural extension of existing use than a truly new indication. The mechanism, reducing mucosal congestion, would plausibly apply across this category.
 
@@ -158,11 +158,12 @@ The evidence is limited to one comparative pharmacology study and two animal stu
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535) |
 
 <!-- review:end log -->
 

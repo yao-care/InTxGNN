@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **pulmonary hypertension**, but
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on general knowledge, amodiaquine belongs to the 4-aminoquinoline class of antimalarials. The data compiled for this report contain no mechanistic rationale connecting the drug to pulmonary hypertension.
+ChEMBL (EMBL-EBI) records the mechanism of action of amodiaquine as: Ferriprotoporphyrin IX inhibitor ([ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648), CC BY-SA 3.0; accessed 2026-12-01.) Based on general knowledge, amodiaquine belongs to the 4-aminoquinoline class of antimalarials. The data compiled for this report contain no mechanistic rationale connecting the drug to pulmonary hypertension.
 
 The relationship between the drug's existing use and pulmonary hypertension cannot be assessed from the available data. The prediction rests solely on the model's score. A high score alone does not show that the drug acts on the pathways involved in pulmonary vascular disease, and no study has tested this. Any mechanistic link would have to be established through further research.
 
@@ -97,6 +97,19 @@ The prediction for pulmonary hypertension has a high model score but no supporti
 - Preclinical or early clinical studies that directly address pulmonary hypertension
 - Package insert warnings and contraindications from the Indian licence holders, for safety screening
 - Assessment of route and dosage-form compatibility with the needs of the new indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

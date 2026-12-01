@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **Ureaplasma urethritis**, but 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Ceftizoxime belongs to the third-generation cephalosporins, which kill bacteria by binding penicillin-binding proteins and blocking cell wall synthesis.
+ChEMBL (EMBL-EBI) records the mechanism of action of ceftizoxime as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1201019 (ceftizoxime sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201019), CC BY-SA 3.0; accessed 2026-12-01.) Ceftizoxime belongs to the third-generation cephalosporins, which kill bacteria by binding penicillin-binding proteins and blocking cell wall synthesis.
 
 This is the central problem for the predicted indication. *Ureaplasma* species have no cell wall, so beta-lactam antibiotics such as ceftizoxime are expected to be intrinsically ineffective. The very high TxGNN score is most likely driven by network proximity to other urogenital infections (for example gonorrhea) rather than by real biological support.
 
@@ -164,11 +164,12 @@ The prediction has no trials or literature behind it, and *Ureaplasma* lacks a c
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "There are 18 valid single-ingredient licences." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201019 (ceftizoxime sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201019) |
 
 <!-- review:end log -->
 

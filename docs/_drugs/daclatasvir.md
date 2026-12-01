@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **Hepatitis B Virus Infection**
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on known information, daclatasvir is a direct-acting antiviral that targets the HCV NS5A protein, part of the replication complex. It is used with other agents such as sofosbuvir for HCV, and its efficacy there is well established.
+ChEMBL (EMBL-EBI) records the mechanism of action of daclatasvir as: Nonstructural protein 5A inhibitor ([ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, daclatasvir is a direct-acting antiviral that targets the HCV NS5A protein, part of the replication complex. It is used with other agents such as sofosbuvir for HCV, and its efficacy there is well established.
 
 The link to HBV is weak. HBV and HCV are both hepatotropic viruses. But HBV is a DNA virus that replicates through reverse transcription, and it has no NS5A equivalent. Daclatasvir has no established anti-HBV activity. The very high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -159,11 +159,12 @@ Daclatasvir has no established anti-HBV mechanism. The available trials and publ
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621) |
 
 <!-- review:end log -->
 

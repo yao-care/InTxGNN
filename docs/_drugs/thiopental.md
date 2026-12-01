@@ -56,7 +56,7 @@ This is a prediction from the TxGNN model (deep learning) only, and the score ma
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, thiopental is a barbiturate that enhances GABA-A receptor activity, and its efficacy in seizure control is established. Mechanistically, however, there is no established rationale linking this to trichotillomania, a compulsive hair-pulling disorder.
+ChEMBL (EMBL-EBI) records the mechanism of action of thiopental as: GABA-A receptor; anion channel positive allosteric modulator ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, thiopental is a barbiturate that enhances GABA-A receptor activity, and its efficacy in seizure control is established. Mechanistically, however, there is no established rationale linking this to trichotillomania, a compulsive hair-pulling disorder.
 
 The high TxGNN score (0.9995) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No trials or publications were found for this indication, so the prediction should be treated as a hypothesis only.
 
@@ -139,11 +139,12 @@ The trichotillomania prediction rests on a model score alone, with no trials, no
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All 12 registrations are valid single-ingredient injectable or infusion products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
 
 <!-- review:end log -->
 

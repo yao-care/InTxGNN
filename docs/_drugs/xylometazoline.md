@@ -56,7 +56,7 @@ with **no registered clinical trials** but **6 publications** currently supporti
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, xylometazoline is an imidazoline-derivative alpha-adrenergic agonist applied to the nasal mucosa. It constricts mucosal blood vessels, which reduces swelling and nasal resistance. Pharmacology records list it as acting on alpha-2A, alpha-2B and alpha-2C adrenoceptors (human), alpha-1D (rat) and a trace amine receptor (mouse). However, affinity data at the human targets were not available, so no primary target has been confirmed.
+ChEMBL (EMBL-EBI) records the mechanism of action of xylometazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, xylometazoline is an imidazoline-derivative alpha-adrenergic agonist applied to the nasal mucosa. It constricts mucosal blood vessels, which reduces swelling and nasal resistance. Pharmacology records list it as acting on alpha-2A, alpha-2B and alpha-2C adrenoceptors (human), alpha-1D (rat) and a trace amine receptor (mouse). However, affinity data at the human targets were not available, so no primary target has been confirmed.
 
 The original indications (common cold and pharyngitis) already involve nasal congestion and mucosal swelling. A predicted benefit in "nasal cavity disease" is therefore a close neighbour of what the drug already does. This is closer to an indication extension than true repurposing.
 
@@ -144,11 +144,12 @@ The evidence is supportive but limited. It consists of several small or procedur
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solut" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

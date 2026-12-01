@@ -59,7 +59,7 @@ Pancuronium is a non-depolarizing neuromuscular blocker, used as a muscle relaxa
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, pancuronium is a non-depolarizing neuromuscular blocker. It antagonizes nicotinic acetylcholine receptors at the motor endplate and also has vagolytic activity.
+ChEMBL (EMBL-EBI) records the mechanism of action of pancuronium as: Muscle-type nicotinic acetylcholine receptor antagonist ([ChEMBL CHEMBL1200757 (pancuronium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200757), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, pancuronium is a non-depolarizing neuromuscular blocker. It antagonizes nicotinic acetylcholine receptors at the motor endplate and also has vagolytic activity.
 
 The link to cauda equina syndrome is weak. Cauda equina syndrome is a compressive neurological emergency that normally requires surgical decompression, and neuromuscular blockade has no plausible disease-modifying role. The high TxGNN score (0.9995) is a model output only. It is not backed by trials or literature. It comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence or a pharmacological rationale.
 
@@ -165,11 +165,12 @@ The prediction for cauda equina syndrome is supported only by a model score (Evi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All three registrations are valid single-ingredient injectable products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200757 (pancuronium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200757) |
 
 <!-- review:end log -->
 

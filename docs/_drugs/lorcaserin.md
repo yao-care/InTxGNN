@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **hypervitaminosis**, but the d
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Lorcaserin is generally known as a selective 5-HT2C receptor agonist that reduces appetite, and its efficacy was studied in obesity.
+ChEMBL (EMBL-EBI) records the mechanism of action of lorcaserin as: Serotonin 2c (5-HT2c) receptor agonist ([ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211), CC BY-SA 3.0; accessed 2026-12-01.) Lorcaserin is generally known as a selective 5-HT2C receptor agonist that reduces appetite, and its efficacy was studied in obesity.
 
 For the top-ranked prediction, hypervitaminosis, no plausible mechanistic link was identified. Hypervitaminosis results from excess vitamin intake or accumulation and is not known to involve serotonergic pathways. The very high score (0.9997) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No trial or literature evidence supports it.
 
@@ -103,6 +103,19 @@ All four predicted indications rest only on model scores, with no clinical trial
 - Detailed mechanism of action data, from DrugBank
 - If any indication is pursued, consider 16p11.2 microdeletion syndrome first, with a targeted literature and trial search and a review of the cancer-risk signal
 - Confirmation of the approved indication text for the India license
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2095211 (lorcaserin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095211) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -57,7 +57,7 @@ Currently **no clinical trials and no publications** support either prediction, 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Ramosetron is known to be a selective 5-HT3 receptor antagonist, a class used for nausea and vomiting and for diarrhoea-predominant irritable bowel syndrome. Mechanistically, it may be applicable to insomnia, but this has not been demonstrated.
+ChEMBL (EMBL-EBI) records the mechanism of action of ramosetron as: Serotonin 3 (5-HT3) receptor antagonist ([ChEMBL CHEMBL3181841 (ramosetron hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3181841), CC BY-SA 3.0; accessed 2026-12-01.) Ramosetron is known to be a selective 5-HT3 receptor antagonist, a class used for nausea and vomiting and for diarrhoea-predominant irritable bowel syndrome. Mechanistically, it may be applicable to insomnia, but this has not been demonstrated.
 
 A plausible link is serotonergic signalling. 5-HT3 receptors are found in brain regions involved in sleep-wake regulation, and gut-brain axis signalling may influence sleep quality. However, preclinical data on 5-HT3 antagonism and sleep architecture are mixed, and there is no direct evidence for ramosetron.
 
@@ -107,11 +107,12 @@ The insomnia prediction has a high model score but no clinical trials or publica
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All three are single-ingredient products from Zydus Cadila and are currently valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3181841 (ramosetron hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3181841) |
 
 <!-- review:end log -->
 

@@ -57,7 +57,7 @@ but at present **no clinical trials and no publications** support this predictio
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on known drug-class information, oxyphenonium is an antimuscarinic agent that blocks muscarinic acetylcholine receptors. Pharmacology reference data list the M4 receptor (CHRM4) as a proposed target, but no publicly available bioactivity data confirm it, so no primary target has been assigned.
+ChEMBL (EMBL-EBI) records the mechanism of action of oxyphenonium as: Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1200906 (oxyphenonium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200906), CC BY-SA 3.0; accessed 2026-12-01.) Based on known drug-class information, oxyphenonium is an antimuscarinic agent that blocks muscarinic acetylcholine receptors. Pharmacology reference data list the M4 receptor (CHRM4) as a proposed target, but no publicly available bioactivity data confirm it, so no primary target has been assigned.
 
 Blocking muscarinic receptors in the gut can reduce smooth muscle hypermotility and visceral cramping. These are features of irritable bowel syndrome (IBS), particularly the pain-predominant and diarrhoea-predominant subtypes. Related antimuscarinics such as hyoscine butylbromide, dicyclomine and hyoscyamine have been studied in IBS and showed modest symptom benefit. No data specific to oxyphenonium were available.
 
@@ -96,6 +96,19 @@ The prediction rests only on a high model score and class-level reasoning. No cl
 - Literature review of antimuscarinics in IBS to estimate the expected benefit and tolerability of oxyphenonium
 - Preclinical or early clinical data specific to oxyphenonium in IBS
 - Assessment of formulation and route suitability (the only registered form is an oral tablet)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200906 (oxyphenonium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200906) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

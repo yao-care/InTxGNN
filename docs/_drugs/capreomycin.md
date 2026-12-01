@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **gout**, but **no clinical tri
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Capreomycin belongs to the cyclic peptide, aminoglycoside-like antibiotic class, which is understood to act by binding the bacterial ribosome and inhibiting protein synthesis.
+ChEMBL (EMBL-EBI) records the mechanism of action of capreomycin as: 70S ribosome inhibitor ([ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913), CC BY-SA 3.0; accessed 2026-12-01.) Capreomycin belongs to the cyclic peptide, aminoglycoside-like antibiotic class, which is understood to act by binding the bacterial ribosome and inhibiting protein synthesis.
 
 Gout is driven by inflammation triggered by urate crystals in the joints. No established link connects ribosomal inhibition to urate metabolism or crystal-induced inflammation, so no clear mechanistic link was identified. The high score of 0.9991 is a model output only. It is not supported by any trial or publication.
 
@@ -105,6 +105,19 @@ The prediction rests on a model score alone. There are no trials or publications
 - Preclinical or in vitro evidence in a gout model
 - Package insert warnings and contraindications, to assess kidney, hearing and electrolyte risks
 - A comparison against existing gout therapies, which are oral and well established
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2218913 (capreomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218913) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

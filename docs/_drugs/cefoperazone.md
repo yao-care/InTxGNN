@@ -59,7 +59,7 @@ The TxGNN model's top-ranked new indication for it is **sclerosing cholangitis**
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, cefoperazone is a third-generation cephalosporin that inhibits bacterial cell wall synthesis. Its efficacy is established in bacterial infections, but there is no data showing a mechanistic link to sclerosing cholangitis.
+ChEMBL (EMBL-EBI) records the mechanism of action of cefoperazone as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, cefoperazone is a third-generation cephalosporin that inhibits bacterial cell wall synthesis. Its efficacy is established in bacterial infections, but there is no data showing a mechanistic link to sclerosing cholangitis.
 
 The only loose connection is that cefoperazone is excreted substantially in bile. That could matter for biliary infection or cholangitis from bacterial causes. It does not support a disease-modifying effect in primary sclerosing cholangitis, which is a chronic, immune-mediated, fibrosing disease. The high score is a computational prediction only.
 
@@ -152,11 +152,12 @@ The top-ranked prediction, sclerosing cholangitis, rests only on a model score. 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "There are 20 valid registrations, all injectable." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482) |
 
 <!-- review:end log -->
 

@@ -59,7 +59,7 @@ Currently there are **0 clinical trials** and **4 publications** (3 case reports
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available from the data compiled for this report. Based on known drug-class information, pheniramine is a first-generation H1-receptor antagonist. By blocking histamine at H1 receptors, it can reduce the wheal-and-flare response, itching and swelling that characterise urticaria.
+ChEMBL (EMBL-EBI) records the mechanism of action of pheniramine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0; accessed 2026-12-01.) Based on known drug-class information, pheniramine is a first-generation H1-receptor antagonist. By blocking histamine at H1 receptors, it can reduce the wheal-and-flare response, itching and swelling that characterise urticaria.
 
 Urticaria and angioedema are already among pheniramine's listed indications, so allergic urticaria falls largely within the existing scope. This is closer to an on-label use than true repurposing. The very high TxGNN score probably reflects this overlap with known antihistamine indications.
 
@@ -158,11 +158,12 @@ The predicted indication of allergic urticaria largely overlaps with pheniramine
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Pheniramine is marketed in India with 16 valid single-ingredient registrations and no canc" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **migraine disorder**, but ther
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the compiled data. Based on known pharmacology, tegaserod is a 5-HT4 receptor partial agonist with activity at other serotonin receptors, including 5-HT2B. It acts as a prokinetic agent, increasing gastrointestinal motility.
+ChEMBL (EMBL-EBI) records the mechanism of action of tegaserod as: Serotonin 4 (5-HT4) receptor partial agonist ([ChEMBL CHEMBL1516474 (tegaserod maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1516474), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, tegaserod is a 5-HT4 receptor partial agonist with activity at other serotonin receptors, including 5-HT2B. It acts as a prokinetic agent, increasing gastrointestinal motility.
 
 Serotonin signalling is central to migraine biology, since triptans act on 5-HT1B/1D receptors. Gastric stasis and nausea are also common during migraine attacks. A prokinetic effect could therefore plausibly improve absorption of oral abortive drugs or relieve associated gastrointestinal symptoms.
 
@@ -136,11 +136,12 @@ The prediction is supported only by a computational score and one general review
 
 ## Review Log
 
-Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "All 8 registrations are valid single-ingredient oral products. None are cancelled or combi" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1516474 (tegaserod maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1516474) |
 
 <!-- review:end log -->
 

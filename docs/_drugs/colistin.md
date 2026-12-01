@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **postinfectious vasculitis**, 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Colistin belongs to the polymyxin class, which is known to disrupt the outer membrane of Gram-negative bacteria and kill them.
+ChEMBL (EMBL-EBI) records the mechanism of action of colistin as: Cell outer membrane inhibitor ([ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482), CC BY-SA 3.0; accessed 2026-12-01.) Colistin belongs to the polymyxin class, which is known to disrupt the outer membrane of Gram-negative bacteria and kill them.
 
 Postinfectious vasculitis is an immune-mediated inflammatory condition that develops after an infection. Antibacterial activity would not be expected to treat it, because the problem is the immune response rather than a live pathogen. No plausible mechanistic link has been identified, so the high score reflects a statistical pattern in the model, not a biological rationale. Colistin's known risks to the kidneys and nervous system add further concern.
 
@@ -121,6 +121,19 @@ The prediction score is high, but there is no clinical, literature or mechanisti
 - Any preclinical or clinical studies that directly address this disease
 - Mechanism of action data and package insert warnings and contraindications
 - A nephrotoxicity and neurotoxicity risk assessment for the target population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

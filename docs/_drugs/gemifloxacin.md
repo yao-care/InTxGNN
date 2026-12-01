@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **polyclonal hyperviscosity syn
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, gemifloxacin is a fluoroquinolone that inhibits bacterial DNA gyrase and topoisomerase IV. This explains its antibacterial activity in pneumonia.
+ChEMBL (EMBL-EBI) records the mechanism of action of gemifloxacin as: DNA gyrase inhibitor; Topoisomerase IV inhibitor ([ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, gemifloxacin is a fluoroquinolone that inhibits bacterial DNA gyrase and topoisomerase IV. This explains its antibacterial activity in pneumonia.
 
 Polyclonal hyperviscosity syndrome results from raised polyclonal immunoglobulin levels and is not an infectious process. No plausible mechanistic link to an antibacterial has been identified. The high TxGNN score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence, so the prediction should be treated with strong caution.
 
@@ -127,6 +127,19 @@ No clinical trial or publication studies gemifloxacin in polyclonal hyperviscosi
 - Mechanism of action data from DrugBank
 - A biological rationale for the prediction, otherwise the candidate should be dropped
 - If the team wants to pursue the more plausible antibacterial candidates (septicemic plague, endomyometritis), in vitro MIC data and animal model data first
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.
