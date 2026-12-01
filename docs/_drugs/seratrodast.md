@@ -8,7 +8,7 @@ indication_count: 9
 monitor_inn: "Seratrodast"
 drugbank_id: DB06739
 predicted_indications: ["migraine disorder", "pulmonary hypertension", "rheumatoid arthritis", "migraine with brainstem aura", "kyphoscoliotic heart disease", "brachydactyly-syndactyly syndrome", "leprosy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "atrophoderma vermiculata"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Seratrodast: predicted new indication Migraine disorder (evidence level L5). In India: 3 listed products (3 not discontinued)"
 ---
 
@@ -55,7 +55,7 @@ It is a model-based prediction only, so the evidence is weak.
 | Evidence Level | L5 |
 | India Market Status | Listed in a compiled Indian medicine price dataset (3 of 3) – CDSCO approval status is not included in this data |
 | Number of Listed Products | 3 (valid: 3) |
-| Number of Approvals | 3 licences (single-ingredient products) |
+| Number of Approvals | 3 (valid: 3) |
 | Recommended Decision | Hold |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Minoxidil"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pseudopelade of Brocq", "pulmonary arterial hypertension", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "primary hereditary glaucoma", "pulmonary arterial hypertension associated with schistosomiasis", "pulmonary arterial hypertension associated with connective tissue disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Minoxidil: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). Approved use: Hypertensive disorder, hypertension and alopecia"
 ---
 
@@ -50,7 +50,7 @@ Minoxidil is a vasodilator, with relations to hypertensive disorder, hypertensio
 | Evidence Level | L5 |
 | India Market Status | Listed in a compiled Indian medicine price dataset (at least 20) – CDSCO approval status is not included in this data |
 | Number of Listed Products | at least 20 |
-| Number of Approvals | At least 20 single-ingredient licences (the list may be partial) |
+| Number of Approvals | at least 20 |
 | Recommended Decision | Hold |
 
 The data compiled for this report assigned L4 to this prediction. Because the 3 cited publications are case reports that all combine minoxidil with other treatments, and no study isolates minoxidil's effect on this disease, I have placed it at L5 under the evidence-level ceiling rule.

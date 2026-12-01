@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Doripenem"
 predicted_indications: ["hepatoportal sclerosis", "hepatopulmonary syndrome", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "primitive portal vein thrombosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Doripenem: predicted new indication Hepatoportal sclerosis (evidence level L5). Approved use: Cholecystitis, low phospholipid associated cholelithiasis…"
 ---
 
@@ -50,7 +50,7 @@ Doripenem is a carbapenem antibiotic. The TxGNN model (deep learning) predicts i
 | Evidence Level | L5 |
 | India Market Status | Listed in a compiled Indian medicine price dataset (at least 20) – CDSCO approval status is not included in this data |
 | Number of Listed Products | at least 20 |
-| Number of Approvals | At least 20 registrations (the list may be partial) |
+| Number of Approvals | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

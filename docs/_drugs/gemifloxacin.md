@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Gemifloxacin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder", "endomyometritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Gemifloxacin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Bacterial pneumonia"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **polyclonal hyperviscosity syn
 | Evidence Level | L5 |
 | India Market Status | Listed in a compiled Indian medicine price dataset (at least 20) – CDSCO approval status is not included in this data |
 | Number of Listed Products | at least 20 |
-| Number of approvals | At least 20 licences (the list may be partial) |
+| Number of approvals | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

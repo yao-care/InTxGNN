@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Norfloxacin"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "punctate epithelial keratoconjunctivitis", "premalignant hematological system disease", "diffuse scleroderma", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Norfloxacin: predicted new indication Hyperamylasemia (evidence level L5). In India: at least 20 listed products"
 ---
 
@@ -52,7 +52,7 @@ There are **0 clinical trials** and **0 publications** supporting this direction
 | Evidence Level | L5 |
 | India Market Status | Listed in a compiled Indian medicine price dataset (at least 20) – CDSCO approval status is not included in this data |
 | Number of Listed Products | at least 20 |
-| Number of approvals | At least 20 licences (the list may be partial) |
+| Number of approvals | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
