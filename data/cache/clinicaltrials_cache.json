@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-11-30T05:56:23.784983",
+  "last_check": "2026-12-01T00:59:03.532467",
   "seen_trials": {
     "Albendazole": [
       "NCT07873398"
@@ -233,7 +233,8 @@
       "NCT05603104"
     ],
     "Methotrexate": [
-      "NCT05998642"
+      "NCT05998642",
+      "NCT05583071"
     ],
     "Fosfomycin": [
       "NCT07928063"
