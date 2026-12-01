@@ -9,7 +9,7 @@
   "with_current": 52,
   "none_current": 0,
   "without_data": 31,
-  "with_reviews": 50,
+  "with_reviews": 51,
   "rows": [
    {
     "t": "Bendamustine",
@@ -18,8 +18,8 @@
     "i": "mantle cell lymphoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"The data compiled for this report show 20 valid single-ingredient licences and none cancel\" → no fixed…",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "eye disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the structured drug record. The mechanism…",
+    "r": 3,
+    "rs": "\"The compiled data list 20 valid single-ingredient registrations.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -216,8 +216,8 @@
     "i": "anxiety disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Clomipramine has 20 valid single-ingredient registrations, all oral tablets.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -260,8 +260,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for diazepam are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"The data compiled for this report show 20 valid licences and no cancelled ones.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -293,8 +293,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations, all oral tablets.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -326,8 +326,8 @@
     "i": "gastroduodenitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"At least 20 single-ingredient licences are currently valid, and none are cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -337,8 +337,8 @@
     "i": "headache disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report, so t\"…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient injectable products.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -359,8 +359,8 @@
     "i": "myeloid leukemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for lenalidomide is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"The 20 valid single-ingredient registrations have no approved indication text on file.\" → no fixed…",
     "x": 0
    },
    {
@@ -414,8 +414,8 @@
     "i": "HIV infectious disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled records\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, all oral (tablets and capsule\" → no fixed…",
     "x": 0
    },
    {
@@ -425,8 +425,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient licences in total (all oral tablets).\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -447,8 +447,8 @@
     "i": "malignant pleural mesothelioma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Showing 5 of 20 valid registrations (all single-ingredient injectable products).\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -469,8 +469,8 @@
     "i": "alopecia areata",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient licences in total, mostly oral tablets, plus eye and \" → no fixed…",
     "x": 0
    },
    {
@@ -480,8 +480,8 @@
     "i": "migraine disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Note that the data compiled for this report do not include a formal mechanism-of-action entry, so this…",
+    "r": 3,
+    "rs": "\"These are 5 of 20 valid single-ingredient registrations; all are injectable or infusion fo\" → no fixed…",
     "x": 0
    },
    {
@@ -513,8 +513,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, covering capsules and tablets\" → no fixed…",
     "x": 0
    },
    {
@@ -524,8 +524,8 @@
     "i": "seborrheic dermatitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The 20 valid single-ingredient licences are mostly oral capsules, plus one ointment (Tames\" → no fixed…",
     "x": 0
    },
    {
@@ -557,8 +557,8 @@
     "i": "obsessive-compulsive disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the original drug record\" replaced with a…",
+    "r": 2,
+    "rs": "\"Trazodone is marketed in India with 20 valid single-ingredient registrations, all oral tab\" → no fixed…",
     "x": 0
    },
    {
@@ -603,7 +603,7 @@
   "with_current": 89,
   "none_current": 0,
   "without_data": 41,
-  "with_reviews": 80,
+  "with_reviews": 84,
   "rows": [
    {
     "t": "Abatacept",
@@ -623,8 +623,8 @@
     "i": "acne (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"A total of 20 valid single-ingredient registrations are on record.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -689,8 +689,8 @@
     "i": "Ewing sarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"At least 20 valid single-ingredient licences are recorded (none cancelled); this list may \" → no fixed…",
     "x": 0
    },
    {
@@ -755,8 +755,8 @@
     "i": "Sjogren syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Hyaluronic acid is marketed in India, and all licences in the data compiled for this repor\" → no fixed…",
     "x": 0
    },
    {
@@ -777,8 +777,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Lenvatinib is marketed in India as single-ingredient products, with 20 valid licences and \" → no fixed…",
     "x": 0
    },
    {
@@ -799,8 +799,8 @@
     "i": "breast fibrocystic disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for MPA is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"MPA is marketed in India, and all 20 licences found in the local data are valid.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -832,8 +832,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled record\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are listed in total, covering injection, tabl\" → no fixed…",
     "x": 0
    },
    {
@@ -898,8 +898,8 @@
     "i": "trichotillomania",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 20 licences are valid single-ingredient oral tablets.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -920,8 +920,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report, so this description…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are listed.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -964,8 +964,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solut\" → no fixed…",
     "x": 0
    },
    {
@@ -1019,8 +1019,8 @@
     "i": "specific developmental disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, with no cancelled ones.\" → no fixed…",
     "x": 0
    },
    {
@@ -1052,8 +1052,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 20 licences in the data are valid, and none are cancelled.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -1096,8 +1096,8 @@
     "i": "febrile infection-related epilepsy syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Clobazam is marketed in India as a single-ingredient oral tablet (20 valid registrations, \" → no fixed…",
     "x": 0
    },
    {
@@ -1129,8 +1129,8 @@
     "i": "small cell lung carcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, all injectable forms.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -1217,8 +1217,8 @@
     "i": "hypouricemia, renal",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient oral tablets (40 mg, 80 mg and 120 mg str\" → no fixed…",
     "x": 0
    },
    {
@@ -1327,8 +1327,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Twenty single-ingredient oral tablet licences are currently valid, and none have been canc\" → no fixed…",
     "x": 0
    },
    {
@@ -1349,8 +1349,8 @@
     "i": "obstructive lung disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient injectable licences are valid in India, with none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -1360,8 +1360,8 @@
     "i": "restless legs syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Oxcarbazepine is marketed in India as single-ingredient tablets, with 20 valid registratio\" → no fixed…",
     "x": 0
    },
    {
@@ -1448,8 +1448,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations, all oral tablets.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -1603,7 +1603,7 @@
   "with_current": 698,
   "none_current": 0,
   "without_data": 344,
-  "with_reviews": 649,
+  "with_reviews": 662,
   "rows": [
    {
     "t": "Acarbose",
@@ -1612,8 +1612,8 @@
     "i": "classic stiff person syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient registrations are valid.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
    {
@@ -1634,8 +1634,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All 20 registrations are valid single-ingredient oral tablets; none are cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -1656,8 +1656,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug were not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Aspirin-containing products are currently marketed in India, and all licences in the local\" → no fixed…",
     "x": 0
    },
    {
@@ -1667,8 +1667,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Acyclovir has 20 valid single-ingredient registrations, and all of them are marketed.\" → no fixed…",
     "x": 0
    },
    {
@@ -1711,8 +1711,8 @@
     "i": "hepatic porphyria",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 records are valid single-ingredient licences, and none of them carries indication t\" → no fixed…",
     "x": 0
    },
    {
@@ -1733,8 +1733,8 @@
     "i": "paratyphoid fever",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient injectable products.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -1810,8 +1810,8 @@
     "i": "neuroblastoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All the licences listed are valid single-ingredient products.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -1843,8 +1843,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: wording about the earlier table",
+    "r": 3,
+    "rs": "\"Twenty valid single-ingredient registrations are on record.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -1865,8 +1865,8 @@
     "i": "non-syndromic esophageal malformation",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"There are 20 valid registrations, none cancelled.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
    {
@@ -1887,8 +1887,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Azathioprine is marketed in India as single-ingredient oral tablets, with 20 valid registr\" → no fixed…",
     "x": 0
    },
    {
@@ -1898,8 +1898,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Azithromycin is marketed in India with 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -1909,8 +1909,8 @@
     "i": "hyperamylasemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for aztreonam is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient aztreonam injection licences are currently valid.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -1920,8 +1920,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Baclofen has 20 valid single-ingredient registrations, all oral (tablets, extended-release\" → no fixed…",
     "x": 0
    },
    {
@@ -2019,8 +2019,8 @@
     "i": "atopic eczema",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations were found, and none has approved indication \" → no fixed…",
     "x": 0
    },
    {
@@ -2096,8 +2096,8 @@
     "i": "rectum mucinous adenocarcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Revised: wording about the earlier partial table and hard-coded counts",
+    "r": 3,
+    "rs": "\"All 20 licences found are valid single-ingredient injectable or infusion products, and non\" → no fixed…",
     "x": 0
    },
    {
@@ -2118,8 +2118,8 @@
     "i": "gastrin secretion abnormality",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Caspofungin has 20 valid single-ingredient registrations in India, all injectable vials.\" → no fixed…",
     "x": 0
    },
    {
@@ -2129,8 +2129,8 @@
     "i": "infectious otitis media",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not otherwise available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The local data show 20 valid single-ingredient licences and no cancelled ones.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -2140,8 +2140,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"There are 20 valid registrations, all injectable.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
    {
@@ -2261,8 +2261,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid oral tablet products, with none cancelled.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -2294,8 +2294,8 @@
     "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 listed licences are valid single-ingredient products.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -2338,8 +2338,8 @@
     "i": "stomach disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"All listed licences are valid.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -2459,8 +2459,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 licences in the local records are valid single-ingredient products, and the list ma\" → no fixed…",
     "x": 0
    },
    {
@@ -2492,8 +2492,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient products.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -2503,8 +2503,8 @@
     "i": "upper aerodigestive tract neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient injectable registrations exist; the approved indication tex\" → no fixed…",
     "x": 0
    },
    {
@@ -2514,8 +2514,8 @@
     "i": "amenorrhea (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist; the main ones are:\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -2525,8 +2525,8 @@
     "i": "migraine disorder",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"The data list 20 valid single-ingredient licences and none cancelled; the list may be part\" → no fixed…",
     "x": 0
    },
    {
@@ -2569,8 +2569,8 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"All licences in the local records are valid and none are cancelled.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -2602,8 +2602,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 20 licences in the data compiled for this report are valid, and none are cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -2613,8 +2613,8 @@
     "i": "amenorrhea (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient licences are registered.\" → no fixed status/count; points to the overview and…",
     "x": 0
    },
    {
@@ -2646,8 +2646,8 @@
     "i": "alopecia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are single-ingredient injectables with valid status.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -2679,8 +2679,8 @@
     "i": "hepatoportal sclerosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"At least 20 single-ingredient injectable registrations are listed, all valid.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -2690,8 +2690,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for dorzolamide is not currently available in the data compiled for this…",
+    "r": 2,
+    "rs": "\"Dorzolamide is marketed in India, and the licences reviewed are all valid.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -2745,8 +2745,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The data compiled for this report show 20 valid single-ingredient registrations, with no c\" → no fixed…",
     "x": 0
    },
    {
@@ -2767,8 +2767,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Edaravone has 20 valid single-ingredient registrations in India and none are cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -2800,8 +2800,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Enoxaparin has 20 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -2811,8 +2811,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Entecavir is marketed in India, with 20 valid single-ingredient licences and no cancelled \" → no fixed…",
     "x": 0
    },
    {
@@ -2822,8 +2822,8 @@
     "i": "primary pulmonary lymphoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"At least 20 single-ingredient injectable licences are recorded, all valid; the list may be\" → no fixed…",
     "x": 0
    },
    {
@@ -2834,7 +2834,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "Revised: wording about the earlier partial table and hard-coded counts",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {
@@ -2844,8 +2844,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Eptifibatide is marketed in India under 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -2866,8 +2866,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"At least 20 licences are recorded, all valid, and the list may be partial.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -2878,7 +2878,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "Revised: wording about the earlier partial table and hard-coded counts",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {
@@ -2900,7 +2900,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "Removed: wording about the earlier table",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {
@@ -2910,8 +2910,8 @@
     "i": "well-differentiated fetal adenocarcinoma of the lung",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Etoposide is marketed in India with 20 valid single-ingredient registrations (injection an\" → no fixed…",
     "x": 0
    },
    {
@@ -2932,8 +2932,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, all oral (tablets, plus one c\" → no fixed…",
     "x": 0
    },
    {
@@ -2965,8 +2965,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 20 listed are valid.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -2987,8 +2987,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Fexofenadine has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
    {
@@ -2998,8 +2998,8 @@
     "i": "primary release disorder of platelets",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient injectables.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3009,8 +3009,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Finasteride has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
    {
@@ -3020,8 +3020,8 @@
     "i": "attention deficit hyperactivity disorder, inattentive type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist, all as oral tablets (strip of 10 table\" → no fixed…",
     "x": 0
    },
    {
@@ -3053,8 +3053,8 @@
     "i": "postinfectious vasculitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient registrations are valid, and none are cancelled.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -3097,8 +3097,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"At least 20 licences are recorded, all valid, and this list may be partial.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -3108,8 +3108,8 @@
     "i": "atopic eczema",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"none are cancelled.\" → points to the overview and the table",
     "x": 0
    },
    {
@@ -3119,8 +3119,8 @@
     "i": "schizotypal personality disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for fluvoxamine are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Fluvoxamine is marketed in India, with 20 valid single-ingredient licences.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -3174,8 +3174,8 @@
     "i": "fibromatosis, gingival",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Gefitinib has 20 valid single-ingredient registrations in India and no combination or canc\" → no fixed…",
     "x": 0
    },
    {
@@ -3185,8 +3185,8 @@
     "i": "rectum mucinous adenocarcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient injectable products.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -3207,8 +3207,8 @@
     "i": "classic stiff person syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"All listed products are valid.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -3229,8 +3229,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist and none are cancelled.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -3240,8 +3240,8 @@
     "i": "myiasis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"The data compiled for this report list 20 valid single-ingredient registrations and no can\" → no fixed…",
     "x": 0
    },
    {
@@ -3273,8 +3273,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"The 20 valid single-ingredient registrations include injectable vials (1 ml, 5 ml and 10 m\" → no fixed…",
     "x": 0
    },
    {
@@ -3295,8 +3295,8 @@
     "i": "female breast carcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are listed.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -3306,8 +3306,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient licences are valid and none are cancelled.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3328,8 +3328,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3339,8 +3339,8 @@
     "i": "heart fibrosarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Imatinib is marketed in India with 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3361,8 +3361,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Indomethacin is marketed in India with 20 valid single-ingredient registrations and no can\" → no fixed…",
     "x": 0
    },
    {
@@ -3372,8 +3372,8 @@
     "i": "autoimmune oophoritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, held by Sanofi India, Wockhar\" → no fixed…",
     "x": 0
    },
    {
@@ -3394,8 +3394,8 @@
     "i": "female breast carcinoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist in total.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3416,8 +3416,8 @@
     "i": "conjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Isoniazid is marketed in India with 20 valid registrations, all as single-entry records (m\" → no fixed…",
     "x": 0
    },
    {
@@ -3449,8 +3449,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -3460,8 +3460,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Isoxsuprine is marketed in India with 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3482,8 +3482,8 @@
     "i": "pneumocystosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Itraconazole is marketed in India under 20 valid single-ingredient licences.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3526,8 +3526,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, covering oral tablets and inj\" → no fixed…",
     "x": 0
    },
    {
@@ -3537,8 +3537,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record, in oral tablet and injectable \" → no fixed…",
     "x": 0
    },
    {
@@ -3548,8 +3548,8 @@
     "i": "acute urate nephropathy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient licences and no cancelled ones.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3570,8 +3570,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Lamotrigine has 20 valid single-ingredient registrations, with no cancelled licences.\" → no fixed…",
     "x": 0
    },
    {
@@ -3581,8 +3581,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient licences are registered and none are cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3603,8 +3603,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid registrations and none cancelled.\" → no fixed status/count; points to the overview and…",
     "x": 0
    },
    {
@@ -3625,8 +3625,8 @@
     "i": "primary hyperoxaluria",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Leucovorin has 20 valid single-ingredient registrations in India and none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -3636,8 +3636,8 @@
     "i": "osteoarthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient injectable products. None are cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -3658,8 +3658,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Levetiracetam has 20 valid single-ingredient registrations and none cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3779,8 +3779,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
    {
@@ -3801,8 +3801,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"All 20 registrations are currently valid.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -3834,8 +3834,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"A total of 20 single-ingredient licences are valid, in tablet, capsule, syrup and drop for\" → no fixed…",
     "x": 0
    },
    {
@@ -3845,8 +3845,8 @@
     "i": "endothrix infectious disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "\"The data compiled for this report show 20 valid single-ingredient licences and no cancelle\" → no fixed…",
     "x": 0
    },
    {
@@ -3856,8 +3856,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: \"Direct evidence for acute mania is thin: the only mania trial was withdrawn with no enrolment, and…",
+    "r": 3,
+    "rs": "\"Lurasidone has 20 valid single-ingredient registrations, with no cancelled licences.\" → no fixed…",
     "x": 0
    },
    {
@@ -3878,8 +3878,8 @@
     "i": "hereditary breast ovarian cancer syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -3900,8 +3900,8 @@
     "i": "pulmonary hypertension",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Memantine has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -3911,8 +3911,8 @@
     "i": "congenital hypotrichosis with juvenile macular dystrophy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient products.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -3933,8 +3933,8 @@
     "i": "pulmonary blastoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid licenses, all for single-ingredient products.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -3944,8 +3944,8 @@
     "i": "localized pagetoid reticulosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist.\" → no fixed status/count; points to the overview and the…",
     "x": 0
    },
    {
@@ -3955,8 +3955,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"There are 20 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -3966,8 +3966,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Methylphenidate has 20 valid single-ingredient registrations in India (no combination prod\" → no fixed…",
     "x": 0
    },
    {
@@ -4032,8 +4032,8 @@
     "i": "variably protease-sensitive prionopathy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled records\" replaced with a…",
+    "r": 2,
+    "rs": "\"Midodrine has 20 valid single-ingredient registrations, all oral tablets, and none is canc\" → no fixed…",
     "x": 0
    },
    {
@@ -4043,8 +4043,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, covering oral tablets, extend\" → no fixed…",
     "x": 0
    },
    {
@@ -4065,8 +4065,8 @@
     "i": "Ohdo syndrome and variants",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Mirtazapine has 20 valid single-ingredient registrations, all oral tablets (including mout\" → no fixed…",
     "x": 0
    },
    {
@@ -4076,8 +4076,8 @@
     "i": "amenorrhea (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "\"Misoprostol is a prostaglandin E1 analog marketed in India as 20 single-ingredient tablet \" → no fixed…",
     "x": 0
    },
    {
@@ -4087,8 +4087,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"At least 20 single-ingredient licences are recorded, all valid, and the list may be partia\" → no fixed…",
     "x": 0
    },
    {
@@ -4098,8 +4098,8 @@
     "i": "primary cutaneous T-cell lymphoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "\"The 20 licences cover nasal sprays, creams, an ointment and a gel.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4142,8 +4142,8 @@
     "i": "pleural empyema (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Revised: wording about the earlier partial table and hard-coded counts",
+    "r": 3,
+    "rs": "\"Mupirocin is marketed in India with 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -4219,8 +4219,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record, all oral capsules.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -4230,8 +4230,8 @@
     "i": "Wernicke-Korsakoff syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"All 20 registrations are valid single-ingredient products, and none has been cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -4241,8 +4241,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4263,8 +4263,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Showing 5 of 20 valid single-ingredient registrations (all oral tablets, strips of 10).\" → no fixed…",
     "x": 0
    },
    {
@@ -4274,8 +4274,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations and none are cancelled.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -4296,8 +4296,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record (no cancelled licences).\" → no fixed…",
     "x": 0
    },
    {
@@ -4307,8 +4307,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Twenty valid registrations are listed.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -4318,8 +4318,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Olopatadine is marketed in India as single-ingredient products, with 20 valid registration\" → no fixed…",
     "x": 0
    },
    {
@@ -4329,8 +4329,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total; all are oral capsules.\" → no fixed…",
     "x": 0
    },
    {
@@ -4340,8 +4340,8 @@
     "i": "hypervitaminosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from the source database is not available\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations exist in India.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4362,8 +4362,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are listed.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -4384,8 +4384,8 @@
     "i": "malaria",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient topical creams.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4406,8 +4406,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report. This description…",
+    "r": 2,
+    "rs": "\"All 20 licences are valid single-ingredient products, and none are cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -4417,8 +4417,8 @@
     "i": "Ohdo syndrome and variants",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "\"Paroxetine has 20 valid single-ingredient registrations in India, all oral tablets (mostly\" → no fixed…",
     "x": 0
    },
    {
@@ -4428,8 +4428,8 @@
     "i": "pleural adenomatoid tumor",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"Pemetrexed has 20 valid single-ingredient injectable registrations in India and none cance\" → no fixed…",
     "x": 0
    },
    {
@@ -4439,8 +4439,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, from manufacturers including \" → no fixed…",
     "x": 0
    },
    {
@@ -4472,8 +4472,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"A total of 20 valid single-ingredient registrations were found, with no cancelled licences\" → no fixed…",
     "x": 0
    },
    {
@@ -4505,8 +4505,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Pirfenidone is marketed in India as single-ingredient oral tablets (20 valid registrations\" → no fixed…",
     "x": 0
    },
    {
@@ -4516,8 +4516,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Piroxicam has 20 valid single-ingredient registrations in India and none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -4527,8 +4527,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Revised: wording about the earlier table",
+    "r": 3,
+    "rs": "\"It is marketed in this country with 20 valid licences.\" → no fixed status/count; points to the overview and…",
     "x": 0
    },
    {
@@ -4539,7 +4539,7 @@
     "lt": 0,
     "lv": 20,
     "r": 2,
-    "rs": "Revised: wording about the earlier partial table and hard-coded counts",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {
@@ -4571,8 +4571,8 @@
     "i": "pulmonary hypertension",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Prasugrel is marketed in India as single-ingredient oral tablets, with 20 valid registrati\" → no fixed…",
     "x": 0
    },
    {
@@ -4583,7 +4583,7 @@
     "lt": 0,
     "lv": 20,
     "r": 4,
-    "rs": "Revised: the single-ingredient classification",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {
@@ -4593,8 +4593,8 @@
     "i": "myiasis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Primaquine is marketed in India as single-ingredient oral tablets, with 20 valid registrat\" → no fixed…",
     "x": 0
    },
    {
@@ -4604,8 +4604,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient oral tablet products; none are cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -4615,8 +4615,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient licences, all oral tablets and none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -4626,8 +4626,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
    {
@@ -4648,8 +4648,8 @@
     "i": "hypoalphalipoproteinemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Prucalopride has 20 valid single-ingredient registrations in India, all oral tablets.\" → no fixed…",
     "x": 0
    },
    {
@@ -4681,8 +4681,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid registrations and none cancelled.\" → no fixed status/count; points to the overview and…",
     "x": 0
    },
    {
@@ -4704,7 +4704,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "Removed: the single-ingredient claim",
+    "rs": "Revised: wording about the earlier partial table and the single-ingredient claim",
     "x": 0
    },
    {
@@ -4747,8 +4747,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"The data list 20 valid single-ingredient registrations in total.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4758,8 +4758,8 @@
     "i": "glaucoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"All 20 registrations are valid single-ingredient products, available as oral capsules and \" → no fixed…",
     "x": 0
    },
    {
@@ -4791,8 +4791,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Revised: the single-ingredient classification",
+    "r": 3,
+    "rs": "\"All 20 registrations are valid.\" → no fixed status/count; points to the overview and the table",
     "x": 0
    },
    {
@@ -4846,8 +4846,8 @@
     "i": "postmenopausal atrophic vaginitis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"Secnidazole is marketed in India, and every licence in the local records is valid.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -4857,8 +4857,8 @@
     "i": "ectothrix infectious disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "\"At least 20 licences are recorded, all currently valid, and the list may be partial.\" → no fixed…",
     "x": 0
    },
    {
@@ -4901,8 +4901,8 @@
     "i": "hyperamylasemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Sparfloxacin is marketed in India as single-ingredient oral tablets, with 20 valid registr\" → no fixed…",
     "x": 9
    },
    {
@@ -4923,8 +4923,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "\"All 20 registrations are valid single-ingredient injections.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -4945,8 +4945,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Sulfasalazine is marketed in India with 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -4967,8 +4967,8 @@
     "i": "mammary Paget disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"The data compiled for this report list 20 valid single-ingredient oral tablet registration\" → no fixed…",
     "x": 0
    },
    {
@@ -4989,8 +4989,8 @@
     "i": "migraine disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "\"Tapentadol has 20 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5000,8 +5000,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Twenty valid registrations were found, all with valid status.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -5022,8 +5022,8 @@
     "i": "opsismodysplasia",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"The data compiled for this report show 20 valid registrations and no cancelled ones.\" → no fixed…",
     "x": 0
    },
    {
@@ -5033,8 +5033,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total (no combination products and n\" → no fixed…",
     "x": 0
    },
    {
@@ -5044,8 +5044,8 @@
     "i": "respiratory malformation",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"All records in the data compiled for this report are valid.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -5055,8 +5055,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data beyond these receptor targets are not available\" replaced with a sourced…",
+    "r": 2,
+    "rs": "\"Teriparatide is widely marketed in India, with 20 valid registrations, all single-ingredie\" → no fixed…",
     "x": 0
    },
    {
@@ -5066,8 +5066,8 @@
     "i": "open-angle glaucoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient licences in total, all injectable.\" → no fixed status/count; points to…",
     "x": 0
    },
    {
@@ -5077,8 +5077,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -5110,8 +5110,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 2,
+    "rs": "\"Thiocolchicoside is a muscle relaxant that is currently marketed in India under 20 valid r\" → no fixed…",
     "x": 0
    },
    {
@@ -5121,8 +5121,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Authorisation records in the data compiled for this report are all single-ingredient oral \" → no fixed…",
     "x": 0
    },
    {
@@ -5154,8 +5154,8 @@
     "i": "respiratory malformation",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug in the compiled data\" replaced with a…",
+    "r": 2,
+    "rs": "\"Tiotropium is marketed in India as a single-ingredient product, and all licences in the co\" → no fixed…",
     "x": 0
    },
    {
@@ -5176,8 +5176,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"A total of 20 valid single-ingredient registrations exist, all oral tablets.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5187,8 +5187,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are on record.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -5209,8 +5209,8 @@
     "i": "amenorrhea (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: the single-ingredient claim",
+    "r": 3,
+    "rs": "\"Tranexamic acid is an antifibrinolytic agent, and it is marketed in India with 20 valid li\" → no fixed…",
     "x": 0
    },
    {
@@ -5220,8 +5220,8 @@
     "i": "malignant cutaneous granular cell skin tumor",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Trastuzumab has 20 valid single-ingredient registrations in India and no cancelled ones.\" → no fixed…",
     "x": 0
    },
    {
@@ -5231,8 +5231,8 @@
     "i": "visceral calciphylaxis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Travoprost has 20 valid single-ingredient registrations in India and none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -5242,8 +5242,8 @@
     "i": "rheumatoid nodulosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Tretinoin has 20 valid single-ingredient registrations, with no combination products and n\" → no fixed…",
     "x": 0
    },
    {
@@ -5253,8 +5253,8 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Triamcinolone has 20 valid single-ingredient registrations and none cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5286,8 +5286,8 @@
     "i": "vaginitis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient oral tablet licences are valid, and none is cancelled.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5297,8 +5297,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations and no cancelled ones.\" → no fixed status/count; points…",
     "x": 0
    },
    {
@@ -5308,8 +5308,8 @@
     "i": "migraine disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient injectable registrations are valid.\" → no fixed status/count; points to the…",
     "x": 0
    },
    {
@@ -5319,8 +5319,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"UDCA is marketed in India as single-ingredient oral tablets, with 20 valid registrations a\" → no fixed…",
     "x": 0
    },
    {
@@ -5330,8 +5330,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"The data compiled for this report list 20 valid single-ingredient registrations.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5341,8 +5341,8 @@
     "i": "diffuse scleroderma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"Twenty single-ingredient injectable licences are valid in India, with none cancelled.\" → no fixed…",
     "x": 0
    },
    {
@@ -5352,8 +5352,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "\"There are 20 valid single-ingredient registrations in total, all injectable.\" → no fixed status/count…",
     "x": 0
    },
    {
@@ -5396,8 +5396,8 @@
     "i": "neurotic disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data was not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "\"Twenty valid single-ingredient registrations are listed.\" → no fixed status/count; points to the overview…",
     "x": 0
    },
    {
@@ -5419,7 +5419,7 @@
     "lt": 0,
     "lv": 19,
     "r": 3,
-    "rs": "Revised: removed a dosage form from an excluded vitamin D3 product",
+    "rs": "Removed: the single-ingredient claim",
     "x": 0
    },
    {

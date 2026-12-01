@@ -64,7 +64,13 @@ The mechanistic case is weak, however. HoFH is caused mainly by LDL receptor dys
 
 ## India Market Information
 
-UDCA is marketed in India as single-ingredient oral tablets, with 20 valid registrations and none cancelled. The approved indication text is not listed for these registrations.
+UDCA is listed in the Indian Medicine Dataset as oral tablets; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not listed for these registrations.
+
+<!-- review:begin in-lic-20261201p-ursodeoxycholic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "UDCA is marketed in India as single-ingredient oral tablets, with 20 valid registrations and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-ursodeoxycholic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -120,6 +126,19 @@ The prediction has no supporting clinical trials or literature (evidence level L
 - A review of the literature on UDCA and LDL cholesterol in other lipid disorders
 - Assessment of interactions with standard HoFH therapies, including statins
 - Confirmation of route compatibility (the oral tablet is the only Indian dosage form listed)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "UDCA is marketed in India as single-ingredient oral tablets, with 20 valid registrations a" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

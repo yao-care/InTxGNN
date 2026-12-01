@@ -102,7 +102,13 @@ No randomized controlled trials specific to peritoneal mesothelioma were found. 
 
 ## India Market Information
 
-Pemetrexed has 20 valid single-ingredient injectable registrations in India and none cancelled.
+The recorded pemetrexed products are injectables. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-pemetrexed-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pemetrexed has 20 valid single-ingredient injectable registrations in India and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-pemetrexed-1 -->
 
 <!-- licenses:begin -->
 
@@ -186,11 +192,12 @@ Pemetrexed plus platinum is already an accepted systemic option in peritoneal me
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the established pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-01 | "Pemetrexed has 20 valid single-ingredient injectable registrations in India and none cance" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

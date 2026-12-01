@@ -86,7 +86,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-Twenty single-ingredient oral tablet licences are currently valid, and none have been cancelled. The records contain no approved indication text.
+The recorded products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The records contain no approved indication text.
+
+<!-- review:begin in-lic-20261201p-nicorandil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty single-ingredient oral tablet licences are currently valid, and none have been cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-nicorandil-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,6 +162,18 @@ Nine further predictions have no clinical trials or literature in the compiled d
 | Congenital hypotrichosis milia | 0.9951 | Likely a similarity the TxGNN model (deep learning) learned between related diseases; no demonstrated mechanism |
 | Diffuse alopecia areata | 0.9948 | Autoimmune condition; a vasodilator is not an established treatment route |
 | Osteoarthritis | 0.9940 | Any link would be speculative |
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Twenty single-ingredient oral tablet licences are currently valid, and none have been canc" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

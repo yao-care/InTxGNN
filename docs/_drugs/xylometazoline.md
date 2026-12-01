@@ -79,7 +79,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solution. Approved indication text was not available for these registrations.
+The recorded products are nasal drops or nasal solution. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text was not available for these registrations.
+
+<!-- review:begin in-lic-20261201p-xylometazoline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solution." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-xylometazoline-1 -->
 
 <!-- licenses:begin -->
 
@@ -133,6 +139,19 @@ The evidence is supportive but limited. It consists of several small or procedur
 - Detailed mechanism of action data (for example, from DrugBank)
 - Confirmation that the "nasal cavity disease" indication is distinct from the existing common cold indication
 - A duration-of-use limit and a plan for patients with cardiovascular disease, and for children
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Twenty valid single-ingredient registrations were found, all as nasal drops or nasal solut" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

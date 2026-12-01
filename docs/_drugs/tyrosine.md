@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-The data compiled for this report list tyrosine (DrugBank DB00135) under 20 valid single-ingredient Indian registrations, most of them thyroid hormone tablets. The registration records contain no approved-indication text, so the original indication cannot be confirmed from them. The TxGNN model predicts **cauda equina syndrome** as the top new indication, but **no clinical trials and no relevant publications** support it. This is a computational prediction only.
+The data compiled for this report list tyrosine (DrugBank DB00135) under Indian registrations, most of them thyroid hormone tablets. The registration records contain no approved-indication text, so the original indication cannot be confirmed from them. The TxGNN model predicts **cauda equina syndrome** as the top new indication, but **no clinical trials and no relevant publications** support it. This is a computational prediction only.
+
+<!-- review:begin in-lic-20261201p-tyrosine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list tyrosine (DrugBank DB00135) under 20 valid single-ingredient Indian registrations, most of them thyroid hormone tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tyrosine-1 -->
 
 ---
 
@@ -101,7 +107,13 @@ No literature was found for cauda equina syndrome. The table below shows the mos
 
 ## India Market Information
 
-There are 20 valid single-ingredient registrations and no cancelled ones. The registration records contain no approved-indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The registration records contain no approved-indication text.
+
+<!-- review:begin in-lic-20261201p-tyrosine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 20 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tyrosine-2 -->
 
 <!-- licenses:begin -->
 
@@ -157,6 +169,20 @@ The top prediction, cauda equina syndrome, has a high model score but no trials,
 - A mechanistic rationale or preclinical evidence linking tyrosine to the proposed indication
 - Results from NCT06264544, with analysis separating tyrosine's effect from the other components, if the hyperthyroidism direction is pursued
 - Route and formulation compatibility assessment for any new indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The data compiled for this report list tyrosine (DrugBank DB00135) under 20 valid single-i" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "There are 20 valid single-ingredient registrations and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

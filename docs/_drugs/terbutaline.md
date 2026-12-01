@@ -93,13 +93,19 @@ None of these papers studies respiratory malformation as a treatment target. The
 
 ## India Market Information
 
-Terbutaline is marketed in India. All records in the data compiled for this report are valid. The approved indication text is not recorded in the local data.
+Terbutaline is marketed in India. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not recorded in the local data.
 
 <!-- review:begin in-lic-20261124c-terbutaline-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Terbutaline is marketed in India as single-ingredient products." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-terbutaline-1 -->
+
+<!-- review:begin in-lic-20261201p-terbutaline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All records in the data compiled for this report are valid." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-terbutaline-1 -->
 
 <!-- licenses:begin -->
 
@@ -183,6 +189,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
 | 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "All records in the data compiled for this report are valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -91,11 +91,11 @@ Literature was retrieved only for the AIDS prediction. It mostly concerns tinida
 
 ## India Market Information
 
-Twenty valid registrations are on record. The approved indication text is not available for any of them.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not available for any of them.
 
 <!-- review:begin in-lic-20261124c-tinidazole-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Twenty valid single-ingredient registrations are on record." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations are on record." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-tinidazole-1 -->
 
@@ -162,7 +162,7 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tindazole (tinidazole) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45fa3ebd-52da-4987-82a1-4a64f99785a7) |
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

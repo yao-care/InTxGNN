@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Thiocolchicoside is a muscle relaxant that is currently marketed in India under 20 valid registrations.
+Thiocolchicoside is a muscle relaxant that is listed in the Indian Medicine Dataset.
 The TxGNN model predicts it may be effective for **insomnia**, but **no clinical trials and no publications** currently support this direction, so it is a model prediction only.
+
+<!-- review:begin in-lic-20261201p-thiocolchicoside-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Thiocolchicoside is a muscle relaxant that is currently marketed in India under 20 valid registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-thiocolchicoside-1 -->
 
 ## Quick Overview
 
@@ -64,11 +70,11 @@ A second prediction, **alcohol withdrawal delirium** (score 0.9921, also L5, Hol
 
 ## India Market Information
 
-All 20 registrations are valid entries. Approved indication text is not recorded in the data compiled for this report.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not recorded in the data compiled for this report.
 
 <!-- review:begin in-lic-20261124-thiocolchicoside-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All 20 registrations are valid single-ingredient entries." Removed: it described the products as single-ingredient (or as having no combination products), which does not match the Indian medicine data (the Indian Medicine Dataset): some of the recorded products are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "All 20 registrations are valid single-ingredient entries." Removed: it described the products as single-ingredient (or as having no combination products), which does not match the Indian medicine data (the Indian Medicine Dataset): some of the recorded products are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124-thiocolchicoside-1 -->
 
@@ -133,7 +139,8 @@ Below is the review log for this page: statements checked against the Indian med
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Thiocolchicoside is a muscle relaxant that is currently marketed in India under 20 valid r" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

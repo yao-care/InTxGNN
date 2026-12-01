@@ -110,7 +110,13 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-All 20 registrations are valid single-ingredient oral tablets (40 mg, 80 mg and 120 mg strengths).
+The recorded products are oral tablets (40 mg, 80 mg and 120 mg strengths). The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-febuxostat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 20 registrations are valid single-ingredient oral tablets (40 mg, 80 mg and 120 mg strengths)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-febuxostat-1 -->
 
 ## Safety Considerations
 
@@ -142,11 +148,12 @@ The mechanistic logic argues against further urate lowering in renal hypouricemi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
+| 2026-12-01 | "All 20 registrations are valid single-ingredient oral tablets (40 mg, 80 mg and 120 mg str" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

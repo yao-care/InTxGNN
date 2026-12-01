@@ -89,7 +89,13 @@ The evidence is limited. The only clinical study is single-arm and small, and th
 
 ## India Market Information
 
-Lenvatinib is marketed in India as single-ingredient products, with 20 valid licences and none cancelled. The approved indication text is not recorded in the local data.
+Lenvatinib is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not recorded in the local data.
+
+<!-- review:begin in-lic-20261201p-lenvatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lenvatinib is marketed in India as single-ingredient products, with 20 valid licences and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-lenvatinib-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,6 +162,18 @@ The evidence level is L3. The only direct clinical evidence is one small, single
 - Detailed mechanism of action data
 - Package-insert warnings and contraindications, and a safety monitoring plan, particularly for the combination with eribulin
 - Review of the Major interactions (dolasetron, cisapride) and the Moderate ones in the sarcoma treatment setting
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Lenvatinib is marketed in India as single-ingredient products, with 20 valid licences and " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

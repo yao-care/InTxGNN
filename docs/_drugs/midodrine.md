@@ -79,7 +79,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Midodrine has 20 valid single-ingredient registrations, all oral tablets, and none is cancelled. The registration records contain no approved-indication text.
+The recorded midodrine products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The registration records contain no approved-indication text.
+
+<!-- review:begin in-lic-20261201p-midodrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Midodrine has 20 valid single-ingredient registrations, all oral tablets, and none is cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-midodrine-1 -->
 
 <!-- licenses:begin -->
 
@@ -145,11 +151,12 @@ The prediction has no trials, no literature and no plausible mechanistic link, s
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6705af-bb72-4edb-863a-93a351bd6dba) |
+| 2026-12-01 | "Midodrine has 20 valid single-ingredient registrations, all oral tablets, and none is canc" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

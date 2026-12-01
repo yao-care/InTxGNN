@@ -63,7 +63,13 @@ The link is weak, however. Ocular rosacea is driven mainly by meibomian gland dy
 
 ## India Market Information
 
-Fexofenadine has 20 valid single-ingredient registrations in India, all oral tablets. The approved indication text is not available for these registrations.
+The recorded fexofenadine products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not available for these registrations.
+
+<!-- review:begin in-lic-20261201p-fexofenadine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Fexofenadine has 20 valid single-ingredient registrations in India, all oral tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-fexofenadine-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,6 +129,19 @@ The prediction has no supporting clinical trials or publications (Evidence Level
 - A literature and trial search on antihistamines in ocular rosacea, to find any real-world or preclinical support
 - A review of route compatibility, since the predicted indication may favour topical ocular delivery and only oral tablets are registered in India
 - Early-stage studies, for example of symptom relief in ocular rosacea patients with an allergic component, before any further investment
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Fexofenadine has 20 valid single-ingredient registrations in India, all oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

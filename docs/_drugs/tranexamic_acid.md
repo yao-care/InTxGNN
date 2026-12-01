@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Tranexamic acid is an antifibrinolytic agent, and it is marketed in India with 20 valid licences.
+Tranexamic acid is an antifibrinolytic agent, and it is listed in the Indian Medicine Dataset.
 The TxGNN model predicts it may be effective for **Amenorrhea**, but there are **0 clinical trials** and only **2 review articles** supporting this direction.
 The prediction is best read as a computational signal, not a validated therapeutic relationship.
+
+<!-- review:begin in-lic-20261201p-tranexamic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tranexamic acid is an antifibrinolytic agent, and it is marketed in India with 20 valid licences." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tranexamic_acid-1 -->
 
 ---
 
@@ -87,11 +93,11 @@ Both publications address bleeding control or menses suppression, not treatment 
 
 ## India Market Information
 
-Twenty valid registrations were found. Five representative entries are shown below; no approved indication text is recorded for these products.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Five representative entries are shown below; no approved indication text is recorded for these products.
 
 <!-- review:begin in-lic-20261124c-tranexamic_acid-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Twenty valid single-ingredient registrations were found." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations were found." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-tranexamic_acid-1 -->
 
@@ -162,7 +168,8 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Tranexamic acid is an antifibrinolytic agent, and it is marketed in India with 20 valid li" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

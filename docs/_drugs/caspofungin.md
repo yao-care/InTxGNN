@@ -70,7 +70,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Caspofungin has 20 valid single-ingredient registrations in India, all injectable vials. The approved indication text is not listed for these registrations.
+The recorded caspofungin products are injectable vials. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not listed for these registrations.
+
+<!-- review:begin in-lic-20261201p-caspofungin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Caspofungin has 20 valid single-ingredient registrations in India, all injectable vials." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-caspofungin-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,6 +132,19 @@ The prediction has the highest score but no clinical or literature support. It a
 - Detailed mechanism of action data from a curated source
 
 **Note on other candidates:** Other predictions in the same list have much stronger support than this one. The best is **neonatal candidiasis** (evidence level L2), with two Phase 2 trials (NCT00330395, completed, n=16; NCT01945281, terminated, n=51) and a pediatric echinocandin meta-analysis. It would be classed as **Proceed with Guardrails**: confirm neonatal dosing and PK, monitor liver function, and clarify why the randomized trial was terminated. Neonatal candidiasis is an extension of the approved candidemia use, not a new mechanism, so it would be a more productive focus for further evaluation than the top-ranked prediction.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Caspofungin has 20 valid single-ingredient registrations in India, all injectable vials." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

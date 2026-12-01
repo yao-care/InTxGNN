@@ -81,11 +81,11 @@ Currently no related literature available.
 
 ## India Market Information
 
-Oxytetracycline has 20 valid registrations in India and none cancelled. Dosage forms include capsules, tablets, oral solution, syrup, and injectable or infusion products. The license records do not include approved indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Dosage forms include capsules, tablets, oral solution, syrup, and injectable or infusion products. The license records do not include approved indication text.
 
 <!-- review:begin in-lic-20261124c-oxytetracycline-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Oxytetracycline has 20 valid single-ingredient registrations in India and none cancelled." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Oxytetracycline has 20 valid single-ingredient registrations in India and none cancelled." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-oxytetracycline-1 -->
 
@@ -159,7 +159,7 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517) |
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -84,7 +84,13 @@ No literature is available for the top-ranked prediction (retinal dystrophy). Th
 
 ## India Market Information
 
-There are 20 valid single-ingredient licences, all oral tablets and none cancelled. The licence records contain no approved-indication text.
+The recorded products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved-indication text.
+
+<!-- review:begin in-lic-20261201p-prochlorperazine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 20 valid single-ingredient licences, all oral tablets and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-prochlorperazine-1 -->
 
 <!-- licenses:begin -->
 
@@ -143,11 +149,12 @@ The top-ranked predictions, including retinal dystrophy, have only a model score
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
+| 2026-12-01 | "There are 20 valid single-ingredient licences, all oral tablets and none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

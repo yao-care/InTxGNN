@@ -72,13 +72,19 @@ Currently no related literature available.
 
 ## India Market Information
 
-Teneligliptin is marketed in India as oral tablets. The data compiled for this report show 20 valid registrations and no cancelled ones. The approved indication text is not available for these entries.
+Teneligliptin is marketed in India as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not available for these entries.
 
 <!-- review:begin in-lic-20261124c-teneligliptin-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Teneligliptin is marketed in India as oral single-ingredient tablets." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-teneligliptin-1 -->
+
+<!-- review:begin in-lic-20261201p-teneligliptin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report show 20 valid registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-teneligliptin-1 -->
 
 <!-- licenses:begin -->
 
@@ -140,6 +146,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2147777 (teneligliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2147777) |
 | 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "The data compiled for this report show 20 valid registrations and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

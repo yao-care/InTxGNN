@@ -80,7 +80,13 @@ Mammary Paget disease is usually associated with underlying ductal carcinoma in 
 
 ## India Market Information
 
-The data compiled for this report list 20 valid single-ingredient oral tablet registrations (strips of 10 tablets, 10 mg and 20 mg strengths). Approved indication text is not available for any of them.
+The data compiled for this report list oral tablets (strips of 10 tablets, 10 mg and 20 mg strengths); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not available for any of them.
+
+<!-- review:begin in-lic-20261201p-tamoxifen-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list 20 valid single-ingredient oral tablet registrations (strips of 10 tablets, 10 mg and 20 mg strengths)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tamoxifen-1 -->
 
 <!-- licenses:begin -->
 
@@ -154,11 +160,12 @@ The TxGNN score is very high, but no study tests tamoxifen directly in mammary P
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-01 | "The data compiled for this report list 20 valid single-ingredient oral tablet registration" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

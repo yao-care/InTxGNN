@@ -94,7 +94,13 @@ The evidence for acute mania is weaker than for bipolar depression. Most of the 
 
 ## India Market Information
 
-Lurasidone has 20 valid single-ingredient registrations, with no cancelled licences. All are oral tablets (strip of 10 tablets). The registration records carry no approved-indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. All are oral tablets (strip of 10 tablets). The registration records carry no approved-indication text.
+
+<!-- review:begin in-lic-20261201p-lurasidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lurasidone has 20 valid single-ingredient registrations, with no cancelled licences." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-lurasidone-1 -->
 
 <!-- licenses:begin -->
 
@@ -176,6 +182,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-10-31 | Removed: "Direct evidence for acute mania is thin: the only mania trial was withdrawn with no enrolment, and the supporting literature is mostly revie" | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
+| 2026-12-01 | "Lurasidone has 20 valid single-ingredient registrations, with no cancelled licences." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -73,7 +73,13 @@ For the seventh-ranked prediction (osteoarthritis), two publications were retrie
 
 ## India Market Information
 
-Tretinoin has 20 valid single-ingredient registrations, with no combination products and none cancelled. Approved indication text was not available for any of them.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text was not available for any of them.
+
+<!-- review:begin in-lic-20261201p-tretinoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tretinoin has 20 valid single-ingredient registrations, with no combination products and none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tretinoin-1 -->
 
 <!-- licenses:begin -->
 
@@ -159,11 +165,12 @@ The prediction is supported only by the model score (0.9984), with no clinical t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tretinoin prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c4ae9d9-c2a0-4995-a27a-e3f0f0284db9) |
+| 2026-12-01 | "Tretinoin has 20 valid single-ingredient registrations, with no combination products and n" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

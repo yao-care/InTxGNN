@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Tapentadol is an oral centrally acting analgesic with 20 valid marketed registrations in India, although the data compiled for this report do not include its approved indication text.
+Tapentadol is an oral centrally acting analgesic listed in the Indian Medicine Dataset, although the data compiled for this report do not include its approved indication text.
 The TxGNN model predicts it may be effective for **migraine disorder**, but this is a computational prediction only, with **0 clinical trials** and **0 publications** directly evaluating tapentadol in migraine.
 The available indirect literature points to cautions rather than support, because opioids are generally not recommended for migraine.
+
+<!-- review:begin in-lic-20261201p-tapentadol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tapentadol is an oral centrally acting analgesic with 20 valid marketed registrations in India, although the data compiled for this report do not include its approved indication text." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tapentadol-1 -->
 
 ---
 
@@ -90,7 +96,13 @@ No literature directly evaluates tapentadol in migraine. Two indirect publicatio
 
 ## India Market Information
 
-Tapentadol has 20 valid single-ingredient registrations and no cancelled ones. The approved indication text is not available for any of them.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not available for any of them.
+
+<!-- review:begin in-lic-20261201p-tapentadol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tapentadol has 20 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tapentadol-2 -->
 
 <!-- licenses:begin -->
 
@@ -164,11 +176,13 @@ The prediction rests on a model score alone (L5), with no clinical trials and no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nucynta (tapentadol hydrochloride) prescribing information, Collegium Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80938c30-9fe3-4c7d-9d9c-5476638cfb2d) |
+| 2026-12-01 | "Tapentadol is an oral centrally acting analgesic with 20 valid marketed registrations in I" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Tapentadol has 20 valid single-ingredient registrations and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

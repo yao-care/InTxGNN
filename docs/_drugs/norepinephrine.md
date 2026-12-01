@@ -86,7 +86,13 @@ No randomised trials were found. The most relevant items are reviews and physiol
 
 ## India Market Information
 
-Twenty single-ingredient injectable licences are valid in India, with none cancelled. The approved indication text is blank for all of them.
+The recorded products are injectables. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is blank for all of them.
+
+<!-- review:begin in-lic-20261201p-norepinephrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty single-ingredient injectable licences are valid in India, with none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-norepinephrine-1 -->
 
 <!-- licenses:begin -->
 
@@ -149,11 +155,12 @@ The high TxGNN score (0.9984) is not backed by direct clinical evidence: the onl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description is based on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
+| 2026-12-01 | "Twenty single-ingredient injectable licences are valid in India, with none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

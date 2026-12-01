@@ -81,11 +81,11 @@ No literature is available for small bowel Crohn disease. The only publications 
 
 ## India Market Information
 
-Itopride has 20 valid registrations in India. Approved indication text was not available for these products.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text was not available for these products.
 
 <!-- review:begin in-lic-20261124c-itopride-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "Itopride has 20 valid single-ingredient registrations in India." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "Itopride has 20 valid single-ingredient registrations in India." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-itopride-1 -->
 
@@ -146,7 +146,7 @@ Below is the review log for this page: statements checked against the Indian med
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

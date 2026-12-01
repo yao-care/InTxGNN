@@ -97,13 +97,19 @@ Note: one meta-analysis of aripiprazole or bupropion augmentation (PMID 38669232
 
 ## India Market Information
 
-Twenty valid single-ingredient registrations are on record. The registration records contain no approved indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The registration records contain no approved indication text.
 
 <!-- review:begin in-lic-20261124b-aripiprazole-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Five main registrations are listed." Revised: the sentence described the earlier table on this page, which showed only a few products. The product table under India Market Information now lists every product held in the data, so the sentence was removed. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124b-aripiprazole-1 -->
+
+<!-- review:begin in-lic-20261201p-aripiprazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations are on record." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-aripiprazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -179,6 +185,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-11-24 | Removed: wording about the earlier table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Twenty valid single-ingredient registrations are on record." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

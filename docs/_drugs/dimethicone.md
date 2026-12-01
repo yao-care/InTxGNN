@@ -48,7 +48,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## India Market Information
 
-Dimethicone has 20 valid single-ingredient registrations, with no cancelled ones. The licence records give no approved indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records give no approved indication text.
+
+<!-- review:begin in-lic-20261201p-dimethicone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dimethicone has 20 valid single-ingredient registrations, with no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-dimethicone-1 -->
 
 <!-- licenses:begin -->
 
@@ -86,6 +92,18 @@ Other registered forms include suspensions, oral drops and an emulsion.
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found for dimethicone, and no knowledge-graph contraindications were identified.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Dimethicone has 20 valid single-ingredient registrations, with no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

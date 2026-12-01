@@ -99,11 +99,11 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-Calcitriol is marketed in India. The records compiled for this report show no cancelled licences; the list may be partial. The licence records carry no indication text. Available forms:
+Calcitriol is marketed in India. The Quick Overview and the product table under India Market Information show the current number and status of the product records; the list may be partial. The licence records carry no indication text. Available forms:
 
 <!-- review:begin in-lic-20261124c-calcitriol-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The records compiled for this report show 20 valid single-ingredient licences and none cancelled;" Revised: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. The product count was also removed: four cholecalciferol (vitamin D3) injections that the data list under calcitriol were excluded from this page; current counts are in the overview table. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "The records compiled for this report show 20 valid single-ingredient licences and none cancelled;" Revised: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. The product count was also removed: four cholecalciferol (vitamin D3) injections that the data list under calcitriol were excluded from this page; current counts are in the overview table. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-calcitriol-1 -->
 
@@ -148,7 +148,7 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-24 | Revised: removed a dosage form from an excluded vitamin D3 product | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->

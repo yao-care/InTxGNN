@@ -86,7 +86,13 @@ None of these publications directly studies tiotropium in respiratory malformati
 
 ## India Market Information
 
-Tiotropium is marketed in India as a single-ingredient product, and all licences in the compiled data are valid. The list below may be partial, and the approved indication text is not recorded in the local data.
+Tiotropium is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The list below may be partial, and the approved indication text is not recorded in the local data.
+
+<!-- review:begin in-lic-20261201p-tiotropium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tiotropium is marketed in India as a single-ingredient product, and all licences in the compiled data are valid." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-tiotropium-1 -->
 
 <!-- licenses:begin -->
 
@@ -154,11 +160,12 @@ No study has tested tiotropium in respiratory malformation, and a bronchodilator
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-01 | "Tiotropium is marketed in India as a single-ingredient product, and all licences in the co" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

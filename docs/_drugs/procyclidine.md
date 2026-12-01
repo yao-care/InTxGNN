@@ -71,7 +71,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets. No approved-indication text is available in the records.
+The recorded procyclidine products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. No approved-indication text is available in the records.
+
+<!-- review:begin in-lic-20261201p-procyclidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-procyclidine-1 -->
 
 <!-- licenses:begin -->
 
@@ -130,6 +136,19 @@ The prediction is supported only by the TxGNN model score (0.9974), with no clin
 - Detailed mechanism of action data from DrugBank
 - Preclinical or clinical evidence linking cholinergic modulation to Rasmussen encephalitis
 - If a symptomatic-use strategy is pursued, consider re-prioritising candidates such as PLA2G6-associated neurodegeneration, which has the most plausible overlap with the labelled parkinsonism and dystonia domains, and gather supporting evidence for it
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Procyclidine has 20 valid single-ingredient registrations in India, all oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

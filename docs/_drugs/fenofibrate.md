@@ -73,7 +73,13 @@ Currently no clinical trials are registered for this prediction.
 
 ## India Market Information
 
-At least 20 licences were found (the list may be partial). All 20 listed are valid. None of the records include approved-indication text, and the product names suggest they are mostly fixed-dose combinations with a statin, so they should not be taken as describing fenofibrate alone.
+At least 20 licences were found (the list may be partial). The Quick Overview and the product table under India Market Information show the current number and status of the product records. None of the records include approved-indication text, and the product names suggest they are mostly fixed-dose combinations with a statin, so they should not be taken as describing fenofibrate alone.
+
+<!-- review:begin in-lic-20261201p-fenofibrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 20 listed are valid." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-fenofibrate-1 -->
 
 <!-- licenses:begin -->
 
@@ -130,11 +136,12 @@ No clinical trial or publication directly studies fenofibrate in CETP deficiency
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
+| 2026-12-01 | "All 20 listed are valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

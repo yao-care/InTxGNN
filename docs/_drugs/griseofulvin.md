@@ -71,7 +71,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Griseofulvin is marketed in India as oral tablets. The data compiled for this report list 20 valid single-ingredient registrations and no cancelled ones. Approved indication text is not recorded for any of them.
+Griseofulvin is marketed in India as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not recorded for any of them.
+
+<!-- review:begin in-lic-20261201p-griseofulvin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list 20 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-griseofulvin-1 -->
 
 <!-- licenses:begin -->
 
@@ -131,11 +137,12 @@ The prediction is model-only (L5), with no clinical trials, no literature and no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: griseofulvin prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98829d90-b289-4bec-a625-7af412a5cb2d) |
+| 2026-12-01 | "The data compiled for this report list 20 valid single-ingredient registrations and no can" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

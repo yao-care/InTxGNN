@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Streptokinase is a clot-dissolving (thrombolytic) enzyme given by injection, marketed in India under 20 valid registrations.
+Streptokinase is a clot-dissolving (thrombolytic) enzyme given by injection that is listed in the Indian Medicine Dataset.
 Note that myocardial infarction is already an established use of streptokinase, so this is better described as confirming a known use than as true repurposing.
+
+<!-- review:begin in-lic-20261201p-streptokinase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Streptokinase is a clot-dissolving (thrombolytic) enzyme given by injection, marketed in India under 20 valid registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-streptokinase-1 -->
 
 ## Quick Overview
 
@@ -91,7 +97,13 @@ The literature includes reviews of the large randomised trials (such as ISIS-2, 
 
 ## India Market Information
 
-All 20 registrations are valid single-ingredient injections. The data compiled for this report contain no approved indication text for any of them.
+The recorded products are injections. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report contain no approved indication text for any of them.
+
+<!-- review:begin in-lic-20261201p-streptokinase-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 20 registrations are valid single-ingredient injections." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-streptokinase-2 -->
 
 <!-- licenses:begin -->
 
@@ -164,11 +176,13 @@ The mechanism directly fits myocardial infarction, and several completed Phase 3
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2108147 (streptokinase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108147) |
+| 2026-12-01 | "Streptokinase is a clot-dissolving (thrombolytic) enzyme given by injection, marketed in I" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "All 20 registrations are valid single-ingredient injections." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

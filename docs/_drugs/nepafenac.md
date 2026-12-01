@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Nepafenac is a topical NSAID prodrug used as an eye drop, with marketed products across India (20 valid registrations).
+Nepafenac is a topical NSAID prodrug used as an eye drop and is listed in the Indian Medicine Dataset.
 The TxGNN model predicts it may be effective for **eye disease**, a broad category that overlaps heavily with its existing use, supported by **40 clinical trials** and **20 publications** currently compiled for this prediction.
 This is better viewed as confirmation of an existing use than as true repurposing.
+
+<!-- review:begin in-lic-20261201p-nepafenac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nepafenac is a topical NSAID prodrug used as an eye drop, with marketed products across India (20 valid registrations)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-nepafenac-1 -->
 
 ---
 
@@ -108,7 +114,13 @@ The 10 most relevant trials are listed (graded A/B first, then larger completed 
 
 ## India Market Information
 
-The compiled data list 20 valid single-ingredient registrations. The licence records do not include approved-indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records do not include approved-indication text.
+
+<!-- review:begin in-lic-20261201p-nepafenac-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The compiled data list 20 valid single-ingredient registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-nepafenac-2 -->
 
 <!-- licenses:begin -->
 
@@ -174,11 +186,13 @@ Many completed Phase 2, 3 and 4 trials, plus systematic reviews, support nepafen
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available in the structured drug record. The mechanism described above is drawn from the published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | "Nepafenac is a topical NSAID prodrug used as an eye drop, with marketed products across In" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "The compiled data list 20 valid single-ingredient registrations." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

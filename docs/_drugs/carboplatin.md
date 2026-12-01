@@ -69,13 +69,19 @@ Currently no related literature available.
 
 ## India Market Information
 
-Carboplatin is marketed in India. All 20 licences found are valid single-ingredient injectable or infusion products, and none are cancelled. The licence records carry no approved-indication text, so the approved indication is not recorded in the local data. The record set may be partial.
+Carboplatin is marketed in India. The recorded products are injectable or infusion products. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no approved-indication text, so the approved indication is not recorded in the local data. The record set may be partial.
 
 <!-- review:begin in-lic-20261124b-carboplatin-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Because the record set may be partial, the table lists five examples." Revised: the sentence referred to the earlier table on this page, which showed only some of the products, and described other products as additional, further, remaining or not shown. The product table under India Market Information now lists every product held in the data, so that relative wording and the hard-coded counts were dropped; current figures are in the Quick Overview and that table. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124b-carboplatin-1 -->
+
+<!-- review:begin in-lic-20261201p-carboplatin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 20 licences found are valid single-ingredient injectable or infusion products, and none are cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-carboplatin-1 -->
 
 <!-- licenses:begin -->
 
@@ -155,6 +161,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-11-24 | Revised: wording about the earlier partial table and hard-coded counts | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "All 20 licences found are valid single-ingredient injectable or infusion products, and non" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

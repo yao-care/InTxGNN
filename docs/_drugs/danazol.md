@@ -95,7 +95,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-The approved-indication text was not recorded for any licence. Twenty valid single-ingredient registrations exist; the main ones are:
+The approved-indication text was not recorded for any licence. The recorded products are listed in the table below; the Quick Overview and that table show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-danazol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations exist; the main ones are:" Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-danazol-1 -->
 
 <!-- licenses:begin -->
 
@@ -162,11 +168,12 @@ The mechanistic link is direct, since amenorrhea is the known pharmacological ef
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: danazol prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55ad6325-16f6-4f0c-a1dc-734847052d0b) |
+| 2026-12-01 | "Twenty valid single-ingredient registrations exist; the main ones are:" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

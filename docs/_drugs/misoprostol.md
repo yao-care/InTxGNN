@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Misoprostol is a prostaglandin E1 analog marketed in India as 20 single-ingredient tablet registrations. The TxGNN model predicts it may be relevant to **amenorrhea**, but there are **0 registered clinical trials** and only **7 publications**, which mostly describe pregnancy termination rather than treatment of amenorrhea. The prediction is a computational hypothesis with weak direct support.
+Misoprostol is a prostaglandin E1 analog listed in the Indian Medicine Dataset as tablets. The TxGNN model predicts it may be relevant to **amenorrhea**, but there are **0 registered clinical trials** and only **7 publications**, which mostly describe pregnancy termination rather than treatment of amenorrhea. The prediction is a computational hypothesis with weak direct support.
+
+<!-- review:begin in-lic-20261201p-misoprostol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Misoprostol is a prostaglandin E1 analog marketed in India as 20 single-ingredient tablet registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-misoprostol-2 -->
 
 ## Quick Overview
 
@@ -80,7 +86,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-There are 20 valid single-ingredient registrations, with no cancelled ones. All are oral tablets. The available records do not include approved indication text.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. All are oral tablets. The available records do not include approved indication text.
+
+<!-- review:begin in-lic-20261201p-misoprostol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 20 valid single-ingredient registrations, with no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-misoprostol-1 -->
 
 <!-- licenses:begin -->
 
@@ -149,11 +161,13 @@ No clinical trials exist, and the literature describes pregnancy termination, no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
+| 2026-12-01 | "There are 20 valid single-ingredient registrations, with no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "Misoprostol is a prostaglandin E1 analog marketed in India as 20 single-ingredient tablet " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

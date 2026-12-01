@@ -70,11 +70,11 @@ Currently no related literature available.
 
 ## India Market Information
 
-Salbutamol is marketed in India. The data compiled for this report lists 20 valid registrations and no cancelled ones. The list may be partial. Several of the products below carry salbutamol together with other ingredients in their trade names, so the entries do not describe single-ingredient salbutamol approval. Approved indication text is not recorded for these entries.
+Salbutamol is marketed in India. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The list may be partial. Several of the products below carry salbutamol together with other ingredients in their trade names, so the entries do not describe single-ingredient salbutamol approval. Approved indication text is not recorded for these entries.
 
 <!-- review:begin in-lic-20261124c-salbutamol-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The data compiled for this report lists 20 valid single-ingredient registrations and no cancelled ones." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report lists 20 valid single-ingredient registrations and no cancelled ones." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-salbutamol-1 -->
 
@@ -139,7 +139,7 @@ Below is the review log for this page: statements checked against the Indian med
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
-| 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -81,13 +81,19 @@ Currently no related literature available.
 
 ## India Market Information
 
-Dexamethasone is marketed in India. All licences in the local records are valid and none are cancelled.
+Dexamethasone is marketed in India. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
 
 <!-- review:begin in-lic-20261124c-dexamethasone-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Dexamethasone is marketed in India as a single-ingredient product." Removed: it described the products as single-ingredient, which does not match the Indian medicine data (the Indian Medicine Dataset): some of the products held in the data are fixed-dose combinations. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124c-dexamethasone-1 -->
+
+<!-- review:begin in-lic-20261201p-dexamethasone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All licences in the local records are valid and none are cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-dexamethasone-1 -->
 
 <!-- licenses:begin -->
 
@@ -157,6 +163,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for dexamethasone are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "All licences in the local records are valid and none are cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

@@ -89,7 +89,13 @@ For the most relevant alternative prediction, streptococcal pneumonia, the best-
 
 ## India Market Information
 
-Twenty single-ingredient injectable licences are valid in India, with none cancelled. The data compiled for this report does not include approved indication text for any of them.
+The recorded products are injectables. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report does not include approved indication text for any of them.
+
+<!-- review:begin in-lic-20261201p-vancomycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty single-ingredient injectable licences are valid in India, with none cancelled." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-vancomycin-1 -->
 
 <!-- licenses:begin -->
 
@@ -146,11 +152,12 @@ The top-ranked prediction, diffuse scleroderma, has no clinical trials, no relev
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
+| 2026-12-01 | "Twenty single-ingredient injectable licences are valid in India, with none cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

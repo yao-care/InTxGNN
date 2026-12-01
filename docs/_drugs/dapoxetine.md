@@ -76,7 +76,13 @@ Neither publication directly studies dapoxetine in migraine disorder.
 
 ## India Market Information
 
-The data list 20 valid single-ingredient licences and none cancelled; the list may be partial. The licence records carry no approved-indication text.
+The list may be partial; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no approved-indication text.
+
+<!-- review:begin in-lic-20261201p-dapoxetine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data list 20 valid single-ingredient licences and none cancelled; the list may be partial." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-dapoxetine-1 -->
 
 <!-- licenses:begin -->
 
@@ -127,6 +133,19 @@ The prediction has only a high model score and an indirect serotonergic rational
 - Mechanism-of-action data from DrugBank to support the mechanistic link
 - Package insert warnings and contraindications from the India licence holders
 - Assessment of whether a dosing regimen suitable for migraine prevention is feasible
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The data list 20 valid single-ingredient licences and none cancelled; the list may be part" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

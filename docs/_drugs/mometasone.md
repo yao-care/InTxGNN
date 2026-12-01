@@ -75,7 +75,13 @@ Currently no related clinical trials registered.
 
 ## India Market Information
 
-Twenty valid single-ingredient licences are registered. Approved indication text is not provided in the licence records.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not provided in the licence records.
+
+<!-- review:begin in-lic-20261201p-mometasone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient licences are registered." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-mometasone-1 -->
 
 <!-- licenses:begin -->
 
@@ -108,7 +114,13 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-The 20 licences cover nasal sprays, creams, an ointment and a gel. The topical forms are relevant to a skin-directed use in cutaneous lymphoma.
+The recorded products cover nasal sprays, creams, an ointment and a gel. The topical forms are relevant to a skin-directed use in cutaneous lymphoma.
+
+<!-- review:begin in-lic-20261201p-mometasone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The 20 licences cover nasal sprays, creams, an ointment and a gel." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-mometasone-2 -->
 
 ## Safety Considerations
 
@@ -134,11 +146,13 @@ The prediction score is high and topical corticosteroids are an accepted option 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
+| 2026-12-01 | "Twenty valid single-ingredient licences are registered." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "The 20 licences cover nasal sprays, creams, an ointment and a gel." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

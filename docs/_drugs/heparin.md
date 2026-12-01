@@ -72,7 +72,13 @@ Currently no related literature available for this indication.
 
 ## India Market Information
 
-Approved indication text is not available for any of the registrations. The 20 valid single-ingredient registrations include injectable vials (1 ml, 5 ml and 10 ml presentations) and one topical ointment.
+Approved indication text is not available for any of the registrations. The recorded products include injectable vials (1 ml, 5 ml and 10 ml presentations) and a topical ointment; the Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-heparin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The 20 valid single-ingredient registrations include injectable vials (1 ml, 5 ml and 10 ml presentations) and one topical ointment." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-heparin-1 -->
 
 <!-- licenses:begin -->
 
@@ -130,11 +136,12 @@ The prediction is biologically plausible and fits with heparin's existing use in
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
+| 2026-12-01 | "The 20 valid single-ingredient registrations include injectable vials (1 ml, 5 ml and 10 m" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

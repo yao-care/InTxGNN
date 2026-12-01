@@ -117,7 +117,13 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-There are 20 valid single-ingredient registrations in total, with no cancelled ones. They cover tablets, capsules and sachets, and the holders include Sun Pharmaceutical, Torrent Pharmaceuticals and Alkem Laboratories.
+The Quick Overview and the product table under India Market Information show the current number and status of the product records. They cover tablets, capsules and sachets, and the holders include Sun Pharmaceutical, Torrent Pharmaceuticals and Alkem Laboratories.
+
+<!-- review:begin in-lic-20261201p-atomoxetine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are 20 valid single-ingredient registrations in total, with no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-atomoxetine-1 -->
 
 ## Safety Considerations
 
@@ -144,11 +150,12 @@ The prediction score is very high, but it is a model prediction with no register
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Strattera (atomoxetine hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb) |
+| 2026-12-01 | "There are 20 valid single-ingredient registrations in total, with no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

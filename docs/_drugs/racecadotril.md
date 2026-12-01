@@ -48,7 +48,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## India Market Information
 
-Racecadotril is marketed in India with 20 valid single-ingredient registrations and no cancelled ones. The compiled data contains no approved-indication text for these products.
+Racecadotril is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The compiled data contains no approved-indication text for these products.
+
+<!-- review:begin in-lic-20261201p-racecadotril-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Racecadotril is marketed in India with 20 valid single-ingredient registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-racecadotril-1 -->
 
 <!-- licenses:begin -->
 
@@ -86,6 +92,18 @@ Available forms include capsules, dispersible tablets, sachets, powder, granules
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interactions were found in the data compiled for this report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Racecadotril is marketed in India with 20 valid single-ingredient registrations and no can" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

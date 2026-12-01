@@ -77,7 +77,13 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-All 20 registrations are valid single-ingredient oral products.
+The recorded products are oral products. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-norethisterone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 20 registrations are valid single-ingredient oral products." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-norethisterone-1 -->
 
 ## Safety Considerations
 
@@ -85,6 +91,18 @@ All 20 registrations are valid single-ingredient oral products.
 - **Drug Interactions**: 159 interactions were identified. The ones listed here are all moderate and mostly involve antidiabetic agents (acarbose, metformin, dapagliflozin, linagliptin, insulin products, GLP-1 agonists such as exenatide, dulaglutide, lixisenatide and albiglutide), plus aprepitant, clotrimazole, metreleptin, and prucalopride.
 
 Package insert warnings were not available; please refer to the package insert for full safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "All 20 registrations are valid single-ingredient oral products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

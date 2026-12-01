@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Pitavastatin is a statin (cholesterol-lowering drug). It is marketed in this country with 20 valid licences.
+Pitavastatin is a statin (cholesterol-lowering drug). It is listed in the Indian Medicine Dataset.
 The TxGNN model predicts it may be effective for **cholesterol-ester transfer protein (CETP) deficiency**, with a very high score.
 However, **no clinical trials and no publications** in the data compiled for this report support this specific pairing, so the prediction is model-only.
+
+<!-- review:begin in-lic-20261201p-pitavastatin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in this country with 20 valid licences." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-pitavastatin-1 -->
 
 ## Quick Overview
 
@@ -141,6 +147,7 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Livalo (pitavastatin calcium) prescribing information, Kowa Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44dcbf97-99ec-427c-ba50-207e0069d6d2) |
 | 2026-11-24 | Revised: wording about the earlier table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "It is marketed in this country with 20 valid licences." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

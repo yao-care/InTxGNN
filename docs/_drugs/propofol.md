@@ -38,8 +38,14 @@ Evidence Level: **L2** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Propofol is an intravenous anesthetic that is marketed in India under 20 valid registrations.
+Propofol is an intravenous anesthetic that is listed in the Indian Medicine Dataset.
 The TxGNN model predicts it may be effective for **migraine disorder**, supported by **3 clinical trials** (one completed Phase 2/3 trial) and **20 publications**, including several randomized trials and systematic reviews of low-dose propofol for acute migraine in the emergency department.
+
+<!-- review:begin in-lic-20261201p-propofol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Propofol is an intravenous anesthetic that is marketed in India under 20 valid registrations." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-propofol-1 -->
 
 ## Quick Overview
 
@@ -117,7 +123,13 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
-These are 5 of 20 valid single-ingredient registrations; all are injectable or infusion forms.
+The recorded products are injectable or infusion forms. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
+
+<!-- review:begin in-lic-20261201p-propofol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "These are 5 of 20 valid single-ingredient registrations; all are injectable or infusion forms." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-propofol-2 -->
 
 ## Safety Considerations
 
@@ -146,11 +158,13 @@ A completed Phase 2/3 trial, several randomized trials, and multiple systematic 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Note that the data compiled for this report do not include a formal mechanism-of-action entry, so this rationale rests on the literature and mechanistic analysis" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-01 | "Propofol is an intravenous anesthetic that is marketed in India under 20 valid registratio" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-01 | "These are 5 of 20 valid single-ingredient registrations; all are injectable or infusion fo" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 

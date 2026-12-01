@@ -48,7 +48,13 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 ## India Market Information
 
-The licence records list 20 valid single-ingredient injectable registrations and no cancelled ones. The approved indication text is blank in all of them.
+The recorded products are injectables. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is blank in all of them.
+
+<!-- review:begin in-lic-20261201p-cefpirome-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The licence records list 20 valid single-ingredient injectable registrations and no cancelled ones." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-cefpirome-1 -->
 
 <!-- licenses:begin -->
 
@@ -84,6 +90,18 @@ Only part of the licence list is held in the data; the list may be incomplete.
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "The licence records list 20 valid single-ingredient injectable registrations and no cancel" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

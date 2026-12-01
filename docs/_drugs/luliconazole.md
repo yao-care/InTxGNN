@@ -70,7 +70,13 @@ Currently no related literature available.
 
 ## India Market Information
 
-Luliconazole is marketed in India as a single-ingredient product. The data compiled for this report show 20 valid single-ingredient licences and no cancelled ones; the list may be partial. The licence records carry no indication text.
+Luliconazole is marketed in India as a single-ingredient product. The list may be partial; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no indication text.
+
+<!-- review:begin in-lic-20261201p-luliconazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report show 20 valid single-ingredient licences and no cancelled ones; the list may be partial." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
+
+<!-- review:end in-lic-20261201p-luliconazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,11 +130,12 @@ The prediction score is high, but there are no clinical trials or publications f
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Luzu (luliconazole) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7016010-ce43-4c09-8d21-aeb697ffed31) |
+| 2026-12-01 | "The data compiled for this report show 20 valid single-ingredient licences and no cancelle" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 
 <!-- review:end log -->
 
