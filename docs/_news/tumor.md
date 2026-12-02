@@ -3,9 +3,9 @@ layout: default
 title: "tumor News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor. 10 articles, 228 related drugs."
+description: "Health news about tumor. 11 articles, 228 related drugs."
 permalink: /news/tumor/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # tumor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about tumor?">
-<strong>tumor</strong> currently has <strong>10 news articles</strong> and 228 related drugs.
+<strong>tumor</strong> currently has <strong>11 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,15 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+2026-12-01
+
+Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+---
 
 ### [Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h - The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMF9GSHdZM3gzOGJ4Rm52ai1FWTRNemFrZGI4YkdUbXVrcmtERFdCd2hOQktWZncyeXZ3ZFFLWHVaeDRtckpFVzEtZGZ5dVBpUTNReDdvd3ZueHI2T2l2aWNHZmpwbXEzWnAzQ3JoMkY5aXBibWJ3SVpkYkxQT3o5OC14R0hOZnU4aFoxTE9tNEd0OVRMNkNNNE9WMkZXYjVUWWVVY242SE9qZnBSdHc4WVNIbm9WNGxRNjA1ZUhNZUFrQQ?oc=5)
 

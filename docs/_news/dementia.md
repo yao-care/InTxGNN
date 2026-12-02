@@ -3,9 +3,9 @@ layout: default
 title: "alzheimer (dementia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alzheimer (dementia). 64 articles, 8 related drugs."
+description: "Health news about alzheimer (dementia). 67 articles, 8 related drugs."
 permalink: /news/dementia/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # alzheimer (dementia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about alzheimer (dementia)?">
-<strong>alzheimer (dementia)</strong> currently has <strong>64 news articles</strong> and 8 related drugs.
+<strong>alzheimer (dementia)</strong> currently has <strong>67 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,31 @@ This page brings together the latest health news about “alzheimer” and lists
 </ul>
 </div>
 
-## Related News (64)
+## Related News (67)
+
+### [Roche Makes The Case For pTau217 Blood Testing As Its Alzheimer’s Pipeline Moves Upstream](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWU5KQmJkcEd1cnpSQnNhdXVkMWZtSXZ5LTJhT1M0ZXk1TU9HVm1KQWc5WjhNdEdNUDh4OVV5R0tTMnN5LUgtekdRQTIwTldyWUZ0cDdVSlpyQkJkV1RseEdnNTNUUnBwMTdiaU03S1BSTEhRNDVvRmpOOVRHQTNXVVdGa1U1cVRXM3JNcXFkME1qUVF3a2JOdWdPeFR1bjZTbDhpc3MyeXg5MGR6ZmdjQVFVajUtbDRaVDVhOFQtaGllRlBScjhpemFFX2RCVGVzQ21xZzJJOXQ4OVVCczhNbmt5YWx0dFZHSXBhcFBVNGEwQjZrZVEyNlg1ZmJrNGttclcxQTYwY1BuXzVkQ0lqaXln?oc=5)
+
+2026-12-01
+
+Source: [insights.citeline.com](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWU5KQmJkcEd1cnpSQnNhdXVkMWZtSXZ5LTJhT1M0ZXk1TU9HVm1KQWc5WjhNdEdNUDh4OVV5R0tTMnN5LUgtekdRQTIwTldyWUZ0cDdVSlpyQkJkV1RseEdnNTNUUnBwMTdiaU03S1BSTEhRNDVvRmpOOVRHQTNXVVdGa1U1cVRXM3JNcXFkME1qUVF3a2JOdWdPeFR1bjZTbDhpc3MyeXg5MGR6ZmdjQVFVajUtbDRaVDVhOFQtaGllRlBScjhpemFFX2RCVGVzQ21xZzJJOXQ4OVVCczhNbmt5YWx0dFZHSXBhcFBVNGEwQjZrZVEyNlg1ZmJrNGttclcxQTYwY1BuXzVkQ0lqaXln?oc=5)
+
+---
+
+### [Rising Blood Glucose Levels Tied to Poorer Midlife Cognition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+2026-12-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+---
+
+### [Plasma P-tau217 Tied to Future Cognitive Impairment Risk - Medical Professionals Reference](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzNyaGpsV0J6ZVMwMTVRYkx4V040UncwRV9RdF9aNGh2aHFqYzNFQ2lsMEJGd3JRYWI4RC1lLVhvQjU2TldXVl9RWHhLS25pa0hWNjhPZC1uaUtTd0tJUTFvR0hweFFiaVByR1NyRGdYc3JJS25wZFgyVXNxdEplQmxWY0Nfd0M2ZG1N?oc=5)
+
+2026-12-01
+
+Source: [Medical Professionals Reference](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzNyaGpsV0J6ZVMwMTVRYkx4V040UncwRV9RdF9aNGh2aHFqYzNFQ2lsMEJGd3JRYWI4RC1lLVhvQjU2TldXVl9RWHhLS25pa0hWNjhPZC1uaUtTd0tJUTFvR0hweFFiaVByR1NyRGdYc3JJS25wZFgyVXNxdEplQmxWY0Nfd0M2ZG1N?oc=5)
+
+---
 
 ### [Rising blood sugar in young adults linked to memory problems - Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
 

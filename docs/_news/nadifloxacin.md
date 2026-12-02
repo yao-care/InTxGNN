@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nadifloxacin. 1 predicted indications."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-02
 ---
 
 # Nadifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Nadifloxacin?">
-<strong>Nadifloxacin</strong> currently has <strong>14 news articles</strong>, with 1 predicted indications.
+<strong>Nadifloxacin</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page combines the AI-predicted indications for Nadifloxacin with the latest
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Ending malaria: Major scientific advances help reduce deaths but implementation is uneven](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
+
+2026-11-30 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">malaria</span>
+
+Source: [Scroll.in](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
+
+---
 
 ### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
 

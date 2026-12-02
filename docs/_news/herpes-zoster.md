@@ -3,9 +3,9 @@ layout: default
 title: "herpes (herpes zoster) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about herpes (herpes zoster). 3 articles, 4 related drugs."
+description: "Health news about herpes (herpes zoster). 4 articles, 4 related drugs."
 permalink: /news/herpes-zoster/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-02
 ---
 
 # herpes (herpes zoster) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about herpes (herpes zoster)?">
-<strong>herpes (herpes zoster)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>herpes (herpes zoster)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “herpes” and lists th
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Roche gets FDA Emergency Authorisation for four-pathogen molecular test - Indian Pharma Post](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkg3N19iWVlKa3F6enJkYXd1UVVPLXBBUk9FRGJFTl9VMWx5Sk9ncXdCaDFETjdwb0RFYWxSek5oa1Y3dUlIcXdsdEloeUZ3RUd6WHRDdHV5TXRuUDVNa1NMUUJ5UmpHRGJ1UERXM2V6RmZOWjhXd1paZ2ZxWmNoMzFDUEJpRFQ5MzMwUHZIbloyM2hPSmRCYk5vWEp2UExfZWtaM2FCVkRJa3ZJbnRfMmkybkRfMDFKbnJZM2d30gHEAUFVX3lxTE1nMmNaenpOV3hCSEl5LVJWN1RzZGdvVlJsQmZUbTRQSU1SUktyVmROMkIyOUhWc0s4Y2F5RG9MWXlsYVZhSXRGTHE0SFBiOV9jX1hhYU1JLTdHZ01ySkZ4STFrQU9nZFlLb01fX29WS3hPZHhQSkFOTjBXV1FrRUFON3BVQmVnTUhWelFHanhsbURwM3NZckpEQU42YW5LZWFxUTd0Z3JYNFpTUm5HUVZLVFgtRFdTUGhiV0N5QnMwaDFtd1g?oc=5)
+
+2026-12-01
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkg3N19iWVlKa3F6enJkYXd1UVVPLXBBUk9FRGJFTl9VMWx5Sk9ncXdCaDFETjdwb0RFYWxSek5oa1Y3dUlIcXdsdEloeUZ3RUd6WHRDdHV5TXRuUDVNa1NMUUJ5UmpHRGJ1UERXM2V6RmZOWjhXd1paZ2ZxWmNoMzFDUEJpRFQ5MzMwUHZIbloyM2hPSmRCYk5vWEp2UExfZWtaM2FCVkRJa3ZJbnRfMmkybkRfMDFKbnJZM2d30gHEAUFVX3lxTE1nMmNaenpOV3hCSEl5LVJWN1RzZGdvVlJsQmZUbTRQSU1SUktyVmROMkIyOUhWc0s4Y2F5RG9MWXlsYVZhSXRGTHE0SFBiOV9jX1hhYU1JLTdHZ01ySkZ4STFrQU9nZFlLb01fX29WS3hPZHhQSkFOTjBXV1FrRUFON3BVQmVnTUhWelFHanhsbURwM3NZckpEQU42YW5LZWFxUTd0Z3JYNFpTUm5HUVZLVFgtRFdTUGhiV0N5QnMwaDFtd1g?oc=5)
+
+---
 
 ### [Multifocal mucocutaneous herpes simplex virus type 1 infection temporally associated with seasonal influenza vaccination in a young adult without a known immunocompromising condition: A case report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorlatinib. 9 predicted indications."
 permalink: /news/lorlatinib/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Lorlatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lorlatinib?">
-<strong>Lorlatinib</strong> currently has <strong>271 news articles</strong>, with 9 predicted indications.
+<strong>Lorlatinib</strong> currently has <strong>280 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,71 @@ This page combines the AI-predicted indications for Lorlatinib with the latest h
 <p><a href="{{ '/drugs/lorlatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (271)
+## Related News (280)
+
+### [Robot surgery removes tumour from major vein in pioneering op](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IRGIxdldUMDExUjNhNHo1Q2MxazdkLWlCSXNJTmJ0Z1o2TEpfM1J6azNEUUtfbEEtaXJ2UE8xNF9aelg4WWxHN0FVZXB2TlFHOHBfV0VyTmJBNkk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">tumour</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IRGIxdldUMDExUjNhNHo1Q2MxazdkLWlCSXNJTmJ0Z1o2TEpfM1J6azNEUUtfbEEtaXJ2UE8xNF9aelg4WWxHN0FVZXB2TlFHOHBfV0VyTmJBNkk?oc=5)
+
+---
+
+### [AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">tumor</span>
+
+Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+---
+
+### [Demographics, Environmental Exposures, and Smoking Status Among Individuals With Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
+
+---
+
+### [Roche Makes The Case For pTau217 Blood Testing As Its Alzheimer’s Pipeline Moves Upstream](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWU5KQmJkcEd1cnpSQnNhdXVkMWZtSXZ5LTJhT1M0ZXk1TU9HVm1KQWc5WjhNdEdNUDh4OVV5R0tTMnN5LUgtekdRQTIwTldyWUZ0cDdVSlpyQkJkV1RseEdnNTNUUnBwMTdiaU03S1BSTEhRNDVvRmpOOVRHQTNXVVdGa1U1cVRXM3JNcXFkME1qUVF3a2JOdWdPeFR1bjZTbDhpc3MyeXg5MGR6ZmdjQVFVajUtbDRaVDVhOFQtaGllRlBScjhpemFFX2RCVGVzQ21xZzJJOXQ4OVVCczhNbmt5YWx0dFZHSXBhcFBVNGEwQjZrZVEyNlg1ZmJrNGttclcxQTYwY1BuXzVkQ0lqaXln?oc=5)
+
+2026-12-01 <span class="news-indication-tag">alzheimer</span>
+
+Source: [insights.citeline.com](https://news.google.com/rss/articles/CBMikgJBVV95cUxNWU5KQmJkcEd1cnpSQnNhdXVkMWZtSXZ5LTJhT1M0ZXk1TU9HVm1KQWc5WjhNdEdNUDh4OVV5R0tTMnN5LUgtekdRQTIwTldyWUZ0cDdVSlpyQkJkV1RseEdnNTNUUnBwMTdiaU03S1BSTEhRNDVvRmpOOVRHQTNXVVdGa1U1cVRXM3JNcXFkME1qUVF3a2JOdWdPeFR1bjZTbDhpc3MyeXg5MGR6ZmdjQVFVajUtbDRaVDVhOFQtaGllRlBScjhpemFFX2RCVGVzQ21xZzJJOXQ4OVVCczhNbmt5YWx0dFZHSXBhcFBVNGEwQjZrZVEyNlg1ZmJrNGttclcxQTYwY1BuXzVkQ0lqaXln?oc=5)
+
+---
+
+### [Revolutionizing Cervical Cancer Screening: The Role of Truenat Human Papillomavirus (HPV) DNA Point-of-Care Testing](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaUFhMXZJZHdsT2NsRFVtREhOY29TVXpUUjNJWG9BTG1Hb3pFMExxWWs3NUVTRWhBTDRNRjhmTzBtTzBZZExRZEVDVEppbHJ2ZkRMYkJxRTJPOElPOXVDTVJZUldXMkcyb05GdFpXOHZEZGZTUkxSV0dXVDVNOERMaWpKa0ZjUy1WQkhvRXVab096QTBUS2publpZRHE0UlpiSDVjbmlwVWhqZ3B3X2M1cTZMeldISG5vajNkVnNPSUUydFFhSnpNbXFYZzc5Mk5XeE9ncGNmXzgtM1lxb2cwQjBzTU1QZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaUFhMXZJZHdsT2NsRFVtREhOY29TVXpUUjNJWG9BTG1Hb3pFMExxWWs3NUVTRWhBTDRNRjhmTzBtTzBZZExRZEVDVEppbHJ2ZkRMYkJxRTJPOElPOXVDTVJZUldXMkcyb05GdFpXOHZEZGZTUkxSV0dXVDVNOERMaWpKa0ZjUy1WQkhvRXVab096QTBUS2publpZRHE0UlpiSDVjbmlwVWhqZ3B3X2M1cTZMeldISG5vajNkVnNPSUUydFFhSnpNbXFYZzc5Mk5XeE9ncGNmXzgtM1lxb2cwQjBzTU1QZw?oc=5)
+
+---
+
+### [Rising Blood Glucose Levels Tied to Poorer Midlife Cognition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+2026-12-01 <span class="news-indication-tag">alzheimer</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+---
+
+### [Ignoring early warning signs can put men's health at serious risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHpHRTAzOEoxZmV4UFRZUHJNR1BTVTZrY1pQR1U4NjhUUDAxcVR1R0hWUDdqNVVzblJ4VDlIWnVRc1ZhdHBRZmlkenk1VDd3U2ZpdkRqblBCRndpZ042aTlTNFA2NE1GVEo0TWtZR0d1NzA4OUd2VXgyNEhNbEdVUTN2Q1h4ekU5dWREMHBMU1VTSmxMYzVuN21ldV9LRXJTeDV3ZzRjTXZaWWFp?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHpHRTAzOEoxZmV4UFRZUHJNR1BTVTZrY1pQR1U4NjhUUDAxcVR1R0hWUDdqNVVzblJ4VDlIWnVRc1ZhdHBRZmlkenk1VDd3U2ZpdkRqblBCRndpZ042aTlTNFA2NE1GVEo0TWtZR0d1NzA4OUd2VXgyNEhNbEdVUTN2Q1h4ekU5dWREMHBMU1VTSmxMYzVuN21ldV9LRXJTeDV3ZzRjTXZaWWFp?oc=5)
+
+---
+
+### [Frequent night-time urination in men: When could it signal an underlying prostate problem? - The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
+
+---
 
 ### [From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
 
@@ -56,6 +120,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQO
 2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cold</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
+
+---
+
+### [Plasma P-tau217 Tied to Future Cognitive Impairment Risk - Medical Professionals Reference](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzNyaGpsV0J6ZVMwMTVRYkx4V040UncwRV9RdF9aNGh2aHFqYzNFQ2lsMEJGd3JRYWI4RC1lLVhvQjU2TldXVl9RWHhLS25pa0hWNjhPZC1uaUtTd0tJUTFvR0hweFFiaVByR1NyRGdYc3JJS25wZFgyVXNxdEplQmxWY0Nfd0M2ZG1N?oc=5)
+
+2026-12-01 <span class="news-indication-tag">alzheimer</span>
+
+Source: [Medical Professionals Reference](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzNyaGpsV0J6ZVMwMTVRYkx4V040UncwRV9RdF9aNGh2aHFqYzNFQ2lsMEJGd3JRYWI4RC1lLVhvQjU2TldXVl9RWHhLS25pa0hWNjhPZC1uaUtTd0tJUTFvR0hweFFiaVByR1NyRGdYc3JJS25wZFgyVXNxdEplQmxWY0Nfd0M2ZG1N?oc=5)
 
 ---
 

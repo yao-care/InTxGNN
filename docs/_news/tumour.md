@@ -3,9 +3,9 @@ layout: default
 title: "tumour News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumour. 11 articles, 228 related drugs."
+description: "Health news about tumour. 12 articles, 228 related drugs."
 permalink: /news/tumour/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-02
 ---
 
 # tumour News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-25
 ---
 
 <p class="key-answer" data-question="What news is there about tumour?">
-<strong>tumour</strong> currently has <strong>11 news articles</strong> and 228 related drugs.
+<strong>tumour</strong> currently has <strong>12 news articles</strong> and 228 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -236,7 +236,15 @@ This page brings together the latest health news about “tumour” and lists th
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors - Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+2026-12-01
+
+Source: [Genetic Engineering and Biotechnology News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXJ6RkxJT2o2clQ0ZjdKalNWWkZnaEU4U3k4eS1sOVQtNVdPZWRQa29fSmVoZkV1cUpTYlFEMmVial9PbEZPNldXNVBKMXhudFMycE5ITDM2RG1VLXZrZUNITVRDTGZrazJ0YXg3ZkZPbEJkTThPRDY5b0ZHblg2T09ia1NrVVJHamx0UGM1V0JDYzhYRzgyblNLWXFrX2hpMHUwb3VEYlFPajBUTVZNTkU4cw?oc=5)
+
+---
 
 ### [Gut-to-tumour fungal translocation drives prostate cancer progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
 
