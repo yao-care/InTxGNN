@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,13 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (8)
 
 ### [When surgery unmasks the typhoid fever epidemic in Niger: a multicentre retrospective cohort study of 2,931 ileal perforations (2014–2019)](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
 
-2026-11-26 <span class="news-indication-tag">typhoid fever</span> <span class="news-indication-tag">typhoid</span> <span class="news-indication-tag">typhoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+2026-11-26 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
 
@@ -56,7 +58,29 @@ Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cU
 
 2026-11-24 <span class="news-indication-tag">salmonellosis</span>
 
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
 Source: [EMJ](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG9aYUZSNGpSXzRlR2hSVUNTOHkwVWZJV1VHdlFNZnRwYVR3ZUhDVXF1QXNYdG1RbEFsNjI0a0xlNkpXLWFfaC04bU5XT0tla3dKRVdIaHFyUnRTY1l0dmZCUjBBTlM3QVdvQmk2WkxUcDJPSGU1UGt5RVptT1c0Q0FwYWVJVkY1VVpzVUl1bHVCVlRjVURQVlFGbzJ0N2FaenBzejZPZlFka2JuQWxPR0tITGJoYTZzT3ZlWg?oc=5)
+
+---
+
+### [Pneumonia is not just a winter cough: Doctor explains 8 things everyone should know about the lung infection, including early symptoms that resemble flu, people at higher risk, warning signs of falling oxygen levels, treatment options and vaccines that can hel - The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
+
+2026-11-20 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
+
+---
+
+### [Pneumonia warning signs: Doctors explain early warning symptoms that can be mistaken for a common cold or seasonal flu | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
+
+2026-11-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">seasonal flu</span> <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
 
 ---
 
@@ -64,7 +88,39 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG9aYUZSNGpSX
 
 2026-11-18 <span class="news-indication-tag">typhoid</span>
 
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWnZRSlNpckU5NFhsTWhQZGNhWXFiZXlSV0xvdUIyeDFRX0hzdkE3QjJnZDk3bVZ2NG1vb3RXNmstNHc2ZlJRaTc3R29HaXQ3ZEM0VmFFNC1qNkw5Y0w5U25WR2tRMk1VeDJxSVBaVVkwVVl6d0xuektIOWdPNG1ra0pEQmRydkc2cU4wbFYtX0RhdWFKa1Y5am5hRmZUM0dPUzRBSndBQ28ybEkxcHBudk9Pb0dKUzVYc0NzQVVrS3FncnY2Qks3ZWR5RWlDNE1kRU5NanZiaVFMQUtDRWdTd2VmcklWMmU5eGF2TDJMV0RPWXM?oc=5)
+
+---
+
+### [Pneumonia is no mere ‘severe cold.’ It is the 2nd-leading cause of death among older Koreans. - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
+
+2026-11-16 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
+
+---
+
+### [World Pneumonia Day: Why early detection and medical access matter at sea](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRGWkxwbEdvRUdTRGo3QXJ4OVZZQWVXcm9hMzJfanRhSlBoS2lrSjJjcHdHV0MtMngxZlMxZUlXcDBsSmZ0RXd3QjhkMFRHR28tT2dieDFlWHgtOFRneVU3eEp1OWZ2TE9EcUVXQW9qVFJrRFVONGZWY0Z4aWp0NW5IT3FRNk0ySzVPclJLTXIxQXVQNllIRTk0LVF6bjh3?oc=5)
+
+2026-11-12 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [safety4sea](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRGWkxwbEdvRUdTRGo3QXJ4OVZZQWVXcm9hMzJfanRhSlBoS2lrSjJjcHdHV0MtMngxZlMxZUlXcDBsSmZ0RXd3QjhkMFRHR28tT2dieDFlWHgtOFRneVU3eEp1OWZ2TE9EcUVXQW9qVFJrRFVONGZWY0Z4aWp0NW5IT3FRNk0ySzVPclJLTXIxQXVQNllIRTk0LVF6bjh3?oc=5)
+
+---
+
+### [A New Era In Pneumonia Prevention Must Reach Those at Greatest Risk - Respiratory Therapy](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmk1QTladmd0SG8zdmNlZ0p3QXlUWnY3bFdrb29mU3FXd0N2SWdtTlRKNC0wUWRQeVZYZXdHMUY4ckpvdDgyUmZDT0JRRnd3Tmd4WVRpNFNlREprVDJaSTJhaWlWTW41TmlKVF9UN2tzcENLQnZ3NDVST2liUUZxNGk3djVPUW5pTnQtdi1WRTdtTDAxbjBYZVduX0piUVZzRHBUQm9iMVRqbklfTWJ6THVjWQ?oc=5)
+
+2026-11-12 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmk1QTladmd0SG8zdmNlZ0p3QXlUWnY3bFdrb29mU3FXd0N2SWdtTlRKNC0wUWRQeVZYZXdHMUY4ckpvdDgyUmZDT0JRRnd3Tmd4WVRpNFNlREprVDJaSTJhaWlWTW41TmlKVF9UN2tzcENLQnZ3NDVST2liUUZxNGk3djVPUW5pTnQtdi1WRTdtTDAxbjBYZVduX0piUVZzRHBUQm9iMVRqbklfTWJ6THVjWQ?oc=5)
 
 ---
 
@@ -97,6 +153,11 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWnZ
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

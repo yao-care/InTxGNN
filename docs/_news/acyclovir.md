@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-03
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-20
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>common wart</li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
@@ -42,11 +42,53 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
+
+---
+
+### [Common Warts Market Analysis Identifies Major Growth Factors Up to 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
+
+2026-12-03 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
+
+---
+
+### [‘Wings Over America’ Remains a Pinnacle for Paul McCartney, Warts and All - Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
+
+---
+
+### [Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
+
+---
 
 ### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
 2026-11-20 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
@@ -81,6 +123,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

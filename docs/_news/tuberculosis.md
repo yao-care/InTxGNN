@@ -1,0 +1,74 @@
+---
+layout: default
+title: "tuberculosis News"
+parent: Health News
+nav_exclude: true
+description: "Health news about tuberculosis. 4 articles, 5 related drugs."
+permalink: /news/tuberculosis/
+last_modified_at: 2026-12-03
+---
+
+# tuberculosis News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about tuberculosis?">
+<strong>tuberculosis</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “tuberculosis” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/cycloserine/' | relative_url }}">Cycloserine</a></li>
+<li><a href="{{ '/drugs/isoniazid/' | relative_url }}">Isoniazid</a></li>
+<li><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">Pyrazinamide</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/streptomycin/' | relative_url }}">Streptomycin</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
+
+2026-11-30
+
+Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
+
+---
+
+### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
+
+2026-11-28
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
+
+---
+
+### [Tuberculosis and Childhood Cancer in Asia: Physician Perspectives on Diagnostic Delay and Treatment Interference](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU9KSGlxYW4ybmZtWUliLTVzUDlCaV82eXlXSDlaY2hOOVN5Vml3bmVfUlZhakhMMDl0MzAxNGZTamRYTTV3YWtkY2w3b1M2VXJ6Z2RUcHh5ZHpqTjdrTVdiRGJMNXJFVzFSd2tUaVJoSUJabnRBNHlJWExzQzhEc0xNN1l4ZDlNOXhWcDFrd0pUWjdsem8zRmZma2t2TzdCTzNSeC01bWptTXBNQzZ6Sk5JbndhTzdNbjNQSnBheThLOGlqUzgwZ3gtSEo3c0FtWDd1VFFlMGxSWHBVU3I?oc=5)
+
+2026-11-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU9KSGlxYW4ybmZtWUliLTVzUDlCaV82eXlXSDlaY2hOOVN5Vml3bmVfUlZhakhMMDl0MzAxNGZTamRYTTV3YWtkY2w3b1M2VXJ6Z2RUcHh5ZHpqTjdrTVdiRGJMNXJFVzFSd2tUaVJoSUJabnRBNHlJWExzQzhEc0xNN1l4ZDlNOXhWcDFrd0pUWjdsem8zRmZma2t2TzdCTzNSeC01bWptTXBNQzZ6Sk5JbndhTzdNbjNQSnBheThLOGlqUzgwZ3gtSEo3c0FtWDd1VFFlMGxSWHBVU3I?oc=5)
+
+---
+
+### [Severe Disseminated Tuberculosis in Late Pregnancy During Infliximab Therapy for Crohn’s Disease Complicated by a Paradoxical Inflammatory Reaction](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
+
+2026-11-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

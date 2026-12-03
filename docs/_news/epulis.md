@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about epulis. 1 articles, 2 related drugs."
 permalink: /news/epulis/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-03
 ---
 
 # epulis News
@@ -23,8 +23,8 @@ This page brings together the latest health news about “epulis” and lists th
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
 <li><a href="{{ '/drugs/desonide/' | relative_url }}">Desonide</a></li>

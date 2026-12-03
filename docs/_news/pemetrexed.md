@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pemetrexed. 3 predicted indications."
 permalink: /news/pemetrexed/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # Pemetrexed News
@@ -39,7 +39,9 @@ This page combines the AI-predicted indications for Pemetrexed with the latest h
 
 ### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
 
-2026-11-30 <span class="news-drug-tag">PEMETREXED</span> <span class="news-drug-tag">Pemetrexed</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
+2026-11-30 <span class="news-drug-tag">Pemetrexed</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “pemetrexed” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
 
@@ -74,6 +76,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctek
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

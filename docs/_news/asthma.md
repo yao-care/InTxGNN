@@ -3,9 +3,9 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 6 articles, 1 related drugs."
+description: "Health news about wheezing (asthma). 5 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-03
 ---
 
 # wheezing (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,22 +23,14 @@ This page brings together the latest health news about “wheezing” and lists 
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
 <ul>
-<li><a href="{{ '/drugs/montelukast/' | relative_url }}">Montelukast</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
 </ul>
 </div>
 
-## Related News (6)
-
-### [Childhood Asthma and Air Pollution: Social Differences](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
-
-2026-11-26
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
-
----
+## Related News (5)
 
 ### [Childhood Asthma and Air Pollution: Social Differences](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
 

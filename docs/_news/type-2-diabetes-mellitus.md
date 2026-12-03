@@ -1,0 +1,172 @@
+---
+layout: default
+title: "sugar (type 2 diabetes mellitus) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about sugar (type 2 diabetes mellitus). 16 articles, 9 related drugs."
+permalink: /news/type-2-diabetes-mellitus/
+last_modified_at: 2026-12-03
+---
+
+# sugar (type 2 diabetes mellitus) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>16 news articles</strong> and 9 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/evogliptin/' | relative_url }}">Evogliptin</a></li>
+<li><a href="{{ '/drugs/gemigliptin/' | relative_url }}">Gemigliptin</a></li>
+<li><a href="{{ '/drugs/glimepiride/' | relative_url }}">Glimepiride</a></li>
+<li><a href="{{ '/drugs/metformin/' | relative_url }}">Metformin</a></li>
+<li><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Pioglitazone</a></li>
+<li><a href="{{ '/drugs/teneligliptin/' | relative_url }}">Teneligliptin</a></li>
+<li><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vildagliptin</a></li>
+</ul>
+</div>
+
+## Related News (16)
+
+### [From PCOS to PMOS: changing perspectives and emerging therapies](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
+
+2026-12-02
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
+
+---
+
+### [Rising Blood Glucose Levels Tied to Poorer Midlife Cognition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+2026-12-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+---
+
+### [Rising blood sugar in young adults linked to memory problems - Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
+
+2026-11-30
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
+
+---
+
+### [Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
+
+2026-11-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
+
+---
+
+### [Type 2 diabetes linked to 53% higher Alzheimer’s risk in study](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
+
+2026-11-24
+
+Source: [Mezha.net](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
+
+---
+
+### [Study reveals that type 2 Diabetes may increase the risk of Alzheimer’s disease by 53% - The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
+
+2026-11-23
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
+
+---
+
+### [Type 2 Diabetes Linked to Increased Risk for Alzheimer Disease - Psychiatry Advisor](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFp2WktwbjZPakxHcnZiRmhWc0xCZ1REMXVMNlY2OVVBc2xxVUFFQUFjdDJobDRvZU53QkxSOWFSMlhwZ2lBdFF6WjBhOTVJb28yUFVxX1QyckRkMHQ4SW9HVHJVWnA5TUhfeFVybXdtY3BrYWlQVmtoU3l6MkxtbERBTEJBQUNGRzV4OElmVllZVzkxNEZ1anZUNVozS2g2cDdIUg?oc=5)
+
+2026-11-23
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFp2WktwbjZPakxHcnZiRmhWc0xCZ1REMXVMNlY2OVVBc2xxVUFFQUFjdDJobDRvZU53QkxSOWFSMlhwZ2lBdFF6WjBhOTVJb28yUFVxX1QyckRkMHQ4SW9HVHJVWnA5TUhfeFVybXdtY3BrYWlQVmtoU3l6MkxtbERBTEJBQUNGRzV4OElmVllZVzkxNEZ1anZUNVozS2g2cDdIUg?oc=5)
+
+---
+
+### [Winter heart health: Cardiologist explains why cold mornings increase heart attack risk and what precautions you should take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
+
+2026-11-20
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
+
+---
+
+### [Associations between circulating neuregulin 4 and diabetic retinopathy in patients with type 2 diabetes mellitus: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
+
+2026-11-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
+
+---
+
+### [Retinal screening, healthy diet and exercise can keep 'silent thief of eyesight' at bay](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc1NudERjWkdhRWxnTEl0ZzA2MDM2MXlIdG90VzFMekhoLWtqVVEyOEt1WHhvZS1nWnhCaTRHN1IycWpickE3VTdfVERxTktPVGE2ckw4OUUzZHU1X2U3RXhnYzZyY0RhcmFaeUpvckNxbmtWRzhZQktlZHBuYmhfUjEwT05pYmlJNThtNGE3V2JWR3RBbmtiREs3c0xxcDZYV2ExWGN3YkhRLTNBUVRaNzE5Z3hvdm9qUWRIMTUxZXBNMm8?oc=5)
+
+2026-11-18
+
+Source: [theherald.co.za](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc1NudERjWkdhRWxnTEl0ZzA2MDM2MXlIdG90VzFMekhoLWtqVVEyOEt1WHhvZS1nWnhCaTRHN1IycWpickE3VTdfVERxTktPVGE2ckw4OUUzZHU1X2U3RXhnYzZyY0RhcmFaeUpvckNxbmtWRzhZQktlZHBuYmhfUjEwT05pYmlJNThtNGE3V2JWR3RBbmtiREs3c0xxcDZYV2ExWGN3YkhRLTNBUVRaNzE5Z3hvdm9qUWRIMTUxZXBNMm8?oc=5)
+
+---
+
+### [Winter and diabetes: How cold weather can disrupt blood sugar, circulation and foot health in older adults - The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
+
+2026-11-18
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
+
+---
+
+### [Type 2 Diabetes Linked to a 53% Higher Risk of Alzheimer’s, Massive Study Finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
+
+2026-11-16
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
+
+---
+
+### [Diabetes Rising Among Young Adults in Their 20s and 30s, Warn Amor Hospitals Doctors - The Indian Practitioner](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1RTdDZzaFJCNm4xdTh0ekxydC1VUy1DaWRJblU2UUM2QTEtcWFyejd3dkZwR3lmamM4ZzBRYzNtSUNyeHpQS1J0SHBpb0laYktNQXlBanFmRTlqazVPdDFzMlExTlUzUEtDZF81czZQdnVHSjdwODhMTTVkUGlodnpqN01ncXdXenl0UU44MEpwOER4SFlFekNiaFdFRVR0NU9iVC1DS2hfc3M0Q2lJSnpORzlHREd6dGc?oc=5)
+
+2026-11-16
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1RTdDZzaFJCNm4xdTh0ekxydC1VUy1DaWRJblU2UUM2QTEtcWFyejd3dkZwR3lmamM4ZzBRYzNtSUNyeHpQS1J0SHBpb0laYktNQXlBanFmRTlqazVPdDFzMlExTlUzUEtDZF81czZQdnVHSjdwODhMTTVkUGlodnpqN01ncXdXenl0UU44MEpwOER4SFlFekNiaFdFRVR0NU9iVC1DS2hfc3M0Q2lJSnpORzlHREd6dGc?oc=5)
+
+---
+
+### [Diabetes does more than raise blood sugar: 7 cardiovascular risks people should not overlook - The Times of India](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNGlhMHZSYkFVa1F3bV9mdHB5NFZxMy1MUnpMU3g0SkhyLVlBQXY0ejVzNmlfbS1Vcng5RUlrbWhvc3p1UmZudGhuUGcydXotZ21NUlFyeXpwc3o3Y1g4a25CbGFjbTdWZUJCTkhaeGc3RXV6cEU5OHpqVVdnVVg1SXJkV1RnTGRtejR2RktXRWdUVDBzbVFzUzRLS21CVVprS19DMDF5NzduaDBJWXd1Z3p4aS1FLVFSV2ZDdVBJdThhc29VdkZUOWRsT2padTc3V0YtRFpxaElaTzlncjg0SFRSb0xFckF3VWhPYy1rQkbSAfgBQVVfeXFMT3Z1azZLbWVOSzA4SXU5d2NrSTcybnpzTVhaejFWbWNIdE1Idm5vNDFRbkVBYmt0dEtXczJJdDNpUW1mUGlqWFNoQXI2cmdtdkFZQ1V2bGxuMkFIdzhiZHRMYlFCR05TWGpVLW5ReUVzMHJqRVBzSTd6dkl4Smw0TXMwMW9rSVBLM09aZmRtWmFuWF9RSFBSaldpTUVEUXBPZk1MaWN5M1U3VHRuYjJRTkxMZndySndDam5OYmh6TVQtSGJTN25kd1NjZERLcUUzdzFRU1A4YlFjRm94ak05bXZXQmdsQ2tNUVFGTUpMT0Y0Q0tFSllBUnM?oc=5)
+
+2026-11-16
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNGlhMHZSYkFVa1F3bV9mdHB5NFZxMy1MUnpMU3g0SkhyLVlBQXY0ejVzNmlfbS1Vcng5RUlrbWhvc3p1UmZudGhuUGcydXotZ21NUlFyeXpwc3o3Y1g4a25CbGFjbTdWZUJCTkhaeGc3RXV6cEU5OHpqVVdnVVg1SXJkV1RnTGRtejR2RktXRWdUVDBzbVFzUzRLS21CVVprS19DMDF5NzduaDBJWXd1Z3p4aS1FLVFSV2ZDdVBJdThhc29VdkZUOWRsT2padTc3V0YtRFpxaElaTzlncjg0SFRSb0xFckF3VWhPYy1rQkbSAfgBQVVfeXFMT3Z1azZLbWVOSzA4SXU5d2NrSTcybnpzTVhaejFWbWNIdE1Idm5vNDFRbkVBYmt0dEtXczJJdDNpUW1mUGlqWFNoQXI2cmdtdkFZQ1V2bGxuMkFIdzhiZHRMYlFCR05TWGpVLW5ReUVzMHJqRVBzSTd6dkl4Smw0TXMwMW9rSVBLM09aZmRtWmFuWF9RSFBSaldpTUVEUXBPZk1MaWN5M1U3VHRuYjJRTkxMZndySndDam5OYmh6TVQtSGJTN25kd1NjZERLcUUzdzFRU1A4YlFjRm94ak05bXZXQmdsQ2tNUVFGTUpMT0Y0Q0tFSllBUnM?oc=5)
+
+---
+
+### [Diabetes linked with 53% higher risk of Alzheimer's, review finds - The Hindu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVUSU1pYmlGSXpzemZ6WF9EdkU3LTZUOHBmT0ZNYVVVelB6anI3WEItZjJIV0VnbHZ6ZTFOdFZnLUpSX3RXc0MzVkZqQkMybzhVcTJncmNTaTItSnpwNmdjdjlVaXVRY0FodmVDWkRxUy04b0Q5dHBBZDhMMmhPT0N2bkpGVUhiR1hWazZUTDg2QTg1T2xvMXVKR1BVYTF5WlNKbEduV09IT3kxZTFMV1dCZ3FwYVRnWm45S3pvNlHSAccBQVVfeXFMTU1lUzZubXQ3Z3hZNWNpbkNNTDBqdnBGNkpYM2xqeFhuSFlkOF96Y2VrWTV0aXU3OXVtQkhQb3FuUGlfMm9lLWZjTHhmMzQ2RkJnbDBBVEhVSmFGam4yVFdTVTM3V25TYnFER0hNeDg2SEw3cHk1RUJGX083MFR1dEZmbkpKanZycTJjMEFkWURTUmhSdG1jSmc2NENQTW1iOVB5YlJPcWtqNmU1X3BHb1pmbE9sWTFpR25CNy1idld4NTRoLUlwQQ?oc=5)
+
+2026-11-15
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVUSU1pYmlGSXpzemZ6WF9EdkU3LTZUOHBmT0ZNYVVVelB6anI3WEItZjJIV0VnbHZ6ZTFOdFZnLUpSX3RXc0MzVkZqQkMybzhVcTJncmNTaTItSnpwNmdjdjlVaXVRY0FodmVDWkRxUy04b0Q5dHBBZDhMMmhPT0N2bkpGVUhiR1hWazZUTDg2QTg1T2xvMXVKR1BVYTF5WlNKbEduV09IT3kxZTFMV1dCZ3FwYVRnWm45S3pvNlHSAccBQVVfeXFMTU1lUzZubXQ3Z3hZNWNpbkNNTDBqdnBGNkpYM2xqeFhuSFlkOF96Y2VrWTV0aXU3OXVtQkhQb3FuUGlfMm9lLWZjTHhmMzQ2RkJnbDBBVEhVSmFGam4yVFdTVTM3V25TYnFER0hNeDg2SEw3cHk1RUJGX083MFR1dEZmbkpKanZycTJjMEFkWURTUmhSdG1jSmc2NENQTW1iOVB5YlJPcWtqNmU1X3BHb1pmbE9sWTFpR25CNy1idld4NTRoLUlwQQ?oc=5)
+
+---
+
+### [Type 2 diabetes significantly increases risk of developing Alzheimer's disease](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTk5VeFJ5UExGZldXX25Ua2FiLXNoQnpvWTJ4clpYYkRXTjUyX0JXRXZralVVaTRDTzJIQjg3cVhjMG43UThkWkx2REtpM3VCT0NOUmhid0ZtOEFLUXU2UVdqR1M4MFRTMFBXaGZ2ZU5TSGE1NE5MZE5hZzg3bHZZd084Ri1LcTBQandQT1p1TEpGX3lFaGFEeVFlVk1GM1dyTDlCeC1LY3B1TGZibnlXT0JjMkRJZHpfUHlDYXh1UTNYZHM?oc=5)
+
+2026-11-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTk5VeFJ5UExGZldXX25Ua2FiLXNoQnpvWTJ4clpYYkRXTjUyX0JXRXZralVVaTRDTzJIQjg3cVhjMG43UThkWkx2REtpM3VCT0NOUmhid0ZtOEFLUXU2UVdqR1M4MFRTMFBXaGZ2ZU5TSGE1NE5MZE5hZzg3bHZZd084Ri1LcTBQandQT1p1TEpGX3lFaGFEeVFlVk1GM1dyTDlCeC1LY3B1TGZibnlXT0JjMkRJZHpfUHlDYXh1UTNYZHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

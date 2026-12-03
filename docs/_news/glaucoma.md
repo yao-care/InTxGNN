@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 1 articles, 2 related drugs."
+description: "Health news about glaucoma. 1 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-03
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-14
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,20 @@ This page brings together the latest health news about “glaucoma” and lists 
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
-<li><a href="{{ '/drugs/netarsudil/' | relative_url }}">Netarsudil</a></li>
+<li><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Rivastigmine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/ripasudil/' | relative_url }}">Ripasudil</a></li>
+<li><a href="{{ '/drugs/travoprost/' | relative_url }}">Travoprost</a></li>
 </ul>
 </div>
 

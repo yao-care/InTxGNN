@@ -1,16 +1,340 @@
 ---
-layout: id_redirect
-permalink: /news/ceritinib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Ceritinib News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Ceritinib. 9 predicted indications."
+permalink: /news/ceritinib/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ceritinib/">
-<meta http-equiv="refresh" content="0; url=/drugs/ceritinib/">
-<script>location="/drugs/ceritinib/"</script>
-<a href="/drugs/ceritinib/">/drugs/ceritinib/</a>
-</html>
+
+# Ceritinib News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Ceritinib?">
+<strong>Ceritinib</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Ceritinib with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (9)</strong>:<ul>
+<li>fibromatosis, gingival</li>
+<li>fibroma of lung</li>
+<li>hamartoma of lung</li>
+<li>lung benign neoplasm</li>
+<li>lung germ cell tumor</li>
+<li>pulmonary sulcus neoplasm</li>
+<li>inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia</li>
+<li>Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome</li>
+<li>junctional epidermolysis bullosa</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (25)
+
+### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
+
+---
+
+### [Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
+
+---
+
+### [13.3% of lung cancer patients never smoked: 5 notes - Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
+
+---
+
+### [Demographics, Environmental Exposures, and Smoking Status Among Individuals With Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
+
+---
+
+### [Mayo Clinic cancer center receives $35M - Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
+
+---
+
+### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Pemetrexed</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication; “NSCLC” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
+
+---
+
+### [Unseen Carcinogens: Biomass Smoke and Domestic Air Hazards as Non-Tobacco Cancer Drivers - Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
+
+---
+
+### [Lung cancer: Doctors call for risk-based screening as cases rise](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzRsbXdQeWFhM1hNU1Uwb0VieHYzNVgyRkI1RzdWY2M3YnQzcGFvRjJMb3dIbDZjS1RLWUhNTC1YV1FDN2pYY21RWWNIRmZLRHRLT3Y4X0ExcnJHLVkxY0ZrQllrZ0tVR1pwUUk5MVd5VEYxMEhaTVZvcFNidmJ2cm0wN09FSTF2Z0HSAY4BQVVfeXFMTXlXUlVQWmExS0h0MUV6TnlKUVV2Zk9XNERvdG5DVUo1OEhNOG1xMjh3cnNaSmRNMDJ0NHBSR1dtLVpBNDRGMVhZUEo1UVNSc2g2TGl1MzdYdWY5ZVVkUW9rbDYyRVVDZlpSWmNXeWtOVGdfZ3JSVExNVVd5bkxITk9pYVA2NTRLdm9pY2VkZw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzRsbXdQeWFhM1hNU1Uwb0VieHYzNVgyRkI1RzdWY2M3YnQzcGFvRjJMb3dIbDZjS1RLWUhNTC1YV1FDN2pYY21RWWNIRmZLRHRLT3Y4X0ExcnJHLVkxY0ZrQllrZ0tVR1pwUUk5MVd5VEYxMEhaTVZvcFNidmJ2cm0wN09FSTF2Z0HSAY4BQVVfeXFMTXlXUlVQWmExS0h0MUV6TnlKUVV2Zk9XNERvdG5DVUo1OEhNOG1xMjh3cnNaSmRNMDJ0NHBSR1dtLVpBNDRGMVhZUEo1UVNSc2g2TGl1MzdYdWY5ZVVkUW9rbDYyRVVDZlpSWmNXeWtOVGdfZ3JSVExNVVd5bkxITk9pYVA2NTRLdm9pY2VkZw?oc=5)
+
+---
+
+### [Opportunities and pitfalls of cell-free DNA fragmentomics as a liquid biopsy](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEVGVuc3lZRXVfeVpVU0Z6YkNETnQwX3I3UjhkeG5GcWtIZjZsU3hYYXpfdUpuX1p4Rm15WkdSd0FmcDU5MDgwTEVTV1ZTbGcyQlJWZklWZnBTeU1uNEMw?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEVGVuc3lZRXVfeVpVU0Z6YkNETnQwX3I3UjhkeG5GcWtIZjZsU3hYYXpfdUpuX1p4Rm15WkdSd0FmcDU5MDgwTEVTV1ZTbGcyQlJWZklWZnBTeU1uNEMw?oc=5)
+
+---
+
+### [Understanding Lung Cancer beyond smoking - The New Indian Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1k3eGp0MWVoWUYzVm5DWmhocXRzNEQwV3c1UlBjLVJIOXRmQkp2UVNPdC1vY29HYS1sVWpMRk0xby1ISl9KVkJhUHAxdU1XbDVvRXg5YzlYNkt4NEs1ZVEwOFJ3RDVsLUF5bUlwdUpzSnQtbHlIQU9qQnJTejhWQmhFQTY0QnRFclJkVkxtUm5xcWZHMEkzNE80Yzl4UVJRVVhmWNIBsgFBVV95cUxQVzNjaDJVcEZ2cFFKdDFhVkRWOW1OUGVrMVpLeGFpaGt6cXd2UVIwQ2I4RnlTWlFhcUlOTjVRQjUwM1h3dHg2N2R6aDdrVXBZX0k3eWF4RzQ1VzAtM1VTeUJ6WnNJcEhBazduOE1rTjFSUEQ0YVhPRFU3dXV4VTgtWWZnX1dWM1JvQm1nQWQ3VUVVZnc3S1B1V2lKN3M3emY2eWpOR1k2VlRDb2pxanc1bTN3?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1k3eGp0MWVoWUYzVm5DWmhocXRzNEQwV3c1UlBjLVJIOXRmQkp2UVNPdC1vY29HYS1sVWpMRk0xby1ISl9KVkJhUHAxdU1XbDVvRXg5YzlYNkt4NEs1ZVEwOFJ3RDVsLUF5bUlwdUpzSnQtbHlIQU9qQnJTejhWQmhFQTY0QnRFclJkVkxtUm5xcWZHMEkzNE80Yzl4UVJRVVhmWNIBsgFBVV95cUxQVzNjaDJVcEZ2cFFKdDFhVkRWOW1OUGVrMVpLeGFpaGt6cXd2UVIwQ2I4RnlTWlFhcUlOTjVRQjUwM1h3dHg2N2R6aDdrVXBZX0k3eWF4RzQ1VzAtM1VTeUJ6WnNJcEhBazduOE1rTjFSUEQ0YVhPRFU3dXV4VTgtWWZnX1dWM1JvQm1nQWQ3VUVVZnc3S1B1V2lKN3M3emY2eWpOR1k2VlRDb2pxanc1bTN3?oc=5)
+
+---
+
+### [From lung cancer in non-smokers to rising breast cancer deaths: South India's cancer profile is changing - The South First](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0Q3dDVnSF9Pd0g0cmhqV0k1dk5YTW5jcHhZQjNGZkRMeUhOOGdudTRYdW83dUM2Z0c4LVVHZUUwSWcxbXJoUXBkMHBhbkRqTDlwM1VSQ2FhbUxMbW55ZUZIN0NGdjNxb3ZjZ0gtQ0NxUWdEcnlqWXAxczl1ektialN6Y1NSMFFWZ2RXcTF4Y0I5d09uaU9jNUJGSWdlM0t1M0ticzNjYTlKR3l6clJTS3RHVUxCdWJRNkdtcEdTRXVLSzVYTUJfQzM5UEtPZzBuREE?oc=5)
+
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0Q3dDVnSF9Pd0g0cmhqV0k1dk5YTW5jcHhZQjNGZkRMeUhOOGdudTRYdW83dUM2Z0c4LVVHZUUwSWcxbXJoUXBkMHBhbkRqTDlwM1VSQ2FhbUxMbW55ZUZIN0NGdjNxb3ZjZ0gtQ0NxUWdEcnlqWXAxczl1ektialN6Y1NSMFFWZ2RXcTF4Y0I5d09uaU9jNUJGSWdlM0t1M0ticzNjYTlKR3l6clJTS3RHVUxCdWJRNkdtcEdTRXVLSzVYTUJfQzM5UEtPZzBuREE?oc=5)
+
+---
+
+### [How air pollution contributes to lung cancer even in people who have never smoked](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhYYW43bjg5S0xta1VoQ25XRlg2VGNwVGJjS1UzZENVMS1UY01YUTFuTDZhRzBIcW80S0tUY3F2MFlQM3UwcWhkVy1iNnVKN0s2RVhJNUJaN2FtMVpKVzNCVGNqOVRmMWxWaGozZ084X0RNSHl3UFZWSDdBT05DcVpUNl9uWlhwMENYRlBpZ1VEVjZhM2c0R3ptSlEzUFppSUtRMFJuZGlDSUN0eUFTWXFqbEZUU1k?oc=5)
+
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhYYW43bjg5S0xta1VoQ25XRlg2VGNwVGJjS1UzZENVMS1UY01YUTFuTDZhRzBIcW80S0tUY3F2MFlQM3UwcWhkVy1iNnVKN0s2RVhJNUJaN2FtMVpKVzNCVGNqOVRmMWxWaGozZ084X0RNSHl3UFZWSDdBT05DcVpUNl9uWlhwMENYRlBpZ1VEVjZhM2c0R3ptSlEzUFppSUtRMFJuZGlDSUN0eUFTWXFqbEZUU1k?oc=5)
+
+---
+
+### [Lung Cancer Awareness Month: When A Cough Refuses To Go Away, It Could Be An Early Sign, Says Thoracic Surgeon - ETV Bharat](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUZBVkVLbHNIcDFrTlhWdW9lMWJ6S3ZEYXkxdG1Ua3ZYVUxRYWt1Qzh4dEVQSWVRbkdOdlF2Y2lOZXp0aUJUNWdqN3gyU1JjUFlDeDRZS0lNTU5oX0kwNEtjaHY3R20yRVhPcU1nN29pRXcyYlF3N29rQ05ydU8yVUNJMWhFLXJrR05iX25ockJkR3RwLWlhX3JTSzFEZ0hRNWpvdVdHMi1GQdIBrwFBVV95cUxNWVhVSUJUd0kwRlAxMDVBZzFlVDR1RmRrNG5pcWQxSnFyQk1ZWFByc2doWXBEd0lYT1BSR2M2cF9QdlhaallySXZBeGc5UEdOYUFqaTI3R2prSTM1SmJfQWhodmI1ZzRRMy1LVTJiNnBSY0pxUm9iVWFiQTl0UWJMSVVmdW1hNnlVTG15Mm1CcVpQdEpCREhrMjdFSjJ2MUxZU0tkV0p3VGd6ZU5kbzNB?oc=5)
+
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUZBVkVLbHNIcDFrTlhWdW9lMWJ6S3ZEYXkxdG1Ua3ZYVUxRYWt1Qzh4dEVQSWVRbkdOdlF2Y2lOZXp0aUJUNWdqN3gyU1JjUFlDeDRZS0lNTU5oX0kwNEtjaHY3R20yRVhPcU1nN29pRXcyYlF3N29rQ05ydU8yVUNJMWhFLXJrR05iX25ockJkR3RwLWlhX3JTSzFEZ0hRNWpvdVdHMi1GQdIBrwFBVV95cUxNWVhVSUJUd0kwRlAxMDVBZzFlVDR1RmRrNG5pcWQxSnFyQk1ZWFByc2doWXBEd0lYT1BSR2M2cF9QdlhaallySXZBeGc5UEdOYUFqaTI3R2prSTM1SmJfQWhodmI1ZzRRMy1LVTJiNnBSY0pxUm9iVWFiQTl0UWJMSVVmdW1hNnlVTG15Mm1CcVpQdEpCREhrMjdFSjJ2MUxZU0tkV0p3VGd6ZU5kbzNB?oc=5)
+
+---
+
+### [AI helps us spot possible lung cancer, says medic](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRWdHZ1lmUXppLXpyUklzRU1Ja0FSRXpoNEljanBncVdGRWRQTXBGUlJXWnRoNklTeGNaejJ3ZUJIZUREXzlMbkZFN3hFQkkyb2h4aDd1cEVMVVU?oc=5)
+
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRWdHZ1lmUXppLXpyUklzRU1Ja0FSRXpoNEljanBncVdGRWRQTXBGUlJXWnRoNklTeGNaejJ3ZUJIZUREXzlMbkZFN3hFQkkyb2h4aDd1cEVMVVU?oc=5)
+
+---
+
+### [Lung cancer is the world’s most commonly diagnosed cancer and the leading cause of cancer deaths: Oncologist explains 7 major risk factors, including smoking, second-hand smoke, air pollution and radon, and practical ways to reduce risk - The Times of India](https://news.google.com/rss/articles/CBMiqgNBVV95cUxONU5WSVVEam9OZWFsR0FOdENwZk9BMDN3MmVFOHpKM0xzQzdMQlpyTUxJcVlZMmx0ZmN5TWtCZUMzWEMtd3RvLU96Zjdkc2lUWThsb281Vmpra1RCcE5BMlFQRXRndVBiMGpXRVg5THRQX2g1YzJfWmFmT3AxYWpiZ3lSUmdrRE85bmFZM2lNR2hLTlkwZ3ZCeXo0SWs0ZDdVMFhUcVJ3ZzhreE94Ym5YWE95SENMcTBXTXA5MEQ0YVFTelBOT21ySV9JODZhYkFvaTVyWVhPYV8wUEprcDJxeTRnOW5ZaldzcXFOQTJaZmwyUzc4YjRVbXhZQVNCbnhCU01OS0t4ZGRBdng3dkV5dUVvaUVrWjJ4N0FJQTktR3paRm90WGR1RlBaWkw1RVFSNkRLRlZLMmZaYWo0WmpUcFNyRlRiUnhwMElNQ050YzNkOUNQWWo5OGc0S21Kcnpab1FFcGRaOThFYU9BWkVCLTBDVnl5b19NUGl2aDBvSV9kMzE1M0VfbnR3STJWTkNidmVfaXM0M25Va29VVFVFblJNX3JoQkRxaFHSAbIDQVVfeXFMTjJDRnRnb0RlV1MyUXVNLXY1THBVeVd0YXpYSXVaSGVuOUxldmkyZHR1b3RkUG5CWUdkR0M4OG1LWm80VVBBVy1rcUhqdXVXTWc4ZU1hNjdYWHBQT19UY2pSb1FwcDM5TjdDWVNITDh5aUIzN0I0ZXlFTkJ5UzBWazFicVdVMm94bDJ3X21GY0hpcWhCWFI1aURBVU1YVlhrM3BiUk5CX2dUTENaMVFLWUk1UzZ0MnlMVW5heEdJVHhTdUNMMGlYQzNzdkszaUd6YW01OFluUTJRX0wzQ1lKaWJfeW1qZXJhRTJVeW9VOUJTTS1pdkxFeU9pSXRhUHFBaEhwcVBSU0s4WkpqTkNiSU52Y2I5a3ZsU1JYWDJqakt4ejczeXZNWVkzRmlDZmdYUlJjZUppNVlMR3AtQWlTSVVFMHFYaHdYRkRnNHBIWTBtQmhDYjduOHNkZjFDUTJ4UjQ4bFFyT1pKYlltaDVYT1pLdDZfTkxaYWJ4WXNxWjloYnhnei1XSzZ1eEc0cEdTVzctMW1VbXRocDhNaGJKUjhjaVhCSUpaeWlfSnM3eHJjTXc?oc=5)
+
+2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiqgNBVV95cUxONU5WSVVEam9OZWFsR0FOdENwZk9BMDN3MmVFOHpKM0xzQzdMQlpyTUxJcVlZMmx0ZmN5TWtCZUMzWEMtd3RvLU96Zjdkc2lUWThsb281Vmpra1RCcE5BMlFQRXRndVBiMGpXRVg5THRQX2g1YzJfWmFmT3AxYWpiZ3lSUmdrRE85bmFZM2lNR2hLTlkwZ3ZCeXo0SWs0ZDdVMFhUcVJ3ZzhreE94Ym5YWE95SENMcTBXTXA5MEQ0YVFTelBOT21ySV9JODZhYkFvaTVyWVhPYV8wUEprcDJxeTRnOW5ZaldzcXFOQTJaZmwyUzc4YjRVbXhZQVNCbnhCU01OS0t4ZGRBdng3dkV5dUVvaUVrWjJ4N0FJQTktR3paRm90WGR1RlBaWkw1RVFSNkRLRlZLMmZaYWo0WmpUcFNyRlRiUnhwMElNQ050YzNkOUNQWWo5OGc0S21Kcnpab1FFcGRaOThFYU9BWkVCLTBDVnl5b19NUGl2aDBvSV9kMzE1M0VfbnR3STJWTkNidmVfaXM0M25Va29VVFVFblJNX3JoQkRxaFHSAbIDQVVfeXFMTjJDRnRnb0RlV1MyUXVNLXY1THBVeVd0YXpYSXVaSGVuOUxldmkyZHR1b3RkUG5CWUdkR0M4OG1LWm80VVBBVy1rcUhqdXVXTWc4ZU1hNjdYWHBQT19UY2pSb1FwcDM5TjdDWVNITDh5aUIzN0I0ZXlFTkJ5UzBWazFicVdVMm94bDJ3X21GY0hpcWhCWFI1aURBVU1YVlhrM3BiUk5CX2dUTENaMVFLWUk1UzZ0MnlMVW5heEdJVHhTdUNMMGlYQzNzdkszaUd6YW01OFluUTJRX0wzQ1lKaWJfeW1qZXJhRTJVeW9VOUJTTS1pdkxFeU9pSXRhUHFBaEhwcVBSU0s4WkpqTkNiSU52Y2I5a3ZsU1JYWDJqakt4ejczeXZNWVkzRmlDZmdYUlJjZUppNVlMR3AtQWlTSVVFMHFYaHdYRkRnNHBIWTBtQmhDYjduOHNkZjFDUTJ4UjQ4bFFyT1pKYlltaDVYT1pLdDZfTkxaYWJ4WXNxWjloYnhnei1XSzZ1eEc0cEdTVzctMW1VbXRocDhNaGJKUjhjaVhCSUpaeWlfSnM3eHJjTXc?oc=5)
+
+---
+
+### [Why Are Indian Men More Vulnerable to Lung Cancer Than Women? Understanding the Gender Gap - Health and Me](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalViREh1SEV2UjBlWkZ1TTh1MktKVW9HemFxU0JKNlE2VVdpNHZHWDJOVnAyRFB2OXAtbFFlMWE3Y3hJNXJHQmR2WkxWWnRyWldpdWFSeURLLUpUcjRPOUhTeDZrNDF5QklROG9XbGpPV2luaktHWTl5a1hsQk1ocEJaaE5wVjEyNTNGTGRjcm0yUXg0bDVEVlBaQ1NSOEh1V2lMNVNqM2NpaXdnSlFYMHEwVW9rQzdCMmtMR0ZXa0JjS2dRNjlJMUJVeG85SXdIV1BQNEJ6aHotWFVYZ1VzeTZ2cGZ1Zw?oc=5)
+
+2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalViREh1SEV2UjBlWkZ1TTh1MktKVW9HemFxU0JKNlE2VVdpNHZHWDJOVnAyRFB2OXAtbFFlMWE3Y3hJNXJHQmR2WkxWWnRyWldpdWFSeURLLUpUcjRPOUhTeDZrNDF5QklROG9XbGpPV2luaktHWTl5a1hsQk1ocEJaaE5wVjEyNTNGTGRjcm0yUXg0bDVEVlBaQ1NSOEh1V2lMNVNqM2NpaXdnSlFYMHEwVW9rQzdCMmtMR0ZXa0JjS2dRNjlJMUJVeG85SXdIV1BQNEJ6aHotWFVYZ1VzeTZ2cGZ1Zw?oc=5)
+
+---
+
+### [Illusion Of Healthy Vapes Goes Up In Smoke, Study Finds It Causes Decline In Lung Function](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc2RRMFNIWW1VY3Z3cUE4dWZkYXhEd0paOHRaZFNRV2phWTNfZFctMDB4dnoxTENrMTZTZTEwbUU0eWtKa1VaeTI0b2k4Nld6VkxqVldfeFEyR3MzQzdlbXkwVlhjZWNtaHJLR0x0MEVGbVBfOTlTVV9ma3VfbTN2aTdUSUcyd2cyeGpaOHcwOHN5TVRsMlpKdENwa3lIM2g2WldmcWptajJJbnViZUs2X1QtNTlWcVhOSjUtcW1qMXp3UWxaWkVhZTJjMm5sNHB0RmFHT0VHU0FTRVNrU1VxNDhjaXpVRW5IbG9QRV9ZVdIB9AFBVV95cUxNWDJmcDFzelpjek1BcVh1YzkzSk9pM1JaMHBJUDRFam1CT1FNbjJsdXU1MUFCV3NTUkJWQTJUZGlVMWVYUWpJbTItZXQzdzdnYzFJYXdFNE9ST2tFTHBsZS1uTFpCSmJGdGtLdkdzM1NZY215dHZUeFhqazliaHdYWUw4d0VZaWllXzNzM1hvUWZabkxoQ2lwbnQ2U3Y3aTdkMWI2NzA5dHE5eXRLTXBKd0JrNlNwQmNBb1ZwZ1FpMmszWTJ1b1lLcFRiZnNndVVjZzBoQ1RDdGN3X2dVUG1YY0c2UlRON2pXTXBBaFdjajh2djNi?oc=5)
+
+2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc2RRMFNIWW1VY3Z3cUE4dWZkYXhEd0paOHRaZFNRV2phWTNfZFctMDB4dnoxTENrMTZTZTEwbUU0eWtKa1VaeTI0b2k4Nld6VkxqVldfeFEyR3MzQzdlbXkwVlhjZWNtaHJLR0x0MEVGbVBfOTlTVV9ma3VfbTN2aTdUSUcyd2cyeGpaOHcwOHN5TVRsMlpKdENwa3lIM2g2WldmcWptajJJbnViZUs2X1QtNTlWcVhOSjUtcW1qMXp3UWxaWkVhZTJjMm5sNHB0RmFHT0VHU0FTRVNrU1VxNDhjaXpVRW5IbG9QRV9ZVdIB9AFBVV95cUxNWDJmcDFzelpjek1BcVh1YzkzSk9pM1JaMHBJUDRFam1CT1FNbjJsdXU1MUFCV3NTUkJWQTJUZGlVMWVYUWpJbTItZXQzdzdnYzFJYXdFNE9ST2tFTHBsZS1uTFpCSmJGdGtLdkdzM1NZY215dHZUeFhqazliaHdYWUw4d0VZaWllXzNzM1hvUWZabkxoQ2lwbnQ2U3Y3aTdkMWI2NzA5dHE5eXRLTXBKd0JrNlNwQmNBb1ZwZ1FpMmszWTJ1b1lLcFRiZnNndVVjZzBoQ1RDdGN3X2dVUG1YY0c2UlRON2pXTXBBaFdjajh2djNi?oc=5)
+
+---
+
+### [ESMO 2026: Advancing Lung Cancer Prevention with Laura Mezquita](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamt6UnU0RERqcGowZHdqS193X2RSRGlKYnZDLXoxR0FxeGh1c1VmWG9nQ1A2VVNjSUtjNHJ0a2tkUlRKWVpENTBkb21zYVh4UTIyd2JmUl9hQ2prdHdrd29ZMmEycE9QdG1rMi1hX2Y0U1RvQ0ljX0Z2aXNpYWphX0o5ZE9LZ3FQOUhVaVdYX09ONGd2aURLTW5LTjNtaFhjb1czRmI2WUFfZWZXek0xUDZ0bE5ZSnJpVC02T0gwbEU4THc?oc=5)
+
+2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamt6UnU0RERqcGowZHdqS193X2RSRGlKYnZDLXoxR0FxeGh1c1VmWG9nQ1A2VVNjSUtjNHJ0a2tkUlRKWVpENTBkb21zYVh4UTIyd2JmUl9hQ2prdHdrd29ZMmEycE9QdG1rMi1hX2Y0U1RvQ0ljX0Z2aXNpYWphX0o5ZE9LZ3FQOUhVaVdYX09ONGd2aURLTW5LTjNtaFhjb1czRmI2WUFfZWZXek0xUDZ0bE5ZSnJpVC02T0gwbEU4THc?oc=5)
+
+---
+
+### [Investigating the antitumor potential of Karakilçik wheatgrass juice against prostate and lung cancer cells through in vitro and in silico](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdFBGM1pxN0NoVVVKZ19fVjM2aVZWaC1ramRlRk5NSllWY1lpZ2FreUxDTFItdEs3aXhBQjhmaEdmWnB4MVZDUFFoWTJVYXlqRzJMRnIySllnbFg1RzBZ?oc=5)
+
+2026-11-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdFBGM1pxN0NoVVVKZ19fVjM2aVZWaC1ramRlRk5NSllWY1lpZ2FreUxDTFItdEs3aXhBQjhmaEdmWnB4MVZDUFFoWTJVYXlqRzJMRnIySllnbFg1RzBZ?oc=5)
+
+---
+
+### [Interview: Sanjay Popat](https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXFGWlFVVkRmbEZGTUtyMThlN0h5aFItX1lDdzFJc3B2em5GZms0TDNnaGh1R3locUJwUHdLNFRiV3h2S1JBTVdtWU1UY1EzX2NkVFlEbFpyNmFTUy1sSEJvdVZBaWJyb3Q1clpSdVBmOGwxNVBWSWNB?oc=5)
+
+2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXFGWlFVVkRmbEZGTUtyMThlN0h5aFItX1lDdzFJc3B2em5GZms0TDNnaGh1R3locUJwUHdLNFRiV3h2S1JBTVdtWU1UY1EzX2NkVFlEbFpyNmFTUy1sSEJvdVZBaWJyb3Q1clpSdVBmOGwxNVBWSWNB?oc=5)
+
+---
+
+### [Lung Cancer in Non-Smokers: Causes, Warning Signs and How Air Pollution Plays a Role](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUlNRDV4azdtZ1ZNSlUyemg5Y05pSWxnZ0pBUFdxMW1KMTdoQlYxRlViakZycmEwbGQzQXJES1YxZTREaUxYQTZrZks2b05lN3dKR1daOUhQVjVkd3o0YTlxdlNDWDUzaFNQVDZIVFJCc24xSUx5ZkNwMjYyZTFzSkFQbTZRTk1ObHU2UXR0VjYtTkMwcmJLdDhTc3A4Yy1MNnc?oc=5)
+
+2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUlNRDV4azdtZ1ZNSlUyemg5Y05pSWxnZ0pBUFdxMW1KMTdoQlYxRlViakZycmEwbGQzQXJES1YxZTREaUxYQTZrZks2b05lN3dKR1daOUhQVjVkd3o0YTlxdlNDWDUzaFNQVDZIVFJCc24xSUx5ZkNwMjYyZTFzSkFQbTZRTk1ObHU2UXR0VjYtTkMwcmJLdDhTc3A4Yy1MNnc?oc=5)
+
+---
+
+### [A Complicated Pulmonary Hydatid Cyst Mimicking Lung Cancer and Diagnosed After Lobectomy](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNnBqQlVzUUhOZHlKcVN1ZU5YSkNUb2hfZGR0RUJqR01waE9uYnJGTEFEam84SXZMUVRHSlN1cUE4RFdpQ3BfVzVKZWhnUmhjQ1NSeU5oWE56cmZGMEdsdWhHSWlIQlBSWnFhbkRkT0lFdGdlRU41NnlSeGRNSGtYM1VLSldCLUxXeDdvakZfenBsZXQ1NEE1WmxEdlNaQ1NJV2g3T3F6VXhTMC1WbGdSWWZNWFFmR1VPaWQxWlVfa3lhcVVnNHc?oc=5)
+
+2026-11-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNnBqQlVzUUhOZHlKcVN1ZU5YSkNUb2hfZGR0RUJqR01waE9uYnJGTEFEam84SXZMUVRHSlN1cUE4RFdpQ3BfVzVKZWhnUmhjQ1NSeU5oWE56cmZGMEdsdWhHSWlIQlBSWnFhbkRkT0lFdGdlRU41NnlSeGRNSGtYM1VLSldCLUxXeDdvakZfenBsZXQ1NEE1WmxEdlNaQ1NJV2g3T3F6VXhTMC1WbGdSWWZNWFFmR1VPaWQxWlVfa3lhcVVnNHc?oc=5)
+
+---
+
+### [Lung Cancer In Non-Smokers: AIIMS Oncologist Says Cases Are Rising Among Young People And Women, Explains PM2.5 Link - Health and Me](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQXdhSHppVUVTWFh3NFpiTktVbTcxYlprSnRSdVBteEQ1T1JsM3drODN3RUxiemQ4d0MwNkFzbGw0VlhZM01mbTBkOUI3S3FXczQxcFB5cFUyRVJGSnpuMW1HdE1iQVpkeFRmNE5qSnQ4b2pGVmNObWFleTNuN3k5MnVndFd2UDBhU3RGZ2JHRWotc1NsTHBFSGlmcnVKX0w5RW5KQUc2RTUzR2JGeXVtcWNBUG9XQkh2OWVwNC1oN2F5dmtlT042QVZNWC1LWUUyUElqRGhmeFd2MzVqcnhYaHpPUlJram5aWndhY1FjS2NSbXJFQlZPcmRScTVSYU16Nmc?oc=5)
+
+2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiggJBVV95cUxOQXdhSHppVUVTWFh3NFpiTktVbTcxYlprSnRSdVBteEQ1T1JsM3drODN3RUxiemQ4d0MwNkFzbGw0VlhZM01mbTBkOUI3S3FXczQxcFB5cFUyRVJGSnpuMW1HdE1iQVpkeFRmNE5qSnQ4b2pGVmNObWFleTNuN3k5MnVndFd2UDBhU3RGZ2JHRWotc1NsTHBFSGlmcnVKX0w5RW5KQUc2RTUzR2JGeXVtcWNBUG9XQkh2OWVwNC1oN2F5dmtlT042QVZNWC1LWUUyUElqRGhmeFd2MzVqcnhYaHpPUlJram5aWndhY1FjS2NSbXJFQlZPcmRScTVSYU16Nmc?oc=5)
+
+---
+
+### [Lung cancer prevention in a Changing World: Beyond Tobacco - Daily Excelsior](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldyN2wxVHJMSmFRN0xaRW9XSHJ2bG9JMm9yVmQ4eVJ4OFZCckdNYjJ2OHNVRVpHZEwyMnRlU2xNM1hxaU9heGtWQmdKMWJXLV91di1Pa3FBVkpxZkJ5M2VBaTI0aTNsYnljUDBvMExod1BVVmtCNVpsRjRLc25TNUhEZGQycmtKQ183d2xqNFpwbDTSAZcBQVVfeXFMTUl2WXpoOWZ2ME5iN2I3U3IzMHEzVU1yZG56ZjRwdUpTc3dqQlFIWHVsc3dIdHN1OXV0VzdySVVoYkZPQUtYOW5uR1Z0NUZkWmJ4QVNjQTQxRXQ3UFZHRjhVMnF3VWZKMnJfUFoyOFAyTHpnNGtYN2gzSGtCeFFKcGxIaDNLaC05ZnB6TERGNmpQb3QzTTBVYw?oc=5)
+
+2026-11-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYldyN2wxVHJMSmFRN0xaRW9XSHJ2bG9JMm9yVmQ4eVJ4OFZCckdNYjJ2OHNVRVpHZEwyMnRlU2xNM1hxaU9heGtWQmdKMWJXLV91di1Pa3FBVkpxZkJ5M2VBaTI0aTNsYnljUDBvMExod1BVVmtCNVpsRjRLc25TNUhEZGQycmtKQ183d2xqNFpwbDTSAZcBQVVfeXFMTUl2WXpoOWZ2ME5iN2I3U3IzMHEzVU1yZG56ZjRwdUpTc3dqQlFIWHVsc3dIdHN1OXV0VzdySVVoYkZPQUtYOW5uR1Z0NUZkWmJ4QVNjQTQxRXQ3UFZHRjhVMnF3VWZKMnJfUFoyOFAyTHpnNGtYN2gzSGtCeFFKcGxIaDNLaC05ZnB6TERGNmpQb3QzTTBVYw?oc=5)
+
+---
+
+### [Living with Stage 4 lung cancer, she is now fighting air pollution - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmxGR2pYTHJSamRCWGpGWjZjdUh1RkJqZTZtZ3lyY2VjN192cEJQdVo4ME1CT3RTNG9UQnBwTzFsVFM0dTM0cm1PZDY3ZHpsY0gxVVk2czhPTjZETTUyWkEtVGZjR2lpTzRFaW9XTlV0cFhxLTdkcnotSDFvNUFBUjZfMnJtV0FmYmFDMkVkR2xYU2hJVE1ETG1lWdIBogFBVV95cUxPUkE3ODdxM3llRW5RalhLUW14SG5LNG9WaFBzSkhJR2tKczF5WWNla185aTZnTzVPTUZNWjJzOWFzZWJndnJobVlSSzRxcG53WnZ3anNNdkVsRzlIckhJYkdoamRuX2l4ajlDdnFybHVlRWIwdGV6WlB2OTBCYVZ3VnRHTjJCSGZVMjZnYmVIX2wzMjQwUF85TlNPTnRDYlJoUmc?oc=5)
+
+2026-11-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmxGR2pYTHJSamRCWGpGWjZjdUh1RkJqZTZtZ3lyY2VjN192cEJQdVo4ME1CT3RTNG9UQnBwTzFsVFM0dTM0cm1PZDY3ZHpsY0gxVVk2czhPTjZETTUyWkEtVGZjR2lpTzRFaW9XTlV0cFhxLTdkcnotSDFvNUFBUjZfMnJtV0FmYmFDMkVkR2xYU2hJVE1ETG1lWdIBogFBVV95cUxPUkE3ODdxM3llRW5RalhLUW14SG5LNG9WaFBzSkhJR2tKczF5WWNla185aTZnTzVPTUZNWjJzOWFzZWJndnJobVlSSzRxcG53WnZ3anNNdkVsRzlIckhJYkdoamRuX2l4ajlDdnFybHVlRWIwdGV6WlB2OTBCYVZ3VnRHTjJCSGZVMjZnYmVIX2wzMjQwUF85TlNPTnRDYlJoUmc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

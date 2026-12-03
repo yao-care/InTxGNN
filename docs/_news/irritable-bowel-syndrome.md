@@ -3,9 +3,9 @@ layout: default
 title: "irritable bowel syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irritable bowel syndrome. 1 articles, 2 related drugs."
+description: "Health news about irritable bowel syndrome. 1 articles, 13 related drugs."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # irritable bowel syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about irritable bowel syndrome?">
-<strong>irritable bowel syndrome</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>irritable bowel syndrome</strong> currently has <strong>1 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,22 @@ This page brings together the latest health news about “irritable bowel syndro
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">Amylmetacresol</a></li>
+<li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Cisatracurium</a></li>
+<li><a href="{{ '/drugs/cyclopentolate/' | relative_url }}">Cyclopentolate</a></li>
+<li><a href="{{ '/drugs/cycloserine/' | relative_url }}">Cycloserine</a></li>
+<li><a href="{{ '/drugs/flavoxate/' | relative_url }}">Flavoxate</a></li>
+<li><a href="{{ '/drugs/glucagon/' | relative_url }}">Glucagon</a></li>
+<li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
 <li><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Methocarbamol</a></li>
+<li><a href="{{ '/drugs/oxyphenonium/' | relative_url }}">Oxyphenonium</a></li>
+<li><a href="{{ '/drugs/pancuronium/' | relative_url }}">Pancuronium</a></li>
+<li><a href="{{ '/drugs/rocuronium/' | relative_url }}">Rocuronium</a></li>
 <li><a href="{{ '/drugs/tropicamide/' | relative_url }}">Tropicamide</a></li>
+<li><a href="{{ '/drugs/vecuronium/' | relative_url }}">Vecuronium</a></li>
 </ul>
 </div>
 

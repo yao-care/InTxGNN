@@ -1,0 +1,58 @@
+---
+layout: default
+title: "fits (epilepsy) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about fits (epilepsy). 2 articles, 5 related drugs."
+permalink: /news/epilepsy/
+last_modified_at: 2026-12-03
+---
+
+# fits (epilepsy) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
+<strong>fits (epilepsy)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">Fosphenytoin</a></li>
+<li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
+<li><a href="{{ '/drugs/phenytoin/' | relative_url }}">Phenytoin</a></li>
+<li><a href="{{ '/drugs/primidone/' | relative_url }}">Primidone</a></li>
+<li><a href="{{ '/drugs/topiramate/' | relative_url }}">Topiramate</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [From testing to intelligence - Medical Buyer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbzVId000TW5IbkJtQnBWZXBoUjQ0TjZLY3I1ZVJTOVN3YTBNazhBc2RLd0tOQ3hERkFtSGd2V1JuN2kxME5jb004NTJrVVQ5NjJ0VmZnajRTMm9oai0wZ0JhTzRtczA?oc=5)
+
+2026-11-27
+
+Source: [Medical Buyer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbzVId000TW5IbkJtQnBWZXBoUjQ0TjZLY3I1ZVJTOVN3YTBNazhBc2RLd0tOQ3hERkFtSGd2V1JuN2kxME5jb004NTJrVVQ5NjJ0VmZnajRTMm9oai0wZ0JhTzRtczA?oc=5)
+
+---
+
+### [Communication between the lungs and brain could help explain how air pollution could trigger epilepsy](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
+
+2026-11-17
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

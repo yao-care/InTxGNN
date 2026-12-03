@@ -1,16 +1,116 @@
 ---
-layout: id_redirect
-permalink: /news/carfilzomib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Carfilzomib News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Carfilzomib. 5 predicted indications."
+permalink: /news/carfilzomib/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/carfilzomib/">
-<meta http-equiv="refresh" content="0; url=/drugs/carfilzomib/">
-<script>location="/drugs/carfilzomib/"</script>
-<a href="/drugs/carfilzomib/">/drugs/carfilzomib/</a>
-</html>
+
+# Carfilzomib News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Carfilzomib?">
+<strong>Carfilzomib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Carfilzomib with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li>CMM7</li>
+<li>pediatric leptomeningeal melanoma</li>
+<li>epithelioid cell uveal melanoma</li>
+<li>vulvar melanoma (disease)</li>
+<li>melanoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Darzalex coverage gap leaves transplant-ineligible myeloma patients paying full price - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwd9IBckFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwd9IBckFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwdw?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, November 30th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
+
+---
+
+### [Multiple Myeloma Shows Highest Heart Attack Risk in Cancer Patients](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhfNXYzcWVQNUUzb3FMLWwwR2RIeEd4TnlHcE5lcnlfWWtWNmd4QUtGMFRJbnhENUI3bXdTYTNRVTRVazhzRGZlZzhRNWxwZzNJMEY0dzF5YUtVMndwc215OE9idHJVd1FOUEJBOHduX2lOajA0SHd1R3h0U2ZEQ05uU01NM3F0SHZUdWt5a0tpNzFlNXV5NjNVbjMwNURJZGk1SEdaazNqM01zZUE?oc=5)
+
+2026-11-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhfNXYzcWVQNUUzb3FMLWwwR2RIeEd4TnlHcE5lcnlfWWtWNmd4QUtGMFRJbnhENUI3bXdTYTNRVTRVazhzRGZlZzhRNWxwZzNJMEY0dzF5YUtVMndwc215OE9idHJVd1FOUEJBOHduX2lOajA0SHd1R3h0U2ZEQ05uU01NM3F0SHZUdWt5a0tpNzFlNXV5NjNVbjMwNURJZGk1SEdaazNqM01zZUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

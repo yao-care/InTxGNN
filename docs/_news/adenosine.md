@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Adenosine. 1 predicted indications."
 permalink: /news/adenosine/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # Adenosine News
@@ -37,7 +37,9 @@ This page combines the AI-predicted indications for Adenosine with the latest he
 
 ### [Unilateral Pleural Effusion as the Initial Manifestation of Systemic Lupus Erythematosus: A Diagnostic Challenge With Initially Negative Serology and Elevated Pleural Adenosine Deaminase](https://news.google.com/rss/articles/CBMixwJBVV95cUxObmFjb2dIWW1rUnRzbDRnemJtV3VXbl9sbFNPQld5Y25FYmt2Z2Jkd21GQXRZQ0xWTnQ1Y3psQXdwcnUxczFWb3QzT2FCZ1oyY2tjV0xhOGx5eU1XMzVKVTU5WXVEbmxRb2pvV2UyWW81RFprMmNBWUs4VkloN0VHQ1dfYjRXTU5Ed2lQeGtRR1M5SjlMOGJ0TjhIS1JnRXBfWHJ4Vkp2YXVIX2paQ1B4QnJFS1R3QkxrdFZLX0otcGI5NjFtbGZxVjgtczROQ3VTYUtvT3hMb0FrQWJOTzRxZzVJTVBjYXZ1TWxBSDhEVHhvYWFLSUdiZ2tUMm8zNy1HYkN2eWN1S1RteVd4cjAxVG5PUEo0eW9pVXg2aTZqZHpxT3dlOEc2THNtMzhtdTVBMkVCS3U3dUpuZGE1cm43SzF4ZDliNHM?oc=5)
 
-2026-11-30 <span class="news-drug-tag">Adenosine</span> <span class="news-drug-tag">ADENOSINE</span>
+2026-11-30 <span class="news-drug-tag">Adenosine</span>
+
+<span class="news-basis">Link: “adenosine” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxObmFjb2dIWW1rUnRzbDRnemJtV3VXbl9sbFNPQld5Y25FYmt2Z2Jkd21GQXRZQ0xWTnQ1Y3psQXdwcnUxczFWb3QzT2FCZ1oyY2tjV0xhOGx5eU1XMzVKVTU5WXVEbmxRb2pvV2UyWW81RFprMmNBWUs4VkloN0VHQ1dfYjRXTU5Ed2lQeGtRR1M5SjlMOGJ0TjhIS1JnRXBfWHJ4Vkp2YXVIX2paQ1B4QnJFS1R3QkxrdFZLX0otcGI5NjFtbGZxVjgtczROQ3VTYUtvT3hMb0FrQWJOTzRxZzVJTVBjYXZ1TWxBSDhEVHhvYWFLSUdiZ2tUMm8zNy1HYkN2eWN1S1RteVd4cjAxVG5PUEo0eW9pVXg2aTZqZHpxT3dlOEc2THNtMzhtdTVBMkVCS3U3dUpuZGE1cm43SzF4ZDliNHM?oc=5)
 
@@ -72,6 +74,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxObmFjb2dIWW
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

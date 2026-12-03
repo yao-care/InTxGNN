@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norethisterone. 0 predicted indications."
 permalink: /news/norethisterone/
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-03
 ---
 
 # Norethisterone News
@@ -34,7 +34,9 @@ This page combines the AI-predicted indications for Norethisterone with the late
 
 ### [Progesterone Dermatitis (Progestogen Hypersensitivity) Presenting as a Polymorphic Drug Eruption After Oral Norethisterone: A Case Report](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
-2026-11-16 <span class="news-drug-tag">PROGESTERONE</span> <span class="news-drug-tag">NORETHISTERONE</span> <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
+2026-11-16 <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “norethisterone” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
@@ -69,6 +71,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3Nm
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

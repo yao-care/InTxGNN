@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 ---
 
 # Ketamine News
@@ -38,6 +38,8 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 ### [Ketamine-Dexmedetomidine in Pediatric Sedation and Anesthesia: A Systematic Review and Single-Arm Meta-Analysis of Clinical Outcomes and Adverse Events](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
 
 2026-11-27 <span class="news-drug-tag">Dexmedetomidine</span> <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
 
@@ -72,6 +74,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRl
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

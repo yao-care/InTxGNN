@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Misoprostol. 2 predicted indications."
 permalink: /news/misoprostol/
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-03
 ---
 
 # Misoprostol News
@@ -38,7 +38,9 @@ This page combines the AI-predicted indications for Misoprostol with the latest 
 
 ### [Mifepristone-Misoprostol Combination Versus Misoprostol Alone for Termination of Pregnancy With Intrauterine Fetal Demise](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXJaeTRSSV9qUURVYmdWUmJuVnN5ZlJuTk94WE1SbUlTVmxpbHdjUmp6bHVOS0FMWHhaNWZlV0pIdzRsZ3ctT2hkNHFobENXZC1BcW0yWUM5c1JvUmJMNmc0Q19fZ2w4dk9wR3FIbVBHZzlEYm5UQ1VRb1VsTk9vVEpmM2JfQlc4QXg4Z2hSQXhDdmpSd3ZUWXBXckdnY2RreFd4dE91ZGd5UXJIRWlKWkdIdHRfc2NvdmNDRi1PNmNCYmhxbEl4U3puSi1Zem5GaTlYaTE1TzVoRHY3cW5PSFI1T3FZRWVkUXBjaEVRYTBuQQ?oc=5)
 
-2026-11-22 <span class="news-drug-tag">MIFEPRISTONE</span> <span class="news-drug-tag">Misoprostol</span>
+2026-11-22 <span class="news-drug-tag">Misoprostol</span>
+
+<span class="news-basis">Link: “misoprostol” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXJaeTRSSV9qUURVYmdWUmJuVnN5ZlJuTk94WE1SbUlTVmxpbHdjUmp6bHVOS0FMWHhaNWZlV0pIdzRsZ3ctT2hkNHFobENXZC1BcW0yWUM5c1JvUmJMNmc0Q19fZ2w4dk9wR3FIbVBHZzlEYm5UQ1VRb1VsTk9vVEpmM2JfQlc4QXg4Z2hSQXhDdmpSd3ZUWXBXckdnY2RreFd4dE91ZGd5UXJIRWlKWkdIdHRfc2NvdmNDRi1PNmNCYmhxbEl4U3puSi1Zem5GaTlYaTE1TzVoRHY3cW5PSFI1T3FZRWVkUXBjaEVRYTBuQQ?oc=5)
 
@@ -73,6 +75,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXJaeTRSSV
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

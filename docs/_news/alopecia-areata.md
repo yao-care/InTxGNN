@@ -3,9 +3,9 @@ layout: default
 title: "alopecia areata News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alopecia areata. 1 articles, 1 related drugs."
+description: "Health news about alopecia areata. 1 articles, 3 related drugs."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-03
 ---
 
 # alopecia areata News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-16
 ---
 
 <p class="key-answer" data-question="What news is there about alopecia areata?">
-<strong>alopecia areata</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>alopecia areata</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,10 +23,12 @@ This page brings together the latest health news about “alopecia areata” and
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/desoximetasone/' | relative_url }}">Desoximetasone</a></li>
+<li><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">Hydrocortisone</a></li>
+<li><a href="{{ '/drugs/prednisolone/' | relative_url }}">Prednisolone</a></li>
 </ul>
 </div>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftriaxone. 5 predicted indications."
 permalink: /news/ceftriaxone/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 ---
 
 # Ceftriaxone News
@@ -41,7 +41,9 @@ This page combines the AI-predicted indications for Ceftriaxone with the latest 
 
 ### [Antibiotik dat u ambulanti nije smanjio smrtnost od sepse, ali brzo bolničko liječenje i dalje je ključno - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGhXQkRjX2UzTHpOV21NaWJWVE5JZS1JQThHdHdFZGhPTmx4Ykt2QmotSU0yUmg4NHpDQU5MT041UjRiRGkzaWNGOXlIU0NYYnd6NFI5cUlxQzRDdVE0RkJPc1JFZF9waDhXd3lCeXdWRjJKdm1VRndjVElXc2JZVDU0LVd2enB1Ui1LQUdiMW0xQVFndFl0Rg?oc=5)
 
-2026-11-27 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-drug-tag">CEFTRIAXONE</span>
+2026-11-27 <span class="news-drug-tag">Ceftriaxone</span>
+
+<span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGhXQkRjX2UzTHpOV21NaWJWVE5JZS1JQThHdHdFZGhPTmx4Ykt2QmotSU0yUmg4NHpDQU5MT041UjRiRGkzaWNGOXlIU0NYYnd6NFI5cUlxQzRDdVE0RkJPc1JFZF9waDhXd3lCeXdWRjJKdm1VRndjVElXc2JZVDU0LVd2enB1Ui1LQUdiMW0xQVFndFl0Rg?oc=5)
 
@@ -49,7 +51,9 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGh
 
 ### [Prehospital Antibiotics fail to Reduce Mortality in Suspected Sepsis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd2NoZGl4LUZiMlpRSWY5dFFrRkJYdlpNQnl1Ty1nUUlwRkdwWW9tbXBlWjBqd1FKOF80eVR6WHMzZmV3TGRSdGluWHBvaGhjZDV0LWNXMWdUQm5YZ1FWRGtmVHltYTlQemtEbE1BLUQ0SVA1ZjBzU2JzTmFXdlpuRU5RdEstX25DRjE1LWtOeW1rQzZCTndRMnF3TGVZbGt2MWlMejQtYUNvWG94YkpLVUdEM3U0TmtETlItRi1KTWd2amVfQXfSAcsBQVVfeXFMTXV1SUpURTZlV3BzN0RHYUs0SlpGOU51NWZ6ZWVjYlNobHgwQ0lNMENNT3BRWTRBS3lobFlkZlF3Qk01WlFBbVgtN0IzWmRnRVo4dUhURnN4T0F5RU1IRGFQTnZxTVhNLWhGZXRMX1R6SVI0TEZjdC1VaWtfUDNCYXF1b0VtQXFlVUpoVFQzODh2ODNXYlo1R29LclZEcVVELVBZVW1MdHJwV2lkaEdLY3dldFNkcGpXRE9tZzlNU2dOLWxXcnVSTWV3bG8?oc=5)
 
-2026-11-26 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-drug-tag">CEFTRIAXONE</span>
+2026-11-26 <span class="news-drug-tag">Ceftriaxone</span>
+
+<span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd2NoZGl4LUZiMlpRSWY5dFFrRkJYdlpNQnl1Ty1nUUlwRkdwWW9tbXBlWjBqd1FKOF80eVR6WHMzZmV3TGRSdGluWHBvaGhjZDV0LWNXMWdUQm5YZ1FWRGtmVHltYTlQemtEbE1BLUQ0SVA1ZjBzU2JzTmFXdlpuRU5RdEstX25DRjE1LWtOeW1rQzZCTndRMnF3TGVZbGt2MWlMejQtYUNvWG94YkpLVUdEM3U0TmtETlItRi1KTWd2amVfQXfSAcsBQVVfeXFMTXV1SUpURTZlV3BzN0RHYUs0SlpGOU51NWZ6ZWVjYlNobHgwQ0lNMENNT3BRWTRBS3lobFlkZlF3Qk01WlFBbVgtN0IzWmRnRVo4dUhURnN4T0F5RU1IRGFQTnZxTVhNLWhGZXRMX1R6SVI0TEZjdC1VaWtfUDNCYXF1b0VtQXFlVUpoVFQzODh2ODNXYlo1R29LclZEcVVELVBZVW1MdHJwV2lkaEdLY3dldFNkcGpXRE9tZzlNU2dOLWxXcnVSTWV3bG8?oc=5)
 
@@ -57,7 +61,9 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUx
 
 ### [Trial finds no benefit from prehospital antibiotics for sepsis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEowbXhXLVYxcFZ4VGhwSUFMT2N1YkVLelBFMG1Kc1hERG1Qbmc5TlBfb3RMUDZ1bUsyOTFlekFQS1B5OW80TGt5cnRKbGpWN2x2MktzQVUxNnRVcHJIX05oY1ZyckJJZEJjVDNlcEtZNzRWeFZYd2hBNnhiVDNHUDRpTmNaWklOQnBXRHY1M19FXzRzM3JtQWUzLUp1QVQ3c2FqQVVGclItUQ?oc=5)
 
-2026-11-24 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-drug-tag">CEFTRIAXONE</span>
+2026-11-24 <span class="news-drug-tag">Ceftriaxone</span>
+
+<span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEowbXhXLVYxcFZ4VGhwSUFMT2N1YkVLelBFMG1Kc1hERG1Qbmc5TlBfb3RMUDZ1bUsyOTFlekFQS1B5OW80TGt5cnRKbGpWN2x2MktzQVUxNnRVcHJIX05oY1ZyckJJZEJjVDNlcEtZNzRWeFZYd2hBNnhiVDNHUDRpTmNaWklOQnBXRHY1M19FXzRzM3JtQWUzLUp1QVQ3c2FqQVVGclItUQ?oc=5)
 
@@ -92,6 +98,11 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEowbXhXLV
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

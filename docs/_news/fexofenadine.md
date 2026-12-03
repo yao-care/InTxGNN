@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fexofenadine. 1 predicted indications."
 permalink: /news/fexofenadine/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-03
 ---
 
 # Fexofenadine News
@@ -37,7 +37,9 @@ This page combines the AI-predicted indications for Fexofenadine with the latest
 
 ### [Comparative efficacy of Budesonide and Fexofenadine in seasonal allergic rhinitis: a randomized clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
 
-2026-11-29 <span class="news-drug-tag">Budesonide</span> <span class="news-drug-tag">FEXOFENADINE</span> <span class="news-drug-tag">BUDESONIDE</span> <span class="news-drug-tag">DESONIDE</span> <span class="news-drug-tag">Desonide</span> <span class="news-drug-tag">Fexofenadine</span>
+2026-11-29 <span class="news-drug-tag">Budesonide</span> <span class="news-drug-tag">Fexofenadine</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “fexofenadine” → the news mentions this drug; “rhinitis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
 
@@ -72,6 +74,11 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWF
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

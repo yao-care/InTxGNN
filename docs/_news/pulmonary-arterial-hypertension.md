@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about pulmonary arterial hypertension. 1 articles, 3 related drugs."
 permalink: /news/pulmonary-arterial-hypertension/
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-03
 ---
 
 # pulmonary arterial hypertension News
@@ -23,12 +23,18 @@ This page brings together the latest health news about “pulmonary arterial hyp
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/isosorbide-mononitrate/' | relative_url }}">Isosorbide Mononitrate</a></li>
 <li><a href="{{ '/drugs/minoxidil/' | relative_url }}">Minoxidil</a></li>
-<li><a href="{{ '/drugs/nitric-oxide/' | relative_url }}">Nitric Oxide</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
 </ul>
 </div>
 

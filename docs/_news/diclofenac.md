@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diclofenac. 10 predicted indications."
 permalink: /news/diclofenac/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # Diclofenac News
@@ -48,6 +48,8 @@ This page combines the AI-predicted indications for Diclofenac with the latest h
 
 2026-11-30 <span class="news-indication-tag">juvenile idiopathic arthritis</span>
 
+<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
 Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
 
 ---
@@ -81,6 +83,11 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91a
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

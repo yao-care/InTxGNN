@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Glutamine. 10 predicted indications."
 permalink: /news/l-glutamine/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-03
 ---
 
 # L-Glutamine News
@@ -46,7 +46,9 @@ This page combines the AI-predicted indications for L-Glutamine with the latest 
 
 ### [Mimics of Atopic Dermatitis: Diagnostic Lessons From Contemporary Case Reports](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
 
-2026-11-28 <span class="news-indication-tag">dermatitis</span>
+2026-11-28 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
 
@@ -54,7 +56,9 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVH
 
 ### [Connecting Type 2 Inflammation and Atopic Dermatitis: Insights From Dr. Paller | Derm Immuno Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
 
-2026-11-25 <span class="news-indication-tag">dermatitis</span>
+2026-11-25 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
 
@@ -62,7 +66,9 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmU
 
 ### [Novel Therapies Expected Soon for Atopic Dermatitis, HS, CSU](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
 
-2026-11-18 <span class="news-indication-tag">dermatitis</span>
+2026-11-18 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
 
@@ -70,7 +76,9 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVI
 
 ### [Progesterone Dermatitis (Progestogen Hypersensitivity) Presenting as a Polymorphic Drug Eruption After Oral Norethisterone: A Case Report](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
-2026-11-16 <span class="news-drug-tag">PROGESTERONE</span> <span class="news-drug-tag">NORETHISTERONE</span> <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
+2026-11-16 <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
@@ -105,6 +113,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3Nm
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

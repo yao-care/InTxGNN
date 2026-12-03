@@ -1,0 +1,100 @@
+---
+layout: default
+title: "Hyaluronic Acid News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Hyaluronic Acid. 9 predicted indications."
+permalink: /news/hyaluronic-acid/
+last_modified_at: 2026-12-03
+---
+
+# Hyaluronic Acid News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Hyaluronic Acid?">
+<strong>Hyaluronic Acid</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Hyaluronic Acid with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L3</li>
+<li><strong>Predicted indications (9)</strong>:<ul>
+<li>Sjogren syndrome</li>
+<li>xerophthalmia</li>
+<li>psoriasis</li>
+<li>dermatitis, atopic</li>
+<li>prolapse of lacrimal gland</li>
+<li>parapsoriasis</li>
+<li>pityriasis lichenoides</li>
+<li>severe nonproliferative diabetic retinopathy</li>
+<li>exanthem (disease)</li>
+</ul></li>
+</ul>
+
+</div>
+
+## Related News (1)
+
+### [Hyaluronic Acid Enhances Tranexamic Acid Treatment for Melasma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2dVaDBFWlNuSHNhV3VQUU9yNWFGZDlDdXVRZmRreDhMZ09NTWZmMzZiOVowTUxqckNHdWVqVFMtaE1PSDZUOTVZZ3Vra05iS0xmcUNCeGxfSk56dkVsejJtdUVYdXQyT0JXLVA3UjBCeVVtalh6ckpPeVhzWFp3eGhrbG1FVHFOeHAzU0FaWEJkWjIxUjM3NGo1LUZhMV8xZG9hMnppcnlQNEE?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Hyaluronic Acid</span> <span class="news-drug-tag">Tranexamic Acid</span>
+
+<span class="news-basis">Link: “hyaluronic acid” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2dVaDBFWlNuSHNhV3VQUU9yNWFGZDlDdXVRZmRreDhMZ09NTWZmMzZiOVowTUxqckNHdWVqVFMtaE1PSDZUOTVZZ3Vra05iS0xmcUNCeGxfSk56dkVsejJtdUVYdXQyT0JXLVA3UjBCeVVtalh6ckpPeVhzWFp3eGhrbG1FVHFOeHAzU0FaWEJkWjIxUjM3NGo1LUZhMV8xZG9hMnppcnlQNEE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

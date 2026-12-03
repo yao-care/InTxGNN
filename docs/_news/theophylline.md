@@ -1,16 +1,147 @@
 ---
-layout: id_redirect
-permalink: /news/theophylline/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Theophylline News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Theophylline. 6 predicted indications."
+permalink: /news/theophylline/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/theophylline/">
-<meta http-equiv="refresh" content="0; url=/drugs/theophylline/">
-<script>location="/drugs/theophylline/"</script>
-<a href="/drugs/theophylline/">/drugs/theophylline/</a>
-</html>
+
+# Theophylline News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Theophylline?">
+<strong>Theophylline</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Theophylline with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (6)</strong>:<ul>
+<li>thrombotic disease</li>
+<li>nasal cavity disease</li>
+<li>laryngotracheitis</li>
+<li>tracheal disease</li>
+<li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
+<li>acute laryngopharyngitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (6)
+
+### [Childhood Asthma and Air Pollution: Social Differences](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
+
+2026-11-26 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
+
+---
+
+### [Wheezing, Dyspnea, and Bronchial Calcifications Revealing Suspected Keutel Syndrome: A Case Report](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
+
+2026-11-21 <span class="news-indication-tag">wheezing</span>
+
+<span class="news-basis">Link: “wheezing” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
+
+---
+
+### [WHO warns against antibiotic use for cold and flu | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
+
+2026-11-19 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
+
+---
+
+### [Infant Chest Infection Tied to Higher Odds of Wheeze, Asthma](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
+
+2026-11-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
+
+---
+
+### [How indoor air pollution affects newborns and their developing lungs](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
+
+2026-11-16 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
+
+---
+
+### [Wildfire Smoke Exposure in Pregnancy Linked to Kids’ Asthma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
+
+2026-11-16 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

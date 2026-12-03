@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Niclosamide. 10 predicted indications."
 permalink: /news/niclosamide/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-03
 ---
 
 # Niclosamide News
@@ -46,7 +46,9 @@ This page combines the AI-predicted indications for Niclosamide with the latest 
 
 ### [Your heart disease risk may start building decades earlier than you think](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
 
-2026-11-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">stroke</span>
+2026-11-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
 
@@ -56,6 +58,8 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIx
 
 2026-11-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span>
 
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
+
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tczdpVy0yQkc5TVJ1MG95d0dtNTJhMFhOakRXUVUwXzgxbjkzS0RDRXFWUTZYYm9GZGo1ZmxiN0VONU1jT3BMNHp2aERHY2VEN3JZOHR0RnpFb2ZtSnR3dnVuM0RXWmd2djdqVGppSQ?oc=5)
 
 ---
@@ -63,6 +67,8 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tczd
 ### [BHF Report Flags Heart Care Gap in Severe Mental Illness](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa0FwN1gteFhaTEZDM0FYNTgyeU0wTHZQWGtWVVczcDdlUkM1UndVenM1eGpiZTZEYy1iM2RxTHQ3cl9WV3Nzb3dxZ2Y2YlNHWGUwNHJkLXhTSk8xNWhUa0RrVWZtenB3WFZqMW1hZnFBcVJXdTF5eUR5MzR3SE9DZnhsOXUyMzRVdEFWdFhFM0dqMG9LZklvSWRqNWUwRjRLa1RkRTVB?oc=5)
 
 2026-11-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa0FwN1gteFhaTEZDM0FYNTgyeU0wTHZQWGtWVVczcDdlUkM1UndVenM1eGpiZTZEYy1iM2RxTHQ3cl9WV3Nzb3dxZ2Y2YlNHWGUwNHJkLXhTSk8xNWhUa0RrVWZtenB3WFZqMW1hZnFBcVJXdTF5eUR5MzR3SE9DZnhsOXUyMzRVdEFWdFhFM0dqMG9LZklvSWRqNWUwRjRLa1RkRTVB?oc=5)
 
@@ -97,6 +103,11 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa0FwN1gt
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

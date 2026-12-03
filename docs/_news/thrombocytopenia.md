@@ -1,32 +1,41 @@
 ---
 layout: default
-title: "Thrombocytopenia News"
+title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Thrombocytopenia. 1 articles, 1 related drugs."
+description: "Health news about thrombocytopenia. 1 articles, 3 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-03
 ---
 
-# Thrombocytopenia News
+# thrombocytopenia News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Thrombocytopenia?">
-<strong>Thrombocytopenia</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about thrombocytopenia?">
+<strong>thrombocytopenia</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Thrombocytopenia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thrombocytopenia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
 <li><a href="{{ '/drugs/ripasudil/' | relative_url }}">Ripasudil</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/eltrombopag/' | relative_url }}">Eltrombopag</a></li>
 </ul>
 </div>
 

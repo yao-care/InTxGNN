@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-03
 ---
 
 # Ranibizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ranibizumab?">
-<strong>Ranibizumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ranibizumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,23 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Evidential deep learning for reliable diabetic retinopathy screening under domain shift](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
+
+2026-11-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
+
+---
 
 ### [Treatment of spontaneous hyphema in Fuch's heterochromic iridocyclitis with intravitreal anti-VEGF ranibizumab - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmxNd1hZN1lUSlFSVmE0MjNqUXRXUnlNSWxCLWQzX1lsOTRUNWJqS2lDZ2FEbmFndnFJYkJPY0dYcDlycTNaM2tPTjVmekFvZlhORTAwRFM1a2w1VTQyTWFycHM4SnVodEZGLWpHLVIwcF9XdHUwdUNZeEhxQXhUOEFnc0hzUWIzYnlXc2hjRmV4NTZ1azlva2FRYkYtOUx5ZkpXYnBzeTlzMWpNRk5sdE5OY244cjN6YUJCQWZ6WHhILTVBUnRRaVRPdmk4VFE5MXdaVkNQcWJmSDRsWU5SSU5kNGVibVdSbjhycG1IUEhfQVpzeFhhZW85clRXc3pxWTF2aTB6WGhaSFhpUmF4bVgwQkY1RmYwekcyTUcxWkM?oc=5)
 
-2026-11-22 <span class="news-drug-tag">RANIBIZUMAB</span> <span class="news-drug-tag">Ranibizumab</span>
+2026-11-22 <span class="news-drug-tag">Ranibizumab</span>
+
+<span class="news-basis">Link: “ranibizumab” → the news mentions this drug</span>
 
 Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmxNd1hZN1lUSlFSVmE0MjNqUXRXUnlNSWxCLWQzX1lsOTRUNWJqS2lDZ2FEbmFndnFJYkJPY0dYcDlycTNaM2tPTjVmekFvZlhORTAwRFM1a2w1VTQyTWFycHM4SnVodEZGLWpHLVIwcF9XdHUwdUNZeEhxQXhUOEFnc0hzUWIzYnlXc2hjRmV4NTZ1azlva2FRYkYtOUx5ZkpXYnBzeTlzMWpNRk5sdE5OY244cjN6YUJCQWZ6WHhILTVBUnRRaVRPdmk4VFE5MXdaVkNQcWJmSDRsWU5SSU5kNGVibVdSbjhycG1IUEhfQVpzeFhhZW85clRXc3pxWTF2aTB6WGhaSFhpUmF4bVgwQkY1RmYwekcyTUcxWkM?oc=5)
 
@@ -53,9 +65,41 @@ Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/r
 
 ### [Treatment of spontaneous hyphema in Fuch's heterochromic iridocyclitis with intravitreal anti-VEGF ranibizumab - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQRXVBWUxoTHgxYnY2bUJxMzlmRUtleklHNUVGUlZWLTNzNkR6ZEwzaXplTjgyRExBOEVjd1M0QjF3ZnRTeHpZcHpnRklpaFlCcUVEeFp6TnEwSXdfNmFJVk5XQXFGaGc3WjEyUVpMeHM3T1BGdEVhNHZYWG9SaEJzQ3hhRFlBSUo3a1VvenhsbzVYcjU5TzBPRzFGY0lweGFfa2VqZlNHMmJCV3pWRGFSU1hUQWtFOXJ1RzRLT1lncHVzV09XaWUwU0IzQzh6dVhtTWZYei1CSHVENjg1WXVKbXI5NElzTHJrNFhzTjcxMzA0UkJON2hwSXlyNlZSLWVnM2hucWI3RncyNE12Y1pSaFdJeHI5eERGalVrLU5fdE0?oc=5)
 
-2026-11-21 <span class="news-drug-tag">RANIBIZUMAB</span> <span class="news-drug-tag">Ranibizumab</span>
+2026-11-21 <span class="news-drug-tag">Ranibizumab</span>
+
+<span class="news-basis">Link: “ranibizumab” → the news mentions this drug</span>
 
 Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQRXVBWUxoTHgxYnY2bUJxMzlmRUtleklHNUVGUlZWLTNzNkR6ZEwzaXplTjgyRExBOEVjd1M0QjF3ZnRTeHpZcHpnRklpaFlCcUVEeFp6TnEwSXdfNmFJVk5XQXFGaGc3WjEyUVpMeHM3T1BGdEVhNHZYWG9SaEJzQ3hhRFlBSUo3a1VvenhsbzVYcjU5TzBPRzFGY0lweGFfa2VqZlNHMmJCV3pWRGFSU1hUQWtFOXJ1RzRLT1lncHVzV09XaWUwU0IzQzh6dVhtTWZYei1CSHVENjg1WXVKbXI5NElzTHJrNFhzTjcxMzA0UkJON2hwSXlyNlZSLWVnM2hucWI3RncyNE12Y1pSaFdJeHI5eERGalVrLU5fdE0?oc=5)
+
+---
+
+### [Associations between circulating neuregulin 4 and diabetic retinopathy in patients with type 2 diabetes mellitus: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
+
+2026-11-19 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
+
+---
+
+### [Barraquer Eye Hospital UAE Offers Complimentary Retinal Screenings to Mark World Diabetes Day](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
+
+2026-11-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → original (approved) indication</span>
+
+Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
+
+---
+
+### [World Diabetes Day 2026: Experts share irreversible harm pre-diabetes causes before symptoms even appear](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
+
+2026-11-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → original (approved) indication</span>
+
+Source: [Livemint](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
 
 ---
 
@@ -88,6 +132,11 @@ Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/r
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

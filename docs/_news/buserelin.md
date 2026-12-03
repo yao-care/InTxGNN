@@ -1,16 +1,246 @@
 ---
-layout: id_redirect
-permalink: /news/buserelin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Buserelin News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Buserelin. 5 predicted indications."
+permalink: /news/buserelin/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/buserelin/">
-<meta http-equiv="refresh" content="0; url=/drugs/buserelin/">
-<script>location="/drugs/buserelin/"</script>
-<a href="/drugs/buserelin/">/drugs/buserelin/</a>
-</html>
+
+# Buserelin News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Buserelin?">
+<strong>Buserelin</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Buserelin with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li>hypertrichosis (disease)</li>
+<li>Ambras type hypertrichosis universalis congenita</li>
+<li>malformation syndrome with odontal and/or periodontal component</li>
+<li>syndrome with a Dandy-Walker malformation as major feature</li>
+<li>isolated genetic hair shaft abnormality</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (16)
+
+### [Frequent night-time urination in men: When could it signal an underlying prostate problem? - The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
+
+---
+
+### [Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
+
+---
+
+### [Nickel(II) complex effects on apoptosis and caspase gene expression in prostate cancer cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
+
+---
+
+### [Turned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his - The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
+
+---
+
+### [High PSA Score Does Not Always Indicate Prostate Cancer, Experts Advise Against Panic - ETV Bharat](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEhYM3V4LVhXZ1EydnlKOXdpeFVrOFpnTXJZeHdrYWU4NnRrb1JNYk52TjE3T09WTGZWVTI4S2hBTG93MXRqbkIxMnJTQzFlM0kyYmVaOHBqdWszQzQtdmF0MzBRY210Q3FQMlpSYUY2TDF4OVJTNkZKN1dvTEpfX0NfUm0zYWVkcG1UZGdGUTJUU2JNakZ6YTdPVGRWZi1aMEE3cjRmWDhNRFctUDRLOUkzNm9NdG9sRG8tQ3RWMGF5a3lvdEFCTTJfTnpMY0nSAdQBQVVfeXFMTWt0LVF6Zk9DNHF2cTk1UzhuTGNnZ3ZHbWhzamowNE9pV0R3SkxQZDZGWEFxQ1ZFU0xtS3ZzVGRLQ21RWUlFLTZqS0ZsME5DY2FwNGJRdlI4M2xxS212ck0yV0JpdXAwcGdOM1UxX25QNzg4UHlTN2I2d3BaaDJiTmJvR01fNmw2d0ZOMXNHa1Z3Q0lZbDJ1bURob2k2cTBia2V3M0wtckplYU9BaDBMNHAyNFJRZlR5azItRlNjaVlSLUIxMjNRUVIwQ0ZoWWRKeXJxV04?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEhYM3V4LVhXZ1EydnlKOXdpeFVrOFpnTXJZeHdrYWU4NnRrb1JNYk52TjE3T09WTGZWVTI4S2hBTG93MXRqbkIxMnJTQzFlM0kyYmVaOHBqdWszQzQtdmF0MzBRY210Q3FQMlpSYUY2TDF4OVJTNkZKN1dvTEpfX0NfUm0zYWVkcG1UZGdGUTJUU2JNakZ6YTdPVGRWZi1aMEE3cjRmWDhNRFctUDRLOUkzNm9NdG9sRG8tQ3RWMGF5a3lvdEFCTTJfTnpMY0nSAdQBQVVfeXFMTWt0LVF6Zk9DNHF2cTk1UzhuTGNnZ3ZHbWhzamowNE9pV0R3SkxQZDZGWEFxQ1ZFU0xtS3ZzVGRLQ21RWUlFLTZqS0ZsME5DY2FwNGJRdlI4M2xxS212ck0yV0JpdXAwcGdOM1UxX25QNzg4UHlTN2I2d3BaaDJiTmJvR01fNmw2d0ZOMXNHa1Z3Q0lZbDJ1bURob2k2cTBia2V3M0wtckplYU9BaDBMNHAyNFJRZlR5azItRlNjaVlSLUIxMjNRUVIwQ0ZoWWRKeXJxV04?oc=5)
+
+---
+
+### [PACE-NODES Trial: Early Safety of Prostate and Pelvic Nodal SBRT in High-Risk Prostate Cancer](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
+
+---
+
+### [Review Questions Cancer Society’s Early PSA Guidance](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW9qLTNaRkZYVUdVWUtoNHRKY3ItUE5kWEI1RlVaemlPQVJEdTY0V3BMTmhZUFB2ZVJzN3pWU3k5RXJhR0FURkUzdUsyOEk1cFpQa18td3VWWUR4TVltYmI0UFdkQXdUTjJRT0tDaEN4WFVrZE40X2xPejFMWUJLMXc4V3ZQTjVaSXFUNnRPejlCQlVKVmtHR0RHM0lBSzh5WFR5Zy1OZFVhQQ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW9qLTNaRkZYVUdVWUtoNHRKY3ItUE5kWEI1RlVaemlPQVJEdTY0V3BMTmhZUFB2ZVJzN3pWU3k5RXJhR0FURkUzdUsyOEk1cFpQa18td3VWWUR4TVltYmI0UFdkQXdUTjJRT0tDaEN4WFVrZE40X2xPejFMWUJLMXc4V3ZQTjVaSXFUNnRPejlCQlVKVmtHR0RHM0lBSzh5WFR5Zy1OZFVhQQ?oc=5)
+
+---
+
+### [PSA Screening at 20 Years: Fewer Deaths, but More Overdiagnosis - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUdMaGZfSXFsOVFaQmZDVWFFYWtLLVlBOGZWVTJCM1ZJSmtNdWp2ZDY3UlVlOUhLaXVWaXJLT1hrdWxqb2pyS2pPNjFPSDg1SlZ5bUVFTk5pckZMUk1uNHlyVmQ2dGowUlo0MTc4bFg0REN5akwxVnlHYkFzREE2QU1EVUpBX0VldU14U2thaVk?oc=5)
+
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUdMaGZfSXFsOVFaQmZDVWFFYWtLLVlBOGZWVTJCM1ZJSmtNdWp2ZDY3UlVlOUhLaXVWaXJLT1hrdWxqb2pyS2pPNjFPSDg1SlZ5bUVFTk5pckZMUk1uNHlyVmQ2dGowUlo0MTc4bFg0REN5akwxVnlHYkFzREE2QU1EVUpBX0VldU14U2thaVk?oc=5)
+
+---
+
+### [AI risk classification for prostate cancer detection on MRI: Does high sensitivity tell the full story? - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE13VjBldk1sdEhFSHEyNE9DX3ZYaVFOa2pXYTFBX2gtRGdYV1JqZjhDcHRHd1pVblZkVTRpd3ppR21sVDAyNjdBQ0p4RTJ3RXZEaUM4R3NDYXQybGNRMDlsVkZmMmUwRWpPa095cw?oc=5)
+
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE13VjBldk1sdEhFSHEyNE9DX3ZYaVFOa2pXYTFBX2gtRGdYV1JqZjhDcHRHd1pVblZkVTRpd3ppR21sVDAyNjdBQ0p4RTJ3RXZEaUM4R3NDYXQybGNRMDlsVkZmMmUwRWpPa095cw?oc=5)
+
+---
+
+### [Gut-to-tumour fungal translocation drives prostate cancer progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
+
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
+
+---
+
+### [The American Cancer Society Just Issued New Guidelines For Prostate Cancer Screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4aVpCYTZub1pLbW5BYWZ6RkR4bWx6LTBFMklHcHJhWGl5Sy1IWmdDcUlnN1VaNzlUVVNPT3ctcnI5c1B3VHRCSHk5cFAtUFdtS2UtUDJiWm1rbnhNV2Z1VnNCeUZXNW5QblkwTzFFTjlrbWtFazhSREpub2prR244SlhvbUlRdEhONE5uUVNsdC1CNFJOTzBZbzBidFFhT0tGWVZIeUpadFdLNGIzQkFfdw?oc=5)
+
+2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4aVpCYTZub1pLbW5BYWZ6RkR4bWx6LTBFMklHcHJhWGl5Sy1IWmdDcUlnN1VaNzlUVVNPT3ctcnI5c1B3VHRCSHk5cFAtUFdtS2UtUDJiWm1rbnhNV2Z1VnNCeUZXNW5QblkwTzFFTjlrbWtFazhSREpub2prR244SlhvbUlRdEhONE5uUVNsdC1CNFJOTzBZbzBidFFhT0tGWVZIeUpadFdLNGIzQkFfdw?oc=5)
+
+---
+
+### [ctDNA Predicts Outcomes After SBRT in Prostate Cancer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25ncGc4NFJYXzEwOEpjaDFLcHJtU0VURVJJdmtHYjd2LTlwRnBDOGpKa3UxV3FpbFBaTnV1OWNRLTl5aHlwUDd2S0ttVUZ5enByQ29UVlZjU1V6dUh3cGdsSzdYbE1yTlB2MjRPNlN6LVBhYXBIRUcxOC10WUxRNlF2aU0xMlhRZ0Q5U2pVUFU5NlZ3?oc=5)
+
+2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25ncGc4NFJYXzEwOEpjaDFLcHJtU0VURVJJdmtHYjd2LTlwRnBDOGpKa3UxV3FpbFBaTnV1OWNRLTl5aHlwUDd2S0ttVUZ5enByQ29UVlZjU1V6dUh3cGdsSzdYbE1yTlB2MjRPNlN6LVBhYXBIRUcxOC10WUxRNlF2aU0xMlhRZ0Q5U2pVUFU5NlZ3?oc=5)
+
+---
+
+### [New US prostate cancer guidelines put PSA testing back in focus: What should Indian men do? - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXI4dHZHZ2xxdjUyRlc2MmZQeEtyVUxxd0djNTF2UFRmS2QzVTJTRzQ4MjBEMksxMEM2NVl1cVE2M0psd3RQRFFEb3p1dUpJb1VVRjNBSDVjYzV2UHV2aDNCSDY0N2NMTzI0T3lZU3JsVEU0Uk15d1hFWEd4U2o5anNRcXlfaDZKV0hTMlljLUx4bm1OMzBKYjlfOUJlTGwwVm1yUVh5eTNkQUw2M1pLYXZzUGN4U2R2SWVRYVNGU2wtT0tRX0pmWHc2d9IB0gFBVV95cUxNNUdQSzdHTWZ5akVTRXF6QUtRaGptMTlpOGUtbnpFbUJCNmdlRDRSOUttQWh2dWtGWWpCUXVyN1JOd2tlcXRpRU9FeUlzQlRjTzBnZjI5RWNvdTlrSFRibmhGa3A4ekt0Y3FUX2UxTnZ1aHVKdndvbnpKX3pUUVY2OW5fNEQ3cVVZeThOV1d6MkF6THZOaWkxY29QNXRibEw2aGlRZERoOE9NODBER1EwYmFuRjlodUEtSUVycHJwaTZ1MWVYSjZacHNNeGpnNlFrYVE?oc=5)
+
+2026-11-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXI4dHZHZ2xxdjUyRlc2MmZQeEtyVUxxd0djNTF2UFRmS2QzVTJTRzQ4MjBEMksxMEM2NVl1cVE2M0psd3RQRFFEb3p1dUpJb1VVRjNBSDVjYzV2UHV2aDNCSDY0N2NMTzI0T3lZU3JsVEU0Uk15d1hFWEd4U2o5anNRcXlfaDZKV0hTMlljLUx4bm1OMzBKYjlfOUJlTGwwVm1yUVh5eTNkQUw2M1pLYXZzUGN4U2R2SWVRYVNGU2wtT0tRX0pmWHc2d9IB0gFBVV95cUxNNUdQSzdHTWZ5akVTRXF6QUtRaGptMTlpOGUtbnpFbUJCNmdlRDRSOUttQWh2dWtGWWpCUXVyN1JOd2tlcXRpRU9FeUlzQlRjTzBnZjI5RWNvdTlrSFRibmhGa3A4ekt0Y3FUX2UxTnZ1aHVKdndvbnpKX3pUUVY2OW5fNEQ3cVVZeThOV1d6MkF6THZOaWkxY29QNXRibEw2aGlRZERoOE9NODBER1EwYmFuRjlodUEtSUVycHJwaTZ1MWVYSjZacHNNeGpnNlFrYVE?oc=5)
+
+---
+
+### [New Prostate Cancer Guidelines: Routine Screening Recommended From Age 50 - But Should You Start At 45?](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTURRRWpra3h1WXVjYVY1MUluLU1XZFpJS1ZvR21uUTJRZW5aN0VrcXNnMFdjTzVnbC1lRUg4NUNoWEVBM0NEcG1UZmowN1ZwYlZodUE2eElUT3ItTTZvY2Rwb0p3MHcwZjZLelpkcENaVHdUUkdjeXB2eFU2NUxkX1hNRmgzelUwYTJMcTg1b08xZVZXenJNOVZFOHFmLTNaelZxNUFHY3ltMTZsUDNqaGdoMGFVU1ZFLWpadVhtNHRCU0EtSkpLanFIenI5dVk4NkFHeExSeUt4cHhPN1Z0Wjc2em4?oc=5)
+
+2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTURRRWpra3h1WXVjYVY1MUluLU1XZFpJS1ZvR21uUTJRZW5aN0VrcXNnMFdjTzVnbC1lRUg4NUNoWEVBM0NEcG1UZmowN1ZwYlZodUE2eElUT3ItTTZvY2Rwb0p3MHcwZjZLelpkcENaVHdUUkdjeXB2eFU2NUxkX1hNRmgzelUwYTJMcTg1b08xZVZXenJNOVZFOHFmLTNaelZxNUFHY3ltMTZsUDNqaGdoMGFVU1ZFLWpadVhtNHRCU0EtSkpLanFIenI5dVk4NkFHeExSeUt4cHhPN1Z0Wjc2em4?oc=5)
+
+---
+
+### [American Cancer Society updates prostate cancer screening guidelines - Oncology Central](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEJrVEFYb1RnLWlqdFpjMVBSTmVUbi1nQkdwd09ZZkwwaGYwTjJsbFNLcFJSXzc5ckJ1azlLdFdzQThXd3hYb2lIX3VMVEZRdURkajQ5dy1BVG9SMUFHVHl4WXN0TWhfWFZWeGFTS2s3d0JuLTJiR3d5TThyTnc0VVJqN3VucjVLM0RsWVBjb1pGTXNsWUZTV2IteG9UOGstR0JzMA?oc=5)
+
+2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Oncology Central](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEJrVEFYb1RnLWlqdFpjMVBSTmVUbi1nQkdwd09ZZkwwaGYwTjJsbFNLcFJSXzc5ckJ1azlLdFdzQThXd3hYb2lIX3VMVEZRdURkajQ5dy1BVG9SMUFHVHl4WXN0TWhfWFZWeGFTS2s3d0JuLTJiR3d5TThyTnc0VVJqN3VucjVLM0RsWVBjb1pGTXNsWUZTV2IteG9UOGstR0JzMA?oc=5)
+
+---
+
+### [Prostate cancer diagnostic test could reduce unnecessary intensive treatments - Healthcare Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGdndHdzMVBXMXRCTTFGeGgxOEkxWndPYUhFTVpVakx3dnVJWUdjSWNxU0ZtS003Zk5lZVVCakhZVzJIa1kwajVheXhOd3oxYXFBa2hrQ3pMdUQ0N0Y0Z2stdUVySDZyYkh2dWxpUzY4SER2U2s4b1BnSlZaejBXT05yQzZRdDNseUMwNWdhUDBpQkwwRk9oOUkxNUFlaTFSNGpDbjVGQ0NoU1ZaaDBhcjhOMA?oc=5)
+
+2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Healthcare Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGdndHdzMVBXMXRCTTFGeGgxOEkxWndPYUhFTVpVakx3dnVJWUdjSWNxU0ZtS003Zk5lZVVCakhZVzJIa1kwajVheXhOd3oxYXFBa2hrQ3pMdUQ0N0Y0Z2stdUVySDZyYkh2dWxpUzY4SER2U2s4b1BnSlZaejBXT05yQzZRdDNseUMwNWdhUDBpQkwwRk9oOUkxNUFlaTFSNGpDbjVGQ0NoU1ZaaDBhcjhOMA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

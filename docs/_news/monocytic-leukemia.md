@@ -1,0 +1,76 @@
+---
+layout: default
+title: "blood cancer (monocytic leukemia) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about blood cancer (monocytic leukemia). 2 articles, 17 related drugs."
+permalink: /news/monocytic-leukemia/
+last_modified_at: 2026-12-03
+---
+
+# blood cancer (monocytic leukemia) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about blood cancer (monocytic leukemia)?">
+<strong>blood cancer (monocytic leukemia)</strong> currently has <strong>2 news articles</strong> and 17 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “blood cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/anastrozole/' | relative_url }}">Anastrozole</a></li>
+<li><a href="{{ '/drugs/clofarabine/' | relative_url }}">Clofarabine</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
+<li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
+<li><a href="{{ '/drugs/ifosfamide/' | relative_url }}">Ifosfamide</a></li>
+<li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+<li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
+<li><a href="{{ '/drugs/plerixafor/' | relative_url }}">Plerixafor</a></li>
+<li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
+<li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/cladribine/' | relative_url }}">Cladribine</a></li>
+<li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
+<li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Mitoxantrone</a></li>
+<li><a href="{{ '/drugs/nilotinib/' | relative_url }}">Nilotinib</a></li>
+<li><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Ofatumumab</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [First mutations on the path to AML may arise by age 20, study finds](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
+
+2026-11-24
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
+
+---
+
+### [Leukaemia begins developing much earlier than researchers thought, shows UK study](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3Foc3F3eXhKd29FUWpqc2tvSjgwUkJIWHllcUdvcFp4WWtQcUpqQ0hKTlNJaEtWX2NrX3ZUS2tMd2dsZ3FhREtqekJUeWVwSmtHYWs5bE5zUW5HSEw3c0RFVXFaQ2RuRGF4TVFySU5VYzlVN1ZfS0VqaGpKSVI1cDVoeS1qakXSAYwBQVVfeXFMTm9sR3lNUkxDUU1aZHlqNHFReTRaMVJEcXJ2SEsyeTFMRnVWYTMzQXVaY3FlaUw2RHVzNUZRV0VHTUhNa1p6MGtvQlpGNkdwYlZpeG9ENEhKYlJRd1hqMlhKdE5kWEVJdXNZckFUODRDd1RBdFBxLTlkTk5fNjdVRTE1ZWh5NkdzRE5SaFk?oc=5)
+
+2026-11-24
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3Foc3F3eXhKd29FUWpqc2tvSjgwUkJIWHllcUdvcFp4WWtQcUpqQ0hKTlNJaEtWX2NrX3ZUS2tMd2dsZ3FhREtqekJUeWVwSmtHYWs5bE5zUW5HSEw3c0RFVXFaQ2RuRGF4TVFySU5VYzlVN1ZfS0VqaGpKSVI1cDVoeS1qakXSAYwBQVVfeXFMTm9sR3lNUkxDUU1aZHlqNHFReTRaMVJEcXJ2SEsyeTFMRnVWYTMzQXVaY3FlaUw2RHVzNUZRV0VHTUhNa1p6MGtvQlpGNkdwYlZpeG9ENEhKYlJRd1hqMlhKdE5kWEVJdXNZckFUODRDd1RBdFBxLTlkTk5fNjdVRTE1ZWh5NkdzRE5SaFk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

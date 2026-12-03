@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 24 articles, 15 related drugs."
+description: "Health news about stroke. 20 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>24 news articles</strong> and 15 related drugs.
+<strong>stroke</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,42 +23,20 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/alteplase/' | relative_url }}">ALTEPLASE</a></li>
-<li><a href="{{ '/drugs/pravastatin/' | relative_url }}">PRAVASTATIN</a></li>
-<li><a href="{{ '/drugs/ramipril/' | relative_url }}">RAMIPRIL</a></li>
-<li><a href="{{ '/drugs/amlodipine/' | relative_url }}">AMLODIPINE</a></li>
-<li><a href="{{ '/drugs/simvastatin/' | relative_url }}">SIMVASTATIN</a></li>
-<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">TELMISARTAN</a></li>
-<li><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ATORVASTATIN</a></li>
-<li><a href="{{ '/drugs/rosuvastatin/' | relative_url }}">ROSUVASTATIN</a></li>
-<li><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">ISOXSUPRINE</a></li>
-<li><a href="{{ '/drugs/edaravone/' | relative_url }}">EDARAVONE</a></li>
-<li><a href="{{ '/drugs/digoxin/' | relative_url }}">Digoxin</a></li>
-<li><a href="{{ '/drugs/diltiazem/' | relative_url }}">Diltiazem</a></li>
-<li><a href="{{ '/drugs/dipyridamole/' | relative_url }}">Dipyridamole</a></li>
-<li><a href="{{ '/drugs/dronedarone/' | relative_url }}">Dronedarone</a></li>
-<li><a href="{{ '/drugs/sotalol/' | relative_url }}">Sotalol</a></li>
+<li><a href="{{ '/drugs/flecainide/' | relative_url }}">Flecainide</a></li>
 </ul>
 </div>
 
-## Related News (24)
+## Related News (20)
 
 ### [BE-FAST Initiative Promotes Stroke Awareness in Mysuru - India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5)
 
 2026-11-30
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5)
-
----
-
-### [Nature’s health warning](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5)
-
-2026-11-30
-
-Source: [BusinessLine](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmdnS3BTSFktU05lZlBoOXVWbUk3eUVDT0VZbjVjbWxiSEFZSFowQTAzWDA1eWQwRUZZY243bUt6Vjl4MFdPYm0xRS1oUllhNEpLOUFJcTl1X3BHeHRUakxDMzJnMHBCQ2VDeW83ZEV0SFdLVHE5azhZMVl4LVJ1LXktcFVRbG9xQzcxenE2dzBUSkt0Qkx6btIBnwFBVV95cUxQdVBjUk1kS2tDZHdoVnNHNVN4NEhVS1ZCd3Q2S3NIQXdJN1lpc1dUcHlQS3VldXo4U212eG55ZmhDZ0s4bmFGd21YV3lnVHowVzBxTnNwODQwcVlpSW0xTGo5Sm9pZU8za25UV3RWc2xmM25rRkxJcWpxSHRxcG4xb0F5RGdEbGwxLWtBR0RVM2R5bGlUVG0yWmtmSUJXN3M?oc=5)
 
 ---
 
@@ -142,14 +120,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnZOVzB4
 
 ---
 
-### [Winter heart health: Cardiologist explains why cold mornings increase heart attack risk and what precautions you should take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
-
-2026-11-20
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
-
----
-
 ### [Recovery of stimulation-evoked synchronization in post-stroke brain networks - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KY21MUHRHcWdEcndGMFRZVTJNNEFEY3F5RmxBSGlRN1RZamV0eGZMTWtkSHdLQ1I1S2hFVGxrVjFOaE80dkNPX1JoNmpiTDY4bndRZXFrXzU0UnlVMHRzMURUMThRdw?oc=5)
 
 2026-11-19
@@ -166,27 +136,11 @@ Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YU
 
 ---
 
-### [Can Older Adults Safely Stop Taking Statins?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnVKR0JsWU9HZEFvY3d0cjY2bkNpdU9XeE93cXJQOUJLUjJmcTJmV01ObloxSElCdkdSU2NnNWVCaUJrbWdTVXlRel9HZk5ydjhXXzRUbDB2VjdWNFppdlQ5cXFDRG9aUXIwV1didzF1dDNFVF9VSkVVVG5hTWF0Ty1ORl84RFFicmZHOURPR1d0YXJ1VlhyWXJlaG56S2NHVjN1M1NvVjM?oc=5)
-
-2026-11-19
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnVKR0JsWU9HZEFvY3d0cjY2bkNpdU9XeE93cXJQOUJLUjJmcTJmV01ObloxSElCdkdSU2NnNWVCaUJrbWdTVXlRel9HZk5ydjhXXzRUbDB2VjdWNFppdlQ5cXFDRG9aUXIwV1didzF1dDNFVF9VSkVVVG5hTWF0Ty1ORl84RFFicmZHOURPR1d0YXJ1VlhyWXJlaG56S2NHVjN1M1NvVjM?oc=5)
-
----
-
 ### [Regular Bedtimes May Reduce CV Risk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNHcjVpQ2w3SXJXZFdlTXR1VUR2TFZLOXl3UGk1OUJfNUhKek1HaTFPNHZiWDVPNGExazR3MWMyb2hoeHB5UEhldEQwNGlqZ0dxUWJTUGVFZlN3blp2c3czbGdZeVhzYjRJOTFVRlVYVXFGV1FUcjBuSUgzNW9FOTJiTE5PbmJPX3ZkZUVNYmNLSVV6Q3lhejJOMlpYdWhNM1MzNXlGdkxPZw?oc=5)
 
 2026-11-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNHcjVpQ2w3SXJXZFdlTXR1VUR2TFZLOXl3UGk1OUJfNUhKek1HaTFPNHZiWDVPNGExazR3MWMyb2hoeHB5UEhldEQwNGlqZ0dxUWJTUGVFZlN3blp2c3czbGdZeVhzYjRJOTFVRlVYVXFGV1FUcjBuSUgzNW9FOTJiTE5PbmJPX3ZkZUVNYmNLSVV6Q3lhejJOMlpYdWhNM1MzNXlGdkxPZw?oc=5)
-
----
-
-### [Winter and diabetes: How cold weather can disrupt blood sugar, circulation and foot health in older adults - The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
-
-2026-11-18
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 6 articles, 2 related drugs."
+description: "Health news about schizophrenia. 6 articles, 13 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>schizophrenia</strong> currently has <strong>6 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,29 @@ This page brings together the latest health news about “schizophrenia” and l
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
 <li><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Bromocriptine</a></li>
+<li><a href="{{ '/drugs/pramipexole/' | relative_url }}">Pramipexole</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/selegiline/' | relative_url }}">Selegiline</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/blonanserin/' | relative_url }}">Blonanserin</a></li>
+<li><a href="{{ '/drugs/chlorpromazine/' | relative_url }}">Chlorpromazine</a></li>
+<li><a href="{{ '/drugs/flupentixol/' | relative_url }}">Flupentixol</a></li>
+<li><a href="{{ '/drugs/paliperidone/' | relative_url }}">Paliperidone</a></li>
+<li><a href="{{ '/drugs/prochlorperazine/' | relative_url }}">Prochlorperazine</a></li>
+<li><a href="{{ '/drugs/quetiapine/' | relative_url }}">Quetiapine</a></li>
+<li><a href="{{ '/drugs/sulpiride/' | relative_url }}">Sulpiride</a></li>
+<li><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">Trifluoperazine</a></li>
 </ul>
 </div>
 

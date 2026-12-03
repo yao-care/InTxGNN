@@ -3,9 +3,9 @@ layout: default
 title: "liver cancer (liver sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver cancer (liver sarcoma). 5 articles, 1 related drugs."
+description: "Health news about liver cancer (liver sarcoma). 5 articles, 4 related drugs."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-03
 ---
 
 # liver cancer (liver sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about liver cancer (liver sarcoma)?">
-<strong>liver cancer (liver sarcoma)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>liver cancer (liver sarcoma)</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,10 +23,13 @@ This page brings together the latest health news about “liver cancer” and li
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/cladribine/' | relative_url }}">Cladribine</a></li>
 <li><a href="{{ '/drugs/dactinomycin/' | relative_url }}">Dactinomycin</a></li>
+<li><a href="{{ '/drugs/fluorouracil/' | relative_url }}">Fluorouracil</a></li>
+<li><a href="{{ '/drugs/vinblastine/' | relative_url }}">Vinblastine</a></li>
 </ul>
 </div>
 

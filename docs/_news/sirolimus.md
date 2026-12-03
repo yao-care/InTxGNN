@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sirolimus. 6 predicted indications."
 permalink: /news/sirolimus/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-03
 ---
 
 # Sirolimus News
@@ -42,7 +42,9 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 
 ### [Topical Sirolimus Shows Promise in Darier Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxNelBFQVFsR0JqMU9YY3FmdTcyU01WanA3MElvcUVxSkE3QzRiUW5BaTA1ZllwSUNpZ0lVaDkzN3NLQ2lzNDJWdmlwOHpDb0dvVzRYTXRwMUZvTEE2ek0xWjVtcUIwa05GRlNIOWtZd3V3OTJsV2MtWHhmV3I1eXgySUktY2pwbV94MFVmeFRaTEVNTjBqZnNtZ2pR?oc=5)
 
-2026-11-25 <span class="news-drug-tag">SIROLIMUS</span> <span class="news-drug-tag">Sirolimus</span>
+2026-11-25 <span class="news-drug-tag">Sirolimus</span>
+
+<span class="news-basis">Link: “sirolimus” → the news mentions this drug</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxNelBFQVFsR0JqMU9YY3FmdTcyU01WanA3MElvcUVxSkE3QzRiUW5BaTA1ZllwSUNpZ0lVaDkzN3NLQ2lzNDJWdmlwOHpDb0dvVzRYTXRwMUZvTEE2ek0xWjVtcUIwa05GRlNIOWtZd3V3OTJsV2MtWHhmV3I1eXgySUktY2pwbV94MFVmeFRaTEVNTjBqZnNtZ2pR?oc=5)
 
@@ -77,6 +79,11 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxNelBFQVFsR0JqM
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

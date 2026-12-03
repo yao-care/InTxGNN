@@ -1,0 +1,70 @@
+---
+layout: default
+title: "seasonal flu (influenza) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about seasonal flu (influenza). 4 articles, 1 related drugs."
+permalink: /news/influenza/
+last_modified_at: 2026-12-03
+---
+
+# seasonal flu (influenza) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
+<strong>seasonal flu (influenza)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “seasonal flu” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/favipiravir/' | relative_url }}">Favipiravir</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Multifocal mucocutaneous herpes simplex virus type 1 infection temporally associated with seasonal influenza vaccination in a young adult without a known immunocompromising condition: A case report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
+
+2026-11-29
+
+Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
+
+---
+
+### [Pneumonia warning signs: Doctors explain early warning symptoms that can be mistaken for a common cold or seasonal flu | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
+
+2026-11-19
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
+
+---
+
+### [Older Adults Receiving High-Dose Flu Shots Show Lower Alzheimer's Risk: Study - Health and Me](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRqRWtZOUQyakdxSDgyZkpLTXJIaGhtUmZYUk1neVA3c0J0dUJQQ2RMZDl3VWs3OXlWUGZjQ0Rad3Zqa2ZZRnB2eHYtbm5oTGZDaVVKMjV3MFAzdTJOMmxKTXlsTnZmVDRPSVBfZFJQSm4yX0YteVdGeWMwblE2Y0NnOVdISjZPdXZVSjBQWGhWczhIQWZHTDloN0loZGV6QUZrbUd4UEFFTmVBaGIwYVQ2T0RFd2lDV1RiSFJyMGJXODFlRnBlTjM5SGFTUThKSnRF?oc=5)
+
+2026-11-16
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRqRWtZOUQyakdxSDgyZkpLTXJIaGhtUmZYUk1neVA3c0J0dUJQQ2RMZDl3VWs3OXlWUGZjQ0Rad3Zqa2ZZRnB2eHYtbm5oTGZDaVVKMjV3MFAzdTJOMmxKTXlsTnZmVDRPSVBfZFJQSm4yX0YteVdGeWMwblE2Y0NnOVdISjZPdXZVSjBQWGhWczhIQWZHTDloN0loZGV6QUZrbUd4UEFFTmVBaGIwYVQ2T0RFd2lDV1RiSFJyMGJXODFlRnBlTjM5SGFTUThKSnRF?oc=5)
+
+---
+
+### [Examining High-Dose Influenza Vaccination and Alzheimer Disease Risk](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVhjTUNLbkFPNnlkd0RiUU5naFJZcDY5Q3FVNjhaRjQ4dEI4VWlOemxfVWtidEJkamxUbjc0WE9LbG5sVzZvWmVWSy1ubmtGendtOFhrQ0JqcmdpZlhuaTAxTTlwdUVsbkJBVFBRYUxHUHl3Q2RPZTdZM012T1NTdlhiVnVxWURDVkZ2M19SZkZhaUw4Ry1kLThla24wZTN3?oc=5)
+
+2026-11-09
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVhjTUNLbkFPNnlkd0RiUU5naFJZcDY5Q3FVNjhaRjQ4dEI4VWlOemxfVWtidEJkamxUbjc0WE9LbG5sVzZvWmVWSy1ubmtGendtOFhrQ0JqcmdpZlhuaTAxTTlwdUVsbkJBVFBRYUxHUHl3Q2RPZTdZM012T1NTdlhiVnVxWURDVkZ2M19SZkZhaUw4Ry1kLThla24wZTN3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

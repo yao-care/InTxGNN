@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexamethasone. 9 predicted indications."
 permalink: /news/dexamethasone/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-03
 ---
 
 # Dexamethasone News
@@ -45,7 +45,9 @@ This page combines the AI-predicted indications for Dexamethasone with the lates
 
 ### [Effectiveness of Peroperative Subconjunctival Dexamethasone Alone versus Dexamethasone Plus Gentamicin in Uncomplicated Cataract Surgery - SCIRP Open Access](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2R3pNcUQwQmdVM1kwZU5kZnhUQzBpTmc0QTZJa3NIZEp3TEJVLUI2ZVVMTm9aV2FVSmZkbUhycGhRWXpJR2RtcTZlWXhjZFkwLUZlaW1idm56SUJSZG1ESkEtN1VscTM4Tlh6MWh3?oc=5)
 
-2026-11-17 <span class="news-drug-tag">DEXAMETHASONE</span> <span class="news-drug-tag">Dexamethasone</span>
+2026-11-17 <span class="news-drug-tag">Dexamethasone</span>
+
+<span class="news-basis">Link: “dexamethasone” → the news mentions this drug</span>
 
 Source: [SCIRP Open Access](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2R3pNcUQwQmdVM1kwZU5kZnhUQzBpTmc0QTZJa3NIZEp3TEJVLUI2ZVVMTm9aV2FVSmZkbUhycGhRWXpJR2RtcTZlWXhjZFkwLUZlaW1idm56SUJSZG1ESkEtN1VscTM4Tlh6MWh3?oc=5)
 
@@ -80,6 +82,11 @@ Source: [SCIRP Open Access](https://news.google.com/rss/articles/CBMibkFVX3lxTFA
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

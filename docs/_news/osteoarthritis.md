@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 9 articles, 5 related drugs."
+description: "Health news about osteoarthritis. 9 articles, 16 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>9 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,14 +23,32 @@ This page brings together the latest health news about “osteoarthritis” and 
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/azathioprine/' | relative_url }}">Azathioprine</a></li>
-<li><a href="{{ '/drugs/chromium/' | relative_url }}">Chromium</a></li>
+<li><a href="{{ '/drugs/capreomycin/' | relative_url }}">Capreomycin</a></li>
+<li><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">Cefpodoxime</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/daptomycin/' | relative_url }}">Daptomycin</a></li>
+<li><a href="{{ '/drugs/iopromide/' | relative_url }}">Iopromide</a></li>
 <li><a href="{{ '/drugs/leuprolide/' | relative_url }}">Leuprolide</a></li>
 <li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
 <li><a href="{{ '/drugs/nicorandil/' | relative_url }}">Nicorandil</a></li>
+<li><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">Sulfasalazine</a></li>
+<li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/meloxicam/' | relative_url }}">Meloxicam</a></li>
+<li><a href="{{ '/drugs/oxaceprol/' | relative_url }}">Oxaceprol</a></li>
+<li><a href="{{ '/drugs/oxaprozin/' | relative_url }}">Oxaprozin</a></li>
+<li><a href="{{ '/drugs/piroxicam/' | relative_url }}">Piroxicam</a></li>
+<li><a href="{{ '/drugs/rofecoxib/' | relative_url }}">Rofecoxib</a></li>
 </ul>
 </div>
 

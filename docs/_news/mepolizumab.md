@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mepolizumab. 5 predicted indications."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-03
 ---
 
 # Mepolizumab News
@@ -41,7 +41,9 @@ This page combines the AI-predicted indications for Mepolizumab with the latest 
 
 ### [Mepolizumab Cuts High-Dose Steroid Days in COPD](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkVubGw5cE5IZjRsWmNwMDNDaHhRZkp4VnpsdXc4UXBVTjUzUmUtNmhyWUI3Y3VkMk1IOEtmZzJoNkJKQlJQSDZ5TTZJQ1kwSFM2WGl3LTdRM2FkSlc2dXZDaWdSMy1RX0tQazBCZG1JajZkQ0E1VWN1dGlDSXU0WVZ2T1BEUS1JOVlMY1pLRzJoVWVkbmI4?oc=5)
 
-2026-11-22 <span class="news-drug-tag">MEPOLIZUMAB</span> <span class="news-drug-tag">Mepolizumab</span> <span class="news-indication-tag">COPD</span>
+2026-11-22 <span class="news-drug-tag">Mepolizumab</span>
+
+<span class="news-basis">Link: “mepolizumab” → the news mentions this drug</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkVubGw5cE5IZjRsWmNwMDNDaHhRZkp4VnpsdXc4UXBVTjUzUmUtNmhyWUI3Y3VkMk1IOEtmZzJoNkJKQlJQSDZ5TTZJQ1kwSFM2WGl3LTdRM2FkSlc2dXZDaWdSMy1RX0tQazBCZG1JajZkQ0E1VWN1dGlDSXU0WVZ2T1BEUS1JOVlMY1pLRzJoVWVkbmI4?oc=5)
 
@@ -76,6 +78,11 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkVubGw5cE5IZ
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

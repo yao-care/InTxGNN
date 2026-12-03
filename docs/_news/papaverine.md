@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-11-18
+last_modified_at: 2026-12-03
 ---
 
 # Papaverine News
@@ -46,7 +46,9 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 
 ### [Wound Healing Efficacy of Topical Papaverine Dressing in Ischemic Diabetic Foot Wounds: A Pilot Study](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUGs4Y1ZlbFIwRW91WjhtaDR6SlI3VFEweDhPb1k2M2xCc3JMekZJcW9qTTIza21EbVJKUURfeDhsV3FITWwwaGdObTVKcjUxazFCeU5zbkMxMEFROGYyc3NBaFE4TkF4T2ZobERGd24zQmgzdk5oU2tUS25FOTFJVW5GeFV3TnEzSG1UMG9BMmd3VUF5R09fTlk5QlVhaDNzVGFoNUhvWEE0ZXV6aEdVRFI3Rmhnbm04OVVqZWlYSkJBQWp5NjlnNFAtVlgtVnl3eDA0cmVR?oc=5)
 
-2026-11-18 <span class="news-drug-tag">PAPAVERINE</span> <span class="news-drug-tag">Papaverine</span>
+2026-11-18 <span class="news-drug-tag">Papaverine</span>
+
+<span class="news-basis">Link: “papaverine” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUGs4Y1ZlbFIwRW91WjhtaDR6SlI3VFEweDhPb1k2M2xCc3JMekZJcW9qTTIza21EbVJKUURfeDhsV3FITWwwaGdObTVKcjUxazFCeU5zbkMxMEFROGYyc3NBaFE4TkF4T2ZobERGd24zQmgzdk5oU2tUS25FOTFJVW5GeFV3TnEzSG1UMG9BMmd3VUF5R09fTlk5QlVhaDNzVGFoNUhvWEE0ZXV6aEdVRFI3Rmhnbm04OVVqZWlYSkJBQWp5NjlnNFAtVlgtVnl3eDA0cmVR?oc=5)
 
@@ -81,6 +83,11 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUGs4Y1ZlbF
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

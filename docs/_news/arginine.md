@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Arginine. 1 predicted indications."
 permalink: /news/arginine/
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-03
 ---
 
 # Arginine News
@@ -38,6 +38,8 @@ This page combines the AI-predicted indications for Arginine with the latest hea
 ### [Ebselen impairs biofilm-associated infections by targeting ArgR and disrupting arginine homeostasis in Gram-positive pathogens](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SEZGZTJSSFFpTHdJRkRpWnRWbGF1RnJManRZRTV5QVAzTzRiQ093V25iY3pxZGVxUEF2ZWE5YnVKai05bUE1bmw1OThzdVVOMDRiVHRWaXRoT1dUTnJz?oc=5)
 
 2026-11-16 <span class="news-drug-tag">Arginine</span>
+
+<span class="news-basis">Link: “arginine” → the news mentions this drug</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SEZGZTJSSFFpTHdJRkRpWnRWbGF1RnJManRZRTV5QVAzTzRiQ093V25iY3pxZGVxUEF2ZWE5YnVKai05bUE1bmw1OThzdVVOMDRiVHRWaXRoT1dUTnJz?oc=5)
 
@@ -72,6 +74,11 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SEZGZTJSSF
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

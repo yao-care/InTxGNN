@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (cardiovascular) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (cardiovascular). 34 articles, 31 related drugs."
+description: "Health news about heart disease (cardiovascular). 35 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 ---
 
 # heart disease (cardiovascular) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (cardiovascular)?">
-<strong>heart disease (cardiovascular)</strong> currently has <strong>34 news articles</strong> and 31 related drugs.
+<strong>heart disease (cardiovascular)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,42 +23,30 @@ This page brings together the latest health news about “heart disease” and l
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/alteplase/' | relative_url }}">Alteplase</a></li>
-<li><a href="{{ '/drugs/atosiban/' | relative_url }}">Atosiban</a></li>
-<li><a href="{{ '/drugs/cyclandelate/' | relative_url }}">Cyclandelate</a></li>
-<li><a href="{{ '/drugs/cyproterone-acetate/' | relative_url }}">Cyproterone Acetate</a></li>
-<li><a href="{{ '/drugs/alteplase/' | relative_url }}">ALTEPLASE</a></li>
-<li><a href="{{ '/drugs/reteplase/' | relative_url }}">RETEPLASE</a></li>
-<li><a href="{{ '/drugs/tenecteplase/' | relative_url }}">TENECTEPLASE</a></li>
-<li><a href="{{ '/drugs/eptifibatide/' | relative_url }}">EPTIFIBATIDE</a></li>
-<li><a href="{{ '/drugs/pravastatin/' | relative_url }}">PRAVASTATIN</a></li>
-<li><a href="{{ '/drugs/lovastatin/' | relative_url }}">LOVASTATIN</a></li>
-<li><a href="{{ '/drugs/atenolol/' | relative_url }}">ATENOLOL</a></li>
-<li><a href="{{ '/drugs/simvastatin/' | relative_url }}">SIMVASTATIN</a></li>
-<li><a href="{{ '/drugs/verapamil/' | relative_url }}">VERAPAMIL</a></li>
-<li><a href="{{ '/drugs/lisinopril/' | relative_url }}">LISINOPRIL</a></li>
-<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">CLOPIDOGREL</a></li>
-<li><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ATORVASTATIN</a></li>
-<li><a href="{{ '/drugs/fluvastatin/' | relative_url }}">FLUVASTATIN</a></li>
-<li><a href="{{ '/drugs/rosuvastatin/' | relative_url }}">ROSUVASTATIN</a></li>
-<li><a href="{{ '/drugs/papaverine/' | relative_url }}">PAPAVERINE</a></li>
-<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">PRASUGREL</a></li>
-<li><a href="{{ '/drugs/ticagrelor/' | relative_url }}">TICAGRELOR</a></li>
-<li><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">ISOXSUPRINE</a></li>
-<li><a href="{{ '/drugs/doxapram/' | relative_url }}">Doxapram</a></li>
-<li><a href="{{ '/drugs/ebastine/' | relative_url }}">Ebastine</a></li>
-<li><a href="{{ '/drugs/isosorbide-dinitrate/' | relative_url }}">Isosorbide Dinitrate</a></li>
-<li><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">Isoxsuprine</a></li>
-<li><a href="{{ '/drugs/lubiprostone/' | relative_url }}">Lubiprostone</a></li>
-<li><a href="{{ '/drugs/propafenone/' | relative_url }}">Propafenone</a></li>
 <li><a href="{{ '/drugs/streptokinase/' | relative_url }}">Streptokinase</a></li>
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
+
+2026-12-03
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
+
+---
+
+### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+2026-12-02
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+---
 
 ### [Can BP-Lowering Treatment Benefit Low-Risk CV Patients?](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWZMYV9TZkFBSW1VMTdLN2twWEhKaVVwTnBlcFMtcFozMmFCRF9oV3VMNG81WExZei0xYmFuNERZbDJRN2xfa3pvMy1yN2FKYU4tOXY3YVV0SzEwVWJjOVB4N3lFejZlejdOQkwyemlZQzFreENPY0VQVW5LR0taRHpMSkhnRE01UEhwd0NyWm0zQ3YwanI0TmgzMm11Tk1wbEc5U2ZRcw?oc=5)
 
@@ -97,14 +85,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1lt
 2026-11-27
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2STFtM2hMdzVTQ1FvR3hKR0I2X0k3V3hWTUVUSHJ2MFhoLUNRa3dBMDFrYVVyYWphTzN4OFhiVEJUUnlWZ01kV1dlajY0QTBvSk4wUlI1d1FfOHM3RUNpS180QmVyVlNseTNsT0ZhR0k0QW5hMnBldWlQbjQ3cG5OMzkzb1lobkpRdkM4Q1hselNfWXNuaDc0dUV6bUV2SG13SmJJN2NGNkV6b0NfcVNENkJteE1HM09EdEltMHE4alJ6S0gyVE9WR2c?oc=5)
-
----
-
-### [Can Clinicians Predict Heart Attacks Decades Before?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHJObWhsSWJiWHloUDJqOW5GQ2FGRVU2U0VMcU9MVnZjMWNkSUh2ZXBhUVdEc0kzRlpYRkppODRsSDRUMEpTb0tqNUlOQkFLOFRaeE5oaWFzR0x6VWpuVjEzTElmTy1ULS1lZVdRaDh1bzZmMUE5N3doaFlhYmJiRlMzZnVEWlBWMGttb0w2R1NzM05ObGJoZ1EyOA?oc=5)
-
-2026-11-27
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHJObWhsSWJiWHloUDJqOW5GQ2FGRVU2U0VMcU9MVnZjMWNkSUh2ZXBhUVdEc0kzRlpYRkppODRsSDRUMEpTb0tqNUlOQkFLOFRaeE5oaWFzR0x6VWpuVjEzTElmTy1ULS1lZVdRaDh1bzZmMUE5N3doaFlhYmJiRlMzZnVEWlBWMGttb0w2R1NzM05ObGJoZ1EyOA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 15 articles, 2 related drugs."
+description: "Health news about malaria. 15 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>malaria</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,20 @@ This page brings together the latest health news about “malaria” and lists t
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/artemether/' | relative_url }}">Artemether</a></li>
+<li><a href="{{ '/drugs/clofazimine/' | relative_url }}">Clofazimine</a></li>
 <li><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">Nadifloxacin</a></li>
+<li><a href="{{ '/drugs/ozenoxacin/' | relative_url }}">Ozenoxacin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/quinidine/' | relative_url }}">Quinidine</a></li>
 </ul>
 </div>
 

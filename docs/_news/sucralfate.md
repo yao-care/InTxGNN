@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sucralfate. 2 predicted indications."
 permalink: /news/sucralfate/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 ---
 
 # Sucralfate News
@@ -38,7 +38,9 @@ This page combines the AI-predicted indications for Sucralfate with the latest h
 
 ### [Sucralfate Tops Nitroglycerin for Chronic Anal Fissure](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
 
-2026-11-27 <span class="news-drug-tag">SUCRALFATE</span> <span class="news-drug-tag">GLYCERIN</span> <span class="news-drug-tag">Glycerin</span> <span class="news-drug-tag">Nitroglycerin</span> <span class="news-drug-tag">Sucralfate</span>
+2026-11-27 <span class="news-drug-tag">Nitroglycerin</span> <span class="news-drug-tag">Sucralfate</span>
+
+<span class="news-basis">Link: “sucralfate” → the news mentions this drug</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
 
@@ -73,6 +75,11 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

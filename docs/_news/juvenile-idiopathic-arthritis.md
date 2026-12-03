@@ -3,9 +3,9 @@ layout: default
 title: "juvenile idiopathic arthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about juvenile idiopathic arthritis. 1 articles, 2 related drugs."
+description: "Health news about juvenile idiopathic arthritis. 1 articles, 8 related drugs."
 permalink: /news/juvenile-idiopathic-arthritis/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 # juvenile idiopathic arthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about juvenile idiopathic arthritis?">
-<strong>juvenile idiopathic arthritis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>juvenile idiopathic arthritis</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,17 @@ This page brings together the latest health news about “juvenile idiopathic ar
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/chloroquine/' | relative_url }}">Chloroquine</a></li>
 <li><a href="{{ '/drugs/diclofenac/' | relative_url }}">Diclofenac</a></li>
+<li><a href="{{ '/drugs/felbinac/' | relative_url }}">Felbinac</a></li>
+<li><a href="{{ '/drugs/indomethacin/' | relative_url }}">Indomethacin</a></li>
+<li><a href="{{ '/drugs/oxaceprol/' | relative_url }}">Oxaceprol</a></li>
+<li><a href="{{ '/drugs/piroxicam/' | relative_url }}">Piroxicam</a></li>
+<li><a href="{{ '/drugs/tramadol/' | relative_url }}">Tramadol</a></li>
+<li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
 </ul>
 </div>
 

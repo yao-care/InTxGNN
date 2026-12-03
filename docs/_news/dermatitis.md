@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 4 articles, 2 related drugs."
+description: "Health news about dermatitis. 4 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-03
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>dermatitis</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -23,11 +23,22 @@ This page brings together the latest health news about “dermatitis” and list
 </div>
 
 <div class="related-drugs-card">
-<strong>Related drug reports</strong>
-<p>The predicted indications of the following drugs may be related to this disease:</p>
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
-<li><a href="{{ '/drugs/d-glucose/' | relative_url }}">D-Glucose</a></li>
+<li><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">Hyaluronidase</a></li>
 <li><a href="{{ '/drugs/l-glutamine/' | relative_url }}">L-Glutamine</a></li>
+<li><a href="{{ '/drugs/omalizumab/' | relative_url }}">Omalizumab</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/dapsone/' | relative_url }}">Dapsone</a></li>
+<li><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">Pimecrolimus</a></li>
+<li><a href="{{ '/drugs/tacrolimus/' | relative_url }}">Tacrolimus</a></li>
 </ul>
 </div>
 

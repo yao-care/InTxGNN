@@ -1,0 +1,68 @@
+---
+layout: default
+title: "sore throat (pharyngitis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about sore throat (pharyngitis). 1 articles, 20 related drugs."
+permalink: /news/pharyngitis/
+last_modified_at: 2026-12-03
+---
+
+# sore throat (pharyngitis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
+<strong>sore throat (pharyngitis)</strong> currently has <strong>1 news articles</strong> and 20 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “sore throat” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Acetylcysteine</a></li>
+<li><a href="{{ '/drugs/cycloserine/' | relative_url }}">Cycloserine</a></li>
+<li><a href="{{ '/drugs/ipratropium/' | relative_url }}">Ipratropium</a></li>
+<li><a href="{{ '/drugs/isoprenaline/' | relative_url }}">Isoprenaline</a></li>
+<li><a href="{{ '/drugs/levosalbutamol/' | relative_url }}">Levosalbutamol</a></li>
+<li><a href="{{ '/drugs/meclizine/' | relative_url }}">Meclizine</a></li>
+<li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/ambroxol/' | relative_url }}">Ambroxol</a></li>
+<li><a href="{{ '/drugs/bacampicillin/' | relative_url }}">Bacampicillin</a></li>
+<li><a href="{{ '/drugs/codeine/' | relative_url }}">Codeine</a></li>
+<li><a href="{{ '/drugs/glycine/' | relative_url }}">Glycine</a></li>
+<li><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">Oxymetazoline</a></li>
+<li><a href="{{ '/drugs/phenylephrine/' | relative_url }}">Phenylephrine</a></li>
+<li><a href="{{ '/drugs/pseudoephedrine/' | relative_url }}">Pseudoephedrine</a></li>
+<li><a href="{{ '/drugs/xylometazoline/' | relative_url }}">Xylometazoline</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [WHO warns against antibiotic use for cold and flu | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
+
+2026-11-19
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
