@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Clofazimine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Climate change can reshape malaria risks across the Asia Pacific](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
+
+---
 
 ### [Ending malaria: Major scientific advances help reduce deaths but implementation is uneven](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
 

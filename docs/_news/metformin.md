@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [New prediction tool helps prevent diabetes-related foot complications - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc21PeFNmX01hbE5MQ2ZyQ2ZmQUd5bjRhaVBIY011ME9YeDBOQWk0VXBnd0dRd1FCeGZaR3A3akdTT0dzSWYtRExaa3hZanFzTk43dlJGNWRuV3BITXlqMndhazdMcnZ5UGxFZ3VQX0VXbHZrRHl3NkJDUFNjcnBxcEV3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc21PeFNmX01hbE5MQ2ZyQ2ZmQUd5bjRhaVBIY011ME9YeDBOQWk0VXBnd0dRd1FCeGZaR3A3akdTT0dzSWYtRExaa3hZanFzTk43dlJGNWRuV3BITXlqMndhazdMcnZ5UGxFZ3VQX0VXbHZrRHl3NkJDUFNjcnBxcEV3?oc=5)
+
+---
 
 ### [How toxic air is fueling the diabetes crisis | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzFZVEJLaUJPNjlYUmVlMW1WV2syRUtpcjU2SUxvQjBjTzdBX1NNSkF5Q2JaY3d0ZHZxMHZSVVV2UXB1TUQ2N2pzeHRxbmtpN1lTN1dyc0pvY2h5MDNXaHBrV0lnR1pYMkNpNEY1c09NSlRzRTBzMjZmQl9WWUtfZHJZUEVfcWR0NEk1aXBVYTgzTzM3UWdyc2lTY3otMWgxX0F4X09VRmRTV0daaEFOU1E5cnZKUHBmdkQ0c3dR0gHDAUFVX3lxTE40MnUwWWlZNjhTVnN3cndBd3ZZTUZUVlhldWhCZGNlMTBiUHBlaG5NcTFlTkhlekZpbnRYb1JvQnVpZEhIZ3VlSXUzRm5RUmdCUnhBZnpjcWtEY2VncWpXdTNqb3ZtU19iQ1QydGdQZnlaeGlrVGlvWk5ZeDVkemRUSjZuNWxlVVBlMUtfbUdPTmJiYjBvRHpqc2VjUEdMWGl3UGJ0SGJJSFBKWkgyamh6blA0Z0ROa3JtMlJuTjlmbFVxTQ?oc=5)
 

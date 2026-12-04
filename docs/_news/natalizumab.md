@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Nanoparticle combines RNA therapy and an antioxidant to treat psoriasis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
+
+---
+
+### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [New tuberculosis vaccines: preparations and pitfalls - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
+
+2026-12-03 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
+
+---
 
 ### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 

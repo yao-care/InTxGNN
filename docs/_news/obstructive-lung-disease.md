@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 3 articles, 2 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 5 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # chronic obstructive pulmonary disease (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Derivation and Validation of the Ghosh-Pal Score: A Novel Bedside Composite Score for Predicting the Need for Invasive Mechanical Ventilation in Acute Exacerbation of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
+
+2026-12-04
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
+
+---
+
+### [Drivers of the Chronic Obstructive Pulmonary Disease Virtual](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3BIa1FiVTRjMVRZSnJvcFpKOUIxSlYzcEdWUzl6U0Z5VEpCdjlxSkRxYjA4NUZyalp1X3BUdTdQUzNRR0lsVElyM3JMelNwUkI2akR3QXcwWWM2Z01XbXpTU3VSSEJ3SUF2VFlMTW5ob2xWZFk4SEJBai1oSE1TYk5EU0g0eURFVUZySzBFci1mMFNrcnlGTG9na3o?oc=5)
+
+2026-12-03
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3BIa1FiVTRjMVRZSnJvcFpKOUIxSlYzcEdWUzl6U0Z5VEpCdjlxSkRxYjA4NUZyalp1X3BUdTdQUzNRR0lsVElyM3JMelNwUkI2akR3QXcwWWM2Z01XbXpTU3VSSEJ3SUF2VFlMTW5ob2xWZFk4SEJBai1oSE1TYk5EU0g0eURFVUZySzBFci1mMFNrcnlGTG9na3o?oc=5)
+
+---
 
 ### [Disease Activity, Clinical Control, and Stability in Chronic Obstructive Pulmonary Disease: A Critical Narrative Review for Primary Care](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5)
 

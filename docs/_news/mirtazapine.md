@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Mirtazapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Accelerated, Standard Deep TMS Show Durable 12-Month Benefit in MDD](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWFwXzhLRDQzMWFQQ1JqUWMwd1BKanMtclphX0JFVVJYb3dCd2FtcXMyRXZjUWZLX2xFM3pMc0N3V0dRcWpDYlZoWlQ1OTlzT3dMMFB3dVpEZExQSXQ0VU9VR2JWUHZDRDduTE04VDduUGxENFZxTmdKR2FULWxpa253OEtNc3MyYjQ2Ym1Ral8?oc=5)
+
+2026-12-04 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWFwXzhLRDQzMWFQQ1JqUWMwd1BKanMtclphX0JFVVJYb3dCd2FtcXMyRXZjUWZLX2xFM3pMc0N3V0dRcWpDYlZoWlQ1OTlzT3dMMFB3dVpEZExQSXQ0VU9VR2JWUHZDRDduTE04VDduUGxENFZxTmdKR2FULWxpa253OEtNc3MyYjQ2Ym1Ral8?oc=5)
+
+---
+
+### [Across 16 countries and nearly 340,000 observations, memory in people aged 45 to 65 improved with each ge - The Times of India](https://news.google.com/rss/articles/CBMiggNBVV95cUxPNHdLTlV6cVR0RVVIYlZodGlvcWdXYmh6QU9uenVEQ0cwY1N6Z0tQT2NjZlhrS2JjQTlhX19lUEs3Nk9xbEN1SFVYb192Y3VWSUFISEQ4ZWQ3bDVia1NEaUYtcFQtWS1WYU5HQUg0TUtKMmxKTlVHZ2V4cTRfaVBPV2JLdDFVaFpvVnVrdlljMzh6ODFvQk44RkdOemsxaVlWcGFxOE1ick96TENSZlFUZ3BXbEJtbjJJd2hsZlpBd1preFMxSzlhOVYzTnFiM2Rka081NWJoWlJFVWp4Vmo4UC1RRGIyT1RJdGFWZklSVnktcnlLUVpEdWFqaTBlOUFFOG1XbXpMQk5XRThKZFdoRjhraWtWM1IyZ3lzVXFIQzBzNEdva1ZIaTQzdWh2dDdFSjVwQWpfZWozbVlobklTYlQtcnF4Znh5MWstZ2xRZ2xIVjE3WE9MeVhDN0xPN290cldUWGoxYVRVSWxsa242d0s0MmpqaWhSeWVDT1hyMHQxZ9IBhwNBVV95cUxPSVczajRfb21FOW9fYWlZQ1pQTHBCZnNrS2lVcVY3UFZtMDM5QWZGMm1RQWFPNU9mYWJvb0g1dWp4RWVLNXNVYzdKdk01N21JOWpIamlSZDBEOG9KcGFwSzlwa3lLMGc5eHhRTGhNbDVqcW90VDVXdHBFX0RtUTJQXzNSdGtMYWZRc3BMNFJIX0QyMUs1QjA1dW5DR0psQ184Y0VGdzdFMUZpQndYMjB1X1gxdzNfQ2FKMWxmWnhTS3JPWThFaERaRXh2SUVocVRYSGh2M0xEeFFoY2RGekptWnBSLUdEN19JcEw1WmhVOWYzNnlNb3lfcE4zLW11VzVhLUxPZ3JiOFFtSjNoeFhHanprQXNOTjNnLTQ1VmJuZmsyVHVQUEhGUktrUTdvdkNCb1NtSlF5MFZVRkx3RkdBWmNOQmJSYk96MVZWcUdILW9RNjRhbS1yZEtYMXh6LXdPaDZhbWNwcGtLRmpxTnQtYzFiU2o0bHVtSVpDd1dTLTMzdnA4b18w?oc=5)
+
+2026-12-03 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiggNBVV95cUxPNHdLTlV6cVR0RVVIYlZodGlvcWdXYmh6QU9uenVEQ0cwY1N6Z0tQT2NjZlhrS2JjQTlhX19lUEs3Nk9xbEN1SFVYb192Y3VWSUFISEQ4ZWQ3bDVia1NEaUYtcFQtWS1WYU5HQUg0TUtKMmxKTlVHZ2V4cTRfaVBPV2JLdDFVaFpvVnVrdlljMzh6ODFvQk44RkdOemsxaVlWcGFxOE1ick96TENSZlFUZ3BXbEJtbjJJd2hsZlpBd1preFMxSzlhOVYzTnFiM2Rka081NWJoWlJFVWp4Vmo4UC1RRGIyT1RJdGFWZklSVnktcnlLUVpEdWFqaTBlOUFFOG1XbXpMQk5XRThKZFdoRjhraWtWM1IyZ3lzVXFIQzBzNEdva1ZIaTQzdWh2dDdFSjVwQWpfZWozbVlobklTYlQtcnF4Znh5MWstZ2xRZ2xIVjE3WE9MeVhDN0xPN290cldUWGoxYVRVSWxsa242d0s0MmpqaWhSeWVDT1hyMHQxZ9IBhwNBVV95cUxPSVczajRfb21FOW9fYWlZQ1pQTHBCZnNrS2lVcVY3UFZtMDM5QWZGMm1RQWFPNU9mYWJvb0g1dWp4RWVLNXNVYzdKdk01N21JOWpIamlSZDBEOG9KcGFwSzlwa3lLMGc5eHhRTGhNbDVqcW90VDVXdHBFX0RtUTJQXzNSdGtMYWZRc3BMNFJIX0QyMUs1QjA1dW5DR0psQ184Y0VGdzdFMUZpQndYMjB1X1gxdzNfQ2FKMWxmWnhTS3JPWThFaERaRXh2SUVocVRYSGh2M0xEeFFoY2RGekptWnBSLUdEN19JcEw1WmhVOWYzNnlNb3lfcE4zLW11VzVhLUxPZ3JiOFFtSjNoeFhHanprQXNOTjNnLTQ1VmJuZmsyVHVQUEhGUktrUTdvdkNCb1NtSlF5MFZVRkx3RkdBWmNOQmJSYk96MVZWcUdILW9RNjRhbS1yZEtYMXh6LXdPaDZhbWNwcGtLRmpxTnQtYzFiU2o0bHVtSVpDd1dTLTMzdnA4b18w?oc=5)
+
+---
+
+### [85% of therapy clients still prefer a human therapist, yet almost half of AI users find chatbots easier to open up to](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Issuewire.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
+
+---
 
 ### [Younger Generations Have Better Brain Health - Fisher Center for Alzheimer's Research Foundation](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlZFUlQwWW03SHlycUdsdFdET1RCcVVDc21TU3U4LXJ0TnFlUTVUeDRLaHNlZll2Vk81UVp3RWYtcXhaS1Q5SjRfUEdra3BGXzN1cEE0V3hTWTlYZE5xRjdLc2hhTjBhQXBxMnZidVBlTHBCbmVKdnlXRVAxX3J2TUVVRlJOQ1FGaFBERHh6YzVRMmc?oc=5)
 

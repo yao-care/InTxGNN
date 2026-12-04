@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leucovorin. 2 predicted indications."
 permalink: /news/leucovorin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Leucovorin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
+
+---
+
+### [A Study of the Efficacy of Desidustat Versus Darbepoetin Alfa for the Treatment of Anemia in Patients With Chronic Kidney Disease on Hemodialysis](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
+
+---
 
 ### [A Study of the Efficacy of Desidustat Versus Darbepoetin Alfa for the Treatment of Anemia in Patients With Chronic Kidney Disease on Hemodialysis](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUS1JaURnUkpNeHpCak8zYWl3N1BMSm53cFlKb0l6bmJEbk5wR0piT2t4dGJzcE5ZYTRrcW1oMUhlLV9xbG5WTTl1RWc5cU40eEZNeW5WT3hhSVgyUXZZRG5HZlk1a2YxdGRtTEp1RUV6a1dNZC1penRSN2lCSmJNYTg1SVBPSTZ2eFIwRE5fLXphRmZkcEdKQ3FPS095RHVUcjFpa2tFaFpNQVNZR3A4QVFZLU9HYUd1ZlhCRkVJaTl1LWVCal9ZRVhEWjl6UVFlRnFwTjlqeFpLQmNXTGlBaUtUaUJWMGh2c3NVSGlLZzIwV1UyVm43QnFkY2FmTEdiQjF3bjFkSUFING5HRlhaamRCT1pUbEdCV015c0I0WDA2RGpmLWJsdmFRYw?oc=5)
 

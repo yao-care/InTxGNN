@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorouracil. 10 predicted indications."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Fluorouracil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorouracil?">
-<strong>Fluorouracil</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Fluorouracil</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fluorouracil with the latest
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+---
 
 ### [Machine Learning Refines Liver Cancer Risk Prediction](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFR
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
+
+---
+
+### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

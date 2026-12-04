@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
+
+---
 
 ### [Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
 

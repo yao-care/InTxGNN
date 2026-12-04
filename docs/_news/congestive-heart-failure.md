@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 4 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 5 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
+
+2026-12-04
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
+
+---
 
 ### [Pregabalin-Associated Refractory Edema Mimicking Heart Failure in an Elderly Patient With Chronic Kidney Disease: A Case Report](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUUZyNzdjZXJxTUdac01TVzFGdVlqZDhjZDU4NHFzTUgtU0FuTlZ6WUJHN2d2YTBMRFhaSVA5YUw0TjBZZnYxdW5JTlltcFd0bkdRR2RxTGtaUno1Qm96TnZBb1k4NDBwWDRqZ3RVd01vWlIxSmxZUHFxeE85dXNwNjBSRVZ1U3pyUHZrYl9iR3V2QnZMMFp4MzNPNkQzUk41QW5OU2lrVm5xRmFtQVFKYWRoV0dDd3NUc1Q2ZHpnMkVka2JJeUt1T2RsNzdIVzJMeXRqb1NRd2p2eWVRTnR3bEpiU3IyMkpnRll6dTZzdmtqNVQzYWE4MA?oc=5)
 

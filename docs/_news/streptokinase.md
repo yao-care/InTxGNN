@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Streptokinase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Streptokinase?">
-<strong>Streptokinase</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
+<strong>Streptokinase</strong> currently has <strong>43 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (43)
+
+### [Rich countries dominate clinical trials. World’s sickest populations are left out](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZalhXTXRQSUNSNTBUT0dEMm42UzNkLVBKYzdLTExQRzM4V0k0T3ZTNU9Vc3ZUWnM4azVYMVB0aXVic2hldzNZbUtRRzkxR0otaWhuaXhpQVRFUEptck1wNFRsZHUtbUw0UUFUWlItcmxfX1JQMi1PUENhWlRacHdrc2RvYldhcXRGRW11YW05T2dqbdIBngFBVV95cUxPUmIyaHVtU2VmYzF5dlVKay0zR2JGTmFKU2FpbFl1UTk2SVYxY1JnUUdCVUxiNGxCb3J4cHItV2kzRzZ0ZFVoeWRnZC02NWVjYUh4dTBrQjRLY1hMb0FEYlZ5cFd2dzVpQWg2Q3FHcjZfb3g0SlZKODlrY2FXS0J6ampUVktTeG9DRjU3UURacTJWQ21YZkNKYnNEVUM2QQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZalhXTXRQSUNSNTBUT0dEMm42UzNkLVBKYzdLTExQRzM4V0k0T3ZTNU9Vc3ZUWnM4azVYMVB0aXVic2hldzNZbUtRRzkxR0otaWhuaXhpQVRFUEptck1wNFRsZHUtbUw0UUFUWlItcmxfX1JQMi1PUENhWlRacHdrc2RvYldhcXRGRW11YW05T2dqbdIBngFBVV95cUxPUmIyaHVtU2VmYzF5dlVKay0zR2JGTmFKU2FpbFl1UTk2SVYxY1JnUUdCVUxiNGxCb3J4cHItV2kzRzZ0ZFVoeWRnZC02NWVjYUh4dTBrQjRLY1hMb0FEYlZ5cFd2dzVpQWg2Q3FHcjZfb3g0SlZKODlrY2FXS0J6ampUVktTeG9DRjU3UURacTJWQ21YZkNKYnNEVUM2QQ?oc=5)
+
+---
+
+### [GSK Starts Phase III Shingrix Cardiovascular Trial - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTY5bVNJV2Q5ZFJxbklid1UweWw2a3NleHo0dWZ4Z2Y4aVYyd0FRWEM1WmE1MWdzc05JNURmX090cnVFVjFZSEh0NW5TN1YwUE9ueHFXTXJmN3lsTTFmdUJyQTVHYWozQnNZS0p0Z0FHcXgzSHA5YTdzZkZlbXhKalJObU5nTWNh?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTY5bVNJV2Q5ZFJxbklid1UweWw2a3NleHo0dWZ4Z2Y4aVYyd0FRWEM1WmE1MWdzc05JNURmX090cnVFVjFZSEh0NW5TN1YwUE9ueHFXTXJmN3lsTTFmdUJyQTVHYWozQnNZS0p0Z0FHcXgzSHA5YTdzZkZlbXhKalJObU5nTWNh?oc=5)
+
+---
+
+### [GSK launches phase 3 trial of Shingrix vaccine against cardiovascular events](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5)
+
+---
+
+### [Blood pressure and cardiovascular risk in non-proteinuric CKD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYzAxNlptOF9CM2dkcU04U2VzZ1NtZHhEb1Q2c2hYLXZQMlVIUVR1R1dpeGJUTkVUajNacHFPcWcxeUhqdVNTMGg4a2tET1lzeXdTLUs4UFRzSkYtN0pj?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYzAxNlptOF9CM2dkcU04U2VzZ1NtZHhEb1Q2c2hYLXZQMlVIUVR1R1dpeGJUTkVUajNacHFPcWcxeUhqdVNTMGg4a2tET1lzeXdTLUs4UFRzSkYtN0pj?oc=5)
+
+---
+
+### [Q&A with Amanda Verma: When pregnancy and heart disease meet - WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
+
+---
+
+### [Lexicon Pharmaceuticals to Participate in the 23rd Global Cardiovascular Clinical Trialists (CVCT) Forum - The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
+
+---
 
 ### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
 
@@ -49,6 +109,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZV
 
 ---
 
+### [Nova Scotia Health joins the Canadian Alliance of Cardiovascular Centres - Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1E2Wnlkb01RZlRjcFFHTVJYaXpZWHNjQjZMWkR1dm96OGszdUJGQkxtVUJvVmtsX1Y5Slh5SENuYktCVXM5aFVyeVlJWWZUOEhQQWZBRjZfc1hzN1BCV2pGRk9vRWZIci1wcXV6MlYtYUpZaUFuNHA5NXE0Sk1TSnhnbXZVOFFLYWQ3amxhVll5T1lNc2ZKOVBreTlqaGVJTGxHQWhWeC1tdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1E2Wnlkb01RZlRjcFFHTVJYaXpZWHNjQjZMWkR1dm96OGszdUJGQkxtVUJvVmtsX1Y5Slh5SENuYktCVXM5aFVyeVlJWWZUOEhQQWZBRjZfc1hzN1BCV2pGRk9vRWZIci1wcXV6MlYtYUpZaUFuNHA5NXE0Sk1TSnhnbXZVOFFLYWQ3amxhVll5T1lNc2ZKOVBreTlqaGVJTGxHQWhWeC1tdw?oc=5)
+
+---
+
 ### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
@@ -56,6 +126,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZV
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+---
+
+### [Review Finds No Reliable Biomarker for Captive Great Ape Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
 
 ---
 

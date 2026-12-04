@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Favipiravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
+
+2026-12-01 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
+
+---
 
 ### [Multifocal mucocutaneous herpes simplex virus type 1 infection temporally associated with seasonal influenza vaccination in a young adult without a known immunocompromising condition: A case report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
 

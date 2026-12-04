@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (26)
+
+### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+---
+
+### [High BP, Cold Weather and Stroke : Neurologist Reveals Symptoms You Should Not Ignore](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM0d3ZnQycHJ2Q2FXOWdMdlNXMUlnSmtuVzRtbmJwblh5M2FfRGlaQmVBWGYwNXU0Um5DYU9KbGlpemFPTWdZNGE3dTF2c3BFWkh4UklJLTF4dUxzY2ljNERrT2NDLVduRnJaRlNnem1lR1lHR3ZDNmlhRjVBcTlJMWRsZHNEajEtTWFnU1Rkc2J6VEhHMGJLXzMwcnZSbEllNGJDeGM3UG5EVWVyZHVnNDJXalRJa0xxZzhDb3JscEpuN3pRejA1c0dQcjN3bkdTVnRWeGsxWC1iRTZ3U3NKbHItbmsxZTNv?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM0d3ZnQycHJ2Q2FXOWdMdlNXMUlnSmtuVzRtbmJwblh5M2FfRGlaQmVBWGYwNXU0Um5DYU9KbGlpemFPTWdZNGE3dTF2c3BFWkh4UklJLTF4dUxzY2ljNERrT2NDLVduRnJaRlNnem1lR1lHR3ZDNmlhRjVBcTlJMWRsZHNEajEtTWFnU1Rkc2J6VEhHMGJLXzMwcnZSbEllNGJDeGM3UG5EVWVyZHVnNDJXalRJa0xxZzhDb3JscEpuN3pRejA1c0dQcjN3bkdTVnRWeGsxWC1iRTZ3U3NKbHItbmsxZTNv?oc=5)
+
+---
+
+### [Every minute counts: Tamil Nadu sets 60-minute target for stroke treatment - DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGtZWjJaU0k5U1l6SVc0Y0E2cFVYWVVsbzRQN1M4ZnVUaUhnVzdzUDNmaVpUdnM1YlF6YllESUNITTlTOHp1ZTQwWU1fd09JcmtNZHBuLXlaUUZkdEt1U0gyUC05RjJGVW1hUzU4QWdLeFpWS0J2bTN6SXRPMjdfYlVTWW9iVFMxc3RvMno3b3Joa0hmN280RDlFNXlROHQ4QzBZcGNULW5QdFF5aVgw?oc=5)
+
+---
+
+### [Can Shingles Vaccination Prevent MI and Stroke? Phase 3 Trial Begins - Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2RjOGtjSnktdlE4WDROVlljeW5ib19zWmphMExHa04yZGljV1E0YUlwV0tkMjN5aGFlZm1zejNnR2Y2dm55eVMwX2tEalZ2QzJYTGwzczQ1U05YRlFjMkhISTlGY1NFOFFLLWV0U1pJOG5Kd0s5bVB5c2thMkRtLW1MemJtR1l2MjdrQ3A1Zm5WMUNyazVZbjhhRFdiRlJzVWZNWGtqc04ydw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2RjOGtjSnktdlE4WDROVlljeW5ib19zWmphMExHa04yZGljV1E0YUlwV0tkMjN5aGFlZm1zejNnR2Y2dm55eVMwX2tEalZ2QzJYTGwzczQ1U05YRlFjMkhISTlGY1NFOFFLLWV0U1pJOG5Kd0s5bVB5c2thMkRtLW1MemJtR1l2MjdrQ3A1Zm5WMUNyazVZbjhhRFdiRlJzVWZNWGtqc04ydw?oc=5)
+
+---
+
+### [Post-Stroke Lysine Lactylation Governs Context-Dependent Brain Injury and Neural Repair Pathways](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZZVkdZT2JZaFg2cklkUXNtWTF1MGVLaXBRT0doOXhtc3EtUGIwbXNWRWo5cVlQZjNZaTAwMmxsRUdFR3ZkXzd1dkZWY3hRZ0dBeWdkRWRtcWpOMGFjUTFoUXZHcGNQejNDU05Cc1I1RUxDaWlwM3VGUjRVQmVLdGtuUnBqMjRsVGhYeFVqT28yNXhEUkpYczhFQnRNNEFxemtTRTU4OEFXYkdZRnhMN1lwTlM0Q3JoUWFuXzRn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkZZVkdZT2JZaFg2cklkUXNtWTF1MGVLaXBRT0doOXhtc3EtUGIwbXNWRWo5cVlQZjNZaTAwMmxsRUdFR3ZkXzd1dkZWY3hRZ0dBeWdkRWRtcWpOMGFjUTFoUXZHcGNQejNDU05Cc1I1RUxDaWlwM3VGUjRVQmVLdGtuUnBqMjRsVGhYeFVqT28yNXhEUkpYczhFQnRNNEFxemtTRTU4OEFXYkdZRnhMN1lwTlM0Q3JoUWFuXzRn?oc=5)
+
+---
 
 ### [BE-FAST Initiative Promotes Stroke Awareness in Mysuru - India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOThQbzJOM1BwSG1qTmlCSHYtZjMyRnpPb25GOWdxdlA4LXFVQnltODNIazEtYmdmQ0RhdjRodElibzBWVUY2ZzI2clJmRzg5Rk1BeU9vZTU1azhiMm56YmFPdDZQZWkwWFRCZXB0cW5vV3ctYmFqQXV6SEVoWU9BblpfRm93b1dwMGxMOG0tRHJQVmo5ZXN6WQ?oc=5)
 
@@ -60,6 +110,16 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMimAFBVV95cU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmZkMUpqc3M0eXlVMm1YckFBWWdOQXVKbU14QTJWZHJnYlJNWC1lNkZYX01SQ0wyS1BTMERrOW1yS1Nua3dRM29tWjk4dFpVMkZqdHlxYzB6NGxMUHVGWVREYWYtQVczRzRZaWM0WHpyb016Y2ZJVmJhTzhfOEo5d29IYjNCbVFlbXNadTB3Y19CWW5rUVRFc3dWMFhqWlF0Ml9aVUpPSndSQmdPVzkxZWZ3eDFBT2trTmxlMVdhOF9DVExGSWhn0gHOAUFVX3lxTE5OS1Z4aWRmSjNWOGtfaE0ycTBQZkpRQ2U0ZWVtRzlBQ0d0MDY4cGZRdXhBVFRuUHM4el9Vb0hmU3E1cGtJdnhsQk1hVjdLNnZIOVpVckp1Z29ZZWZPT2tXZTYtdDNvT0VkWlFodFVDVGF4bGtMNFEzcEpza005eXFJZEFOUTlGNEI0Ql91VHBfdGpycDI5MXVMVWNIQUlSVTREZkhMVk96WW9RZTZWOHhEeGhzOVJGdFRDekJTd2FMcjBteDEtMzZVUFY1X3R3?oc=5)
+
+---
+
+### [Transcriptomic Analysis Identifies Microglial Subtype and Five Candidate Genes in Ischemic Stroke](https://news.google.com/rss/articles/CBMivwFBVV95cUxOazNRN1E2M2h1V3ZxYzh2SlJnSWc5TU1Rb3hFUE1PVk1TdVZ1SEYzd1ZlTlgzUDBJZFlWWlJsTTlveHNPeXNGSE9WUU9CVnhUek92YVFvbDVKR1U2WUNTZndYaC1jOFZtNVRiNnpsaVhZSUNlbzE1SFh1TFJJS0c5U2tTcjI5Znp6XzV1dElQRHhEQ1VlVG44V3N6eDBmdzhBM1ZyLXMyZkVNSzFjUkpGbHp1cGZVS2M4YmNWMzJyQQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOazNRN1E2M2h1V3ZxYzh2SlJnSWc5TU1Rb3hFUE1PVk1TdVZ1SEYzd1ZlTlgzUDBJZFlWWlJsTTlveHNPeXNGSE9WUU9CVnhUek92YVFvbDVKR1U2WUNTZndYaC1jOFZtNVRiNnpsaVhZSUNlbzE1SFh1TFJJS0c5U2tTcjI5Znp6XzV1dElQRHhEQ1VlVG44V3N6eDBmdzhBM1ZyLXMyZkVNSzFjUkpGbHp1cGZVS2M4YmNWMzJyQQ?oc=5)
 
 ---
 

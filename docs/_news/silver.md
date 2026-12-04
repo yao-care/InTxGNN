@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Silver</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh?oc=5)
+
+---
 
 ### [Silver briefly forms a rare crystal structure seen in radioactive polonium](https://news.google.com/rss/articles/CBMif0FVX3lxTE53WlAxWUFtbFVHNHhfbVg1Z0xnWXpaeEFlLVNCcWN1UVhHLUw2dy16TnE3TkhqcVRfUkpTdmhYRS0yS0kwaHdzd3BqbW90ZnpQbmhYVm1RSUFnTWRtT3o5WjBOQ1NCT0xiUzN3X3hxS2k5T1kyZzVDSzJEdzRWbmc?oc=5)
 

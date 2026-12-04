@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer (ovarian carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer (ovarian carcinoma). 8 articles, 1 related drugs."
+description: "Health news about ovarian cancer (ovarian carcinoma). 9 articles, 1 related drugs."
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ovarian cancer (ovarian carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer (ovarian carcinoma)?">
-<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Mitochondrial DNA methylation, a prognosis marker in ovarian cancer revealed through transcriptome and single-cell data](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
+
+---
 
 ### [AI Model Reads Tumor Slides to Predict Ovarian Cancer Drug Response - Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
 

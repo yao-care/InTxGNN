@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 5 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 6 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Nanoparticle combines RNA therapy and an antioxidant to treat psoriasis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
 
 2026-12-02
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
+
+---
+
+### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
 ---
 

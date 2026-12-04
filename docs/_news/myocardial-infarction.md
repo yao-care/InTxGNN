@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart attack (myocardial infarction) News"
+title: "cardiac arrest (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 12 articles, 2 related drugs."
+description: "Health news about cardiac arrest (myocardial infarction). 18 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
-# heart attack (myocardial infarction) News
+# cardiac arrest (myocardial infarction) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about cardiac arrest (myocardial infarction)?">
+<strong>cardiac arrest (myocardial infarction)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart attack” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiac arrest” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (18)
+
+### [Madan Mitra Dies Of Cardiac Arrest: Why Are Heart Check-Ups More Important After 60s?](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlHenZoWjBvRUl5c2ZsSzRuTXBUTnNJS19CZU5XdGxzR3JzOS1NQ2c4Tng5V29KZmxFaktxUUJHUG9WUHVQdHlVOVhmanEwQlpUTkotWjl6YWdwT182WUpsMUYyTTBKTUpadThuT3hUSzBuenM5c0I1T1BZLXV3NmxuekczaF8wbGJRYzJKcFI0cjd3X05aQTFZUHBQYjR6N0l0aFNOQkdESG54VFI3cDdnV1o0Tw?oc=5)
+
+2026-12-04
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlHenZoWjBvRUl5c2ZsSzRuTXBUTnNJS19CZU5XdGxzR3JzOS1NQ2c4Tng5V29KZmxFaktxUUJHUG9WUHVQdHlVOVhmanEwQlpUTkotWjl6YWdwT182WUpsMUYyTTBKTUpadThuT3hUSzBuenM5c0I1T1BZLXV3NmxuekczaF8wbGJRYzJKcFI0cjd3X05aQTFZUHBQYjR6N0l0aFNOQkdESG54VFI3cDdnV1o0Tw?oc=5)
+
+---
+
+### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+2026-12-04
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+---
+
+### [Actress Hayden Panettiere dies at 36, found in cardiac arrest - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
+
+2026-12-04
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
+
+---
+
+### [Former Bengal minister Madan Mitra dies at 72 after cardiac arrest - The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1NzdkNqN1V5bXotWnkxamkzcVFfQVkweFNWNnNRRGpsYTBBWG9NRGFBanJ1MjJQSHNRc01KSFREampkdkYwbUdvc3ZXX1Q0NHpkS1R1VU9qZTNZR0VyNHlhV2IwYTlIRTBHdUlybFM2V3B5Q3pkOWtCbDVFNURsSHNJVkYwRVlVNG40QjVKc2NLQXlEaDhpcTBrMlJSR3psTVhNeENPTEptdUlxOHI5WHBjNGxKMXZab3N2aDZ1cHdmMzQ1cmVjaw?oc=5)
+
+2026-12-04
+
+Source: [The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1NzdkNqN1V5bXotWnkxamkzcVFfQVkweFNWNnNRRGpsYTBBWG9NRGFBanJ1MjJQSHNRc01KSFREampkdkYwbUdvc3ZXX1Q0NHpkS1R1VU9qZTNZR0VyNHlhV2IwYTlIRTBHdUlybFM2V3B5Q3pkOWtCbDVFNURsSHNJVkYwRVlVNG40QjVKc2NLQXlEaDhpcTBrMlJSR3psTVhNeENPTEptdUlxOHI5WHBjNGxKMXZab3N2aDZ1cHdmMzQ1cmVjaw?oc=5)
+
+---
+
+### [Rebel TMC MLA And Ex-Bengal Minister Madan Mitra Pies Of Cardiac Arrest - Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9QWW04elAtbG1wTFZPdTFDdmZVSkZVdUhPWHJyYk1zTmh0Vkt5VjdtYUVmek1BZTZBdl9mWFNScUJhUmVEdWZtMlQ0NVV6S2h0ZHpRUGpxcUhZQzZEdWpqSTd3MnFFeWNoeEphZS1ZZVZVYktyZ3ZzMTJLS1lyYndBcXJuWHZKeHRMXzl2ajRVTDZuUm5JdVRlSVFHVUI1VXc0dWZR0gGzAUFVX3lxTE5KR2hDaHZuLUlPcWhVaXZrdzdMaFNtbXRtcktWVktBUEE0THRrR1d2Zm05UVpBYmJJVkpSTGg5VXM3ZmtZZzdHQkRrdGYzVDdaa3FlaUpSbjllalFWcTMtZ1kzTnBnN204U1ZPY2dOcFV3QnpYdXVRb01YMUowNFlpUF9oSUxqWk53QVNnMV9wdzV0TlhOUmZpWGJYbmxIMzJtLWxyQ1Nrd2ZMRklMa0FUZ0lv?oc=5)
+
+2026-12-04
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9QWW04elAtbG1wTFZPdTFDdmZVSkZVdUhPWHJyYk1zTmh0Vkt5VjdtYUVmek1BZTZBdl9mWFNScUJhUmVEdWZtMlQ0NVV6S2h0ZHpRUGpxcUhZQzZEdWpqSTd3MnFFeWNoeEphZS1ZZVZVYktyZ3ZzMTJLS1lyYndBcXJuWHZKeHRMXzl2ajRVTDZuUm5JdVRlSVFHVUI1VXc0dWZR0gGzAUFVX3lxTE5KR2hDaHZuLUlPcWhVaXZrdzdMaFNtbXRtcktWVktBUEE0THRrR1d2Zm05UVpBYmJJVkpSTGg5VXM3ZmtZZzdHQkRrdGYzVDdaa3FlaUpSbjllalFWcTMtZ1kzTnBnN204U1ZPY2dOcFV3QnpYdXVRb01YMUowNFlpUF9oSUxqWk53QVNnMV9wdzV0TlhOUmZpWGJYbmxIMzJtLWxyQ1Nrd2ZMRklMa0FUZ0lv?oc=5)
+
+---
+
+### [ST-Elevation Myocardial Infarction With Non-obstructive Coronary Arteries Complicating Newly Diagnosed Giant Cell Arteritis Despite Glucocorticoid Therapy](https://news.google.com/rss/articles/CBMingJBVV95cUxQUnRkcDVtSUlfdTdzTkNYQkJ1Tmxoa1Q1Y1lrNndKbG5qWjhvbEpNWGxXdnpTV1FtVEQ1dGtJcUdoMTZnd0NPUEU5bnJvN3EtenJMS280Sm5mNGxBRnlDWGtnbkk4bUdoWHZ3VTFLTlp0SUJ4em5pRjRTMHAwbzJPX185Zm40YkI1TDJocENKS2tKQ2lLT3d4S2ZBRm0xOWlPTGtHdmdBeG0yNmkwOWdLVlJEVFlySkU4bUFDX2tuOEVWUjFoeVozOTdWbWFWOWx6cHVId2pxX0YzMnFXX3RrWWFOdG9RR21Lc1RYVVpTdGltV2pKMl9DdVI3Nm9ZTG9yazU1QXFxU1pXbmlWU0dBTjB5VlNBZVFkTjJIb2tR?oc=5)
+
+2026-12-03
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQUnRkcDVtSUlfdTdzTkNYQkJ1Tmxoa1Q1Y1lrNndKbG5qWjhvbEpNWGxXdnpTV1FtVEQ1dGtJcUdoMTZnd0NPUEU5bnJvN3EtenJMS280Sm5mNGxBRnlDWGtnbkk4bUdoWHZ3VTFLTlp0SUJ4em5pRjRTMHAwbzJPX185Zm40YkI1TDJocENKS2tKQ2lLT3d4S2ZBRm0xOWlPTGtHdmdBeG0yNmkwOWdLVlJEVFlySkU4bUFDX2tuOEVWUjFoeVozOTdWbWFWOWx6cHVId2pxX0YzMnFXX3RrWWFOdG9RR21Lc1RYVVpTdGltV2pKMl9DdVI3Nm9ZTG9yazU1QXFxU1pXbmlWU0dBTjB5VlNBZVFkTjJIb2tR?oc=5)
+
+---
 
 ### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 

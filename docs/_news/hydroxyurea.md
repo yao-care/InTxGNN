@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Hydroxyurea News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
+
+---
+
 ### [Fred Hutch at SABCS: Leading innovation in HR+/HER2 metastatic breast cancer and helping deliver the first new endocrine therapy in more than 20 years | Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -57,6 +67,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRv
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tS2tkbUtBdnJ2VjFzc2NEUkVIOWhmSzAtTmhReE1UTjJnZnZpWkNuOUkxSkNpdjNXd2lrN1ZKSWVQM1NxakwwdGN2VnYtZ0lWYzRLUmJGbkN4cFhnMWZF?oc=5)
+
+---
+
+### [A Study of the Efficacy of Desidustat Versus Darbepoetin Alfa for the Treatment of Anemia in Patients With Chronic Kidney Disease on Hemodialysis](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbU1G
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2ZXbUc3WXFiUTJWTzZqNGVjMVA3RV9kV21zM2IzMXV6QWN0NjNSM3hvWjZtc0pVNWREMTVvMzc5NldCV0hTSFFYOUE1UEhHaHpwSzNlMmp2YS1FQ2MwOTJqNFZxRXBuR0l5Z1g1dklTVktJbWtMYmhLMjByV0hmSmYzT1hERkg0a1B1WmhIRklGWGwxZmNPWmp5ZjVMcTJfT0JwelQwSWlOMy0wNnA3VHFfbUV1UWpBWENIdFJkMkNJdWVIR3Q5TGFvcFpSbzVrY002cTFnc3hITlppWTRpeg?oc=5)
-
----
-
-### [Engineered bacteria carrying two anticancer components shrinks aggressive breast cancer in mice](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2tLdE1zTUhiZ2o2ajlmb2xMUUF3bDRuak9sQTc5TXBydFFtNE51MFFrTnBSSHVldmxFNTl2YXBZSnV2MVpoN0VxYnp2cjlUbXJ6T01FWXBHYVdWV3dBMk5ZZE5nV3VrdmJENFgxNHFvM2k3dEo0LWQ2YnhUREFON09zWjhwdHpPVlB0QzNJTnZUTl9nLUFqcXpzYVVfelk5UF90djhPbWQxVF9MWnFQQmxGTlZLdjVvaDNYTHJUS2tfUlZqbU9DUTRFaWQ1eHJycmNEdVRROXRmdkE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2tLdE1zTUhiZ2o2ajlmb2xMUUF3bDRuak9sQTc5TXBydFFtNE51MFFrTnBSSHVldmxFNTl2YXBZSnV2MVpoN0VxYnp2cjlUbXJ6T01FWXBHYVdWV3dBMk5ZZE5nV3VrdmJENFgxNHFvM2k3dEo0LWQ2YnhUREFON09zWjhwdHpPVlB0QzNJTnZUTl9nLUFqcXpzYVVfelk5UF90djhPbWQxVF9MWnFQQmxGTlZLdjVvaDNYTHJUS2tfUlZqbU9DUTRFaWQ1eHJycmNEdVRROXRmdkE?oc=5)
-
----
-
-### [A cancer vaccine made for one patient? What Hyderabad's RNA Foundry is building - India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
 
 ---
 

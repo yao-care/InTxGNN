@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mepolizumab. 5 predicted indications."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Mepolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Mepolizumab?">
-<strong>Mepolizumab</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Mepolizumab</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Mepolizumab with the latest 
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [COPD, pulmonologist Braido: "With mepolizumab exacerbations reduced by 21%" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWI0N0J2SVE4ZGo4bGN5bXFuVnA4TTJHUFdFUkVEeXA1LW9hcnlLa3FxYVQ0REZNNlV0YmV0aFV1b1lVS3hKd1kwZDA1ZFJRR0NxZm5uMWRmRGhYTnVuVDhwblpBYXB5bXQzeEk3ZFV1bDBKYnZTRExFdTRJdHNmQmVkeTY?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Mepolizumab</span>
+
+<span class="news-basis">Link: “mepolizumab” → the news mentions this drug</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWI0N0J2SVE4ZGo4bGN5bXFuVnA4TTJHUFdFUkVEeXA1LW9hcnlLa3FxYVQ0REZNNlV0YmV0aFV1b1lVS3hKd1kwZDA1ZFJRR0NxZm5uMWRmRGhYTnVuVDhwblpBYXB5bXQzeEk3ZFV1bDBKYnZTRExFdTRJdHNmQmVkeTY?oc=5)
+
+---
 
 ### [Mepolizumab Cuts High-Dose Steroid Days in COPD](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkVubGw5cE5IZjRsWmNwMDNDaHhRZkp4VnpsdXc4UXBVTjUzUmUtNmhyWUI3Y3VkMk1IOEtmZzJoNkJKQlJQSDZ5TTZJQ1kwSFM2WGl3LTdRM2FkSlc2dXZDaWdSMy1RX0tQazBCZG1JajZkQ0E1VWN1dGlDSXU0WVZ2T1BEUS1JOVlMY1pLRzJoVWVkbmI4?oc=5)
 

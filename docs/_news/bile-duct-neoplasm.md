@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 1 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 9 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,77 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (9)
+
+### [New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible | Newswise](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmdqaHRSQVlxdVdQV2c0ekI2UDdENzhmZjlURWl0RjF3RVQ4MGRocFhSenk0bktsZlI0LUw5RzNjcUllaG95LUV6ZzNoajNfd3ZDSEc5bTdsNkE0ckJkWnRFQWFteEUxeEZDNS1WVWRLY0hYV3hrT21UUWF6WW5kWU14Y1IzaWhQM2FObTR6MkpJZkxmdjZGZUNFVU1JOEIwZ3dSaTB6QVZhcUxOeG5mU25NQmhBWFhQNlpCa0NKaFRSMFFlTVo0aWpmZTVJeGvSAc8BQVVfeXFMUGZnamh0UkFZcXVXUFdnNHpCNlA3RDc4ZmY5VEVpdEYxd0VUODBkaHBYUnp5NG5LbGZSNC1MOUczY3FJZWhveS1FemczaGozX3d2Q0hHOW03bDZBNHJCZFp0RUFhbXhFMXhGQzUtVlVkS2NIWFd4a09tVFFhelluZFlNeGNSM2loUDNhTm00ejJKSWZMZnY2RmVDRVVNSThCMGd3UmkwekFWYXFMTnhuZlNuTUJoQVhYUDZaQmtDSmhUUjBRZU1aNGlqZmU1SXhr?oc=5)
+
+2026-12-04
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmdqaHRSQVlxdVdQV2c0ekI2UDdENzhmZjlURWl0RjF3RVQ4MGRocFhSenk0bktsZlI0LUw5RzNjcUllaG95LUV6ZzNoajNfd3ZDSEc5bTdsNkE0ckJkWnRFQWFteEUxeEZDNS1WVWRLY0hYV3hrT21UUWF6WW5kWU14Y1IzaWhQM2FObTR6MkpJZkxmdjZGZUNFVU1JOEIwZ3dSaTB6QVZhcUxOeG5mU25NQmhBWFhQNlpCa0NKaFRSMFFlTVo0aWpmZTVJeGvSAc8BQVVfeXFMUGZnamh0UkFZcXVXUFdnNHpCNlA3RDc4ZmY5VEVpdEYxd0VUODBkaHBYUnp5NG5LbGZSNC1MOUczY3FJZWhveS1FemczaGozX3d2Q0hHOW03bDZBNHJCZFp0RUFhbXhFMXhGQzUtVlVkS2NIWFd4a09tVFFhelluZFlNeGNSM2loUDNhTm00ejJKSWZMZnY2RmVDRVVNSThCMGd3UmkwekFWYXFMTnhuZlNuTUJoQVhYUDZaQmtDSmhUUjBRZU1aNGlqZmU1SXhr?oc=5)
+
+---
+
+### [Model favors conventional biomarker testing over sequencing in advanced intrahepatic cholangiocarcinoma](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVB1YTNKT1BQRndtTDFjNzA0SFFBOEh3a21KVjlMZWd5NHhkYUZvdGYwTmx5U2FyYkg2SHZVTnNXdmRCczdmbWhtcDROYW1DaTdvczJYbGdCcHhvWGIwemk3WldmSldGODBTY3J0WEpjbk1YenNEMmRITXVWa3lXQ2ZySHBGZVZYcXdOaURVa0RnbHlESXpfcjNvWFFzWkhQcUZMU0pER2N5ekpuemw2a25qdHFhai1kaGxhWE9zNjFoUlBHRmpZ?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVB1YTNKT1BQRndtTDFjNzA0SFFBOEh3a21KVjlMZWd5NHhkYUZvdGYwTmx5U2FyYkg2SHZVTnNXdmRCczdmbWhtcDROYW1DaTdvczJYbGdCcHhvWGIwemk3WldmSldGODBTY3J0WEpjbk1YenNEMmRITXVWa3lXQ2ZySHBGZVZYcXdOaURVa0RnbHlESXpfcjNvWFFzWkhQcUZMU0pER2N5ekpuemw2a25qdHFhai1kaGxhWE9zNjFoUlBHRmpZ?oc=5)
+
+---
+
+### [Cholangiocarcinoma Clinical Trials Update 2026: Phase-Wise](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
+
+2026-12-03
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTBuajgxYU5zRThFaTNCYU1NSlBmT2ZmcG1XRjctME1nNXdQNFBKYl91NnRYTkNLZ0tCaXZNTjltLUhGMFRvN2dzcnR0VnN6MXF4VlZaSlBNTllaRncySXQ4Q1ZTUXZvOS1tRDJLa2puWUdLRnpBUlUzdEJsS3JpclEwZnFZV0JUSG5kZjUxdlZvVmtwdnVDeg?oc=5)
+
+---
 
 ### [Stage-residual disease-free survival risk reveals prognostic heterogeneity within cTNM stages after resection of intrahepatic cholangiocarcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQYW5fcEoxRUs4dXhJc2U4SFNrbWpPbVFMbDMtUkROdnNFZWpPUlpMaWJoXzVBTWd0UDFnZUk5SG10QzdhbV9paFd4ckZhZldrUTlPellSWl90aXNjVkJz?oc=5)
 
 2026-12-03
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQYW5fcEoxRUs4dXhJc2U4SFNrbWpPbVFMbDMtUkROdnNFZWpPUlpMaWJoXzVBTWd0UDFnZUk5SG10QzdhbV9paFd4ckZhZldrUTlPellSWl90aXNjVkJz?oc=5)
+
+---
+
+### [Solute carrier family 25A18 deficiency promotes cholangiocarcinoma progression and reduces gemcitabine sensitivity by impairing transforming growth factor beta receptor 1 ubiquitination and degradation - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pV19uTUVfbkF3TE1TWmE0ekJjZzE4UmlrMUZUT3VPS0VXYlhuR2FnTGwtXzJaNHBjQzhQZjFxRk9KZ1cwdEZ6d3dMbF8wa3kwSERnMFdzTUhjUzE5cXRDR3ZLSHl4Z2daMlE?oc=5)
+
+2026-12-03
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pV19uTUVfbkF3TE1TWmE0ekJjZzE4UmlrMUZUT3VPS0VXYlhuR2FnTGwtXzJaNHBjQzhQZjFxRk9KZ1cwdEZ6d3dMbF8wa3kwSERnMFdzTUhjUzE5cXRDR3ZLSHl4Z2daMlE?oc=5)
+
+---
+
+### [Cholangiocarcinoma Market: Progress in Targeted FGFR Inhibitor Therapies Driving Future Market Developments](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0dNSUxuejBmbThPZ0oyYmhQZ3F2MFZUNDRMb093RFlwV0xkWkNKM1R2UDBybDlOZnRLZkVIbEt5VWg0aU1RZEtNdnFSbWpVRTV5NXhkVjlGOFdTclZ0TTJaM0wxSGVfZUJma0wzdjYwdXNPcmsyMlBGbWFYNWUtNHNmM1ZmZUxiQnFjMGtGU2E?oc=5)
+
+2026-12-02
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0dNSUxuejBmbThPZ0oyYmhQZ3F2MFZUNDRMb093RFlwV0xkWkNKM1R2UDBybDlOZnRLZkVIbEt5VWg0aU1RZEtNdnFSbWpVRTV5NXhkVjlGOFdTclZ0TTJaM0wxSGVfZUJma0wzdjYwdXNPcmsyMlBGbWFYNWUtNHNmM1ZmZUxiQnFjMGtGU2E?oc=5)
+
+---
+
+### [Retrospective Model Links Blood Inflammatory Indices to Intrahepatic Cholangiocarcinoma Prognosis](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2JGd2NFanZfWWhJOTZvUVhwc3F1WFQ1Z2lqa2V6UmNITGIwbG03NFRVRXAyeDEzSFJDZTdyVUF5VTNHOXUzbDREYUNaa01odWc5UzdhSk9SVDlnUDBCdUxGam82aWNqejZyNG1RM1ZLTlUyWnBrRzdnLXFjalM2QzBqTmZJOHZzRk9HcjVVZ3BxTjFsVkpURFB3LURWQzZrZzJaNk83OXo0N2dzZDVaenRoM2UzVlZOQmlYUVU5RQ?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2JGd2NFanZfWWhJOTZvUVhwc3F1WFQ1Z2lqa2V6UmNITGIwbG03NFRVRXAyeDEzSFJDZTdyVUF5VTNHOXUzbDREYUNaa01odWc5UzdhSk9SVDlnUDBCdUxGam82aWNqejZyNG1RM1ZLTlUyWnBrRzdnLXFjalM2QzBqTmZJOHZzRk9HcjVVZ3BxTjFsVkpURFB3LURWQzZrZzJaNk83OXo0N2dzZDVaenRoM2UzVlZOQmlYUVU5RQ?oc=5)
+
+---
+
+### [Editorial Synthesizes 19 Studies on Intrahepatic Cholangiocarcinoma Subtypes, Biomarkers, and Therapies](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
+
+---
+
+### ['Dream dad' who dismissed stomach pain as pulled muscle dies of bile duct cancer - Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFV2UzhudXNEOFlLaUt1QXdEMEVUODJhZEM2cVBsdVZZNFAyY01uV3hpY2lZdURoMTFrLUxPbExRSzY4SnhyZmZ1UlphazFjbFJlTnN6Z3JDNFE1OTVRSHNrbjE3VDlRaTJhTmVBdWJ5U18zbVg3bVUyeHcxTWVMTzkxQ1RvNUNfaFptT0ZGU1lWWFlCcV9uZQ?oc=5)
+
+2026-11-29
+
+Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUFV2UzhudXNEOFlLaUt1QXdEMEVUODJhZEM2cVBsdVZZNFAyY01uV3hpY2lZdURoMTFrLUxPbExRSzY4SnhyZmZ1UlphazFjbFJlTnN6Z3JDNFE1OTVRSHNrbjE3VDlRaTJhTmVBdWJ5U18zbVg3bVUyeHcxTWVMTzkxQ1RvNUNfaFptT0ZGU1lWWFlCcV9uZQ?oc=5)
 
 ---
 
