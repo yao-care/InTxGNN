@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
+
+---
+
+### [North East dad, 36, dies of meningitis days after being diagnosed with 'swimmer's ear' - Chronicle Live](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVxMmRKQ1VFVHZUQWFzTERtUmNwQk45ajg0MEl3UkZJTHlFcWs2NGU4VjBrUkE0VHpIMHIxRlFlVllkOHV6TWtaejAyRUllaU5GR3RGZUZhbGV6TlVhMnFYYUluU3FCci0tSmZ6TzZqN3FhbWR2QXdySk9zTUR0MkFfa3pmRzN4eDdia9IBkgFBVV95cUxOdUs4UHNXcWNfQU9qTlh0NE1HLUFDaFduT3VwbnJtZTBTZnBrWE5CNXdINkVQMEJibkV4dHowS2dvQzlQelNneUtoTXFTUHVla2NnMWgwNVo4OG9WVVJsZ0xIV3JtbmEtemV2T2tacERfSkUyTnQydXkxYlEwZHBSU3Z4Z0pSV0ZvNC14S2dKczNpZw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVxMmRKQ1VFVHZUQWFzTERtUmNwQk45ajg0MEl3UkZJTHlFcWs2NGU4VjBrUkE0VHpIMHIxRlFlVllkOHV6TWtaejAyRUllaU5GR3RGZUZhbGV6TlVhMnFYYUluU3FCci0tSmZ6TzZqN3FhbWR2QXdySk9zTUR0MkFfa3pmRzN4eDdia9IBkgFBVV95cUxOdUs4UHNXcWNfQU9qTlh0NE1HLUFDaFduT3VwbnJtZTBTZnBrWE5CNXdINkVQMEJibkV4dHowS2dvQzlQelNneUtoTXFTUHVla2NnMWgwNVo4OG9WVVJsZ0xIV3JtbmEtemV2T2tacERfSkUyTnQydXkxYlEwZHBSU3Z4Z0pSV0ZvNC14S2dKczNpZw?oc=5)
+
+---
 
 ### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Clomipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">nervousness</span>
+
+<span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
+
+---
+
+### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sadness</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+---
 
 ### [ADHD treatment in pregnancy not linked to autism in children, study finds](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9nVko4MS1Ebjd4SU42bDRNZG80NkNKTDBXcm1uTXhBdVJHWENONDRqTDk2ZEZoSHdTYWtlWDZlSVVEQXJ3SjJ6dVQ2dlVhRVpqcjdXNnBweTlUeEI3Vk05UDNxQS1kX0VFdWk2bGk1MkVuSEQ4ZV80SWZyZ1VKX3hGUm1OeGt6aWRXS0s4RWwyTmNmV0VWT2Rzb3ZsaWN6NlJpYXhWN1U0TEd5WWE1TVhUcTJGd042?oc=5)
 
@@ -139,6 +159,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklF
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJMLTNOcEhUc0hEWGlubUMzVGVSWG9yM2dBVkFBNktJUEEwRDdlMUdMTUd6YjVXRml3SGZsdnlhRTl6dGo0N2pBUWwxNVpmWkFDTm9ndUpGMnl0cl8zNlU3TEJSanE5ZGI2eng5d0pUQ0EwdzNrT3Y4NHpfb3hoZEpuc2V3TkZXaTNTZm5qamRob1E4R1Z3aFpOV2gxTHptY0p3ZmlhSnZqZWxzd2E1eEp4S3llWFJ1MWVHR0xhaVhqYW1Hc3VrVQ?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

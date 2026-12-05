@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <li>Hodgkins lymphoma</li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>ganglioneuroblastoma (disease)</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>ALK-positive large B-cell lymphoma</li>
 <li>adenosarcoma</li>
 <li>retroperitoneal neoplasm</li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (38)
+
+### [Enlarged lymph nodes turned out to be a symptom of advanced cancer. 2-year-old Leon is fighting stage IV neuroblastoma - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
+
+---
+
+### [Carter’s Climb for Neuroblastoma Research - Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
+
+---
+
+### [Drug Combination Shows Promise Against Neuroblastoma](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
+
+---
+
+### [A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
+
+---
 
 ### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
 

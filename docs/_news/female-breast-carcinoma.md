@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer (female breast carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer (female breast carcinoma). 34 articles, 13 related drugs."
+description: "Health news about breast cancer (female breast carcinoma). 35 articles, 13 related drugs."
 permalink: /news/female-breast-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # breast cancer (female breast carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer (female breast carcinoma)?">
-<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>34 news articles</strong> and 13 related drugs.
+<strong>breast cancer (female breast carcinoma)</strong> currently has <strong>35 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+2026-12-04
+
+Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
 
 ### [Fred Hutch at SABCS: Leading innovation in HR+/HER2 metastatic breast cancer and helping deliver the first new endocrine therapy in more than 20 years | Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
 

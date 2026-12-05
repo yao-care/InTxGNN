@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 4 articles, 3 related drugs."
+description: "Health news about obesity. 14 articles, 3 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>obesity</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,87 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (14)
+
+### [Resalis’ next-gen anti-obesity drug selectively cuts excessive fat by metabolically increasing energy consumption - The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
+
+2026-12-04
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
+
+---
+
+### [Flagship starts first-in-human trial of MC4R agonist for obesity](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
+
+2026-12-04
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
+
+---
+
+### [Why do communitarians support some public campaigns against smoking and obesity?](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
+
+2026-12-04
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
+
+---
+
+### [Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
+
+2026-12-04
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
+
+---
+
+### [Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
+
+2026-12-04
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
+
+---
+
+### [Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine - NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
+
+2026-12-04
+
+Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
+
+---
+
+### [New peptide BRP3 opens another avenue for obesity treatment - BioWorld News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBKbjhhYjIxQnlIbG1OUFpET0VqbGxNY1lCYlNKMUhIU0dTV01vU1FvQ1V0SXhfLWttOW13anRfZ1lETU40YWdONzVxa2pGc0N2OFRTX0VhODlKY201c2xrRjQzeEJqNFNhelYwQmJzSWJ3SGxiZ3ZJc3hwQ1dudlptdnpmRjdzeGVWenhNVzUzQU1pWkNMVzJRZWctWjBXdGc?oc=5)
+
+2026-12-04
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBKbjhhYjIxQnlIbG1OUFpET0VqbGxNY1lCYlNKMUhIU0dTV01vU1FvQ1V0SXhfLWttOW13anRfZ1lETU40YWdONzVxa2pGc0N2OFRTX0VhODlKY201c2xrRjQzeEJqNFNhelYwQmJzSWJ3SGxiZ3ZJc3hwQ1dudlptdnpmRjdzeGVWenhNVzUzQU1pWkNMVzJRZWctWjBXdGc?oc=5)
+
+---
+
+### [Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
+
+---
+
+### [TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
+
+2026-12-04
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
+
+---
+
+### [New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+2026-12-03
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+---
 
 ### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
 

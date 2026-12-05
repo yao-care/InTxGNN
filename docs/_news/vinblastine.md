@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,54 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <li>extrahepatic bile duct rhabdomyosarcoma</li>
 <li class="indication-matched">liver sarcoma<span class="indication-tag">📰 liver cancer</span></li>
 <li class="indication-matched">monocytic leukemia<span class="indication-tag">📰 blood cancer</span></li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>ganglioneuroblastoma (disease)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Enlarged lymph nodes turned out to be a symptom of advanced cancer. 2-year-old Leon is fighting stage IV neuroblastoma - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZlpRcVBQR2NGTnFES2lkYzFoMEJBSl90RzQ3RjQyaEJGVnFMSE1YSWVOUVNDbVg5REJITzBVSm10cWM4VjRwbFhkRWliYTVYZElWZzYxR1pTbV9QOWRGUU1QT1c0Ykk?oc=5)
+
+---
+
+### [Carter’s Climb for Neuroblastoma Research - Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
+
+---
+
+### [Drug Combination Shows Promise Against Neuroblastoma](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
+
+---
+
+### [A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
+
+---
 
 ### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 

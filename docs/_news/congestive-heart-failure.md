@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 5 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 7 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
 
 ### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
 
 2026-12-04
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
+
+---
+
+### [From Waistline to Heart: GLP-1s for Heart Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
+
+2026-12-04
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
+
+---
+
+### [Maternal Anaemia Linked to Acute Heart Failure Risk](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
+
+2026-11-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Enalaprilat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Enalaprilat?">
-<strong>Enalaprilat</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Enalaprilat</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 <p><a href="{{ '/drugs/enalaprilat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
 
 ### [IPHA supported ICHCA Congress: an effective teaching, research and networking platform advancing care in children and adolescents with hypertension worldwide - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
 
@@ -92,6 +102,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0pMa3ZpU
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzFZVEJLaUJPNjlYUmVlMW1WV2syRUtpcjU2SUxvQjBjTzdBX1NNSkF5Q2JaY3d0ZHZxMHZSVVV2UXB1TUQ2N2pzeHRxbmtpN1lTN1dyc0pvY2h5MDNXaHBrV0lnR1pYMkNpNEY1c09NSlRzRTBzMjZmQl9WWUtfZHJZUEVfcWR0NEk1aXBVYTgzTzM3UWdyc2lTY3otMWgxX0F4X09VRmRTV0daaEFOU1E5cnZKUHBmdkQ0c3dR0gHDAUFVX3lxTE40MnUwWWlZNjhTVnN3cndBd3ZZTUZUVlhldWhCZGNlMTBiUHBlaG5NcTFlTkhlekZpbnRYb1JvQnVpZEhIZ3VlSXUzRm5RUmdCUnhBZnpjcWtEY2VncWpXdTNqb3ZtU19iQ1QydGdQZnlaeGlrVGlvWk5ZeDVkemRUSjZuNWxlVVBlMUtfbUdPTmJiYjBvRHpqc2VjUEdMWGl3UGJ0SGJJSFBKWkgyamh6blA0Z0ROa3JtMlJuTjlmbFVxTQ?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

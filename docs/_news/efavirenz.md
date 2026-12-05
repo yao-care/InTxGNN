@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Efavirenz. 3 predicted indications."
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Efavirenz News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Efavirenz?">
-<strong>Efavirenz</strong> currently has <strong>18 news articles</strong>, with 3 predicted indications.
+<strong>Efavirenz</strong> currently has <strong>22 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
+
+---
 
 ### [World AIDS Day: Health Minister J P Nadda highlights over 89% decline in AIDS-related deaths since 2010 - News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnbGsxUm5GQjUtR1FaWFF1b1ljbXJFRmxJM2NJcVRpOXlGZnZ5b1ZBbzk5ejUwbkN1ZUgxSWJIMmg2TWdMeDNXVlRtNWU2c1JicXRUV3RSemhPb3JCUXI1SEJFNDJ0U1VFVkgxQ0I0SnlicGxSOWRTQmVzRmhfanNoZkhXV1JFejU4Y09rYk9aTG5MRmtpQmV3emZ1WXJJUFlZajZTXzZSMjJqZ0tGeXdycmVTVkJSbTNmMTROa0k5a0dRZnc?oc=5)
 
@@ -54,6 +64,16 @@ Source: [News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnb
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
+
+---
+
+### [HP: CUHP holds HIV awareness programme, highlights mental health and well-being - United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
 
 ---
 
@@ -167,6 +187,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cU
 
 ---
 
+### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
+
+---
+
 ### [Seminar, rally and signature campaign mark World AIDS Day - The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -184,6 +214,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cU
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [News On AIR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObklMazAzOENJeTg4YlVRVU12RzFGS0VsX2psbXI1SFBPS2JGZGVickpOSFZpNmpEUTIwdDlza2E5eXJiNlRLNTQwYTViVW5GMW90dzUyakFHUkh6UXlzT2ZJZFg0YXFqQWRUMTVDbkc0WlBDdEVhRnF0ZUlsMlZsQUdZOEp3RTBVTnpPWGo4bkV5S3VPel9pTzFMUjhSRlRjd1dmMlhmblI5S1k?oc=5)
+
+---
+
+### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
 
 ---
 

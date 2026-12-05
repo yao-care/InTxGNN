@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anxiety (anxiety disorder) News"
+title: "nervousness (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 3 articles, 11 related drugs."
+description: "Health news about nervousness (anxiety disorder). 6 articles, 11 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# anxiety (anxiety disorder) News
+# nervousness (anxiety disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>3 news articles</strong> and 11 related drugs.
+<p class="key-answer" data-question="What news is there about nervousness (anxiety disorder)?">
+<strong>nervousness (anxiety disorder)</strong> currently has <strong>6 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anxiety” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “nervousness” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -47,7 +47,31 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
+
+2026-12-04
+
+Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
+
+---
+
+### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+2026-12-03
+
+Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+---
 
 ### [Is uncertainty on the rise or are we getting bad at tolerating it? - Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
 

@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/voglibose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Voglibose News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Voglibose. 9 predicted indications."
+permalink: /news/voglibose/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/voglibose/">
-<meta http-equiv="refresh" content="0; url=/drugs/voglibose/">
-<script>location="/drugs/voglibose/"</script>
-<a href="/drugs/voglibose/">/drugs/voglibose/</a>
-</html>
+
+# Voglibose News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Voglibose?">
+<strong>Voglibose</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Voglibose with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (9)</strong>:<ul>
+<li>hypotrichosis simplex of the scalp</li>
+<li>congenital hypotrichosis milia</li>
+<li>autoimmune oophoritis</li>
+<li>diffuse alopecia areata</li>
+<li>IDDM 1</li>
+<li>Wolman disease with hypolipoproteinemia and acanthocytosis</li>
+<li>familial apolipoprotein C-II deficiency</li>
+<li>cholesteryl ester storage disease</li>
+<li>opsismodysplasia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/voglibose/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (1)
+
+### [New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

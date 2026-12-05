@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <li>panuveitis (disease)</li>
 <li>iris disease</li>
 <li>infectious anterior uveitis</li>
-<li>uveitis</li>
+<li class="indication-matched">uveitis<span class="indication-tag">📰 uveitis</span></li>
 <li>ciliary body cancer</li>
 <li>benign neoplasm of ciliary body</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
+
+2026-12-03 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
+
+---
 
 ### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 

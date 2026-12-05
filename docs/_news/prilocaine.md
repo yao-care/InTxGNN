@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li>manic bipolar affective disorder</li>
 <li>bronchitis</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li>neuralgia</li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>migraine with brainstem aura</li>
 <li>atopic eczema</li>
 <li>allergic asthma</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Dual sacral nerve stimulation eases refractory perineal postherpetic neuralgia in one patient](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXlfOURfdW5zbHprLTNIeEVWbXZKVlJpOTN1QnBvS2diNWxma2RuQ0dDVmNhbHFRcVJRZ24wbDdqeGQ3WlJlMS1qRzdCSTBCMVdCX2tfUE0wTU9NWjUwX3UwUUVpVERfb0RIaU9haVE5ekRnbFRNdkk3RUh6UjFBY3h3c2plWkVzTkNmemQxTi1vR0lLTTUwTl9QM1U3bzFCRGhERC1HZGJEN1lDZEpPUzdlaVFGdV9zOUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXlfOURfdW5zbHprLTNIeEVWbXZKVlJpOTN1QnBvS2diNWxma2RuQ0dDVmNhbHFRcVJRZ24wbDdqeGQ3WlJlMS1qRzdCSTBCMVdCX2tfUE0wTU9NWjUwX3UwUUVpVERfb0RIaU9haVE5ekRnbFRNdkk3RUh6UjFBY3h3c2plWkVzTkNmemQxTi1vR0lLTTUwTl9QM1U3bzFCRGhERC1HZGJEN1lDZEpPUzdlaVFGdV9zOUE?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+---
 
 ### [Comparative efficacy of Budesonide and Fexofenadine in seasonal allergic rhinitis: a randomized clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
 

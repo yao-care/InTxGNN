@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
 
 ### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
 
@@ -51,6 +51,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAx
 
 ---
 
+### [From Waistline to Heart: GLP-1s for Heart Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
+
+---
+
 ### [Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
 
 2026-11-29 <span class="news-indication-tag">respiratory failure</span>
@@ -58,6 +68,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAx
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
+
+---
+
+### [Maternal Anaemia Linked to Acute Heart Failure Risk](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">anaemia</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
 
 ---
 

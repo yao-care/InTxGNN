@@ -3,9 +3,9 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 16 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 18 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Preoperative Prediction of Pelvic Lymph Node Metastasis in Prostate Cancer Using Imaging-Based AI: Systematic Review and Meta-Analysis - Journal of Medical Internet Research (JMIR)](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlLTEwTmM5YmR3NlZzTC1Oc2hqcUpnWldvT0dvM3NOODUyc3RXT2F4M2xQSmpNV3ZoM0UySTh0d21ORlBoenVVSzN6YkRmalJJSHp0eldyUC1YSTg?oc=5)
+
+2026-12-04
+
+Source: [Journal of Medical Internet Research (JMIR)](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlLTEwTmM5YmR3NlZzTC1Oc2hqcUpnWldvT0dvM3NOODUyc3RXT2F4M2xQSmpNV3ZoM0UySTh0d21ORlBoenVVSzN6YkRmalJJSHp0eldyUC1YSTg?oc=5)
+
+---
+
+### [AI Could Improve Prostate Cancer Detection and Grading](https://news.google.com/rss/articles/CBMingFBVV95cUxOZmEyaWV1QVJjaWFkM0hERERDdWJ2dGtHR2dYaFgwVExrX21MNlczS0lDSVMyOUR3OThzekk5NXgtYkpIVjctV3J5Ykg2NGhnWVZmOE51MFo4VXRoQUtxbUNwQXZqLVBUNzhfY00yN2tIRlMyMzBfMlVCU2xtUzY0TzZuWEJYOFIxUHUzejNsdm8yanU2TmE3d3lBbWZPUQ?oc=5)
+
+2026-12-04
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOZmEyaWV1QVJjaWFkM0hERERDdWJ2dGtHR2dYaFgwVExrX21MNlczS0lDSVMyOUR3OThzekk5NXgtYkpIVjctV3J5Ykg2NGhnWVZmOE51MFo4VXRoQUtxbUNwQXZqLVBUNzhfY00yN2tIRlMyMzBfMlVCU2xtUzY0TzZuWEJYOFIxUHUzejNsdm8yanU2TmE3d3lBbWZPUQ?oc=5)
+
+---
 
 ### [Frequent night-time urination in men: When could it signal an underlying prostate problem? - The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
 

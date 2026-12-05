@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leucovorin. 2 predicted indications."
 permalink: /news/leucovorin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Leucovorin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
 
@@ -73,6 +73,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUS1JaURnUk
 <span class="news-basis">Link: “anemia” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
+
+---
+
+### [Maternal Anaemia Linked to Acute Heart Failure Risk](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">anaemia</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
 
 ---
 

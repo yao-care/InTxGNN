@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (cardiovascular) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (cardiovascular). 43 articles, 1 related drugs."
+description: "Health news about heart disease (cardiovascular). 45 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # heart disease (cardiovascular) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (cardiovascular)?">
-<strong>heart disease (cardiovascular)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
+<strong>heart disease (cardiovascular)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
 
 ### [Rich countries dominate clinical trials. World’s sickest populations are left out](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZalhXTXRQSUNSNTBUT0dEMm42UzNkLVBKYzdLTExQRzM4V0k0T3ZTNU9Vc3ZUWnM4azVYMVB0aXVic2hldzNZbUtRRzkxR0otaWhuaXhpQVRFUEptck1wNFRsZHUtbUw0UUFUWlItcmxfX1JQMi1PUENhWlRacHdrc2RvYldhcXRGRW11YW05T2dqbdIBngFBVV95cUxPUmIyaHVtU2VmYzF5dlVKay0zR2JGTmFKU2FpbFl1UTk2SVYxY1JnUUdCVUxiNGxCb3J4cHItV2kzRzZ0ZFVoeWRnZC02NWVjYUh4dTBrQjRLY1hMb0FEYlZ5cFd2dzVpQWg2Q3FHcjZfb3g0SlZKODlrY2FXS0J6ampUVktTeG9DRjU3UURacTJWQ21YZkNKYnNEVUM2QQ?oc=5)
 
@@ -101,6 +109,14 @@ Source: [Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 2026-12-02
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+---
+
+### [Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
+
+2026-12-02
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
 
 ---
 

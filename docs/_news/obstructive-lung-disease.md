@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 5 articles, 2 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 6 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # chronic obstructive pulmonary disease (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [North India Tops the Country for Obstructive Lung Disease, and Most People Don't Know It, Warns Doctor](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0Wi1FbndueklIMzVnOGdxTjR6aktKa2FaUFIyV2xWVEhNVDl6Qk82WEp3bG1oOGxBY2V4U2lSVXc2Nko2cEJnRm5ILVZmSXVUcmRMWURURVNrMFlyaUVfeVNJMzVTc2hVdEI2eW1FSU1rWW1BWEJ2NVZUdDlWWWlwNFUwQ3M0dnlUM2E0enB6SUY1RVRuN3BhXzVXYmZnOW9RUUMtXzd5LXhNLW82dzdoSWhZZWZBN0tOTnFYZDZSQjA4VFpPZko4V1NYVWNDNE9RNE9QSkdMbzkyb1UtcTNDSU10a3h5T3Z0ZUtIcnFrdVE?oc=5)
+
+2026-12-04
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0Wi1FbndueklIMzVnOGdxTjR6aktKa2FaUFIyV2xWVEhNVDl6Qk82WEp3bG1oOGxBY2V4U2lSVXc2Nko2cEJnRm5ILVZmSXVUcmRMWURURVNrMFlyaUVfeVNJMzVTc2hVdEI2eW1FSU1rWW1BWEJ2NVZUdDlWWWlwNFUwQ3M0dnlUM2E0enB6SUY1RVRuN3BhXzVXYmZnOW9RUUMtXzd5LXhNLW82dzdoSWhZZWZBN0tOTnFYZDZSQjA4VFpPZko4V1NYVWNDNE9RNE9QSkdMbzkyb1UtcTNDSU10a3h5T3Z0ZUtIcnFrdVE?oc=5)
+
+---
 
 ### [Derivation and Validation of the Ghosh-Pal Score: A Novel Bedside Composite Score for Predicting the Need for Invasive Mechanical Ventilation in Acute Exacerbation of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
 

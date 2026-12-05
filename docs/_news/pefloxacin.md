@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pefloxacin. 10 predicted indications."
 permalink: /news/pefloxacin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Pefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Pefloxacin?">
-<strong>Pefloxacin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Pefloxacin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pefloxacin with the latest h
 <p><a href="{{ '/drugs/pefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Discussion on age-related heart valve disease and the need for early diagnosis held in Chennai - The Hindu](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJ6cTQ0M0p4RW9rYmV4cWtya3kxak1ZZFFvb3lrcXFlU2w3eGl0X0xXOElQZ2pod1RMZmtHSHhNRTFPUmFaOHBkMkcxbmN2dzlwUUhCdWlIMF94bFI5NzJHNWhNSUMxcUZqWXgxaFZ5cWVZZi1BWUFzWGp4ZWVENHlZMzd0VzZaaHdxOUlMZnFvTUdJUklQcUtUOXJReERIeXdhazZ5N0E0dUZ2eGt4b3M0NElUNTA3Z0ZqZGphOHNlNno1LXMzLVY0dWdqUE42X0tiTzRLNzZQdGxWUDVPZzNBZFNBVjJERXNVdDNtOUvSAfcBQVVfeXFMUG1FTC1WZWdzWHozMk10NEdsWERYVkUwTTVYenp2SGlFanI0b3ZzNVBOUENodFNrQ3hKajRBc3dBcl8xTzRRUHJaS2NRaC1qZGRzcWRZN29QRHZkUERHSlZab2Q5dUQ2eXlxeHBsaWF5WnZ2Qi05cUtMMktkTHoxTHpYZmJXS1hRcjJIWFgxakZiTUNEc1dBRFFpMWtBdTViU0d4em94YWV4OVYzSmhBMWV0bTN0U2lzaWdMeU91a1dNQlIxTmV5QlAyclg5SUZ0bFNWbEt6akVWUUJqTDZMTE9QQmNIOEl0SDdONklnWWdfLTFLLWcyaw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart valve disease</span>
+
+<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJ6cTQ0M0p4RW9rYmV4cWtya3kxak1ZZFFvb3lrcXFlU2w3eGl0X0xXOElQZ2pod1RMZmtHSHhNRTFPUmFaOHBkMkcxbmN2dzlwUUhCdWlIMF94bFI5NzJHNWhNSUMxcUZqWXgxaFZ5cWVZZi1BWUFzWGp4ZWVENHlZMzd0VzZaaHdxOUlMZnFvTUdJUklQcUtUOXJReERIeXdhazZ5N0E0dUZ2eGt4b3M0NElUNTA3Z0ZqZGphOHNlNno1LXMzLVY0dWdqUE42X0tiTzRLNzZQdGxWUDVPZzNBZFNBVjJERXNVdDNtOUvSAfcBQVVfeXFMUG1FTC1WZWdzWHozMk10NEdsWERYVkUwTTVYenp2SGlFanI0b3ZzNVBOUENodFNrQ3hKajRBc3dBcl8xTzRRUHJaS2NRaC1qZGRzcWRZN29QRHZkUERHSlZab2Q5dUQ2eXlxeHBsaWF5WnZ2Qi05cUtMMktkTHoxTHpYZmJXS1hRcjJIWFgxakZiTUNEc1dBRFFpMWtBdTViU0d4em94YWV4OVYzSmhBMWV0bTN0U2lzaWdMeU91a1dNQlIxTmV5QlAyclg5SUZ0bFNWbEt6akVWUUJqTDZMTE9QQmNIOEl0SDdONklnWWdfLTFLLWcyaw?oc=5)
+
+---
 
 ### [For adults aged 45 and above: Is your age really to blame? An interventional cardiologist shares signs that could indicate serious heart valve disease | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc2RrbmRGYXZXSXdRWlRQYVh2N01uRFNBNXVnLVhVLXllQXpSTXY3ZkFmWmJURi1LV2JhY1BFN0VhcS1BQ195QU5LeHBXNjRrQXlpb0JBZ1BjekQxZHY5SDgyczZ1TGpRVkR2QlJMRTRUcFZOR290NVNheThKaWZmMEhURFJvMG1hTmhBa1dtMHNOcnZTWWlsSW9yTE1Id25YdkRtZlE1Z3pCOGZKc3BIY3ZOWXJXUVlreDQwSXpZNTl5NnFnNjBZS2ZVQ2JHNWo4bm9Sd2RjdTfSAd4BQVVfeXFMT2J2X1FEaHZiX3BTUEwwdzRRbEd3TVd5Ty0xLVQ0LVFRbUlxYmxsTGtqWG9yT0N0R0lLOXgzU3dITTkybFo3X2Y1b3ZINmtGTlRwSnFoUVoweEp4OFBxeGpIQ2E2b3RROHdBRlJjcDBObjVybjh1Um1ZdlRiUTZDM1hjQWowamZFZk9HTmJaVzY5LWp5SUdmX1BlVDN3RWZ4c1ZOMDk2TWNZUWRZZm5iNzJndHFzUlhmSHZUQmpIdUZaenN2YXdkdXJqVS13emdlOUU5bFMzNVJiRGQ1OWN3?oc=5)
 

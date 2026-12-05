@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Study Explores Vision Health Trends in Diabetes Over 2 Decades - Clinical Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxONF9GYndxN1lROThXZEFiOGtYZDRyQnkzQnZyMkNzOFkxa0t6UG1BdjdPMDNKbWZxMXh2bWdPc2V5MVFLQTNoSDg3VnRFUWZ0UzBoek5VaVdfUDlhZkFJOWw5QjM2Y3lGUVhKS2NMWXQ1c1IwbWhWWjEwc3BfdWxKV2V2V2lIZVkwQWNkS3ZOWlpLVm5TNmY5YmdWRlcxdlRhaGc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Clinical Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxONF9GYndxN1lROThXZEFiOGtYZDRyQnkzQnZyMkNzOFkxa0t6UG1BdjdPMDNKbWZxMXh2bWdPc2V5MVFLQTNoSDg3VnRFUWZ0UzBoek5VaVdfUDlhZkFJOWw5QjM2Y3lGUVhKS2NMWXQ1c1IwbWhWWjEwc3BfdWxKV2V2V2lIZVkwQWNkS3ZOWlpLVm5TNmY5YmdWRlcxdlRhaGc?oc=5)
+
+---
+
+### [New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
+
+---
 
 ### [New prediction tool helps prevent diabetes-related foot complications - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc21PeFNmX01hbE5MQ2ZyQ2ZmQUd5bjRhaVBIY011ME9YeDBOQWk0VXBnd0dRd1FCeGZaR3A3akdTT0dzSWYtRExaa3hZanFzTk43dlJGNWRuV3BITXlqMndhazdMcnZ5UGxFZ3VQX0VXbHZrRHl3NkJDUFNjcnBxcEV3?oc=5)
 

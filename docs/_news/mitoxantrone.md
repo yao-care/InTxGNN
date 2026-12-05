@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Mitoxantrone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Mitoxantrone?">
-<strong>Mitoxantrone</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Mitoxantrone</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,57 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (42)
+
+### [How One Molecule Drives Oral Cancer Spread - QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
+
+---
+
+### [Can Air Pollution Increase The Risk Of Oral Cancer? Here's What Doctors Say - Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
+
+---
+
+### [The unspoken battle: Northern Marianas confronts the human toll of oral cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [RNZ](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
+
+---
+
+### [CCA takes oral cancer fight to schools, communities to prevent future cases - Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
+
+---
+
+### [Faeth Therapeutics at Citi annual global healthcare conference: oral cancer bet - Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
+
+---
 
 ### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
 

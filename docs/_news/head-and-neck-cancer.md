@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 3 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 8 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [How One Molecule Drives Oral Cancer Spread - QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
+
+2026-12-04
+
+Source: [QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
+
+---
+
+### [Can Air Pollution Increase The Risk Of Oral Cancer? Here's What Doctors Say - Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
+
+2026-12-04
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
+
+---
+
+### [The unspoken battle: Northern Marianas confronts the human toll of oral cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
+
+2026-12-03
+
+Source: [RNZ](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
+
+---
+
+### [CCA takes oral cancer fight to schools, communities to prevent future cases - Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
+
+2026-12-03
+
+Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
+
+---
+
+### [Faeth Therapeutics at Citi annual global healthcare conference: oral cancer bet - Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
+
+2026-12-03
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
+
+---
 
 ### [Piperine induces ROS-associated mitochondrial dysfunction with differential cytotoxic potential against oral cancer and non-malignant cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mamxOZ2pxYzA2WGY5aXFObDctTUhiN2xSMlRzbFFibVl5cUh6T1hSYUhIX0lOcTNnZHlldzRTc3B0NFJBV1c0clBYWEZkNGQ4T3lYX19HaVhGU0lQSlBR?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiac arrest (myocardial infarction) News"
+title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiac arrest (myocardial infarction). 18 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 19 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# cardiac arrest (myocardial infarction) News
+# heart attack (myocardial infarction) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiac arrest (myocardial infarction)?">
-<strong>cardiac arrest (myocardial infarction)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiac arrest” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart attack” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiac arrest” and 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
 
 ### [Madan Mitra Dies Of Cardiac Arrest: Why Are Heart Check-Ups More Important After 60s?](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlHenZoWjBvRUl5c2ZsSzRuTXBUTnNJS19CZU5XdGxzR3JzOS1NQ2c4Tng5V29KZmxFaktxUUJHUG9WUHVQdHlVOVhmanEwQlpUTkotWjl6YWdwT182WUpsMUYyTTBKTUpadThuT3hUSzBuenM5c0I1T1BZLXV3NmxuekczaF8wbGJRYzJKcFI0cjd3X05aQTFZUHBQYjR6N0l0aFNOQkdESG54VFI3cDdnV1o0Tw?oc=5)
 
