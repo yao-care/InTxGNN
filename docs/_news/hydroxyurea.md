@@ -50,6 +50,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZ
 
 ---
 
+### [A drug to help keep common breast tumours at bay](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+---
+
 ### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anemia</span>
@@ -527,16 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBBTVpHNFR
 <span class="news-basis">Link: “anemia” → original (approved) indication</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMidkFVX3lxTE01N1MyS1pPS1NWb054RmVSSU5odlZQSEtGYnNlZjNWME1Vd0pXeUM1bGlfZmVTN2FEeTVKZm9Ja0pYNEwyRVRXSlJpR181NDlRU1lQUGlkUDNtZTdybFBFamZSZzdlQ1FzTG9lZUFUaEx6UGJPZXc?oc=5)
-
----
-
-### [Targeting antioxidant defenses could overcome colorectal cancer drug resistance](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
 
 ---
 

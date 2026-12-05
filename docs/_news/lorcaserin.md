@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Lorcaserin?">
-<strong>Lorcaserin</strong> currently has <strong>14 news articles</strong>, with 4 predicted indications.
+<strong>Lorcaserin</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 <p><a href="{{ '/drugs/lorcaserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [WHO issues first guidelines on Type 1 diabetes in adults: What are they, why do they matter - CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
+
+---
 
 ### [Resalis’ next-gen anti-obesity drug selectively cuts excessive fat by metabolically increasing energy consumption - The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
 

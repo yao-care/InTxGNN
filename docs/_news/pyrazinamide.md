@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [CCMB Hyderabad scientists identify new protein target to fight tuberculosis - The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
+
+---
 
 ### [New tuberculosis vaccines: preparations and pitfalls - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
 

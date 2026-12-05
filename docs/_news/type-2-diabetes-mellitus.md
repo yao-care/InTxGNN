@@ -3,9 +3,9 @@ layout: default
 title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 16 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 18 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>16 news articles</strong> and 9 related drugs.
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>18 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNR01vZ2JEM0k4UU00RkdFRXNjRkFvdGdnY0NqMER4WDRYa0xkT1hxaUl1VnJzMm9MMHM1SVBZN3FPbTFKWjZRY3NreTBicHR5TkU4dnZ6NmZiZVpMVkRXcl9GQi0zTE1lWHZMM0FyTWh1d1FobG9JWjBhdkNLQlExdl9NeVROUWh5S2J2cGRfcVhBdHFTZUVLNHhyOHZLZEs2elVaa3hnTnNPU1F2dzdYeVJvOHpiZmZQajBzZmppNTJCZ25FbGJCaHc1cEh3OTFMNTZXZlVKOF9NR3FtTVZjb2tBLWxjQmp0ZHh4WWFGdEhRLU5PQnZRZVhuU25xalU5TVFPbHQ5ZmJ3YmJ3aVpxSEsyZ3pUaV9qeGR4ZmRmakRRNlNnRW41Q0swejU5UnVwZVlzb2pYUXJZLWJ6RXVFZWx0bkc1RG1tUVJCcm9xSTlZclZrT1lz?oc=5)
+
+2026-12-05
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNR01vZ2JEM0k4UU00RkdFRXNjRkFvdGdnY0NqMER4WDRYa0xkT1hxaUl1VnJzMm9MMHM1SVBZN3FPbTFKWjZRY3NreTBicHR5TkU4dnZ6NmZiZVpMVkRXcl9GQi0zTE1lWHZMM0FyTWh1d1FobG9JWjBhdkNLQlExdl9NeVROUWh5S2J2cGRfcVhBdHFTZUVLNHhyOHZLZEs2elVaa3hnTnNPU1F2dzdYeVJvOHpiZmZQajBzZmppNTJCZ25FbGJCaHc1cEh3OTFMNTZXZlVKOF9NR3FtTVZjb2tBLWxjQmp0ZHh4WWFGdEhRLU5PQnZRZVhuU25xalU5TVFPbHQ5ZmJ3YmJ3aVpxSEsyZ3pUaV9qeGR4ZmRmakRRNlNnRW41Q0swejU5UnVwZVlzb2pYUXJZLWJ6RXVFZWx0bkc1RG1tUVJCcm9xSTlZclZrT1lz?oc=5)
+
+---
+
+### [Understanding PCOS: From hormonal imbalance to metabolic health | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjODlfR2N2bTBaZEtMSzhvLXNvelV4N1lWLUFuNEtFRFBRRTk0b1FFM1FTU1F4aGNmcU9wN1NlQWVHdFVLVlNSQzRJYXI5NUM1OEtpSkp6dkI1T1ZSelJwU05rcFJuWXZ0bHFoQUxqQmxoRzI0Q0w1REw5OWh0anY5UVB2SlFSM0g3bkJMdmh2ZlNyWUVqTTA3N0NtTEMtWXdfYUU2eEluV2F3UzczQy0tWmdlTzFuX0dDTEs?oc=5)
+
+2026-12-05
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjODlfR2N2bTBaZEtMSzhvLXNvelV4N1lWLUFuNEtFRFBRRTk0b1FFM1FTU1F4aGNmcU9wN1NlQWVHdFVLVlNSQzRJYXI5NUM1OEtpSkp6dkI1T1ZSelJwU05rcFJuWXZ0bHFoQUxqQmxoRzI0Q0w1REw5OWh0anY5UVB2SlFSM0g3bkJMdmh2ZlNyWUVqTTA3N0NtTEMtWXdfYUU2eEluV2F3UzczQy0tWmdlTzFuX0dDTEs?oc=5)
+
+---
 
 ### [From PCOS to PMOS: changing perspectives and emerging therapies](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
 

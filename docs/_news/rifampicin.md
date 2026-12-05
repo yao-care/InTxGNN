@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Does Turmeric Help Osteoarthritis? Review Finds Limited Benefit](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
+
+---
+
+### [CCMB Hyderabad scientists identify new protein target to fight tuberculosis - The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
+
+---
 
 ### [New tuberculosis vaccines: preparations and pitfalls - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
 

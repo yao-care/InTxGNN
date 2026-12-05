@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (myeloid leukemia). 7 articles, 18 related drugs."
+description: "Health news about blood cancer (myeloid leukemia). 8 articles, 18 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # blood cancer (myeloid leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (myeloid leukemia)?">
-<strong>blood cancer (myeloid leukemia)</strong> currently has <strong>7 news articles</strong> and 18 related drugs.
+<strong>blood cancer (myeloid leukemia)</strong> currently has <strong>8 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
+
+---
 
 ### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Age Influences First-Line Treatment Patterns in Prostate Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHlHVjNSbTZBY3Rhd3AxSUhQYWg4Q2dVWU8yeEFtRUpuVDl5WWg5RmZOeEpmMzQ0aU82QmtpaXd1aDRIckt5Vk1tbGUzNHduZDY3dDJkYlViTEVMUUlTbjVtb2VzZExCNDZ3WmFuWXRpVVc1alpvMlh4UDFSeWw4RHpyakMyQm9mdktWd2FCQWpCNGlDbnRRUUpXLW9La0FIUlQxSy1TRQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHlHVjNSbTZBY3Rhd3AxSUhQYWg4Q2dVWU8yeEFtRUpuVDl5WWg5RmZOeEpmMzQ0aU82QmtpaXd1aDRIckt5Vk1tbGUzNHduZDY3dDJkYlViTEVMUUlTbjVtb2VzZExCNDZ3WmFuWXRpVVc1alpvMlh4UDFSeWw4RHpyakMyQm9mdktWd2FCQWpCNGlDbnRRUUpXLW9La0FIUlQxSy1TRQ?oc=5)
+
+---
 
 ### [Preoperative Prediction of Pelvic Lymph Node Metastasis in Prostate Cancer Using Imaging-Based AI: Systematic Review and Meta-Analysis - Journal of Medical Internet Research (JMIR)](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlLTEwTmM5YmR3NlZzTC1Oc2hqcUpnWldvT0dvM3NOODUyc3RXT2F4M2xQSmpNV3ZoM0UySTh0d21ORlBoenVVSzN6YkRmalJJSHp0eldyUC1YSTg?oc=5)
 

@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 
 ## Related News (50)
 
+### [Age Influences First-Line Treatment Patterns in Prostate Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHlHVjNSbTZBY3Rhd3AxSUhQYWg4Q2dVWU8yeEFtRUpuVDl5WWg5RmZOeEpmMzQ0aU82QmtpaXd1aDRIckt5Vk1tbGUzNHduZDY3dDJkYlViTEVMUUlTbjVtb2VzZExCNDZ3WmFuWXRpVVc1alpvMlh4UDFSeWw4RHpyakMyQm9mdktWd2FCQWpCNGlDbnRRUUpXLW9La0FIUlQxSy1TRQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHlHVjNSbTZBY3Rhd3AxSUhQYWg4Q2dVWU8yeEFtRUpuVDl5WWg5RmZOeEpmMzQ0aU82QmtpaXd1aDRIckt5Vk1tbGUzNHduZDY3dDJkYlViTEVMUUlTbjVtb2VzZExCNDZ3WmFuWXRpVVc1alpvMlh4UDFSeWw4RHpyakMyQm9mdktWd2FCQWpCNGlDbnRRUUpXLW9La0FIUlQxSy1TRQ?oc=5)
+
+---
+
+### [Smoking cannabis is likely to be a cause of cancer, says the WHO | The Guardian - newspaper](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVJ0MVlFN2N3c3g5YURjUXk5eGhNZ2MxRVRFVkF3YXlGeGhJbF8zOFdneWJ1OXhmZEs0WWhUWUFMYWJEbnZsNDgtRXBWR196cTR3WERneXVSM0FQN3gwTWRXTDd6cXY2MUdHSm1IMFhlYVFXc1lTMzhFdXNLbTR4MDR3R1llUXJDTXE1MUNzOWV0OXRKYnJPc05reXdpVTdrT1A0Q1dlQlRkQjhnMVNmT25nSGdGbjJMV3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVJ0MVlFN2N3c3g5YURjUXk5eGhNZ2MxRVRFVkF3YXlGeGhJbF8zOFdneWJ1OXhmZEs0WWhUWUFMYWJEbnZsNDgtRXBWR196cTR3WERneXVSM0FQN3gwTWRXTDd6cXY2MUdHSm1IMFhlYVFXc1lTMzhFdXNLbTR4MDR3R1llUXJDTXE1MUNzOWV0OXRKYnJPc05reXdpVTdrT1A0Q1dlQlRkQjhnMVNmT25nSGdGbjJMV3c?oc=5)
+
+---
+
 ### [Preoperative Prediction of Pelvic Lymph Node Metastasis in Prostate Cancer Using Imaging-Based AI: Systematic Review and Meta-Analysis - Journal of Medical Internet Research (JMIR)](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlLTEwTmM5YmR3NlZzTC1Oc2hqcUpnWldvT0dvM3NOODUyc3RXT2F4M2xQSmpNV3ZoM0UySTh0d21ORlBoenVVSzN6YkRmalJJSHp0eldyUC1YSTg?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
@@ -46,6 +66,16 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Journal of Medical Internet Research (JMIR)](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlLTEwTmM5YmR3NlZzTC1Oc2hqcUpnWldvT0dvM3NOODUyc3RXT2F4M2xQSmpNV3ZoM0UySTh0d21ORlBoenVVSzN6YkRmalJJSHp0eldyUC1YSTg?oc=5)
+
+---
+
+### [Lung cancer is not just a smoker's disease: Why a cough that refuses to go away deserves a proper look, e - The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
 
 ---
 
@@ -86,6 +116,16 @@ Source: [WKBW](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0NCZU1ORWtH
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
+
+---
+
+### [Cancer Treatment Caused My Menopause](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFotSU1LRURENFBQWVhyTVJ5bWVxbjNzM3NSRThSQWJZSGVWYzJqQlBVZDdCRnZZR3VIR1lYT2tyQl9Xem5WcXFIY1BEZHpBMDBTejlSb05MTDVJdmNSbzJuVHFuX3hGOUlLbWZJWGU1dnVVaUh1WFNYMllkVzU3M3phdWVGdzk2ZzhmbA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFotSU1LRURENFBQWVhyTVJ5bWVxbjNzM3NSRThSQWJZSGVWYzJqQlBVZDdCRnZZR3VIR1lYT2tyQl9Xem5WcXFIY1BEZHpBMDBTejlSb05MTDVJdmNSbzJuVHFuX3hGOUlLbWZJWGU1dnVVaUh1WFNYMllkVzU3M3phdWVGdzk2ZzhmbA?oc=5)
 
 ---
 
@@ -136,6 +176,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekNOM
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tRG1mY1Y1YzRZWXZhTW4wR25McTI1aTBKYk5IOVBfTllITDVNM2RsdnQ4SWpLM2duTUZJRy1MaDBwYXFmQl9kUmJ4OGtBSngzNWZza25EODBlSlFpZW42cm9CQQ?oc=5)
+
+---
+
+### [Scientists Uncover the Recipe for “World’s Most Important” Cancer Drug - Tomorrow's World Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTVOSEpQb0xrREZ5NmlTSnVSY29RVzFIQmdDanNtT2plaVVGNHVvZHR2RkQ5Vnp6RUJIVHFnNEV1bmhZMVgzWF9iQ3ZDSHRhMWNfWnhVTjd6RUk3MXBVRWhGQmkwWEJYOVZRX3hvcnBIaFZ0RDFGSUhfVFUxQUk4cnFUdEJJX01tRXVxaEJUWnJLSlYydGczbUYxQjliMnZMLWp4U0pVT0JnVjc3UTgxajVrMEg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Tomorrow's World Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTVOSEpQb0xrREZ5NmlTSnVSY29RVzFIQmdDanNtT2plaVVGNHVvZHR2RkQ5Vnp6RUJIVHFnNEV1bmhZMVgzWF9iQ3ZDSHRhMWNfWnhVTjd6RUk3MXBVRWhGQmkwWEJYOVZRX3hvcnBIaFZ0RDFGSUhfVFUxQUk4cnFUdEJJX01tRXVxaEJUWnJLSlYydGczbUYxQjliMnZMLWp4U0pVT0JnVjc3UTgxajVrMEg?oc=5)
 
 ---
 
@@ -349,6 +399,16 @@ Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS
 
 ---
 
+### [A drug to help keep common breast tumours at bay](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+---
+
 ### [PHOTOS | Make-A-Wish grants wish for 5-year-old Salisbury boy in cancer remission](https://news.google.com/rss/articles/CBMihgFBVV95cUxOeE9pNFp1YUFGRDNQckdEVDgyMG9ObDV1SXJjLVppd1V1STl1aG50WUtqejdTX1czYmZLVm9JdWJJdXFaN3kwOGxyMEUtMVJNX2pPYU0taHBmRlJxX05Sb0Z5NTItVlRZR1pTUmctZ19wSzN5WExfYUJMelZtc2w4Q1JfLTNoUQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span>
@@ -356,6 +416,16 @@ Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [WJAC](https://news.google.com/rss/articles/CBMihgFBVV95cUxOeE9pNFp1YUFGRDNQckdEVDgyMG9ObDV1SXJjLVppd1V1STl1aG50WUtqejdTX1czYmZLVm9JdWJJdXFaN3kwOGxyMEUtMVJNX2pPYU0taHBmRlJxX05Sb0Z5NTItVlRZR1pTUmctZ19wSzN5WExfYUJMelZtc2w4Q1JfLTNoUQ?oc=5)
+
+---
+
+### [Nico is making the most of everyday moments and new adventures after cancer treatment at St. Jude - St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjNqdV91aThLV1RMekdQZmdSb3dqLVRVcUdGaDhLTHV4em8wTWpIMXg3UVdrSTVDR29GWm5iNWJPbEQwRkVOT0J4MWVRd3ZJMks3cXhPMThDZ2pSb2RXcHZMYjlXdXpKZVZxWnpJZnhsNEQ1T3Z1N2tQLXl2aFhhc0pjWXB3MWJKYXNFNjVtUTZqNUJRTWFr?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjNqdV91aThLV1RMekdQZmdSb3dqLVRVcUdGaDhLTHV4em8wTWpIMXg3UVdrSTVDR29GWm5iNWJPbEQwRkVOT0J4MWVRd3ZJMks3cXhPMThDZ2pSb2RXcHZMYjlXdXpKZVZxWnpJZnhsNEQ1T3Z1N2tQLXl2aFhhc0pjWXB3MWJKYXNFNjVtUTZqNUJRTWFr?oc=5)
 
 ---
 
@@ -466,76 +536,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikwNBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
 
 Source: [Chemistry World](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ09uRGVuRV92RFE4cmtwby1wQUJ4RzlvNkJfTEZRTW54X09HcFgtZVBodjFaQ2R2SXktaGEtVEdiWWNRemh3UHgxdEQydGFJQWgwZzVIZkl2QzBzR05JUVllbkNIM19Bam9aZ3lpbFlYQUpEaDlxNmoxTkx4MXZHZnVDVU5uQWtud3NERFZSM0dtMUdGa1ZoeFNoemUwRlZrOFp2eGFXNDh0VThFX2dHcXdrYjExWEkxR3VfaG9XdnZWWEVWLUlfRDVGcDhCSnhLdVE?oc=5)
-
----
-
-### [Case Report Describes Probable IgG4-Related Liver Pseudotumor Mimicking Metastatic Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
-
----
-
-### [Imagion Biosystems (ASX:IBX) Opens HER2 Breast Cancer Trial Recruitment in the United States](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
-
----
-
-### [It’s Time To Set A Global Target Date For Cervical Cancer Elimination - Health Policy Watch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQckloaE15Q0VxUXVvcUZEc2h5M1JBamY1NmlaU3EzaWhMR2lQRWZjaVVBSUtESWVFUWltbV8tODVDN01LLV9EMFhxWVhMT2l3WXBQM1JEVnFuMXZCRWluWUR2YzIxd18yZWhvOGhQWldFUGo5bU41ZVQwLTF0Y2x1TGxHSks1VkxfU3V3WDlNaG55bEp5cTZ1OUlXend2WWxEMWhB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMiowFBVV95cUxQckloaE15Q0VxUXVvcUZEc2h5M1JBamY1NmlaU3EzaWhMR2lQRWZjaVVBSUtESWVFUWltbV8tODVDN01LLV9EMFhxWVhMT2l3WXBQM1JEVnFuMXZCRWluWUR2YzIxd18yZWhvOGhQWldFUGo5bU41ZVQwLTF0Y2x1TGxHSks1VkxfU3V3WDlNaG55bEp5cTZ1OUlXend2WWxEMWhB?oc=5)
-
----
-
-### [I thought I was going mad after cancer drugs triggered severe menopausal symptoms](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhLUJIT0MwMDNXZEs0c3JhNWFsNUpzNHJ1SzZXb2RIR3l2WnhGRnNwVC1RMjNjOHpOWGV0bFVtQl8wQV9TTXU3V25SU0FhMnVuek50cXpONnIwNEk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhLUJIT0MwMDNXZEs0c3JhNWFsNUpzNHJ1SzZXb2RIR3l2WnhGRnNwVC1RMjNjOHpOWGV0bFVtQl8wQV9TTXU3V25SU0FhMnVuek50cXpONnIwNEk?oc=5)
-
----
-
-### [Review finds most breast cancer multi-omics platforms remain investigational tools](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdk1Jd3haTzF5RldJQ3oyWEJNbVFzNldCOGYxcmtOdmpRaG1VVmJPLTNUWUN2U2ZCaVZkanZhTXdYaEZFUlByNGc4RnlXMkRRaGF3QWhGY1VyMW51MnhwdjRhYTZJcHk5VHVaOUxMS1Q5OHZ4c2ZidzBLSU5KaThkZUEwOEFvVm4tWVhXSWVuT1g1bTV5bnE4QmdvcGxETkpfR2xfZXJHV0p1akk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdk1Jd3haTzF5RldJQ3oyWEJNbVFzNldCOGYxcmtOdmpRaG1VVmJPLTNUWUN2U2ZCaVZkanZhTXdYaEZFUlByNGc4RnlXMkRRaGF3QWhGY1VyMW51MnhwdjRhYTZJcHk5VHVaOUxMS1Q5OHZ4c2ZidzBLSU5KaThkZUEwOEFvVm4tWVhXSWVuT1g1bTV5bnE4QmdvcGxETkpfR2xfZXJHV0p1akk?oc=5)
-
----
-
-### [Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
----
-
-### [New breast cancer pill cuts recurrence risk by 30%: What it means for Indian patients - The Indian Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQkVhSmJHRHg2LVlmMlBrekVmS200T0o4d3V1M3hnaDZ4TFFPZmRUSHN6eGxXUXdmUkd5U2s5ZXdQY2RuN0d3bnJwcm1hMnNGY2lyaTJLUmQ2OE9RZU1Cblg4WlRqQ0dGSm1fM01idi1pTTRVV3FuNnR1a29ESEVTeVNSWFZUTkxaNDJzMkY5cHdIb0I2M1o1NDNIenUzMEZFV3doadIBqwFBVV95cUxQekpVa2hoMG9MVmNpLXJYWkFRbm9yeVByOWhWMW1lcjNCV3ZobFl4NllQTk9iN3JmZ2VMSkp6QlJGZmF3ZmF3MU9GUEEwNG1NcGs0b1plRDB1enU1S2h3VzhJNUozMDVlLVc1RnYxdEllcC1Lc0UwYzAwTjc0M3MxQVBJUnozRnFpN3M4bEpIUW0zTDQ4cU85SXd0OGppdkZtR2FmRlc1UVdweEk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3)</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQkVhSmJHRHg2LVlmMlBrekVmS200T0o4d3V1M3hnaDZ4TFFPZmRUSHN6eGxXUXdmUkd5U2s5ZXdQY2RuN0d3bnJwcm1hMnNGY2lyaTJLUmQ2OE9RZU1Cblg4WlRqQ0dGSm1fM01idi1pTTRVV3FuNnR1a29ESEVTeVNSWFZUTkxaNDJzMkY5cHdIb0I2M1o1NDNIenUzMEZFV3doadIBqwFBVV95cUxQekpVa2hoMG9MVmNpLXJYWkFRbm9yeVByOWhWMW1lcjNCV3ZobFl4NllQTk9iN3JmZ2VMSkp6QlJGZmF3ZmF3MU9GUEEwNG1NcGs0b1plRDB1enU1S2h3VzhJNUozMDVlLVc1RnYxdEllcC1Lc0UwYzAwTjc0M3MxQVBJUnozRnFpN3M4bEpIUW0zTDQ4cU85SXd0OGppdkZtR2FmRlc1UVdweEk?oc=5)
 
 ---
 

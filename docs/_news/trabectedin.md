@@ -135,6 +135,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTlOTEtVT
 
 ---
 
+### [A drug to help keep common breast tumours at bay](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
+
+---
+
 ### [Fred Hutch at SABCS: Leading innovation in HR+/HER2 metastatic breast cancer and helping deliver the first new endocrine therapy in more than 20 years | Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -522,16 +532,6 @@ Source: [EEW Magazine](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcVh3
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNHhCM1RRZmxGUUwyZmlzNzZqR3VFUWs5ZFBubkMxR055RldfSFhxSy1ISUI3Umhja1g4S2FwS3dWTVhrUVlpd1ZNTEhTcWRMV2FJRk5sa0Nhcjk2Y2g4?oc=5)
-
----
-
-### [Early changes linked to ovarian cancer may leave trace in blood - new study - The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmJJbHNibnpZQWM4X1R0eHM0RjV5SXZaYnJtS3Iwd3dNbG4wQTNtVHZ3RlNDcWE2eDRmalltbUtXajV6V0dOaDZYbE93UXdOY3hJamlobDJHcFpHZ0RKalZWSjJISHR1S1djOHRqTHFiUWVjM3ZVcmFDYmhOQ0xSX1JPVVJfSmVXay1qckRYZHp1elZmblFNTnF6SWFBSkgtMEJyVlo4TVhsekx4MC1VTzdlUXNnRnN2bWtseHJHbEs4UElpeko5MkNhZFQ1VUFIZkN2NVRn0gHbAUFVX3lxTE1IcllldWw2NzQ2NzBQamJOR2JpcTVWQTJVZVR2NElVWkdSdHJWUDNxb3dGTFN1Qi1xWVdVbmFreDlxVC1oLUJPYUZHcGRaN3RpakNFTjdnVGE5amg0Qjk5LVlaRGR5eUNvZXJiYURMUGNSelhxOGQxdERzbDdNOG0xTU1weEd3S2Q1UmZTYXg2RjBreUVwMWlwVlg1ZEduS3FOSG1jYmFCR1hhUFhReUgxU1poM2w2d3Z3NkY4MEhYNFVibXhqbW55dHJrUzdZdlBQMXBnQ25SUjhUYw?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmJJbHNibnpZQWM4X1R0eHM0RjV5SXZaYnJtS3Iwd3dNbG4wQTNtVHZ3RlNDcWE2eDRmalltbUtXajV6V0dOaDZYbE93UXdOY3hJamlobDJHcFpHZ0RKalZWSjJISHR1S1djOHRqTHFiUWVjM3ZVcmFDYmhOQ0xSX1JPVVJfSmVXay1qckRYZHp1elZmblFNTnF6SWFBSkgtMEJyVlo4TVhsekx4MC1VTzdlUXNnRnN2bWtseHJHbEs4UElpeko5MkNhZFQ1VUFIZkN2NVRn0gHbAUFVX3lxTE1IcllldWw2NzQ2NzBQamJOR2JpcTVWQTJVZVR2NElVWkdSdHJWUDNxb3dGTFN1Qi1xWVdVbmFreDlxVC1oLUJPYUZHcGRaN3RpakNFTjdnVGE5amg0Qjk5LVlaRGR5eUNvZXJiYURMUGNSelhxOGQxdERzbDdNOG0xTU1weEd3S2Q1UmZTYXg2RjBreUVwMWlwVlg1ZEduS3FOSG1jYmFCR1hhUFhReUgxU1poM2w2d3Z3NkY4MEhYNFVibXhqbW55dHJrUzdZdlBQMXBnQ25SUjhUYw?oc=5)
 
 ---
 
