@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Clomipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
 
@@ -182,6 +182,16 @@ Source: [Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV
 
 ---
 
+### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
+
+---
+
 ### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
 
 2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -199,6 +209,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
+
+---
+
+### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
+
+2026-11-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
 
 ---
 

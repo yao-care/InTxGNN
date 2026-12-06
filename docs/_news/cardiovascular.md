@@ -3,9 +3,9 @@ layout: default
 title: "heart disease (cardiovascular) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart disease (cardiovascular). 47 articles, 1 related drugs."
+description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # heart disease (cardiovascular) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about heart disease (cardiovascular)?">
-<strong>heart disease (cardiovascular)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>heart disease (cardiovascular)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart disease” and l
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
 
 ### [Global clinical trials overlook populations bearing the highest disease burden](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTQzTVJZMzJQWE9pckRQMDVQSkUzeWlJU3pXekZhWmFVclhuTTZocV96X25vT2JfQ1Z1bDhPT0w0NElFWVJMS2NIV0QwMFI0ekFHYTR3el85SVY4Xy1yOW5SZEVnWjk5Wk9CNF8zZkVFc1Q4OGpqMkFfUWE2YlRTbHlneWszc2FSUlY4N19FZ1ZBZHNZMll1LTlRdWtzbU93bGpZSS1OWjZUUnB6Z21fRGk3MDJQdEVkYUxWRGJyZU9HcXpo?oc=5)
 
@@ -53,6 +53,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 2026-12-04
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
+
+### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
+
+2026-12-04
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
 
 ---
 
@@ -104,6 +112,22 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxO
 
 ---
 
+### [Pre-eclampsia doubles risk of serious cardiovascular events, study finds - FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
+
+2026-12-03
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+---
+
 ### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
 
 2026-12-03
@@ -141,6 +165,14 @@ Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CB
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+---
+
+### [Pregnancy-Induced Hypertension Associated with Increased Cardiovascular Risk - Inside Precision Medicine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlVrRnpwZVR0cXJJY0VWV3dMMjNPcUN4NGc2SlZvQmIxQ2g4d2pPTHZVY0M2QkszdzZyTnYyRXdOUXRVRWJCMmc3S1FFNkR5NVhtcG84OVVSQ1cyNXRTbWlyQXVFQTZSVGJCYWtDQnlVd0I3UmFJaE0tTWZhX2lJeGFKQ3lLem04TDAyYmR5S0NONExPaFkybThsS0dfYWxweWRwQnBHdERQRTI2SnZGWGVvQkMwcWRwVEZCYVhUMEpLb0IzZ2JrYmgwaWNsS0pBaVV3?oc=5)
+
+2026-12-01
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlVrRnpwZVR0cXJJY0VWV3dMMjNPcUN4NGc2SlZvQmIxQ2g4d2pPTHZVY0M2QkszdzZyTnYyRXdOUXRVRWJCMmc3S1FFNkR5NVhtcG84OVVSQ1cyNXRTbWlyQXVFQTZSVGJCYWtDQnlVd0I3UmFJaE0tTWZhX2lJeGFKQ3lLem04TDAyYmR5S0NONExPaFkybThsS0dfYWxweWRwQnBHdERQRTI2SnZGWGVvQkMwcWRwVEZCYVhUMEpLb0IzZ2JrYmgwaWNsS0pBaVV3?oc=5)
 
 ---
 
@@ -397,14 +429,6 @@ Source: [Global Agriculture](https://news.google.com/rss/articles/CBMiygFBVV95cU
 2026-11-11
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbi0zQlY3NmxuN0dpdXNiREE5TXhRN1NBZWNGaGxFdUFtNjA4dG5DYzNncmxWSDhJaVpkaWUyMlRiME51TlRjdVc3MHBueDNoX3B6VDRFbEp0MUNsaWpGaDJzdGR6dzloR3pFek9PdW1rN0xmWDBIc2RIUDNDTHVrekZ6eVBiMjBQeXgxVnhVLVBoRnlOakFvTDQxeHFBbDNnTFFkUFcxOWJBb214Q2d4TVp5SVNlUQ?oc=5)
-
----
-
-### [Postpartum Screening Reveals Cardiovascular and Kidney Risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
-
-2026-11-10
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
 
 ---
 

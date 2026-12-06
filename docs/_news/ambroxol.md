@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ambroxol. 4 predicted indications."
 permalink: /news/ambroxol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Ambroxol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ambroxol?">
-<strong>Ambroxol</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Ambroxol</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Ambroxol with the latest hea
 <p><a href="{{ '/drugs/ambroxol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Antimicrobial Resistance a silent pandemic, J&K needs uniform antibiotic policy: SKIMS Professor - Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWpqZGRvY3hNdWNsU1l1TDBBTkpOcmhVUE5ZSnJNM3g4SlBzdGZ0YzEzdWtiVHdIWWpNMUJLVGlrejVMcmYySzdwRjgwanJuQVJHcTRhOXptdEdIMnA1NGtqOVJZTUVvTzZqQUdSMnlyRnF3NjE3MHVWYWtObUx5ZDNDTURCdG92RWlkZnhScGZrb2xuVXR5dTg2ZVJxbGRQRUgyT08xY3BlbUtoT1U0b2VXVVU2UVY1TC1ULTJBREdpSnN0NlVIbTU1NnVoV1ZpVjhROA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWpqZGRvY3hNdWNsU1l1TDBBTkpOcmhVUE5ZSnJNM3g4SlBzdGZ0YzEzdWtiVHdIWWpNMUJLVGlrejVMcmYySzdwRjgwanJuQVJHcTRhOXptdEdIMnA1NGtqOVJZTUVvTzZqQUdSMnlyRnF3NjE3MHVWYWtObUx5ZDNDTURCdG92RWlkZnhScGZrb2xuVXR5dTg2ZVJxbGRQRUgyT08xY3BlbUtoT1U0b2VXVVU2UVY1TC1ULTJBREdpSnN0NlVIbTU1NnVoV1ZpVjhROA?oc=5)
+
+---
 
 ### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 

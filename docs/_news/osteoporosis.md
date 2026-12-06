@@ -1,0 +1,55 @@
+---
+layout: default
+title: "osteoporosis News"
+parent: Health News
+nav_exclude: true
+description: "Health news about osteoporosis. 2 articles, 2 related drugs."
+permalink: /news/osteoporosis/
+last_modified_at: 2026-12-06
+---
+
+# osteoporosis News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about osteoporosis?">
+<strong>osteoporosis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “osteoporosis” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/denosumab/' | relative_url }}">Denosumab</a></li>
+<li><a href="{{ '/drugs/teriparatide/' | relative_url }}">Teriparatide</a></li>
+</ul>
+</div>
+
+## Related News (2)
+
+### [Global Menopause and Osteoporosis Forum Opens in Amman With 150 Specialists - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEYwbmxsZmV3VVJqR0xYdDJxUXJVWi1QX0k1ZENFWUxiN2FBYURYRElpTjd3MzAwWjlQdGR4NnBSUFJOSHhzVExLTWY3TFFheVpEZGRTUnBMZFlPNDd3YzRxNDB5d1dtU3RQZVFqb3VoYWFfdjVhbkNpV3Vaem1MMXdNVFFpcGt2OUJrVGpXeXZfa0lRNXMwMzlTY19icE9pUF9HZWswNA?oc=5)
+
+2026-12-03
+
+Source: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEYwbmxsZmV3VVJqR0xYdDJxUXJVWi1QX0k1ZENFWUxiN2FBYURYRElpTjd3MzAwWjlQdGR4NnBSUFJOSHhzVExLTWY3TFFheVpEZGRTUnBMZFlPNDd3YzRxNDB5d1dtU3RQZVFqb3VoYWFfdjVhbkNpV3Vaem1MMXdNVFFpcGt2OUJrVGpXeXZfa0lRNXMwMzlTY19icE9pUF9HZWswNA?oc=5)
+
+---
+
+### [Osteoporosis Associated With Pregnancy and Lactation: An Integrative Review of Diagnosis, Risk Factors, and Clinical Management](https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUZCdW1iakZtRHI3VmgtaDdNTnhTeU1VTnZqWkRqbGFaM2NRMmUyd2Z4QkNBWFZmY3doZlMxanR5UkxzSmNualMydXpBNTFnTnVxckFfd0NtUHpCbmsxY3FlMFBFcHdkeDlLXy1BZ2pYaUlMaGZqUjgtMlNPbGlGSlhDd3p1Mi1haTVTS2NUNmNZa2N5Zk1xMkpUbm5SZmo2U3luSGVWWVliMXVzUW5JN1pJSDZsOU9nVGRobFRYLUVWTThoMkhtMHdScWQ1NG5MQXQ2ek1OWW90SndWWjRBbnhOT3haMmh6cVVMWUUzMTc1cXBYUU85WVNfNVlsV28yZmV5NHlKUDgxY0xmdFBj?oc=5)
+
+2026-12-03
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUZCdW1iakZtRHI3VmgtaDdNTnhTeU1VTnZqWkRqbGFaM2NRMmUyd2Z4QkNBWFZmY3doZlMxanR5UkxzSmNualMydXpBNTFnTnVxckFfd0NtUHpCbmsxY3FlMFBFcHdkeDlLXy1BZ2pYaUlMaGZqUjgtMlNPbGlGSlhDd3p1Mi1haTVTS2NUNmNZa2N5Zk1xMkpUbm5SZmo2U3luSGVWWVliMXVzUW5JN1pJSDZsOU9nVGRobFRYLUVWTThoMkhtMHdScWQ1NG5MQXQ2ek1OWW90SndWWjRBbnhOT3haMmh6cVVMWUUzMTc1cXBYUU85WVNfNVlsV28yZmV5NHlKUDgxY0xmdFBj?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

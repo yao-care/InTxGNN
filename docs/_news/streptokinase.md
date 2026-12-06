@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Streptokinase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Streptokinase?">
-<strong>Streptokinase</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
+<strong>Streptokinase</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
 
 ### [Global clinical trials overlook populations bearing the highest disease burden](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTQzTVJZMzJQWE9pckRQMDVQSkUzeWlJU3pXekZhWmFVclhuTTZocV96X25vT2JfQ1Z1bDhPT0w0NElFWVJMS2NIV0QwMFI0ekFHYTR3el85SVY4Xy1yOW5SZEVnWjk5Wk9CNF8zZkVFc1Q4OGpqMkFfUWE2YlRTbHlneWszc2FSUlY4N19FZ1ZBZHNZMll1LTlRdWtzbU93bGpZSS1OWjZUUnB6Z21fRGk3MDJQdEVkYUxWRGJyZU9HcXpo?oc=5)
 
@@ -51,7 +51,7 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTQz
 
 ### [A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the ri - The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
+2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -61,11 +61,21 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">preeclampsia</span>
+2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+---
+
+### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
 
 ---
 
@@ -129,6 +139,26 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxO
 
 ---
 
+### [Pre-eclampsia doubles risk of serious cardiovascular events, study finds - FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
+
+---
+
+### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+---
+
 ### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cardiovascular</span>
@@ -176,6 +206,16 @@ Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHV2MkMyLUJpQ2xTNWNzS1VkNHBnT29iQnU5Q1Q3VjFhZGdYaDdZeXMwaGV2cWw3MGsybktsOXJhN2VKVzEzRGg3eU4zSmtBLWUwLWxXZmg1c0NTSm9ybVdvemdyNGhxWVBIcldiNXp3RkduRnZ1Rjc4Wk1tdVd4YXRqSngzMnM2TndmQmd2ckpxSHdiQUVOZzMtNA?oc=5)
+
+---
+
+### [Pregnancy-Induced Hypertension Associated with Increased Cardiovascular Risk - Inside Precision Medicine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlVrRnpwZVR0cXJJY0VWV3dMMjNPcUN4NGc2SlZvQmIxQ2g4d2pPTHZVY0M2QkszdzZyTnYyRXdOUXRVRWJCMmc3S1FFNkR5NVhtcG84OVVSQ1cyNXRTbWlyQXVFQTZSVGJCYWtDQnlVd0I3UmFJaE0tTWZhX2lJeGFKQ3lLem04TDAyYmR5S0NONExPaFkybThsS0dfYWxweWRwQnBHdERQRTI2SnZGWGVvQkMwcWRwVEZCYVhUMEpLb0IzZ2JrYmgwaWNsS0pBaVV3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlVrRnpwZVR0cXJJY0VWV3dMMjNPcUN4NGc2SlZvQmIxQ2g4d2pPTHZVY0M2QkszdzZyTnYyRXdOUXRVRWJCMmc3S1FFNkR5NVhtcG84OVVSQ1cyNXRTbWlyQXVFQTZSVGJCYWtDQnlVd0I3UmFJaE0tTWZhX2lJeGFKQ3lLem04TDAyYmR5S0NONExPaFkybThsS0dfYWxweWRwQnBHdERQRTI2SnZGWGVvQkMwcWRwVEZCYVhUMEpLb0IzZ2JrYmgwaWNsS0pBaVV3?oc=5)
 
 ---
 
@@ -496,16 +536,6 @@ Source: [Global Agriculture](https://news.google.com/rss/articles/CBMiygFBVV95cU
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbi0zQlY3NmxuN0dpdXNiREE5TXhRN1NBZWNGaGxFdUFtNjA4dG5DYzNncmxWSDhJaVpkaWUyMlRiME51TlRjdVc3MHBueDNoX3B6VDRFbEp0MUNsaWpGaDJzdGR6dzloR3pFek9PdW1rN0xmWDBIc2RIUDNDTHVrekZ6eVBiMjBQeXgxVnhVLVBoRnlOakFvTDQxeHFBbDNnTFFkUFcxOWJBb214Q2d4TVp5SVNlUQ?oc=5)
-
----
-
-### [Postpartum Screening Reveals Cardiovascular and Kidney Risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
-
-2026-11-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Bendamustine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 </div>
 
 ## Related News (50)
+
+### [Christophe Cisarovsky Shares Key Insights From ESMO’s Advanced Pancreatic Cancer Course](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2Z3NrZ09jREtLa2o2UGRka3QwNEc5RW5VUFB6eEZNdjJWZWg0NmhkdWtIdnY1QlFFNEtNRjJnMHdWMHZSQVBQa0FqTEdDNkJMX0FSWUVPcFdKbHdSV1Bzbmp2SjlKZDBlX3pyNDc4NWc4azQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTFA2Z3NrZ09jREtLa2o2UGRka3QwNEc5RW5VUFB6eEZNdjJWZWg0NmhkdWtIdnY1QlFFNEtNRjJnMHdWMHZSQVBQa0FqTEdDNkJMX0FSWUVPcFdKbHdSV1Bzbmp2SjlKZDBlX3pyNDc4NWc4azQ?oc=5)
+
+---
 
 ### [Age Influences First-Line Treatment Patterns in Prostate Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHlHVjNSbTZBY3Rhd3AxSUhQYWg4Q2dVWU8yeEFtRUpuVDl5WWg5RmZOeEpmMzQ0aU82QmtpaXd1aDRIckt5Vk1tbGUzNHduZDY3dDJkYlViTEVMUUlTbjVtb2VzZExCNDZ3WmFuWXRpVVc1alpvMlh4UDFSeWw4RHpyakMyQm9mdktWd2FCQWpCNGlDbnRRUUpXLW9La0FIUlQxSy1TRQ?oc=5)
 
@@ -284,6 +294,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSzE0YVhmb
 
 ---
 
+### [Night shifts and breast cancer risk: new study finds no link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
+
+---
+
 ### [Mitochondrial DNA methylation, a prognosis marker in ovarian cancer revealed through transcriptome and single-cell data](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
@@ -341,6 +361,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVV
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
+
+---
+
+### [End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen - Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Palm Beach Daily News](https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5)
 
 ---
 
@@ -434,6 +464,16 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95c
 
 ---
 
+### [AI Skin-Cancer Apps Fail Real-World Biopsy Test - Gadget Review](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGhIRXNHNURwbDY4by1NV0t6ZE1uYlgxbmk5UjdESmNGVml3NVk4bEF2RmNVdng1QW5IWWd5bllFTURvaDlDRi1lQkdPNnVSUDNXdDU5UkFIdDBuRFNBZkJNelNTVFgtQmtLQzVwcExadmFyTlVGZ2ZDdmxqVzNUTU9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Gadget Review](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGhIRXNHNURwbDY4by1NV0t6ZE1uYlgxbmk5UjdESmNGVml3NVk4bEF2RmNVdng1QW5IWWd5bllFTURvaDlDRi1lQkdPNnVSUDNXdDU5UkFIdDBuRFNBZkJNelNTVFgtQmtLQzVwcExadmFyTlVGZ2ZDdmxqVzNUTU9n?oc=5)
+
+---
+
 ### [CobiCure Rescues a Promising Childhood Cancer Drug the Market Left Behind - PR Newswire](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0xBcVpEbkRRWUFWM0VYRFZMWjVfR240T3FRR0JXWWtRZ3NGUmJTcE1zbm1BMFBVb1BWYmQzNUZQb0dpZ3gwY3l1OXNEc3lDemNkOXVhSVR5SnpuLXRPSHl1RHRyd2dZQU5EQk9jalR3dGN6M2lMOXh0ZjFzUy1Db1ZLNmVGOHhWdHN1US1NU01qNTVCc1JCT2RqNnpEZ2tSNEtlVUFGUEc0NDEya2gzc0wzZ2RJUk9BMWJOMFo5VlJPXzFPNDJ2ZQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span>
@@ -501,46 +541,6 @@ Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxN
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
----
-
-### [A World Health Organization analysis of nearly 19 million new cancer cases found almost 4 in 10 were link - The Times of India](https://news.google.com/rss/articles/CBMikwNBVV95cUxQY1QxeEg4VzRhNERENXBodGdNNi1SNURTTTU0aXlIcDVIWk9ZZnIzN1BQWUlOSXA2WVJOY0FaN2NXdnBZVmJrZlNCS1ktSlEwWjJUcXZIZFEyekUyVUhGbWRZYTVkRjJULUw0eHlDQmozMUZVeXUyRUg5VjY0UEZZYTZqMXFPM2lxdHo1YVJrSmMzRXZzOXBQNmlSaGNsRGl2T29PbjV1VFptMmhSZzlVazhraWJFdUpDZG1MNVVTUVpwbTE0UGtpWXpSMFdJb0hXS0JPUGREN196MmE5RkJILV9GeTdWRF9YelU2OE5XZmJ2Z1E2TXMwbWE0M29ya0tYdjIxQlRleVhlRWxHQnB5Q19Vd2R2blFYYnpNTnlQOXJtakpDOHMtb2xpZmNFM2h0VVBmN0R2U3FGM295LTdDMTBmNmp3Y2lEcmFpYWhTalJLZUlGZmMzeVJ5OVVoZjB4azR4aE1tNVRQbG1UWnZLY2gwN2NPVUtvNFRXNEo0TFJWRGFzaGlzNFZtTEVwSVlYc0xZ0gGYA0FVX3lxTE5Hb2EzRWxDYlJQRXBzdmN4RUE3dGVHLTRxdGhOd2E4SFlmcDQxWE5hUUlaMzdDdmVGTGZKU3RCdHpUQVkxa1BpRnpqNGNnM0RPZnZPYzV4MF9kdFFCLWYya0V0b0tJalJOY05NS0ZNcnQwZ0RhMS1PbXZpRWRpME1EY3BlRENyNVR0WVRUUld5S3BzaWQtNmlYbmxxTUJ5Zkw5LVIyYjl4NGhhcGczU3M3aWExWFpjWF9jVUlTT3FtUEJSdW1MSF80bmhZQnpzVlp0NEQtR1JxcVdWaFI0SFVBTDBWNXMzRV9uSkdZU1UycGlSRm1BcmRlejRVa0tmXzZLbjc1MXM0WHh6WTFkSDYtQ2pOMGs0VzJYNmpfVU84cUdBQ2tMMXpZSEZpcnlQd3YyNjZxS1ZpbUVZMXNpUmFHRW5lMVBnRkhWZW5qQTJ6dlB5cW5MZjNUYllOcnBDeVZKTW5DWGVfZGdpMjJPU3pJemwtejNkdFhNMkt2NVQ5MzZneEZzQ0JsTDg4d3ZZVmgzT01TVGNDRg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMikwNBVV95cUxQY1QxeEg4VzRhNERENXBodGdNNi1SNURTTTU0aXlIcDVIWk9ZZnIzN1BQWUlOSXA2WVJOY0FaN2NXdnBZVmJrZlNCS1ktSlEwWjJUcXZIZFEyekUyVUhGbWRZYTVkRjJULUw0eHlDQmozMUZVeXUyRUg5VjY0UEZZYTZqMXFPM2lxdHo1YVJrSmMzRXZzOXBQNmlSaGNsRGl2T29PbjV1VFptMmhSZzlVazhraWJFdUpDZG1MNVVTUVpwbTE0UGtpWXpSMFdJb0hXS0JPUGREN196MmE5RkJILV9GeTdWRF9YelU2OE5XZmJ2Z1E2TXMwbWE0M29ya0tYdjIxQlRleVhlRWxHQnB5Q19Vd2R2blFYYnpNTnlQOXJtakpDOHMtb2xpZmNFM2h0VVBmN0R2U3FGM295LTdDMTBmNmp3Y2lEcmFpYWhTalJLZUlGZmMzeVJ5OVVoZjB4azR4aE1tNVRQbG1UWnZLY2gwN2NPVUtvNFRXNEo0TFJWRGFzaGlzNFZtTEVwSVlYc0xZ0gGYA0FVX3lxTE5Hb2EzRWxDYlJQRXBzdmN4RUE3dGVHLTRxdGhOd2E4SFlmcDQxWE5hUUlaMzdDdmVGTGZKU3RCdHpUQVkxa1BpRnpqNGNnM0RPZnZPYzV4MF9kdFFCLWYya0V0b0tJalJOY05NS0ZNcnQwZ0RhMS1PbXZpRWRpME1EY3BlRENyNVR0WVRUUld5S3BzaWQtNmlYbmxxTUJ5Zkw5LVIyYjl4NGhhcGczU3M3aWExWFpjWF9jVUlTT3FtUEJSdW1MSF80bmhZQnpzVlp0NEQtR1JxcVdWaFI0SFVBTDBWNXMzRV9uSkdZU1UycGlSRm1BcmRlejRVa0tmXzZLbjc1MXM0WHh6WTFkSDYtQ2pOMGs0VzJYNmpfVU84cUdBQ2tMMXpZSEZpcnlQd3YyNjZxS1ZpbUVZMXNpUmFHRW5lMVBnRkhWZW5qQTJ6dlB5cW5MZjNUYllOcnBDeVZKTW5DWGVfZGdpMjJPU3pJemwtejNkdFhNMkt2NVQ5MzZneEZzQ0JsTDg4d3ZZVmgzT01TVGNDRg?oc=5)
-
----
-
-### [Tobacco plants engineered to produce cancer drug Taxol in biosynthetic tour de force - Chemistry World](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ09uRGVuRV92RFE4cmtwby1wQUJ4RzlvNkJfTEZRTW54X09HcFgtZVBodjFaQ2R2SXktaGEtVEdiWWNRemh3UHgxdEQydGFJQWgwZzVIZkl2QzBzR05JUVllbkNIM19Bam9aZ3lpbFlYQUpEaDlxNmoxTkx4MXZHZnVDVU5uQWtud3NERFZSM0dtMUdGa1ZoeFNoemUwRlZrOFp2eGFXNDh0VThFX2dHcXdrYjExWEkxR3VfaG9XdnZWWEVWLUlfRDVGcDhCSnhLdVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Chemistry World](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ09uRGVuRV92RFE4cmtwby1wQUJ4RzlvNkJfTEZRTW54X09HcFgtZVBodjFaQ2R2SXktaGEtVEdiWWNRemh3UHgxdEQydGFJQWgwZzVIZkl2QzBzR05JUVllbkNIM19Bam9aZ3lpbFlYQUpEaDlxNmoxTkx4MXZHZnVDVU5uQWtud3NERFZSM0dtMUdGa1ZoeFNoemUwRlZrOFp2eGFXNDh0VThFX2dHcXdrYjExWEkxR3VfaG9XdnZWWEVWLUlfRDVGcDhCSnhLdVE?oc=5)
-
----
-
-### [Case Report Describes Probable IgG4-Related Liver Pseudotumor Mimicking Metastatic Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
-
----
-
-### [Imagion Biosystems (ASX:IBX) Opens HER2 Breast Cancer Trial Recruitment in the United States](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
 
 ---
 

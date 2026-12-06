@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 8 articles, 5 related drugs."
+description: "Health news about tuberculosis. 9 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Spinal Tuberculosis Following an Initial Diagnosis of Sarcoidosis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDZBS0tXVnV1M3pjbnZCYTdiSXBZRHZ1QUJsaXYxZmJFNkR2R2s1MmZDOGhVY2J6b1hPY1FuVGpKcndUcDZIUDUzOU1MQVdGN0tKVVFycFllbTU4QTMwTHBaVVptUTBwM0dCV0dMT2xNb2N6cHpZZTJfeTV5R2NvSW1hOHJaY0FINWF3RkVTTGxndHpYZHVjakQ2aUNQUjB1aEJENGlxTUdTNWVfR3hBN1NYLTd6WUVPbmNNa01VcDdpZFUzQkE?oc=5)
+
+2026-12-05
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDZBS0tXVnV1M3pjbnZCYTdiSXBZRHZ1QUJsaXYxZmJFNkR2R2s1MmZDOGhVY2J6b1hPY1FuVGpKcndUcDZIUDUzOU1MQVdGN0tKVVFycFllbTU4QTMwTHBaVVptUTBwM0dCV0dMT2xNb2N6cHpZZTJfeTV5R2NvSW1hOHJaY0FINWF3RkVTTGxndHpYZHVjakQ2aUNQUjB1aEJENGlxTUdTNWVfR3hBN1NYLTd6WUVPbmNNa01VcDdpZFUzQkE?oc=5)
+
+---
 
 ### [CCMB Hyderabad scientists identify new protein target to fight tuberculosis - The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+---
 
 ### [Darzalex coverage gap leaves transplant-ineligible myeloma patients paying full price - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwd9IBckFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwdw?oc=5)
 

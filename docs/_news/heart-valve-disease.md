@@ -3,9 +3,9 @@ layout: default
 title: "heart valve disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart valve disease. 2 articles, 2 related drugs."
+description: "Health news about heart valve disease. 3 articles, 2 related drugs."
 permalink: /news/heart-valve-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # heart valve disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about heart valve disease?">
-<strong>heart valve disease</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>heart valve disease</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart valve disease”
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Health experts in Chennai discuss age-related heart valve disease - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE5kYzBfenZMeWVudVFHS1pNaEhSbVZoWjdTVWdOZVpqNEozSVY3Y3cydk56eEhJT3ZWcmhUNEp4NVptem14T2xIT1dqRk5scW45RDJid3otdW85RkJwRkV3eUJidHRZUmxQdzM0ekxiOS00X2htTVpwU0t5V3Itak05c2FHN2NESVFNUS1RdWxFNTg3MUgxaURpQ3pfYmdGNzM0UFVTV283Mzg?oc=5)
+
+2026-12-05
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE5kYzBfenZMeWVudVFHS1pNaEhSbVZoWjdTVWdOZVpqNEozSVY3Y3cydk56eEhJT3ZWcmhUNEp4NVptem14T2xIT1dqRk5scW45RDJid3otdW85RkJwRkV3eUJidHRZUmxQdzM0ekxiOS00X2htTVpwU0t5V3Itak05c2FHN2NESVFNUS1RdWxFNTg3MUgxaURpQ3pfYmdGNzM0UFVTV283Mzg?oc=5)
+
+---
 
 ### [Discussion on age-related heart valve disease and the need for early diagnosis held in Chennai - The Hindu](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJ6cTQ0M0p4RW9rYmV4cWtya3kxak1ZZFFvb3lrcXFlU2w3eGl0X0xXOElQZ2pod1RMZmtHSHhNRTFPUmFaOHBkMkcxbmN2dzlwUUhCdWlIMF94bFI5NzJHNWhNSUMxcUZqWXgxaFZ5cWVZZi1BWUFzWGp4ZWVENHlZMzd0VzZaaHdxOUlMZnFvTUdJUklQcUtUOXJReERIeXdhazZ5N0E0dUZ2eGt4b3M0NElUNTA3Z0ZqZGphOHNlNno1LXMzLVY0dWdqUE42X0tiTzRLNzZQdGxWUDVPZzNBZFNBVjJERXNVdDNtOUvSAfcBQVVfeXFMUG1FTC1WZWdzWHozMk10NEdsWERYVkUwTTVYenp2SGlFanI0b3ZzNVBOUENodFNrQ3hKajRBc3dBcl8xTzRRUHJaS2NRaC1qZGRzcWRZN29QRHZkUERHSlZab2Q5dUQ2eXlxeHBsaWF5WnZ2Qi05cUtMMktkTHoxTHpYZmJXS1hRcjJIWFgxakZiTUNEc1dBRFFpMWtBdTViU0d4em94YWV4OVYzSmhBMWV0bTN0U2lzaWdMeU91a1dNQlIxTmV5QlAyclg5SUZ0bFNWbEt6akVWUUJqTDZMTE9QQmNIOEl0SDdONklnWWdfLTFLLWcyaw?oc=5)
 

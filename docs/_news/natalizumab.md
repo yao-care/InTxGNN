@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (13)
+
+### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
+
+---
 
 ### [Pulmonologist explains how climate and environment can cause breathing issues, shares habits that can help | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
 
@@ -49,6 +59,36 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNN
 
 ---
 
+### [Exploratory Study Links REV3L Variant to 12-Month Guselkumab Response in Psoriasis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
+
+---
+
+### [Multi-Omics Study Links Luteolin to Lower Inflammatory Signals in Psoriasis Models](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
+
+---
+
+### [ICOTYDE: Psoriasis Pill Matched STELARA Head-to-Head](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
+
+---
+
 ### [Nanoparticle combines RNA therapy and an antioxidant to treat psoriasis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
 
 2026-12-02 <span class="news-indication-tag">psoriasis</span>
@@ -56,6 +96,26 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNN
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
+
+---
+
+### [Where Do Oral Therapies for Psoriasis Fit In? | Derm Immuno Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
+
+---
+
+### [DelveInsight says 35+ companies are developing 40+ plaque psoriasis drugs, with 8+ candidates in late-stage trials.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
 
 ---
 

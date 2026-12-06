@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 6 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 12 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
+
+2026-12-04
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
+
+---
+
+### [Exploratory Study Links REV3L Variant to 12-Month Guselkumab Response in Psoriasis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
+
+---
+
+### [Multi-Omics Study Links Luteolin to Lower Inflammatory Signals in Psoriasis Models](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
+
+---
+
+### [ICOTYDE: Psoriasis Pill Matched STELARA Head-to-Head](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
+
+2026-12-03
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
+
+---
 
 ### [Nanoparticle combines RNA therapy and an antioxidant to treat psoriasis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
 
 2026-12-02
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
+
+---
+
+### [Where Do Oral Therapies for Psoriasis Fit In? | Derm Immuno Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
+
+2026-12-02
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
+
+---
+
+### [DelveInsight says 35+ companies are developing 40+ plaque psoriasis drugs, with 8+ candidates in late-stage trials.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
+
+2026-12-02
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
 
 ---
 

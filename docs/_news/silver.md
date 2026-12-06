@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Silver News
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Silver with the latest healt
 
 ### [Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5)
 
-2026-12-04 <span class="news-drug-tag">Silver</span>
+2026-12-05 <span class="news-drug-tag">Silver</span>
 
 <span class="news-basis">Link: “silver” → the news mentions this drug</span>
 

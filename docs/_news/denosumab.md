@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Global Menopause and Osteoporosis Forum Opens in Amman With 150 Specialists - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEYwbmxsZmV3VVJqR0xYdDJxUXJVWi1QX0k1ZENFWUxiN2FBYURYRElpTjd3MzAwWjlQdGR4NnBSUFJOSHhzVExLTWY3TFFheVpEZGRTUnBMZFlPNDd3YzRxNDB5d1dtU3RQZVFqb3VoYWFfdjVhbkNpV3Vaem1MMXdNVFFpcGt2OUJrVGpXeXZfa0lRNXMwMzlTY19icE9pUF9HZWswNA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEYwbmxsZmV3VVJqR0xYdDJxUXJVWi1QX0k1ZENFWUxiN2FBYURYRElpTjd3MzAwWjlQdGR4NnBSUFJOSHhzVExLTWY3TFFheVpEZGRTUnBMZFlPNDd3YzRxNDB5d1dtU3RQZVFqb3VoYWFfdjVhbkNpV3Vaem1MMXdNVFFpcGt2OUJrVGpXeXZfa0lRNXMwMzlTY19icE9pUF9HZWswNA?oc=5)
+
+---
+
+### [Osteoporosis Associated With Pregnancy and Lactation: An Integrative Review of Diagnosis, Risk Factors, and Clinical Management](https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUZCdW1iakZtRHI3VmgtaDdNTnhTeU1VTnZqWkRqbGFaM2NRMmUyd2Z4QkNBWFZmY3doZlMxanR5UkxzSmNualMydXpBNTFnTnVxckFfd0NtUHpCbmsxY3FlMFBFcHdkeDlLXy1BZ2pYaUlMaGZqUjgtMlNPbGlGSlhDd3p1Mi1haTVTS2NUNmNZa2N5Zk1xMkpUbm5SZmo2U3luSGVWWVliMXVzUW5JN1pJSDZsOU9nVGRobFRYLUVWTThoMkhtMHdScWQ1NG5MQXQ2ek1OWW90SndWWjRBbnhOT3haMmh6cVVMWUUzMTc1cXBYUU85WVNfNVlsV28yZmV5NHlKUDgxY0xmdFBj?oc=5)
+
+2026-12-03 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUZCdW1iakZtRHI3VmgtaDdNTnhTeU1VTnZqWkRqbGFaM2NRMmUyd2Z4QkNBWFZmY3doZlMxanR5UkxzSmNualMydXpBNTFnTnVxckFfd0NtUHpCbmsxY3FlMFBFcHdkeDlLXy1BZ2pYaUlMaGZqUjgtMlNPbGlGSlhDd3p1Mi1haTVTS2NUNmNZa2N5Zk1xMkpUbm5SZmo2U3luSGVWWVliMXVzUW5JN1pJSDZsOU9nVGRobFRYLUVWTThoMkhtMHdScWQ1NG5MQXQ2ek1OWW90SndWWjRBbnhOT3haMmh6cVVMWUUzMTc1cXBYUU85WVNfNVlsV28yZmV5NHlKUDgxY0xmdFBj?oc=5)
+
+---
 
 ### [Evidential deep learning for reliable diabetic retinopathy screening under domain shift](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
 
