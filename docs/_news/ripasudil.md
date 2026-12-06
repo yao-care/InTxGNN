@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 
 ### [Air Pollution Linked with Impaired Diabetes Glucose Regulation](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
 
-2026-12-05 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">high blood pressure</span>
 
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
@@ -64,21 +64,11 @@ Source: [ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHk
 
 ### [A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the ri - The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
 
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
----
-
-### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span>
+2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
-Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
 
 ---
 
@@ -149,6 +139,16 @@ Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVEN
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5)
+
+---
+
+### [Sustained Remission vs. Continuous Control for Immune Thrombocytopenia (ITP) - Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
 
 ---
 

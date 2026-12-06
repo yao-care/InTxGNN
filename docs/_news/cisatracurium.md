@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span>
+2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span>
 
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 

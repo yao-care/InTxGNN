@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaceprol. 9 predicted indications."
 permalink: /news/oxaceprol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Oxaceprol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Oxaceprol?">
-<strong>Oxaceprol</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Oxaceprol</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Oxaceprol with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>ankylosing spondylitis</li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
 <li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile idiopathic arthritis</span></li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Oxaceprol with the latest he
 <p><a href="{{ '/drugs/oxaceprol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Ultra-Processed Food Intake Linked to Smaller, Weaker Thigh Muscles in Knee Osteoarthritis Study - Applied Radiology](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZGZyQ0dCNnp0ZzdBQl96YXJITlAtQm1xZURDREVUVzlyYXdXVmdvdmhlS0lKQTFxZkhLN1YtMG50eHlKOV84ZVdTNEJQTlR3c0NNN1hkMDJrUkVHQ09zVVpCMVNhNTJRQlU4QjBCbktONFNfRFJnYVQxazUwYm1HU2RoQWRRQjNHTEJXanRLdk5Qb2lpUzZXczFWM3ItRXFnZkdFaVl2em5YZTVPeUJIcWFnTWtUVnNScXhpSVg1RDQyangtUVNtWl9wMkNRZw?oc=5)
 
@@ -100,6 +100,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOO
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR0czA0UEREaFhFd0VtQWpMakJJTW5VbnBiUy1BVUVDZVhNaHZMb0RUYzhuNDRVVThUWWI4cDZGLUFOR1lWbVVJYlBFV09TV2czOXN2YXIwRFdGX01oZ0U4SXotMTJhWDYwTmJIXzlWVElTZ3FGYkltQllzR3RVYTRWcVpCcktJVmpOWnFDSi00Tm9TZXNZOVJiSVBxWHhvVnV0UHh0V0MxcDFXbVd4TE1OaHN5THI1c2VlNEh6cHhXWlU?oc=5)
+
+---
+
+### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
 
 ---
 

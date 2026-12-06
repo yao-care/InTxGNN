@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimecrolimus. 3 predicted indications."
 permalink: /news/pimecrolimus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Pimecrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
+
+---
+
+### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
+
+---
 
 ### [Mimics of Atopic Dermatitis: Diagnostic Lessons From Contemporary Case Reports](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
 

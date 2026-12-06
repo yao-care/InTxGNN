@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ifosfamide?">
-<strong>Ifosfamide</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Ifosfamide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <p><a href="{{ '/drugs/ifosfamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's - The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+---
+
+### [French Study Details High-Intensity End-of-Life Care in Young Blood Cancer Patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
+
+---
+
+### [UWS researchers develop AI tool to help identify blood cancer - Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
+
+---
+
+### [Ajay Major: Patient-Reported Outcomes as Clinical Trial Endpoints in Blood Cancer Research](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
+
+---
+
+### [Jin Sung recalls wife's mountain accident during his battle with blood cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
+
+---
 
 ### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
@@ -491,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2ZXbUc3WX
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2tLdE1zTUhiZ2o2ajlmb2xMUUF3bDRuak9sQTc5TXBydFFtNE51MFFrTnBSSHVldmxFNTl2YXBZSnV2MVpoN0VxYnp2cjlUbXJ6T01FWXBHYVdWV3dBMk5ZZE5nV3VrdmJENFgxNHFvM2k3dEo0LWQ2YnhUREFON09zWjhwdHpPVlB0QzNJTnZUTl9nLUFqcXpzYVVfelk5UF90djhPbWQxVF9MWnFQQmxGTlZLdjVvaDNYTHJUS2tfUlZqbU9DUTRFaWQ1eHJycmNEdVRROXRmdkE?oc=5)
-
----
-
-### [Association of MMP9 (rs17576 and rs3787268) genetic variants with breast cancer susceptibility: integrating molecular and bioinformatics approaches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNHhCM1RRZmxGUUwyZmlzNzZqR3VFUWs5ZFBubkMxR055RldfSFhxSy1ISUI3Umhja1g4S2FwS3dWTVhrUVlpd1ZNTEhTcWRMV2FJRk5sa0Nhcjk2Y2g4?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNHhCM1RRZmxGUUwyZmlzNzZqR3VFUWs5ZFBubkMxR055RldfSFhxSy1ISUI3Umhja1g4S2FwS3dWTVhrUVlpd1ZNTEhTcWRMV2FJRk5sa0Nhcjk2Y2g4?oc=5)
 
 ---
 

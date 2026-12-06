@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Altretamine?">
-<strong>Altretamine</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Altretamine</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 <p><a href="{{ '/drugs/altretamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (45)
+
+### [Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's - The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+---
+
+### [The Colon Cancer Symptom You Should Never Ignore – and Why it’s so Often Misdiagnosed - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
+
+---
+
+### [Second cancer risk for bowel cancer survivors - Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
+
+---
 
 ### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
@@ -47,6 +77,16 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
+
+### [Microbiota Changes Linked to Colorectal Cancer Treatment](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
 
 ---
 

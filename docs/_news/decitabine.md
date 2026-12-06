@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Decitabine. 1 predicted indications."
 permalink: /news/decitabine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Decitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Decitabine?">
-<strong>Decitabine</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Decitabine</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Decitabine with the latest h
 <p><a href="{{ '/drugs/decitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [French Study Details High-Intensity End-of-Life Care in Young Blood Cancer Patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
+
+---
+
+### [UWS researchers develop AI tool to help identify blood cancer - Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
+
+---
+
+### [Ajay Major: Patient-Reported Outcomes as Clinical Trial Endpoints in Blood Cancer Research](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
+
+---
+
+### [Jin Sung recalls wife's mountain accident during his battle with blood cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

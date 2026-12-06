@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thioridazine. 10 predicted indications."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Thioridazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Thioridazine?">
-<strong>Thioridazine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Thioridazine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Thioridazine with the latest
 <li>trichotillomania</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>major affective disorder</li>
-<li>bipolar disorder</li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
 <li>obsessive-compulsive disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>schizoid personality disorder</li>
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Thioridazine with the latest
 <p><a href="{{ '/drugs/thioridazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (18)
+
+### [Researchers Propose Integrative Three-Domain EEG Biomarker Hypothesis for ADHD Assessment](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
+
+---
+
+### [ADHD over-diagnosed? Now drug prescriptions soar 80% - Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnhoOTJSUW5XVUx5Ulg2WTNSMnFwbUM2Y01LMkctNE5NSzBqeWdORi1SRHhXUU8tNjNPRFJTSFZnRF9nZVRyOFRRTW9USTFDOEFHUnVQd0hkUV9RMGJQMVFaYkJIeTBZZmlnLU9pV2VsWEZMbkJkekFVVXpULThzckVWUDlIRUxHRmh3T0syQmQ0azY3WDZQUjhVOWx5TEU3cXBjUkhFZG1PQncwUGZxRA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnhoOTJSUW5XVUx5Ulg2WTNSMnFwbUM2Y01LMkctNE5NSzBqeWdORi1SRHhXUU8tNjNPRFJTSFZnRF9nZVRyOFRRTW9USTFDOEFHUnVQd0hkUV9RMGJQMVFaYkJIeTBZZmlnLU9pV2VsWEZMbkJkekFVVXpULThzckVWUDlIRUxHRmh3T0syQmQ0azY3WDZQUjhVOWx5TEU3cXBjUkhFZG1PQncwUGZxRA?oc=5)
+
+---
+
+### [NDA vs INDIA alliance: Is Indian politics becoming bipolar, threatening future of regional parties? A look at 2027 Assembly Elections after passage of Delimitation Bill - News24 Bharat ek soch](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [News24Online](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+---
+
+### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+---
+
+### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
+
+### [Shubha Menon: Why She Called Her Mother a 'Traitor' | Bipolar Disorder](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUJOdFZkR2F0b1lWd3VoNzFwcTVxWW0yQWI0QUpDNDBQME1Bbl9Tc0FRUVdnQ2pVOEZZVGJuZjJBUHNub080TGR3SDJ1X3N5R0xNVl9XTGhSS29CSGFIUWdZSEJHN3dHN1VoVU1WUzB6cFBwSE9vdmlYUnlNU0tGd0xkZC1FQmVrWWc3SGtWTW1vb3RZRXo2WENMRGg4N1Q3TG9FRm1WNFdfOWQta1RZY0hhdV9lOEtHb3FUeE55QmpvUjJMQzl4M2xMQTlIU2xJOTlFeEdMd01BMjFEa0FlRUtDQzZOekpwUG5RX0lfVWIwZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [t2ONLINE](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUJOdFZkR2F0b1lWd3VoNzFwcTVxWW0yQWI0QUpDNDBQME1Bbl9Tc0FRUVdnQ2pVOEZZVGJuZjJBUHNub080TGR3SDJ1X3N5R0xNVl9XTGhSS29CSGFIUWdZSEJHN3dHN1VoVU1WUzB6cFBwSE9vdmlYUnlNU0tGd0xkZC1FQmVrWWc3SGtWTW1vb3RZRXo2WENMRGg4N1Q3TG9FRm1WNFdfOWQta1RZY0hhdV9lOEtHb3FUeE55QmpvUjJMQzl4M2xMQTlIU2xJOTlFeEdMd01BMjFEa0FlRUtDQzZOekpwUG5RX0lfVWIwZw?oc=5)
+
+---
+
+### [Chinese Researchers Link Elevated Blood Creatine Levels to Manic Episodes in Bipolar Disorder](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFRjY2ZnMnl4ZXNOYms0QVVOUHhwbTN1V3lEY1BBNllYeDdPRlpXV0ZaMGJWblBycTlpTjRsbHFHNFFiVzlZVmppNnphY2s4aHFxeUdUVmhSYVF0QnAxUi0zTUN1WjYzNExxbmdJME9ieUkzdnk2SUNTVUhYYXVYTkVCQ2h4X09mV2JZa3pDejVDQTB3ajJjYlBxTjZ5T2RVVUdyTVZRV29WaDF6QmJYS0FpZ0FJQkJBcTJNSHdiNjBrWEQtTUhjbWJOMGdBNDVIRnAyb3NnZ9IB3AFBVV95cUxQWGh6X20wajJtU3R1TzhyZExGLXVYcnFwdjhVQ05saFo4Tmpld29HRHZvZFFiaXZiaThidFhCTllkQzNDUnJDV1RrSy1MN1VKX24taFgzbHluQmF5UnBicFBzTUJjUGItVzJRYW5pbGxZczcxSi01S2pYenp1eldfaUxXdEotZldVbHd1TlFZQ3Izemt3eVNmbGRQT1dfNTB3YXIxZHl1R2lUM0dmVFNnYkd1N19IUC1TeGx2cjdsN21sTUs4dU9aR0diT1MwZ2NpQ2U0R2s5X0ZUWEt6?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFRjY2ZnMnl4ZXNOYms0QVVOUHhwbTN1V3lEY1BBNllYeDdPRlpXV0ZaMGJWblBycTlpTjRsbHFHNFFiVzlZVmppNnphY2s4aHFxeUdUVmhSYVF0QnAxUi0zTUN1WjYzNExxbmdJME9ieUkzdnk2SUNTVUhYYXVYTkVCQ2h4X09mV2JZa3pDejVDQTB3ajJjYlBxTjZ5T2RVVUdyTVZRV29WaDF6QmJYS0FpZ0FJQkJBcTJNSHdiNjBrWEQtTUhjbWJOMGdBNDVIRnAyb3NnZ9IB3AFBVV95cUxQWGh6X20wajJtU3R1TzhyZExGLXVYcnFwdjhVQ05saFo4Tmpld29HRHZvZFFiaXZiaThidFhCTllkQzNDUnJDV1RrSy1MN1VKX24taFgzbHluQmF5UnBicFBzTUJjUGItVzJRYW5pbGxZczcxSi01S2pYenp1eldfaUxXdEotZldVbHd1TlFZQ3Izemt3eVNmbGRQT1dfNTB3YXIxZHl1R2lUM0dmVFNnYkd1N19IUC1TeGx2cjdsN21sTUs4dU9aR0diT1MwZ2NpQ2U0R2s5X0ZUWEt6?oc=5)
+
+---
 
 ### [ADHD treatment in pregnancy not linked to autism in children, study finds](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9nVko4MS1Ebjd4SU42bDRNZG80NkNKTDBXcm1uTXhBdVJHWENONDRqTDk2ZEZoSHdTYWtlWDZlSVVEQXJ3SjJ6dVQ2dlVhRVpqcjdXNnBweTlUeEI3Vk05UDNxQS1kX0VFdWk2bGk1MkVuSEQ4ZV80SWZyZ1VKX3hGUm1OeGt6aWRXS0s4RWwyTmNmV0VWT2Rzb3ZsaWN6NlJpYXhWN1U0TEd5WWE1TVhUcTJGd042?oc=5)
 

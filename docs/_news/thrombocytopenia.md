@@ -3,9 +3,9 @@ layout: default
 title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrombocytopenia. 1 articles, 3 related drugs."
+description: "Health news about thrombocytopenia. 2 articles, 3 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # thrombocytopenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about thrombocytopenia?">
-<strong>thrombocytopenia</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>thrombocytopenia</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “thrombocytopenia” an
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Sustained Remission vs. Continuous Control for Immune Thrombocytopenia (ITP) - Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+2026-12-03
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlCUkFSQUlVU2ZPcDg4dDR6SHd5b0JVQ3ZhX0dZQ05tYWJaRUxXSFMwYXZad0pCZFNRNEZaZ2Q0ajA1ZmtDd3l0VVkySHNUeTk3SW56YWZGWXZUVnB5QzdSeEZNQmY4Zk9lTVlqaTNRU1lJUkpVN1d5eHZxQXJsMzNiOUtmekxaSmZFdTAwdFZCemdLRXh5YVhpUQ?oc=5)
+
+---
 
 ### [Selexipag as a Therapeutic Alternative for Treprostinil-Induced Thrombocytopenia in Pulmonary Arterial Hypertension: A Case Report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZWNaNWZpN1gxWDFibHRfeV9tbTU1RVVFTTY0UmZyNWVGRFo5dFpUUFZuWlc5TXp0QWhhTVFabHp2RXZDNXRWUFMweUVoSWFSbzRYeS1KXzVTangzN2N2aUFQRjRBUlN6STFsVmpOV0RnMXNnRFlYWlZNUmR2VkxpcmhFTFRsNjY5WUJUWHZ3U0d0YU5teTN3TXdiOGUzRUxpZ0Y4bGxQbWljb2tweTlWelppRGZneTVKdy1GWGRBenE1Qi02cmV1d0c5c2ZpdEZ4T3lDaDFOandEVlIyS3JhU3hPOTd0YUo5cjRmNHlhS2JIMy16T3ZSSzhfWmlGVEVRWDRaVlJQWjB0WXdwWGE0MzVrSHliZWt6bkR6V3lBYm0?oc=5)
 

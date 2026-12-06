@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's - The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
+
+---
+
+### [The Colon Cancer Symptom You Should Never Ignore – and Why it’s so Often Misdiagnosed - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
+
+---
+
+### [Second cancer risk for bowel cancer survivors - Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
+
+---
+
 ### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -47,6 +77,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
+
+### [Microbiota Changes Linked to Colorectal Cancer Treatment](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOV
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
----
-
-### [Assam hospitals feature in study linking anaemia to higher heart failure risk during pregnancy](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [NENow.in](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
----
-
-### [The sun doesn't know it's winter: Why sunscreen is essential year-round - Deccan Herald](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGNWOXM1bUhLU1JFSldFelNTcUlqUi1YZHRIaVd1SHBueHM1NUZsdlhpSl9KVHJhMkxfWmtuOXVRNThvOWszVE5vY2F5OXN6Sm85Q0Z1LU9ZQlg3dEZxWlN5NU1Oa05FdFRLUGRYUXdaY1ZlMHY3OEJHdmNySkhaeXF6OFNNdmFHTFRXaGptbE9Gel9kRnJfQlFWWFJmZHV2eGdyX1hUdHUwaTBNWjdXcmp30gG_AUFVX3lxTE5QckZqeWJHcWswb29NcGFaeXg5Q2pJZUtkM0xQaHZ2d2ZnZUFlWXplSFgtYTlTa0MySXB1ck5KZGpoMFpjODZ3VE1oenl2WU1ZaVE3MGZKZjRXekF1d0duR0pMRGFsd1RuRDd0RGxDZFpCbUN1UmxraTR1Z3MxQ010aFpxVjBrWWszUHo4UE5aZWE2MW1DZHlJcHdBeW1fUk56UjdveGtrQjBKN1Zndk9fVkE3U0N0blkwTzlldl9r?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGNWOXM1bUhLU1JFSldFelNTcUlqUi1YZHRIaVd1SHBueHM1NUZsdlhpSl9KVHJhMkxfWmtuOXVRNThvOWszVE5vY2F5OXN6Sm85Q0Z1LU9ZQlg3dEZxWlN5NU1Oa05FdFRLUGRYUXdaY1ZlMHY3OEJHdmNySkhaeXF6OFNNdmFHTFRXaGptbE9Gel9kRnJfQlFWWFJmZHV2eGdyX1hUdHUwaTBNWjdXcmp30gG_AUFVX3lxTE5QckZqeWJHcWswb29NcGFaeXg5Q2pJZUtkM0xQaHZ2d2ZnZUFlWXplSFgtYTlTa0MySXB1ck5KZGpoMFpjODZ3VE1oenl2WU1ZaVE3MGZKZjRXekF1d0duR0pMRGFsd1RuRDd0RGxDZFpCbUN1UmxraTR1Z3MxQ010aFpxVjBrWWszUHo4UE5aZWE2MW1DZHlJcHdBeW1fUk56UjdveGtrQjBKN1Zndk9fVkE3U0N0blkwTzlldl9r?oc=5)
-
----
-
-### [Q&A: Where Skin Cancer Prevention Falls Short, With Leigh Ann Pansch, NP - Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVpSNXdEYThTdmpXQTBWUkdDbENYczFQZlI5ZFctUWVBdS1qQmlQMkQyM19qTnNuQzBfR3B4djJ1enY4aExUM1lZRkEtdWF0YzZUSHpBNGJCU3hOOV9ITm1TWjJMUVRhNFB6NTE2bnZJb0VUZ0tBREc3TzBoVTF4SmFUUnpxRmM2eUFGYmZOSUJaemJWSkFSWm5fdHctbVhtRmthTA?oc=5)
-
-2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVpSNXdEYThTdmpXQTBWUkdDbENYczFQZlI5ZFctUWVBdS1qQmlQMkQyM19qTnNuQzBfR3B4djJ1enY4aExUM1lZRkEtdWF0YzZUSHpBNGJCU3hOOV9ITm1TWjJMUVRhNFB6NTE2bnZJb0VUZ0tBREc3TzBoVTF4SmFUUnpxRmM2eUFGYmZOSUJaemJWSkFSWm5fdHctbVhtRmthTA?oc=5)
-
----
-
-### [Can Intismeran Autogene Plus Pembrolizumab Improve Melanoma Outcomes? - Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
 
 ---
 

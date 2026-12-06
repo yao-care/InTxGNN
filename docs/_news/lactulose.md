@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [New machine learning method could make bile duct cancer molecular subtyping faster, more accessible - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
+
+---
+
+### [Chattanooga-based rock icon Richard Lloyd of Television battling bile duct cancer](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0NLRXlvNnFRVEJULWtTck0tQ0Y3RlZPR0NVT3RSam5TeFpXNlAxUFdXdVR0RzF1TnhGYUtBRHdCa3AwXzRjTlhiVEF5dXc1Z0pENlZqaFBjbU9hV3djaFc0bkVsTmdWRjhyQTBSN3dabVlKQUdyRjR5NGhHbnNnQ2ZHV2Y2T0l6N0MtYWozQ0hmcjdfNVFKOGVuMG5MQ19qeHFhM2hsQ1VXcGtZNmpmcjlGdjJfblFReVg3b0FPZVZRY3pSbXZRT3dTZDUyQ3J0bmVBN2pHN0J1bkNOeFR6d0gwUWNram14eDZaamFNcW5XUGw3M0JacUx2b2V3UTc2aXlPc0VhdUs?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [WTVC](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0NLRXlvNnFRVEJULWtTck0tQ0Y3RlZPR0NVT3RSam5TeFpXNlAxUFdXdVR0RzF1TnhGYUtBRHdCa3AwXzRjTlhiVEF5dXc1Z0pENlZqaFBjbU9hV3djaFc0bkVsTmdWRjhyQTBSN3dabVlKQUdyRjR5NGhHbnNnQ2ZHV2Y2T0l6N0MtYWozQ0hmcjdfNVFKOGVuMG5MQ19qeHFhM2hsQ1VXcGtZNmpmcjlGdjJfblFReVg3b0FPZVZRY3pSbXZRT3dTZDUyQ3J0bmVBN2pHN0J1bkNOeFR6d0gwUWNram14eDZaamFNcW5XUGw3M0JacUx2b2V3UTc2aXlPc0VhdUs?oc=5)
+
+---
 
 ### [New machine learning method could make cholangiocarcinoma molecular subtyping faster, more accessible | Newswise](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZmdqaHRSQVlxdVdQV2c0ekI2UDdENzhmZjlURWl0RjF3RVQ4MGRocFhSenk0bktsZlI0LUw5RzNjcUllaG95LUV6ZzNoajNfd3ZDSEc5bTdsNkE0ckJkWnRFQWFteEUxeEZDNS1WVWRLY0hYV3hrT21UUWF6WW5kWU14Y1IzaWhQM2FObTR6MkpJZkxmdjZGZUNFVU1JOEIwZ3dSaTB6QVZhcUxOeG5mU25NQmhBWFhQNlpCa0NKaFRSMFFlTVo0aWpmZTVJeGvSAc8BQVVfeXFMUGZnamh0UkFZcXVXUFdnNHpCNlA3RDc4ZmY5VEVpdEYxd0VUODBkaHBYUnp5NG5LbGZSNC1MOUczY3FJZWhveS1FemczaGozX3d2Q0hHOW03bDZBNHJCZFp0RUFhbXhFMXhGQzUtVlVkS2NIWFd4a09tVFFhelluZFlNeGNSM2loUDNhTm00ejJKSWZMZnY2RmVDRVVNSThCMGd3UmkwekFWYXFMTnhuZlNuTUJoQVhYUDZaQmtDSmhUUjBRZU1aNGlqZmU1SXhr?oc=5)
 

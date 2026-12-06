@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,11 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [[HIV Glasgow 2026] TheBodyPro | Weekly pills? Annual injections? Roy Gulick, M.D., reviews the HIV treatment pipeline - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTBiNTFHOEVvQjJTNDV0cWFydXpNRVhhMkNfNThITVZkRUVaeHpOQTVaWlBWNmRwX2tFbVVwczZzdjc0VWV2UnFPQmlTdDdRSjVfLTU3emJZQkFpWnRVUkJjTE5XVnN2N1V3TlQ0YTM4OFFvZmZGOGVLbjRBY1pLV3JFZVoyNUZEZDRfcmlHMjVLM2w1elBWdEpZVHh1bzZIMzRtQWc4T29iNzc0Z1ZHcGZMRzBLMDlGdG9iMG1sdldiaXRmMG0taklHLWFvYnhqb3NBTjlR?oc=5)
 
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+2026-12-06 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
 
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
@@ -181,6 +181,16 @@ Source: [E-Pao.net](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBb0ozTUU
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Counterview](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z2Q1UGJIdlFXaTZZM0NSWmE0M2NEREgyWjdSa0dQSldMRjJHOU5ZV3kxUG10UUEwLXMySDBYTnZNX1RseFdTMGJJX3FoQzNOcE05eGE0VkJMTnRYN2dGbjZ2UG1xZHRtZy1xWVZ1d3lIZC1uVmlzUmpyTk1Bdw?oc=5)
+
+---
+
+### [Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally - MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bacterial vaginosis</span>
+
+<span class="news-basis">Link: “bacterial vaginosis” → original (approved) indication</span>
+
+Source: [MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
 
 ---
 

@@ -128,7 +128,7 @@ Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0y
 
 ### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
 
-2026-11-30 <span class="news-indication-tag">anxiety</span>
+2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
 
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 

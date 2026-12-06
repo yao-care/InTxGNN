@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Raltegravir with the latest 
 
 ### [[HIV Glasgow 2026] TheBodyPro | Weekly pills? Annual injections? Roy Gulick, M.D., reviews the HIV treatment pipeline - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTBiNTFHOEVvQjJTNDV0cWFydXpNRVhhMkNfNThITVZkRUVaeHpOQTVaWlBWNmRwX2tFbVVwczZzdjc0VWV2UnFPQmlTdDdRSjVfLTU3emJZQkFpWnRVUkJjTE5XVnN2N1V3TlQ0YTM4OFFvZmZGOGVLbjRBY1pLV3JFZVoyNUZEZDRfcmlHMjVLM2w1elBWdEpZVHh1bzZIMzRtQWc4T29iNzc0Z1ZHcGZMRzBLMDlGdG9iMG1sdldiaXRmMG0taklHLWFvYnhqb3NBTjlR?oc=5)
 
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+2026-12-06 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
 
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 

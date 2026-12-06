@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idoxuridine. 10 predicted indications."
 permalink: /news/idoxuridine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Idoxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Idoxuridine?">
-<strong>Idoxuridine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Idoxuridine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <li>vulvitis</li>
 <li>herpetic vulvovaginitis</li>
 <li>vaginal discharge</li>
-<li>bacterial vaginosis</li>
+<li class="indication-matched">bacterial vaginosis<span class="indication-tag">📰 bacterial vaginosis</span></li>
 <li>leukoplakia of vagina</li>
 <li>vulvovaginitis</li>
 <li>postmenopausal atrophic vaginitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <p><a href="{{ '/drugs/idoxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally - MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bacterial vaginosis</span>
+
+<span class="news-basis">Link: “bacterial vaginosis” → predicted indication “bacterial vaginosis” (L5)</span>
+
+Source: [MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
+
+---
 
 ### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 

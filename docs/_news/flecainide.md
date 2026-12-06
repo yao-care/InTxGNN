@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [England hat-trick hero Luther Blissett on his recovery from a stroke - Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
+
+2026-12-06 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
+
+---
+
+### [Blood pressure drugs may help keep stroke at bay even in low-risk individuals - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nUjBETEVaRjg0M0owY2FkeXdfX3RmRi1fWE1rT0RNekFlUHNJaFJkNWVqUXgwc3Z0LVR0UGNYMTZkS3RzeW1QV2x6ZWg2NkVFVGRB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nUjBETEVaRjg0M0owY2FkeXdfX3RmRi1fWE1rT0RNekFlUHNJaFJkNWVqUXgwc3Z0LVR0UGNYMTZkS3RzeW1QV2x6ZWg2NkVFVGRB?oc=5)
+
+---
 
 ### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quetiapine. 10 predicted indications."
 permalink: /news/quetiapine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Quetiapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Quetiapine?">
-<strong>Quetiapine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Quetiapine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Quetiapine with the latest h
 <p><a href="{{ '/drugs/quetiapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [NDA vs INDIA alliance: Is Indian politics becoming bipolar, threatening future of regional parties? A look at 2027 Assembly Elections after passage of Delimitation Bill - News24 Bharat ek soch](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [News24Online](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
+
+---
+
+### [Shubha Menon: Why She Called Her Mother a 'Traitor' | Bipolar Disorder](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUJOdFZkR2F0b1lWd3VoNzFwcTVxWW0yQWI0QUpDNDBQME1Bbl9Tc0FRUVdnQ2pVOEZZVGJuZjJBUHNub080TGR3SDJ1X3N5R0xNVl9XTGhSS29CSGFIUWdZSEJHN3dHN1VoVU1WUzB6cFBwSE9vdmlYUnlNU0tGd0xkZC1FQmVrWWc3SGtWTW1vb3RZRXo2WENMRGg4N1Q3TG9FRm1WNFdfOWQta1RZY0hhdV9lOEtHb3FUeE55QmpvUjJMQzl4M2xMQTlIU2xJOTlFeEdMd01BMjFEa0FlRUtDQzZOekpwUG5RX0lfVWIwZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [t2ONLINE](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUJOdFZkR2F0b1lWd3VoNzFwcTVxWW0yQWI0QUpDNDBQME1Bbl9Tc0FRUVdnQ2pVOEZZVGJuZjJBUHNub080TGR3SDJ1X3N5R0xNVl9XTGhSS29CSGFIUWdZSEJHN3dHN1VoVU1WUzB6cFBwSE9vdmlYUnlNU0tGd0xkZC1FQmVrWWc3SGtWTW1vb3RZRXo2WENMRGg4N1Q3TG9FRm1WNFdfOWQta1RZY0hhdV9lOEtHb3FUeE55QmpvUjJMQzl4M2xMQTlIU2xJOTlFeEdMd01BMjFEa0FlRUtDQzZOekpwUG5RX0lfVWIwZw?oc=5)
+
+---
+
+### [Chinese Researchers Link Elevated Blood Creatine Levels to Manic Episodes in Bipolar Disorder](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFRjY2ZnMnl4ZXNOYms0QVVOUHhwbTN1V3lEY1BBNllYeDdPRlpXV0ZaMGJWblBycTlpTjRsbHFHNFFiVzlZVmppNnphY2s4aHFxeUdUVmhSYVF0QnAxUi0zTUN1WjYzNExxbmdJME9ieUkzdnk2SUNTVUhYYXVYTkVCQ2h4X09mV2JZa3pDejVDQTB3ajJjYlBxTjZ5T2RVVUdyTVZRV29WaDF6QmJYS0FpZ0FJQkJBcTJNSHdiNjBrWEQtTUhjbWJOMGdBNDVIRnAyb3NnZ9IB3AFBVV95cUxQWGh6X20wajJtU3R1TzhyZExGLXVYcnFwdjhVQ05saFo4Tmpld29HRHZvZFFiaXZiaThidFhCTllkQzNDUnJDV1RrSy1MN1VKX24taFgzbHluQmF5UnBicFBzTUJjUGItVzJRYW5pbGxZczcxSi01S2pYenp1eldfaUxXdEotZldVbHd1TlFZQ3Izemt3eVNmbGRQT1dfNTB3YXIxZHl1R2lUM0dmVFNnYkd1N19IUC1TeGx2cjdsN21sTUs4dU9aR0diT1MwZ2NpQ2U0R2s5X0ZUWEt6?oc=5)
+
+2026-12-04 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFRjY2ZnMnl4ZXNOYms0QVVOUHhwbTN1V3lEY1BBNllYeDdPRlpXV0ZaMGJWblBycTlpTjRsbHFHNFFiVzlZVmppNnphY2s4aHFxeUdUVmhSYVF0QnAxUi0zTUN1WjYzNExxbmdJME9ieUkzdnk2SUNTVUhYYXVYTkVCQ2h4X09mV2JZa3pDejVDQTB3ajJjYlBxTjZ5T2RVVUdyTVZRV29WaDF6QmJYS0FpZ0FJQkJBcTJNSHdiNjBrWEQtTUhjbWJOMGdBNDVIRnAyb3NnZ9IB3AFBVV95cUxQWGh6X20wajJtU3R1TzhyZExGLXVYcnFwdjhVQ05saFo4Tmpld29HRHZvZFFiaXZiaThidFhCTllkQzNDUnJDV1RrSy1MN1VKX24taFgzbHluQmF5UnBicFBzTUJjUGItVzJRYW5pbGxZczcxSi01S2pYenp1eldfaUxXdEotZldVbHd1TlFZQ3Izemt3eVNmbGRQT1dfNTB3YXIxZHl1R2lUM0dmVFNnYkd1N19IUC1TeGx2cjdsN21sTUs4dU9aR0diT1MwZ2NpQ2U0R2s5X0ZUWEt6?oc=5)
+
+---
 
 ### [Schizophrenia was never just a brain disease](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
 
