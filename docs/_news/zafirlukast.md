@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zafirlukast. 1 predicted indications."
 permalink: /news/zafirlukast/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Zafirlukast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Zafirlukast?">
-<strong>Zafirlukast</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Zafirlukast</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Zafirlukast with the latest 
 <p><a href="{{ '/drugs/zafirlukast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
+
+---
 
 ### [Pulmonologist explains how climate and environment can cause breathing issues, shares habits that can help | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
 

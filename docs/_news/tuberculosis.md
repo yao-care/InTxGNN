@@ -3,7 +3,7 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 9 articles, 5 related drugs."
+description: "Health news about tuberculosis. 10 articles, 5 related drugs."
 permalink: /news/tuberculosis/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Spinal Tuberculosis Following an Initial Diagnosis of Sarcoidosis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDZBS0tXVnV1M3pjbnZCYTdiSXBZRHZ1QUJsaXYxZmJFNkR2R2s1MmZDOGhVY2J6b1hPY1FuVGpKcndUcDZIUDUzOU1MQVdGN0tKVVFycFllbTU4QTMwTHBaVVptUTBwM0dCV0dMT2xNb2N6cHpZZTJfeTV5R2NvSW1hOHJaY0FINWF3RkVTTGxndHpYZHVjakQ2aUNQUjB1aEJENGlxTUdTNWVfR3hBN1NYLTd6WUVPbmNNa01VcDdpZFUzQkE?oc=5)
 
@@ -73,6 +73,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 2026-12-02
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
+
+---
+
+### [Funding cuts threaten global progress against HIV and tuberculosis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
+
+2026-12-01
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 2 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 3 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [WHO releases first guidelines on Type 1 diabetes in adults - India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
+
+2026-12-06
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
+
+---
 
 ### [WHO issues first guidelines on Type 1 diabetes in adults: What are they, why do they matter - CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
 

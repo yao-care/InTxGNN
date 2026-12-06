@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Efavirenz?">
-<strong>Efavirenz</strong> currently has <strong>29 news articles</strong>, with 3 predicted indications.
+<strong>Efavirenz</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [From 72% To 95%: Haryana’s Big Leap In HIV Diagnosis In Two Years](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWtHNXUyVUZCWTU0OHZZRjFibnF1YUxzcDhwbzF5Q1VNM0REWHdnUHFDNF9ZZFpYUXhhUGdTU1RnSTRNV1l6dkhvWThIUFJxdHlCWXdWa0kyaEg5TGxSY1B1b0pnVzltR0dtWVI3VWVJVFEwTDY1NWVRSmswdFFxb1hUOG1nMmt3Y1lEejd3OGczY1dHcEp4WmlvbWM?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [www.thereportingtimes.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWtHNXUyVUZCWTU0OHZZRjFibnF1YUxzcDhwbzF5Q1VNM0REWHdnUHFDNF9ZZFpYUXhhUGdTU1RnSTRNV1l6dkhvWThIUFJxdHlCWXdWa0kyaEg5TGxSY1B1b0pnVzltR0dtWVI3VWVJVFEwTDY1NWVRSmswdFFxb1hUOG1nMmt3Y1lEejd3OGczY1dHcEp4WmlvbWM?oc=5)
+
+---
 
 ### [[HIV Glasgow 2026] TheBodyPro | Weekly pills? Annual injections? Roy Gulick, M.D., reviews the HIV treatment pipeline - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTBiNTFHOEVvQjJTNDV0cWFydXpNRVhhMkNfNThITVZkRUVaeHpOQTVaWlBWNmRwX2tFbVVwczZzdjc0VWV2UnFPQmlTdDdRSjVfLTU3emJZQkFpWnRVUkJjTE5XVnN2N1V3TlQ0YTM4OFFvZmZGOGVLbjRBY1pLV3JFZVoyNUZEZDRfcmlHMjVLM2w1elBWdEpZVHh1bzZIMzRtQWc4T29iNzc0Z1ZHcGZMRzBLMDlGdG9iMG1sdldiaXRmMG0taklHLWFvYnhqb3NBTjlR?oc=5)
 

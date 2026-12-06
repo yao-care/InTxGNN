@@ -44,16 +44,6 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ## Related News (28)
 
-### [Air Pollution Linked with Impaired Diabetes Glucose Regulation](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
-
----
-
 ### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
 
 2026-12-05 <span class="news-indication-tag">hair loss</span>
@@ -221,6 +211,16 @@ Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxP
 <span class="news-basis">Link: “baldness” → original (approved) indication</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
+
+---
+
+### [South Asian and Black women face greater heart risks after hypertensive disorders of pregnancy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
 
 ---
 

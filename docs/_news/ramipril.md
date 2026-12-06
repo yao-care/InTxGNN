@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>Prinzmetal angina</li>
 <li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
 <li>ABri amyloidosis</li>
-<li>cerebral artery occlusion</li>
+<li class="indication-matched">cerebral artery occlusion<span class="indication-tag">📰 cerebral artery occlusion</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Parakinesia Brachialis Oscitans in a Plegic Arm Following Thrombolysis for Left Middle Cerebral Artery Occlusion With Striatocapsular Infarction: A Case Report](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cerebral artery occlusion</span>
+
+<span class="news-basis">Link: “cerebral artery occlusion” → predicted indication “cerebral artery occlusion” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
+
+---
 
 ### [Risk Factors and Clinical Impact of Spontaneous Intracerebral Hemorrhage in the Kurdistan Region of Iraq](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnRlbHN6T0l1VHRtbEltQ28yTzVPWVoxRjhTNWNtNVZDZ0VHa0U0d3lEV0Z2UzBoOUtDbkpwaWpyWF82MDlLNEs5a1NadG1oOVZzMjJ6LWNSMzFWNWgxd213LUVTY1ZFX2JRZE40X0d2S193dkdaLUJxU1M4MDAwN1pKUDllV3I5YlNmekZrTTlDTzVsS3hKMER2U01wWE9xV1RheXJ0YlhoUlY2cGFUUGV6OV9qbTdXTS1OQThBRUFHUHBYVm5NZFN2TGh6TjhhRnE1UzNQVlhBbnM?oc=5)
 

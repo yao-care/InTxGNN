@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
+
+2026-12-05 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
+
+---
 
 ### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
 

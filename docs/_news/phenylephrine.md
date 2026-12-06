@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylephrine?">
-<strong>Phenylephrine</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Phenylephrine</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Phenylephrine with the lates
 <p><a href="{{ '/drugs/phenylephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
 
 ### [Antimicrobial Resistance a silent pandemic, J&K needs uniform antibiotic policy: SKIMS Professor - Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWpqZGRvY3hNdWNsU1l1TDBBTkpOcmhVUE5ZSnJNM3g4SlBzdGZ0YzEzdWtiVHdIWWpNMUJLVGlrejVMcmYySzdwRjgwanJuQVJHcTRhOXptdEdIMnA1NGtqOVJZTUVvTzZqQUdSMnlyRnF3NjE3MHVWYWtObUx5ZDNDTURCdG92RWlkZnhScGZrb2xuVXR5dTg2ZVJxbGRQRUgyT08xY3BlbUtoT1U0b2VXVVU2UVY1TC1ULTJBREdpSnN0NlVIbTU1NnVoV1ZpVjhROA?oc=5)
 

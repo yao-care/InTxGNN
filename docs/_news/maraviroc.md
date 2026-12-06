@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Oral Velexbru Becomes First FDA-Approved Brain Lymphoma Drug, With 68% Responding](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
+
+---
+
+### [FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma - Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

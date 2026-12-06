@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 22 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 24 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Cardiovascular risk-factor and biomarker trajectories diverged up to 3 decades before first cardiovascular events in pooled cohorts - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
+
+2026-12-06
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
+
+---
 
 ### [NHS England approves AI tool that detects hidden inflammation in routine heart scans to identify people a - The Times of India](https://news.google.com/rss/articles/CBMi1AJBVV95cUxQRUhoNC1HZjNIWnFkdkFkUE9DM3EyN0UtSUtvM3h2NWF4OWVrRS1iekhBdWtxX2JaUUZXOFF5V2d4RFhBWGwwQ1BOTHhxZFVPS0w5QUJEMEV5YWxRaVgzLWxxSHJVNklJNWxlT1pMd0JKd0NaTUFPbzJOSEtXSC0yak1ZQ3JuQVBNZUl5SmN3R1V4UzBDSzN1bzU0NXRwdXBlX3R4TmRsWjVTU3hsUC1GcGw5SlFUaUNrdW1GSC1UUFBuMFBjUWxTOEVKSXliOG5ncmJtNnRFT0Z6SmdrZS02R05hTndtVzRlOTJ2R3FoQno1ZDJnU3U5Q015M3dUNkc0ZkdKOHlUcGRiMTFtNXdwSFhDaGZ2TE1IVXZEcTFYckpyVkpPVWpKZkVTeUNQRW0tTFlWOEtMdWtwNzNna1JtVDkxRkszU09zMFQwRF9IV0NvWjVW0gHaAkFVX3lxTFBuN3FWeHN0RzA2ZjVZa3VJd1hSN3lDbFBpcnVxdERXVzhvejFHb3lMNnVQREYxM3AwUGtHQzVKWlpCV1NNQnY0aEExZVAtbFFkWVpiUmE4VTFjTmR2UUVRZ3EyZkhSdGg3QmlHeHRBdWdEZUVmaXNrbHlPazVXU3ZNM2xZMnF6SDY1MU1NRjZIOG4xVzRGLV82WW5pQ2JVZjc0b1VUbHlDR25ndl9VcUI1V1dQREM3Wk5qWmtHYUMyWHNSUnZOLVh0d0oyM3RvUXdORUpRYURzLWVaa0tFYmo2b3JZZEpuTEdjTThTYjhSeHNZVHBFWW9uTWhCVDl1MmFZR20xQi1MNEd4TnE2czhRQXZ5VkVDNkxGX0lyR2sxQWpBc2p2MTdPWHRpTFJSVVJMYVVOemlCRDFDdFFzak8tbWxKVWVRclpDbm5iamlJU2VaY3V4dGM4RXc?oc=5)
 
@@ -109,6 +117,14 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQUnRkcDVtSUlfdTdzTkNYQkJ1Tmxoa1Q1Y1lrNndKbG5qWjhvbEpNWGxXdnpTV1FtVEQ1dGtJcUdoMTZnd0NPUEU5bnJvN3EtenJMS280Sm5mNGxBRnlDWGtnbkk4bUdoWHZ3VTFLTlp0SUJ4em5pRjRTMHAwbzJPX185Zm40YkI1TDJocENKS2tKQ2lLT3d4S2ZBRm0xOWlPTGtHdmdBeG0yNmkwOWdLVlJEVFlySkU4bUFDX2tuOEVWUjFoeVozOTdWbWFWOWx6cHVId2pxX0YzMnFXX3RrWWFOdG9RR21Lc1RYVVpTdGltV2pKMl9DdVI3Nm9ZTG9yazU1QXFxU1pXbmlWU0dBTjB5VlNBZVFkTjJIb2tR?oc=5)
+
+---
+
+### [South Asian and Black women face greater heart risks after hypertensive disorders of pregnancy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
+
+2026-12-02
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
 
 ---
 

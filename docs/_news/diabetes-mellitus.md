@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 43 articles, 9 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 47 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>43 news articles</strong> and 9 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>47 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (43)
+## Related News (47)
+
+### [Metformin, the diabetes pill taken for 60 years, turns out to act on blood sugar from inside the brain, a mouse study reveals - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWw3R2V2R0xQQmlhSjE4c0VIbmhDZWJ4S2ZqNjI5UlNXLUtubDRTZjRDVk90NmhleFhqY3pfc2QtV2VhdXdna1k4RndsajJvbWd3YlU0M19rZzNtVEQ3OHlBLUdJRlhCWVZEMDFrMDlVTFAtbjJVYkk2MnZCZlo1RTJmekxMQ3ZnN29XeXh2U3k5QkxTWGJoczk3WFBRUWdzcVFHT3N6V0FlTVNmV095U0RYZy01N003MTJoVU9lR3NBdWdzRUFfN0dDVXRxYlU3SkxoNkM3RC1oVFZ3WEVmRlRrTklOSW5uUUJPM1k5MzV0Y3pzX3dr?oc=5)
+
+2026-12-06
+
+Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWw3R2V2R0xQQmlhSjE4c0VIbmhDZWJ4S2ZqNjI5UlNXLUtubDRTZjRDVk90NmhleFhqY3pfc2QtV2VhdXdna1k4RndsajJvbWd3YlU0M19rZzNtVEQ3OHlBLUdJRlhCWVZEMDFrMDlVTFAtbjJVYkk2MnZCZlo1RTJmekxMQ3ZnN29XeXh2U3k5QkxTWGJoczk3WFBRUWdzcVFHT3N6V0FlTVNmV095U0RYZy01N003MTJoVU9lR3NBdWdzRUFfN0dDVXRxYlU3SkxoNkM3RC1oVFZ3WEVmRlRrTklOSW5uUUJPM1k5MzV0Y3pzX3dr?oc=5)
+
+---
+
+### [HEALTH CARE: Diabetes in pregnancy: Why sugar test matters for every mother - Meghalaya Monitor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm81UXRUU2xQVHlBS3RPX0lwRTlpX08yWXZaNjVLR0s5aGZkV2dnMTZmeFJmXzlpeVFWQzFuWU0xMktWeWt6WjlRYzJwYURsbnZEeFlmUmNySUpFWDBaNmpYOUxSN1Q3czNsZllFbTVuYlNhN0hucW5Oa2tZcHV5a01hZjQtTDQ3czFEX1pESVR4MWFfRnZPWGpCbGEwQnRkYmVOTVp3?oc=5)
+
+2026-12-06
+
+Source: [Meghalaya Monitor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm81UXRUU2xQVHlBS3RPX0lwRTlpX08yWXZaNjVLR0s5aGZkV2dnMTZmeFJmXzlpeVFWQzFuWU0xMktWeWt6WjlRYzJwYURsbnZEeFlmUmNySUpFWDBaNmpYOUxSN1Q3czNsZllFbTVuYlNhN0hucW5Oa2tZcHV5a01hZjQtTDQ3czFEX1pESVR4MWFfRnZPWGpCbGEwQnRkYmVOTVp3?oc=5)
+
+---
+
+### [WHO releases first guidelines on Type 1 diabetes in adults - India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
+
+2026-12-06
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
+
+---
 
 ### [Air Pollution Linked with Impaired Diabetes Glucose Regulation](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
 
@@ -195,6 +219,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiqgJBVV95cU
 2026-12-01
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhxNzlxN21TUGswSFY5Y0JVSEZGZ1hzZXV3aW53S2c4cUV5V0RoRWRJQTR5TGFTR0h6UFJaSkoyTExYSjRRSjREUjBudDZQVU1VbTFvc2R5WlhGYVl6Yk10aFVZVUV4empid1VzcHYzQlkzbzNLbDZVMTZONlZJNC1MbnEtR2U0dFR5bFFjXzhKaVpvSEc0aXFmN3FIM3JwSzZkdWw1aE0?oc=5)
+
+---
+
+### [Why Cholesterol Testing Matters When You Have Diabetes - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFZHdXB2ckNEbGVhTk9VUkd5RlExa2c1NHZXaEpObUVZeG9OXzBmUzAzcWs3TVk5TlA1ZUdLSmNMeHdYVC13azVqSEh1eHZqRlVQd3cySk1yNklCa0xqSVhVQmxMM0JybW9yczR6WTRkZk5iSUh1cjk0eVA4djdzLVVtQVY4enlTakV6Q3BRa0JvR2FIemxwUk5qRQ?oc=5)
+
+2026-11-30
+
+Source: [Making Sense of Diabetes](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFZHdXB2ckNEbGVhTk9VUkd5RlExa2c1NHZXaEpObUVZeG9OXzBmUzAzcWs3TVk5TlA1ZUdLSmNMeHdYVC13azVqSEh1eHZqRlVQd3cySk1yNklCa0xqSVhVQmxMM0JybW9yczR6WTRkZk5iSUh1cjk0eVA4djdzLVVtQVY4enlTakV6Q3BRa0JvR2FIemxwUk5qRQ?oc=5)
 
 ---
 

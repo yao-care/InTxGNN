@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 5 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 6 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 
 2026-12-01
 
 Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
+
+---
+
+### [Active Surveillance of Persons Exposed to an Outbreak of Highly Pathogenic Avian Influenza (SAGA). Review of the 2025–2026 Season and Outlook - Santé publique France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdkE3WWZLV0IxenBTRF9lRXhnQjZsbXFlemV6bEJZYnR0dVBwMVdBU05QeVhYVHdQby0zQnkwNzlpRjRFZUtkeTNhUnpTb0ZqLXRwMGRqVzhrNWwzTi1sdUNLVjE3SV9ORU9lS0ZtZ3ZHdEhocWYtQWVYc3EyTGhXb2I4VVU2X0VGVHo4UGhfaDJ5WThkVjVyVnA1RTBEUW92MzJMOTNkLUEtZWk0RjYzSVdsY2FBS2g1UDVGV1VlRnZHOHBxUXBPTE44Q3J3by1wZkZmeGNVOUJPc1ZBeGh3Y28yNWE1cEFBbHZteWFpbldKcTRORDdETnRjam5sdw?oc=5)
+
+2026-11-29
+
+Source: [Santé publique France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdkE3WWZLV0IxenBTRF9lRXhnQjZsbXFlemV6bEJZYnR0dVBwMVdBU05QeVhYVHdQby0zQnkwNzlpRjRFZUtkeTNhUnpTb0ZqLXRwMGRqVzhrNWwzTi1sdUNLVjE3SV9ORU9lS0ZtZ3ZHdEhocWYtQWVYc3EyTGhXb2I4VVU2X0VGVHo4UGhfaDJ5WThkVjVyVnA1RTBEUW92MzJMOTNkLUEtZWk0RjYzSVdsY2FBS2g1UDVGV1VlRnZHOHBxUXBPTE44Q3J3by1wZkZmeGNVOUJPc1ZBeGh3Y28yNWE1cEFBbHZteWFpbldKcTRORDdETnRjam5sdw?oc=5)
 
 ---
 

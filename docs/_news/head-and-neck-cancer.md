@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 8 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 12 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Review maps dual TGF-β signaling and experimental therapies in oral cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFhjTzBkM2VESFNnYkVWOUpQWjhld1QzOXk4S1pscVpJTXJCYWJWMlpFT0U1Y1ZDdV8wV0RlbXhDVXp0N3QwU29RVHhJTnhhX3JOYVZnd1hTSkFtSXp3d3pDb3BOeHgwTTdKUy1BWGI1SjBIV29TdjJFcUZCV21nOGN2Rnc1dnZQNGxvaDVrYnpKUUVCd1ByVnNTV2pCVm9OXy1KQjQzbw?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFhjTzBkM2VESFNnYkVWOUpQWjhld1QzOXk4S1pscVpJTXJCYWJWMlpFT0U1Y1ZDdV8wV0RlbXhDVXp0N3QwU29RVHhJTnhhX3JOYVZnd1hTSkFtSXp3d3pDb3BOeHgwTTdKUy1BWGI1SjBIV29TdjJFcUZCV21nOGN2Rnc1dnZQNGxvaDVrYnpKUUVCd1ByVnNTV2pCVm9OXy1KQjQzbw?oc=5)
+
+---
+
+### [Meta-Analysis Finds Higher Oral Cancer Pathological Response With Combination Immunotherapy](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVpkYzFPalZVMDIycUdSYW1uczNzNVNsdmRIaUQ2aXlYSjJzODU2REhsZVFiMXR3ZngxUWt3UkM3SjFILTczTk8yTHFERnpRZlh5QWRXWi01X2dZM3NPY3VQZXRKdWlZRDRxazA0U2R2SDRfbFRnTW5BcnJfbFVvcUNZZG5EMURsUzhNd29TLXJBZlVLeDZZWWZRblI4QTVialNHYk55eFRrQkpDU2t1a2VZc2NZNkk?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVpkYzFPalZVMDIycUdSYW1uczNzNVNsdmRIaUQ2aXlYSjJzODU2REhsZVFiMXR3ZngxUWt3UkM3SjFILTczTk8yTHFERnpRZlh5QWRXWi01X2dZM3NPY3VQZXRKdWlZRDRxazA0U2R2SDRfbFRnTW5BcnJfbFVvcUNZZG5EMURsUzhNd29TLXJBZlVLeDZZWWZRblI4QTVialNHYk55eFRrQkpDU2t1a2VZc2NZNkk?oc=5)
+
+---
+
+### [Elevated KCNMB2-AS1 Linked to Shorter Survival in Small Oral Cancer Study](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFhBVXNVYktKejZpa1lqcGg3cE1rRHZJTVlILVpGcWR5eFZ1YVZJSVRvR0MyWVhSemEwSTk4RXg5dUE0R2NvSzhyV0FzTkNXb2RkSDBrN2o0UG1xVDMtYUI5NkNCa09ocUpidDZIMlJKZm5nX245QWVHbENPZUpxUGkxVkhfc1FQSEthRlQzT3JpcVhvXzhtZ1ZFWVAyMTQ?oc=5)
+
+2026-12-05
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFhBVXNVYktKejZpa1lqcGg3cE1rRHZJTVlILVpGcWR5eFZ1YVZJSVRvR0MyWVhSemEwSTk4RXg5dUE0R2NvSzhyV0FzTkNXb2RkSDBrN2o0UG1xVDMtYUI5NkNCa09ocUpidDZIMlJKZm5nX245QWVHbENPZUpxUGkxVkhfc1FQSEthRlQzT3JpcVhvXzhtZ1ZFWVAyMTQ?oc=5)
+
+---
+
+### [Why late screening complicates fight against oral cancer - The Standard Media Group](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaU1MaDNobjl0dmx2NWFUa0pEcVpRM3IwbnZwZGFUTXZDWmRWMFV0SUNEcW90cURjYzlUMHdXVWVlYTFFb3J6TnZ6M1ptVUxidlNlWEMwR0Vqd2Z4OWEtZGRIblNoVW1KNUtLY0M0MFRmeXlXQVVjQkxuYWZFLXFDVTBidlltVFVvRGM1Mi1zbVdtWk1qekFhZFRQUDAta0dWdjBCLTQzeE1UREZCWlBQSU16cEpwZkVQM3F3emhPQ2V3enE0STBhN9IBzgFBVV95cUxNUFg3bVJEZXJGMS1SWXVkNVpNR1FydmcxazI4SEIzUWFISW42WG5odzdVUnZJZGZfUmZTc3JDZUUtRTZkTEFqejlEdkxLSlJxa3d5cDdrVWliclA4Tk5TY0xzb1J1anpnU0JxWFpyM3UxRHd4ajdMcjJnRkUtaXB0ckRDVDM1a1I5YkJLUTFSYk5OZWpSSmhfc29VZ2EtcDBleHBZbVNWSW9ZbzNCeEtTTkZqQ01TanJuUEFFZFdkNEhHYW9PUGtrQTBFRzJPUQ?oc=5)
+
+2026-12-05
+
+Source: [The Standard Media Group](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaU1MaDNobjl0dmx2NWFUa0pEcVpRM3IwbnZwZGFUTXZDWmRWMFV0SUNEcW90cURjYzlUMHdXVWVlYTFFb3J6TnZ6M1ptVUxidlNlWEMwR0Vqd2Z4OWEtZGRIblNoVW1KNUtLY0M0MFRmeXlXQVVjQkxuYWZFLXFDVTBidlltVFVvRGM1Mi1zbVdtWk1qekFhZFRQUDAta0dWdjBCLTQzeE1UREZCWlBQSU16cEpwZkVQM3F3emhPQ2V3enE0STBhN9IBzgFBVV95cUxNUFg3bVJEZXJGMS1SWXVkNVpNR1FydmcxazI4SEIzUWFISW42WG5odzdVUnZJZGZfUmZTc3JDZUUtRTZkTEFqejlEdkxLSlJxa3d5cDdrVWliclA4Tk5TY0xzb1J1anpnU0JxWFpyM3UxRHd4ajdMcjJnRkUtaXB0ckRDVDM1a1I5YkJLUTFSYk5OZWpSSmhfc29VZ2EtcDBleHBZbVNWSW9ZbzNCeEtTTkZqQ01TanJuUEFFZFdkNEhHYW9PUGtrQTBFRzJPUQ?oc=5)
+
+---
 
 ### [How One Molecule Drives Oral Cancer Spread - QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
 

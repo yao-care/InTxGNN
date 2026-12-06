@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "stroke News"
+title: "paralysis (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 30 articles, 1 related drugs."
+description: "Health news about paralysis (stroke). 36 articles, 1 related drugs."
 permalink: /news/stroke/
 last_modified_at: 2026-12-06
 ---
 
-# stroke News
+# paralysis (stroke) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about paralysis (stroke)?">
+<strong>paralysis (stroke)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “stroke” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “paralysis” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,61 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (30)
+## Related News (36)
+
+### [Cardiovascular risk-factor and biomarker trajectories diverged up to 3 decades before first cardiovascular events in pooled cohorts - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
+
+2026-12-06
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
+
+---
+
+### [Three years after his injury: David Kostiner on pain, paralysis and fighting to breathe - Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMWNZcmIzUGdVem0xLWJ4TGpaZlpDV2M2YjBBSHNoVDlXRzhkVXFVelp0dnJObXY4TERGa3dIVGEyeFk5ZWRqQVBfZ011M3FmZGRkdi05aHNKQQ?oc=5)
+
+2026-12-06
+
+Source: [Israel National News](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMWNZcmIzUGdVem0xLWJ4TGpaZlpDV2M2YjBBSHNoVDlXRzhkVXFVelp0dnJObXY4TERGa3dIVGEyeFk5ZWRqQVBfZ011M3FmZGRkdi05aHNKQQ?oc=5)
+
+---
+
+### [UN Chief warns Security Council paralysis is fuelling global impunity - Channel Africa](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTG5ZM2dSZ2lkLWlCQ1loYUtvZ3M4U1RjRjkwR0dQM2N4cDVUNWh5QWVXcWJmSjdYZW1BV0dfczg2NlYzR0tjRG9SbXVsLU80a2JHeFR5QWl5bWxST3R0V0lqdHZHXzdLWW90RXdmdERSQWNUZXpmZHo3Ump6OWV1aHdybm5TT0VDYXVINmNfOWF4ekNZd2FkemVZX2tKTlZXNGJ2Uzh6OWFaZXZLaTgxWmtHR01NUGs3ODIxM2N3?oc=5)
+
+2026-12-06
+
+Source: [Channel Africa](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTG5ZM2dSZ2lkLWlCQ1loYUtvZ3M4U1RjRjkwR0dQM2N4cDVUNWh5QWVXcWJmSjdYZW1BV0dfczg2NlYzR0tjRG9SbXVsLU80a2JHeFR5QWl5bWxST3R0V0lqdHZHXzdLWW90RXdmdERSQWNUZXpmZHo3Ump6OWV1aHdybm5TT0VDYXVINmNfOWF4ekNZd2FkemVZX2tKTlZXNGJ2Uzh6OWFaZXZLaTgxWmtHR01NUGs3ODIxM2N3?oc=5)
+
+---
 
 ### [England hat-trick hero Luther Blissett on his recovery from a stroke - Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
 
 2026-12-06
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMitgJBVV95cUxOLXZpQ1FtMzZGX2ljUnhJbWt0M0o5YnAwNVdnOW9rOEs4VWlYbnNSbEh0RTBreWVDY0pkd2dZdnZrWl9XMk5veFl2Z1JmY3owanNILXhWbGs0UmNfQ282UFh2T3V0UHpVNWZzSGdabVVVQmNlZWw4S25NMnVadWxBNXZ4bEJmVlNWQVVaSlliZWNLcF9la0ZSYWJidFBfVXkwNklXRE5WUVBxV0dEU202TWV2dE9Ob0dIQmhrSmY4VHJfSVQyMFhWRmFnTkpmZkVxM2FYY0Q4WjFlZXpmcHVDQm1OTFB0WjNKNEM5R0JxX0EzcG51cmFKZTh5OFdxU2pheDdud1B5djM3OGp6T2RzWUFGRWNUOTlaa2ZlUWQ3VDd6Q1NiVGdMRll6Zk1JT25LQzFqRk1R?oc=5)
+
+---
+
+### [Procurement paralysis - Jamaica Observer](https://news.google.com/rss/articles/CBMic0FVX3lxTFBEclpJcGhLdFpKZnhja0dTUUhja2NkaHBBS2JVOWJDZVFPYXRMV0cxNFlpWkxfZmluVnV3UkVWUlNWTEV1Zy0wSi1WQVRSOVhDNWNwUjk1ZHpBbTk0WU1jUXluM0szUDNrUTNGUnJSSDFtUFE?oc=5)
+
+2026-12-06
+
+Source: [Jamaica Observer](https://news.google.com/rss/articles/CBMic0FVX3lxTFBEclpJcGhLdFpKZnhja0dTUUhja2NkaHBBS2JVOWJDZVFPYXRMV0cxNFlpWkxfZmluVnV3UkVWUlNWTEV1Zy0wSi1WQVRSOVhDNWNwUjk1ZHpBbTk0WU1jUXluM0szUDNrUTNGUnJSSDFtUFE?oc=5)
+
+---
+
+### [From paralysis to international glory, Sachin Chamaria's inspirational Boccia journey](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkVLZkhvMTV2aVRCcnBlRjRsQktUbG1vV094cWdid2pUeTFtSVNzdVVZb0l5QzFpVUFmZWVKMklMWXlWTEpLb3g1TzI4eldDT3pySnZaNzMtVVNlRkZBYmt1Tlk3OTljdlM2RDF2ZHN2a0l0SjBveVZBR2RxMkhNUHZvQ3VUTGtnOVpjTDU1bG43WVNHa1ppYWlOSGtnem45TUkzZjFxOXVTMVFMS2dSTFdlX0hzWXlLVnpTNWp0dGxoOTh0?oc=5)
+
+2026-12-05
+
+Source: [Tripuratimes](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkVLZkhvMTV2aVRCcnBlRjRsQktUbG1vV094cWdid2pUeTFtSVNzdVVZb0l5QzFpVUFmZWVKMklMWXlWTEpLb3g1TzI4eldDT3pySnZaNzMtVVNlRkZBYmt1Tlk3OTljdlM2RDF2ZHN2a0l0SjBveVZBR2RxMkhNUHZvQ3VUTGtnOVpjTDU1bG43WVNHa1ppYWlOSGtnem45TUkzZjFxOXVTMVFMS2dSTFdlX0hzWXlLVnpTNWp0dGxoOTh0?oc=5)
+
+---
+
+### [A Govt. that cannot ensure accountability: Manipur’s Information Commission left in institutional paralysis - Imphal Times](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVNqeXJ0dVFvUmhnVk5CbDdaWmZnNDlyOHNjSTY3OXB4TXBrNWU2cE5GMmNSMVdHOGl1eUdTUnpCVGNyc0Zjdy13dFdRTE1jUFN0MGptc0JXdEpOM291cnNqZF9OUV9kdGQxdGpWdXNway1DZ0JueU9HS0M2QVNUc3RkVXlFMWdPM3M4aGo4bm1jS0Jyek5XV1dfVW1vV2dFMWFZZ1oyZGlnR1h1dTV0dGhlOVJhOTQ2a2NuQkVPVWdYZWtXRDVrRVBxTm1KMnUzNFVUUHI0bWJtcXQ0NnhTVdIB4AFBVV95cUxOLVNqeXJ0dVFvUmhnVk5CbDdaWmZnNDlyOHNjSTY3OXB4TXBrNWU2cE5GMmNSMVdHOGl1eUdTUnpCVGNyc0Zjdy13dFdRTE1jUFN0MGptc0JXdEpOM291cnNqZF9OUV9kdGQxdGpWdXNway1DZ0JueU9HS0M2QVNUc3RkVXlFMWdPM3M4aGo4bm1jS0Jyek5XV1dfVW1vV2dFMWFZZ1oyZGlnR1h1dTV0dGhlOVJhOTQ2a2NuQkVPVWdYZWtXRDVrRVBxTm1KMnUzNFVUUHI0bWJtcXQ0NnhTVQ?oc=5)
+
+2026-12-05
+
+Source: [Imphal Times](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVNqeXJ0dVFvUmhnVk5CbDdaWmZnNDlyOHNjSTY3OXB4TXBrNWU2cE5GMmNSMVdHOGl1eUdTUnpCVGNyc0Zjdy13dFdRTE1jUFN0MGptc0JXdEpOM291cnNqZF9OUV9kdGQxdGpWdXNway1DZ0JueU9HS0M2QVNUc3RkVXlFMWdPM3M4aGo4bm1jS0Jyek5XV1dfVW1vV2dFMWFZZ1oyZGlnR1h1dTV0dGhlOVJhOTQ2a2NuQkVPVWdYZWtXRDVrRVBxTm1KMnUzNFVUUHI0bWJtcXQ0NnhTVdIB4AFBVV95cUxOLVNqeXJ0dVFvUmhnVk5CbDdaWmZnNDlyOHNjSTY3OXB4TXBrNWU2cE5GMmNSMVdHOGl1eUdTUnpCVGNyc0Zjdy13dFdRTE1jUFN0MGptc0JXdEpOM291cnNqZF9OUV9kdGQxdGpWdXNway1DZ0JueU9HS0M2QVNUc3RkVXlFMWdPM3M4aGo4bm1jS0Jyek5XV1dfVW1vV2dFMWFZZ1oyZGlnR1h1dTV0dGhlOVJhOTQ2a2NuQkVPVWdYZWtXRDVrRVBxTm1KMnUzNFVUUHI0bWJtcXQ0NnhTVQ?oc=5)
 
 ---
 

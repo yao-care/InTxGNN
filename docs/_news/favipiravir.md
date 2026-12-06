@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Favipiravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
+
+---
+
+### [Active Surveillance of Persons Exposed to an Outbreak of Highly Pathogenic Avian Influenza (SAGA). Review of the 2025–2026 Season and Outlook - Santé publique France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdkE3WWZLV0IxenBTRF9lRXhnQjZsbXFlemV6bEJZYnR0dVBwMVdBU05QeVhYVHdQby0zQnkwNzlpRjRFZUtkeTNhUnpTb0ZqLXRwMGRqVzhrNWwzTi1sdUNLVjE3SV9ORU9lS0ZtZ3ZHdEhocWYtQWVYc3EyTGhXb2I4VVU2X0VGVHo4UGhfaDJ5WThkVjVyVnA1RTBEUW92MzJMOTNkLUEtZWk0RjYzSVdsY2FBS2g1UDVGV1VlRnZHOHBxUXBPTE44Q3J3by1wZkZmeGNVOUJPc1ZBeGh3Y28yNWE1cEFBbHZteWFpbldKcTRORDdETnRjam5sdw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Santé publique France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdkE3WWZLV0IxenBTRF9lRXhnQjZsbXFlemV6bEJZYnR0dVBwMVdBU05QeVhYVHdQby0zQnkwNzlpRjRFZUtkeTNhUnpTb0ZqLXRwMGRqVzhrNWwzTi1sdUNLVjE3SV9ORU9lS0ZtZ3ZHdEhocWYtQWVYc3EyTGhXb2I4VVU2X0VGVHo4UGhfaDJ5WThkVjVyVnA1RTBEUW92MzJMOTNkLUEtZWk0RjYzSVdsY2FBS2g1UDVGV1VlRnZHOHBxUXBPTE44Q3J3by1wZkZmeGNVOUJPc1ZBeGh3Y28yNWE1cEFBbHZteWFpbldKcTRORDdETnRjam5sdw?oc=5)
 
 ---
 
