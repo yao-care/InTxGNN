@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halometasone. 10 predicted indications."
 permalink: /news/halometasone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Halometasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Halometasone?">
-<strong>Halometasone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Halometasone</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Halometasone with the latest
 <p><a href="{{ '/drugs/halometasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [An explainable deep learning framework with region channel attention for optimized malignant lymphoma classification from histopathological images](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
+
+---
 
 ### [Oral Velexbru Becomes First FDA-Approved Brain Lymphoma Drug, With 68% Responding](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
 
@@ -64,6 +74,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUx
 
 ---
 
+### [FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
+
+---
+
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
@@ -81,6 +101,16 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
+
+---
+
+### [High-Grade B-cell Lymphoma Presenting as Cholestatic Liver Injury in a Patient With Presumed Metastatic Prostate Cancer](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
 
 ---
 

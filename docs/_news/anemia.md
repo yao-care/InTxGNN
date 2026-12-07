@@ -3,9 +3,9 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 9 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 10 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # anaemia (anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [New KDIGO Guideline: 6 Key Recommendations for Anemia in CKD](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5)
+
+2026-12-07
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5)
+
+---
 
 ### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
 

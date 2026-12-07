@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Clobetasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Clobetasone?">
-<strong>Clobetasone</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Clobetasone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobetasone with the latest 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [An explainable deep learning framework with region channel attention for optimized malignant lymphoma classification from histopathological images](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
+
+---
 
 ### [Oral Velexbru Becomes First FDA-Approved Brain Lymphoma Drug, With 68% Responding](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
 
@@ -61,6 +71,26 @@ Source: [inkl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBE
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
+
+---
+
+### [FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
+
+---
+
+### [High-Grade B-cell Lymphoma Presenting as Cholestatic Liver Injury in a Patient With Presumed Metastatic Prostate Cancer](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
 
 ---
 

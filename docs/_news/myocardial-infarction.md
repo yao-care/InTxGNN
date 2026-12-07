@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 24 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # heart attack (myocardial infarction) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart attack” and li
 2026-12-06
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
+
+---
+
+### [Actress Hayden Panettiere dies at 36, found in cardiac arrest - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
+
+2026-12-05
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
 
 ---
 
@@ -85,14 +93,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlH
 2026-12-04
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
----
-
-### [Actress Hayden Panettiere dies at 36, found in cardiac arrest - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
-
-2026-12-04
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5)
 
 ---
 

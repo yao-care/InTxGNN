@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Altretamine. 6 predicted indications."
 permalink: /news/altretamine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Altretamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Altretamine?">
-<strong>Altretamine</strong> currently has <strong>48 news articles</strong>, with 6 predicted indications.
+<strong>Altretamine</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 <p><a href="{{ '/drugs/altretamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+---
+
+### [Invasive Lobular Carcinoma of the Breast: A Narrative Review of Diagnostic Challenges, Treatment Strategies, and Emerging Technologies](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+---
 
 ### [Suspected Rectal Mass and Fatal Portal Vein Thrombosis After Laparoscopic Cholecystectomy: A Case Report and Review of Colorectal Cancer Screening Barriers](https://news.google.com/rss/articles/CBMingJBVV95cUxNSFVzb0I5MEVzX2g2UUgybnRpVDhuejFnUWpGSFlkcHJ5UHRPNFNMdGtMWW9IM2plQTdPUUFLNFNHVkZsdU5DV3UxOXpZR29lTE9lVzFlUmhxdS1aU3MyZ0ZURlpwS1RZWHoxTHZEbkozeVd6bEZBSjYwUlRzY1Y1MUJBOVdyRjJLd19wRzBfaVU0XzBLTC1ueExlaGRtRFUtd0R0Y1dnTlZ2T2w3cktJdkllNWZTNUZrUkR6NjdaMVBXV2NUSzIwNWJEcGMzOVk0WVRUUW9nc05wNi10N0NnN2E3UlNySXdDNmFEV2phWDBSelFGMjJac2p6UzE1cTN2TktRNDlvVzNaN0dMRjJXSUdkVmUwM2dTU3hiZFlR?oc=5)
 

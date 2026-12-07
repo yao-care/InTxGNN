@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxyphenonium. 1 predicted indications."
 permalink: /news/oxyphenonium/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Oxyphenonium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Oxyphenonium?">
-<strong>Oxyphenonium</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Oxyphenonium</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Oxyphenonium with the latest
 <p><a href="{{ '/drugs/oxyphenonium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Glenmark launches Sucralfate Oral Suspension in US to treat duodenal ulcer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Sucralfate</span> <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
+
+---
+
+### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
+
+2026-12-02 <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
+
+---
 
 ### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 

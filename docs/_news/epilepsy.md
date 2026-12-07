@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 2 articles, 5 related drugs."
+description: "Health news about seizures (epilepsy). 4 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Record drug seizures in Croatia in 2025, and synthetic opioids are increasingly present](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
+
+2026-12-07
+
+Source: [Portal.hr](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
+
+---
+
+### [Review Finds Valproate Genetic Markers Lack Proven Clinical Benefit in Epilepsy Care](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
+
+2026-11-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
+
+---
 
 ### [From testing to intelligence - Medical Buyer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbzVId000TW5IbkJtQnBWZXBoUjQ0TjZLY3I1ZVJTOVN3YTBNazhBc2RLd0tOQ3hERkFtSGd2V1JuN2kxME5jb004NTJrVVQ5NjJ0VmZnajRTMm9oai0wZ0JhTzRtczA?oc=5)
 

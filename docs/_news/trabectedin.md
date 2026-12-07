@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Trabectedin News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+---
+
+### [Invasive Lobular Carcinoma of the Breast: A Narrative Review of Diagnostic Challenges, Treatment Strategies, and Emerging Technologies](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+---
 
 ### [Salpingectomy Offered as Ovarian Cancer Prevention Option](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmhkb3Y5cURGOEYwN2pTanpnU242dHBpTnotaF9GTnpJQy01X0RySl9HYVZkTUdaMXFuWk02VF91RFctQzdUMGx2Tjd4VU5rOVcxMUZlRWZPSnFsS2ZLb0o2bERUOFRSZE5qREN4dGdEUXpxMGtIODlMVF9NcWJuTFF4Q05wT2xFR29OWHVB?oc=5)
 
@@ -512,26 +532,6 @@ Source: [YourStory.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTnV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0Q3dDVnSF9Pd0g0cmhqV0k1dk5YTW5jcHhZQjNGZkRMeUhOOGdudTRYdW83dUM2Z0c4LVVHZUUwSWcxbXJoUXBkMHBhbkRqTDlwM1VSQ2FhbUxMbW55ZUZIN0NGdjNxb3ZjZ0gtQ0NxUWdEcnlqWXAxczl1ektialN6Y1NSMFFWZ2RXcTF4Y0I5d09uaU9jNUJGSWdlM0t1M0ticzNjYTlKR3l6clJTS3RHVUxCdWJRNkdtcEdTRXVLSzVYTUJfQzM5UEtPZzBuREE?oc=5)
-
----
-
-### [England launches world's largest AI-aided breast cancer screening trial - The Hindu](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3llWVdnc1ZrQWlWZnp1cjBZTFVUYi00MmxFNlZsc3BCTXdPT2tpSkhobk1xUFBRcVRQenZIZWhOaVNDTmpFc2V2Z3JKYkFSZUYxVXNXajFxSUYzSzJqekhzNzhtTV9iYTdyQ0FqYUhqb3JnNUE0dzZnakwxb2NSbmZmaFI1MmprXzdsYVQ0OUEzRWFOUUdmLTg2U2ZzM2prQk1aeXVYZjVCRHU5VjJvQU1OUExlOVpwQjJ6Zmo3bUZuOUF5NTVCZ3RqY9IB0gFBVV95cUxQbFZQZ3ZYQllWUFVNaUVIaS1YdFJHckpFUjctaFY1TWdMUU1pZ2xCMW96VHhWTXNjQm1QRDZlcVFDbjNNSG0yMEdCOVpkYzFXbTl4RWNHN0dTYndudUhlQ2xQdTFtdlh0OS1DSFZ2eWo2RnNfT25iT0JrTE9USVczTjJiQzc2S1NyVEM2czBMcGMyd0QzcEx0bTJBNFdkdV82dWJtQmFmbzVmTVhyVi1fUEI1dXNIemZ4Tk9SeHhWR1hadE1tNlNmblNkaHBoN3R4eHc?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3llWVdnc1ZrQWlWZnp1cjBZTFVUYi00MmxFNlZsc3BCTXdPT2tpSkhobk1xUFBRcVRQenZIZWhOaVNDTmpFc2V2Z3JKYkFSZUYxVXNXajFxSUYzSzJqekhzNzhtTV9iYTdyQ0FqYUhqb3JnNUE0dzZnakwxb2NSbmZmaFI1MmprXzdsYVQ0OUEzRWFOUUdmLTg2U2ZzM2prQk1aeXVYZjVCRHU5VjJvQU1OUExlOVpwQjJ6Zmo3bUZuOUF5NTVCZ3RqY9IB0gFBVV95cUxQbFZQZ3ZYQllWUFVNaUVIaS1YdFJHckpFUjctaFY1TWdMUU1pZ2xCMW96VHhWTXNjQm1QRDZlcVFDbjNNSG0yMEdCOVpkYzFXbTl4RWNHN0dTYndudUhlQ2xQdTFtdlh0OS1DSFZ2eWo2RnNfT25iT0JrTE9USVczTjJiQzc2S1NyVEM2czBMcGMyd0QzcEx0bTJBNFdkdV82dWJtQmFmbzVmTVhyVi1fUEI1dXNIemZ4Tk9SeHhWR1hadE1tNlNmblNkaHBoN3R4eHc?oc=5)
-
----
-
-### [Can AI help detect breast cancer faster? Major new trial will find out](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2x6VnJvcWNyZHpLWU9VVjhBUnBGX0lDRlVkcnM0bkxKZU9zVVZXTDFsdlJPUF9TOG1aMjNIVnBRZHU4NlpMSWcyeVFzeFFiWGplU3ZPcnBaZlZLdVZiOWM5SW5BcmNIS0NMWndpQzBiTU54WkRRLXcwY0hPc3JPZnNmNmZmSFpsZW5CZjAzeXladTdzVmN6ZEhzMUYzaHRDM0pYUzVaN3c?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2x6VnJvcWNyZHpLWU9VVjhBUnBGX0lDRlVkcnM0bkxKZU9zVVZXTDFsdlJPUF9TOG1aMjNIVnBRZHU4NlpMSWcyeVFzeFFiWGplU3ZPcnBaZlZLdVZiOWM5SW5BcmNIS0NMWndpQzBiTU54WkRRLXcwY0hPc3JPZnNmNmZmSFpsZW5CZjAzeXladTdzVmN6ZEhzMUYzaHRDM0pYUzVaN3c?oc=5)
 
 ---
 

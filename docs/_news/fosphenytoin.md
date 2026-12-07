@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Record drug seizures in Croatia in 2025, and synthetic opioids are increasingly present](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Portal.hr](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
+
+---
+
+### [Review Finds Valproate Genetic Markers Lack Proven Clinical Benefit in Epilepsy Care](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
+
+---
 
 ### [From testing to intelligence - Medical Buyer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbzVId000TW5IbkJtQnBWZXBoUjQ0TjZLY3I1ZVJTOVN3YTBNazhBc2RLd0tOQ3hERkFtSGd2V1JuN2kxME5jb004NTJrVVQ5NjJ0VmZnajRTMm9oai0wZ0JhTzRtczA?oc=5)
 

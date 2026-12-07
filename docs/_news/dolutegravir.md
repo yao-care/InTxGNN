@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Dolutegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Dolutegravir?">
-<strong>Dolutegravir</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
+<strong>Dolutegravir</strong> currently has <strong>33 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <p><a href="{{ '/drugs/dolutegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [India Records 60.6% Fewer HIV Infections, 89.1% Drop In AIDS - BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS09fc0ZreE5na25ZcFIzMFRma2ZYZTVrV2JmaTJfeFV3VHZGZ3BEeXZlTGNNc0JXRk1hUXBESVQta1Z2UGQ3b0FpNWRfVWF1R2lxYktIYkRJcWNET2pUS3lkcUgzSU1yWkhnVmw4NWRwSmM4Y01hT3JhdUw5TDZ5dHRWY3BBRnN1RmEtUUhnSWR5ck9DeUE1N29CVFdUUGFsMEU5ZTNlY2VGQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS09fc0ZreE5na25ZcFIzMFRma2ZYZTVrV2JmaTJfeFV3VHZGZ3BEeXZlTGNNc0JXRk1hUXBESVQta1Z2UGQ3b0FpNWRfVWF1R2lxYktIYkRJcWNET2pUS3lkcUgzSU1yWkhnVmw4NWRwSmM4Y01hT3JhdUw5TDZ5dHRWY3BBRnN1RmEtUUhnSWR5ck9DeUE1N29CVFdUUGFsMEU5ZTNlY2VGQQ?oc=5)
+
+---
+
+### [GU holds HIV awareness drive, early diagnosis; calls to end stigma - The Times of India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlZpZXhUWEhSYk9UTFBGczRYbkRvclYtREpkTVJlZFE1Y0hPc1RaV3B2ZFlzOXpfSHdUMXdaYTJrZG9NbXJGeWU1WmpLX1FKMU16QlBCRW9IeEh2aEhxajJVSnE1QTVsdjBDR3lJMTNyWFNSdzBXZFNaZExuUURVMVhMZDRRVW9EaVVfdGhRRWlrMmdGT0VCc19oLUJlWmZKanNCaFZ1TGhSZUtoeExKUWtjU2FJU0RGRjl2d25UaGVPVUxqM0MwRWZreG9UNWdhUGF1bmxKONIB3AFBVV95cUxPMk5QVkVKbzBfMUVBUkNkQW5GS3dGbF90VG03UDE2Qks5X05FVElKM1dNSm9FWERBZzdUeVFIUzNRbmNEaWdnSnRmaG5zMDB3ZFdLTkdvZTFiM1JQV0V6bUpUNHJWZGxrR1l0NkhUMDRhSUx5c2tVNG9qUkxySWg3N3Fvb2lNV28yLTRUUUdQTDZtUGZBWm10VUpYQUhHQVpmUTF5MVhpaDNrZnpQZGUwNTVzcHYyTVZWa0xwVWdGMjVKcVppZkVOc3MzaDVoSjBmZlU1b2dPeHNkd2VG?oc=5)
+
+2026-12-06 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlZpZXhUWEhSYk9UTFBGczRYbkRvclYtREpkTVJlZFE1Y0hPc1RaV3B2ZFlzOXpfSHdUMXdaYTJrZG9NbXJGeWU1WmpLX1FKMU16QlBCRW9IeEh2aEhxajJVSnE1QTVsdjBDR3lJMTNyWFNSdzBXZFNaZExuUURVMVhMZDRRVW9EaVVfdGhRRWlrMmdGT0VCc19oLUJlWmZKanNCaFZ1TGhSZUtoeExKUWtjU2FJU0RGRjl2d25UaGVPVUxqM0MwRWZreG9UNWdhUGF1bmxKONIB3AFBVV95cUxPMk5QVkVKbzBfMUVBUkNkQW5GS3dGbF90VG03UDE2Qks5X05FVElKM1dNSm9FWERBZzdUeVFIUzNRbmNEaWdnSnRmaG5zMDB3ZFdLTkdvZTFiM1JQV0V6bUpUNHJWZGxrR1l0NkhUMDRhSUx5c2tVNG9qUkxySWg3N3Fvb2lNV28yLTRUUUdQTDZtUGZBWm10VUpYQUhHQVpmUTF5MVhpaDNrZnpQZGUwNTVzcHYyTVZWa0xwVWdGMjVKcVppZkVOc3MzaDVoSjBmZlU1b2dPeHNkd2VG?oc=5)
+
+---
 
 ### [From 72% To 95%: Haryana’s Big Leap In HIV Diagnosis In Two Years](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWtHNXUyVUZCWTU0OHZZRjFibnF1YUxzcDhwbzF5Q1VNM0REWHdnUHFDNF9ZZFpYUXhhUGdTU1RnSTRNV1l6dkhvWThIUFJxdHlCWXdWa0kyaEg5TGxSY1B1b0pnVzltR0dtWVI3VWVJVFEwTDY1NWVRSmswdFFxb1hUOG1nMmt3Y1lEejd3OGczY1dHcEp4WmlvbWM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 9 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 11 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Heart failure drugs may also improve heart valve function, imaging study suggests - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
+
+2026-12-06
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
+
+---
 
 ### [Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
 
 2026-12-06
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
+
+---
+
+### [Stem-cell heart patches and injections show promise in treating heart failure](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
+
+2026-12-05
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
 
 ---
 

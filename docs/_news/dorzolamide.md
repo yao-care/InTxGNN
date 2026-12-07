@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Heart failure drugs may also improve heart valve function, imaging study suggests - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
+
+---
 
 ### [Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
+
+---
+
+### [Stem-cell heart patches and injections show promise in treating heart failure](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
 
 ---
 

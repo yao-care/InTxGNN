@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Docetaxel. 7 predicted indications."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Docetaxel News
@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Docetaxel with the latest he
 </div>
 
 ## Related News (50)
+
+### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+---
+
+### [Cancer Drugs May Help Tumour Cells Survive, University of Pennsylvania Study Uncovers Drug Resistance Mechanism - The Indian Practitioner](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSENIUVRnTVNFN3N5bDl4VmVTNS1CVXl6N09neDRvTllZX2JZelBUeXV5Y0w1dHNGc0RsRlJqMmpzTDZURkZlaDAtX3lFUndwUVluSk9CaGJubEQxQVJVOFd4WmFtazlnVHhUbXB4YXY1OGRwR1g4Zms2LV9abEh3V1pYRUtVdlpVZUFRTlpxaDZxZi1CYjhFRWpvOHVoZ3pBS2tqUW9wWWhzdl8zWUkzM2plV0ViSThEa2dvN2hfY0Ftb3RYcmJhR3UwdktqMXg2eEVOcEpiWG00bTFaOEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSENIUVRnTVNFN3N5bDl4VmVTNS1CVXl6N09neDRvTllZX2JZelBUeXV5Y0w1dHNGc0RsRlJqMmpzTDZURkZlaDAtX3lFUndwUVluSk9CaGJubEQxQVJVOFd4WmFtazlnVHhUbXB4YXY1OGRwR1g4Zms2LV9abEh3V1pYRUtVdlpVZUFRTlpxaDZxZi1CYjhFRWpvOHVoZ3pBS2tqUW9wWWhzdl8zWUkzM2plV0ViSThEa2dvN2hfY0Ftb3RYcmJhR3UwdktqMXg2eEVOcEpiWG00bTFaOEE?oc=5)
+
+---
+
+### [Scientists modify tobacco plant to make chemo drug - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
+
+---
+
+### [Invasive Lobular Carcinoma of the Breast: A Narrative Review of Diagnostic Challenges, Treatment Strategies, and Emerging Technologies](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzZMX3NpdW1YUTMtM0p6cGpMTE1wOU1sc3hJT3JzU2czM3dDVXZycUliM2U5b3BqYXZ4OEZCb0lSZGtJZTNNcjNPRENFTkp0OG5Sa2tkT1dPenF4TXUxRW1CVm9nQzUyb0tyVUxXc2lDZ3lLdjdGaHViV21VY05rRnJVZUJXNzFwaFJfelc1U0RDczRHdlY5ZEdmTzhvOTV2VmFJYnNVZUpKNWNEZlU0VDh6bzg5cnI2MUt4ejFZUzVYWlU4emR5aDBtdUZkYWxCbFJ2dHVHQ3RfMklwVUwwSE1yR1Q0aXh1ZVRFV1ZMSDIySzZMbEhoeER3cFp4REU?oc=5)
+
+---
 
 ### [Salpingectomy Offered as Ovarian Cancer Prevention Option](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmhkb3Y5cURGOEYwN2pTanpnU242dHBpTnotaF9GTnpJQy01X0RySl9HYVZkTUdaMXFuWk02VF91RFctQzdUMGx2Tjd4VU5rOVcxMUZlRWZPSnFsS2ZLb0o2bERUOFRSZE5qREN4dGdEUXpxMGtIODlMVF9NcWJuTFF4Q05wT2xFR29OWHVB?oc=5)
 
@@ -498,46 +538,6 @@ Source: [WTVC](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0NLRXlvNnFR
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekNOMmVuQ2MwWW1CbTltYTFEVTNyU1hfVURyXzRHTWd0aC1mbzFmdUdoSHJNZU10SUdSU3NhRVJqN3Q2WnJfWkM4SWNnZldBOXVFR1d3anphTFR3Ym5qQ1gzbjRidi1HSkJWNjlxdklnZWFqT1pmOElKN20yaGNjSlJXR3A2SUhCUmR2cFBadW4taW1uLWk0ZWszNjFzVFo1MGFmaXlXLU5GdTZxZ3NzMzlrNl8yMFRFRklUaFUtdUN3dUNNbkVSeVUzZ3J3Nm8?oc=5)
-
----
-
-### [Stanislav Lazarev: The Overlooked Role of Radiation Therapy in Cancer Pain Management](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tRG1mY1Y1YzRZWXZhTW4wR25McTI1aTBKYk5IOVBfTllITDVNM2RsdnQ4SWpLM2duTUZJRy1MaDBwYXFmQl9kUmJ4OGtBSngzNWZza25EODBlSlFpZW42cm9CQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tRG1mY1Y1YzRZWXZhTW4wR25McTI1aTBKYk5IOVBfTllITDVNM2RsdnQ4SWpLM2duTUZJRy1MaDBwYXFmQl9kUmJ4OGtBSngzNWZza25EODBlSlFpZW42cm9CQQ?oc=5)
-
----
-
-### [Scientists Uncover the Recipe for “World’s Most Important” Cancer Drug - Tomorrow's World Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTVOSEpQb0xrREZ5NmlTSnVSY29RVzFIQmdDanNtT2plaVVGNHVvZHR2RkQ5Vnp6RUJIVHFnNEV1bmhZMVgzWF9iQ3ZDSHRhMWNfWnhVTjd6RUk3MXBVRWhGQmkwWEJYOVZRX3hvcnBIaFZ0RDFGSUhfVFUxQUk4cnFUdEJJX01tRXVxaEJUWnJLSlYydGczbUYxQjliMnZMLWp4U0pVT0JnVjc3UTgxajVrMEg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Tomorrow's World Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTVOSEpQb0xrREZ5NmlTSnVSY29RVzFIQmdDanNtT2plaVVGNHVvZHR2RkQ5Vnp6RUJIVHFnNEV1bmhZMVgzWF9iQ3ZDSHRhMWNfWnhVTjd6RUk3MXBVRWhGQmkwWEJYOVZRX3hvcnBIaFZ0RDFGSUhfVFUxQUk4cnFUdEJJX01tRXVxaEJUWnJLSlYydGczbUYxQjliMnZMLWp4U0pVT0JnVjc3UTgxajVrMEg?oc=5)
-
----
-
-### [Recent Epithelial Ovarian Cancer Market Analysis by The Business Research Company, Emphasizing Upcoming Industry Trends - EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFoxWWxXQml1dDJQQmM3WVVkUFVZVjV5LS1SdW1BNVRyWGh2WjNFTWNfTEhQQjZEcUxJZng1X0tSOUV4M19JMHBUbDBGM2Q3aUdnN0hhcWFDWXdzTHJBS0lmVll2a2RyX3RVMk15b2ZzUDZydjdxeGVITlF5TFBzdG1QNnRRTXYxUmhFaXdRN3p4d2k3MTNMVkhjUE9kZ2g2dVVhcUhlUHZhNFBFaHhrYTNLMjI5TENNMDAteGdLc19FS2Y1anhOLVRuYjJhazRhdjNac1NWU2pPenRra3hydTdSNWhfZ0g1akR1ck5MLXV5WWhIYUFGZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFoxWWxXQml1dDJQQmM3WVVkUFVZVjV5LS1SdW1BNVRyWGh2WjNFTWNfTEhQQjZEcUxJZng1X0tSOUV4M19JMHBUbDBGM2Q3aUdnN0hhcWFDWXdzTHJBS0lmVll2a2RyX3RVMk15b2ZzUDZydjdxeGVITlF5TFBzdG1QNnRRTXYxUmhFaXdRN3p4d2k3MTNMVkhjUE9kZ2g2dVVhcUhlUHZhNFBFaHhrYTNLMjI5TENNMDAteGdLc19FS2Y1anhOLVRuYjJhazRhdjNac1NWU2pPenRra3hydTdSNWhfZ0g1akR1ck5MLXV5WWhIYUFGZw?oc=5)
-
----
-
-### [A specialist points out that the risk of malignancy in pancreatic cysts found incidentally is very low](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb2c1WXBEWkttV0plaC1TRF9JYlRwdVFaRHhORjg0RHNLMDFSeDhLUjhXREpTSFdveGhhVDYwVmxka0hGVTJSZF9DVGJDdTBPMzZNRXVaV0tGZ01McnVRZjdHTTBHRXRCME93TzBlNWlUc1VKRTQ4SzNEOUp6bklPaGxsN0dYQ0VBc2VHaWFoV1A1VFNUeHdTZ3RPdlkyUGY1RTdhYzAtWWN1WGxEUUdDWWlhamg0NEFLLVRMcjB6cWgyRTNvRGwwUVJWSTF6WTlKZ3pmcNIB2gFBVV95cUxPSV9HVE5lZ2dsWGFCUzd2YXhDUFlPSHhFaERHMk01VV93aUp4X3BLS3JaTmhHejVITGpRendCYjhnUDNaOVNkWkd2RHFxZm9FM0pwTEoySHhHNTVjU3hOZHgtZW9CSjBTRENtVlJIVkxBcTduQ0lWM0xNMTE5S3FMdGdHOTJKMEJYRGxKQjRwcWxXeGFLNkNyWEVOUVVIMWJXSlNPbEtDX2EtUTVlNndvU3p3Rk1jOTNCa0huLTdleEk4cUgtbnhtRWxRa0ZuUGktQTFROTU4QXNtUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">malignancy</span>
-
-<span class="news-basis">Link: “malignancy” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb2c1WXBEWkttV0plaC1TRF9JYlRwdVFaRHhORjg0RHNLMDFSeDhLUjhXREpTSFdveGhhVDYwVmxka0hGVTJSZF9DVGJDdTBPMzZNRXVaV0tGZ01McnVRZjdHTTBHRXRCME93TzBlNWlUc1VKRTQ4SzNEOUp6bklPaGxsN0dYQ0VBc2VHaWFoV1A1VFNUeHdTZ3RPdlkyUGY1RTdhYzAtWWN1WGxEUUdDWWlhamg0NEFLLVRMcjB6cWgyRTNvRGwwUVJWSTF6WTlKZ3pmcNIB2gFBVV95cUxPSV9HVE5lZ2dsWGFCUzd2YXhDUFlPSHhFaERHMk01VV93aUp4X3BLS3JaTmhHejVITGpRendCYjhnUDNaOVNkWkd2RHFxZm9FM0pwTEoySHhHNTVjU3hOZHgtZW9CSjBTRENtVlJIVkxBcTduQ0lWM0xNMTE5S3FMdGdHOTJKMEJYRGxKQjRwcWxXeGFLNkNyWEVOUVVIMWJXSlNPbEtDX2EtUTVlNndvU3p3Rk1jOTNCa0huLTdleEk4cUgtbnhtRWxRa0ZuUGktQTFROTU4QXNtUQ?oc=5)
 
 ---
 

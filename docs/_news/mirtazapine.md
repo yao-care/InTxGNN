@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Mirtazapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Household Air Pollution and Depression Among Middle-Aged and Older Adults in Developing Countries: A Harmonized Analysis of China and India](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
+
+---
 
 ### [Schools urged to identify early signs of depression among students - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
 
@@ -129,7 +139,7 @@ Source: [Fisher Center for Alzheimer's Research Foundation](https://news.google.
 
 ### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
 
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 

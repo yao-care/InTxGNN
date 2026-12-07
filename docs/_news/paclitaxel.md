@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Scientists modify tobacco plant to make chemo drug - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
+
+---
 
 ### [Scientists produced the chemotherapy drug Taxol in tobacco plants—but it is still years from reaching patients - Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFNPVFJGc0FQRTBNTEMxLXFsckJOSzFISUpCMW1lMWxqTzUwczFZTTJNUGl0WHhvdXc1bWZvRmo5NmhGaXBNU01kaG85WVJTVFE3UXJ0bW5UT2NPOERzLXVaVXZFc2tBd0REX3FVRGZiMkNkSHFCbnhsMTV6TElhM0NJX0ktVF9mRU1RNXNxWVM?oc=5)
 

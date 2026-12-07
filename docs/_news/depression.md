@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 12 articles, 4 related drugs."
+description: "Health news about sadness (depression). 13 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Household Air Pollution and Depression Among Middle-Aged and Older Adults in Developing Countries: A Harmonized Analysis of China and India](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
+
+---
 
 ### [Schools urged to identify early signs of depression among students - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
 

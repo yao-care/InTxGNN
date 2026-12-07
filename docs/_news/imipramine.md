@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Imipramine News
@@ -253,7 +253,7 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQ
 
 ### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
 
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
