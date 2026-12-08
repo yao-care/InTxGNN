@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaceprol. 9 predicted indications."
 permalink: /news/oxaceprol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Oxaceprol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Oxaceprol?">
-<strong>Oxaceprol</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Oxaceprol</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Oxaceprol with the latest he
 <p><a href="{{ '/drugs/oxaceprol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Plant compound falcarindiol slows osteoarthritis cartilage damage in rats via Nrf2](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
 
@@ -150,6 +150,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOO
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR0czA0UEREaFhFd0VtQWpMakJJTW5VbnBiUy1BVUVDZVhNaHZMb0RUYzhuNDRVVThUWWI4cDZGLUFOR1lWbVVJYlBFV09TV2czOXN2YXIwRFdGX01oZ0U4SXotMTJhWDYwTmJIXzlWVElTZ3FGYkltQllzR3RVYTRWcVpCcktJVmpOWnFDSi00Tm9TZXNZOVJiSVBxWHhvVnV0UHh0V0MxcDFXbVd4TE1OaHN5THI1c2VlNEh6cHhXWlU?oc=5)
+
+---
+
+### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
 
 ---
 

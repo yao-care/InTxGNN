@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Cabazitaxel News
@@ -81,6 +81,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
+
+---
+
+### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2x6
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
----
-
-### [Taking breast cancer screening closer to women, building a pathway from detection to diagnosis - Express Healthcare](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3dkVW43MHo4NzNzVElLbWI0VDQxeHVyYzNBN2xuVU1rQVd4N3Z1dGluZjBQVEpycE5wN1ZuYUpUcjhJRDVTM3VTODJjYV9SME1UQXFoakNvMDlzMURUS2FuMTB6UVJOeGtBSmpzNXVZMkVWZG1rd0ZhYS1ZaWJOU0Q0THJjY28xS3VUNU5TbkpTYmlxZ0dISWVmTEJueEVxRmNfR2F5dDVCSEpWbnQ2M19iUVBQSUVMdDRHV2xxdzNpVkN0QUtQR0xIYnNWQTA2a1BvazB3?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Express Healthcare](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3dkVW43MHo4NzNzVElLbWI0VDQxeHVyYzNBN2xuVU1rQVd4N3Z1dGluZjBQVEpycE5wN1ZuYUpUcjhJRDVTM3VTODJjYV9SME1UQXFoakNvMDlzMURUS2FuMTB6UVJOeGtBSmpzNXVZMkVWZG1rd0ZhYS1ZaWJOU0Q0THJjY28xS3VUNU5TbkpTYmlxZ0dISWVmTEJueEVxRmNfR2F5dDVCSEpWbnQ2M19iUVBQSUVMdDRHV2xxdzNpVkN0QUtQR0xIYnNWQTA2a1BvazB3?oc=5)
 
 ---
 

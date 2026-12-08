@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Thiopental News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Thiopental?">
-<strong>Thiopental</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Thiopental</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+---
 
 ### [Police arrest 43 over drug abuse in Yobe - Daily Trust](https://news.google.com/rss/articles/CBMickFVX3lxTE84UGs1SlJyUDRLVE9vUkszSUN0VlRqcXRWdkNSMDhuRXhUTjdpaFNCNzJvNTZrWWJidXZ3aTFNWWgxc0tMZlBaVU1HcDB1QldMalFIdDBGSXZpeTBvczl5emtmencweEczeS1lUnRvWUc2UQ?oc=5)
 

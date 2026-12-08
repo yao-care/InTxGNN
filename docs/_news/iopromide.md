@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Iopromide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Iopromide?">
-<strong>Iopromide</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Iopromide</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <p><a href="{{ '/drugs/iopromide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
+
+2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
+
+---
+
+### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+---
 
 ### [Plant compound falcarindiol slows osteoarthritis cartilage damage in rats via Nrf2](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
+
+---
+
+### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
 
 ---
 

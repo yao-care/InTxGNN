@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 24 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 26 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+2026-12-07
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
 
 ### [Cardiovascular risk-factor and biomarker trajectories diverged up to 3 decades before first cardiovascular events in pooled cohorts - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFhxUU1sQUQ1Q2F2LVAxbGM5RUFsY2RYQWRlY05vRHhITlNEbDFBaUF6VjRnRUR0cjRpTTB1eFlTa1ozTGhOcjJEa3RhR0dCSmZ4TFRBdkUtN0NLaGdaLVNWZHJaQWhUZy1kRkFkdzRST3lNamdnSkpCSGdoRnNPTGlWeU9ud1ItRjVNSHltd2ZCOG9yZkt0V3ZJcFBCM3VtWWtRMkcyemFiUW5LaFBDb2ZlQ3hXbk5PNDU1Y19HZ19xOWs3QjZzUkJla2k1N0lwblJZam1fdnpRSFh5Z0pUT2JEU3pqcVdTZVc2VXRRa3VPMk5kZlpn?oc=5)
 
@@ -109,6 +117,14 @@ Source: [The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1Nzd
 2026-12-04
 
 Source: [Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9QWW04elAtbG1wTFZPdTFDdmZVSkZVdUhPWHJyYk1zTmh0Vkt5VjdtYUVmek1BZTZBdl9mWFNScUJhUmVEdWZtMlQ0NVV6S2h0ZHpRUGpxcUhZQzZEdWpqSTd3MnFFeWNoeEphZS1ZZVZVYktyZ3ZzMTJLS1lyYndBcXJuWHZKeHRMXzl2ajRVTDZuUm5JdVRlSVFHVUI1VXc0dWZR0gGzAUFVX3lxTE5KR2hDaHZuLUlPcWhVaXZrdzdMaFNtbXRtcktWVktBUEE0THRrR1d2Zm05UVpBYmJJVkpSTGg5VXM3ZmtZZzdHQkRrdGYzVDdaa3FlaUpSbjllalFWcTMtZ1kzTnBnN204U1ZPY2dOcFV3QnpYdXVRb01YMUowNFlpUF9oSUxqWk53QVNnMV9wdzV0TlhOUmZpWGJYbmxIMzJtLWxyQ1Nrd2ZMRklMa0FUZ0lv?oc=5)
+
+---
+
+### [NICE greenlights Caristo’s AI coronary inflammation software - Medical Device Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0UzbDlvNFFrSEU0cUptNUc0VGZuQlVpai1vbWFBd0lieWVCN3JBWjZLOFdyNDVYNjFXZmdDeGRaeXUyWGRweVlxc2NNNFRyQTRzQ1RPam0zMlpkbm9CNTFjWThwZzlCSklTUzFYTHl0V3VuNzdUbG5jQ2tFVUo4S2U4aEZUbFBIN19aWUxIeUw4V3BZRE1YdHhhUUR3WHZ5c3ppSFdR?oc=5)
+
+2026-12-03
+
+Source: [Medical Device Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0UzbDlvNFFrSEU0cUptNUc0VGZuQlVpai1vbWFBd0lieWVCN3JBWjZLOFdyNDVYNjFXZmdDeGRaeXUyWGRweVlxc2NNNFRyQTRzQ1RPam0zMlpkbm9CNTFjWThwZzlCSklTUzFYTHl0V3VuNzdUbG5jQ2tFVUo4S2U4aEZUbFBIN19aWUxIeUw4V3BZRE1YdHhhUUR3WHZ5c3ppSFdR?oc=5)
 
 ---
 

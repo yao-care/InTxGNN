@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Metformin News
@@ -38,6 +38,46 @@ This page combines the AI-predicted indications for Metformin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+---
+
+### [Air Pollution and Blood Sugar: Can Cleaner Air Help? - Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
+
+---
+
+### [Why India Finds Diabetes and High Cholesterol Late, and What an Early Check Actually Looks Like - First India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHpCUE8wUDh6cG1kSy1zX2VZeHpOU19semJOaW5jVEdtTW9vWW84ZGtQNEYzOHNoR2VGT284dVo0ZVVYSDc3SFBrcFNET3JBWTJtWjNvM0I3UktWSkNyMU9RaV9lY0piUXdLZ3JveGo0cWpVa1k0WS1VU2IxZFBNU2EwcFlVWm5qME9IT0Fhcl9RT3NiYldtNzlCTVVjcWdsNkV4OHA3VWdJN1gwM3dNS1pHQ0l1WlRwWUg0a1dXdkNLOXUtNU9WZ3hWWi1KUGtaQ3h5R2RjOGVrMldWdVdFWHJ2RzM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [First India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHpCUE8wUDh6cG1kSy1zX2VZeHpOU19semJOaW5jVEdtTW9vWW84ZGtQNEYzOHNoR2VGT284dVo0ZVVYSDc3SFBrcFNET3JBWTJtWjNvM0I3UktWSkNyMU9RaV9lY0piUXdLZ3JveGo0cWpVa1k0WS1VU2IxZFBNU2EwcFlVWm5qME9IT0Fhcl9RT3NiYldtNzlCTVVjcWdsNkV4OHA3VWdJN1gwM3dNS1pHQ0l1WlRwWUg0a1dXdkNLOXUtNU9WZ3hWWi1KUGtaQ3h5R2RjOGVrMldWdVdFWHJ2RzM?oc=5)
+
+---
+
+### [WHO issues guidelines on Type 1 diabetes in adults - Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+---
 
 ### [What happens to the body’s nutrition when the medicines that control blood sugar also suppress appetite: Experts](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVWF6Z29Ia2lOX2hFUTBoZnJ1bkEwZ2JBTFBlU0tLdUkycUlHeXdiQ1pCWjdnTjZCQ1FvNDA3MEhvSWQ2Yk1VeEpERHZBT0o0dmRiS0pxc1J4cm5fNThIcktMZVpQSjRleTVB?oc=5)
 
@@ -169,6 +209,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjO
 
 ---
 
+### [How Diabetes and Blood Lipids Influence the Alzheimer's Marker p-tau217 in Native American Populations](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUNEbW05Y2hUdk80ZnNhSG9rWHM5T3F0T3Qxb1dOZnkyRGQxeUFGZ3NCNXZFVFFyZWQzbUE1d0Z2b1VIYkloLWlleGhXVVphajRjWnhLQVFRYWJQbEt0cTdNN2o4OUtBRmx1SDNTcUYtWlFWQk5MV2QxeEpfemRHY2o3YXduRU52X3luanRQOElxdmE4V2NWZlBTVmlleW1CbU1jd1poVE1iV1JmeDlWLW9MZmEwOE9keklwN0JkNmt1aWNYZU9ER25tc2HSAcwBQVVfeXFMTmFDRG1tOWNoVHZPNGZzYUhva1hzOU9xdE90MW9XTmZ5MkRkMXlBRmdzQjV2RVRRcmVkM21BNXdGdm9VSGJJaC1pZXhoV1VaYWo0Y1p4S0FRUWFiUGxLdHE3TTdqODlLQUZsdUgzU3FGLVpRVkJOTFdkMXhKX3pkR2NqN2F3bkVOdl95bmp0UDhJcXZhOFdjVmZQU1ZpZXltQm1NY3daaFRNYldSZng5Vi1vTGZhMDhPZHpJcDdCZDZrdWljWGVPREdubXNh?oc=5)
+
+---
+
 ### [Diabetes Vision Trouble Drops, Then Plateaus](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEJmRTVjMi1DamNZSjVWbjB6RFhQLW1nM241Q0loWGRuX0VFLW5PbXc2eWRKRFlaOUdHcGhWV0NadjhEeWRUM3NoVVRqZ1VsVm1TZTVBOTJWcW5pQ1JHRFZkMmQ3b19RSnhZWldrWWprcU9FbFFLdmJ6dzJZR280T3VHd1NxUmVIVkxnZDNB?oc=5)
 
 2026-12-04 <span class="news-indication-tag">diabetes</span>
@@ -229,6 +279,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2
 
 ---
 
+### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+---
+
 ### [How toxic air is fueling the diabetes crisis | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzFZVEJLaUJPNjlYUmVlMW1WV2syRUtpcjU2SUxvQjBjTzdBX1NNSkF5Q2JaY3d0ZHZxMHZSVVV2UXB1TUQ2N2pzeHRxbmtpN1lTN1dyc0pvY2h5MDNXaHBrV0lnR1pYMkNpNEY1c09NSlRzRTBzMjZmQl9WWUtfZHJZUEVfcWR0NEk1aXBVYTgzTzM3UWdyc2lTY3otMWgxX0F4X09VRmRTV0daaEFOU1E5cnZKUHBmdkQ0c3dR0gHDAUFVX3lxTE40MnUwWWlZNjhTVnN3cndBd3ZZTUZUVlhldWhCZGNlMTBiUHBlaG5NcTFlTkhlekZpbnRYb1JvQnVpZEhIZ3VlSXUzRm5RUmdCUnhBZnpjcWtEY2VncWpXdTNqb3ZtU19iQ1QydGdQZnlaeGlrVGlvWk5ZeDVkemRUSjZuNWxlVVBlMUtfbUdPTmJiYjBvRHpqc2VjUEdMWGl3UGJ0SGJJSFBKWkgyamh6blA0Z0ROa3JtMlJuTjlmbFVxTQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
@@ -241,9 +301,9 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOT
 
 ### [From PCOS to PMOS: changing perspectives and emerging therapies](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
 
-2026-12-02 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+2026-12-02 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">sugar</span>
 
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
 
@@ -476,66 +536,6 @@ Source: [theherald.co.za](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
-
----
-
-### [Barraquer Eye Hospital UAE Offers Complimentary Retinal Screenings to Mark World Diabetes Day](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
-2026-11-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
----
-
-### [Type 2 Diabetes Linked to a 53% Higher Risk of Alzheimer’s, Massive Study Finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
-
----
-
-### [Diabetes Rising Among Young Adults in Their 20s and 30s, Warn Amor Hospitals Doctors - The Indian Practitioner](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1RTdDZzaFJCNm4xdTh0ekxydC1VUy1DaWRJblU2UUM2QTEtcWFyejd3dkZwR3lmamM4ZzBRYzNtSUNyeHpQS1J0SHBpb0laYktNQXlBanFmRTlqazVPdDFzMlExTlUzUEtDZF81czZQdnVHSjdwODhMTTVkUGlodnpqN01ncXdXenl0UU44MEpwOER4SFlFekNiaFdFRVR0NU9iVC1DS2hfc3M0Q2lJSnpORzlHREd6dGc?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1RTdDZzaFJCNm4xdTh0ekxydC1VUy1DaWRJblU2UUM2QTEtcWFyejd3dkZwR3lmamM4ZzBRYzNtSUNyeHpQS1J0SHBpb0laYktNQXlBanFmRTlqazVPdDFzMlExTlUzUEtDZF81czZQdnVHSjdwODhMTTVkUGlodnpqN01ncXdXenl0UU44MEpwOER4SFlFekNiaFdFRVR0NU9iVC1DS2hfc3M0Q2lJSnpORzlHREd6dGc?oc=5)
-
----
-
-### [Diabetes does more than raise blood sugar: 7 cardiovascular risks people should not overlook - The Times of India](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNGlhMHZSYkFVa1F3bV9mdHB5NFZxMy1MUnpMU3g0SkhyLVlBQXY0ejVzNmlfbS1Vcng5RUlrbWhvc3p1UmZudGhuUGcydXotZ21NUlFyeXpwc3o3Y1g4a25CbGFjbTdWZUJCTkhaeGc3RXV6cEU5OHpqVVdnVVg1SXJkV1RnTGRtejR2RktXRWdUVDBzbVFzUzRLS21CVVprS19DMDF5NzduaDBJWXd1Z3p4aS1FLVFSV2ZDdVBJdThhc29VdkZUOWRsT2padTc3V0YtRFpxaElaTzlncjg0SFRSb0xFckF3VWhPYy1rQkbSAfgBQVVfeXFMT3Z1azZLbWVOSzA4SXU5d2NrSTcybnpzTVhaejFWbWNIdE1Idm5vNDFRbkVBYmt0dEtXczJJdDNpUW1mUGlqWFNoQXI2cmdtdkFZQ1V2bGxuMkFIdzhiZHRMYlFCR05TWGpVLW5ReUVzMHJqRVBzSTd6dkl4Smw0TXMwMW9rSVBLM09aZmRtWmFuWF9RSFBSaldpTUVEUXBPZk1MaWN5M1U3VHRuYjJRTkxMZndySndDam5OYmh6TVQtSGJTN25kd1NjZERLcUUzdzFRU1A4YlFjRm94ak05bXZXQmdsQ2tNUVFGTUpMT0Y0Q0tFSllBUnM?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNGlhMHZSYkFVa1F3bV9mdHB5NFZxMy1MUnpMU3g0SkhyLVlBQXY0ejVzNmlfbS1Vcng5RUlrbWhvc3p1UmZudGhuUGcydXotZ21NUlFyeXpwc3o3Y1g4a25CbGFjbTdWZUJCTkhaeGc3RXV6cEU5OHpqVVdnVVg1SXJkV1RnTGRtejR2RktXRWdUVDBzbVFzUzRLS21CVVprS19DMDF5NzduaDBJWXd1Z3p4aS1FLVFSV2ZDdVBJdThhc29VdkZUOWRsT2padTc3V0YtRFpxaElaTzlncjg0SFRSb0xFckF3VWhPYy1rQkbSAfgBQVVfeXFMT3Z1azZLbWVOSzA4SXU5d2NrSTcybnpzTVhaejFWbWNIdE1Idm5vNDFRbkVBYmt0dEtXczJJdDNpUW1mUGlqWFNoQXI2cmdtdkFZQ1V2bGxuMkFIdzhiZHRMYlFCR05TWGpVLW5ReUVzMHJqRVBzSTd6dkl4Smw0TXMwMW9rSVBLM09aZmRtWmFuWF9RSFBSaldpTUVEUXBPZk1MaWN5M1U3VHRuYjJRTkxMZndySndDam5OYmh6TVQtSGJTN25kd1NjZERLcUUzdzFRU1A4YlFjRm94ak05bXZXQmdsQ2tNUVFGTUpMT0Y0Q0tFSllBUnM?oc=5)
-
----
-
-### [Diabetes linked with 53% higher risk of Alzheimer's, review finds - The Hindu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVUSU1pYmlGSXpzemZ6WF9EdkU3LTZUOHBmT0ZNYVVVelB6anI3WEItZjJIV0VnbHZ6ZTFOdFZnLUpSX3RXc0MzVkZqQkMybzhVcTJncmNTaTItSnpwNmdjdjlVaXVRY0FodmVDWkRxUy04b0Q5dHBBZDhMMmhPT0N2bkpGVUhiR1hWazZUTDg2QTg1T2xvMXVKR1BVYTF5WlNKbEduV09IT3kxZTFMV1dCZ3FwYVRnWm45S3pvNlHSAccBQVVfeXFMTU1lUzZubXQ3Z3hZNWNpbkNNTDBqdnBGNkpYM2xqeFhuSFlkOF96Y2VrWTV0aXU3OXVtQkhQb3FuUGlfMm9lLWZjTHhmMzQ2RkJnbDBBVEhVSmFGam4yVFdTVTM3V25TYnFER0hNeDg2SEw3cHk1RUJGX083MFR1dEZmbkpKanZycTJjMEFkWURTUmhSdG1jSmc2NENQTW1iOVB5YlJPcWtqNmU1X3BHb1pmbE9sWTFpR25CNy1idld4NTRoLUlwQQ?oc=5)
-
-2026-11-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVUSU1pYmlGSXpzemZ6WF9EdkU3LTZUOHBmT0ZNYVVVelB6anI3WEItZjJIV0VnbHZ6ZTFOdFZnLUpSX3RXc0MzVkZqQkMybzhVcTJncmNTaTItSnpwNmdjdjlVaXVRY0FodmVDWkRxUy04b0Q5dHBBZDhMMmhPT0N2bkpGVUhiR1hWazZUTDg2QTg1T2xvMXVKR1BVYTF5WlNKbEduV09IT3kxZTFMV1dCZ3FwYVRnWm45S3pvNlHSAccBQVVfeXFMTU1lUzZubXQ3Z3hZNWNpbkNNTDBqdnBGNkpYM2xqeFhuSFlkOF96Y2VrWTV0aXU3OXVtQkhQb3FuUGlfMm9lLWZjTHhmMzQ2RkJnbDBBVEhVSmFGam4yVFdTVTM3V25TYnFER0hNeDg2SEw3cHk1RUJGX083MFR1dEZmbkpKanZycTJjMEFkWURTUmhSdG1jSmc2NENQTW1iOVB5YlJPcWtqNmU1X3BHb1pmbE9sWTFpR25CNy1idld4NTRoLUlwQQ?oc=5)
-
----
-
-### [World Diabetes Day 2026: Experts share irreversible harm pre-diabetes causes before symptoms even appear](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
-
-2026-11-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
 
 ---
 

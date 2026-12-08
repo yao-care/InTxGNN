@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+---
 
 ### [Ryan De Nino Died From Cocaine and Fentanyl Effects](https://news.google.com/rss/articles/CBMibEFVX3lxTE53OEhvdEo0LW9aeWpCNmFGbnVfZENhM2lfTGpQbVVEWTRwbU1yTzRILW11WEgyQXl1aG1wRE4yWmtRcHBsUm9KeUM5YXhHR0xWR2lPUVJUdkFQVndpdEh5cUgzN3FSa2xMR1hiNQ?oc=5)
 

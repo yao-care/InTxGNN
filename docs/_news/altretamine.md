@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Altretamine. 6 predicted indications."
 permalink: /news/altretamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Altretamine News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Expression of Concern: Curcumin suppresses crosstalk between colon cancer stem cells and stromal fibroblasts in the tumor microenvironment: Potential role of EMT | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
+
+---
 
 ### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2ZXbUc3WX
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU2tLdE1zTUhiZ2o2ajlmb2xMUUF3bDRuak9sQTc5TXBydFFtNE51MFFrTnBSSHVldmxFNTl2YXBZSnV2MVpoN0VxYnp2cjlUbXJ6T01FWXBHYVdWV3dBMk5ZZE5nV3VrdmJENFgxNHFvM2k3dEo0LWQ2YnhUREFON09zWjhwdHpPVlB0QzNJTnZUTl9nLUFqcXpzYVVfelk5UF90djhPbWQxVF9MWnFQQmxGTlZLdjVvaDNYTHJUS2tfUlZqbU9DUTRFaWQ1eHJycmNEdVRROXRmdkE?oc=5)
-
----
-
-### [Association of MMP9 (rs17576 and rs3787268) genetic variants with breast cancer susceptibility: integrating molecular and bioinformatics approaches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNHhCM1RRZmxGUUwyZmlzNzZqR3VFUWs5ZFBubkMxR055RldfSFhxSy1ISUI3Umhja1g4S2FwS3dWTVhrUVlpd1ZNTEhTcWRMV2FJRk5sa0Nhcjk2Y2g4?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNHhCM1RRZmxGUUwyZmlzNzZqR3VFUWs5ZFBubkMxR055RldfSFhxSy1ISUI3Umhja1g4S2FwS3dWTVhrUVlpd1ZNTEhTcWRMV2FJRk5sa0Nhcjk2Y2g4?oc=5)
 
 ---
 

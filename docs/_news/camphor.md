@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+---
 
 ### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 

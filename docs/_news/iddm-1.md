@@ -3,9 +3,9 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 3 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 4 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [WHO issues guidelines on Type 1 diabetes in adults - Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+2026-12-07
+
+Source: [Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+---
 
 ### [WHO releases first guidelines on Type 1 diabetes in adults - India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
 

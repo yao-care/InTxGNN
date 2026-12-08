@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [Supercharging the next generation of tuberculosis vaccines - University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
+
+---
+
+### [Synthesis and Characterization of Rifampicin-Loaded Fe3O4@SiO2/GO-Alg | IJN - Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0Fsa1lnRzhQUHp0R25CM2dEYkVSZHl4RWVHdlZFYm41c2cxS3VGSVlVclBsekJZWmJZanVEa3FuWHozalNtem5tTDVwZk1KTDhraDhQMTcwdnFONmhQcjl6Nkx5YkZrczI4Zm00QXliaG8zVVFwSTVaTXJYVWR4SXRmdEQtWnY5VHBud0s4ZmJjV00xZkNYODNWbGJjWTJOOUJQZlFJczVJa2ZiLWtYUmhERkgtcEtKTlVqZHlJczlpeXpMZzltZEd3VQ?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Rifampicin</span>
+
+<span class="news-basis">Link: “rifampicin” → the news mentions this drug</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0Fsa1lnRzhQUHp0R25CM2dEYkVSZHl4RWVHdlZFYm41c2cxS3VGSVlVclBsekJZWmJZanVEa3FuWHozalNtem5tTDVwZk1KTDhraDhQMTcwdnFONmhQcjl6Nkx5YkZrczI4Zm00QXliaG8zVVFwSTVaTXJYVWR4SXRmdEQtWnY5VHBud0s4ZmJjV00xZkNYODNWbGJjWTJOOUJQZlFJczVJa2ZiLWtYUmhERkgtcEtKTlVqZHlJczlpeXpMZzltZEd3VQ?oc=5)
+
+---
+
+### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+---
 
 ### [Spinal Tuberculosis Following an Initial Diagnosis of Sarcoidosis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDZBS0tXVnV1M3pjbnZCYTdiSXBZRHZ1QUJsaXYxZmJFNkR2R2s1MmZDOGhVY2J6b1hPY1FuVGpKcndUcDZIUDUzOU1MQVdGN0tKVVFycFllbTU4QTMwTHBaVVptUTBwM0dCV0dMT2xNb2N6cHpZZTJfeTV5R2NvSW1hOHJaY0FINWF3RkVTTGxndHpYZHVjakQ2aUNQUjB1aEJENGlxTUdTNWVfR3hBN1NYLTd6WUVPbmNNa01VcDdpZFUzQkE?oc=5)
 

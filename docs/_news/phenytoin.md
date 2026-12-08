@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [UP bride calls off wedding after learning groom suffers from epilepsy and wears hair patch to cover baldn - The Times of India](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMNIBwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMNIBwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMA?oc=5)
+
+---
+
+### [EPILEPSY: UNDERSTANDING SEIZURES, BREAKING MYTHS AND ENSURING SAFETY](https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUUtb0Y3OWNNRUkxbEtpSEJBZ09jNWR0OWV0eTN0TkF2RDgzNUNERGFuYm44U0Fhc0QtNERCTzlEc3ZEWTY3VTIyMWRuanAxSnNXQzFwdDViblVENUdNcmp1NWZQRi1nSGZzanpoY3o3eEQ4Q0R5aVVNZDJLeWZOWXRadkNiSjZvUlJ5WTgxTV9iSHVvYWltR0hYVGFYS2dFbWE1Vnl6RHpsbG5nOWtTMlphbFNlT1BfZ1U5eUFmeUh2elVuRnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUUtb0Y3OWNNRUkxbEtpSEJBZ09jNWR0OWV0eTN0TkF2RDgzNUNERGFuYm44U0Fhc0QtNERCTzlEc3ZEWTY3VTIyMWRuanAxSnNXQzFwdDViblVENUdNcmp1NWZQRi1nSGZzanpoY3o3eEQ4Q0R5aVVNZDJLeWZOWXRadkNiSjZvUlJ5WTgxTV9iSHVvYWltR0hYVGFYS2dFbWE1Vnl6RHpsbG5nOWtTMlphbFNlT1BfZ1U5eUFmeUh2elVuRnc?oc=5)
+
+---
 
 ### [Record drug seizures in Croatia in 2025, and synthetic opioids are increasingly present](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
 

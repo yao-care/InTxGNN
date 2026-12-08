@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>17 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>24 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (24)
+
+### [Sienna Spiro, 'Die on This Hill' singer, reveals how ADHD plays a role in music - USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
+
+---
+
+### [FDA Approves Arayhu, Atomoxetine Oral Solution for ADHD - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
+
+---
+
+### [What to know about ADHD medication shortages - Parkview Health](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMVZXY19Cc0xHT2c4N3JwM245Skh5dmFPa2dNbFRoLW9QRlFxN0RiWE53Q1NEbXQzMnUxWVNDeThBRUk0aVFwX3pHLWstUXowZXJPVmV1S0M1OXBheUtLVlE3djFseGNlclB5RnRmaWdzanJWTmlSSGRtQk1sNDg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Parkview Health](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMVZXY19Cc0xHT2c4N3JwM245Skh5dmFPa2dNbFRoLW9QRlFxN0RiWE53Q1NEbXQzMnUxWVNDeThBRUk0aVFwX3pHLWstUXowZXJPVmV1S0M1OXBheUtLVlE3djFseGNlclB5RnRmaWdzanJWTmlSSGRtQk1sNDg?oc=5)
+
+---
+
+### [ADHD Isn't Something Most Kids Simply Outgrow. Treatment Can Save Lives](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmE4c01sSjExQy1uU1I3MmVEOU9IUWd4YmxrSGVTZVE2aHZnWFNySTlvc1FaUG52OWt0VXhmaHdrS2ZNUGNDWkpnRzJOSWNlSXUtcHpINHJ3em5CZzBkcU1EOEpBQ1JfX1lRdHlWbzZaeGFyN25JblpncG5jRldzbmRvMlg1S3JJNEkwelMxSUJXa1pyemRydmI4QUZEZ0hIZC15YTk5c05JUWcya2g3TFlyT3lJS2FEcTFMcUFad3lvLWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmE4c01sSjExQy1uU1I3MmVEOU9IUWd4YmxrSGVTZVE2aHZnWFNySTlvc1FaUG52OWt0VXhmaHdrS2ZNUGNDWkpnRzJOSWNlSXUtcHpINHJ3em5CZzBkcU1EOEpBQ1JfX1lRdHlWbzZaeGFyN25JblpncG5jRldzbmRvMlg1S3JJNEkwelMxSUJXa1pyemRydmI4QUZEZ0hIZC15YTk5c05JUWcya2g3TFlyT3lJS2FEcTFMcUFad3lvLWc?oc=5)
+
+---
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
+
+### [Otsuka’s First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
+
+---
+
+### [Rosemont Secures FDA Approval for ARAYHU™ Oral Solution to Treat ADHD](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
+
+---
 
 ### [Researchers Propose Integrative Three-Domain EEG Biomarker Hypothesis for ADHD Assessment](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
 

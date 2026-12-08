@@ -1,16 +1,141 @@
 ---
-layout: id_redirect
-permalink: /news/indacaterol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Indacaterol News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Indacaterol. 10 predicted indications."
+permalink: /news/indacaterol/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/indacaterol/">
-<meta http-equiv="refresh" content="0; url=/drugs/indacaterol/">
-<script>location="/drugs/indacaterol/"</script>
-<a href="/drugs/indacaterol/">/drugs/indacaterol/</a>
-</html>
+
+# Indacaterol News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Indacaterol?">
+<strong>Indacaterol</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Indacaterol with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>nephrogenic syndrome of inappropriate antidiuresis</li>
+<li>headache disorder</li>
+<li>trigeminal autonomic cephalalgia</li>
+<li>paratenonitis</li>
+<li>calcific tendinitis</li>
+<li>hypertrichosis (disease)</li>
+<li>bronchial disease</li>
+<li class="indication-matched">myositis<span class="indication-tag">📰 myositis</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
+<li>Ambras type hypertrichosis universalis congenita</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (5)
+
+### [Top Allergy News of 2026: 7 Most-Read Stories on HAE, Anaphylaxis, AGS](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
+
+---
+
+### [Person suffering anaphylaxis at 1st Ave and Central Blvd New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1g2VWowYThwdFBienUteC1KSkI4U2NFMzgxV3JiOTEwVFRMcUtydzJWc0pvVHhDRHdOT1BYOHBiUjcwV0l2T2l6czNUV1A1YkU3QWlHdGV1UnR3azV6SXlQZnp4bTZqcWlvaVlPZlU3RUZ3b0hNa2dJVEJaLUxEc1FDNkhja3gxQ2dUeU5hMlh5bFBTNXVOTi01UF9LM2VmdmlWeXZxbnAxTTVZSEFaZzRXeWprSUI2bXdKWmFmWDE0UlJLSVNjUmpRc3ZEdEU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1g2VWowYThwdFBienUteC1KSkI4U2NFMzgxV3JiOTEwVFRMcUtydzJWc0pvVHhDRHdOT1BYOHBiUjcwV0l2T2l6czNUV1A1YkU3QWlHdGV1UnR3azV6SXlQZnp4bTZqcWlvaVlPZlU3RUZ3b0hNa2dJVEJaLUxEc1FDNkhja3gxQ2dUeU5hMlh5bFBTNXVOTi01UF9LM2VmdmlWeXZxbnAxTTVZSEFaZzRXeWprSUI2bXdKWmFmWDE0UlJLSVNjUmpRc3ZEdEU?oc=5)
+
+---
+
+### [Can GTA 6 makeup send Lucia into anaphylactic shock? Viral Fade gameplay clip shows face rashes and comical swelling](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
+
+---
+
+### [Fatal Anaphylactic Shock in the US Linked to Alpha-Gal Syndrome Triggered by Tick Bite](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEa9IBywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEaw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEa9IBywFBVV95cUxQSTBILVdfLWtzTDZYYkNDMzlTZXdHOEgzYXhBVm9aSXVsZnVHbEw4dG5mcXozRUR4MTk3Q2xXRjhlQXNVUHJyQ19pVEN4Ri1HRWxBcnVZbGRYUUx4VnN1dnlvd3J3YzZRQkY3bUEyYnc5TG40aU9MMUpoTUN5cFo4cW53VXg3ZVF2aXE0NU9qRGZlellrUmVBaUpONmFRR1dYV3gxaVlPQldzYnpYU1Jma20yUVdmVFNJblpMQlVXY2QzMXhNVXplTVlEaw?oc=5)
+
+---
+
+### [Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
+
+2026-12-01 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

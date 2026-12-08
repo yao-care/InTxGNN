@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofarabine. 8 predicted indications."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Clofarabine News
@@ -42,13 +42,53 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 
 ## Related News (50)
 
-### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+### [Different air pollutants may be linked to different types of lung cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlUwWDFGbk9mc3FQNlpobmIwb3doQ0dFTTR0dnd4UDgzYTNaTFdNMUhpOWc4TzFnWFdOU2JFTnZYUVRJUVQzeEZUOFFnU2Y1Y05wdFhEM0VtYjFJeDRVRGxPSEhRRWk5T0VWZ0RVeEYzaTJrMDk4NWphQjlVMlc5QWU0RVJpM2o4WjdwSXZJWFg2U0haRmVyMURJcXFUaHNQWjlGODFKbV84TktNSVRKUXZrdjl1ZXVLRzAzNw?oc=5)
 
-2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlUwWDFGbk9mc3FQNlpobmIwb3doQ0dFTTR0dnd4UDgzYTNaTFdNMUhpOWc4TzFnWFdOU2JFTnZYUVRJUVQzeEZUOFFnU2Y1Y05wdFhEM0VtYjFJeDRVRGxPSEhRRWk5T0VWZ0RVeEYzaTJrMDk4NWphQjlVMlc5QWU0RVJpM2o4WjdwSXZJWFg2U0haRmVyMURJcXFUaHNQWjlGODFKbV84TktNSVRKUXZrdjl1ZXVLRzAzNw?oc=5)
+
+---
+
+### [US regulator signs off on study protocol for Sydney cancer device maker OncoSil](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1NNaU1mQmFlWGlBZnBPazE2dzJBeTZKeDlfaGNhdlNRdXFkZ1NnOW00TmxaTWdtbGsyV3Fnd21SWnNXYXdfX0pQekdFYUYydjRPZEpiWERhejZSX1A3ZHhjTHFQZmdXdUdzTzN0OWZYalN5Mm5YZHBobkNDc3FibUc3elJPNGFGOVNCV1AwY2lyZ3g1U1dmNUw4V0FYNFoyNzdNeUFRWXNGSTlUYldIN2VVNTVhZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [BiotechDispatch](https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1NNaU1mQmFlWGlBZnBPazE2dzJBeTZKeDlfaGNhdlNRdXFkZ1NnOW00TmxaTWdtbGsyV3Fnd21SWnNXYXdfX0pQekdFYUYydjRPZEpiWERhejZSX1A3ZHhjTHFQZmdXdUdzTzN0OWZYalN5Mm5YZHBobkNDc3FibUc3elJPNGFGOVNCV1AwY2lyZ3g1U1dmNUw4V0FYNFoyNzdNeUFRWXNGSTlUYldIN2VVNTVhZw?oc=5)
+
+---
+
+### [Expression of Concern: Curcumin suppresses crosstalk between colon cancer stem cells and stromal fibroblasts in the tumor microenvironment: Potential role of EMT | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
+
+---
+
+### [America’s deadliest cancer is hitting one unexpected group harder than ever - Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdnVVV1VUY0Smg3SmFBaTlKYVMtakdwTFZiQ25XZzFobE5IblkzZ0RfMXB2YmgxakJFOGZqWGlIb0JhSk9YYjBRWHA0enljSkR6MWIxcDItUnduTGR5THdoTC1tMzBla3hXMExhdDlkNFJjR3hJTHBWYWdhU3l3eXQ1VWxlUVpDTXhwVWpSNzk5VGphNjE3ZlpaMjRuZWPSAaQBQVVfeXFMUGFjTzk2dEVmRHNEQzdpOFdUS0FXUWl3QWg3SFFfVWxIb3pvRE1VN1lVdVFON29WRW5LUkVEOHh4elR4ZExrbHFDSUo2SGtZdFdfMmxsWGpPV2cxNm5pR0lkTjZGRlhJbzFMQjZIQWNIZHBaRTByWGZxeGVYVlptT1gxdUwwNWZUSk1KM0R2WFpSdHluZjlxTUlLS1BZNWpHdVROY1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdnVVV1VUY0Smg3SmFBaTlKYVMtakdwTFZiQ25XZzFobE5IblkzZ0RfMXB2YmgxakJFOGZqWGlIb0JhSk9YYjBRWHA0enljSkR6MWIxcDItUnduTGR5THdoTC1tMzBla3hXMExhdDlkNFJjR3hJTHBWYWdhU3l3eXQ1VWxlUVpDTXhwVWpSNzk5VGphNjE3ZlpaMjRuZWPSAaQBQVVfeXFMUGFjTzk2dEVmRHNEQzdpOFdUS0FXUWl3QWg3SFFfVWxIb3pvRE1VN1lVdVFON29WRW5LUkVEOHh4elR4ZExrbHFDSUo2SGtZdFdfMmxsWGpPV2cxNm5pR0lkTjZGRlhJbzFMQjZIQWNIZHBaRTByWGZxeGVYVlptT1gxdUwwNWZUSk1KM0R2WFpSdHluZjlxTUlLS1BZNWpHdVROY1E?oc=5)
+
+---
+
+### [WHO classifies smoking cannabis as ‘probably’ carcinogenic: 5 notes - Becker's Oncology](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzhTUE56dDlPRnRRMjJtdTkxenRuVEFPUF9sZXhkMFhHMGxwNEk0T0I0MGY4b3N0MFhYS2JXajU3TE9ac3BKVnVwREJVLWxBLVcyMEdGdHZ6dnpzR1MtRTc4MlYwQXdTOEtYYjZGRF9ZVzZvRDVtVWN2TVh4UzJ0andCczlSSE9fNXFpOUxwS3VxczRlQ2Q1ZDJPS1NiRlhrU19yTnA2R25sUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzhTUE56dDlPRnRRMjJtdTkxenRuVEFPUF9sZXhkMFhHMGxwNEk0T0I0MGY4b3N0MFhYS2JXajU3TE9ac3BKVnVwREJVLWxBLVcyMEdGdHZ6dnpzR1MtRTc4MlYwQXdTOEtYYjZGRF9ZVzZvRDVtVWN2TVh4UzJ0andCczlSSE9fNXFpOUxwS3VxczRlQ2Q1ZDJPS1NiRlhrU19yTnA2R25sUQ?oc=5)
 
 ---
 
@@ -62,9 +102,39 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMi3gFBV
 
 ---
 
+### [COVID-19 Vaccination Improves Lung Cancer Immunotherapy Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFLSDdtWmtfSHBZZkdLSjBiZVAzNDYzZXVVTmlFM0lIM3lCcEFXakdTTy1QN25lZlVBQnBXUkNuTlRfajJlWV82eXdMd3dneUVUcDktblBpWHY4bV9WNGZZWEVyRTZ3bndxZnFGTGhaQXdNRVVNdDJfUVZpazFEeVpnbnFfWWRKNGUxWTBCdVN0TWdXeU1TMGxXS0VteWpMSzhqOWJHcWRwdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFLSDdtWmtfSHBZZkdLSjBiZVAzNDYzZXVVTmlFM0lIM3lCcEFXakdTTy1QN25lZlVBQnBXUkNuTlRfajJlWV82eXdMd3dneUVUcDktblBpWHY4bV9WNGZZWEVyRTZ3bndxZnFGTGhaQXdNRVVNdDJfUVZpazFEeVpnbnFfWWRKNGUxWTBCdVN0TWdXeU1TMGxXS0VteWpMSzhqOWJHcWRwdw?oc=5)
+
+---
+
+### [NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research - Fierce Biotech](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWGtGMHd0dEFnU2Z6NU03NWl0THBES05ULUlZYVNMVm8zZFhIbV9WUDNwRXpVenh0Z1JHN0tXSG9TTEMtVWJJdGhHN0JJTG5UZU14NEF3YnNuWi1XMGtkS0pKV0djYlBVZ0M4OURmR3IyTVlWNFctelAwcE9XWlVWTmVxUktVSFR1WU05SUFwNnRFYUhZRkFOTi1yZVhhRV9GLW9QYkMzVHMtaUV0RGN3V2daMFlTYW5pUHFKSGhB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWGtGMHd0dEFnU2Z6NU03NWl0THBES05ULUlZYVNMVm8zZFhIbV9WUDNwRXpVenh0Z1JHN0tXSG9TTEMtVWJJdGhHN0JJTG5UZU14NEF3YnNuWi1XMGtkS0pKV0djYlBVZ0M4OURmR3IyTVlWNFctelAwcE9XWlVWTmVxUktVSFR1WU05SUFwNnRFYUhZRkFOTi1yZVhhRV9GLW9QYkMzVHMtaUV0RGN3V2daMFlTYW5pUHFKSGhB?oc=5)
+
+---
+
+### [Giredestrant Lowers Recurrence and Death Risk by 30%](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTFFTGxkOHJDeHBBak5KeVhwMUFVR2VfZnZvR0lmdmFIQVRfc2pZU2xVVm5tZjk3TktkM2VoUHVPSktQU3V0TGc0bzRFb2RsTnQ1OVdPS0VWNUpLbnp1MXh1aXVCTDlvQ2xCWWI4OVc2VmI4MUx1elQtQXZENHNGb0QzWU01dUZ5UW5FeFU0eXZKaGNYMFA4WFU1UUZMY1E?oc=5)
+
+---
+
 ### [Scientists modify tobacco plant to make chemo drug - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-drug-tag">Paclitaxel</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
@@ -469,76 +539,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWxtVj
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
 Source: [WKBW](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0NCZU1ORWtHM3BTWDBXVTkybm42QlR2ZVVvNzAyUnh0enZBRTVpUVpHWDQxRTFQUjd3S2tPbmU3ME81QmJURmZnMEZTbXNodUxRNXBTY2N1UlZ6ZE1GeG1qNkprbFMxN3RyYVo4SVctakVvQWtTMDN5LV9kVTRLdUVMeHpIWVNKb3UtQno5Sm5CaDVWeVVIZWFwLUxONXY3VGFuWTBZSDB1cGNyTlF6T1VCMU9lQWV1VkQwX3dDS2YtY2JoczZJSUVDQjl6ZjhDOWw1MTVCWXE?oc=5)
-
----
-
-### [Carter’s Climb for Neuroblastoma Research - Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Fox 10 News](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MjIyRUdKU1VLT05yVDhmdjRNa0lnY1hIQkp5MzBud2dpVFNOQjZVcFFjYTI0dWs4ZWJzdzNXaDlQcnp1bktaMUhJTjY4REg3TVZSR1Z4aUZVcE9vY21uRVZ2NFNVUFVKNmRHSzVINk45azdLTERMZEhaTjbSAZABQVVfeXFMUGRxUERub181LWV6TUlMdWtIN0pXWVpfeWVlQm1EeVE2R0pQYmtRcmpXWmZfaUVaZ21INF9ISEI3SnR5UWRsVmw1QVp4clI2aS05S05MSkhKck94RmJZNjFHd3FCUmZDV1pmaDhGdkQzdlE1dERzTmVXeVQ4Y3o1UXpYY3BKRW5iT1Brcno0NEZr?oc=5)
-
----
-
-### [Cancer Treatment Caused My Menopause](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFotSU1LRURENFBQWVhyTVJ5bWVxbjNzM3NSRThSQWJZSGVWYzJqQlBVZDdCRnZZR3VIR1lYT2tyQl9Xem5WcXFIY1BEZHpBMDBTejlSb05MTDVJdmNSbzJuVHFuX3hGOUlLbWZJWGU1dnVVaUh1WFNYMllkVzU3M3phdWVGdzk2ZzhmbA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFotSU1LRURENFBQWVhyTVJ5bWVxbjNzM3NSRThSQWJZSGVWYzJqQlBVZDdCRnZZR3VIR1lYT2tyQl9Xem5WcXFIY1BEZHpBMDBTejlSb05MTDVJdmNSbzJuVHFuX3hGOUlLbWZJWGU1dnVVaUh1WFNYMllkVzU3M3phdWVGdzk2ZzhmbA?oc=5)
-
----
-
-### [Blocking selenium pathway forces cancer cells into dual self-destruction](https://news.google.com/rss/articles/CBMivAFBVV95cUxObFl4Rkd2eGhHWmtTMWVlazZZRWMyQ3ZNV1Y4WEtGcmJwX3pvang0RjEtWVlhazZwX2tLYmpPcGN1RHF5YUlidlAwWkR4cmRTVmxwUGdLRkMtcGYwNHdkQ2tJbWdiSXNkQXlmQVF5bkRhcnZDekR4dzhzSTJLYTFlLWFsSzVHT2pxN2QtSTJhR2NvRnh6M0ozbTJMSEN4QXdJaUFiZmozc1ZkUF9XNWpBMnBfX1Nrc05hMDBEeQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxObFl4Rkd2eGhHWmtTMWVlazZZRWMyQ3ZNV1Y4WEtGcmJwX3pvang0RjEtWVlhazZwX2tLYmpPcGN1RHF5YUlidlAwWkR4cmRTVmxwUGdLRkMtcGYwNHdkQ2tJbWdiSXNkQXlmQVF5bkRhcnZDekR4dzhzSTJLYTFlLWFsSzVHT2pxN2QtSTJhR2NvRnh6M0ozbTJMSEN4QXdJaUFiZmozc1ZkUF9XNWpBMnBfX1Nrc05hMDBEeQ?oc=5)
-
----
-
-### [60-year-old woman stops cancer treatment to spend her remaining time helping rescue dogs, but she calls it her dream job - Operation Sports](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWVBoel95bWkzSlhySGdvUENzMlFWWVJnX3Y3Q0RzX3VEM0pqWVlsMk5rM3RhMHZ5UGZ5YjVSNWRJS2RocndOTllsb2lSdEQ5TUdFQjl5TDR6azZFOFNYNk51Q25GRUxGSmxxYXA2YnE2a25waUVTbHV4ZUs5SnlJdUcyLWxzMHBUeTFSQi1TRVRzRHJrRmtULWlHTHJSWXF3V2R3d25Eekw1ZnNpTjlZT1lkUDJyTkpuS2hmOGdTQ2lHWFFDQkpuU2FKZEk4QmFzU2NDRjNka1FNbkVJVUVnS0JtSDVCZGM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Operation Sports](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWVBoel95bWkzSlhySGdvUENzMlFWWVJnX3Y3Q0RzX3VEM0pqWVlsMk5rM3RhMHZ5UGZ5YjVSNWRJS2RocndOTllsb2lSdEQ5TUdFQjl5TDR6azZFOFNYNk51Q25GRUxGSmxxYXA2YnE2a25waUVTbHV4ZUs5SnlJdUcyLWxzMHBUeTFSQi1TRVRzRHJrRmtULWlHTHJSWXF3V2R3d25Eekw1ZnNpTjlZT1lkUDJyTkpuS2hmOGdTQ2lHWFFDQkpuU2FKZEk4QmFzU2NDRjNka1FNbkVJVUVnS0JtSDVCZGM?oc=5)
-
----
-
-### [New machine learning method could make bile duct cancer molecular subtyping faster, more accessible - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
-
----
-
-### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
-
----
-
-### [Chattanooga-based rock icon Richard Lloyd of Television battling bile duct cancer](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0NLRXlvNnFRVEJULWtTck0tQ0Y3RlZPR0NVT3RSam5TeFpXNlAxUFdXdVR0RzF1TnhGYUtBRHdCa3AwXzRjTlhiVEF5dXc1Z0pENlZqaFBjbU9hV3djaFc0bkVsTmdWRjhyQTBSN3dabVlKQUdyRjR5NGhHbnNnQ2ZHV2Y2T0l6N0MtYWozQ0hmcjdfNVFKOGVuMG5MQ19qeHFhM2hsQ1VXcGtZNmpmcjlGdjJfblFReVg3b0FPZVZRY3pSbXZRT3dTZDUyQ3J0bmVBN2pHN0J1bkNOeFR6d0gwUWNram14eDZaamFNcW5XUGw3M0JacUx2b2V3UTc2aXlPc0VhdUs?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [WTVC](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU0NLRXlvNnFRVEJULWtTck0tQ0Y3RlZPR0NVT3RSam5TeFpXNlAxUFdXdVR0RzF1TnhGYUtBRHdCa3AwXzRjTlhiVEF5dXc1Z0pENlZqaFBjbU9hV3djaFc0bkVsTmdWRjhyQTBSN3dabVlKQUdyRjR5NGhHbnNnQ2ZHV2Y2T0l6N0MtYWozQ0hmcjdfNVFKOGVuMG5MQ19qeHFhM2hsQ1VXcGtZNmpmcjlGdjJfblFReVg3b0FPZVZRY3pSbXZRT3dTZDUyQ3J0bmVBN2pHN0J1bkNOeFR6d0gwUWNram14eDZaamFNcW5XUGw3M0JacUx2b2V3UTc2aXlPc0VhdUs?oc=5)
 
 ---
 

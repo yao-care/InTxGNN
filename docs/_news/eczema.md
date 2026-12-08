@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 5 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 6 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01vVEozdUdkTUFvbVpwTUVpQXlfM2lxck1tWG9sZi16MzRWZTU4d3BOei0yQzlXZEVJalp5RFlrcDl6bHVNTk5jTi1ab0ctbXZmRjNtMTJraFIyN3lQLWxJOUVZdk1NVHkzYnZiZFptTnlubTNDbmZlQXMwZlU4Z29LTXFhdU5EQ0E?oc=5)
+
+2026-12-03
+
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01vVEozdUdkTUFvbVpwTUVpQXlfM2lxck1tWG9sZi16MzRWZTU4d3BOei0yQzlXZEVJalp5RFlrcDl6bHVNTk5jTi1ab0ctbXZmRjNtMTJraFIyN3lQLWxJOUVZdk1NVHkzYnZiZFptTnlubTNDbmZlQXMwZlU4Z29LTXFhdU5EQ0E?oc=5)
+
+---
 
 ### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
 

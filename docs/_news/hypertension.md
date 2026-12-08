@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 20 articles, 16 related drugs."
+description: "Health news about high blood pressure (hypertension). 22 articles, 16 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>20 news articles</strong> and 16 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>22 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+2026-12-07
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+---
 
 ### [What Most People Miss About High Blood Pressure During Pregn - ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHktZndmZnVqTmJzYXFSZXkxbElmcldibWdsRUc3ODYtQTVYQWpkdndOQldpQ1pNNTcyQmtWVzZLZVB6X0J6eTIwZ1FwcmlMX0tGVTBsNlc2eVktV3hfWGdFWTNwMDFIRnpuZHUzQ0lSM09hT1lvVGE2RDZzci1XaVFkdw?oc=5)
 
@@ -148,6 +156,14 @@ Source: [inkl](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZE5NTGxjaURs
 2026-12-03
 
 Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
+
+---
+
+### [Beyond relative risk: Translating hypertensive pregnancy into equitable cardiovascular disease prevention](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFPM3pHQmxnT25SbG51M25Pb0Yzd1lTOTM3bC1ZUlI5Z2lWUWxORjJSbXVSQW1hZGY3d3E5OTB3bElQdXJnaWszUjhKTzJmTHFNRGFlSl9zSUsyUTE2UnFzTElWUmdRbFQ3bjR6bVk1ZzFlN1lWWkIxODRfM2I?oc=5)
+
+2026-12-02
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFPM3pHQmxnT25SbG51M25Pb0Yzd1lTOTM3bC1ZUlI5Z2lWUWxORjJSbXVSQW1hZGY3d3E5OTB3bElQdXJnaWszUjhKTzJmTHFNRGFlSl9zSUsyUTE2UnFzTElWUmdRbFQ3bjR6bVk1ZzFlN1lWWkIxODRfM2I?oc=5)
 
 ---
 

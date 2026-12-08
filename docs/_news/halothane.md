@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+---
 
 ### [NDA vs INDIA alliance: Is Indian politics becoming bipolar, threatening future of regional parties? A look at 2027 Assembly Elections after passage of Delimitation Bill - News24 Bharat ek soch](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOeWltd001SVdOSFVBd2F2YTBza1luX1NmNW5jbnFhOGd0YmhRdzFXTmFfVS05NFNFZHh5YXJXNmU1MnYyeDg4d3J3dkQ2TG05Y241RXFIamNYemhZSFl3YUdZZ25nNU1aMGpWcHplNGtSQTlpT2tYRVFINGhiOUxzbF9uTFkzeXptWHJiREFHS0V6ZFdPS2wzTmMtdHBzZV9jMS1hLWZSYWJVem9CcVNpVFI0REFMMFJ2QmdNVkdpWHFKUHplWlRkMUwxSTFEREFVYTE1U01YblpLUS1RNElCV1dUdVJKQXdKaUl2dDRwMlkzekxLdm9yUnN3Z1lMeXlEUGlJMFhoTWdXRzhEZUdPcDQ1cUM3OVJlTzM0dlhGN05VWjZ1TjZlMV9xZTdfRnpVYVpISzZfZ3PSAbwCQVVfeXFMT2NrLU5qNkhwYlIzNjdTMkI5VjJCTTBSaFJoemhsdnpsZks4T05iallLV0IyMmpScS1LUTduNnI4cTJBQjNtakRMMlhxbEdGd2pFV3lmNjBKWFdkRnM2OHFlU2JPc0VIR19rOGFUMzB4WjNBWnRnUExQTThneDRLU2tUVGJWeUFQd2lJQWx3LUYzeEg5LXhQVWpRdXU1TVlQSG1Eck0xR1d5eTZ1c3lBS1V4a3lUamlJUXdBNXNtUUFWSGxSZ0Y1SXRRQXkxUHdoUHRBemRnT3Njbi1fdjdYa1BrQVJlekVqaVMtOV9yeWIzYXpkdjg4VEVUeHRVQ0JWeTdzclZvcHNDSkRVaG5zODZiWGFYdjFtNDdNalBJT2M1NHloVF9ZX2s5R3gtWEtVc0tEMFNpTGowdDdhdQ?oc=5)
 

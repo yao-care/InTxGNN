@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Rimonabant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (21)
+
+### [WHO issues guidelines on Type 1 diabetes in adults - Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
+
+---
 
 ### [What happens to the body’s nutrition when the medicines that control blood sugar also suppress appetite: Experts](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVWF6Z29Ia2lOX2hFUTBoZnJ1bkEwZ2JBTFBlU0tLdUkycUlHeXdiQ1pCWjdnTjZCQ1FvNDA3MEhvSWQ2Yk1VeEpERHZBT0o0dmRiS0pxc1J4cm5fNThIcktMZVpQSjRleTVB?oc=5)
 
@@ -151,6 +161,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYk
 
 ---
 
+### [UCB stock upgraded by Barclays to Overweight with EUR 360 target - AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
+
+2026-12-04 <span class="news-indication-tag">overweight</span>
+
+<span class="news-basis">Link: “overweight” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
+
+---
+
 ### [TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
 
 2026-12-04 <span class="news-indication-tag">obesity</span>
@@ -171,6 +191,16 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 
 ---
 
+### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
+
+---
+
 ### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
@@ -178,6 +208,16 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+---
+
+### [Drivers of the Biliary Tract Cancer Market: Increasing Obesity Rates Propel Industry Growth](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVlN6R2tTZ2pZbUJjVVhtUmV3bWNYWlVzTDNKaEhBVW9CeGMzdld5cnpRNFVLd19FRHpic1NvZmpYbXpXSmNibTNGTGIxc2Z2S1ZVdXVBZWJFdTZZclEyZ2lScmpKcDZjZ0pHRlQ1S2VRM1gxZ2oxX1BIVVIyTkI2UmZTU3h3U2NqQ3hDQ3AtOGdWSHg3UTNmemtPZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVlN6R2tTZ2pZbUJjVVhtUmV3bWNYWlVzTDNKaEhBVW9CeGMzdld5cnpRNFVLd19FRHpic1NvZmpYbXpXSmNibTNGTGIxc2Z2S1ZVdXVBZWJFdTZZclEyZ2lScmpKcDZjZ0pHRlQ1S2VRM1gxZ2oxX1BIVVIyTkI2UmZTU3h3U2NqQ3hDQ3AtOGdWSHg3UTNmemtPZw?oc=5)
 
 ---
 

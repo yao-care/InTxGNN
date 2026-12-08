@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 10 articles, 5 related drugs."
+description: "Health news about tuberculosis. 11 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Supercharging the next generation of tuberculosis vaccines - University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
+
+2026-12-07
+
+Source: [University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
+
+---
 
 ### [Spinal Tuberculosis Following an Initial Diagnosis of Sarcoidosis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDZBS0tXVnV1M3pjbnZCYTdiSXBZRHZ1QUJsaXYxZmJFNkR2R2s1MmZDOGhVY2J6b1hPY1FuVGpKcndUcDZIUDUzOU1MQVdGN0tKVVFycFllbTU4QTMwTHBaVVptUTBwM0dCV0dMT2xNb2N6cHpZZTJfeTV5R2NvSW1hOHJaY0FINWF3RkVTTGxndHpYZHVjakQ2aUNQUjB1aEJENGlxTUdTNWVfR3hBN1NYLTd6WUVPbmNNa01VcDdpZFUzQkE?oc=5)
 

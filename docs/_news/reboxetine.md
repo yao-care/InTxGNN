@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Common Personality Trait Linked to a Higher Risk of Depression and Anxiety, Say Scientists](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
+
+---
+
+### [Schools Urged To Identify Early Signs Of Childhood Depression - Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxa9IBywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxa9IBywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxaw?oc=5)
+
+---
+
+### [Repeated Depression Remission With Improvement in Anxiety- and Trauma-Related Symptoms Following Sequential Intermittent Theta Burst Stimulation Courses: A Case Report](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
+
+---
 
 ### [Household Air Pollution and Depression Among Middle-Aged and Older Adults in Developing Countries: A Harmonized Analysis of China and India](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
 
@@ -158,16 +188,6 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Fisher Center for Alzheimer's Research Foundation](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlZFUlQwWW03SHlycUdsdFdET1RCcVVDc21TU3U4LXJ0TnFlUTVUeDRLaHNlZll2Vk81UVp3RWYtcXhaS1Q5SjRfUEdra3BGXzN1cEE0V3hTWTlYZE5xRjdLc2hhTjBhQXBxMnZidVBlTHBCbmVKdnlXRVAxX3J2TUVVRlJOQ1FGaFBERHh6YzVRMmc?oc=5)
-
----
-
-### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
 
 ---
 

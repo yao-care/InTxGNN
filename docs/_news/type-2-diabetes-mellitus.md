@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sugar (type 2 diabetes mellitus) News"
+title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 23 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 25 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# sugar (type 2 diabetes mellitus) News
+# type 2 diabetes (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+2026-12-07
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+---
+
+### [Air Pollution and Blood Sugar: Can Cleaner Air Help? - Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
+
+2026-12-07
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
+
+---
 
 ### [Metformin, the diabetes pill taken for 60 years, turns out to act on blood sugar from inside the brain, a mouse study reveals - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLWw3R2V2R0xQQmlhSjE4c0VIbmhDZWJ4S2ZqNjI5UlNXLUtubDRTZjRDVk90NmhleFhqY3pfc2QtV2VhdXdna1k4RndsajJvbWd3YlU0M19rZzNtVEQ3OHlBLUdJRlhCWVZEMDFrMDlVTFAtbjJVYkk2MnZCZlo1RTJmekxMQ3ZnN29XeXh2U3k5QkxTWGJoczk3WFBRUWdzcVFHT3N6V0FlTVNmV095U0RYZy01N003MTJoVU9lR3NBdWdzRUFfN0dDVXRxYlU3SkxoNkM3RC1oVFZ3WEVmRlRrTklOSW5uUUJPM1k5MzV0Y3pzX3dr?oc=5)
 
