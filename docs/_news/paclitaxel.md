@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Nanoarchaeosomes as Archaeal Lipid-Based Nanocarriers for Enhanced Paclitaxel Therapy Against Glioblastoma - Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTFGbGZpVVVmaS1fVW95NTliOGxZcUJRWVFENFVqS0dlbTF2Mk5PeVQ3REc3WndFVklIcWJ1cVZwSG5wb0p1MDYydGJIS0E3dmFybHhDTHQ2cjUyOGp3eU8xVGFzX3diMXdKVFZfb3BJNDVRY1UyVGowQ2xUVGNmb25RYms3bVVDUVA0a244dUlfcENNaGwybEpraEU4SGw1UlRkLVJmRjJVQ0NydzdKTGYzb1BicG1adTlUNkRIMHNEc1FkQ2ZNS1p5RQ?oc=5)
 
@@ -43,16 +43,6 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTFGbGZpVVVmaS1fVW95NTliOGxZcUJRWVFENFVqS0dlbTF2Mk5PeVQ3REc3WndFVklIcWJ1cVZwSG5wb0p1MDYydGJIS0E3dmFybHhDTHQ2cjUyOGp3eU8xVGFzX3diMXdKVFZfb3BJNDVRY1UyVGowQ2xUVGNmb25RYms3bVVDUVA0a244dUlfcENNaGwybEpraEU4SGw1UlRkLVJmRjJVQ0NydzdKTGYzb1BicG1adTlUNkRIMHNEc1FkQ2ZNS1p5RQ?oc=5)
-
----
-
-### [Scientists modify tobacco plant to make chemo drug - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-drug-tag">Paclitaxel</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3hyV2xaa0ZTbUNHREVETHk4bllxN2Z6N1lQcmJEXzRyWVU2OS1UZ3I2Zk01VXpOcGhzMEtQYVE1UUNncGNzbzJrN1QyYm9ONFZwbzhPRl8wV0xnX2xOU1NrQTI4RndJRjM4ODJEQ3FmOVZyUXp0WXY5NEtQS1pPZmhFQ3duYmtZWGU3MTlFVEpxaVZkcnFMY3pneDduN0xmMGIwSExtR29yWkxub2dXQTBn0gG4AUFVX3lxTE5lang2d0k5Y0Z3enh1TjREZVFXTkNvS3VKNWkyT19oYnRjckU4TVhaNmtOZGFGMUk2Sm5WYTYwa05HRXhIdnczcEN2aGFwM29lZFZiYmNsVmxnMWMzcTkxRzRmOVJENmRPeDk5Uk50Yk1kUkdhLUxTZmVLSlVqeUN6aWVLbGNqUTdqTkdRV0FtV3ctYnU2WVFQZXUzcjFQMnFQdm5rOThuMzBBTEZOUER5aGt3S05iUEM?oc=5)
 
 ---
 

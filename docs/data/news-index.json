@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T02:39:54.717607+00:00",
+  "generated": "2026-12-08T19:19:00.223545+00:00",
   "count": 994,
   "news": [
     {
@@ -3640,13 +3640,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        },
-        {
-          "type": "drug",
-          "keyword": "paclitaxel",
-          "name": "Paclitaxel",
-          "slug": "paclitaxel",
-          "url": "/drugs/paclitaxel/"
         }
       ]
     },
