@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 6 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 7 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Influenza, Common Cold Or Something Else? Understanding Winter Respiratory Infections In Children](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
+
+2026-12-09
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
+
+---
 
 ### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 

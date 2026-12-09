@@ -3,9 +3,9 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 25 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 26 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # type 2 diabetes (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>26 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
 
@@ -51,6 +51,14 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhz
 2026-12-07
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
+
+---
+
+### [Scientists discover a hidden way to control blood sugar without insulin - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQ3hJaU9rdm1kSnF5bkRWUU5aY1FYeHdVOExJMGZySkt0bDgycWkyX0xEOWpGXy1YTlE0S2ZIQ3pqSWhsekJoZl91dkgtTlZRV1AzZF9faVZPOGZ0ZWl2LTBGenpzdjR0cDJOaWl4QQ?oc=5)
+
+2026-12-06
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQ3hJaU9rdm1kSnF5bkRWUU5aY1FYeHdVOExJMGZySkt0bDgycWkyX0xEOWpGXy1YTlE0S2ZIQ3pqSWhsekJoZl91dkgtTlZRV1AzZF9faVZPOGZ0ZWl2LTBGenpzdjR0cDJOaWl4QQ?oc=5)
 
 ---
 

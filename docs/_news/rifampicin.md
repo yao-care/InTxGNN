@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
 
 ### [Supercharging the next generation of tuberculosis vaccines - University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
 

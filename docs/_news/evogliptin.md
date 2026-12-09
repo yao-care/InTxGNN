@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Evogliptin. 5 predicted indications."
 permalink: /news/evogliptin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Evogliptin News
@@ -86,6 +86,16 @@ Source: [Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVWF6Z29Ia2lOX2hFUTBoZnJ1bkEwZ2JBTFBlU0tLdUkycUlHeXdiQ1pCWjdnTjZCQ1FvNDA3MEhvSWQ2Yk1VeEpERHZBT0o0dmRiS0pxc1J4cm5fNThIcktMZVpQSjRleTVB?oc=5)
+
+---
+
+### [Scientists discover a hidden way to control blood sugar without insulin - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQ3hJaU9rdm1kSnF5bkRWUU5aY1FYeHdVOExJMGZySkt0bDgycWkyX0xEOWpGXy1YTlE0S2ZIQ3pqSWhsekJoZl91dkgtTlZRV1AzZF9faVZPOGZ0ZWl2LTBGenpzdjR0cDJOaWl4QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQ3hJaU9rdm1kSnF5bkRWUU5aY1FYeHdVOExJMGZySkt0bDgycWkyX0xEOWpGXy1YTlE0S2ZIQ3pqSWhsekJoZl91dkgtTlZRV1AzZF9faVZPOGZ0ZWl2LTBGenpzdjR0cDJOaWl4QQ?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
----
-
-### [Type 2 Diabetes Linked to a 53% Higher Risk of Alzheimer’s, Massive Study Finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG53QkVjMmEwZmF6eTlTSHd4Z2FoSl83TjZmem9fOE4xemwzcF96NUlIaUFRNjJtQ2lIM09WTEY4bXlXOVVGV0oyQ0xFTzFoNWpPODdmdzFpcnlmVVYtU0xySGc4ZXQwZlpxMG1kWHZvazlEWHBQNkd1SlprQmh4b0tZSGprQi14ejI2MW5od2JXY09neGllY3phaDFzSkhyaWt1aQ?oc=5)
 
 ---
 

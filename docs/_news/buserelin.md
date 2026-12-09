@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Frozen-Section Analysis Shows Promise in Prostate Cancer Diagnosis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaldBWnZIZkFZRXpoOVNvZ0VSOG53QzdiWHRxaXNDSmlvWDk0TndBUGxqQjlKbGZkZTRMT2tweG81MF9Oa0UySkFwQ0gxUkM3WlFCUFFVcVdtaEFTNjNzSjZhbG5LN1doUnBBUm5nU2hteGJ5OGdLU21tU19DSDA2OER4clJSYUdETk5kQ2ticHZ4Sy1lODVIV3diNEVGYWJ6UDYwSjdnWUZnYlU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaldBWnZIZkFZRXpoOVNvZ0VSOG53QzdiWHRxaXNDSmlvWDk0TndBUGxqQjlKbGZkZTRMT2tweG81MF9Oa0UySkFwQ0gxUkM3WlFCUFFVcVdtaEFTNjNzSjZhbG5LN1doUnBBUm5nU2hteGJ5OGdLU21tU19DSDA2OER4clJSYUdETk5kQ2ticHZ4Sy1lODVIV3diNEVGYWJ6UDYwSjdnWUZnYlU?oc=5)
+
+---
 
 ### [Artificial intelligence for clinically significant prostate cancer detection: a modality-specific meta-analysis of MRI reader workflows and emerging ultrasound applications](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkhpMW5CeWRaQV8zd01LSDdSQ2VBYXNLLVdiTXVJdTRjSlVyemRkempLbUFfLXcxbWRZcDFwaHdJa05KS2xScU5qQ0EzVWRjcmxyQ2lYYmJUTFlNQXZZUGR4MUVCY1A2ZENUd1BpaDlVbEF6aVI1a2FOQ0NXRDdia2ZIblRINWFLQm9rZ0R6dE1JREluWFRGMlJxQ1BiekduRDd4LWlNQ2hTdw?oc=5)
 

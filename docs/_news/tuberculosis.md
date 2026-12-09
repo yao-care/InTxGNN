@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 11 articles, 5 related drugs."
+description: "Health news about tuberculosis. 12 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+2026-12-09
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
 
 ### [Supercharging the next generation of tuberculosis vaccines - University of California, Berkeley](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJTUWtiTWozZkU4dlBiak9YdkY4dU5qV1pweklDRUVtNDFERFQ4WVZta2lWamZlMk4tS1Y3RzMwZ2lGcm45NHNSNG5DamY3TVRLTmZleG1uQ05JV3NlWnhmamlkYjd5emxfZWtuMmoySlJJd0d1UGpBck53SjVqRkw0YVpqTXc?oc=5)
 

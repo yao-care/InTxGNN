@@ -3,9 +3,9 @@ layout: default
 title: "peripheral artery disease (peripheral arterial disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peripheral artery disease (peripheral arterial disease). 1 articles, 2 related drugs."
+description: "Health news about peripheral artery disease (peripheral arterial disease). 2 articles, 2 related drugs."
 permalink: /news/peripheral-arterial-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # peripheral artery disease (peripheral arterial disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about peripheral artery disease (peripheral arterial disease)?">
-<strong>peripheral artery disease (peripheral arterial disease)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>peripheral artery disease (peripheral arterial disease)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “peripheral artery dise
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mini review traces peripheral artery disease risk profiling and validation gaps](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
+
+---
 
 ### [Triglyceride-Glucose Waist Index Linked to Cardiovascular Risk](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlM1V3VWb3BDdEo1V2tPdWlwRTNWSGJISWkwYVVtSWhDaTdDQ3hzX0tZQmxncVRobE9Uc05NRjdzbXBkWE5KYno1eFJtQ2xHU0N1TkhROHVEOEZUdmo3Qk5HdkRDd1hXT1dMYnR1Y2wzYkd2SWdVWTBmTjhCSWRleGtMa0tlclVTc29iVTZpZXZWdVQ3bjJLb0g4dW1nRE1jS3duRkNRSQ?oc=5)
 

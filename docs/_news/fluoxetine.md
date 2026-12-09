@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (27)
+
+### [Lily-Rose Depp sparks debate over unusual food phobia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Tyla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
+
+---
+
+### [Red lipstick phobia? Soft mauve is the sophisticated alternative trending this winter: 9 of the best to buy - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNcWlodnBYc1pwc0xKMnV0T09Hb0RfcThCSHJkUExWblozUGstOUZyUmlYOUVxODNzX1RoSGJCMFJYWXNpS3I2OVl1cHBsU2wxLWxrdnV0NHBsYnN4SlN4QVZ1d1lxb005RWc0cHdhS00yUENFOHZESy1NeHA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNcWlodnBYc1pwc0xKMnV0T09Hb0RfcThCSHJkUExWblozUGstOUZyUmlYOUVxODNzX1RoSGJCMFJYWXNpS3I2OVl1cHBsU2wxLWxrdnV0NHBsYnN4SlN4QVZ1d1lxb005RWc0cHdhS00yUENFOHZESy1NeHA?oc=5)
+
+---
+
+### [LETTER: Billionaire phobia - Las Vegas Review](https://news.google.com/rss/articles/CBMikAJBVV95cUxOcW5YaWJQUFhLaE5Fem9saTBMc3BYdVJnQmdqWVJMaVVEendFNlNqd3E0ZUY2eFpSNUpGNG9LeGxGTmc3Ykc5VXFyTkgyOEJTa0trY1NPNzJrbTdCVld3RWVWVWptb1ByNy1EVF9yMENWa21wTjBCYUNjT1l1SkVfVGlRaklJQlprcHZmejR6blg3WWQ5ZmliN1JQU3BueU1pSXNaZEdlNVFPN0Foa0pxV0M2Mmo5NTE3cTV5dXpsUnJ3WHdmM3B0OTFIS2pYVmxNT0JFYnRvTk5MV3JmRG1EMzVQdUo1dDNqWnZjR3pJaUx0LTgwN2lBRXJqNXdKbUlIbl9Bd0xCNmwzbGpRRUZLYQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Las Vegas Review-Journal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOcW5YaWJQUFhLaE5Fem9saTBMc3BYdVJnQmdqWVJMaVVEendFNlNqd3E0ZUY2eFpSNUpGNG9LeGxGTmc3Ykc5VXFyTkgyOEJTa0trY1NPNzJrbTdCVld3RWVWVWptb1ByNy1EVF9yMENWa21wTjBCYUNjT1l1SkVfVGlRaklJQlprcHZmejR6blg3WWQ5ZmliN1JQU3BueU1pSXNaZEdlNVFPN0Foa0pxV0M2Mmo5NTE3cTV5dXpsUnJ3WHdmM3B0OTFIS2pYVmxNT0JFYnRvTk5MV3JmRG1EMzVQdUo1dDNqWnZjR3pJaUx0LTgwN2lBRXJqNXdKbUlIbl9Bd0xCNmwzbGpRRUZLYQ?oc=5)
+
+---
+
+### [NIMHANS researcher says anxiety feels like death. Chatbot replies, ‘Perfect, that’s all I need for now!’ - The South First](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDNjS25leGVHOGdMNHU5amJ5WEVVVkNIY2dJM3VwZFFmbXV6OHhfdlhBTmRQYVY2YWo3MWk0RmtNZGhsV2dJVGVlZ254QVVEeUZUNWVKUXAtaVM5ckVxY1g2NVlRVW1DTjNwTnliWUwyb1NhQW9sY09kWVB1N2thb1ZuUGJwcktuSFNEaXlmOTVrMXA2d2Q3ejM1elVSYW15MFE3VE04SW03VEo2NHJLVl9xLTBQSHhqa25uNlNtZXJWOEZBNlR0eW5BNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDNjS25leGVHOGdMNHU5amJ5WEVVVkNIY2dJM3VwZFFmbXV6OHhfdlhBTmRQYVY2YWo3MWk0RmtNZGhsV2dJVGVlZ254QVVEeUZUNWVKUXAtaVM5ckVxY1g2NVlRVW1DTjNwTnliWUwyb1NhQW9sY09kWVB1N2thb1ZuUGJwcktuSFNEaXlmOTVrMXA2d2Q3ejM1elVSYW15MFE3VE04SW03VEo2NHJLVl9xLTBQSHhqa25uNlNtZXJWOEZBNlR0eW5BNA?oc=5)
+
+---
+
+### [Pollution Linked To Skin Problems, Depression, Memory Loss](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Rediff.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
+
+---
 
 ### [Dream journaling and anxiety: Psychiatrist explains who benefits, who should skip it and how to begin | Exclusive](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWN0NDNFc0sweEVmZUlCQjRCVmhZQm1BeXJ6NGJXMkc1NjBoM2YyeTJlcVpfd2gxZVRzc2hJY2RCRWhRem9NUjYzSlNiUTZfM01SR01SdnlvNHBCa3JQMy10TkkwbzU0U0JYUHZFZUtsaFZnOVFuWFQyUWNpODZFcG8wYk5UVlFaNnNnYlNXM2kzWTRGd2JGNklST0tNRFV2ZjF2SFVEb3ROQnYzUkVwQkVuN1E0azVyUng5UWVLaTh2b0ZobzdTeG5GaV9vUzk0TmpaeWlCMkZieHdUMDIwSnhxN0NzWUhTLXFfd3U5VE5iRFduVDNXUl9lbVc2TnhjZGNVc2N6WQ?oc=5)
 
@@ -139,6 +189,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZ
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Harvard Business Review](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhYWWowZGhObnJxMWMtREl1SXNWaXNHTmJUWnJyVGVCQmRfWGFYd1JHaEp5OURTMElhYjc1MGppeG0yaVc5NXZvNS0xdkJRc00yUk05R01BU0NCZm1CWG1GSTNrM0kwOHBLZjNJTGFGS3FFLU9FSjY2V19HYzJHWFdCNGJZdDZiT204Vw?oc=5)
+
+---
+
+### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
+
+2026-12-06 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
 ---
 

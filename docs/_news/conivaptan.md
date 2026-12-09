@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Conivaptan. 7 predicted indications."
 permalink: /news/conivaptan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Conivaptan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Conivaptan?">
-<strong>Conivaptan</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Conivaptan</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Conivaptan with the latest h
 <p><a href="{{ '/drugs/conivaptan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Mini review traces peripheral artery disease risk profiling and validation gaps](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">peripheral artery disease</span>
+
+<span class="news-basis">Link: “peripheral artery disease” → predicted indication “peripheral arterial disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
+
+---
 
 ### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 

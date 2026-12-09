@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 15 articles, 4 related drugs."
+description: "Health news about sadness (depression). 17 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Taking antidepressants? Study names three medicines that may help keep depression from returning - The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
+
+2026-12-08
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
+
+---
+
+### [Pollution Linked To Skin Problems, Depression, Memory Loss](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
+
+2026-12-08
+
+Source: [Rediff.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
+
+---
 
 ### [Common Personality Trait Linked to a Higher Risk of Depression and Anxiety, Say Scientists](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
 

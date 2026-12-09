@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # heart disease (cardiovascular) News
@@ -32,11 +32,35 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
+
+2026-12-09
+
+Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
+
+---
+
+### [Stopping GLP-1 Treatment Linked to Higher Cardiovascular Risk](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVQa1ZkbV9jODNEWVJZTFdPajJqUlNnbmdNSnlXcHZFdHd6X0FBbzlEQzJyMTlVeXhoRU5Ld1J5Z2Z2T0NkNW1ScTBXX1JtdDR2b1NDY0ZUakE1X1FXdERVaE1qZDZxYjR2ZUVqOVNHTC1uSGRwTmtTS3ZSRVJVLTVTVWx1MUdETEFnTzF6aWxmUHJBMjZHM0h0NlA3RFROUEVwVE90bDM?oc=5)
+
+2026-12-08
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVQa1ZkbV9jODNEWVJZTFdPajJqUlNnbmdNSnlXcHZFdHd6X0FBbzlEQzJyMTlVeXhoRU5Ld1J5Z2Z2T0NkNW1ScTBXX1JtdDR2b1NDY0ZUakE1X1FXdERVaE1qZDZxYjR2ZUVqOVNHTC1uSGRwTmtTS3ZSRVJVLTVTVWx1MUdETEFnTzF6aWxmUHJBMjZHM0h0NlA3RFROUEVwVE90bDM?oc=5)
+
+---
+
 ### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
 
 2026-12-07
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+---
+
+### [Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.](https://news.google.com/rss/articles/CBMikAJBVV95cUxNclByY001MTRoOXh2cFI1djJKZWRGZ3ZsRU93NDZfeVZLN0RDZHVYc182TjNGR3NkTEVJcUVmejItNHB5ZW12QnBlay04b0MxcHlBaElIcHhmcnRlSl91QzdTTHJUSVl3ejBydFdQM2o3OExYMWxDRkctaklzVl83cUd4dmpPTjhNRUQ3cEhWZUNyQXBHbHFDUmpXc3c0OFZNUS1lemY5UlhTRGZoa1NBWE5ZOGo5cnV1YWV6ZUxyaTB5UGV6a2dwbjNTMm1NYk1OZmphQ3Zya2RjR3lqbUliVDY2NG1ydFZzTnNyWlRhZkRzeHg5T0tUc0RkdkpIc2hpQVJCalRZTE1rajM1cFBieA?oc=5)
+
+2026-12-07
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMikAJBVV95cUxNclByY001MTRoOXh2cFI1djJKZWRGZ3ZsRU93NDZfeVZLN0RDZHVYc182TjNGR3NkTEVJcUVmejItNHB5ZW12QnBlay04b0MxcHlBaElIcHhmcnRlSl91QzdTTHJUSVl3ejBydFdQM2o3OExYMWxDRkctaklzVl83cUd4dmpPTjhNRUQ3cEhWZUNyQXBHbHFDUmpXc3c0OFZNUS1lemY5UlhTRGZoa1NBWE5ZOGo5cnV1YWV6ZUxyaTB5UGV6a2dwbjNTMm1NYk1OZmphQ3Zya2RjR3lqbUliVDY2NG1ydFZzTnNyWlRhZkRzeHg5T0tUc0RkdkpIc2hpQVJCalRZTE1rajM1cFBieA?oc=5)
 
 ---
 
@@ -141,6 +165,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYzAxNlptOF
 2026-12-03
 
 Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
+
+---
+
+### [FDA approves Boston Scientific’s coronary IVL catheter - Cardiovascular Business](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVBOTXphUTB5TlhGRnZoZkI3ZnFvWWlwcTFBVkFJcE5TeksxTml3dHkyZXoxbG5vdXhRU0lMMGUzUXFKNlA4MzZZaHlTMUNWc2dRNWxhV0xzeDlYMVNXcUFaZHNVUkpQd3FieGdhbEhtM2hRUTRrZUtQVWE0ZnlONzB3bjFCaWRteS1YNklPZjFvTlRsSVFUMVp2RjRtUk94OWx6TzFsQTNNeC1peVVIYlRUcmpmM0NOVndKNTM0eDBYYlpTcDNMUG5R?oc=5)
+
+2026-12-03
+
+Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVBOTXphUTB5TlhGRnZoZkI3ZnFvWWlwcTFBVkFJcE5TeksxTml3dHkyZXoxbG5vdXhRU0lMMGUzUXFKNlA4MzZZaHlTMUNWc2dRNWxhV0xzeDlYMVNXcUFaZHNVUkpQd3FieGdhbEhtM2hRUTRrZUtQVWE0ZnlONzB3bjFCaWRteS1YNklPZjFvTlRsSVFUMVp2RjRtUk94OWx6TzFsQTNNeC1peVVIYlRUcmpmM0NOVndKNTM0eDBYYlpTcDNMUG5R?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjhVOFpsdkYxd
 2026-11-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzNHcjVpQ2w3SXJXZFdlTXR1VUR2TFZLOXl3UGk1OUJfNUhKek1HaTFPNHZiWDVPNGExazR3MWMyb2hoeHB5UEhldEQwNGlqZ0dxUWJTUGVFZlN3blp2c3czbGdZeVhzYjRJOTFVRlVYVXFGV1FUcjBuSUgzNW9FOTJiTE5PbmJPX3ZkZUVNYmNLSVV6Q3lhejJOMlpYdWhNM1MzNXlGdkxPZw?oc=5)
-
----
-
-### [Dust, pollen, changing temperatures trigger seasonal allergies - The Hitavada](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTFNOU1vNVlFUEZGZkFLZ3liSHJBMHk1Z3I1Q2x0Zjk5eGFhNUlLOXg3dzNnQloxRmZraHFpTkNmZDVOVGhWYjN2R2hQNUNONDZfQ09sY1V0N21TTWxfS1FQekMtamRjS1FkRTFqaG5sdzg0N2d0SGItaG1ibU1QamRjSS1iX3NReHNXU0ZVam1oRTNPWFlqRWZoQl82MzRIdXBnczhnMlFqaGE0VUNB?oc=5)
-
-2026-11-18
-
-Source: [The Hitavada](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTFNOU1vNVlFUEZGZkFLZ3liSHJBMHk1Z3I1Q2x0Zjk5eGFhNUlLOXg3dzNnQloxRmZraHFpTkNmZDVOVGhWYjN2R2hQNUNONDZfQ09sY1V0N21TTWxfS1FQekMtamRjS1FkRTFqaG5sdzg0N2d0SGItaG1ibU1QamRjSS1iX3NReHNXU0ZVam1oRTNPWFlqRWZoQl82MzRIdXBnczhnMlFqaGE0VUNB?oc=5)
-
----
-
-### [Inflamed Hearts on CT; Drawback to BP-Monitoring Wearables; Body Positions for HF? - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5FdlV1RlFfMm5YOUVzaGwxbk1fQWQ3QmxRYkNiQmJxcjhCd1JOckVCejdod2g3dTFWampyTVlyZFE5QzREWFA5TXBTRTR5eEU0THBLcEJnUnJiY1AxZG1POFp1Rk5LNDlhOG5CbmE4YzhYdw?oc=5)
-
-2026-11-17
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5FdlV1RlFfMm5YOUVzaGwxbk1fQWQ3QmxRYkNiQmJxcjhCd1JOckVCejdod2g3dTFWampyTVlyZFE5QzREWFA5TXBTRTR5eEU0THBLcEJnUnJiY1AxZG1POFp1Rk5LNDlhOG5CbmE4YzhYdw?oc=5)
-
----
-
-### [Wine, beer, or spirits? Massive study reveals a surprising health divide - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tczdpVy0yQkc5TVJ1MG95d0dtNTJhMFhOakRXUVUwXzgxbjkzS0RDRXFWUTZYYm9GZGo1ZmxiN0VONU1jT3BMNHp2aERHY2VEN3JZOHR0RnpFb2ZtSnR3dnVuM0RXWmd2djdqVGppSQ?oc=5)
-
-2026-11-17
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tczdpVy0yQkc5TVJ1MG95d0dtNTJhMFhOakRXUVUwXzgxbjkzS0RDRXFWUTZYYm9GZGo1ZmxiN0VONU1jT3BMNHp2aERHY2VEN3JZOHR0RnpFb2ZtSnR3dnVuM0RXWmd2djdqVGppSQ?oc=5)
-
----
-
-### [Transportation Noise Tied to Cardiovascular Events](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWg4RkVDR2dEQ0xDTW5JWWV2cUotOTd2bDdoamJBa3prVjJSS1BHZTVtdGo0eEZjS09IcWF6cjBaUGZVd0RxVHg4R0Zsd2hkNFdScU4zNHdUQlBHWV9PeHVhWXJtTzBFMmRaRUFlZmtDYXlfVEN5T2JoVzNySUVMZG1haUZVUnN3U2NmZFhHS3NkNHVHaXJ0Z3RvMHBmOFcxelE?oc=5)
-
-2026-11-16
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWg4RkVDR2dEQ0xDTW5JWWV2cUotOTd2bDdoamJBa3prVjJSS1BHZTVtdGo0eEZjS09IcWF6cjBaUGZVd0RxVHg4R0Zsd2hkNFdScU4zNHdUQlBHWV9PeHVhWXJtTzBFMmRaRUFlZmtDYXlfVEN5T2JoVzNySUVMZG1haUZVUnN3U2NmZFhHS3NkNHVHaXJ0Z3RvMHBmOFcxelE?oc=5)
 
 ---
 

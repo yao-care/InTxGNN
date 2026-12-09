@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Study Shows Chemotherapy Duration Shapes Mesothelioma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
 
 ### [Mesothelioma Researchers Find Complete Response Without Surgery](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0lEaGxBS1lUbnZqLXpNY0ViOHd5d2tVU0NLc3daV2dvTGpDaXlfYXhPQnJpQnQ5bENobGtPaVNidGhzVUZXd09tdkhlWW1JZzM4ZTFBZWVxZVdYMC1TaGZrNjUzZVlzRGtXcEo5N3BEdVd1WjJtYVVMVGkzVDdIZmtYOU40UEcxeGFncXZ0UVZsRXRfRFFkVlFCdlluZ0RycDRlZUZObUR1eUk?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0lEaGxBS1lUbnZqLXpNY0ViOHd5d2tVU0NLc3daV2dvTGpDaXlfYXhPQnJpQnQ5bENobGtPaVNidGhzVUZXd09tdkhlWW1JZzM4ZTFBZWVxZVdYMC1TaGZrNjUzZVlzRGtXcEo5N3BEdVd1WjJtYVVMVGkzVDdIZmtYOU40UEcxeGFncXZ0UVZsRXRfRFFkVlFCdlluZ0RycDRlZUZObUR1eUk?oc=5)
+
+---
+
+### [Chemotherapy Statistics](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
+
+2026-12-03 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
 
 ---
 

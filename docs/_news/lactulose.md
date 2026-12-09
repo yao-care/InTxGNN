@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Doctors explain constipation in young adults: Effects of sedentary lifestyle, stress and eating habits on gut health | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
+
+---
+
+### [Drinking Less Water in December-January? Your Kidneys Could Be At Risk!](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelVOZ1N5MEVYVnhrZnVpSUpwVnRUdEE4czdmQ0N1QVpNZkktUFRPOUNSM2dQTGFlVUs0aWJ0Szd4bVdTY1A1ejU4VjQzRmhvYXJBT2lpbVUtR01QNGs1RWFLTFp3S01LaXRrTnBVTmlaamxUQTJCUlpLa1JzZmhLMThTbzNVcDNMQmFNQm51WnBjcFZvUnhwbTdxS2FudTFsMHFGVjVzVGJFd0NxRWM4MFRYZm9DZUNoNlBBOU5FOVRTUWFlQ1ZBRS1ObjdaRGJmU19uaEc0eDZ5Q3ljd3NyMVBMMDhYaVBk0gHuAUFVX3lxTFA1SkpSUUdoTFZlMDZwUUJSV2YxQ1lGZEZEQnVDZHNsSV9BeFFzQlRwRjBHSF9QNjdWY0xucnRDaVB3SXhCT1ViN2JCVC1Dd2ptTS1GaFRhMWxVNWNwQzZEVXZOWERVN3FRWW1TRmlhUDZzNFhOZ3VGQ19wa0ZwaG1FTjdlZWR5ZUZwLUFIczNNSFgxTWx4Y1ZRS185OU5wTjVPYUlPSDhWcnpOOVRPeDN4SFJnRVh6czBFVmdvLVpuNVU1aElKYkxselpYWTk2Sk9ydExPLXZWcUZwWUVUTy01QmxSRkxHYThqaVgyb1E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelVOZ1N5MEVYVnhrZnVpSUpwVnRUdEE4czdmQ0N1QVpNZkktUFRPOUNSM2dQTGFlVUs0aWJ0Szd4bVdTY1A1ejU4VjQzRmhvYXJBT2lpbVUtR01QNGs1RWFLTFp3S01LaXRrTnBVTmlaamxUQTJCUlpLa1JzZmhLMThTbzNVcDNMQmFNQm51WnBjcFZvUnhwbTdxS2FudTFsMHFGVjVzVGJFd0NxRWM4MFRYZm9DZUNoNlBBOU5FOVRTUWFlQ1ZBRS1ObjdaRGJmU19uaEc0eDZ5Q3ljd3NyMVBMMDhYaVBk0gHuAUFVX3lxTFA1SkpSUUdoTFZlMDZwUUJSV2YxQ1lGZEZEQnVDZHNsSV9BeFFzQlRwRjBHSF9QNjdWY0xucnRDaVB3SXhCT1ViN2JCVC1Dd2ptTS1GaFRhMWxVNWNwQzZEVXZOWERVN3FRWW1TRmlhUDZzNFhOZ3VGQ19wa0ZwaG1FTjdlZWR5ZUZwLUFIczNNSFgxTWx4Y1ZRS185OU5wTjVPYUlPSDhWcnpOOVRPeDN4SFJnRVh6czBFVmdvLVpuNVU1aElKYkxselpYWTk2Sk9ydExPLXZWcUZwWUVUTy01QmxSRkxHYThqaVgyb1E?oc=5)
+
+---
 
 ### [New machine learning method could make bile duct cancer molecular subtyping faster, more accessible - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
 

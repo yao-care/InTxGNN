@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Darunavir. 4 predicted indications."
 permalink: /news/darunavir/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Darunavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Darunavir?">
-<strong>Darunavir</strong> currently has <strong>32 news articles</strong>, with 4 predicted indications.
+<strong>Darunavir</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Darunavir with the latest he
 <p><a href="{{ '/drugs/darunavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [India Records 60.6% Fewer HIV Infections, 89.1% Drop In AIDS - BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS09fc0ZreE5na25ZcFIzMFRma2ZYZTVrV2JmaTJfeFV3VHZGZ3BEeXZlTGNNc0JXRk1hUXBESVQta1Z2UGQ3b0FpNWRfVWF1R2lxYktIYkRJcWNET2pUS3lkcUgzSU1yWkhnVmw4NWRwSmM4Y01hT3JhdUw5TDZ5dHRWY3BBRnN1RmEtUUhnSWR5ck9DeUE1N29CVFdUUGFsMEU5ZTNlY2VGQQ?oc=5)
 
@@ -235,6 +235,16 @@ Source: [JK MONITOR](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMHdaWV
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Drishti IAS](https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOFlTMXgtY0VLdDFkVVg4bnRPNmhSRXJNUFRjcVc2R0dpdnpOMDJoSTBlMlRKOTVWekwyVjliUnhEZHZDaEdkTlNYbHNLZUJSTHp5cWtMTHAzNnBzMnVpNkdIdThnc3U3b1kxOEdERzUwZ0gtZWszUjcyT1BVU0E?oc=5)
+
+---
+
+### [World AIDS Day: India's progress on HIV treatment undermined by health insurance gaps - Down To Earth](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjZ5WEtxcjlHUmtmT2xkV0Mtemt4a0dTTHBYcTU1TUdiSzN4bmhEX0FJMkV4aVdYNzcwT0tnbHd3VkZXaHdBLVJYRDE4VlpsczJQb05HR1RobUVpdEF6cEwxeW1UalRCUzFiaVJTc0lVXzlfU09UVk1JN3NTNDA1MFVTeFl4bmo3UEM0ZVNxaTNDQkJWX1J2UTdhRmh0dFh3UnlqT0U0NGNTV1NnOTg1bFlySFZIRG5VNVp0Ylpn0gHLAUFVX3lxTE5HWHEzZng2ZjRoRk9JY0pvdi13OG94U2J5aWNXQjhqb0pUbVRFNUxNRUk3R2U0cWFjd3A2aDFVMEx3Y3pXa21FZG5BT3RSTHJZT2FBdDZ2bmhaVzY5MmVJcmRGNWRsTE5YMkVjeENVMXB5ZE5fZVdZNG1SN2t0OXBEbXhLZVdjNW9QV1EzeG5mbFg5ZExoV3Bsd0ZpY2ZKOTEtTzNoQ0MzNXoxa2VQYXF3SjNrdjRoZEpXdnhWZG9wbjZtd0lmVkpzU2gw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Down To Earth](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjZ5WEtxcjlHUmtmT2xkV0Mtemt4a0dTTHBYcTU1TUdiSzN4bmhEX0FJMkV4aVdYNzcwT0tnbHd3VkZXaHdBLVJYRDE4VlpsczJQb05HR1RobUVpdEF6cEwxeW1UalRCUzFiaVJTc0lVXzlfU09UVk1JN3NTNDA1MFVTeFl4bmo3UEM0ZVNxaTNDQkJWX1J2UTdhRmh0dFh3UnlqT0U0NGNTV1NnOTg1bFlySFZIRG5VNVp0Ylpn0gHLAUFVX3lxTE5HWHEzZng2ZjRoRk9JY0pvdi13OG94U2J5aWNXQjhqb0pUbVRFNUxNRUk3R2U0cWFjd3A2aDFVMEx3Y3pXa21FZG5BT3RSTHJZT2FBdDZ2bmhaVzY5MmVJcmRGNWRsTE5YMkVjeENVMXB5ZE5fZVdZNG1SN2t0OXBEbXhLZVdjNW9QV1EzeG5mbFg5ZExoV3Bsd0ZpY2ZKOTEtTzNoQ0MzNXoxa2VQYXF3SjNrdjRoZEpXdnhWZG9wbjZtd0lmVkpzU2gw?oc=5)
 
 ---
 

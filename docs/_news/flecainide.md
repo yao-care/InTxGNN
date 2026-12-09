@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,117 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (48)
+
+### [‘No room for policy paralysis’: Bhatti assures investors of transparent policies, faster clearances](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsMeter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
+
+---
+
+### [Famous singer experienced a nightmare while seeking healing! Suffered facial paralysis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtrZmRaemdTeURJbktnb1h2eGdrb21oMU0zaXJrYXlQRS1fS1YxR3pRa0JueUV3TUJfNnlRbm1fWldlMk5jYXpRRGNKTVJuQ1h2TDZxaUsxYlVGMml3VGZTR3BrOVpPc1BRbUFPZlhDQTNHNEVRa1JCU3RHOUFSSTNB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Haberler.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtrZmRaemdTeURJbktnb1h2eGdrb21oMU0zaXJrYXlQRS1fS1YxR3pRa0JueUV3TUJfNnlRbm1fWldlMk5jYXpRRGNKTVJuQ1h2TDZxaUsxYlVGMml3VGZTR3BrOVpPc1BRbUFPZlhDQTNHNEVRa1JCU3RHOUFSSTNB?oc=5)
+
+---
+
+### [Forearm muscle signals enable people with paralysis to control computer cursor - NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
+
+---
+
+### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
+
+---
+
+### [Lebanon: Traffic paralysis and protests by Hezbollah supporters in Beirut and the Bekaa Valley - صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
+
+---
+
+### [Bristol Palin Shares New Video of Her ‘Jacked Up’ Facial Paralysis - The Daily Beast](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHZJOFNybHF5MGZlYm5teXVQUTBzblBYZ1FPRTc0dmtGcmY1NGQ5c2QwTUxpd0l6dmZZYjZsNmx2a0NlU1JGNjRIQk5EM2N2MGF3a2hnSmoyd2FFZkppdkVuY1F4NkU0TTYyVThzUlBsZ1J4TnA2Mk5pVmU2YmpRM0REZFJqQ3FMeUYyeE9sbkhOdlFENnR1akh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The Daily Beast](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHZJOFNybHF5MGZlYm5teXVQUTBzblBYZ1FPRTc0dmtGcmY1NGQ5c2QwTUxpd0l6dmZZYjZsNmx2a0NlU1JGNjRIQk5EM2N2MGF3a2hnSmoyd2FFZkppdkVuY1F4NkU0TTYyVThzUlBsZ1J4TnA2Mk5pVmU2YmpRM0REZFJqQ3FMeUYyeE9sbkhOdlFENnR1akh3?oc=5)
+
+---
+
+### [HR execs warn of decision paralysis as 2027 planning pressure mounts - Human Resources Director](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWJldjFmb2xMWTR5eGRyMV9kMnFidzlqZl8yMmhaNGFDX3ZVTjZMZlJQWjk1a0dfYUduakI5WmRhaUpwZXpZNjY1TWhVUVo5THNKS2xMYWxKY2N4alJ1VVZRc3d2bUVLQ1d6eHZVMVpkV0NodjVVWjN6SFdDZTQtWU5VWlF1bVFrRGRHbDY3RGFBWWhQR2pDUXdjdzNQVWczMkNCVWIxdE9ZalRBNUw3TlRaYkg3Skdsc3d5TEFoSXZGbXNGWVF2LXhIUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Human Resources Director](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWJldjFmb2xMWTR5eGRyMV9kMnFidzlqZl8yMmhaNGFDX3ZVTjZMZlJQWjk1a0dfYUduakI5WmRhaUpwZXpZNjY1TWhVUVo5THNKS2xMYWxKY2N4alJ1VVZRc3d2bUVLQ1d6eHZVMVpkV0NodjVVWjN6SFdDZTQtWU5VWlF1bVFrRGRHbDY3RGFBWWhQR2pDUXdjdzNQVWczMkNCVWIxdE9ZalRBNUw3TlRaYkg3Skdsc3d5TEFoSXZGbXNGWVF2LXhIUQ?oc=5)
+
+---
+
+### [Bristol Palin’s Health: Everything We Know About Her Facial Paralysis - Hollywood Life](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkZVamNfSGc4aXdUWkNLTWhEZ05ZTUJHTDJXT0hEY3pHYlZ3ZFdNNE50aGZlWG1xNUJxcFB3NTRuNzlvQ3Q3dUlTeHUwWVNoMndaMzY3UUhKbThNc0JfS0gtUDBlc0t1cWVYa3NhZXUyVzZ2U1V1MVVqZmszZG5MWlN5SVotTHPSAYwBQVVfeXFMTVRXWFRZQVlyNVpRaEpWdmFIdDNFMWFzWFpDR3drcVhjeVlhcENMVVVCZzh2SExSdm9reVRocWROME01Y0VlWXNRMWFrai1JSng2M1FMSzI0SDhaNk9JNXpQLTAwZmRyd0Y3cWdOUk85WENBUHdGLTl5M0hGd01KdVE2cks0UW5kb2xTX2Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Hollywood Life](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkZVamNfSGc4aXdUWkNLTWhEZ05ZTUJHTDJXT0hEY3pHYlZ3ZFdNNE50aGZlWG1xNUJxcFB3NTRuNzlvQ3Q3dUlTeHUwWVNoMndaMzY3UUhKbThNc0JfS0gtUDBlc0t1cWVYa3NhZXUyVzZ2U1V1MVVqZmszZG5MWlN5SVotTHPSAYwBQVVfeXFMTVRXWFRZQVlyNVpRaEpWdmFIdDNFMWFzWFpDR3drcVhjeVlhcENMVVVCZzh2SExSdm9reVRocWROME01Y0VlWXNRMWFrai1JSng2M1FMSzI0SDhaNk9JNXpQLTAwZmRyd0Y3cWdOUk85WENBUHdGLTl5M0hGd01KdVE2cks0UW5kb2xTX2Y?oc=5)
+
+---
+
+### [Macon Family Drives Hours to Alpharetta for Son's Paralysis Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
+
+---
+
+### [Bristol Palin shares update about facial paralysis – 'Still jacked up' - USA Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEliejhHeF95dU15WTRuRE1ScE1BWEw0dE4ycElEam15TzJKanNlclBzVGNyS1p4VjNMZkhRY3hXOXNVRE1QNEVjeFB4LTNVaTFMTlpRMDA4ZjVUQmZaQ0I0QkVLeFBNT2xlcXRDSXZUdndHem1mWkZFYUctYWxZdFo4TXNvYWMxbVRDNXcweW14S0RFZW95aUc2dWQ3d2lqMVo5YWh5NjJJWkZJaUx4QlE1WXgxS2Z1Um1FUTNjWE5OUUtyWFN3NllmZ1R3QlYzVnc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEliejhHeF95dU15WTRuRE1ScE1BWEw0dE4ycElEam15TzJKanNlclBzVGNyS1p4VjNMZkhRY3hXOXNVRE1QNEVjeFB4LTNVaTFMTlpRMDA4ZjVUQmZaQ0I0QkVLeFBNT2xlcXRDSXZUdndHem1mWkZFYUctYWxZdFo4TXNvYWMxbVRDNXcweW14S0RFZW95aUc2dWQ3d2lqMVo5YWh5NjJJWkZJaUx4QlE1WXgxS2Z1Um1FUTNjWE5OUUtyWFN3NllmZ1R3QlYzVnc?oc=5)
+
+---
+
+### [Winter Raises Heart Attack Risk in Kashmir: Dr Imran | The Global Kashmir - newspaper](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
+
+---
 
 ### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
 

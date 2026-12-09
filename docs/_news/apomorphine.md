@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Apomorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Jaslok Hospital claims improvement in Parkinson’s patients with gait freeze through change in brain implant setting](https://news.google.com/rss/articles/CBMijgJBVV95cUxNVEZORDJ2bTFBYXVHOFl1Z3FsT044Qy1tbjk5empBVUFrbnVuN3hIbE9mSzBhQUxPRTNUeUR1UHpyV3VLR3hZaEdHNGp4MGhGQ1Z1Ri1saWpGWEpMeDM4M3RLYTBpRlpSOGttZEtQLWozd0hKU1RwRUNvZWJUSzlCcEpKbkNaMm9hVHE3OV9ObVNZSFZDTGJKVW1sQzU1OWtzRHZ2OTFOZHJGcllpN0V5LVQzWjViZy1rZFFLaUVON0x0X3htUVh4R3U1eWREYW5fdjZDV3dDNmlHSG94YUpYdldQY2p3NFp2Z1VRb1ZJU3RQdGJLb1FzWGJ3Qk9vN1I1a3ZsM3M2eUQ0NF9kWXfSAZQCQVVfeXFMTlMtaGltY2sySWo4aUZvZ0d1M0tIaV9kdE1SYVJZWW5MMmhkZzZsRkhBRHUtdHl6bWg3X2t2VGNYOFNwNzVDVVY1LWNFd0V2YUtYaVo4SFEyRC14U090U1FVZVhINWM4MERUOWtCSWY0TE1pd3FVTHlDc3RnRC15Nk12aFRLdkdmVkU2bnNsQUhqVzFiOGJNZ2EyZmFUQ0JaOXlMcWRRaFRBQkZDRTc4dEtQVDktTnVSdkhLN1lPSlFybDd5NXFpT2xpQ2RzQWdMcWdCVTUxNFVmZGpER2w4bEtjWVNoU3dNTlFwRk9BN3FhZW9IRU91TjRZQmZ2VTNOWEVHQW1LeFFIMzVmbVBGWjMtTUFf?oc=5)
+
+2026-12-08 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMijgJBVV95cUxNVEZORDJ2bTFBYXVHOFl1Z3FsT044Qy1tbjk5empBVUFrbnVuN3hIbE9mSzBhQUxPRTNUeUR1UHpyV3VLR3hZaEdHNGp4MGhGQ1Z1Ri1saWpGWEpMeDM4M3RLYTBpRlpSOGttZEtQLWozd0hKU1RwRUNvZWJUSzlCcEpKbkNaMm9hVHE3OV9ObVNZSFZDTGJKVW1sQzU1OWtzRHZ2OTFOZHJGcllpN0V5LVQzWjViZy1rZFFLaUVON0x0X3htUVh4R3U1eWREYW5fdjZDV3dDNmlHSG94YUpYdldQY2p3NFp2Z1VRb1ZJU3RQdGJLb1FzWGJ3Qk9vN1I1a3ZsM3M2eUQ0NF9kWXfSAZQCQVVfeXFMTlMtaGltY2sySWo4aUZvZ0d1M0tIaV9kdE1SYVJZWW5MMmhkZzZsRkhBRHUtdHl6bWg3X2t2VGNYOFNwNzVDVVY1LWNFd0V2YUtYaVo4SFEyRC14U090U1FVZVhINWM4MERUOWtCSWY0TE1pd3FVTHlDc3RnRC15Nk12aFRLdkdmVkU2bnNsQUhqVzFiOGJNZ2EyZmFUQ0JaOXlMcWRRaFRBQkZDRTc4dEtQVDktTnVSdkhLN1lPSlFybDd5NXFpT2xpQ2RzQWdMcWdCVTUxNFVmZGpER2w4bEtjWVNoU3dNTlFwRk9BN3FhZW9IRU91TjRZQmZ2VTNOWEVHQW1LeFFIMzVmbVBGWjMtTUFf?oc=5)
+
+---
+
+### [Rethinking brain stimulation to address Parkinson's-related tremors - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF9BcFU5dURpRDZabEg1RkhIRkxkdHpPeEt6QUl6NFlMUkItQ0RrVGtGRlpWb3ZoY1JjNVpWVTFjbkFGT0VvWUd1ajd1TG5wYUotMXFaX0dpcUpGa1ZHazlrSGRNVVJHM3VpejdTd0g3THo4LWNDS2dvOXNETWJ0Y3RnVjI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF9BcFU5dURpRDZabEg1RkhIRkxkdHpPeEt6QUl6NFlMUkItQ0RrVGtGRlpWb3ZoY1JjNVpWVTFjbkFGT0VvWUd1ajd1TG5wYUotMXFaX0dpcUpGa1ZHazlrSGRNVVJHM3VpejdTd0g3THo4LWNDS2dvOXNETWJ0Y3RnVjI?oc=5)
+
+---
 
 ### [Discarded strawberry leaves show potential to help prevent Parkinson's disease](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2RxUmI1bGZXWGNyZS1ZRlp0aEZDaTRhUFlxTVBFY2p1ZmxNNlo2VUxFNzE0N2FmZVc0Y0FBWkFVQ2R4R3MwOWZOMnBMQ19CNDN4ZW5BUktMaUczbmVsYy1KWlNxVEx3V21ENm5RLTZ6TDNjUjlqcWZNNVNURS11dVdWdC1aV2VVZ1lqWFlqQTFCc0ZKS3pxVk5KR2MxQlpkSDBkNVg1eGM5SmZ4cHFDc042eHhOWHJ4NWU1Y0JBTWF5eUU?oc=5)
 

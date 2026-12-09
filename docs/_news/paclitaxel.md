@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Scientists Engineer Tobacco Plants to Produce Key Chemotherapy Drug Paclitaxel - The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
+
+---
 
 ### [Nanoarchaeosomes as Archaeal Lipid-Based Nanocarriers for Enhanced Paclitaxel Therapy Against Glioblastoma - Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTFGbGZpVVVmaS1fVW95NTliOGxZcUJRWVFENFVqS0dlbTF2Mk5PeVQ3REc3WndFVklIcWJ1cVZwSG5wb0p1MDYydGJIS0E3dmFybHhDTHQ2cjUyOGp3eU8xVGFzX3diMXdKVFZfb3BJNDVRY1UyVGowQ2xUVGNmb25RYms3bVVDUVA0a244dUlfcENNaGwybEpraEU4SGw1UlRkLVJmRjJVQ0NydzdKTGYzb1BicG1adTlUNkRIMHNEc1FkQ2ZNS1p5RQ?oc=5)
 
