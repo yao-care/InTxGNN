@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <li>manic bipolar affective disorder</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>Tourette syndrome</li>
-<li>trichotillomania</li>
+<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
 <li>major affective disorder</li>
 </ul></li>
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
 
 ### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
 
@@ -77,6 +77,26 @@ Source: [t2ONLINE](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUJOdFZk
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [Inkorr](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFRjY2ZnMnl4ZXNOYms0QVVOUHhwbTN1V3lEY1BBNllYeDdPRlpXV0ZaMGJWblBycTlpTjRsbHFHNFFiVzlZVmppNnphY2s4aHFxeUdUVmhSYVF0QnAxUi0zTUN1WjYzNExxbmdJME9ieUkzdnk2SUNTVUhYYXVYTkVCQ2h4X09mV2JZa3pDejVDQTB3ajJjYlBxTjZ5T2RVVUdyTVZRV29WaDF6QmJYS0FpZ0FJQkJBcTJNSHdiNjBrWEQtTUhjbWJOMGdBNDVIRnAyb3NnZ9IB3AFBVV95cUxQWGh6X20wajJtU3R1TzhyZExGLXVYcnFwdjhVQ05saFo4Tmpld29HRHZvZFFiaXZiaThidFhCTllkQzNDUnJDV1RrSy1MN1VKX24taFgzbHluQmF5UnBicFBzTUJjUGItVzJRYW5pbGxZczcxSi01S2pYenp1eldfaUxXdEotZldVbHd1TlFZQ3Izemt3eVNmbGRQT1dfNTB3YXIxZHl1R2lUM0dmVFNnYkd1N19IUC1TeGx2cjdsN21sTUs4dU9aR0diT1MwZ2NpQ2U0R2s5X0ZUWEt6?oc=5)
+
+---
+
+### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+---
+
+### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
 
 ---
 

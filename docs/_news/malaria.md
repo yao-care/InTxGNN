@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 22 articles, 4 related drugs."
+description: "Health news about malaria. 23 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Malaria vaccine study: new data show RTS,S cuts admissions - DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+2026-12-10
+
+Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+---
 
 ### [For 74,000 years, malaria shaped where early humans could live in Africa. A study in Science Advances mapped how their settlements shifted around it - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
 

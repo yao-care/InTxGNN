@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prulifloxacin. 10 predicted indications."
 permalink: /news/prulifloxacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Prulifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Prulifloxacin?">
-<strong>Prulifloxacin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Prulifloxacin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Prulifloxacin with the lates
 <li>orofacial clefting syndrome</li>
 <li>pulmonary valve disease</li>
 <li>disorder of fucoglycosan synthesis</li>
-<li>mitral valve disease</li>
+<li class="indication-matched">mitral valve disease<span class="indication-tag">📰 mitral valve disease</span></li>
 <li>Jeune syndrome situs inversus</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prulifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Some 'natural' food dyes tied to raised blood pressure and heart disease in new study - Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
+
+---
 
 ### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Prulifloxacin with the lates
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
+
+---
+
+### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">mitral valve disease</span>
+
+<span class="news-basis">Link: “mitral valve disease” → predicted indication “mitral valve disease” (L5)</span>
+
+Source: [Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
 
 ---
 

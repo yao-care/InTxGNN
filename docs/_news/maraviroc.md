@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [An explainable deep learning framework with region channel attention for optimized malignant lymphoma classification from histopathological images](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUj
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
+
+---
+
+### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin's lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
 
 ---
 

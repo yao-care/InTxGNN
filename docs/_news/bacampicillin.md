@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bacampicillin. 10 predicted indications."
 permalink: /news/bacampicillin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Bacampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Bacampicillin?">
-<strong>Bacampicillin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Bacampicillin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bacampicillin with the lates
 <p><a href="{{ '/drugs/bacampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [The Gonorrhea Therapeutics Market Industry Outlook Improves Driven by Increasing Global Demand - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
+
+---
 
 ### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Bacampicillin with the lates
 <span class="news-basis">Link: “pharyngitis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5)
+
+---
+
+### [New oral drug approved as gonorrhoea resistance threatens existing treatments - Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → original (approved) indication</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
 
 ---
 

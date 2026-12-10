@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 12 articles, 5 related drugs."
+description: "Health news about tuberculosis. 13 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Bharat Biotech plans Phase III trial of tuberculosis vaccine in India - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45c2pmblJrUjRRVXk1MnlHNGx4RVNWLVhmWWU3MlN1Sk8xenNod1U5bmJYQlhBa0szNUdWUFg1S3hyRE5JUkc3dWQzdW5Bb3lMTWNB?oc=5)
+
+2026-12-09
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45c2pmblJrUjRRVXk1MnlHNGx4RVNWLVhmWWU3MlN1Sk8xenNod1U5bmJYQlhBa0szNUdWUFg1S3hyRE5JUkc3dWQzdW5Bb3lMTWNB?oc=5)
+
+---
 
 ### [India reaffirms commitment to equitable access to next-generation TB vaccines](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [MicroRNA cuts gum disease bone loss in mice, Japanese study finds - Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bone loss</span> <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
+
+---
+
+### [Dr. Reddy’s wins FDA approval for two denosumab biosimilars (RDY:NYSE) - Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnNrN2hXMHNybVdfZVQwLVVENmJBY3VlaUYzUHdlbUYtZldTd0tKUmhZenpfNGtmM0d1dlhnaGstTWwtcVlHMENBWHlDSmZjZFdDWmcwY21LcFQ5NHA5MXVReXpGN1h2d2NCaW5zTkhVeGZyR2F0SUYtV3NQTDhNbnN4UENCNy1XR2VicGxoMjdoWEFyODFtcXI2dFI?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Link: “denosumab” → the news mentions this drug</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnNrN2hXMHNybVdfZVQwLVVENmJBY3VlaUYzUHdlbUYtZldTd0tKUmhZenpfNGtmM0d1dlhnaGstTWwtcVlHMENBWHlDSmZjZFdDWmcwY21LcFQ5NHA5MXVReXpGN1h2d2NCaW5zTkhVeGZyR2F0SUYtV3NQTDhNbnN4UENCNy1XR2VicGxoMjdoWEFyODFtcXI2dFI?oc=5)
+
+---
 
 ### [Global Menopause and Osteoporosis Forum Opens in Amman With 150 Specialists - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEYwbmxsZmV3VVJqR0xYdDJxUXJVWi1QX0k1ZENFWUxiN2FBYURYRElpTjd3MzAwWjlQdGR4NnBSUFJOSHhzVExLTWY3TFFheVpEZGRTUnBMZFlPNDd3YzRxNDB5d1dtU3RQZVFqb3VoYWFfdjVhbkNpV3Vaem1MMXdNVFFpcGt2OUJrVGpXeXZfa0lRNXMwMzlTY19icE9pUF9HZWswNA?oc=5)
 

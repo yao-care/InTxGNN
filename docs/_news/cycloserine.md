@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Bharat Biotech plans Phase III trial of tuberculosis vaccine in India - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45c2pmblJrUjRRVXk1MnlHNGx4RVNWLVhmWWU3MlN1Sk8xenNod1U5bmJYQlhBa0szNUdWUFg1S3hyRE5JUkc3dWQzdW5Bb3lMTWNB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45c2pmblJrUjRRVXk1MnlHNGx4RVNWLVhmWWU3MlN1Sk8xenNod1U5bmJYQlhBa0szNUdWUFg1S3hyRE5JUkc3dWQzdW5Bb3lMTWNB?oc=5)
+
+---
 
 ### [India reaffirms commitment to equitable access to next-generation TB vaccines](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
 

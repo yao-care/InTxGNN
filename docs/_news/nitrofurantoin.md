@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,117 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (23)
+
+### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+---
+
+### [LA28's ultimate races: Noah Lyles, Julien Alfred, Gout Gout, Melissa Jefferson-Wooden, Letsile Tebogo and Sha'Carri Richardson set for epic sprint showdowns](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics stock backed by H.C. Wainwright on gout trial progress - Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
+
+---
+
+### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
+
+---
+
+### [What Does the First Patient Enrollment in GEMINI-1 Mean for Monte Rosa Therapeutics' (Nasdaq:GLUE) MRT-8102 Gout Study?](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
+
+---
+
+### [Everardo Gout, the Mexican director who took his voice into other people’s franchises - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
+
+---
+
+### [Gout Therapeutics Market Revenue Expected to Surpass $5.6 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
+
+---
+
+### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study - Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics Announces First Patients Enrolled In Gemini-1, A Phase 2 Study Of Mrt-8102 In Patients With Gout](https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5) · [The Manila Times](https://news.google.com/rss/articles/CBMingJBVV95cUxNVTZETXRBckp1LTBPR0lGOEt2RzJENWs4X19wWUFsR21kY09RejBSTXUyQnVyYkxQVHR1dDg3UW5TRW85djBZdG1WUWNhSFFoY2x0WVVGeFBBNTdibHc2V3Q5cUdUT2pzcmdMTHJwNGdLWVMzLVcyRkswSldnWWRYRHpVX0d0S0pUeF9rTlJpcmx3Mk55SVBsUXR2cE40M29oYjVNcmJ1NE1iSDBWN0hFZkhHRnVCNHBXWGZlYnJpbTFKYmZLWmhtNWdoX3FXZ3dXalJJM0N0MXBCaGxfdi1XVDU0RGR4VDFlbTVPV2lfNHM3NjBlWGJTRkJQcWtFejNBcVB3TWc3VXIxYWRZYVVzQk5oOHRuQmFLdkp5VXl30gGjAkFVX3lxTE1vVW5OWGVVbkZyM3BnMFpkUk5QUE92N0EwZ0xBX29na3dEamNSRlNBYnQyTkVxWWJjNGZjOXVJNm5ScV9hWFlLMDZPRDlmclFRZllmUUxXaEh1MTl5YjB4Z3ZKbFRLaVBCSnIwZW9DM1dvQmtMeTVmM255cWpjQ0dqdjh4Ry1NWk11RkFoVEItWTE3eEtQSU5hUFNrZ3FXUXZWQ2doQjF0cGxEZE96eWlVUldBX0tmMDRxZ3hRdndBcDJIMjA3NGpKcjFQbEhuNkFIUmlpa21HbjQ4OTh3T1NHaGxaMXBielQ1ZDhxODNiU0xteXp4ODZHT2szS1Q3cXlNeTdENUdtQTJiUEltUmxBY2puV3g3T18tb2UzMVNyMUFMYw?oc=5)
+
+---
+
+### [Monte Rosa enrolls first patients in gout Phase 2 trial of MRT-8102](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVFIYlNSYU5nRlBVUEdNVDBqQ203Y3NTZ1F3V3NlT0YzdEZBMGRTSE82ODVoS2hNSjVzZ2UzYzVsU21TbWxPZnY5RTJXci1OOElkV2hyaEwxckhSbURSTk55U3dDWWlCOWV4c1VCZGg0cnU1YTZRZVRpNnJxNno0eV95bm1ZajlCdGFENXFVc3psUlpiMVZmTWZXQlUyR2lHTHNnODUwbm94ZHlaNGYyQWU2MHRmdXJnRmdPOTB2eFc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVFIYlNSYU5nRlBVUEdNVDBqQ203Y3NTZ1F3V3NlT0YzdEZBMGRTSE82ODVoS2hNSjVzZ2UzYzVsU21TbWxPZnY5RTJXci1OOElkV2hyaEwxckhSbURSTk55U3dDWWlCOWV4c1VCZGg0cnU1YTZRZVRpNnJxNno0eV95bm1ZajlCdGFENXFVc3psUlpiMVZmTWZXQlUyR2lHTHNnODUwbm94ZHlaNGYyQWU2MHRmdXJnRmdPOTB2eFc?oc=5)
+
+---
 
 ### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
 
@@ -61,6 +171,16 @@ Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFp
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
+
+---
+
+### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
 
 ---
 

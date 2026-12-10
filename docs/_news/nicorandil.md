@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nicorandil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Nicorandil?">
-<strong>Nicorandil</strong> currently has <strong>30 news articles</strong>, with 6 predicted indications.
+<strong>Nicorandil</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
+
+2026-12-09 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
+
+---
+
+### [Bengaluru man, 69, pays Rs 50,000 for hair growth treatment, suffers dizziness, chest pain and high BP af - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxOMFNMa1VncFdOUDVNR05BYm9ud00td3FEWkE3Qlh5bW03em9uNGNYajRnTnNKVDhZWXJuYzJxVVhCemJYaUsxTmR6eXlzbWlUZXkwSVVGNE9meENucnFjOWc4ZjVhRVRTTUJTYTVua0ZHVXhPXzFjWnFoUWpuN2d1S1ZxQWdUY3lHbWJOdHU0VWl0ZGlTUDBtRG9GM1kyeHpLVU84OHFfekNKSzNiaFVnQi1ab1h4cm5PbUVLQWFxQkxrb09ROWZENW1uMlQ1SWVJUVZybmtNT0ZpczR4UTBZVE13Vi1aVmlNX3NCY243RTJjSERqbU95clFWcW9XRHBPYWdmQ1hfWTZCakptZmtmOVVCZFRlbVFDY0pMZDlWQ1hHRm1xWXBFVHo1UjdLLWtfMVo3RXU2THdwWnZCTURQaWxLd0JnUHNWXzViSFhxa2ZGc2cwN3dHemFQT2lkY3RsakdNX1dRV1MzWTB2T3NGajVOUXlSbzVoNHNPNFI1YTJ5RVpnVlAtSG9wMzhHcjdlUHF2ak5zQXhzY3h3Y3dlNTNnc3hjdFhVWUI3UtIBsgNBVV95cUxQdE1hSGREeUpraDN5d2p3YmY4bnlkT2Q4ZTdVNUxrQ3M5SG1GZ3V4NElxZmVpNjNQVGg1T1RMTG12REYybTg1eEIwckQwbC1ia0ZocFVQZ0RwXzRKS3dOaUUtaFF4dXRDR1hIYWNGcDZ1TWVoWWFkckZNUklQbGQ3N3RFcW9XOEVwY0ZlNHRINzlkUjFnYkV4MUNrZXNzRjhqOV9aQkdkU0FfV3E2cUg5NU9QU3lsR2hUN2l3OUI2NkNYb1VGSldLZThmVEo4M1FEOXhqTFg5SjZCWXhqRUh4ZlVONGY4WEtjblQyTUYzamhwRUduaEZvdVBfWkJ3MFJUNm03WEYwTFl6dFhYTmVKcUwtWTg3TmQ4NlVFVmNTSzZ0dU1vdHR1UENMeUdYZ3JaYk1rTG5lUVRDMEc0MVhmcm56aTU4eVppQmx4amM1LW9FRllSZ1Bwb0xUbGtXTTNvd0tvb1NRUTlmQ2V5SENnNUprTEJDOTdWVEZEYmNvMmM5T2ZWX25tVnRYOGFGemxmdFp3UVp3WF9fT2ZQZWVmVi1nM1lYV3lBTnlHTDdpS1h1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">high BP</span> <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxOMFNMa1VncFdOUDVNR05BYm9ud00td3FEWkE3Qlh5bW03em9uNGNYajRnTnNKVDhZWXJuYzJxVVhCemJYaUsxTmR6eXlzbWlUZXkwSVVGNE9meENucnFjOWc4ZjVhRVRTTUJTYTVua0ZHVXhPXzFjWnFoUWpuN2d1S1ZxQWdUY3lHbWJOdHU0VWl0ZGlTUDBtRG9GM1kyeHpLVU84OHFfekNKSzNiaFVnQi1ab1h4cm5PbUVLQWFxQkxrb09ROWZENW1uMlQ1SWVJUVZybmtNT0ZpczR4UTBZVE13Vi1aVmlNX3NCY243RTJjSERqbU95clFWcW9XRHBPYWdmQ1hfWTZCakptZmtmOVVCZFRlbVFDY0pMZDlWQ1hHRm1xWXBFVHo1UjdLLWtfMVo3RXU2THdwWnZCTURQaWxLd0JnUHNWXzViSFhxa2ZGc2cwN3dHemFQT2lkY3RsakdNX1dRV1MzWTB2T3NGajVOUXlSbzVoNHNPNFI1YTJ5RVpnVlAtSG9wMzhHcjdlUHF2ak5zQXhzY3h3Y3dlNTNnc3hjdFhVWUI3UtIBsgNBVV95cUxQdE1hSGREeUpraDN5d2p3YmY4bnlkT2Q4ZTdVNUxrQ3M5SG1GZ3V4NElxZmVpNjNQVGg1T1RMTG12REYybTg1eEIwckQwbC1ia0ZocFVQZ0RwXzRKS3dOaUUtaFF4dXRDR1hIYWNGcDZ1TWVoWWFkckZNUklQbGQ3N3RFcW9XOEVwY0ZlNHRINzlkUjFnYkV4MUNrZXNzRjhqOV9aQkdkU0FfV3E2cUg5NU9QU3lsR2hUN2l3OUI2NkNYb1VGSldLZThmVEo4M1FEOXhqTFg5SjZCWXhqRUh4ZlVONGY4WEtjblQyTUYzamhwRUduaEZvdVBfWkJ3MFJUNm03WEYwTFl6dFhYTmVKcUwtWTg3TmQ4NlVFVmNTSzZ0dU1vdHR1UENMeUdYZ3JaYk1rTG5lUVRDMEc0MVhmcm56aTU4eVppQmx4amM1LW9FRllSZ1Bwb0xUbGtXTTNvd0tvb1NRUTlmQ2V5SENnNUprTEJDOTdWVEZEYmNvMmM5T2ZWX25tVnRYOGFGemxmdFp3UVp3WF9fT2ZQZWVmVi1nM1lYV3lBTnlHTDdpS1h1Zw?oc=5)
+
+---
 
 ### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
 

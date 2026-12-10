@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Evogliptin. 5 predicted indications."
 permalink: /news/evogliptin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Evogliptin News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Evogliptin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Diabetes, preterm birth, heart attack: new Canadian report brings together the evidence potentially linking oral health to major health concerns - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N1c1NWd2ViZ0pTZ0VzLVA4WHYyT2JYNXBIbjlvaHdLc1RHRGVIaElvZFpHeWNXUkJmSWc2QVUyaFdrRnZ2eEw2bkp5Z1o1WmdyQ0xENkRjUUlqdnoxZ2F0WmtTdUNtSWFZMmZRLTIxVjdlSzMyamdmOUQ0V1RtckVsY2E3OWUteFdQTVNHbFBnR0xGZFQ0WkhRS3Y?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N1c1NWd2ViZ0pTZ0VzLVA4WHYyT2JYNXBIbjlvaHdLc1RHRGVIaElvZFpHeWNXUkJmSWc2QVUyaFdrRnZ2eEw2bkp5Z1o1WmdyQ0xENkRjUUlqdnoxZ2F0WmtTdUNtSWFZMmZRLTIxVjdlSzMyamdmOUQ0V1RtckVsY2E3OWUteFdQTVNHbFBnR0xGZFQ0WkhRS3Y?oc=5)
+
+---
 
 ### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
 
@@ -526,16 +536,6 @@ Source: [theherald.co.za](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
-
----
-
-### [Barraquer Eye Hospital UAE Offers Complimentary Retinal Screenings to Mark World Diabetes Day](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
-2026-11-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
 
 ---
 

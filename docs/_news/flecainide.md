@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
+
+---
+
+### [Scripps Research awarded $2.38M from NIAID to develop treatments that reverse botulism paralysis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GdEFzY1NfYUNSdWNXOTVCd21acU9Pb3VLSy1QTGwwU2d5WHNvVm1zRzNzUGZ2M2x4bUZ0dFNCT0RHSV9SRmlLZkxTNVMxQjZYMkRkSDlfNUxPc3Fn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GdEFzY1NfYUNSdWNXOTVCd21acU9Pb3VLSy1QTGwwU2d5WHNvVm1zRzNzUGZ2M2x4bUZ0dFNCT0RHSV9SRmlLZkxTNVMxQjZYMkRkSDlfNUxPc3Fn?oc=5)
+
+---
+
+### [Advancing a nationwide system of care for stroke, heart attack in Saudi Arabia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
+
+---
+
+### [These heart attack and stroke warning signs could appear decades before an emergency, study suggests - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
+
+---
 
 ### [‘No room for policy paralysis’: Bhatti assures investors of transparent policies, faster clearances](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
 
@@ -90,6 +130,16 @@ Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cU
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
+
+---
+
+### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
 ---
 
@@ -160,6 +210,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXS
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
+
+### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
 
 ---
 
@@ -480,46 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWN1
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWtrNTlDamdQLXNjWWRqZ01valExNWt1TUhlaEZTTHoxQVJIQVo0VFAzVWpWejROdXI0ZlJwU1BzbUppRnFBR1AwMzNpU19OUzNJNzBzeFBxZnNVNnE0SlJSWktGRzIxZ3JVWHhFa2VYMEVSZEdiN0JSTmtUQTNuS0dJX1lFRHowLWxjRkZtalBTdmFyTkR2ZnB2ZGlqajVUUXEtTzluOHNPWjRKbDBJQ3lSMEhUZXd5bWp6ZUJtc1RaV0d5Ry13T3NxSEtUWWZR?oc=5)
-
----
-
-### [Stopping statins after 70: Cardiologist questions new study as heart attack and stroke risks rise - The Times of India](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUjB2eUtLa2NDT1d3ZklIaGliUzIxcmNXem1JYXRpbUxlWGhrUDJObDZPQjRDalE3cXNXQ2FQaVZmMWQ2b1pqLVdDQVBseS1DQTROcGdLRzllMEFLUUNVbW1OTmljTEVJSDRWcG9uM1dWOWpHeDdfaEo5Y2ZBaXRMTUktRFk0d3dOX2t2VjhCajExZXAtWk9kVXBTRFhOMEN2aVlheFk3WTVHQ01jUm9KV3BWTlZSenV6cFlxcFc4cnlkLTF3VVJmdEtheV83LTVRcUlZRlhDR2pnZG94dHlaaHZLN3VubWxMQTBCTElnMmQtdm4ycmdpZ9IB_gFBVV95cUxNb2RtSmFZQzRwaDllWHFfN0NoRGEzSVRwT2JmUDl2MWF3bTJiREdmZXlpc3dTYjhpMEN5WXJDc3ctRGlvWDQ3QTVna2tVeWpianFBLTNPREZqcG5RRzFwcWU1NU1VZlJ6Z3BtOTZJRndqOHpmNk1tbEVpM1pBdjZTOXZaMnVmN2dBeUdvaHFYdmRxUms3U3ZQWnItSm8ySEI4M1QzRm1fbUtGT1FjNjVRcEhGd19RTUtDWmlyZWVJc2VzWmxXNWV6YXhLWW1rMTlIS2Z4cUdlaDJnb19MWG1va0tfaFlua05oZ3UtVDBDNXp2MG43R3FjaDE1UjNZZw?oc=5)
-
-2026-11-16 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUjB2eUtLa2NDT1d3ZklIaGliUzIxcmNXem1JYXRpbUxlWGhrUDJObDZPQjRDalE3cXNXQ2FQaVZmMWQ2b1pqLVdDQVBseS1DQTROcGdLRzllMEFLUUNVbW1OTmljTEVJSDRWcG9uM1dWOWpHeDdfaEo5Y2ZBaXRMTUktRFk0d3dOX2t2VjhCajExZXAtWk9kVXBTRFhOMEN2aVlheFk3WTVHQ01jUm9KV3BWTlZSenV6cFlxcFc4cnlkLTF3VVJmdEtheV83LTVRcUlZRlhDR2pnZG94dHlaaHZLN3VubWxMQTBCTElnMmQtdm4ycmdpZ9IB_gFBVV95cUxNb2RtSmFZQzRwaDllWHFfN0NoRGEzSVRwT2JmUDl2MWF3bTJiREdmZXlpc3dTYjhpMEN5WXJDc3ctRGlvWDQ3QTVna2tVeWpianFBLTNPREZqcG5RRzFwcWU1NU1VZlJ6Z3BtOTZJRndqOHpmNk1tbEVpM1pBdjZTOXZaMnVmN2dBeUdvaHFYdmRxUms3U3ZQWnItSm8ySEI4M1QzRm1fbUtGT1FjNjVRcEhGd19RTUtDWmlyZWVJc2VzWmxXNWV6YXhLWW1rMTlIS2Z4cUdlaDJnb19MWG1va0tfaFlua05oZ3UtVDBDNXp2MG43R3FjaDE1UjNZZw?oc=5)
-
----
-
-### [Enhancing illness communication between patients with stroke and their spouses: a dyadic coping intervention programme](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wRmtraDRjaVZMajFLRDBfOEh5U19nWnZ6TWZScXc4WTRibG94SVE1QjNwdmt4ZHJRdV91RnEwTXNXLWdTQ2FtVlhSeklCTzhzQURVcXl5dlllYjE1dnBj?oc=5)
-
-2026-11-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wRmtraDRjaVZMajFLRDBfOEh5U19nWnZ6TWZScXc4WTRibG94SVE1QjNwdmt4ZHJRdV91RnEwTXNXLWdTQ2FtVlhSeklCTzhzQURVcXl5dlllYjE1dnBj?oc=5)
-
----
-
-### [Stopping GLP-1 Weight-Loss Drugs? Study Flags Nearly Double Risk Of Heart Attack, Stroke And Death](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdlh3U2pYSWZNd3A5WFlrc1h0ZmVOVUlhcUtSRDFZbnZxWHFwU0N4WVdhcWpIVDNMeW93aWI3blBjMEtfdFhSR0V4WGxmc0tEQk43V25BcmFmUWJBUXNmUUc1U3pOZ3FfLVZhbk15U3J4cHc2N3FPazBGVkthcEhzWWJ2QUJSWVlVdlNRejdlWjluOUViV04zbVVPOXc0ZHRna2xaUTl2T2RXMmFpOFhNdGNkRjRTVVRuMm1qcW5EQWx1UmxXUlByYTdhUTFRWTV2bTVCTlRjbjN4WU10N1RNem80bXZLWDBGcDZGQWJHazVISmwtbFFyLWdXRQ?oc=5)
-
-2026-11-15 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdlh3U2pYSWZNd3A5WFlrc1h0ZmVOVUlhcUtSRDFZbnZxWHFwU0N4WVdhcWpIVDNMeW93aWI3blBjMEtfdFhSR0V4WGxmc0tEQk43V25BcmFmUWJBUXNmUUc1U3pOZ3FfLVZhbk15U3J4cHc2N3FPazBGVkthcEhzWWJ2QUJSWVlVdlNRejdlWjluOUViV04zbVVPOXc0ZHRna2xaUTl2T2RXMmFpOFhNdGNkRjRTVVRuMm1qcW5EQWx1UmxXUlByYTdhUTFRWTV2bTVCTlRjbjN4WU10N1RNem80bXZLWDBGcDZGQWJHazVISmwtbFFyLWdXRQ?oc=5)
-
----
-
-### [Robotic Exoskeleton-Assisted Training for Upper Limb Recovery After Stroke: A Systematic Review and Meta-Analysis of Randomized Controlled Trials](https://news.google.com/rss/articles/CBMikAJBVV95cUxOT09GZ0pwanA1amJ4QmQySEpoMzUwSmhXS2pVeXR0RS1oYWhMNGdiMzg2OXB3RUlTYTN0YWRLM0J0LWZXdkFncDlQQmJGTERkeExzVUxXa0VubUwwaEVtd3pwLWVscnl1VHowb2hJV0djSVQwMlhIVHlzaC12VDEzU0VsVVUwRGRJcnFOS0VQRVFmTGUxajFuSGVkTnRleEVwTWdVOFdaVUdrNVVUNGNoX0JSczV4VHI0bmJ3MEVZb2JiMElnNUFPa1pfR3JqN01ncnBmdmdUTC02QUN0RVhZTmpFeDBKR042Y0FYUC1BZFRBMmQxTklrdDlNQ3JkZGZtTHRfOUhlbnpJUG1zMlFxdg?oc=5)
-
-2026-11-13 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxOT09GZ0pwanA1amJ4QmQySEpoMzUwSmhXS2pVeXR0RS1oYWhMNGdiMzg2OXB3RUlTYTN0YWRLM0J0LWZXdkFncDlQQmJGTERkeExzVUxXa0VubUwwaEVtd3pwLWVscnl1VHowb2hJV0djSVQwMlhIVHlzaC12VDEzU0VsVVUwRGRJcnFOS0VQRVFmTGUxajFuSGVkTnRleEVwTWdVOFdaVUdrNVVUNGNoX0JSczV4VHI0bmJ3MEVZb2JiMElnNUFPa1pfR3JqN01ncnBmdmdUTC02QUN0RVhZTmpFeDBKR042Y0FYUC1BZFRBMmQxTklrdDlNQ3JkZGZtTHRfOUhlbnpJUG1zMlFxdg?oc=5)
 
 ---
 

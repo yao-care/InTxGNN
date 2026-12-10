@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 9 articles, 2 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 10 articles, 2 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Record number of people diagnosed with hepatitis B last year - The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
+
+2026-12-07
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3lsTUhJeG5sZ3RzLWczYnFrR0I1c1BwZ1F5ekZndVlSWUdfTXJLcGhoSWJsSlE4QW93VHhHdEtFWndiejh4UFRCeU5aS1ZYRlFuNGktR1Bjb0tLdnVjZkJTWVVUZlpMaUhtVVN3OWdiTi1pUk9xNXZCYzVFUWZqN2dPQmpKQkc3Ti0wV2lXbzdaQkJRcnY4SGJvbzZjMVI2TWMySWg0enlWMlY0TDRnekFSaDBfclE?oc=5)
+
+---
 
 ### [Hepatitis D: how it spreads, why it needs hepatitis B and how to prevent it - Head Topics](https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEhpeUh6ZnVrWmRNeWtSNzZPV0QyYXB5MzFCTTlPZVJRT2VONEs4bHRHQk12TGFZY1NTdUUyUzRrb1JpNnJWd1ZvWmN4MmViUTJrRE5RQUJ1b2NQd0R6ajVSQmNzZFpEWlFFQU94bkpSNnBwZG8ycDRhbDMwa1JRenNEcEhrcUJ3WFRCWHd5U0lJMHAtei1BSU91Z2dhTGlQRTVNNw?oc=5)
 

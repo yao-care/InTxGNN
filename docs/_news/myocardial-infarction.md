@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 28 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 39 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (28)
+## Related News (39)
+
+### [Taking statins in your 50s slashes heart attack risk for 30 years - The Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcWQ0OXNReDhYanBNenlILWhWUXVUaFo1akV1RExlRVIzM3ZrN0xWSjFFekJSM2taV2xkdGdfSXU1dzZNa0Q1V0ctVTdkOXA3TXp3NmFMUFZSalQ2NWlDeWhRREFLSFZDam1JSUIxMll2TXhQeElrbHVVZzk2dEdRdmhCU0pzLXJnUjJ6Y1piVmxsM0ZyWVhUQThKOXlfUWNscXdLNjRsTHVHVVNXSmg0QXVtbU9qYU1yVWpDQ1BIVXlYMHpWb3MzMFFaVjVTM0ZadkRXcE9zNUN5cGI5UmktUGNNVkMzWWQwV3NlNw?oc=5)
+
+2026-12-10
+
+Source: [The Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcWQ0OXNReDhYanBNenlILWhWUXVUaFo1akV1RExlRVIzM3ZrN0xWSjFFekJSM2taV2xkdGdfSXU1dzZNa0Q1V0ctVTdkOXA3TXp3NmFMUFZSalQ2NWlDeWhRREFLSFZDam1JSUIxMll2TXhQeElrbHVVZzk2dEdRdmhCU0pzLXJnUjJ6Y1piVmxsM0ZyWVhUQThKOXlfUWNscXdLNjRsTHVHVVNXSmg0QXVtbU9qYU1yVWpDQ1BIVXlYMHpWb3MzMFFaVjVTM0ZadkRXcE9zNUN5cGI5UmktUGNNVkMzWWQwV3NlNw?oc=5)
+
+---
+
+### [My Dad Had A Heart Attack And Got Quadruple Bypass Surgery; 1 Out Of 5 Stars, Would Not Recommend - Above the Law](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzJrTUVqYnNiMVlJd0ZYcGFDWW9BSVR2Y0NsUFFUaHBfbEVIMjg5R3FyVU14MjVXLS0xdDBZY00zMXY1MlpkbVJzSWZWMjFISmQ2Rk1MbC1wMGhSRW1DNU82OW5qaklBWVdCMkRiZkN4RWEzU3d4dGlWUVhrajJKRkg3RWhxeTc4M2Y5Y2RQcEhJc3lON2FRalQ5dlNPWS1DcFZBZkdpM3RLZVg3a3dXOXpNRHRYTXJWMjViS0dIeTAyU2pxMFEw?oc=5)
+
+2026-12-09
+
+Source: [Above the Law](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzJrTUVqYnNiMVlJd0ZYcGFDWW9BSVR2Y0NsUFFUaHBfbEVIMjg5R3FyVU14MjVXLS0xdDBZY00zMXY1MlpkbVJzSWZWMjFISmQ2Rk1MbC1wMGhSRW1DNU82OW5qaklBWVdCMkRiZkN4RWEzU3d4dGlWUVhrajJKRkg3RWhxeTc4M2Y5Y2RQcEhJc3lON2FRalQ5dlNPWS1DcFZBZkdpM3RLZVg3a3dXOXpNRHRYTXJWMjViS0dIeTAyU2pxMFEw?oc=5)
+
+---
+
+### [A cardiologist named the greens that can protect arteries from blockages and reduce the risk of a heart attack](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG1RalJ6R3VpdVJOUVp1cVpNb1hQVkdhU1VTYnMzU2NEdURLRkcxY0I0N0ZBRVJZMW53S1M5dE9aVHZrSWRkdk5vSkJwTzJYQlRsanNCYkFOTHFxZDNaTkxUUWFuR2dnVTJVUmlXamZmVzIwV3d2Mk9RR182dzN3bDRyNDBjdDJCQmpNZ3JoYlAwRkwxVHY3elpnRC1KYk0?oc=5)
+
+2026-12-09
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG1RalJ6R3VpdVJOUVp1cVpNb1hQVkdhU1VTYnMzU2NEdURLRkcxY0I0N0ZBRVJZMW53S1M5dE9aVHZrSWRkdk5vSkJwTzJYQlRsanNCYkFOTHFxZDNaTkxUUWFuR2dnVTJVUmlXamZmVzIwV3d2Mk9RR182dzN3bDRyNDBjdDJCQmpNZ3JoYlAwRkwxVHY3elpnRC1KYk0?oc=5)
+
+---
+
+### [He had a heart attack on the field! Christian Eriksen has bid farewell to the green pitches.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1VSR3ZfdDVmNmZXZ0k3NzZQMXlrUmRvN3ZHWDlsbGdROGhqY3B4XzVqV0hHRERfZzJ1bE5wZEhSWFVFT2RNY3FKcXo4QkY0bEN1TUhESzBybENoYWZ3QnRGNGwwVVRDMFNJd2FXZl9xcWtNUEhxOVVuSFJjbmgzTTZTYw?oc=5)
+
+2026-12-09
+
+Source: [Haberler.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1VSR3ZfdDVmNmZXZ0k3NzZQMXlrUmRvN3ZHWDlsbGdROGhqY3B4XzVqV0hHRERfZzJ1bE5wZEhSWFVFT2RNY3FKcXo4QkY0bEN1TUhESzBybENoYWZ3QnRGNGwwVVRDMFNJd2FXZl9xcWtNUEhxOVVuSFJjbmgzTTZTYw?oc=5)
+
+---
+
+### [Senior journalist Shashi Shekhar dies of heart attack in Ranchi - The Pioneer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1pqUml5U0xaSVBrUGVUM1pUb19RVjBrdGVFS3hMSVRIZWRuOFoyR3lEMGxKc2s2eDJQSllyTGc4T1BWMWcwN1dZUDR2dGZYajR3VHBjZ1VCTnpYTEU2VzJENmw5RnozandMMFc5ZDNlYUFscWpZcFRZWmY0NHZsT1RUYUl2N09BMG15ZXlMV1N6c0dURHFERVB30gGnAUFVX3lxTE1ralp6cmk3WVhqVUpYVE1PbW1CTDBpeHpVZTk5SnpkZUQ1Rzh0dDJ1QXlWRUtCeFpOUVVQbXc4Ym1NQmFsS3hhbmE1WFN0SkZpZGJWaXJEVTNDMFB2X3pyZHpGRVp5ZFFwSGNvWmVqS08wajlSdVVXYkRpY1lhekRCVHFVWWN6SExKNHFsMGNJdFo0UUdvbENXSUpnNExJVklmeWp1SFpV?oc=5)
+
+2026-12-09
+
+Source: [The Pioneer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1pqUml5U0xaSVBrUGVUM1pUb19RVjBrdGVFS3hMSVRIZWRuOFoyR3lEMGxKc2s2eDJQSllyTGc4T1BWMWcwN1dZUDR2dGZYajR3VHBjZ1VCTnpYTEU2VzJENmw5RnozandMMFc5ZDNlYUFscWpZcFRZWmY0NHZsT1RUYUl2N09BMG15ZXlMV1N6c0dURHFERVB30gGnAUFVX3lxTE1ralp6cmk3WVhqVUpYVE1PbW1CTDBpeHpVZTk5SnpkZUQ1Rzh0dDJ1QXlWRUtCeFpOUVVQbXc4Ym1NQmFsS3hhbmE1WFN0SkZpZGJWaXJEVTNDMFB2X3pyZHpGRVp5ZFFwSGNvWmVqS08wajlSdVVXYkRpY1lhekRCVHFVWWN6SExKNHFsMGNJdFo0UUdvbENXSUpnNExJVklmeWp1SFpV?oc=5)
+
+---
+
+### [Advancing a nationwide system of care for stroke, heart attack in Saudi Arabia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
+
+2026-12-09
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
+
+---
+
+### [Jon May Obituary: Waconia Man Dies Aged 41 After Heart Attack](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSllwc3RmakNFT0ExX0dVaElMcWgyTzNkQkhrcmlUbHk1TW90VnZ4MG5lbkZsbVliOFByWU1wV0tUNzRicjZ4aVRWNnVIRExZR3RWalhDelhUYWJXekY0S1lLU1hRa2cxTHVkdTJhR0g1YmlGZGpmdnA0U25Cc2RqZ2Z6YjVsTWxTeE1VdXVGYw?oc=5)
+
+2026-12-09
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSllwc3RmakNFT0ExX0dVaElMcWgyTzNkQkhrcmlUbHk1TW90VnZ4MG5lbkZsbVliOFByWU1wV0tUNzRicjZ4aVRWNnVIRExZR3RWalhDelhUYWJXekY0S1lLU1hRa2cxTHVkdTJhR0g1YmlGZGpmdnA0U25Cc2RqZ2Z6YjVsTWxTeE1VdXVGYw?oc=5)
+
+---
+
+### [These heart attack and stroke warning signs could appear decades before an emergency, study suggests - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
+
+2026-12-09
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
+
+---
 
 ### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
 
@@ -40,11 +104,35 @@ Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
+### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+2026-12-09
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+---
+
+### [Diabetes, preterm birth, heart attack: new Canadian report brings together the evidence potentially linking oral health to major health concerns - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N1c1NWd2ViZ0pTZ0VzLVA4WHYyT2JYNXBIbjlvaHdLc1RHRGVIaElvZFpHeWNXUkJmSWc2QVUyaFdrRnZ2eEw2bkp5Z1o1WmdyQ0xENkRjUUlqdnoxZ2F0WmtTdUNtSWFZMmZRLTIxVjdlSzMyamdmOUQ0V1RtckVsY2E3OWUteFdQTVNHbFBnR0xGZFQ0WkhRS3Y?oc=5)
+
+2026-12-08
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N1c1NWd2ViZ0pTZ0VzLVA4WHYyT2JYNXBIbjlvaHdLc1RHRGVIaElvZFpHeWNXUkJmSWc2QVUyaFdrRnZ2eEw2bkp5Z1o1WmdyQ0xENkRjUUlqdnoxZ2F0WmtTdUNtSWFZMmZRLTIxVjdlSzMyamdmOUQ0V1RtckVsY2E3OWUteFdQTVNHbFBnR0xGZFQ0WkhRS3Y?oc=5)
+
+---
+
 ### [Winter Raises Heart Attack Risk in Kashmir: Dr Imran | The Global Kashmir - newspaper](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
 
 2026-12-08
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
+
+---
+
+### [Can Too Many Energy Drinks Cause Heart Palpitations? Doctor Explains The Risks](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN0JaNEF6R2VZWkNJcWVnWHJTYXpzbVIxWW1ZaDJGdVlQRy11TURld1F5LWREUTNjM1hIUWhNQXNmMW9OTXFtOHFWV0diY09pdmpRdzJBWEJ6aVdRX2NTZjNnaV9TTUNqOVhSWmg2anF0TUlIU3JiQnZoYWE2RkFEdWNSamQ5ZnZnNVFZMDNiOVBldTdUeGRUdDJFUzltTmJ1NlFTWEdQYWFlNDUyQWdYQWFLbGc2MGR6bHJtUVNyQ28zd3RwSU82WEM5WnVRTEo1S1F6bkVJeUY0V0pLSl9zSzNB0gHnAUFVX3lxTE13WXhkUFpQMXVaNlNFSEY5dGVqVzl6Z292YlNYRUNzVFJFZXRadHBFTmhGSEVKUXJoZFpVbW1fcWRMLVp0ZnRQWDBRLTUtZlFQaTBscnpqdnJ3YlZLZ0hZUW9WelFBdVZzRVpVenNXM0RmbVFUSWRzcHRuamtHRWtfQ2pGSVhaVFpXa1VGZk45aks1NllyaDJQdHJpdldsR1dZaUZESENOUFVKUUhFMEwzQUVuNHpVd0k4SGJVZGRLc0hoRG1NdnphRDExbjI5eVE4cnpDVXVyQ2JMbnB2TjFJS09EN3BYcw?oc=5)
+
+2026-12-08
+
+Source: [News18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN0JaNEF6R2VZWkNJcWVnWHJTYXpzbVIxWW1ZaDJGdVlQRy11TURld1F5LWREUTNjM1hIUWhNQXNmMW9OTXFtOHFWV0diY09pdmpRdzJBWEJ6aVdRX2NTZjNnaV9TTUNqOVhSWmg2anF0TUlIU3JiQnZoYWE2RkFEdWNSamQ5ZnZnNVFZMDNiOVBldTdUeGRUdDJFUzltTmJ1NlFTWEdQYWFlNDUyQWdYQWFLbGc2MGR6bHJtUVNyQ28zd3RwSU82WEM5WnVRTEo1S1F6bkVJeUY0V0pLSl9zSzNB0gHnAUFVX3lxTE13WXhkUFpQMXVaNlNFSEY5dGVqVzl6Z292YlNYRUNzVFJFZXRadHBFTmhGSEVKUXJoZFpVbW1fcWRMLVp0ZnRQWDBRLTUtZlFQaTBscnpqdnJ3YlZLZ0hZUW9WelFBdVZzRVpVenNXM0RmbVFUSWRzcHRuamtHRWtfQ2pGSVhaVFpXa1VGZk45aks1NllyaDJQdHJpdldsR1dZaUZESENOUFVKUUhFMEwzQUVuNHpVd0k4SGJVZGRLc0hoRG1NdnphRDExbjI5eVE4cnpDVXVyQ2JMbnB2TjFJS09EN3BYcw?oc=5)
 
 ---
 
@@ -96,6 +184,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 
 ---
 
+### [Doctors flag kidney disease, hypertension risks after ex-Bengal minister Mitra dies of cardiac arrest in sleep - The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
+
+2026-12-04
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
+
+---
+
 ### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 
 2026-12-04
@@ -133,14 +229,6 @@ Source: [The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1Nzd
 2026-12-04
 
 Source: [Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9QWW04elAtbG1wTFZPdTFDdmZVSkZVdUhPWHJyYk1zTmh0Vkt5VjdtYUVmek1BZTZBdl9mWFNScUJhUmVEdWZtMlQ0NVV6S2h0ZHpRUGpxcUhZQzZEdWpqSTd3MnFFeWNoeEphZS1ZZVZVYktyZ3ZzMTJLS1lyYndBcXJuWHZKeHRMXzl2ajRVTDZuUm5JdVRlSVFHVUI1VXc0dWZR0gGzAUFVX3lxTE5KR2hDaHZuLUlPcWhVaXZrdzdMaFNtbXRtcktWVktBUEE0THRrR1d2Zm05UVpBYmJJVkpSTGg5VXM3ZmtZZzdHQkRrdGYzVDdaa3FlaUpSbjllalFWcTMtZ1kzTnBnN204U1ZPY2dOcFV3QnpYdXVRb01YMUowNFlpUF9oSUxqWk53QVNnMV9wdzV0TlhOUmZpWGJYbmxIMzJtLWxyQ1Nrd2ZMRklMa0FUZ0lv?oc=5)
-
----
-
-### [NICE greenlights Caristo’s AI coronary inflammation software - Medical Device Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0UzbDlvNFFrSEU0cUptNUc0VGZuQlVpai1vbWFBd0lieWVCN3JBWjZLOFdyNDVYNjFXZmdDeGRaeXUyWGRweVlxc2NNNFRyQTRzQ1RPam0zMlpkbm9CNTFjWThwZzlCSklTUzFYTHl0V3VuNzdUbG5jQ2tFVUo4S2U4aEZUbFBIN19aWUxIeUw4V3BZRE1YdHhhUUR3WHZ5c3ppSFdR?oc=5)
-
-2026-12-03
-
-Source: [Medical Device Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0UzbDlvNFFrSEU0cUptNUc0VGZuQlVpai1vbWFBd0lieWVCN3JBWjZLOFdyNDVYNjFXZmdDeGRaeXUyWGRweVlxc2NNNFRyQTRzQ1RPam0zMlpkbm9CNTFjWThwZzlCSklTUzFYTHl0V3VuNzdUbG5jQ2tFVUo4S2U4aEZUbFBIN19aWUxIeUw4V3BZRE1YdHhhUUR3WHZ5c3ppSFdR?oc=5)
 
 ---
 

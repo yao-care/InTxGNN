@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+---
 
 ### [Women veterans may face more than twice the odds of early menopause](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
 

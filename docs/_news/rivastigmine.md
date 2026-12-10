@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Segmentation-guided features combined with clinical data for early glaucoma detection using deep learning](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOVB2RGFVdnhoN0ZZMmN0UTUtWEFkOWpDZjFuVGZZNEc5WlBNMWhRUjh6RUktZmNzQ3lnZGNTWU9SdEZMeExiWGlsNURZR01rS1dic1l2MDd6Y0wtM05J?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOVB2RGFVdnhoN0ZZMmN0UTUtWEFkOWpDZjFuVGZZNEc5WlBNMWhRUjh6RUktZmNzQ3lnZGNTWU9SdEZMeExiWGlsNURZR01rS1dic1l2MDd6Y0wtM05J?oc=5)
+
+---
 
 ### [Hard domestic water linked to higher glaucoma risk in UK Biobank study - Optometry Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGo5YXBFUTVtX0FKbERIOUZOc0RzVHJUMUtYenR0eW1YSHhaRzlDRFRpLS1pLUVRRmlUX0dNRElRRVNIeVJHSmdXSjNwTWZITGw0RmNlaVFmVHBaWE1ReUdkSWtnUVJnTVhnUEVsU3JOMXRfN0d2bGFYU0VCS3JFNm03eDUwbGlrU0JGZExoRURyM1hfVDNxZG5vZnZjV2JfOGphVVB3MmthQQ?oc=5)
 

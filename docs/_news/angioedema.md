@@ -3,9 +3,9 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 4 articles, 3 related drugs."
+description: "Health news about angioedema. 6 articles, 3 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>angioedema</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZfaWNwcTJzZ0ZPOEpIalJKczNPczAtTmF5SFM2elJJNWZsZXk1UVNIQWpiNy1nc21WV0N1dG5lcWZDdDFKYmstZEpqVzlJU3ZkTXZ6LXJrOEZXaFZCR2g1UXBzdHFWQ0lEdlhQbTJmT2NxbmlfbWRweTRsaXA2UnlhLU40SjV4SjUyTGxpZFFUWHdWYkhCWjBURE5MQ2lDdHNneldJVUE5UzhwRWhZMTJ1TXpmMzQyRjZneDlaSXB4WHduVER6QkhwdHVuU0lCUnRWeVpLSnJUZ2JpWS04UDh4SFVTNncwdHJRRUJWdFJIYms?oc=5)
+
+2026-12-09
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZfaWNwcTJzZ0ZPOEpIalJKczNPczAtTmF5SFM2elJJNWZsZXk1UVNIQWpiNy1nc21WV0N1dG5lcWZDdDFKYmstZEpqVzlJU3ZkTXZ6LXJrOEZXaFZCR2g1UXBzdHFWQ0lEdlhQbTJmT2NxbmlfbWRweTRsaXA2UnlhLU40SjV4SjUyTGxpZFFUWHdWYkhCWjBURE5MQ2lDdHNneldJVUE5UzhwRWhZMTJ1TXpmMzQyRjZneDlaSXB4WHduVER6QkhwdHVuU0lCUnRWeVpLSnJUZ2JpWS04UDh4SFVTNncwdHJRRUJWdFJIYms?oc=5)
+
+---
+
+### [One of the worst parts of chronic illness is the parental guilt over not being there - Angioedema News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzhmd25tOENBbG8zM2ZDQmZ0NWNXU0tna2JDTG82OVBXS1dYUGJYNWlQSEVPTmxaMEFqeUF3aU1vTEJVdjhZa1g3c0dmXzNETjNVTlFwbkQ4WVFFQlMyS0ZWUElYbEtnNW1uOVgxaE1zYVlkVUJpc1NCNHpuZFE3cnpiUU5TVXBGU2RhUlYyRGdVWjhycWlOMmpTOC04SGM?oc=5)
+
+2026-12-08
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzhmd25tOENBbG8zM2ZDQmZ0NWNXU0tna2JDTG82OVBXS1dYUGJYNWlQSEVPTmxaMEFqeUF3aU1vTEJVdjhZa1g3c0dmXzNETjNVTlFwbkQ4WVFFQlMyS0ZWUElYbEtnNW1uOVgxaE1zYVlkVUJpc1NCNHpuZFE3cnpiUU5TVXBGU2RhUlYyRGdVWjhycWlOMmpTOC04SGM?oc=5)
+
+---
 
 ### [COVID-19 vaccine safe for adults with HAE, study shows - Angioedema News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5)
 

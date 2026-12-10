@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methdilazine. 1 predicted indications."
 permalink: /news/methdilazine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Methdilazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Methdilazine?">
-<strong>Methdilazine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Methdilazine</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Methdilazine with the latest
 <p><a href="{{ '/drugs/methdilazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [The Hereditary Angioedema Therapeutics Market Is Projected to Experience Robust Growth at a 19.7% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZfaWNwcTJzZ0ZPOEpIalJKczNPczAtTmF5SFM2elJJNWZsZXk1UVNIQWpiNy1nc21WV0N1dG5lcWZDdDFKYmstZEpqVzlJU3ZkTXZ6LXJrOEZXaFZCR2g1UXBzdHFWQ0lEdlhQbTJmT2NxbmlfbWRweTRsaXA2UnlhLU40SjV4SjUyTGxpZFFUWHdWYkhCWjBURE5MQ2lDdHNneldJVUE5UzhwRWhZMTJ1TXpmMzQyRjZneDlaSXB4WHduVER6QkhwdHVuU0lCUnRWeVpLSnJUZ2JpWS04UDh4SFVTNncwdHJRRUJWdFJIYms?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQTZfaWNwcTJzZ0ZPOEpIalJKczNPczAtTmF5SFM2elJJNWZsZXk1UVNIQWpiNy1nc21WV0N1dG5lcWZDdDFKYmstZEpqVzlJU3ZkTXZ6LXJrOEZXaFZCR2g1UXBzdHFWQ0lEdlhQbTJmT2NxbmlfbWRweTRsaXA2UnlhLU40SjV4SjUyTGxpZFFUWHdWYkhCWjBURE5MQ2lDdHNneldJVUE5UzhwRWhZMTJ1TXpmMzQyRjZneDlaSXB4WHduVER6QkhwdHVuU0lCUnRWeVpLSnJUZ2JpWS04UDh4SFVTNncwdHJRRUJWdFJIYms?oc=5)
+
+---
+
+### [One of the worst parts of chronic illness is the parental guilt over not being there - Angioedema News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzhmd25tOENBbG8zM2ZDQmZ0NWNXU0tna2JDTG82OVBXS1dYUGJYNWlQSEVPTmxaMEFqeUF3aU1vTEJVdjhZa1g3c0dmXzNETjNVTlFwbkQ4WVFFQlMyS0ZWUElYbEtnNW1uOVgxaE1zYVlkVUJpc1NCNHpuZFE3cnpiUU5TVXBGU2RhUlYyRGdVWjhycWlOMmpTOC04SGM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → original (approved) indication</span>
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzhmd25tOENBbG8zM2ZDQmZ0NWNXU0tna2JDTG82OVBXS1dYUGJYNWlQSEVPTmxaMEFqeUF3aU1vTEJVdjhZa1g3c0dmXzNETjNVTlFwbkQ4WVFFQlMyS0ZWUElYbEtnNW1uOVgxaE1zYVlkVUJpc1NCNHpuZFE3cnpiUU5TVXBGU2RhUlYyRGdVWjhycWlOMmpTOC04SGM?oc=5)
+
+---
 
 ### [COVID-19 vaccine safe for adults with HAE, study shows - Angioedema News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5)
 

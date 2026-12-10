@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,34 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <li>laryngitis</li>
 <li>paratyphoid fever</li>
 <li>Lyme disease</li>
-<li>gonococcal urethritis</li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [The Gonorrhea Therapeutics Market Industry Outlook Improves Driven by Increasing Global Demand - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
+
+---
+
+### [New oral drug approved as gonorrhoea resistance threatens existing treatments - Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Daily Nation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQajV5VjJqaWdmaHdqYUNLeFd1OXpyUzF4bGdCRnhJRTZkOThkMVFTb0hPV3BFSzFORk1fbmNnM1VVdXlPNkxNZHhvckN1Q2owSTBvbEFXM2NmcUZfVEJnUlY4Mk5EbkluUW5EMWR6YVd0ZDAwSHNPRk5QQllzTkQzU0JUMWpyR3FmMFpQUlpMTERwdzNNSFdHTnQxT0dFRTQwVXhnMmFDM0dqbjY2WHBqWUVweGtLRWM3LTRFSVBn?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

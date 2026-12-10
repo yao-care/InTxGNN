@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nadifloxacin. 1 predicted indications."
 permalink: /news/nadifloxacin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Nadifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Nadifloxacin?">
-<strong>Nadifloxacin</strong> currently has <strong>22 news articles</strong>, with 1 predicted indications.
+<strong>Nadifloxacin</strong> currently has <strong>23 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nadifloxacin with the latest
 <p><a href="{{ '/drugs/nadifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Malaria vaccine study: new data show RTS,S cuts admissions - DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+---
 
 ### [For 74,000 years, malaria shaped where early humans could live in Africa. A study in Science Advances mapped how their settlements shifted around it - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
 

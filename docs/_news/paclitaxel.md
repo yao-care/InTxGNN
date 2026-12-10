@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Scientists Engineer Tobacco Plants to Produce Key Chemotherapy Drug Paclitaxel - The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
+
+---
+
+### [Engineered Plant Produces Cancer Drug Paclitaxel - GK Today](https://news.google.com/rss/articles/CBMifEFVX3lxTE11eFF1UGNna3FueWRTUG9vWVphU01idlBzMXJsc3ZGUXExTnpzMUpNazFobkE1UjZ3V2h6Z3RVT3RIUm5ZcWltbXhUbVNRa3Y5MDdSVFoxVVFmQS00dlJ3Qll6c0FyaTVzUjlLZGNNUUJ1TGRrSFNOajNXTWs?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMifEFVX3lxTE11eFF1UGNna3FueWRTUG9vWVphU01idlBzMXJsc3ZGUXExTnpzMUpNazFobkE1UjZ3V2h6Z3RVT3RIUm5ZcWltbXhUbVNRa3Y5MDdSVFoxVVFmQS00dlJ3Qll6c0FyaTVzUjlLZGNNUUJ1TGRrSFNOajNXTWs?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 33 articles, 12 related drugs."
+description: "Health news about aids. 35 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>33 news articles</strong> and 12 related drugs.
+<strong>aids</strong> currently has <strong>35 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [“Nothing left in my bag”: The impact of US aid cuts on Malawi’s HIV front line - The New Humanitarian](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTBMeUdVWFZmYzZvY0dMamVQRVVIaDhuSlktQ01Ud284NUlyQlpJNlBZamRmLUxwR2tyaFVxR2NEV0VkWWJGVTJSOHdPVHVncGJlRjcxdWV4NFoydnpJRjM2bm1KcWtRLVdjM1k1djU5ODRDQldEQmJ4a2Iza1liQVFxcmRuSDNUVk1MYThyb1RNcFdjdEkya2lQaVlwVE5YS3lKaVBJUlNyOGRpdTIzdWowY0wwd1hkTHhQZg?oc=5)
+
+2026-12-09
+
+Source: [The New Humanitarian](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTBMeUdVWFZmYzZvY0dMamVQRVVIaDhuSlktQ01Ud284NUlyQlpJNlBZamRmLUxwR2tyaFVxR2NEV0VkWWJGVTJSOHdPVHVncGJlRjcxdWV4NFoydnpJRjM2bm1KcWtRLVdjM1k1djU5ODRDQldEQmJ4a2Iza1liQVFxcmRuSDNUVk1MYThyb1RNcFdjdEkya2lQaVlwVE5YS3lKaVBJUlNyOGRpdTIzdWowY0wwd1hkTHhQZg?oc=5)
+
+---
 
 ### [India Records 60.6% Fewer HIV Infections, 89.1% Drop In AIDS - BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS09fc0ZreE5na25ZcFIzMFRma2ZYZTVrV2JmaTJfeFV3VHZGZ3BEeXZlTGNNc0JXRk1hUXBESVQta1Z2UGQ3b0FpNWRfVWF1R2lxYktIYkRJcWNET2pUS3lkcUgzSU1yWkhnVmw4NWRwSmM4Y01hT3JhdUw5TDZ5dHRWY3BBRnN1RmEtUUhnSWR5ck9DeUE1N29CVFdUUGFsMEU5ZTNlY2VGQQ?oc=5)
 
@@ -70,6 +78,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi1wFBVV95cU
 2026-12-06
 
 Source: [www.thereportingtimes.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWtHNXUyVUZCWTU0OHZZRjFibnF1YUxzcDhwbzF5Q1VNM0REWHdnUHFDNF9ZZFpYUXhhUGdTU1RnSTRNV1l6dkhvWThIUFJxdHlCWXdWa0kyaEg5TGxSY1B1b0pnVzltR0dtWVI3VWVJVFEwTDY1NWVRSmswdFFxb1hUOG1nMmt3Y1lEejd3OGczY1dHcEp4WmlvbWM?oc=5)
+
+---
+
+### [Haryana achieves two of three global HIV control targets, viral suppression at 96 pc - Press Trust of India](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHBMa1VLODlYaHFKTUJyb0dhWDhSVVNld2VqOXNBaVc5aXR5OVZGaWhOYmJCTGsyRFNrZDRfQV9sc1gtLVgwemFFTjJWRDF4RndJX1VKR0V0Z0lvdlg5bk11bDRlbmNFbEpfYVdFNk91OVlwblJfT3poeW96NzNIR2o0b2xEaXJjVHczWFlqZUUtQ19nT0xEOWctOFlvdWRQTnpCYXFLZktpaGF5ZDBTNXRwb2lIWmtvc1F0eFV3UkFIdm9sdG1j?oc=5)
+
+2026-12-06
+
+Source: [Press Trust of India](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHBMa1VLODlYaHFKTUJyb0dhWDhSVVNld2VqOXNBaVc5aXR5OVZGaWhOYmJCTGsyRFNrZDRfQV9sc1gtLVgwemFFTjJWRDF4RndJX1VKR0V0Z0lvdlg5bk11bDRlbmNFbEpfYVdFNk91OVlwblJfT3poeW96NzNIR2o0b2xEaXJjVHczWFlqZUUtQ19nT0xEOWctOFlvdWRQTnpCYXFLZktpaGF5ZDBTNXRwb2lIWmtvc1F0eFV3UkFIdm9sdG1j?oc=5)
 
 ---
 

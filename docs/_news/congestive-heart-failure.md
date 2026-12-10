@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 10 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 17 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (17)
+
+### [AI Liver Score From Routine Heart Scans Linked to Future Heart Failure Risk](https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2ZnQ0JaaEV6azJOWWJJYzJ1Q0ozZFc3elI2bXZUMWI3TWtrdU44TDRWbjlPTi16REY4UTBIMmhEVnV1ZUt3UkJETm1rZXp5MTVGcmlTUWhrWlgxazlhMkoxNUxkemZGRm5tNHVja0tBSmpRVFZjN3FuMnJja1RwYXRkTjdjdm1FQTlmemxkOXY?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2ZnQ0JaaEV6azJOWWJJYzJ1Q0ozZFc3elI2bXZUMWI3TWtrdU44TDRWbjlPTi16REY4UTBIMmhEVnV1ZUt3UkJETm1rZXp5MTVGcmlTUWhrWlgxazlhMkoxNUxkemZGRm5tNHVja0tBSmpRVFZjN3FuMnJja1RwYXRkTjdjdm1FQTlmemxkOXY?oc=5)
+
+---
+
+### [AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds - MedCity News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2SmVzQUhqQ2h2bHRrRlRiSzJwMWNhNkg5aDBhd29yTTk5UTlVb0RMMUJWQmljNHVFT09jV1cwU1hUU25zWWhwdk0zZEFFd0d3NEVKWWJmOGNzWi1iRWhHWXdidmxQTjZkdk5BeHEtaF85Q3lBSjVuMDlNNG5zTTZTd3l6MkVfOGw5ZjlWQzA0c04xZEx2ZU5nTTdNS2JncnVHS3FPazBLZmt4MHpNd19kd3dtX1RqLXlzZF80RHVCb1h2S2NHMERn?oc=5)
+
+2026-12-10
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2SmVzQUhqQ2h2bHRrRlRiSzJwMWNhNkg5aDBhd29yTTk5UTlVb0RMMUJWQmljNHVFT09jV1cwU1hUU25zWWhwdk0zZEFFd0d3NEVKWWJmOGNzWi1iRWhHWXdidmxQTjZkdk5BeHEtaF85Q3lBSjVuMDlNNG5zTTZTd3l6MkVfOGw5ZjlWQzA0c04xZEx2ZU5nTTdNS2JncnVHS3FPazBLZmt4MHpNd19kd3dtX1RqLXlzZF80RHVCb1h2S2NHMERn?oc=5)
+
+---
+
+### [2026: Nurses to help people with heart failure stay strong, independent and out of hospital - University of Wollongong - University of Wollongong](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+2026-12-09
+
+Source: [University of Wollongong – UOW](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
+
+---
+
+### [Oura selected for ARPA-H project developing agentic AI tech for heart failure](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm9USnVMOTQyRU9ZVjd6NGJDWFRFa3VTdTBpcjhLcVFIbkRiX0lZa2FWaFRXZ1VWQVdnV2JieElqUlhRNF9BbW5kaVpINXpIV0JtVXcxNFRkTmFNRVZpVXpOZlBVR3U5elVTY3I5V2Vld0swMVJOX1RGWS1PN0xVRDlzWUZucmt1aWgtOF9haUpGUGd2RFd1azFPcHY4YURjdVpSaGdXWUQ?oc=5)
+
+2026-12-09
+
+Source: [MassDevice](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm9USnVMOTQyRU9ZVjd6NGJDWFRFa3VTdTBpcjhLcVFIbkRiX0lZa2FWaFRXZ1VWQVdnV2JieElqUlhRNF9BbW5kaVpINXpIV0JtVXcxNFRkTmFNRVZpVXpOZlBVR3U5elVTY3I5V2Vld0swMVJOX1RGWS1PN0xVRDlzWUZucmt1aWgtOF9haUpGUGd2RFd1azFPcHY4YURjdVpSaGdXWUQ?oc=5)
+
+---
+
+### [Oura Ring to Support ARPA-H Research Into AI-Enabled Heart Failure Care - HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95cUxQVDJyZzgyLUItUmZUbE91LVl6ZlZFYm5uckllWlhIZEJTUU1EaENWdkF2N3ZncUpHOVNpelhLamJOTlpNdElMYkFIVFZ0NzlqQ1BTQ2FTSVQ0VzI0NGNVb2RfMHNtSTFRSkRLODZNQjVmZTZ0LUJEajZMbGNXaWI1YmdVelNsejNhUmZuZnVwd0E3LWdiSjduck5td2o5WWNfYUZseThocktLRE9jM0d2eDNDbmpfX21idG95WGVwLWJmelFnU3ZrMjdyYmZPS3NUTERkSktrUWpUMUtXVHlxaXNJeW1fTHByRW9sRUNYbDJZVEc5RFdKMWk5ZEY3d1FkQVo4T0pKUVVHUQ?oc=5)
+
+2026-12-09
+
+Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95cUxQVDJyZzgyLUItUmZUbE91LVl6ZlZFYm5uckllWlhIZEJTUU1EaENWdkF2N3ZncUpHOVNpelhLamJOTlpNdElMYkFIVFZ0NzlqQ1BTQ2FTSVQ0VzI0NGNVb2RfMHNtSTFRSkRLODZNQjVmZTZ0LUJEajZMbGNXaWI1YmdVelNsejNhUmZuZnVwd0E3LWdiSjduck5td2o5WWNfYUZseThocktLRE9jM0d2eDNDbmpfX21idG95WGVwLWJmelFnU3ZrMjdyYmZPS3NUTERkSktrUWpUMUtXVHlxaXNJeW1fTHByRW9sRUNYbDJZVEc5RFdKMWk5ZEY3d1FkQVo4T0pKUVVHUQ?oc=5)
+
+---
+
+### [AristaCare at Parkside in Linden Earns American Heart Association Heart Failure Certification, Marks Milestone With Ribbon Cutting](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX3A4XzdXd3poTlhrVGdrOEExRXRSMDF0QS1oWHEyN1FkNjN3Q0ZYc1lDazFHdG9aajFOSE5fX1JoLUhWbDNsaFp5M01wNENvajlTYjhVLWwwQ2IzOGk5d3g0eGotcHNWeU1VVFM2S2FPQy1TYnhzR3I0SVZSaXpEYUFzaG9XaUpEX2l3VWxHMmJXdDVUWXpQQTRsTnhmVWhRMFVTekE1VWJFVkRONmlWNXZqQ3M2TUt1aTFhMGRMMko1MXJYNzJGQ29oZFJWU0FiMUVhMTdKbW9nb0dEN25MNTUxZ0lOWFlqOHdlUmIwY0lOZ205NUprUFJwS0N4MzJYd0hzY0szRkhodlFNaC1YNFJKZndsX1llUDFwNmVLeFNNRHREODQ?oc=5)
+
+2026-12-09
+
+Source: [TAPinto](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX3A4XzdXd3poTlhrVGdrOEExRXRSMDF0QS1oWHEyN1FkNjN3Q0ZYc1lDazFHdG9aajFOSE5fX1JoLUhWbDNsaFp5M01wNENvajlTYjhVLWwwQ2IzOGk5d3g0eGotcHNWeU1VVFM2S2FPQy1TYnhzR3I0SVZSaXpEYUFzaG9XaUpEX2l3VWxHMmJXdDVUWXpQQTRsTnhmVWhRMFVTekE1VWJFVkRONmlWNXZqQ3M2TUt1aTFhMGRMMko1MXJYNzJGQ29oZFJWU0FiMUVhMTdKbW9nb0dEN25MNTUxZ0lOWFlqOHdlUmIwY0lOZ205NUprUFJwS0N4MzJYd0hzY0szRkhodlFNaC1YNFJKZndsX1llUDFwNmVLeFNNRHREODQ?oc=5)
+
+---
+
+### [This cardiac implant delivers microcurrents to fight heart failure - Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk94dk5maUtXdk9TcThsV1h0dXoxRkpTZkxSQ2xCcl9jY3dMbHl6ZkFuM2RoaDNmZzJJNWJ3N2ZDb3RuakxnY0d2VVM4YUoyWkFuS3RPVk5sOU5jSVo0cjRzejd5endrdHFlUllIcXFkenJ3bXRTQ1R5cUhwUDdRX0xCdUZINldoeU4yVFp6Q1V0Mk5VZ0tZNmhQYjByM25ydjJ5YzQ0ODB0em8yWHY5SzdDdWVBQVU?oc=5)
+
+2026-12-09
+
+Source: [Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk94dk5maUtXdk9TcThsV1h0dXoxRkpTZkxSQ2xCcl9jY3dMbHl6ZkFuM2RoaDNmZzJJNWJ3N2ZDb3RuakxnY0d2VVM4YUoyWkFuS3RPVk5sOU5jSVo0cjRzejd5endrdHFlUllIcXFkenJ3bXRTQ1R5cUhwUDdRX0xCdUZINldoeU4yVFp6Q1V0Mk5VZ0tZNmhQYjByM25ydjJ5YzQ0ODB0em8yWHY5SzdDdWVBQVU?oc=5)
+
+---
 
 ### [Heart failure drugs may also improve heart valve function, imaging study suggests - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
 

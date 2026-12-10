@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Lily-Rose Depp sparks debate over unusual food phobia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
 
@@ -59,6 +59,16 @@ Source: [Tyla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNP
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNcWlodnBYc1pwc0xKMnV0T09Hb0RfcThCSHJkUExWblozUGstOUZyUmlYOUVxODNzX1RoSGJCMFJYWXNpS3I2OVl1cHBsU2wxLWxrdnV0NHBsYnN4SlN4QVZ1d1lxb005RWc0cHdhS00yUENFOHZESy1NeHA?oc=5)
+
+---
+
+### [From Anxiety To Skin Allergies: 7 Ways Air Pollution Affects Your Health](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVTlLU3lGVmFqRlJOMGpVV3NHUkFOM0k2d2p6OXdSdDBNMko3TXhOTHBmQW1uM3RqcjNhbmRFRFFwVjdJVUZteGtoMjJpcXNxWFFlVDBYSTJDaWlzc0VIVVBZZXNXSTZiRi1WOVBmeHRtOVdPSTRHcW11a0RBX3V2Y1EzcUZGWGlqc1l4TEdyUnZpNFpoclJ5eDhpQUpWTHJoN2RDTXM5a3l0aXRXazFBUG83aHloUmFiWjNEc2hrOVVlX05zUWdMeTJBTkZVTGdndHhsWnItNURKM3l60gHiAUFVX3lxTE5qTmVmbW1nUF9NeEtGUlBrdVgyQXl5ODVfaEdjN1hpWXNsWVpNanZSTDlMX1NVdUpadnRCaDhDN1hOSFVRZTZybUVqRWhxVjJ3c3Qtd2U3T2lIN2thMFhoOWlOYzQyYkFlRHdJbmpKRFNNWnNsY1ZlU05TTHZ5ZEFod2dCY2s5WkpGWlpmUlpBU0FOOURrdGsxM2JrVjBDUU5BRmRsdmx6T3ZLZWtiU0ttQUdrdmR4T3dVdkVWRkExcFFWTzFoQ1V0WEFDNnRXMF9zeHZoNXBZQ1NPTE04bjlaY3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVTlLU3lGVmFqRlJOMGpVV3NHUkFOM0k2d2p6OXdSdDBNMko3TXhOTHBmQW1uM3RqcjNhbmRFRFFwVjdJVUZteGtoMjJpcXNxWFFlVDBYSTJDaWlzc0VIVVBZZXNXSTZiRi1WOVBmeHRtOVdPSTRHcW11a0RBX3V2Y1EzcUZGWGlqc1l4TEdyUnZpNFpoclJ5eDhpQUpWTHJoN2RDTXM5a3l0aXRXazFBUG83aHloUmFiWjNEc2hrOVVlX05zUWdMeTJBTkZVTGdndHhsWnItNURKM3l60gHiAUFVX3lxTE5qTmVmbW1nUF9NeEtGUlBrdVgyQXl5ODVfaEdjN1hpWXNsWVpNanZSTDlMX1NVdUpadnRCaDhDN1hOSFVRZTZybUVqRWhxVjJ3c3Qtd2U3T2lIN2thMFhoOWlOYzQyYkFlRHdJbmpKRFNNWnNsY1ZlU05TTHZ5ZEFod2dCY2s5WkpGWlpmUlpBU0FOOURrdGsxM2JrVjBDUU5BRmRsdmx6T3ZLZWtiU0ttQUdrdmR4T3dVdkVWRkExcFFWTzFoQ1V0WEFDNnRXMF9zeHZoNXBZQ1NPTE04bjlaY3c?oc=5)
 
 ---
 

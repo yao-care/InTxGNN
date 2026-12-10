@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Chlordiazepoxide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Chlordiazepoxide?">
-<strong>Chlordiazepoxide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Chlordiazepoxide</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 <span class="news-basis">Link: “peptic ulcer” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
+
+---
+
+### [From Anxiety To Skin Allergies: 7 Ways Air Pollution Affects Your Health](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVTlLU3lGVmFqRlJOMGpVV3NHUkFOM0k2d2p6OXdSdDBNMko3TXhOTHBmQW1uM3RqcjNhbmRFRFFwVjdJVUZteGtoMjJpcXNxWFFlVDBYSTJDaWlzc0VIVVBZZXNXSTZiRi1WOVBmeHRtOVdPSTRHcW11a0RBX3V2Y1EzcUZGWGlqc1l4TEdyUnZpNFpoclJ5eDhpQUpWTHJoN2RDTXM5a3l0aXRXazFBUG83aHloUmFiWjNEc2hrOVVlX05zUWdMeTJBTkZVTGdndHhsWnItNURKM3l60gHiAUFVX3lxTE5qTmVmbW1nUF9NeEtGUlBrdVgyQXl5ODVfaEdjN1hpWXNsWVpNanZSTDlMX1NVdUpadnRCaDhDN1hOSFVRZTZybUVqRWhxVjJ3c3Qtd2U3T2lIN2thMFhoOWlOYzQyYkFlRHdJbmpKRFNNWnNsY1ZlU05TTHZ5ZEFod2dCY2s5WkpGWlpmUlpBU0FOOURrdGsxM2JrVjBDUU5BRmRsdmx6T3ZLZWtiU0ttQUdrdmR4T3dVdkVWRkExcFFWTzFoQ1V0WEFDNnRXMF9zeHZoNXBZQ1NPTE04bjlaY3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVTlLU3lGVmFqRlJOMGpVV3NHUkFOM0k2d2p6OXdSdDBNMko3TXhOTHBmQW1uM3RqcjNhbmRFRFFwVjdJVUZteGtoMjJpcXNxWFFlVDBYSTJDaWlzc0VIVVBZZXNXSTZiRi1WOVBmeHRtOVdPSTRHcW11a0RBX3V2Y1EzcUZGWGlqc1l4TEdyUnZpNFpoclJ5eDhpQUpWTHJoN2RDTXM5a3l0aXRXazFBUG83aHloUmFiWjNEc2hrOVVlX05zUWdMeTJBTkZVTGdndHhsWnItNURKM3l60gHiAUFVX3lxTE5qTmVmbW1nUF9NeEtGUlBrdVgyQXl5ODVfaEdjN1hpWXNsWVpNanZSTDlMX1NVdUpadnRCaDhDN1hOSFVRZTZybUVqRWhxVjJ3c3Qtd2U3T2lIN2thMFhoOWlOYzQyYkFlRHdJbmpKRFNNWnNsY1ZlU05TTHZ5ZEFod2dCY2s5WkpGWlpmUlpBU0FOOURrdGsxM2JrVjBDUU5BRmRsdmx6T3ZLZWtiU0ttQUdrdmR4T3dVdkVWRkExcFFWTzFoQ1V0WEFDNnRXMF9zeHZoNXBZQ1NPTE04bjlaY3c?oc=5)
 
 ---
 

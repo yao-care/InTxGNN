@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 7 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 6 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Influenza, Common Cold Or Something Else? Understanding Winter Respiratory Infections In Children](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
 
@@ -77,14 +77,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOM
 2026-11-16
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRqRWtZOUQyakdxSDgyZkpLTXJIaGhtUmZYUk1neVA3c0J0dUJQQ2RMZDl3VWs3OXlWUGZjQ0Rad3Zqa2ZZRnB2eHYtbm5oTGZDaVVKMjV3MFAzdTJOMmxKTXlsTnZmVDRPSVBfZFJQSm4yX0YteVdGeWMwblE2Y0NnOVdISjZPdXZVSjBQWGhWczhIQWZHTDloN0loZGV6QUZrbUd4UEFFTmVBaGIwYVQ2T0RFd2lDV1RiSFJyMGJXODFlRnBlTjM5SGFTUThKSnRF?oc=5)
-
----
-
-### [Examining High-Dose Influenza Vaccination and Alzheimer Disease Risk](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVhjTUNLbkFPNnlkd0RiUU5naFJZcDY5Q3FVNjhaRjQ4dEI4VWlOemxfVWtidEJkamxUbjc0WE9LbG5sVzZvWmVWSy1ubmtGendtOFhrQ0JqcmdpZlhuaTAxTTlwdUVsbkJBVFBRYUxHUHl3Q2RPZTdZM012T1NTdlhiVnVxWURDVkZ2M19SZkZhaUw4Ry1kLThla24wZTN3?oc=5)
-
-2026-11-09
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVhjTUNLbkFPNnlkd0RiUU5naFJZcDY5Q3FVNjhaRjQ4dEI4VWlOemxfVWtidEJkamxUbjc0WE9LbG5sVzZvWmVWSy1ubmtGendtOFhrQ0JqcmdpZlhuaTAxTTlwdUVsbkJBVFBRYUxHUHl3Q2RPZTdZM012T1NTdlhiVnVxWURDVkZ2M19SZkZhaUw4Ry1kLThla24wZTN3?oc=5)
 
 ---
 
