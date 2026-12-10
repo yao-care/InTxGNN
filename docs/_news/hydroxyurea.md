@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Preoperative MRI helps early breast cancer patients skip radiotherapy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
+
+---
+
+### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+---
+
 ### [Could colorectal cancer in young adults have its roots in childhood?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -517,26 +537,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbjQ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeU1kZHF6Qk9CMzhXUlc1LUtOSTVacDVZX3RwM0JTRXQ2OXhTR1AzYzV4ODJFcVMzdmRBRmo2RmVleTQ3bDJQamJ3TVNEVGl1UmRlTXVuZlRuZjZmcWJpMFBsY2taSmtRWjItblpKeTF1Ti0yR1JDT3J2NjdwVjhkc21mWmpVc28xLXZF?oc=5)
-
----
-
-### [Giredestrant Moves Into Early Breast Cancer: lidERA Cuts Invasive Recurrence Risk by 30% and Secures FDA Approval](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtYmdCRTB3VERIZ2JZZUZsczVGRlBwVmJfM2x3c1VYZDROb084Uy12bWVrbGlUYmRaRzh3Z01HS2g4cWpHaklUbHljc25tNGpZYmFMX0Z1aklnMFJXMjZjd0dxQnRFTWFH?oc=5)
-
-2026-11-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtYmdCRTB3VERIZ2JZZUZsczVGRlBwVmJfM2x3c1VYZDROb084Uy12bWVrbGlUYmRaRzh3Z01HS2g4cWpHaklUbHljc25tNGpZYmFMX0Z1aklnMFJXMjZjd0dxQnRFTWFH?oc=5)
-
----
-
-### [Can AI Detect Breast Cancer Earlier? UK Begins Trial With 700,000 Women](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTYyREVEQlQxTl94VGJIRlozRzZYcVRUU05paGtJTnp3Um1rQzA3dFZyQU1WSXNDYVI2b0tyRTRHc3g0RjFCamxYdk8zMWRJenpJc3Uxa3Y2MFZZVGxYNGtMQWtGc3JETGkzQW9HMW93RjdvS01zbGNiTXNyYUgya2lCS2V1dWxkdm95Q05lNGhQc3hob25TaWpjZFVHU3ZQWXBxSV9TRU9adFZkRFRwY1ZnVzk1QXZkYi1JbEZn?oc=5)
-
-2026-11-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTYyREVEQlQxTl94VGJIRlozRzZYcVRUU05paGtJTnp3Um1rQzA3dFZyQU1WSXNDYVI2b0tyRTRHc3g0RjFCamxYdk8zMWRJenpJc3Uxa3Y2MFZZVGxYNGtMQWtGc3JETGkzQW9HMW93RjdvS01zbGNiTXNyYUgya2lCS2V1dWxkdm95Q05lNGhQc3hob25TaWpjZFVHU3ZQWXBxSV9TRU9adFZkRFRwY1ZnVzk1QXZkYi1JbEZn?oc=5)
 
 ---
 

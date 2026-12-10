@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Flavoxate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Flavoxate?">
-<strong>Flavoxate</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Flavoxate</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 
@@ -119,6 +119,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
+
+---
+
+### [Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
 
 ---
 

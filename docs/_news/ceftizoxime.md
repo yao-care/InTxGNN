@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftizoxime?">
-<strong>Ceftizoxime</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Ceftizoxime</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ceftizoxime with the latest 
 <p><a href="{{ '/drugs/ceftizoxime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [PCI with RGUHS to observe World Pharmacists Day and National Pharmacy Week 2026 on December 15](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5LX1gzZUxZZGhhVEI4T1hPWkM3R1dwdmdBSEg2c1haaW9EVXNhVG9jRGFYREg0RUlHMGl1RkVDZ2hCQW0tWnhOWl9OOHBKVlgwel9hYnFQM1pBMW5zV3g4ZTNKRl9jNlo0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5LX1gzZUxZZGhhVEI4T1hPWkM3R1dwdmdBSEg2c1haaW9EVXNhVG9jRGFYREg0RUlHMGl1RkVDZ2hCQW0tWnhOWl9OOHBKVlgwel9hYnFQM1pBMW5zV3g4ZTNKRl9jNlo0?oc=5)
+
+---
 
 ### [The Gonorrhea Therapeutics Market Industry Outlook Improves Driven by Increasing Global Demand - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
 

@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Preoperative MRI helps early breast cancer patients skip radiotherapy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
+
+---
+
 ### [Mount Sinai showcases studies on AI, precision medicine, breast cancer treatment at the 2026 San Antonio Breast Cancer Symposium](https://news.google.com/rss/articles/CBMihAJBVV95cUxQbE9xUjgxN0NFa3lGemt5ODM1cV9Ra0JGRjlFbTktVXpWOXY4X1ZlLV9fbnN1M0FNcDFDazY5MnFKSjFsUWRRY3MxZElRTG5PQjZzUW9iWGd3OGNhZkh5UHZpVmx1LXViRGhBUEhXRXJaajFmcGx2eVFycS02clVuMlpCTkY4SERvUXJ3amlvZzB3ZEtZX2VEa1NEdzd4MXhLSi0ySEprbFY5YkhpMW1xdHY5OWNtYTFySHdGY0hSSjdnREpUbmdJdG1Bd3htVlVSTE4tU21kRWdyQk0xNnFaaU5wUjRkR0QzZ3huMUN3a3Y1czhKN0RrMDU1S1BzWG5xVS1zVg?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -531,16 +541,6 @@ Source: [Українські Національні Новини (УНН)](http
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlVWhBU3ktUGREelN4Sy1zSm4xWnl5R2o2ZGhTam1mUmpUcmp6MGJKXzlPUGZja18tRkwyQnplSFZod2g5ZzY1MWxDTWxWZWVFalhNdHhoVVkxTzNubzZB?oc=5)
-
----
-
-### [FDA Approves New Hormone Therapy for Breast Cancer - Cancer Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeU1kZHF6Qk9CMzhXUlc1LUtOSTVacDVZX3RwM0JTRXQ2OXhTR1AzYzV4ODJFcVMzdmRBRmo2RmVleTQ3bDJQamJ3TVNEVGl1UmRlTXVuZlRuZjZmcWJpMFBsY2taSmtRWjItblpKeTF1Ti0yR1JDT3J2NjdwVjhkc21mWmpVc28xLXZF?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeU1kZHF6Qk9CMzhXUlc1LUtOSTVacDVZX3RwM0JTRXQ2OXhTR1AzYzV4ODJFcVMzdmRBRmo2RmVleTQ3bDJQamJ3TVNEVGl1UmRlTXVuZlRuZjZmcWJpMFBsY2taSmtRWjItblpKeTF1Ti0yR1JDT3J2NjdwVjhkc21mWmpVc28xLXZF?oc=5)
 
 ---
 

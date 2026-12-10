@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Winter And Heart Health: Why Cold Weather Puts Extra Stress On The Heart And Who Is At Risk : Dr. Deepak Krishnamurthy, Director & Lead Consultant Cardiology, KIMS Hospitals, Mahadevapura, Bengaluru. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “silent stroke” → predicted indication “MRI defined brain infarct” (L5)</span>
+
+Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
+
+---
 
 ### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
@@ -111,16 +111,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMk
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
-
----
-
-### [Postpartum Screening Reveals Cardiovascular and Kidney Risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
-
-2026-11-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
 
 ---
 

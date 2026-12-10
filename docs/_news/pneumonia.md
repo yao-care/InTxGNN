@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 17 articles, 8 related drugs."
+description: "Health news about pneumonia. 18 articles, 8 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>17 news articles</strong> and 8 related drugs.
+<strong>pneumonia</strong> currently has <strong>18 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [PCI with RGUHS to observe World Pharmacists Day and National Pharmacy Week 2026 on December 15](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5LX1gzZUxZZGhhVEI4T1hPWkM3R1dwdmdBSEg2c1haaW9EVXNhVG9jRGFYREg0RUlHMGl1RkVDZ2hCQW0tWnhOWl9OOHBKVlgwel9hYnFQM1pBMW5zV3g4ZTNKRl9jNlo0?oc=5)
+
+2026-12-10
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5LX1gzZUxZZGhhVEI4T1hPWkM3R1dwdmdBSEg2c1haaW9EVXNhVG9jRGFYREg0RUlHMGl1RkVDZ2hCQW0tWnhOWl9OOHBKVlgwel9hYnFQM1pBMW5zV3g4ZTNKRl9jNlo0?oc=5)
+
+---
 
 ### [As antibiotic resistance rises, doctors face tougher choices in treating critically ill patients](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTlFV0t2TWxMRmdId2o0dWNWcHJ4d1NyN3g5V1EzTDN6aGxkR0NTdS1laUtMQ2JTWDBVSnFMdC15TEJCLThrZmg4QmdTYzJsRVNkYnl1amNqTXhlNHZkcWZHbnc0NmhNMXVJWjVDMUwzampFVlV0X0NFbDhtbHRBdUxoUmZMYkZhS0p0UURodmVpdUVmM3RqLWlCa1VIbWNGQkhUa1VCLUx3UEpWUVVVX2IzTmpmQUdvd1piVS1NV0hDXzRMb3EtRnNRS0M3N1ZzSEhrcHZWc3FBUdIB3wFBVV95cUxQbnFyYzdBTml4UXV5emxNSTY2NGx6QktvUmk3SFlpRWdZcS1lNWNfNzRTelVOc29Ib2h4Sks0MHdfOG5MQ3B2Tkw1c3ZkZFlMTFJwZFRDVU44bnR5WlE0cEJPQjRLTG5ZV2h2aUNlM3BYNmRrbm5tRFNlbnM5NmhWNGkwUmlja0ZwNERRVHJJdGpFbFRweVhYZHFmalJoTWJCTXZna1JjMDFSVk54R0ZhRFZzZF9UR3otdF84QWdMdnN0ZUxqSXEwTkhhM1BxbTBkRTBEOHdfYmtxbTU4T3Nr?oc=5)
 

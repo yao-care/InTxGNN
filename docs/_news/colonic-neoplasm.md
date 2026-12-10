@@ -3,7 +3,7 @@ layout: default
 title: "colorectal cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colorectal cancer (colonic neoplasm). 9 articles, 8 related drugs."
+description: "Health news about colorectal cancer (colonic neoplasm). 10 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about colorectal cancer (colonic neoplasm)?">
-<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
+<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>10 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “colorectal cancer” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+2026-12-10
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
+
+---
 
 ### [Could colorectal cancer in young adults have its roots in childhood?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
 

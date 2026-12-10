@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Chlordiazepoxide?">
-<strong>Chlordiazepoxide</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Chlordiazepoxide</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Duloxetine</span> <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
+
+---
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 
@@ -181,6 +191,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZ
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Harvard Business Review](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhYWWowZGhObnJxMWMtREl1SXNWaXNHTmJUWnJyVGVCQmRfWGFYd1JHaEp5OURTMElhYjc1MGppeG0yaVc5NXZvNS0xdkJRc00yUk05R01BU0NCZm1CWG1GSTNrM0kwOHBLZjNJTGFGS3FFLU9FSjY2V19HYzJHWFdCNGJZdDZiT204Vw?oc=5)
+
+---
+
+### [Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
 
 ---
 

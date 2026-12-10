@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "wart (common wart) News"
+title: "warts (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 4 articles, 1 related drugs."
+description: "Health news about warts (common wart). 5 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-10
 ---
 
-# wart (common wart) News
+# warts (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about warts (common wart)?">
+<strong>warts (common wart)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “wart” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “warts” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Growth in the Genital Warts Market Fueled by Evolving Industry Demand](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
+
+2026-12-04
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 

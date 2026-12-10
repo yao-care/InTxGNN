@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 39 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 41 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
+
+2026-12-10
+
+Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
+
+---
+
+### [Can exercise help the heart and brain heal together after a heart attack? - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYkZYQWZoaE83d2Jma3VvU2RJRDZ3Z1B3ZXItTzMyWmtlZkU0THV2V0p2Vm9YWXRVcTl3R2F3SXlSekttS3Z6b0pzRmx4YVp0a1ptQjdGVnVLdUtQX0dHRDdoY1lTMnIyZmw2UnJETks0ZHlmMXlxcFV1MDVLejNHSWFobzZ4XzNDMkxqYWJVbE5pZklKZTNwbVVuTC00MVJXSzFxbW1tVndiZjN3QXNhMkdnUW9NRTdJelhSTHRMWkZsNkJXNldR0gHMAUFVX3lxTE80ZjVWcldsVmNLdUh1MFpiN2VtNkhnWUVtY216cjFxSVozSUhrNXpWUkFBS3hGNHdjeVBQZUJQRl81a2I2bzJrTFdXSjZ0MU1vZEhxZmJUSzM4b2FtMW5HVmd3MF9tR2RKdTBTMXl2V2piNDZWVWdUbk1QUnpnNlhnUzlUdERORXVES1dPTjNzOVd1bDd2NXpZTUJVMDB6eGkzTG9Jc2xRZUVsSUpQR3BxTUN1eUZ4UVhfNmFYakx4WDdHWEVHTGF4TFpGWQ?oc=5)
+
+2026-12-10
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYkZYQWZoaE83d2Jma3VvU2RJRDZ3Z1B3ZXItTzMyWmtlZkU0THV2V0p2Vm9YWXRVcTl3R2F3SXlSekttS3Z6b0pzRmx4YVp0a1ptQjdGVnVLdUtQX0dHRDdoY1lTMnIyZmw2UnJETks0ZHlmMXlxcFV1MDVLejNHSWFobzZ4XzNDMkxqYWJVbE5pZklKZTNwbVVuTC00MVJXSzFxbW1tVndiZjN3QXNhMkdnUW9NRTdJelhSTHRMWkZsNkJXNldR0gHMAUFVX3lxTE80ZjVWcldsVmNLdUh1MFpiN2VtNkhnWUVtY216cjFxSVozSUhrNXpWUkFBS3hGNHdjeVBQZUJQRl81a2I2bzJrTFdXSjZ0MU1vZEhxZmJUSzM4b2FtMW5HVmd3MF9tR2RKdTBTMXl2V2piNDZWVWdUbk1QUnpnNlhnUzlUdERORXVES1dPTjNzOVd1bDd2NXpZTUJVMDB6eGkzTG9Jc2xRZUVsSUpQR3BxTUN1eUZ4UVhfNmFYakx4WDdHWEVHTGF4TFpGWQ?oc=5)
+
+---
 
 ### [Taking statins in your 50s slashes heart attack risk for 30 years - The Australian](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcWQ0OXNReDhYanBNenlILWhWUXVUaFo1akV1RExlRVIzM3ZrN0xWSjFFekJSM2taV2xkdGdfSXU1dzZNa0Q1V0ctVTdkOXA3TXp3NmFMUFZSalQ2NWlDeWhRREFLSFZDam1JSUIxMll2TXhQeElrbHVVZzk2dEdRdmhCU0pzLXJnUjJ6Y1piVmxsM0ZyWVhUQThKOXlfUWNscXdLNjRsTHVHVVNXSmg0QXVtbU9qYU1yVWpDQ1BIVXlYMHpWb3MzMFFaVjVTM0ZadkRXcE9zNUN5cGI5UmktUGNNVkMzWWQwV3NlNw?oc=5)
 

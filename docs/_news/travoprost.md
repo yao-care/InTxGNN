@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (47)
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+---
+
+### [Two Pillows May Raise Eye Pressure in People With Glaucoma, Study Finds](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
+
+---
+
+### [How your sleeping habits may influence eye pressure, vision?](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0VFaUsxdU1TNGx6M0lzaWdqc3pDVWRLS3pfbVpLN1h1MjBiSm9ETGZKbEhUbmFNZVFrYTNoQUpKaGRZckNLTG9kQTdHY2twWDhMbExiVkZUSXZxTGJlSlhld1c1TDJfUDUzRmttUm9zOHZrMmhLdS1mWkNMeWR5aXIxdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye pressure</span>
+
+<span class="news-basis">Link: “eye pressure” → original (approved) indication</span>
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0VFaUsxdU1TNGx6M0lzaWdqc3pDVWRLS3pfbVpLN1h1MjBiSm9ETGZKbEhUbmFNZVFrYTNoQUpKaGRZckNLTG9kQTdHY2twWDhMbExiVkZUSXZxTGJlSlhld1c1TDJfUDUzRmttUm9zOHZrMmhLdS1mWkNMeWR5aXIxdw?oc=5)
+
+---
 
 ### [Some 'natural' food dyes tied to raised blood pressure and heart disease in new study - Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
 
@@ -74,6 +104,46 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSk
 
 ---
 
+### [Machine-Learning Measurements Outperform Human Graders in Predicting Glaucoma From Eye Images, Study Reports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
+
+---
+
+### [Meta-Analysis Links Corneal Diameter and Eye Pressure to Poor Vision in Childhood Glaucoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
+
+---
+
+### [Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+---
+
+### [Mostly Combined GATT Linked to Lower Eye Pressure in Advanced Glaucoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+---
+
 ### [Bengaluru man, 69, pays Rs 50,000 for hair growth treatment, suffers dizziness, chest pain and high BP af - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxOMFNMa1VncFdOUDVNR05BYm9ud00td3FEWkE3Qlh5bW03em9uNGNYajRnTnNKVDhZWXJuYzJxVVhCemJYaUsxTmR6eXlzbWlUZXkwSVVGNE9meENucnFjOWc4ZjVhRVRTTUJTYTVua0ZHVXhPXzFjWnFoUWpuN2d1S1ZxQWdUY3lHbWJOdHU0VWl0ZGlTUDBtRG9GM1kyeHpLVU84OHFfekNKSzNiaFVnQi1ab1h4cm5PbUVLQWFxQkxrb09ROWZENW1uMlQ1SWVJUVZybmtNT0ZpczR4UTBZVE13Vi1aVmlNX3NCY243RTJjSERqbU95clFWcW9XRHBPYWdmQ1hfWTZCakptZmtmOVVCZFRlbVFDY0pMZDlWQ1hHRm1xWXBFVHo1UjdLLWtfMVo3RXU2THdwWnZCTURQaWxLd0JnUHNWXzViSFhxa2ZGc2cwN3dHemFQT2lkY3RsakdNX1dRV1MzWTB2T3NGajVOUXlSbzVoNHNPNFI1YTJ5RVpnVlAtSG9wMzhHcjdlUHF2ak5zQXhzY3h3Y3dlNTNnc3hjdFhVWUI3UtIBsgNBVV95cUxQdE1hSGREeUpraDN5d2p3YmY4bnlkT2Q4ZTdVNUxrQ3M5SG1GZ3V4NElxZmVpNjNQVGg1T1RMTG12REYybTg1eEIwckQwbC1ia0ZocFVQZ0RwXzRKS3dOaUUtaFF4dXRDR1hIYWNGcDZ1TWVoWWFkckZNUklQbGQ3N3RFcW9XOEVwY0ZlNHRINzlkUjFnYkV4MUNrZXNzRjhqOV9aQkdkU0FfV3E2cUg5NU9QU3lsR2hUN2l3OUI2NkNYb1VGSldLZThmVEo4M1FEOXhqTFg5SjZCWXhqRUh4ZlVONGY4WEtjblQyTUYzamhwRUduaEZvdVBfWkJ3MFJUNm03WEYwTFl6dFhYTmVKcUwtWTg3TmQ4NlVFVmNTSzZ0dU1vdHR1UENMeUdYZ3JaYk1rTG5lUVRDMEc0MVhmcm56aTU4eVppQmx4amM1LW9FRllSZ1Bwb0xUbGtXTTNvd0tvb1NRUTlmQ2V5SENnNUprTEJDOTdWVEZEYmNvMmM5T2ZWX25tVnRYOGFGemxmdFp3UVp3WF9fT2ZQZWVmVi1nM1lYV3lBTnlHTDdpS1h1Zw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">high BP</span> <span class="news-indication-tag">chest pain</span>
@@ -91,6 +161,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+---
+
+### [Case report: combined MIGS surgery controlled refractory glaucoma in nanophthalmos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
 
 ---
 

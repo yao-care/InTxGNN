@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cabergoline?">
-<strong>Cabergoline</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
+<strong>Cabergoline</strong> currently has <strong>18 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,87 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (18)
+
+### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
+
+---
+
+### [Two Pillows May Raise Eye Pressure in People With Glaucoma, Study Finds](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2cxLTJLMWpOcnYwQXl1MkJqY25USWU1a2VGTTBfWnRrOUdMWjlaVXMySnJkaHU0OGNqTzRVRTdtQjNWSk1mYThpODdYdkhXNDQ4bGxnTXpYbDNEY3ZXWnRoYkJXWkM2SkhxQnMyV1hhTVM4cUxxUXNXb2dZcHlLVHc?oc=5)
+
+---
+
+### [How your sleeping habits may influence eye pressure, vision?](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0VFaUsxdU1TNGx6M0lzaWdqc3pDVWRLS3pfbVpLN1h1MjBiSm9ETGZKbEhUbmFNZVFrYTNoQUpKaGRZckNLTG9kQTdHY2twWDhMbExiVkZUSXZxTGJlSlhld1c1TDJfUDUzRmttUm9zOHZrMmhLdS1mWkNMeWR5aXIxdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye pressure</span>
+
+<span class="news-basis">Link: “eye pressure” → predicted indication “glaucoma” (L5)</span>
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0VFaUsxdU1TNGx6M0lzaWdqc3pDVWRLS3pfbVpLN1h1MjBiSm9ETGZKbEhUbmFNZVFrYTNoQUpKaGRZckNLTG9kQTdHY2twWDhMbExiVkZUSXZxTGJlSlhld1c1TDJfUDUzRmttUm9zOHZrMmhLdS1mWkNMeWR5aXIxdw?oc=5)
+
+---
+
+### [Machine-Learning Measurements Outperform Human Graders in Predicting Glaucoma From Eye Images, Study Reports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
+
+---
+
+### [Meta-Analysis Links Corneal Diameter and Eye Pressure to Poor Vision in Childhood Glaucoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
+
+---
+
+### [Baseline Corneal Size and IOP Can Flag Vision Risk in Childhood Glaucoma - Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHF2aUtVb1lBQ2ZYd18ybDBCNGpHWWd6cXA5enE1SFdvNTByaVRIZkZ6T0NlcWg2aGtyTmk1MGs0UnJCZ1k0WUZ0SU9LMm1iTjJVU2xQY1U2OW9QWkhPeEdqYzFCeGEyZm1vQmljVnVSOHlMdlNxbG1HczRCSFFaZkRxeEFhLW5LWF94SkJ1dEJxUzV4c1dfLTV4eTNZdkFaNDhXcGVMTm1GbTBTazE1aDRnUTEzWkU2Zmhv?oc=5)
+
+---
+
+### [Mostly Combined GATT Linked to Lower Eye Pressure in Advanced Glaucoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJyRWVmc0RxRWRqemUzSzlTNE5BLWpQQ05ta0NQTUF0dk5ySzBqeUFxUnFJTTF3VjJzdFk5TEJ5YlNGdHpLejNGRGZGc2F6aVhVUU1KWlJPZ29ZOXRGX21hcnczUnJtOHNubGRWaU54QmtjMDExX2dfY0FELVRkVHFLbGljT0Z2c2FNSnBvQVpXeGp4b05DUUVPOA?oc=5)
+
+---
+
+### [Case report: combined MIGS surgery controlled refractory glaucoma in nanophthalmos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+---
 
 ### [Segmentation-guided features combined with clinical data for early glaucoma detection using deep learning](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOVB2RGFVdnhoN0ZZMmN0UTUtWEFkOWpDZjFuVGZZNEc5WlBNMWhRUjh6RUktZmNzQ3lnZGNTWU9SdEZMeExiWGlsNURZR01rS1dic1l2MDd6Y0wtM05J?oc=5)
 

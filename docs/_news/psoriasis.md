@@ -3,7 +3,7 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 13 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 14 articles, 2 related drugs."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [IL-23 Inhibitors Associated With Increased Cardiovascular Risk in Psoriasis and PsA in French Study - HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
 
 2026-12-09
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
+
+---
+
+### [Two Psoriasis Therapies Linked to Fewer Cardiovascular Events](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
+
+2026-12-09
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
 
 ---
 

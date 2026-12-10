@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,43 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <li>manic bipolar affective disorder</li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
-<li>fibromyalgia</li>
+<li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Enniskillen woman sets up Fibromyalgia support group - The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWG9Zam5xMm1pVXJwOXpLU3NsUnRaSTRHV1lwbGg0bXprcERmb242X2t1TXRzRldRY1hDZDZXd3BDa214YzZ1ajdyQ2hIM3piQ09OOFpiS3RhcThzNEM2cWtfZFhNRk5GNUdBNFdhc2FKcG1vY2s2djljQVRqVkdGanB4YnBPc3ctUDdwOWpiTUkzZWc?oc=5)
+
+---
+
+### [Fibromyalgia Diagnosis Then and Now: From Exclusion to Inclusion](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
+
+---
+
+### [Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
+
+---
 
 ### [UP bride calls off wedding after learning groom suffers from epilepsy and wears hair patch to cover baldn - The Times of India](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMNIBwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>29 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (29)
+
+### [Malaria Cases and Deaths Rose in 2025 as Funding Gaps Persisted, WHO Says - MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRllldExWWm5IcUxfc1lIb2NDQzRWUnpzOVZxejhBejAtSWNtS3ZGNHN4MWZBVmhWZ0VrQ2V4SS00bS02Zi1aNnZ4QVlrM0NHS3IzWjdUNWxwMzhEMW9ic2VjSWpGRzBPaU5XQTNGOWR0ZzlTMWVGWFV6Y1NRUi1mSzdPaDQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRllldExWWm5IcUxfc1lIb2NDQzRWUnpzOVZxejhBejAtSWNtS3ZGNHN4MWZBVmhWZ0VrQ2V4SS00bS02Zi1aNnZ4QVlrM0NHS3IzWjdUNWxwMzhEMW9ic2VjSWpGRzBPaU5XQTNGOWR0ZzlTMWVGWFV6Y1NRUi1mSzdPaDQ?oc=5)
+
+---
+
+### [Artemisinin-resistant malaria parasites evade the spleen by keeping infected red cells supple](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
+
+---
+
+### [NR-7h Shows Potential Against Malaria and Kala-Azar - GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
+
+---
+
+### [Malaria changed us more profoundly than we thought: impact of malaria on early human populations - The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA2WWlUd2ZORVR5UVhzZHZNc3RNRFNhY1JFVm5FWERRZ3VURVN3QmM2RElfT1VRcjMxaWJCY3VIRDNpNVVLdy1CUC0tcklRaHdvQWNZZkVkb1FDRlFFT3A0VEJYUW5aMXhMRE9pcFdhaXVZSlNoNEhzeUlmQzQtX0Rkc0hyQzF4ZGtSZDl5OVhlUlZBbmhLeC1DS3hpSWhVQnc0eGU4bEQ1LTBzeXB3YW9McGRjWWNsOVMtb1REZ2l4SmtsUnFScl9fYkxXMk1fUG9mM0F5d1BHaDB4cnBOa2Z1YkkwTXhJR3pn0gH0AUFVX3lxTE5rRHhMNUgzVm83Ym4yelFWd1c4RnpmNnYzWjBRUGFRRkJaV3hybkRnNnBMRW5pRWVYNHZwN2hlMkxMckg3NDZBOUlGRVVweEo4SjdOYy1NdC1QcTI2aFluaktoRVhPQzgyZDg4UGcyWURJZ0hQd0JaUVRfdlBDcHRFU3NqbkpOMHpvWmMydllHWHI4bUl0U3UtRjlaTUpWdmp1QmpnblNjVDN4UVFpOTZLcnhvVlRmUWxZUkFTc21ESUZ2eXBnOUJ0bmE2c3I4SUJmX0xOZzVmc01xa09tWTRPQ2drRkpSRXhoVEpGcFhLM0hCZC0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA2WWlUd2ZORVR5UVhzZHZNc3RNRFNhY1JFVm5FWERRZ3VURVN3QmM2RElfT1VRcjMxaWJCY3VIRDNpNVVLdy1CUC0tcklRaHdvQWNZZkVkb1FDRlFFT3A0VEJYUW5aMXhMRE9pcFdhaXVZSlNoNEhzeUlmQzQtX0Rkc0hyQzF4ZGtSZDl5OVhlUlZBbmhLeC1DS3hpSWhVQnc0eGU4bEQ1LTBzeXB3YW9McGRjWWNsOVMtb1REZ2l4SmtsUnFScl9fYkxXMk1fUG9mM0F5d1BHaDB4cnBOa2Z1YkkwTXhJR3pn0gH0AUFVX3lxTE5rRHhMNUgzVm83Ym4yelFWd1c4RnpmNnYzWjBRUGFRRkJaV3hybkRnNnBMRW5pRWVYNHZwN2hlMkxMckg3NDZBOUlGRVVweEo4SjdOYy1NdC1QcTI2aFluaktoRVhPQzgyZDg4UGcyWURJZ0hQd0JaUVRfdlBDcHRFU3NqbkpOMHpvWmMydllHWHI4bUl0U3UtRjlaTUpWdmp1QmpnblNjVDN4UVFpOTZLcnhvVlRmUWxZUkFTc21ESUZ2eXBnOUJ0bmE2c3I4SUJmX0xOZzVmc01xa09tWTRPQ2drRkpSRXhoVEpGcFhLM0hCZC0?oc=5)
+
+---
 
 ### [Malaria vaccine study: new data show RTS,S cuts admissions - DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
 
@@ -44,6 +84,16 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+---
+
+### [Facial Deformity as a Diagnostic Clue to Diffuse Lepromatous Leprosy without Discrete Skin Lesions: A Case Report - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHI5NkRPSzJXTTF1WEtHMHZ0TEphWFkwdk5fS1dWRVZ4Vl9wTUZoOGZ6cldGMmJjX0JISkhjc2MzVVJYSlRURzR0TU5PRTB0MV9QTG1ubXB0Yko2Tk9FLWN5N2s2cTRYTmRaODRfYUNWaFphQlFMbXZsV1ZNV1BxQ2p2amNmZk81V1VYUEpVMFdwbzIzSGllNDE5MGlZVGNjcGY5aGY5Y1VnSDdLbDM5SXI4U0huNjZPOEU3emp1cGROVmlzMGZPczZFYS0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHI5NkRPSzJXTTF1WEtHMHZ0TEphWFkwdk5fS1dWRVZ4Vl9wTUZoOGZ6cldGMmJjX0JISkhjc2MzVVJYSlRURzR0TU5PRTB0MV9QTG1ubXB0Yko2Tk9FLWN5N2s2cTRYTmRaODRfYUNWaFphQlFMbXZsV1ZNV1BxQ2p2amNmZk81V1VYUEpVMFdwbzIzSGllNDE5MGlZVGNjcGY5aGY5Y1VnSDdLbDM5SXI4U0huNjZPOEU3emp1cGROVmlzMGZPczZFYS0?oc=5)
 
 ---
 

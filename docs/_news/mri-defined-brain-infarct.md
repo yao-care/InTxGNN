@@ -3,7 +3,7 @@ layout: default
 title: "silent stroke (mri defined brain infarct) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about silent stroke (mri defined brain infarct). 2 articles, 1 related drugs."
+description: "Health news about silent stroke (mri defined brain infarct). 3 articles, 1 related drugs."
 permalink: /news/mri-defined-brain-infarct/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about silent stroke (mri defined brain infarct)?">
-<strong>silent stroke (mri defined brain infarct)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>silent stroke (mri defined brain infarct)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “silent stroke” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Winter And Heart Health: Why Cold Weather Puts Extra Stress On The Heart And Who Is At Risk : Dr. Deepak Krishnamurthy, Director & Lead Consultant Cardiology, KIMS Hospitals, Mahadevapura, Bengaluru. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
+
+2026-12-10
+
+Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
+
+---
 
 ### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 

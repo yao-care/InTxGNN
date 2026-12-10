@@ -51,6 +51,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxY
 
 ---
 
+### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+---
+
+### [COVID-19 mRNA Vaccine Improves Lung Cancer Survival Chances: Study Finds 18% Lower Risk Of Death - Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
+
+---
+
 ### [फेफड़ों के कैंसर के शुरुआती लक्षण, जांच और सही इलाज | Lung cancer | Dr. Bhuvan Chugh |](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkJkQnNUdndvT0t6bnFJTGdUYW5INHN6R1VwZXVBSnZNM3g3YUpNbExBSU5oc2FTUERwdkRCakhycHR5Ny05VXRtZ0lWTDFMeUdwNklqX3ZycFR2S1htN3J3eUtqUHRKdkI0ajJLak5XY0pCSThPQVYxY3pxWEI3WmZzRDlhdEFhbk1nX3ZfZzQtUlp5NDFkdFYtUGhsaFBQWFRFUkp5V1NzNGhWX1pPWXQzSVZfT0ZYODZ0QnNhRi1RMTcxLVp1aUVR0gHKAUFVX3lxTE1mQmRCc1R2d29PS3pucUlMZ1Rhbkg0c3pHVXBldUFKdk0zeDdhSk1sTEFJTmhzYVNQRHB2REJqSHJwdHk3LTlVdG1nSVZMMUx5R3A2SWpfdnJwVHZLWG03cnd5S2pQdEp2QjRqMktqTldjSkJJOE9BVjFjenFYQjdaZnNEOWF0QWFuTWdfdl9nNC1SWnk0MWR0Vi1QaGxoUFBYVEVSSnlXU3M0aFZfWk9ZdDNJVl9PRlg4NnRCc2FGLVExNzEtWnVpRVE?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -78,6 +98,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGtibWJKYW1Fe
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwREtYTXF0RWpFYnlzNzk5ODdNcWhSdnVLNnhnbkVrcTQ4ZDdxS1NBOHVyaUFhbG5od3VESG1mSFczZ05JYlhELW5iVDRYM3J3czF2S29hTU4zTzNlWFQwMDJVQU5Qak9Va0lFMXR1UGJPUlFNbGpPd1FnODRxdEtpbFkwZm0xVHlNU2ZjRHMzX0hMeXpzWWhaS0dzWnZKQVo1SVVpYXRxWUx2NFVyLVdsS0dFdEhiWmxkblVMZXBTUmNkbnI0dUpWdExXT2drXy10Vnd30gHbAUFVX3lxTFAyM1RDbUJSUGhjb2JtZExFTFgtTVM4UWhHRFZNS2g5X1duOUdLM2hZNG5uVDZoa1h6MUhScUxDR3l0NmlNckVjQW10YkQxMExGbS02LUs4RDhXdTRfaUVRLWZXQ19LX252aE9YaXpqZ0xuUjFQUUN5ZzY5S2FieVRRRFBob0Y0ZjFTOUFXWGRWWkFTRmd2ZkE4NjRvOHpNU21LdU43TXltZ3ZZNmxDQVpCaWRZUlhiaTNCcm9od241ZGpqdFcyOVVLTXFTdnFxMU4yZVpGTkx0anZJQQ?oc=5)
+
+---
+
+### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhYYW4
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUZBVkVLbHNIcDFrTlhWdW9lMWJ6S3ZEYXkxdG1Ua3ZYVUxRYWt1Qzh4dEVQSWVRbkdOdlF2Y2lOZXp0aUJUNWdqN3gyU1JjUFlDeDRZS0lNTU5oX0kwNEtjaHY3R20yRVhPcU1nN29pRXcyYlF3N29rQ05ydU8yVUNJMWhFLXJrR05iX25ockJkR3RwLWlhX3JTSzFEZ0hRNWpvdVdHMi1GQdIBrwFBVV95cUxNWVhVSUJUd0kwRlAxMDVBZzFlVDR1RmRrNG5pcWQxSnFyQk1ZWFByc2doWXBEd0lYT1BSR2M2cF9QdlhaallySXZBeGc5UEdOYUFqaTI3R2prSTM1SmJfQWhodmI1ZzRRMy1LVTJiNnBSY0pxUm9iVWFiQTl0UWJMSVVmdW1hNnlVTG15Mm1CcVpQdEpCREhrMjdFSjJ2MUxZU0tkV0p3VGd6ZU5kbzNB?oc=5)
-
----
-
-### [AI helps us spot possible lung cancer, says medic](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRWdHZ1lmUXppLXpyUklzRU1Ja0FSRXpoNEljanBncVdGRWRQTXBGUlJXWnRoNklTeGNaejJ3ZUJIZUREXzlMbkZFN3hFQkkyb2h4aDd1cEVMVVU?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRWdHZ1lmUXppLXpyUklzRU1Ja0FSRXpoNEljanBncVdGRWRQTXBGUlJXWnRoNklTeGNaejJ3ZUJIZUREXzlMbkZFN3hFQkkyb2h4aDd1cEVMVVU?oc=5)
-
----
-
-### [Piperine induces ROS-associated mitochondrial dysfunction with differential cytotoxic potential against oral cancer and non-malignant cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mamxOZ2pxYzA2WGY5aXFObDctTUhiN2xSMlRzbFFibVl5cUh6T1hSYUhIX0lOcTNnZHlldzRTc3B0NFJBV1c0clBYWEZkNGQ4T3lYX19HaVhGU0lQSlBR?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mamxOZ2pxYzA2WGY5aXFObDctTUhiN2xSMlRzbFFibVl5cUh6T1hSYUhIX0lOcTNnZHlldzRTc3B0NFJBV1c0clBYWEZkNGQ4T3lYX19HaVhGU0lQSlBR?oc=5)
-
----
-
-### [Assessment of the knowledge, attitudes, and practices of oral and maxillofacial surgeons in Türkiye regarding oral potentially malignant disorders and oral cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleEJyVVNTQW1PZ0lkbE83MU5YeFNRU1FybF8taFVTS3VBZGo2TXpZRHA0am96eS1lMmNtQk9vQjFsT1daZk4xdFltYmNpeXlnX2l3cjlkYklz?oc=5)
-
-2026-11-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleEJyVVNTQW1PZ0lkbE83MU5YeFNRU1FybF8taFVTS3VBZGo2TXpZRHA0am96eS1lMmNtQk9vQjFsT1daZk4xdFltYmNpeXlnX2l3cjlkYklz?oc=5)
 
 ---
 

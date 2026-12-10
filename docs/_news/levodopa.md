@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Levodopa?">
-<strong>Levodopa</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Levodopa</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Levodopa with the latest hea
 <p><a href="{{ '/drugs/levodopa/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Parkinson’s disease: A change in brain implant settings helps patients walk better - The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">parkinson's</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+---
 
 ### [Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s - The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmtmUnpIc2F3RjlLYlc1RlBDdlR0SVM0NVBGRkx6M21WZThsZEJ5SUdVczZlR1B5SXVuWUhSNExIWGZFMmxrdFlrYUEwTnlnQ0dxSTRGN3BweTZsbXF4ODZTYTQyQjRNbnVuU0k2RTdGSF9YY2hTcTQ5TWdTdktFeDh5MS1ROTNsWGNNR2dDWjNYLWdhMlE1UVppTno4SUlhNDQ5RVlYMk5KZ1Izb1UtcVRXTEZMNDdaU0Z3OGFaWQ?oc=5)
 

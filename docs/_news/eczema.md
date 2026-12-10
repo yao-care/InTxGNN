@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 6 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 7 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Fresh canine atopic dermatitis guidelines issued - Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+2026-12-10
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+---
 
 ### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01vVEozdUdkTUFvbVpwTUVpQXlfM2lxck1tWG9sZi16MzRWZTU4d3BOei0yQzlXZEVJalp5RFlrcDl6bHVNTk5jTi1ab0ctbXZmRjNtMTJraFIyN3lQLWxJOUVZdk1NVHkzYnZiZFptTnlubTNDbmZlQXMwZlU4Z29LTXFhdU5EQ0E?oc=5)
 

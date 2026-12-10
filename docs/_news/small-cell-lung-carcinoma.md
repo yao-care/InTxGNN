@@ -3,7 +3,7 @@ layout: default
 title: "lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer (small cell lung carcinoma). 37 articles, 10 related drugs."
+description: "Health news about lung cancer (small cell lung carcinoma). 38 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer (small cell lung carcinoma)?">
-<strong>lung cancer (small cell lung carcinoma)</strong> currently has <strong>37 news articles</strong> and 10 related drugs.
+<strong>lung cancer (small cell lung carcinoma)</strong> currently has <strong>38 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,21 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [AI Added to Routine Chest X-Ray Boosts Nodule Detections](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxYZWVkRklLNG5Cb2VQREF0QWZlYmpKalg2NktWZHRGVm9FY1ZWbkM3YU53V09McTJZSHBfY1F0aGhfSmY2WGNFUU9QZ3Q0d0dWSTlTQS0wNkZZY3BSTnViMXpJQ1o1TVhxMEpfTFdUeEY5b1JuUVlJVnBqOTRBNXRiY2tWcjNTNXotWTRSQmdKRlVZa3dQODFpTGZpN05NbmpB?oc=5)
 
 2026-12-09
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxYZWVkRklLNG5Cb2VQREF0QWZlYmpKalg2NktWZHRGVm9FY1ZWbkM3YU53V09McTJZSHBfY1F0aGhfSmY2WGNFUU9QZ3Q0d0dWSTlTQS0wNkZZY3BSTnViMXpJQ1o1TVhxMEpfTFdUeEY5b1JuUVlJVnBqOTRBNXRiY2tWcjNTNXotWTRSQmdKRlVZa3dQODFpTGZpN05NbmpB?oc=5)
+
+---
+
+### [COVID-19 mRNA Vaccine Improves Lung Cancer Survival Chances: Study Finds 18% Lower Risk Of Death - Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
+
+2026-12-09
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
 
 ---
 

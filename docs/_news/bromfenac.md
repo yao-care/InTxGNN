@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (9)
+
+### [Gene therapy helps save the sight of siblings with rare eye disease - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYNEltVWxDVGhidHNlX1RmZkJNUmpZa0lybmR0MHo0VFRGZDgzUlVPdDRlR0FGUkNCUm8zUmxESUw4THZkZjB4MGpBeUIzaGttMWxZTUhRMnRWalpmeHVVNXVLX20xWThEa2dSSWpZc0ZRX2NnNF9ZQzcxSm9hWG4za1pGSDVEQy14YU5jOGQ5UnJPdUNCZ0tiYXRFRVF5OHZJWFFjS05kMDRBRS1tbms1OG44UWdmWk4tWXhR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYNEltVWxDVGhidHNlX1RmZkJNUmpZa0lybmR0MHo0VFRGZDgzUlVPdDRlR0FGUkNCUm8zUmxESUw4THZkZjB4MGpBeUIzaGttMWxZTUhRMnRWalpmeHVVNXVLX20xWThEa2dSSWpZc0ZRX2NnNF9ZQzcxSm9hWG4za1pGSDVEQy14YU5jOGQ5UnJPdUNCZ0tiYXRFRVF5OHZJWFFjS05kMDRBRS1tbms1OG44UWdmWk4tWXhR?oc=5)
+
+---
+
+### [Mengmou Biotech raises tens of millions of yuan for eye disease therapies](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2p5cDFqdW1JYkpmeVQ4T2d4VEFHNC1uWDdsWXNvYXNFTFIxdndoalR2eWpxN3lpa2w0WW5sa1NNdWt5V0NueEh3ZHhfc3F2ZWZWRUNWbW9yWVpFNlkzNzdlLUdGcWM1azRHYk9CRjJxemxQdzVjdlotZGhiUjU0eEV5YzVlLU9NV2VnUWtHRy1XM2RWTTMwa2M1R1c2b1hTT05WU0F0VXBXZjA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2p5cDFqdW1JYkpmeVQ4T2d4VEFHNC1uWDdsWXNvYXNFTFIxdndoalR2eWpxN3lpa2w0WW5sa1NNdWt5V0NueEh3ZHhfc3F2ZWZWRUNWbW9yWVpFNlkzNzdlLUdGcWM1azRHYk9CRjJxemxQdzVjdlotZGhiUjU0eEV5YzVlLU9NV2VnUWtHRy1XM2RWTTMwa2M1R1c2b1hTT05WU0F0VXBXZjA?oc=5)
+
+---
+
+### [Thyroid Eye Disease Market Valued at ~USD 1,993 Million with ~1,012,000 US Prevalent Cases - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGZtUlc5ZW5EcjQwRi1aRGl3a09HaWdyRElMeDFzNWpCY0h4WGVtdDR0Q2VGQ2p2enFZOGlZZXhpNTFZU1RVX05xSHBCb0dDdk9VWV9iUlBUUEhtdXVzNW1HTi0zck5RbnR0Y255QTBhLWNxQnZZMjlGUl9FalJlQ2RPM2JpWlNWUENVUEdLYnd5dXEyTVVpX183MA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGZtUlc5ZW5EcjQwRi1aRGl3a09HaWdyRElMeDFzNWpCY0h4WGVtdDR0Q2VGQ2p2enFZOGlZZXhpNTFZU1RVX05xSHBCb0dDdk9VWV9iUlBUUEhtdXVzNW1HTi0zck5RbnR0Y255QTBhLWNxQnZZMjlGUl9FalJlQ2RPM2JpWlNWUENVUEdLYnd5dXEyTVVpX183MA?oc=5)
+
+---
+
+### [MS child who went viral after diagnosis of rare eye disease, all grown up](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzAycjhWMFFnTmdhdGZrMTVFaUZseFRCa0xqOGtTQ1RKQVJjS0RYcEFJcFhST2NDYzROZVRDWHVWcTFFanpRTG91TV9URTNod2NGMndIWmwydjBOZTFkZllRSmFsa19CWmM2X2E4MGdVSW83TFdDVjdnVVlna3ZURUhwMlJ4RFNHQ3BVTUx5dkVzc0NpR0VrTUtnMVBJTWQtZ095QjRhTVfSAa4BQVVfeXFMTWlFdDd1QkNZRXFuUnlRZF9yOUIxUERGNG1qRl9ZOWJiZzVVS0NTSkdYN0xQQ3h2OFNvQ0VLRVhsVFpXbzNhbkU4WjFRa0xCclV2U0l2ZTFWWXhoOFQtc3Zsa3FIbW1YYjVZdUdrbDhFU2plS0lOMU1IZEhnWHJJNzkxR0NGWVczb0VfTzd6TkxEM1lrNkN6ZEZmSXF5UVlQeDRBaG1iak5OQUVTY3Z3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [WREG.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzAycjhWMFFnTmdhdGZrMTVFaUZseFRCa0xqOGtTQ1RKQVJjS0RYcEFJcFhST2NDYzROZVRDWHVWcTFFanpRTG91TV9URTNod2NGMndIWmwydjBOZTFkZllRSmFsa19CWmM2X2E4MGdVSW83TFdDVjdnVVlna3ZURUhwMlJ4RFNHQ3BVTUx5dkVzc0NpR0VrTUtnMVBJTWQtZ095QjRhTVfSAa4BQVVfeXFMTWlFdDd1QkNZRXFuUnlRZF9yOUIxUERGNG1qRl9ZOWJiZzVVS0NTSkdYN0xQQ3h2OFNvQ0VLRVhsVFpXbzNhbkU4WjFRa0xCclV2U0l2ZTFWWXhoOFQtc3Zsa3FIbW1YYjVZdUdrbDhFU2plS0lOMU1IZEhnWHJJNzkxR0NGWVczb0VfTzd6TkxEM1lrNkN6ZEZmSXF5UVlQeDRBaG1iak5OQUVTY3Z3?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlZMLTRVVE53S2FxUXhUbVpQd3VqVzFhbkhROHNNbkdMZGp3N2Z6MGNUbHJKbkNzTGc1dGNFcS1iSDlCanFaWUl2RHZabnp6cllSZ09Jc21xWkhmUk51M0NJX2lwRGRqeWIzQldGdmZqX21MVTRxdGUzZDYtb3VxaTVzZk9IWHM3V0xwSEtITGp0YUM3bW94ekp5a3d5OTRXbEFUM3JEZWtBMDNDTTlMNzk1OFRfOUJEaE5TcWRJLUZERU8tbmhDQm5tWVpNSDlOR0liaGpMcDUxcGJMZnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlZMLTRVVE53S2FxUXhUbVpQd3VqVzFhbkhROHNNbkdMZGp3N2Z6MGNUbHJKbkNzTGc1dGNFcS1iSDlCanFaWUl2RHZabnp6cllSZ09Jc21xWkhmUk51M0NJX2lwRGRqeWIzQldGdmZqX21MVTRxdGUzZDYtb3VxaTVzZk9IWHM3V0xwSEtITGp0YUM3bW94ekp5a3d5OTRXbEFUM3JEZWtBMDNDTTlMNzk1OFRfOUJEaE5TcWRJLUZERU8tbmhDQm5tWVpNSDlOR0liaGpMcDUxcGJMZnc?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
 

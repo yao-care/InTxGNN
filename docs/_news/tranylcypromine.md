@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tranylcypromine. 7 predicted indications."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Tranylcypromine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tranylcypromine?">
-<strong>Tranylcypromine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Tranylcypromine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+---
 
 ### [Taking antidepressants? Study names three medicines that may help keep depression from returning - The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
 

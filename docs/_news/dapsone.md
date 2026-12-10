@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Dapsone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Dapsone?">
-<strong>Dapsone</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Dapsone</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 <p><a href="{{ '/drugs/dapsone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Fresh canine atopic dermatitis guidelines issued - Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R0RlNleTcwS3pDQll0REZzbzc4dHJyTWEyWm91YWVrLTVFRHpua0h3Uy1LUHpSZUloSlZ5VW5nRFRKYklZYVBYMm9lbzFNakdmeU93bU5QaERzaUpxVEstYnpCOG9uNTV6eEQyaXN2V1JfV1Z3YlkwZDdmX3JoYnpTUDlyaWN4dUVseHp0dF9NWi13NmswSkJicDV3dTdLX2xB?oc=5)
+
+---
+
+### [Facial Deformity as a Diagnostic Clue to Diffuse Lepromatous Leprosy without Discrete Skin Lesions: A Case Report - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHI5NkRPSzJXTTF1WEtHMHZ0TEphWFkwdk5fS1dWRVZ4Vl9wTUZoOGZ6cldGMmJjX0JISkhjc2MzVVJYSlRURzR0TU5PRTB0MV9QTG1ubXB0Yko2Tk9FLWN5N2s2cTRYTmRaODRfYUNWaFphQlFMbXZsV1ZNV1BxQ2p2amNmZk81V1VYUEpVMFdwbzIzSGllNDE5MGlZVGNjcGY5aGY5Y1VnSDdLbDM5SXI4U0huNjZPOEU3emp1cGROVmlzMGZPczZFYS0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHI5NkRPSzJXTTF1WEtHMHZ0TEphWFkwdk5fS1dWRVZ4Vl9wTUZoOGZ6cldGMmJjX0JISkhjc2MzVVJYSlRURzR0TU5PRTB0MV9QTG1ubXB0Yko2Tk9FLWN5N2s2cTRYTmRaODRfYUNWaFphQlFMbXZsV1ZNV1BxQ2p2amNmZk81V1VYUEpVMFdwbzIzSGllNDE5MGlZVGNjcGY5aGY5Y1VnSDdLbDM5SXI4U0huNjZPOEU3emp1cGROVmlzMGZPczZFYS0?oc=5)
+
+---
 
 ### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 

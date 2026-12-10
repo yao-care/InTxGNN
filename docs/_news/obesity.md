@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 21 articles, 3 related drugs."
+description: "Health news about overweight (obesity). 22 articles, 3 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
+
+2026-12-09
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
+
+---
 
 ### [WHO issues guidelines on Type 1 diabetes in adults - Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
 

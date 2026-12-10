@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 17 articles, 4 related drugs."
+description: "Health news about sadness (depression). 18 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+2026-12-10
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+---
 
 ### [Taking antidepressants? Study names three medicines that may help keep depression from returning - The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
 

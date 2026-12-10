@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 35 articles, 11 related drugs."
+description: "Health news about AIDS (HIV infection). 37 articles, 11 related drugs."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>35 news articles</strong> and 11 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>37 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Red Ribbon Club organises Poster-Making Activity to Mark World AIDS Day - Early Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBNWThrLXJYUVFjTjRrY3dQdFJLY1E1NGdBWURPWDQxOEY2WmpPTGVucERNcFQxbjVRZHdZbHRmLVozSG1RZWtTVEJmOTZsQi1WanFVNkpMRkthMkRrOEhmUEZOMU5BUXdXeG1jTHF4OWZUNzBnRUhLbktkYjRrZml2X0tGOWFZM3BCbXRRTzFqM3VtUGc?oc=5)
+
+2026-12-10
+
+Source: [Early Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBNWThrLXJYUVFjTjRrY3dQdFJLY1E1NGdBWURPWDQxOEY2WmpPTGVucERNcFQxbjVRZHdZbHRmLVozSG1RZWtTVEJmOTZsQi1WanFVNkpMRkthMkRrOEhmUEZOMU5BUXdXeG1jTHF4OWZUNzBnRUhLbktkYjRrZml2X0tGOWFZM3BCbXRRTzFqM3VtUGc?oc=5)
+
+---
+
+### [Parkinson’s disease: A change in brain implant settings helps patients walk better - The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+2026-12-10
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+---
 
 ### [“Nothing left in my bag”: The impact of US aid cuts on Malawi’s HIV front line - The New Humanitarian](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTBMeUdVWFZmYzZvY0dMamVQRVVIaDhuSlktQ01Ud284NUlyQlpJNlBZamRmLUxwR2tyaFVxR2NEV0VkWWJGVTJSOHdPVHVncGJlRjcxdWV4NFoydnpJRjM2bm1KcWtRLVdjM1k1djU5ODRDQldEQmJ4a2Iza1liQVFxcmRuSDNUVk1MYThyb1RNcFdjdEkya2lQaVlwVE5YS3lKaVBJUlNyOGRpdTIzdWowY0wwd1hkTHhQZg?oc=5)
 

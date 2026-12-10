@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
+
+---
+
+### [Moderate Drinking Associated with Lower Mortality in Long-Term Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHVfc2E1RmNjaE1xa09ZaFNpN1lzN3pDNnk5ZHljaGFSajhNbDRRVF84bWdXNEFVbVdtSVhpanJ2RXJQQ1U0R3pnMzVyMzVsQ3pxWklka2lWVVdIN1RxV29jcXpjMHJBNGFFcGZGenRCaGljNVZDWmJJcTM3ZVFBNEF2bEUwSFp6UklaWU9idF9tOVUzVDlTNXk4cEFJdXdwMXE0NVRhQjZMNmhzMVJwRXNFSQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHVfc2E1RmNjaE1xa09ZaFNpN1lzN3pDNnk5ZHljaGFSajhNbDRRVF84bWdXNEFVbVdtSVhpanJ2RXJQQ1U0R3pnMzVyMzVsQ3pxWklka2lWVVdIN1RxV29jcXpjMHJBNGFFcGZGenRCaGljNVZDWmJJcTM3ZVFBNEF2bEUwSFp6UklaWU9idF9tOVUzVDlTNXk4cEFJdXdwMXE0NVRhQjZMNmhzMVJwRXNFSQ?oc=5)
+
+---
+
 ### [A measuring tape could help flag insulin resistance before heart disease strikes - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkR1UTV4NEd6UEdBdmdPSkp3RlhUclZYeTlFRThzaXVoUkJQZkZRT2gzR0lSbGZ1NjBTc25uUEFHYW5HbE40eGpTczFBMk52LVhLMnkwSUNkQllVbjE3TlFLMVp0WXRGdFIxM05WdjNFS0NURFlpRTN4dzBVakFqZ1BKZ1R0QkV4SU40SWJoNXdNLXBneHV3YU1INlpucGRUdG5VbE9VWXdBWUdXRldlVTBvRDI5MHlVRHktLThyaWPSAcABQVVfeXFMT1pEdVE1eDRHelBHQXZnT0pKd0ZYVHJWWHk5RUU4c2l1aFJCUGZGUU9oM0dJUmxmdTYwU3NublBBR2FuR2xONHhqU3MxQTJOdi1YSzJ5MElDZEJZVW4xN05RSzFadFl0RnRSMTNOVnYzRUtDVERZaUUzeHcwVWpBamdQSmdUdEJFeElONEliaDV3TS1wZ3h1d2FNSDZabnBkVHRuVWxPVVl3QVlHV0ZXZVUwb0QyOTB5VUR5LS04cmlj?oc=5)
 
 2026-12-10 <span class="news-indication-tag">heart disease</span>
@@ -136,6 +156,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTXFmT2RUUl
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Global Agriculture](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHRjN0pHWnZNSl9zOGI0WFlCb1ZmSXk1WDJHZWNRWjZDamJ3NlhYamsyd0dydU50eE9FNWxTeTZ3b1ViZW9OOTRLYmNPajh1eC16eHJ0R0tObUxEOGpwbGM5NGpRRXhfSWltdUxqX0dQVzN4aDdMMV9qSVVoeG9RZmJXdUNweUlXeVV3VzEtRzNuUENNZ1RkSUtUNEh3SEhOYnM3T21ZVUFtRWFoXzN4TlhwTmUwRjJsbmc?oc=5)
+
+---
+
+### [Two Psoriasis Therapies Linked to Fewer Cardiovascular Events](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVFhXck4xZzhPd3lGXzdlek8xQXpHVndMeEJaWHNERFJaalJ1TlBhYlhPckxqQUhUb0IxMmRvUGNrY1ptcFZDRkhFb3FnamthX1RrWWRrVmR1SjBFb1RaOHQ2WVgwUk9oQm1wVXZha1hfQ01zYmxVcnNkc2p0WnlVZ21uZ0FVSmNtb3lEMzB5T3R6V0hsWUVyNE10dlhsTnBRbW9oZTFIM05DdWh3RV90SlhUSElubTBuYXMzd3o3bVcxQmM4aHhSRHBnV2hoOHk2dWxEQ2JRRGI3VVQyQTVuRGZn?oc=5)
-
----
-
-### [Your heart disease risk may start building decades earlier than you think](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
-
----
-
-### [GLP-1s Linked to Cardiac Recovery in HFrEF With Obesity](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJxek1WNWZQV1I3TUh1MFdTbzZZM3h1M1lBRklwZnc4NzRfa2lMeDd0MllfM1dwQkdwRlZ1VTRlNFZVUU9SZktrOUl5MDM2bkR4QjdYTGo2MFVFUFgwSm1JZm9idzNPeWhhdy1SeTI4T3EweXFfVlk1dGtjSUp3dUlfeGFSU0F2Q0Mya2kxMVRSQ2pXcVF3?oc=5)
-
-2026-11-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJxek1WNWZQV1I3TUh1MFdTbzZZM3h1M1lBRklwZnc4NzRfa2lMeDd0MllfM1dwQkdwRlZ1VTRlNFZVUU9SZktrOUl5MDM2bkR4QjdYTGo2MFVFUFgwSm1JZm9idzNPeWhhdy1SeTI4T3EweXFfVlk1dGtjSUp3dUlfeGFSU0F2Q0Mya2kxMVRSQ2pXcVF3?oc=5)
-
----
-
-### [Lung health beyond smoking: The everyday risks we often overlook - The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWFUZERoV1F0eXRlMHQ0Rml2XzhqUGx3MC1XV3cxR0hJd0RCT2ZDSHJRUjZnNXJHNm1LNmVXMjgzNUlJWEZXX29LaUs5VF93N25FYWlITERlc09SckFzdnYxMlRlNFZWMFdEOEpZaDVxOWhqMEJhZGlwdXpQWURHTGNzN1pFOGd3czZaUmRab0ltZEFEaVpNUVJ4QnNVN19yWjA3aXRTUkN3MmxYaThaUEJ2cTBYY1p0d3A0TjFqNTlIRzdSMndXRk9yd9IB0wFBVV95cUxNMnhZUzBhd05yd3JDdHlrdmtpUnVfeWs2cVJ0bUR2U1duTmV1bVZTWjN1SWNkem00YWQ2SGl1YmROUTFoeS1Oai16YnBGQUFTelQ1MkRMX3BVcTlfalBtTFJIdkJhd3AzbXZ4U3FPUGduRkpGMmF3eDNJY3NpQXZtLVBGTFQ4VlA2MklnVnN6STBGOFpZSG9ReWZKVG41MWVxd2xKUmRSN3ZWdlU3MnRKcHcxLVc4VzYtX2JTU3lSdERnSlJWQXYweS1qeUF0eVhKSkww?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWFUZERoV1F0eXRlMHQ0Rml2XzhqUGx3MC1XV3cxR0hJd0RCT2ZDSHJRUjZnNXJHNm1LNmVXMjgzNUlJWEZXX29LaUs5VF93N25FYWlITERlc09SckFzdnYxMlRlNFZWMFdEOEpZaDVxOWhqMEJhZGlwdXpQWURHTGNzN1pFOGd3czZaUmRab0ltZEFEaVpNUVJ4QnNVN19yWjA3aXRTUkN3MmxYaThaUEJ2cTBYY1p0d3A0TjFqNTlIRzdSMndXRk9yd9IB0wFBVV95cUxNMnhZUzBhd05yd3JDdHlrdmtpUnVfeWs2cVJ0bUR2U1duTmV1bVZTWjN1SWNkem00YWQ2SGl1YmROUTFoeS1Oai16YnBGQUFTelQ1MkRMX3BVcTlfalBtTFJIdkJhd3AzbXZ4U3FPUGduRkpGMmF3eDNJY3NpQXZtLVBGTFQ4VlA2MklnVnN6STBGOFpZSG9ReWZKVG41MWVxd2xKUmRSN3ZWdlU3MnRKcHcxLVc4VzYtX2JTU3lSdERnSlJWQXYweS1qeUF0eVhKSkww?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 7 articles, 4 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 9 articles, 4 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Reframing dry eye management: A Demodex-first approach - Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+2026-12-10
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+---
+
+### [Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal - Investing.com India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlZMLTRVVE53S2FxUXhUbVpQd3VqVzFhbkhROHNNbkdMZGp3N2Z6MGNUbHJKbkNzTGc1dGNFcS1iSDlCanFaWUl2RHZabnp6cllSZ09Jc21xWkhmUk51M0NJX2lwRGRqeWIzQldGdmZqX21MVTRxdGUzZDYtb3VxaTVzZk9IWHM3V0xwSEtITGp0YUM3bW94ekp5a3d5OTRXbEFUM3JEZWtBMDNDTTlMNzk1OFRfOUJEaE5TcWRJLUZERU8tbmhDQm5tWVpNSDlOR0liaGpMcDUxcGJMZnc?oc=5)
+
+2026-12-09
+
+Source: [Investing.com India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlZMLTRVVE53S2FxUXhUbVpQd3VqVzFhbkhROHNNbkdMZGp3N2Z6MGNUbHJKbkNzTGc1dGNFcS1iSDlCanFaWUl2RHZabnp6cllSZ09Jc21xWkhmUk51M0NJX2lwRGRqeWIzQldGdmZqX21MVTRxdGUzZDYtb3VxaTVzZk9IWHM3V0xwSEtITGp0YUM3bW94ekp5a3d5OTRXbEFUM3JEZWtBMDNDTTlMNzk1OFRfOUJEaE5TcWRJLUZERU8tbmhDQm5tWVpNSDlOR0liaGpMcDUxcGJMZnc?oc=5)
+
+---
 
 ### [Over Half of Indonesian Community Survey Participants Report Symptomatic Dry Eye](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
 

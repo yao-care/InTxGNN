@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [IL-23 Inhibitors Associated With Increased Cardiovascular Risk in Psoriasis and PsA in French Study - HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
+
+---
+
+### [Two Psoriasis Therapies Linked to Fewer Cardiovascular Events](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
 
 ---
 

@@ -42,6 +42,66 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 
 ## Related News (50)
 
+### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+---
+
+### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+---
+
+### [Eating Too Much Sugar? These 5 Daily Habits Could Put Your Liver At Risk](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
+
+---
+
+### [Insights into the Gestational Diabetes Market Emphasize Important Segments and Regional Expansion](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLW9MMWxUdFFkN3k0Z25aRVRvelRtbHJ3NWM3cFdvd2dNdVJVQTR1ZFNQMExLdmtFWVZsYWlhOWx0cUhtR21xWUd0U00zUFNyMzBJZmFKRm9hcnc1cm1OWlZFeHF3dE4ya1d6Yy1PcDdUMW9SZU5XbXk1UTBoVXVMQmw2QldqTXdRNTdncGh3ckExdmN4SkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLW9MMWxUdFFkN3k0Z25aRVRvelRtbHJ3NWM3cFdvd2dNdVJVQTR1ZFNQMExLdmtFWVZsYWlhOWx0cUhtR21xWUd0U00zUFNyMzBJZmFKRm9hcnc1cm1OWlZFeHF3dE4ya1d6Yy1PcDdUMW9SZU5XbXk1UTBoVXVMQmw2QldqTXdRNTdncGh3ckExdmN4SkE?oc=5)
+
+---
+
+### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
+
+---
+
+### [Are sugar-free foods really healthy? Why does informed consumer choice matter for better transparency](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWJldHowcGxNNEtDNmJNX1MtNmpVX05CS3RTcEJjQjh0XzR5ZmEyck1BMHZwMjBiY2ZxYnF0eElWWlcwTU5qTFVoQWZheE1fMzFkVTM5RDhnS211eXVjRi1sZXBBTl9rdGdLeGNJeUMxd0U3dFRrd2x3QVZ3eExCOWQwNDJLM0JGai0wQlYwODNxSGk2V3JBN3owaW9ITzlKMjE5bW42LWxLV0RIM2p5dzJkdGVlb3Ywc2E2eWVUZHZFYS1qQWJLR0otbjRfa2E2UTJwUi1DYWlYdmdzS3VIa2xwMNIB6AFBVV95cUxNWjJUZWdWeC0wUEZVSjgxWW5oc1pBMmVJcVJsSkpXTVA4RWlMQUk1TUtFbE8xZ3czeDVDblF5TWt6X1Vrd0h0NVkyWml5YmZ5eXk2dUh2cnJIenRSalgxUlJyUXoxd2NVZDhiQzFla0ZmZE8zVUM5a0pEQmNYN1BhMW9TRzV5WXNzU3l3bW4xWFZDREI0Q2ZVLXJkNEJDb0NFYzdHLXNtOGctX004R282U0M2cUxsVlcwb19la21QTkVDNGd3UWZLN2FuYkhqckhmOExQM3lsb0V3S09xcndwcnRCTzlwbzk2?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [WION](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWJldHowcGxNNEtDNmJNX1MtNmpVX05CS3RTcEJjQjh0XzR5ZmEyck1BMHZwMjBiY2ZxYnF0eElWWlcwTU5qTFVoQWZheE1fMzFkVTM5RDhnS211eXVjRi1sZXBBTl9rdGdLeGNJeUMxd0U3dFRrd2x3QVZ3eExCOWQwNDJLM0JGai0wQlYwODNxSGk2V3JBN3owaW9ITzlKMjE5bW42LWxLV0RIM2p5dzJkdGVlb3Ywc2E2eWVUZHZFYS1qQWJLR0otbjRfa2E2UTJwUi1DYWlYdmdzS3VIa2xwMNIB6AFBVV95cUxNWjJUZWdWeC0wUEZVSjgxWW5oc1pBMmVJcVJsSkpXTVA4RWlMQUk1TUtFbE8xZ3czeDVDblF5TWt6X1Vrd0h0NVkyWml5YmZ5eXk2dUh2cnJIenRSalgxUlJyUXoxd2NVZDhiQzFla0ZmZE8zVUM5a0pEQmNYN1BhMW9TRzV5WXNzU3l3bW4xWFZDREI0Q2ZVLXJkNEJDb0NFYzdHLXNtOGctX004R282U0M2cUxsVlcwb19la21QTkVDNGd3UWZLN2FuYkhqckhmOExQM3lsb0V3S09xcndwcnRCTzlwbzk2?oc=5)
+
+---
+
 ### [Diabetes, preterm birth, heart attack: new Canadian report brings together the evidence potentially linking oral health to major health concerns - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N1c1NWd2ViZ0pTZ0VzLVA4WHYyT2JYNXBIbjlvaHdLc1RHRGVIaElvZFpHeWNXUkJmSWc2QVUyaFdrRnZ2eEw2bkp5Z1o1WmdyQ0xENkRjUUlqdnoxZ2F0WmtTdUNtSWFZMmZRLTIxVjdlSzMyamdmOUQ0V1RtckVsY2E3OWUteFdQTVNHbFBnR0xGZFQ0WkhRS3Y?oc=5)
 
 2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span>
@@ -479,66 +539,6 @@ Source: [News Mobile](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTDB6c
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Netmeds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkxpQUxDOHdfRnQ2WVB0aTZFNUJRNU9FSFp2ZWZ1NjRxckhJVzdybEUtVV94UnlTdE1mVlZ4dEZEdHRmYnJKQnpoZEI4VHZaQ3BoYjdMRlJaOWVCYTNfdzBZU0ZBVDk1aWtNaW40N3NtM19UemMxYlFtdURrLUEwUEtjZ3JyV1BaTmVRZW00MVcyNGF5VWwxcV8tTzRxeUVsUGV2bEdGUkFTQ1JndVY2T0dCUWRBX0gxVXNfS2NDNktDLUJOSTgySXdBa29UTDVVRVFjRHNLWQ?oc=5)
-
----
-
-### [Madhav Netralaya marks World Diabetes Day - The Hitavada](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXFVSEl0VnZnZjZSbTVkU0U3QXhyTEttYlN4VkxPRHp1RUVFdHdtVUh6X1ZVanVHUjBZY2loc1FEeDFfcHViYy1jRzJ2LTQ3OENYMzJSX1YxUXFBWGlyTWFwOUVsQkNvZGlqeGd0VUpGdmQ0XzB1bVJHa25EdzBPM0xfZk1hSHZNcDVZbGZYZzU5Sk9WaXc?oc=5)
-
-2026-11-19 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Hitavada](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXFVSEl0VnZnZjZSbTVkU0U3QXhyTEttYlN4VkxPRHp1RUVFdHdtVUh6X1ZVanVHUjBZY2loc1FEeDFfcHViYy1jRzJ2LTQ3OENYMzJSX1YxUXFBWGlyTWFwOUVsQkNvZGlqeGd0VUpGdmQ0XzB1bVJHa25EdzBPM0xfZk1hSHZNcDVZbGZYZzU5Sk9WaXc?oc=5)
-
----
-
-### [Associations between circulating neuregulin 4 and diabetic retinopathy in patients with type 2 diabetes mellitus: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
-
-2026-11-19 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
-
----
-
-### [The Silent Cancer: From Late Diagnosis to New Hope”](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2E5QmlnMkpqWGcwUmJtZy1vRmVxV3RlQndzdlBnM2pxNTkwUVY4TnZPazhySU1QUWtzSlpMQWpQTUJORWo4N09wYUZGcC00M0xIYmZ4NC1NY3l4MUJkYURqM3BkYVpRS2tXY21pTTNhQnk0eGhQLTBpZXlURFJhdWF1UUFVQVFPWlhWMFROeWttY1p0WjVN0gGXAUFVX3lxTFBXYTlCaWcySmpYZzBSYm1nLW9GZXFXdGVCd3N2UGczanE1OTBRVjhOdk9rOHJJTVBRa3NKWkxBalBNQk5Fajg3T3BhRkZwLTQzTEhiZng0LU1jeXgxQmRhRGozcGRhWlFLa1djbWlNM2FCeTR4aFAtMGlleVREUmF1YXVRQVVBUU9aWFYwVE55a21jWnRaNU0?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [TheWire.in](https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2E5QmlnMkpqWGcwUmJtZy1vRmVxV3RlQndzdlBnM2pxNTkwUVY4TnZPazhySU1QUWtzSlpMQWpQTUJORWo4N09wYUZGcC00M0xIYmZ4NC1NY3l4MUJkYURqM3BkYVpRS2tXY21pTTNhQnk0eGhQLTBpZXlURFJhdWF1UUFVQVFPWlhWMFROeWttY1p0WjVN0gGXAUFVX3lxTFBXYTlCaWcySmpYZzBSYm1nLW9GZXFXdGVCd3N2UGczanE1OTBRVjhOdk9rOHJJTVBRa3NKWkxBalBNQk5Fajg3T3BhRkZwLTQzTEhiZng0LU1jeXgxQmRhRGozcGRhWlFLa1djbWlNM2FCeTR4aFAtMGlleVREUmF1YXVRQVVBUU9aWFYwVE55a21jWnRaNU0?oc=5)
-
----
-
-### [The Silent Cancer: From Late Diagnosis to New Hope”](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWp5RFJaVVJNTURzTmgyb2xMSU9iMmFNMHVSV0VMMm53OTYwZ2d2bGVfc21BeEpQNjNld2FMM1NuWHA1YTRHWGtxMC1VMG9CT2lpQ3k5ZzBULUhQV05yYk9HOURzZHRxZTZ4dUVrVHZCU1NIWFVvWHZuRVFPZHF0VmdkSkxSUFJvWEktNkt6MVpod9IBlwFBVV95cUxQV2E5QmlnMkpqWGcwUmJtZy1vRmVxV3RlQndzdlBnM2pxNTkwUVY4TnZPazhySU1QUWtzSlpMQWpQTUJORWo4N09wYUZGcC00M0xIYmZ4NC1NY3l4MUJkYURqM3BkYVpRS2tXY21pTTNhQnk0eGhQLTBpZXlURFJhdWF1UUFVQVFPWlhWMFROeWttY1p0WjVN?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [TheWire.in](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWp5RFJaVVJNTURzTmgyb2xMSU9iMmFNMHVSV0VMMm53OTYwZ2d2bGVfc21BeEpQNjNld2FMM1NuWHA1YTRHWGtxMC1VMG9CT2lpQ3k5ZzBULUhQV05yYk9HOURzZHRxZTZ4dUVrVHZCU1NIWFVvWHZuRVFPZHF0VmdkSkxSUFJvWEktNkt6MVpod9IBlwFBVV95cUxQV2E5QmlnMkpqWGcwUmJtZy1vRmVxV3RlQndzdlBnM2pxNTkwUVY4TnZPazhySU1QUWtzSlpMQWpQTUJORWo4N09wYUZGcC00M0xIYmZ4NC1NY3l4MUJkYURqM3BkYVpRS2tXY21pTTNhQnk0eGhQLTBpZXlURFJhdWF1UUFVQVFPWlhWMFROeWttY1p0WjVN?oc=5)
-
----
-
-### [Retinal screening, healthy diet and exercise can keep 'silent thief of eyesight' at bay](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc1NudERjWkdhRWxnTEl0ZzA2MDM2MXlIdG90VzFMekhoLWtqVVEyOEt1WHhvZS1nWnhCaTRHN1IycWpickE3VTdfVERxTktPVGE2ckw4OUUzZHU1X2U3RXhnYzZyY0RhcmFaeUpvckNxbmtWRzhZQktlZHBuYmhfUjEwT05pYmlJNThtNGE3V2JWR3RBbmtiREs3c0xxcDZYV2ExWGN3YkhRLTNBUVRaNzE5Z3hvdm9qUWRIMTUxZXBNMm8?oc=5)
-
-2026-11-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [theherald.co.za](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc1NudERjWkdhRWxnTEl0ZzA2MDM2MXlIdG90VzFMekhoLWtqVVEyOEt1WHhvZS1nWnhCaTRHN1IycWpickE3VTdfVERxTktPVGE2ckw4OUUzZHU1X2U3RXhnYzZyY0RhcmFaeUpvckNxbmtWRzhZQktlZHBuYmhfUjEwT05pYmlJNThtNGE3V2JWR3RBbmtiREs3c0xxcDZYV2ExWGN3YkhRLTNBUVRaNzE5Z3hvdm9qUWRIMTUxZXBNMm8?oc=5)
-
----
-
-### [Winter and diabetes: How cold weather can disrupt blood sugar, circulation and foot health in older adults - The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
-
-2026-11-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3ZKZUx5eE4zOWgyV210OFNGQ0NpT1k2T3dtR2NSNUZEd0l5a2JVbUkyU2xwa3J6eXljODFSVEhzUWc3Y0dxc1lXWXBVZzJMX0Fla3Y5endHMEVkSTBTbTZTVC15amo4bmo1OWo5aWM4MjhVNl84eEJSY3RtUlp4S09uTUNBMktpYVllMlI0U0Y3SmxxOFJkS2QzZmoyOWQ3ZGhsb2tyM0E3dlVDRVB2OWRiRktSbVJ2YTVYbTBwQlQ4cy1WZzZjdzVxeG44b2toelU2WjhpMVFRQU5YbGdNQUs5WExodTNDWmhXX0MtUHFxOFJ0ZkJBWXhhMDluRGF3WHfSAYoCQVVfeXFMT0l6TFRhMmd2NzlKVVR4LVRxMENFdFpJZENCUkloWEotZzFCeFV1ZU42dVJVVmQzcWpXNGpiZE9BR1VYQU1EZVpzSWJXdWRYalVvMzd1cDNRY2tBMzB3SFA5czkwck54Zm4wRHp3Y3QtMERtR3hwRElodkxyYnhNQVR0akZhSHhwMVVlZFM5SWx4WmhNRm9GNDJ4LXFiNkJsZU9RaFFIdllsVEhIWG1VUVViWmFmb2lPVFJmSnUtbmdsaEIzMmw4elQ4dDJxOExkZnY1UmVPR0JFMTF0Vy13bG04VngwRlNiNFU2MEJDanlQQUh0YUw2VTRSVWxqWWRKMkRldEhCNDU0bmc?oc=5)
 
 ---
 

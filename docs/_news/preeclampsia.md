@@ -3,9 +3,9 @@ layout: default
 title: "preeclampsia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about preeclampsia. 4 articles, 1 related drugs."
+description: "Health news about preeclampsia. 3 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # preeclampsia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about preeclampsia?">
-<strong>preeclampsia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>preeclampsia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “preeclampsia” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
@@ -53,14 +53,6 @@ Source: [KATV](https://news.google.com/rss/articles/CBMijwJBVV95cUxOakxIZzljZGpj
 2026-12-03
 
 Source: [People.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanNKUWw5N0Y1c3ZfSW1xeHBneV8yendWMDN4bFdTTnhzZnROUzkwUTA1cVA3b2JPdGdIbVpmaDhnMzZZaFNvc0d6bWF0UE1NdWNPdGRrR1hZU3k1ZVd2b1piNkxySktaQVd1M1pSbDZUTV80TUxyRDhGVlVPMzBreDdYS1ZWMktB?oc=5)
-
----
-
-### [Postpartum Screening Reveals Cardiovascular and Kidney Risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
-
-2026-11-10
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXZCd3FObWNZdTF0aklGWHlYaFBYZWZUU1M5S3NiWGZGX1JZQk90SVNCbGJZTkZ1NGtZOGdHWlR1Sy1XcndfX2Niam9UUktwajFLdHZNLXR2OEtPYWRadDlCWXphQ1R3S0lsV0Y1c2pBTmtMdTV3MFlsQTNNcXBlbDJQNlJ2ZUZFT3JZLTJvUXRwOThpN0lNS3pvYnk4dVVtRHpOMXUzSQ?oc=5)
 
 ---
 

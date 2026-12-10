@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,43 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <li>apocrine adenosis of breast</li>
 <li>AIDS related complex</li>
 <li>congenital human immunodeficiency virus</li>
-<li>benign mammary dysplasia</li>
+<li class="indication-matched">benign mammary dysplasia<span class="indication-tag">📰 fibrocystic breast</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (40)
+
+### [Red Ribbon Club organises Poster-Making Activity to Mark World AIDS Day - Early Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBNWThrLXJYUVFjTjRrY3dQdFJLY1E1NGdBWURPWDQxOEY2WmpPTGVucERNcFQxbjVRZHdZbHRmLVozSG1RZWtTVEJmOTZsQi1WanFVNkpMRkthMkRrOEhmUEZOMU5BUXdXeG1jTHF4OWZUNzBnRUhLbktkYjRrZml2X0tGOWFZM3BCbXRRTzFqM3VtUGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Early Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVBNWThrLXJYUVFjTjRrY3dQdFJLY1E1NGdBWURPWDQxOEY2WmpPTGVucERNcFQxbjVRZHdZbHRmLVozSG1RZWtTVEJmOTZsQi1WanFVNkpMRkthMkRrOEhmUEZOMU5BUXdXeG1jTHF4OWZUNzBnRUhLbktkYjRrZml2X0tGOWFZM3BCbXRRTzFqM3VtUGc?oc=5)
+
+---
+
+### [Fibrocystic Breast Condition Market Analysis Highlights Industry Expansion and Potential Opportunities](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVhaDU3NDFuSFZvNTBtZER1aUFudWZOTzY4bmUtLVZSMk5adWtidFJsSE5WTjI0OE1OaUk1TzNrN0l0bmZEdWdGMmFObDJnQ2k5Z1ZMZWQ3WXNUc3U1aHNPSlk1bFY2ZmZxLUZkZ1JUNE8tUlplc0NxSXJ1N1pWdEFobG83cUw3M3JpQnV5b1ZlVTdpYkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibrocystic breast</span>
+
+<span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVhaDU3NDFuSFZvNTBtZER1aUFudWZOTzY4bmUtLVZSMk5adWtidFJsSE5WTjI0OE1OaUk1TzNrN0l0bmZEdWdGMmFObDJnQ2k5Z1ZMZWQ3WXNUc3U1aHNPSlk1bFY2ZmZxLUZkZ1JUNE8tUlplc0NxSXJ1N1pWdEFobG83cUw3M3JpQnV5b1ZlVTdpYkE?oc=5)
+
+---
+
+### [Parkinson’s disease: A change in brain implant settings helps patients walk better - The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">parkinson's</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
+
+---
 
 ### [“Nothing left in my bag”: The impact of US aid cuts on Malawi’s HIV front line - The New Humanitarian](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTBMeUdVWFZmYzZvY0dMamVQRVVIaDhuSlktQ01Ud284NUlyQlpJNlBZamRmLUxwR2tyaFVxR2NEV0VkWWJGVTJSOHdPVHVncGJlRjcxdWV4NFoydnpJRjM2bm1KcWtRLVdjM1k1djU5ODRDQldEQmJ4a2Iza1liQVFxcmRuSDNUVk1MYThyb1RNcFdjdEkya2lQaVlwVE5YS3lKaVBJUlNyOGRpdTIzdWowY0wwd1hkTHhQZg?oc=5)
 
@@ -161,6 +191,16 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTk44S1NReGN4V1hRODlpcHlieThCbEhsRzF3T2pfbXZTT1V0Z0dtb1MxcHdvdEt4MFE5MkN2RUl1cFk5ZkNvQmVZXzgzeWQyRlE0bnA5ODgzNnNJOExRdlhzdi13cDVEaXZLVGs1eGYxTmtMOVhZSEEySXVYbjYyN2dzNm43MlhJZzNfV2JqTGE4ckU5M0t2Z1RlRVZzWTJMLTRrVlQzZHBiVXl2ZWhwM2N2akZrV2xfS0ZIVmswVlhRQ1dWa005UVJzcUQ1eUdDbzV5dGtvRU1EX0NJU1NnTjVJcGdMUTFEUnI2ejJqT09vN3BaWGfSAfsBQVVfeXFMTUhnS0VnTzNrVHBIMkhSZG9NUlVkQ0xMaVJUZDRHZGlyVFlqS0QxbGExcDhwLUdMcXN6Ti1QZ2NwWGZOV0JpNVI4ZERybFB3SU01dUd1MGY0a2FQRGZURG16TE1OVVRSUmVkaUlMSGFUM1pPLXRUZVFORmwzS3NTQnNkdVQwaEh3M0dscHo1cDJKelJsWDh5eDVYNTVSTUo2SGlLSXVib3J1Zllsd1BLX2d3eDgyX0JZYzFEX2k0X3UxbnhOOU16Y1VVS0tXbnk3UXgwbEF2OGx4dXdoS011cERQdGppaVMyeEY0ckJPZm5YelFEdGpKaFk1RDg?oc=5)
+
+---
+
+### [The Fibrocystic Breast Condition Market is projected to experience robust growth at a 5.8% CAGR through 2030. - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">fibrocystic breast</span>
+
+<span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
 
 ---
 

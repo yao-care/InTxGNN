@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,23 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <li>thrombophilia</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>breast fibrocystic disease</li>
-<li>benign mammary dysplasia</li>
+<li class="indication-matched">benign mammary dysplasia<span class="indication-tag">📰 fibrocystic breast</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Fibrocystic Breast Condition Market Analysis Highlights Industry Expansion and Potential Opportunities](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVhaDU3NDFuSFZvNTBtZER1aUFudWZOTzY4bmUtLVZSMk5adWtidFJsSE5WTjI0OE1OaUk1TzNrN0l0bmZEdWdGMmFObDJnQ2k5Z1ZMZWQ3WXNUc3U1aHNPSlk1bFY2ZmZxLUZkZ1JUNE8tUlplc0NxSXJ1N1pWdEFobG83cUw3M3JpQnV5b1ZlVTdpYkE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">fibrocystic breast</span>
+
+<span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVhaDU3NDFuSFZvNTBtZER1aUFudWZOTzY4bmUtLVZSMk5adWtidFJsSE5WTjI0OE1OaUk1TzNrN0l0bmZEdWdGMmFObDJnQ2k5Z1ZMZWQ3WXNUc3U1aHNPSlk1bFY2ZmZxLUZkZ1JUNE8tUlplc0NxSXJ1N1pWdEFobG83cUw3M3JpQnV5b1ZlVTdpYkE?oc=5)
+
+---
 
 ### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
 
@@ -188,6 +198,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVv
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
+
+---
+
+### [The Fibrocystic Breast Condition Market is projected to experience robust growth at a 5.8% CAGR through 2030. - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">fibrocystic breast</span>
+
+<span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 13 articles, 5 related drugs."
+description: "Health news about tuberculosis. 15 articles, 5 related drugs."
 permalink: /news/tuberculosis/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Outbreak of Mycobacterium bovis tuberculosis associated with travel to Taourirt, Morocco, 2025 to 2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3Rfb2FORUpmOXJpNFBseHpteEx5clptMnhybmNESDYzaWFfdk5ScXNqRnZWTExQWm04Z0pBaHMzdTNUZTc3ZFo2emhTXzRCdEFNdjZpMmsxSnVqT3B2Si15RjVBWE9waXhBbXZPS1U2OW04dThhV3NDcEtmWkV1Njl4dFc2MHc?oc=5)
+
+2026-12-10
+
+Source: [Eurosurveillance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3Rfb2FORUpmOXJpNFBseHpteEx5clptMnhybmNESDYzaWFfdk5ScXNqRnZWTExQWm04Z0pBaHMzdTNUZTc3ZFo2emhTXzRCdEFNdjZpMmsxSnVqT3B2Si15RjVBWE9waXhBbXZPS1U2OW04dThhV3NDcEtmWkV1Njl4dFc2MHc?oc=5)
+
+---
+
+### [India Pushes For Equitable Access To Next Gen TB Vaccines - BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWFQc2ZxSGtSci04bWdGc2dJQmJWRl9Mb1ZEbXptNDlwVUVoUDgxWFlDRHZGdFdBTGdCWV9oOWNpZXpwYzlzT1NnaXdPckxLNGJYeUx1OVhLdlBvYV9lUW5JZmVZbGFFeXU1RFJWSWdRQ3FoOWFHWnpiZ0pPTlFLYllUZkdLdW9ocTYwdHBCa1Y3YklIVWxJVWIybzlSS1RrUENzMFQ4OUVSdw?oc=5)
+
+2026-12-10
+
+Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWFQc2ZxSGtSci04bWdGc2dJQmJWRl9Mb1ZEbXptNDlwVUVoUDgxWFlDRHZGdFdBTGdCWV9oOWNpZXpwYzlzT1NnaXdPckxLNGJYeUx1OVhLdlBvYV9lUW5JZmVZbGFFeXU1RFJWSWdRQ3FoOWFHWnpiZ0pPTlFLYllUZkdLdW9ocTYwdHBCa1Y3YklIVWxJVWIybzlSS1RrUENzMFQ4OUVSdw?oc=5)
+
+---
 
 ### [Bharat Biotech plans Phase III trial of tuberculosis vaccine in India - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45c2pmblJrUjRRVXk1MnlHNGx4RVNWLVhmWWU3MlN1Sk8xenNod1U5bmJYQlhBa0szNUdWUFg1S3hyRE5JUkc3dWQzdW5Bb3lMTWNB?oc=5)
 

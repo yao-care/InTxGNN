@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tramadol. 9 predicted indications."
 permalink: /news/tramadol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-10
 ---
 
 # Tramadol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Tramadol?">
-<strong>Tramadol</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Tramadol</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Tramadol with the latest hea
 <p><a href="{{ '/drugs/tramadol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [An exploratory explainable model of seizure risk after acute tramadol poisoning](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wcy1MZF9ydkZSeDdyZ3J4UmFOcHN1QVpRVVlyYlZfZXJJYWZkdU5oUmJlWlUyZl9VSXdWRXFlZGRuQjQ4YlFNNTdrQ0NyZkl6Ql9TdXVVMy1HWDMwRlFr?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Tramadol</span>
+
+<span class="news-basis">Link: “tramadol” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wcy1MZF9ydkZSeDdyZ3J4UmFOcHN1QVpRVVlyYlZfZXJJYWZkdU5oUmJlWlUyZl9VSXdWRXFlZGRuQjQ4YlFNNTdrQ0NyZkl6Ql9TdXVVMy1HWDMwRlFr?oc=5)
+
+---
 
 ### [Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
 
