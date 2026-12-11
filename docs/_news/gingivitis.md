@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "gum disease (gingivitis) News"
+title: "bleeding gums (gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (gingivitis). 2 articles, 1 related drugs."
+description: "Health news about bleeding gums (gingivitis). 7 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
-# gum disease (gingivitis) News
+# bleeding gums (gingivitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about gum disease (gingivitis)?">
-<strong>gum disease (gingivitis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about bleeding gums (gingivitis)?">
+<strong>bleeding gums (gingivitis)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “gum disease” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bleeding gums” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,53 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (7)
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-11
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+---
+
+### [From bleeding gums to jaw pain – dental lasers can help!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+2026-12-11
+
+Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+---
+
+### [Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+2026-12-10
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - Kitsap Sun](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR1c0VGpUUEFnVnJMSlVGR2pEMGpTbHhIbDJqNHVwSklocS1HLThMMEFjRTc2WGphUXpyVzZTUFJBYldpMHZ0YXRMY0xRV25KZTZsU0VzSVFXNDZsd0lCcExZSWFzMEJmTzJqRThMT1NYM2dTRmkxMFBBMHV1bDBsVUZVVFRFUk9TamRHWkp0ZHdJM2F3ZmF1QjdZRjZubFdRSUhpc0ZyeUNrb1ZaaFlKVm1Xc04wTEVxT2M4OTVmTHhiNW9IZzlSY0V0d0lSczhOM2lFQmtLdmNEUVZXYWhBdGlwQQ?oc=5)
+
+2026-12-09
+
+Source: [Kitsap Sun](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR1c0VGpUUEFnVnJMSlVGR2pEMGpTbHhIbDJqNHVwSklocS1HLThMMEFjRTc2WGphUXpyVzZTUFJBYldpMHZ0YXRMY0xRV25KZTZsU0VzSVFXNDZsd0lCcExZSWFzMEJmTzJqRThMT1NYM2dTRmkxMFBBMHV1bDBsVUZVVFRFUk9TamRHWkp0ZHdJM2F3ZmF1QjdZRjZubFdRSUhpc0ZyeUNrb1ZaaFlKVm1Xc04wTEVxT2M4OTVmTHhiNW9IZzlSY0V0d0lSczhOM2lFQmtLdmNEUVZXYWhBdGlwQQ?oc=5)
+
+---
 
 ### [MicroRNA cuts gum disease bone loss in mice, Japanese study finds - Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
 
 2026-12-09
 
 Source: [Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
+
+---
+
+### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+2026-12-06
+
+Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
 
 ---
 

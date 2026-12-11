@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
+
+---
+
+### [From bleeding gums to jaw pain – dental lasers can help!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [expatliving.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0JRdTJIcHBlR1FlS2RpMXo2UDIxa1BRdW5RYUkzOTlsQjdzdjhhUjFoYmIwbVNRUjZpaEhVSVV4TlFNaVBlU25lcC1iYUJjYVYtQmZNMmQyWUZNamJ2ZF9ndTF6SjZSRFppM3FmTDV2YWFpWUsyQWpTUURfVGRWTlhoWF9qRG1SY2dxMUJmcw?oc=5)
+
+---
+
+### [Bleeding Gums While Brushing: An Early Warning Sign of Dental Issues](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG4ycTFqaVlqeDdyeFg1WnhBODNDM2ZpYmhlM193RFFuUTVJd0tPQmdmUDg2eVBjdG9oOUc0a2lpTHF5eUNfdUM4NW1RRTF3QkhZUUZ0Mzl3S1JuVk41VkR4R3drUVZXT0pxbmk4NVE4d1ZwVlQ2RHRPcUg4WXlWcVUzazNRR0U?oc=5)
+
+---
+
+### [Bleeding Gums, Systemic Signal: Cloud-Clone Maps Periodontitis as a Model of Chronic Inflammation - Kitsap Sun](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR1c0VGpUUEFnVnJMSlVGR2pEMGpTbHhIbDJqNHVwSklocS1HLThMMEFjRTc2WGphUXpyVzZTUFJBYldpMHZ0YXRMY0xRV25KZTZsU0VzSVFXNDZsd0lCcExZSWFzMEJmTzJqRThMT1NYM2dTRmkxMFBBMHV1bDBsVUZVVFRFUk9TamRHWkp0ZHdJM2F3ZmF1QjdZRjZubFdRSUhpc0ZyeUNrb1ZaaFlKVm1Xc04wTEVxT2M4OTVmTHhiNW9IZzlSY0V0d0lSczhOM2lFQmtLdmNEUVZXYWhBdGlwQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Kitsap Sun](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR1c0VGpUUEFnVnJMSlVGR2pEMGpTbHhIbDJqNHVwSklocS1HLThMMEFjRTc2WGphUXpyVzZTUFJBYldpMHZ0YXRMY0xRV25KZTZsU0VzSVFXNDZsd0lCcExZSWFzMEJmTzJqRThMT1NYM2dTRmkxMFBBMHV1bDBsVUZVVFRFUk9TamRHWkp0ZHdJM2F3ZmF1QjdZRjZubFdRSUhpc0ZyeUNrb1ZaaFlKVm1Xc04wTEVxT2M4OTVmTHhiNW9IZzlSY0V0d0lSczhOM2lFQmtLdmNEUVZXYWhBdGlwQQ?oc=5)
+
+---
 
 ### [MicroRNA cuts gum disease bone loss in mice, Japanese study finds - Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
 
@@ -50,6 +90,16 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
 
 Source: [Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
+
+---
+
+### [Bleeding Gums and Heart Disease: New Research Strengthens a Connection, but Questions Remain - Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">bleeding gums</span>
+
+<span class="news-basis">Link: “bleeding gums” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Royal Examiner](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tPX0J4aGFvMWNsalRQOVJvQ3BwVTZqZm1KQ09acVJtVzNCbXBoQUo1aEhqN1pCZlBvYm5rbzQyS3cwb21DNmM3Xzh0SXZpMGFvNW5WSEFyRll5eGNfemtoR08xZTFRRHVadVFKSjBjcExzVXZfY2o5UzBiVmZmYWZ6NThoQkJHYWpEZFVuQm42eWxZTmtTc2FtcjdsbGdGNE5VdzhwUHdmMmVwRzhjMkN6SlR4bjdS?oc=5)
 
 ---
 

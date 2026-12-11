@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxofylline. 10 predicted indications."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Doxofylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Doxofylline?">
-<strong>Doxofylline</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Doxofylline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxofylline with the latest 
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Benefit of statins lasts decades for people at risk of heart disease, study finds - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUtOSnFuczRJQmxnMXVqaHlpbVgtQnJ2eVBjVTFobkY2a1ROVDQyb3dJUjRKY3lua0p4cGpPWHVvOTVzYkFuNVZ3Zk1FSTBwRDZteDRBZ1NQTlNLbnQ2d211OTJhQXo4dmxEMTZNUzJDMl9wRWl1dU1VRG1WVjByTHgzald4ZjZtTmU3UVJtcDRKUGIyRDBJQlA3SXl5UTd3S1piZVJlOGN0bzRUWkhFSndjUW12VDV3M1VwTnhqQkNUUER2djhQWjU2YVhSMGUxeFgxNETSAd8BQVVfeXFMTTJIdjZsWVhkaS1ib0xpNTR3MGJ3NnZYaGxQbzFvRUY0ZTdSajdsX1dRQ2NLak5wT0swYkc1T3ZWR3JkUk9JbzZLY2w4ZFk1eFZraHR6RlJMb0t4YWNfbUdscXdoaWRBcU5GLVJMQTUzMjg3blB4b2t0cUtTc1VtblRJaU5PWEhTYXNWaGR1RDNiVGtNWnNZamdWcWZpT0NhVEdPaVNSMVJPb2RhZV9CTXVtZXNvcVBnQVd0YmR0a1Z4c29kS1ZrMWQ4eVJpOVdyZzlRNWRJS1FMVE5WWXhVMA?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUtOSnFuczRJQmxnMXVqaHlpbVgtQnJ2eVBjVTFobkY2a1ROVDQyb3dJUjRKY3lua0p4cGpPWHVvOTVzYkFuNVZ3Zk1FSTBwRDZteDRBZ1NQTlNLbnQ2d211OTJhQXo4dmxEMTZNUzJDMl9wRWl1dU1VRG1WVjByTHgzald4ZjZtTmU3UVJtcDRKUGIyRDBJQlA3SXl5UTd3S1piZVJlOGN0bzRUWkhFSndjUW12VDV3M1VwTnhqQkNUUER2djhQWjU2YVhSMGUxeFgxNETSAd8BQVVfeXFMTTJIdjZsWVhkaS1ib0xpNTR3MGJ3NnZYaGxQbzFvRUY0ZTdSajdsX1dRQ2NLak5wT0swYkc1T3ZWR3JkUk9JbzZLY2w4ZFk1eFZraHR6RlJMb0t4YWNfbUdscXdoaWRBcU5GLVJMQTUzMjg3blB4b2t0cUtTc1VtblRJaU5PWEhTYXNWaGR1RDNiVGtNWnNZamdWcWZpT0NhVEdPaVNSMVJPb2RhZV9CTXVtZXNvcVBnQVd0YmR0a1Z4c29kS1ZrMWQ4eVJpOVdyZzlRNWRJS1FMVE5WWXhVMA?oc=5)
+
+---
 
 ### [Some 'natural' food dyes tied to raised blood pressure and heart disease in new study - Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 27 articles, 4 related drugs."
+description: "Health news about malaria. 29 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Malaria gains under pressure as disease changes and progress slows](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
+
+2026-12-11
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
+
+---
+
+### [Researchers develop new experimental model of relapsing malaria](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
+
+2026-12-11
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
+
+---
 
 ### [Malaria Cases and Deaths Rose in 2025 as Funding Gaps Persisted, WHO Says - MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRllldExWWm5IcUxfc1lIb2NDQzRWUnpzOVZxejhBejAtSWNtS3ZGNHN4MWZBVmhWZ0VrQ2V4SS00bS02Zi1aNnZ4QVlrM0NHS3IzWjdUNWxwMzhEMW9ic2VjSWpGRzBPaU5XQTNGOWR0ZzlTMWVGWFV6Y1NRUi1mSzdPaDQ?oc=5)
 

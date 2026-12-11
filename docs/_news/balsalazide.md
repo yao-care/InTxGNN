@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Balsalazide. 10 predicted indications."
 permalink: /news/balsalazide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Balsalazide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Balsalazide?">
-<strong>Balsalazide</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Balsalazide</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Balsalazide with the latest 
 <p><a href="{{ '/drugs/balsalazide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Ankylosing Spondylitis Clinical Trial Analysis: 20+ Drugs](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+---
 
 ### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
 
@@ -61,6 +71,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
+
+---
+
+### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “inflammatory spondylopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
 
 ---
 

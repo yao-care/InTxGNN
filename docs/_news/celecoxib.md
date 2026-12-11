@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Celecoxib. 7 predicted indications."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Celecoxib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Celecoxib?">
-<strong>Celecoxib</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Celecoxib</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Celecoxib with the latest he
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Ankylosing Spondylitis Clinical Trial Analysis: 20+ Drugs](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → original (approved) indication</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+---
+
+### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+---
 
 ### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 12 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 13 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [AI Models Improve Oral Cancer Classification Accuracy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKUm1TOHNnQzFhbEtNb3ZzRnNIRHYwRnlDZEo4c2QtM3c4ZjA0Q0pKT2p0ODIwN1JSZFBOUEU0T2lKbndZejhrZFFHYkFteWljd0FNN0RBVXEzb3pJZUtYM0NpUE5QWUpMVEVKdHNOdmdkTmttc2ZmOTV0WHBwV2lqeXJ1dER0RGtoN0NDSDVxQWQ4Z0ppV0U?oc=5)
+
+2026-12-11
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKUm1TOHNnQzFhbEtNb3ZzRnNIRHYwRnlDZEo4c2QtM3c4ZjA0Q0pKT2p0ODIwN1JSZFBOUEU0T2lKbndZejhrZFFHYkFteWljd0FNN0RBVXEzb3pJZUtYM0NpUE5QWUpMVEVKdHNOdmdkTmttc2ZmOTV0WHBwV2lqeXJ1dER0RGtoN0NDSDVxQWQ4Z0ppV0U?oc=5)
+
+---
 
 ### [Review maps dual TGF-β signaling and experimental therapies in oral cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFhjTzBkM2VESFNnYkVWOUpQWjhld1QzOXk4S1pscVpJTXJCYWJWMlpFT0U1Y1ZDdV8wV0RlbXhDVXp0N3QwU29RVHhJTnhhX3JOYVZnd1hTSkFtSXp3d3pDb3BOeHgwTTdKUy1BWGI1SjBIV29TdjJFcUZCV21nOGN2Rnc1dnZQNGxvaDVrYnpKUUVCd1ByVnNTV2pCVm9OXy1KQjQzbw?oc=5)
 

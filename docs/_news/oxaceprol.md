@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaceprol. 9 predicted indications."
 permalink: /news/oxaceprol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Oxaceprol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Oxaceprol?">
-<strong>Oxaceprol</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Oxaceprol</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Oxaceprol with the latest he
 <p><a href="{{ '/drugs/oxaceprol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Ankylosing Spondylitis Clinical Trial Analysis: 20+ Drugs](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+---
 
 ### [Plant compound falcarindiol slows osteoarthritis cartilage damage in rats via Nrf2](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "eye pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye pressure (glaucoma). 18 articles, 4 related drugs."
+description: "Health news about eye pressure (glaucoma). 17 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # eye pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about eye pressure (glaucoma)?">
-<strong>eye pressure (glaucoma)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>eye pressure (glaucoma)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “eye pressure” and li
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
 
@@ -175,14 +175,6 @@ Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic
 2026-11-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
-
----
-
-### [A neuro-symbolic framework for cross-hospital glaucoma detection from fundus images](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KcGVzQi1QdDBoOGxzTTZrSDRPNnk1NVlxcEpRRGlzTU50NGthQnJGUFN3eVZRYTJRRWV6YXF3S0QzZHNONlpqbzlFcjlSXzFDZldGZHdsbS1tRVpsa1NBMXFrdkg?oc=5)
-
-2026-11-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KcGVzQi1QdDBoOGxzTTZrSDRPNnk1NVlxcEpRRGlzTU50NGthQnJGUFN3eVZRYTJRRWV6YXF3S0QzZHNONlpqbzlFcjlSXzFDZldGZHdsbS1tRVpsa1NBMXFrdkg?oc=5)
 
 ---
 

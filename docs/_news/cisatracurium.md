@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Prior HDP Tied to Aortic Valve Calcification in Midlife](https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1J1bGlVdnY0VlVaWHpnczN6aGpKMHZTaEtfWksyckt0UVdWcllQWDlZbkVlTGJGRGVrRGlfNlNNVE5manBnd3BVMWE1SzNXWWptV1VfTzBSbktueTFmUUkwS296RFNWaXlMN3A0cHFTeGQ0M0g1aVFMZEt2YUd6TG81eFIwMXNkMjV6M0ZCd1N3dzFkZTlBN3lMYUJLUjFFSFYzNFZSSUt6c0Fm?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1J1bGlVdnY0VlVaWHpnczN6aGpKMHZTaEtfWksyckt0UVdWcllQWDlZbkVlTGJGRGVrRGlfNlNNVE5manBnd3BVMWE1SzNXWWptV1VfTzBSbktueTFmUUkwS296RFNWaXlMN3A0cHFTeGQ0M0g1aVFMZEt2YUd6TG81eFIwMXNkMjV6M0ZCd1N3dzFkZTlBN3lMYUJLUjFFSFYzNFZSSUt6c0Fm?oc=5)
+
+---
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 

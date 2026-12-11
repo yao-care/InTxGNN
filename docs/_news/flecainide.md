@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Flecainide News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Potassium Iodide</span> <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+---
+
+### [Supplemental Breast MRI Cuts Early Detection Failure in AI-Flagged Women](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">AFib</span>
+
+<span class="news-basis">Link: “AFib” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+---
+
+### [ChatGPT spots signs of a mini-stroke from user’s garbled messages - Android Authority](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUEtUOGt3dk4yMzdHeTZ1QXFEeEFiT09kN0cyMFFjeGV5aFFKLXhvQjVYMmp2aDAwTDU5OTJ3M29CWWdDcEQ3SjlPTTVtYUlZNExzQlE5b3d3Ynk0aVpHbzBlRGZiNzQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Android Authority](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUEtUOGt3dk4yMzdHeTZ1QXFEeEFiT09kN0cyMFFjeGV5aFFKLXhvQjVYMmp2aDAwTDU5OTJ3M29CWWdDcEQ3SjlPTTVtYUlZNExzQlE5b3d3Ynk0aVpHbzBlRGZiNzQ?oc=5)
+
+---
+
 ### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -53,6 +83,16 @@ Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDL
 
 ---
 
+### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
+
+---
+
 ### [A man asked ChatGPT for help with his computer, and the chatbot noticed signs of a stroke](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZuZGhDYm9Vdy0xNVV1N2NNX3FEdml5WVhLY283dDNaN3A1TEtxcFk1aHZhVHJxaHB5U2QwT2hvME1weVZ4V0ttdmRmRzB2WGdqbkpjVVZLaEI0em8tNkVr0gFuQVVfeXFMTk5CREVQcWk4NWJqMWJjd0p1M0Q5clZVN2RfbXloUFNsbXV4LVd5dDNSbGR5cmlzbktpSEV1YzJ3LVg1eGRsZHZyaDFvTTI5NFNhMzJDQ19hejMzOURfLVd2d1ZnaTZwaVhlX1lxd1E?oc=5)
 
 2026-12-10 <span class="news-indication-tag">stroke</span>
@@ -60,6 +100,16 @@ Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDL
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Mezha](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZuZGhDYm9Vdy0xNVV1N2NNX3FEdml5WVhLY283dDNaN3A1TEtxcFk1aHZhVHJxaHB5U2QwT2hvME1weVZ4V0ttdmRmRzB2WGdqbkpjVVZLaEI0em8tNkVr0gFuQVVfeXFMTk5CREVQcWk4NWJqMWJjd0p1M0Q5clZVN2RfbXloUFNsbXV4LVd5dDNSbGR5cmlzbktpSEV1YzJ3LVg1eGRsZHZyaDFvTTI5NFNhMzJDQ19hejMzOURfLVd2d1ZnaTZwaVhlX1lxd1E?oc=5)
+
+---
+
+### [Study finds cardiovascular risk factors can emerge decades before heart attacks - India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIx
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbTFXblJlTTFjQ1BPNWd2UVlZMlZqY0EzNjBQdUdkcVE3UWw3MFNEZTAyMURTS3h4Wmw3bFhiTDFtZUYwdHBESGtzbm12cG5fVUEwUGpPTXRjRGhGSkYxbHQwQUxWYWhfYXp2a1VwSHdaTHFnQWFHWGplazZlZExYLVJSbmFPRGRfZTdrY0Q1OWR2Q21tOHpadlRsTC05QWN4eUMyYTRQdHlqdHJpd2ZsM1Noa2duX3RQQkM0X1pjZXBVR2xhY090Z3habFVvZXJlY2tWLTRweHFGWXZYbmtfTndkSldkck5VV2V0Z291cVZXVWhPcGp2TGpZblNURmRTWVgyYjk5U03SAY4CQVVfeXFMTjRqQk94bDlSZEt4cjJjYmI4SjdWRzQtWjJMWnVTY1hadTdLYVN1SmRVVEFtdWl0UG4wMTBxUlBWb2R1TVlUSjBjS3VUbHVGN1lNbFZIRHZ4WXVRbzJqVTk3Z21JYzNaOEVnZF9OY0VjaFRiRUU2b05UYWYyVTFsdG56S2M1N1M5UkQ2N1ZXaDNxTnhjREJaZDhQQ05VRTQtX3hyVFhWLU1YU0FzckJTYS1jZzhPdU96RkhjU2Z1M0RXdmxsRHZXLWFsTUEyVVNyYzk1Zk5DQ3FsNEctZ2pueVpaZHZkQXdtejBnUW5zZ0s4REphTlVtRG5kVXA2NlJtVGpwRmJIeVJtQk5FNXhn?oc=5)
-
----
-
-### [Lung health beyond smoking: The everyday risks we often overlook - The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWFUZERoV1F0eXRlMHQ0Rml2XzhqUGx3MC1XV3cxR0hJd0RCT2ZDSHJRUjZnNXJHNm1LNmVXMjgzNUlJWEZXX29LaUs5VF93N25FYWlITERlc09SckFzdnYxMlRlNFZWMFdEOEpZaDVxOWhqMEJhZGlwdXpQWURHTGNzN1pFOGd3czZaUmRab0ltZEFEaVpNUVJ4QnNVN19yWjA3aXRTUkN3MmxYaThaUEJ2cTBYY1p0d3A0TjFqNTlIRzdSMndXRk9yd9IB0wFBVV95cUxNMnhZUzBhd05yd3JDdHlrdmtpUnVfeWs2cVJ0bUR2U1duTmV1bVZTWjN1SWNkem00YWQ2SGl1YmROUTFoeS1Oai16YnBGQUFTelQ1MkRMX3BVcTlfalBtTFJIdkJhd3AzbXZ4U3FPUGduRkpGMmF3eDNJY3NpQXZtLVBGTFQ4VlA2MklnVnN6STBGOFpZSG9ReWZKVG41MWVxd2xKUmRSN3ZWdlU3MnRKcHcxLVc4VzYtX2JTU3lSdERnSlJWQXYweS1qeUF0eVhKSkww?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWFUZERoV1F0eXRlMHQ0Rml2XzhqUGx3MC1XV3cxR0hJd0RCT2ZDSHJRUjZnNXJHNm1LNmVXMjgzNUlJWEZXX29LaUs5VF93N25FYWlITERlc09SckFzdnYxMlRlNFZWMFdEOEpZaDVxOWhqMEJhZGlwdXpQWURHTGNzN1pFOGd3czZaUmRab0ltZEFEaVpNUVJ4QnNVN19yWjA3aXRTUkN3MmxYaThaUEJ2cTBYY1p0d3A0TjFqNTlIRzdSMndXRk9yd9IB0wFBVV95cUxNMnhZUzBhd05yd3JDdHlrdmtpUnVfeWs2cVJ0bUR2U1duTmV1bVZTWjN1SWNkem00YWQ2SGl1YmROUTFoeS1Oai16YnBGQUFTelQ1MkRMX3BVcTlfalBtTFJIdkJhd3AzbXZ4U3FPUGduRkpGMmF3eDNJY3NpQXZtLVBGTFQ4VlA2MklnVnN6STBGOFpZSG9ReWZKVG41MWVxd2xKUmRSN3ZWdlU3MnRKcHcxLVc4VzYtX2JTU3lSdERnSlJWQXYweS1qeUF0eVhKSkww?oc=5)
-
----
-
-### [Early warning signs predict heart attack and stroke decades ahead](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
-
----
-
-### [Migraine Plus Smoking Tied to Higher Stroke Risk in Women](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnZOVzB4bU1NYzc3R250MkJHc1JEUVRvQjdiNk0tR3BKcG4yZDZxWHA3RU42UHJFUUFQb3J6bGowc2tIVlE4SVlFRC1xQjFObTJzbWo1cE9DekpNRmhsZVJ2VkVuVk9oSGZWRi1WNy1SSVNxSU1BV05OckdTRHVwZmdONlVJa01KNzB3dGt2VjZtenVVTDhsTzlBUnBjT3lLbkNEMFFpV2FZNXhtZWc?oc=5)
-
-2026-11-23 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnZOVzB4bU1NYzc3R250MkJHc1JEUVRvQjdiNk0tR3BKcG4yZDZxWHA3RU42UHJFUUFQb3J6bGowc2tIVlE4SVlFRC1xQjFObTJzbWo1cE9DekpNRmhsZVJ2VkVuVk9oSGZWRi1WNy1SSVNxSU1BV05OckdTRHVwZmdONlVJa01KNzB3dGt2VjZtenVVTDhsTzlBUnBjT3lLbkNEMFFpV2FZNXhtZWc?oc=5)
-
----
-
-### [Recovery of stimulation-evoked synchronization in post-stroke brain networks - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KY21MUHRHcWdEcndGMFRZVTJNNEFEY3F5RmxBSGlRN1RZamV0eGZMTWtkSHdLQ1I1S2hFVGxrVjFOaE80dkNPX1JoNmpiTDY4bndRZXFrXzU0UnlVMHRzMURUMThRdw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KY21MUHRHcWdEcndGMFRZVTJNNEFEY3F5RmxBSGlRN1RZamV0eGZMTWtkSHdLQ1I1S2hFVGxrVjFOaE80dkNPX1JoNmpiTDY4bndRZXFrXzU0UnlVMHRzMURUMThRdw?oc=5)
-
----
-
-### [Feeling Mentally Exhausted Already? Pollution, Poor Sleep And Dehydration Could Be To Blame](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
 
 ---
 

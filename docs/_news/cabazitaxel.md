@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Supplemental Breast MRI Cuts Early Detection Failure in AI-Flagged Women](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">AFib</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+---
 
 ### [Preoperative MRI helps early breast cancer patients skip radiotherapy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
 
@@ -531,16 +541,6 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlBvT0Uyb3E3VG5OcXpDRlg5UGRGd2hsNHdKLWN0dUVFR3hxNVNFMXpzajFsNS1rZXdva19NQjZVWUh2NmhwWnkyZmU5eWVQcWFCNS01MTNuSUhvWWRZMWc1YTgyNTVaRV9MWmxVdThjWFpRZGZxZjEwc0xIRkVFeXFvVW5iTXR4WWhLVGZ3OFJFc0x4c0NCSG5Eb24tWWJpQ1Bwc2p1NUNlTFRLXzRr0gGuAUFVX3lxTE16a1JlcFcxWXV2TDJieXUzNG94M2M1Sk54R2xRVU9sQ1o1NzFFT1VEMEIwemFYSk01MndtZjRpdmJDeXIyWTJQQXE5aHNHWFViUmxZYUl4dmZUSWJpeVNMb3YwVmM0d3UwckVBcktkWHg5eWs3RF82U0s2WUpiOUtURHRhX2FZTGRwdXM5MXZTbEktak9iWlVZeFc4X29wTXZXSTRUeXhwWm04cWhYQQ?oc=5)
-
----
-
-### [Deep learning dose prediction from free breathing CT to triage deep inspiration breath hold in left breast cancer radiotherapy](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlVWhBU3ktUGREelN4Sy1zSm4xWnl5R2o2ZGhTam1mUmpUcmp6MGJKXzlPUGZja18tRkwyQnplSFZod2g5ZzY1MWxDTWxWZWVFalhNdHhoVVkxTzNubzZB?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlVWhBU3ktUGREelN4Sy1zSm4xWnl5R2o2ZGhTam1mUmpUcmp6MGJKXzlPUGZja18tRkwyQnplSFZod2g5ZzY1MWxDTWxWZWVFalhNdHhoVVkxTzNubzZB?oc=5)
 
 ---
 

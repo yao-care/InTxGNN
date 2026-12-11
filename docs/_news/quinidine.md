@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Quinidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Quinidine?">
-<strong>Quinidine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Quinidine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (31)
+
+### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Potassium Iodide</span> <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
+
+---
+
+### [Supplemental Breast MRI Cuts Early Detection Failure in AI-Flagged Women](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">AFib</span>
+
+<span class="news-basis">Link: “AFib” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+---
+
+### [Malaria gains under pressure as disease changes and progress slows](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
+
+---
+
+### [Researchers develop new experimental model of relapsing malaria](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
+
+---
 
 ### [Malaria Cases and Deaths Rose in 2025 as Funding Gaps Persisted, WHO Says - MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRllldExWWm5IcUxfc1lIb2NDQzRWUnpzOVZxejhBejAtSWNtS3ZGNHN4MWZBVmhWZ0VrQ2V4SS00bS02Zi1aNnZ4QVlrM0NHS3IzWjdUNWxwMzhEMW9ic2VjSWpGRzBPaU5XQTNGOWR0ZzlTMWVGWFV6Y1NRUi1mSzdPaDQ?oc=5)
 

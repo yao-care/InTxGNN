@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Abatacept. 7 predicted indications."
 permalink: /news/abatacept/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Abatacept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Abatacept?">
-<strong>Abatacept</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Abatacept</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Abatacept with the latest he
 <p><a href="{{ '/drugs/abatacept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Ankylosing Spondylitis Clinical Trial Analysis: 20+ Drugs](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQXlmR2ZvblJkcnpSM3R5cFlCeGIwXzl3SkpZQ1pqVGFkY0ZVakRUMGhfbmhGZlVDRzJ3OTVIRVA4ZFlKWGZwNVF5WExaUk16UUx4RThnbkJyc2h1N1Ruc0YwN1pyTHR2U1ZtMGw1SjgtUnBMMFVzU2FYVmVFN3lnbGZXVVFuem1MTGYwbWQ1Q3ZLalM3cG9Gdi1fMTNHTEliUm95S0NYUm4xbE03cmdscHZPbElPYkdEOVZhYnRnekRCWUpDNGZCdGh1MTZtVXBQZnZYRkFuM3lFZ3VKV3VQWng1elUwWFpNTFlNbmVpb2F2RHZKcXJmMUhWUFdLYlY0TE5HOG1KdHRtb1NROHZLRHJPR2c3Vnh3XzZuUUhvanhidw?oc=5)
+
+---
+
+### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “inflammatory spondylopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
+
+---
 
 ### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "schizophrenia News"
+title: "mental disorder (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 6 articles, 13 related drugs."
+description: "Health news about mental disorder (schizophrenia). 7 articles, 13 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
-# schizophrenia News
+# mental disorder (schizophrenia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>6 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about mental disorder (schizophrenia)?">
+<strong>mental disorder (schizophrenia)</strong> currently has <strong>7 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “schizophrenia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “mental disorder” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -49,7 +49,15 @@ This page brings together the latest health news about “schizophrenia” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Wife had disability group III and a mental disorder, but the Military Medical Commission refused the husband a deferment: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeWR4MFhObXRpT1Nud2ItbkMzSlhmbGp3WlZxUG8ybXVNRlZTbzlaazh2Qy1RbndjN2Y5ZElEQktNYUJsM1dRZXRPX2pvdzM0VkJMNG9wYnBSQ1YydTg1cEN2U3ZSWk9kV1dDUFRJQnp6REdVb2tkcG5Xcm5GYk9uSWVDdTMwS1ZuZUd5Y3NQeVBsOE5Ba2llbmlla2h5WmZzUWZoUUE3a3doVTN6NDRDWXBTVzVQQzdXXzhiTWlkX0dqbDlZMGlxd2hneDFDbU1NanNvUDd6MlFVNmJyUHNUcDZPWVhVZlBTWkhvUW9vVFhSSldEbi1n?oc=5)
+
+2026-12-09
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeWR4MFhObXRpT1Nud2ItbkMzSlhmbGp3WlZxUG8ybXVNRlZTbzlaazh2Qy1RbndjN2Y5ZElEQktNYUJsM1dRZXRPX2pvdzM0VkJMNG9wYnBSQ1YydTg1cEN2U3ZSWk9kV1dDUFRJQnp6REdVb2tkcG5Xcm5GYk9uSWVDdTMwS1ZuZUd5Y3NQeVBsOE5Ba2llbmlla2h5WmZzUWZoUUE3a3doVTN6NDRDWXBTVzVQQzdXXzhiTWlkX0dqbDlZMGlxd2hneDFDbU1NanNvUDd6MlFVNmJyUHNUcDZPWVhVZlBTWkhvUW9vVFhSSldEbi1n?oc=5)
+
+---
 
 ### [Schizophrenia was never just a brain disease](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
 

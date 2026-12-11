@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+---
+
+### [Danger driver left teenager with brain bleed after hit-and-run in Port Glasgow - Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
+
+---
 
 ### [Parakinesia Brachialis Oscitans in a Plegic Arm Following Thrombolysis for Left Middle Cerebral Artery Occlusion With Striatocapsular Infarction: A Case Report](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
 

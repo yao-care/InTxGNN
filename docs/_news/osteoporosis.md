@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 3 articles, 2 related drugs."
+description: "Health news about bone loss (osteoporosis). 4 articles, 2 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [A gut bacterium could help fight osteoporosis](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+2026-12-10
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+---
 
 ### [MicroRNA cuts gum disease bone loss in mice, Japanese study finds - Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
 

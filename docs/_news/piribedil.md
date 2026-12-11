@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piribedil. 4 predicted indications."
 permalink: /news/piribedil/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Piribedil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Piribedil?">
-<strong>Piribedil</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Piribedil</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Piribedil with the latest he
 <p><a href="{{ '/drugs/piribedil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [DBS implant reprogramming improves walking, balance in Parkinson’s patients: Study - ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">parkinson's</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
+
+---
 
 ### [Parkinson’s disease: A change in brain implant settings helps patients walk better - The Indian Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBtc0ZTNXVWU3hHM2RDVW1aTkVaSGtON0xuQUUyR1Z2b3I5X2hTaDJBREd0Rzk4Ym1OeENMcWYzeTFCX0ZYaDVySkY1OU8teWtHSjJVb2RsYjBOcGVySUdxNDNqMEkyeW5TV2lBTC03VDM5VEVkdGJ5WWdJelBZLUQyZUdmQVdKanBRdGl1LWJiTXhldTdUZ21QYlE5NXpTYXdBRjdSb21yd9IBsAFBVV95cUxOekFsTnVQSVlmeHNDbi1tZEdlLTNJSnotU1pnWThaQ2JlMW5CTklXWktweWt4ai1pNlhmamFmenllZzFfOV9Ca0l0eVFaYWd6Tk52OVJ0OFE5ZW4tenp6VkFSMWw0ZnliRENZaUpRUDh3eHItMGVIRWY0YzhRU211VXlFWFpoVU0xT3ZtanBmbzlpbUV0WHRSNFVIMExab3hDV3p4NWQxeHc3QmVBYmxHUQ?oc=5)
 

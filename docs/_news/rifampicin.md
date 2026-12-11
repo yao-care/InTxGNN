@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Blood levels of procalcitonin in patients with pulmonary tuberculosis and type 2 diabetes mellitus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
+
+---
 
 ### [Outbreak of Mycobacterium bovis tuberculosis associated with travel to Taourirt, Morocco, 2025 to 2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3Rfb2FORUpmOXJpNFBseHpteEx5clptMnhybmNESDYzaWFfdk5ScXNqRnZWTExQWm04Z0pBaHMzdTNUZTc3ZFo2emhTXzRCdEFNdjZpMmsxSnVqT3B2Si15RjVBWE9waXhBbXZPS1U2OW04dThhV3NDcEtmWkV1Njl4dFc2MHc?oc=5)
 
@@ -61,6 +71,16 @@ Source: [Eurosurveillance](https://news.google.com/rss/articles/CBMihwFBVV95cUxO
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWFQc2ZxSGtSci04bWdGc2dJQmJWRl9Mb1ZEbXptNDlwVUVoUDgxWFlDRHZGdFdBTGdCWV9oOWNpZXpwYzlzT1NnaXdPckxLNGJYeUx1OVhLdlBvYV9lUW5JZmVZbGFFeXU1RFJWSWdRQ3FoOWFHWnpiZ0pPTlFLYllUZkdLdW9ocTYwdHBCa1Y3YklIVWxJVWIybzlSS1RrUENzMFQ4OUVSdw?oc=5)
+
+---
+
+### [Knowledge Nugget | Over 100 years after BCG, a new TB vaccine enters the spotlight: What is MTBVac? - The Indian Express](https://news.google.com/rss/articles/CBMiygFBVV95cUxORXBfNUFzMUtmQS1iZDk5dVAxQmVaOEZxR0FmdUtQQVJhdE04dXdtT2RQNWtxRFEwTTJ0QWR2WU5rQTFqaGlnOFV0c3RDM21NNnNQcm9uencxTXZSOWlQQ082Z3dmbEtnNmlyMzlTUGgwa09XMTVlY21jcHRnYXJoUzItSXBScW9SLXkybi1FNEx2eFRPdU5jUmhBM1J3c3N5UUhCcG1rRHhsN1dZZWZDS0FIakNTRmgtUElMaXlXYVd6cFJsblhUbGNn0gHQAUFVX3lxTE9VVjZFWkNpdU9VQ1FVemJPblVBU0JCc1Rla2tGYnFuZWVkOFhoTnJHdE8tOS1NTXJTQTM2VUhrM2tybWVVR1RqM29SWXhtWWpBcnRpb0FhYUs1UkprWlNsT0Jsd2VyQWxaRzZkcVg2eUUzRURLWmpYeThaODFwNmgyZVRQaHlWTFZMT0YtS3U0NGJkaENmUW96Q2pReVZkc25uTlJ6UlhNcTc2dDg2NkgyLXRaRG94clMxSWtRVTZSYUlNYWlJOXNHWVR6Mkh6Sm4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiygFBVV95cUxORXBfNUFzMUtmQS1iZDk5dVAxQmVaOEZxR0FmdUtQQVJhdE04dXdtT2RQNWtxRFEwTTJ0QWR2WU5rQTFqaGlnOFV0c3RDM21NNnNQcm9uencxTXZSOWlQQ082Z3dmbEtnNmlyMzlTUGgwa09XMTVlY21jcHRnYXJoUzItSXBScW9SLXkybi1FNEx2eFRPdU5jUmhBM1J3c3N5UUhCcG1rRHhsN1dZZWZDS0FIakNTRmgtUElMaXlXYVd6cFJsblhUbGNn0gHQAUFVX3lxTE9VVjZFWkNpdU9VQ1FVemJPblVBU0JCc1Rla2tGYnFuZWVkOFhoTnJHdE8tOS1NTXJTQTM2VUhrM2tybWVVR1RqM29SWXhtWWpBcnRpb0FhYUs1UkprWlNsT0Jsd2VyQWxaRzZkcVg2eUUzRURLWmpYeThaODFwNmgyZVRQaHlWTFZMT0YtS3U0NGJkaENmUW96Q2pReVZkc25uTlJ6UlhNcTc2dDg2NkgyLXRaRG94clMxSWtRVTZSYUlNYWlJOXNHWVR6Mkh6Sm4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Properties of the two-orbital Hubbard model originally proposed for the iron pnictides: A variational Monte Carlo study - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2eWgzbHlTNFZxdDhsemczSGVzaU1Jb0p2aVp2eUVfdFJ0eW5sNDRMSEhsVGJTVTBtZVZQcVFyN1JremVIQ0s3VFZqVWJ6Qk5PVHlRNWdQQ2JhUHRmYUh1NFlWZw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2eWgzbHlTNFZxdDhsemczSGVzaU1Jb0p2aVp2eUVfdFJ0eW5sNDRMSEhsVGJTVTBtZVZQcVFyN1JremVIQ0s3VFZqVWJ6Qk5PVHlRNWdQQ2JhUHRmYUh1NFlWZw?oc=5)
+
+---
 
 ### [Quercetin-conjugated dextran-coated superparamagnetic iron oxide nanoparticles exhibit preferential antibacterial activity against Escherichia coli over Lactobacillus acidophilus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY0RGd3EtSXEwaXhabmVJb2d0ZUx4R1YycWZneWN1NjQ1XzNnLV9jMHpEQkdROXdDaGJrT3AycmdLdFRDUlFrbVNzRzIzZTZhN1JLZkFYZW5TZ0lRQl9R?oc=5)
 

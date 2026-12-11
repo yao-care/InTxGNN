@@ -3,9 +3,9 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 26 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 29 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # type 2 diabetes (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>26 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>29 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (26)
+## Related News (29)
+
+### [Blood levels of procalcitonin in patients with pulmonary tuberculosis and type 2 diabetes mellitus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
+
+2026-12-11
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
+
+---
+
+### [Rising Blood Sugar Levels and Diabetes Development Linked to Poorer Midlife Cognitive Function by... - Medical Dialogues](https://news.google.com/rss/articles/CBMihAJBVV95cUxPTW43a3E5c1dISlJId2U3LXRWVWpGZWxYc21TUm8xelBaRFBjZ09LRXhHUkRNaVpBckFzTHNuT1VFbmhBbjcycmU0ODZCTjZZXzdnNHBBRFBJWlhIRTFVcDNMU0E1di1mRm41RzhSZm5QeW9TWjlJRXF2X2Y1bGlfTkZEZTZiTFJLVFBlWkNjMDVmd0xkRHNfV3h5ZXVqeUZ5aEdjbEhxR25OTzNZbjBjMGpDaTdGVUhXNEdtRUlMbEoyMnU5RWJPRmZ6QU9yN1FqbXFOOGZXRnlPRnVGR2JnV0hxYkJFeVo3dV9fS1hwNkp3ajVBY3RIS25nbXRXS0puZFRXdNIBigJBVV95cUxOSWRxWU1WVzZEcFB2Um1YVWxqaDlxZnNyUTV5a3RQZ0Nrcms5UUxMOGpmNktobzZVR3dVQzQxdmROMW1XV0tIMi03SlpZZzNvaElBYXQzbnlUMkgzallTZDY3bHBFaGdoZnd5V3o4NmJHUUVwWldLZE9HUFN0S2JkTjZheEFsRWdhMDAzN2RSWE5LZUkxRXdVTDQxSWVJNHdSSWM0Z1lhNEZ6VlBMZW5hUGtMa1V2THc4Y0tGS01BdDQyM0NuRWY1NUY0Rzc0RWxUbDItMmJOTmhPWWlSWXNEdjZiSmpQQ0pnYlRGUVZKcUdmeVVXTFpUWm9EdmRNU1I5Nkt4NUNJSGJrUQ?oc=5)
+
+2026-12-11
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMihAJBVV95cUxPTW43a3E5c1dISlJId2U3LXRWVWpGZWxYc21TUm8xelBaRFBjZ09LRXhHUkRNaVpBckFzTHNuT1VFbmhBbjcycmU0ODZCTjZZXzdnNHBBRFBJWlhIRTFVcDNMU0E1di1mRm41RzhSZm5QeW9TWjlJRXF2X2Y1bGlfTkZEZTZiTFJLVFBlWkNjMDVmd0xkRHNfV3h5ZXVqeUZ5aEdjbEhxR25OTzNZbjBjMGpDaTdGVUhXNEdtRUlMbEoyMnU5RWJPRmZ6QU9yN1FqbXFOOGZXRnlPRnVGR2JnV0hxYkJFeVo3dV9fS1hwNkp3ajVBY3RIS25nbXRXS0puZFRXdNIBigJBVV95cUxOSWRxWU1WVzZEcFB2Um1YVWxqaDlxZnNyUTV5a3RQZ0Nrcms5UUxMOGpmNktobzZVR3dVQzQxdmROMW1XV0tIMi03SlpZZzNvaElBYXQzbnlUMkgzallTZDY3bHBFaGdoZnd5V3o4NmJHUUVwWldLZE9HUFN0S2JkTjZheEFsRWdhMDAzN2RSWE5LZUkxRXdVTDQxSWVJNHdSSWM0Z1lhNEZ6VlBMZW5hUGtMa1V2THc4Y0tGS01BdDQyM0NuRWY1NUY0Rzc0RWxUbDItMmJOTmhPWWlSWXNEdjZiSmpQQ0pnYlRGUVZKcUdmeVVXTFpUWm9EdmRNU1I5Nkt4NUNJSGJrUQ?oc=5)
+
+---
+
+### [New guidelines call for personalized exercise programs for diabetes patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhuVkduQmZQQnh2S2duMzV0N3lmN3RCekhqY2R4RGtFbHY2blFXd1hWZVRLWXl0SlYzWmlCVF9hSGVzejVnMldLdlQ0NWw1Qk9RQU53cV9QZXRGUk9kc2ZvZUZTY3Zra2NwUWlXaVUzM0owVDEtVWxFNFktUmlHemdhSFZCVXlIMW81bFN3ZFBoLS1MT0YyUEsyb1V5TG5SbEQ3RzllOXc3X3ZWOWhHdGRGOFFpRjBuYXBTaV9aeGFMZw?oc=5)
+
+2026-12-11
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhuVkduQmZQQnh2S2duMzV0N3lmN3RCekhqY2R4RGtFbHY2blFXd1hWZVRLWXl0SlYzWmlCVF9hSGVzejVnMldLdlQ0NWw1Qk9RQU53cV9QZXRGUk9kc2ZvZUZTY3Zra2NwUWlXaVUzM0owVDEtVWxFNFktUmlHemdhSFZCVXlIMW81bFN3ZFBoLS1MT0YyUEsyb1V5TG5SbEQ3RzllOXc3X3ZWOWhHdGRGOFFpRjBuYXBTaV9aeGFMZw?oc=5)
+
+---
 
 ### [Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
 

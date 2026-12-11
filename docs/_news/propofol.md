@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Propofol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Propofol?">
-<strong>Propofol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Propofol</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Two Anesthetics Beat Propofol for Postinduction Hypotension](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU95eFo0eHFleG5MNHRSTVdQRG1QRUZCVG82cGRhV1Z3di1IYkoxRVZKcmszSVF0VnZLMV9iV0VybHMwX3hhbmpoMUhsUmJqdFAzMFJHbG9zS1lUbXZNSnA4dFRqeUpwUWZCS0VoQW1vc253Yl9Hek5xalV6aVo3WjRZT2hIeHpQM2YxajZiRF9mNHpueUJKWF85c3lLUUg5?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Link: “propofol” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU95eFo0eHFleG5MNHRSTVdQRG1QRUZCVG82cGRhV1Z3di1IYkoxRVZKcmszSVF0VnZLMV9iV0VybHMwX3hhbmpoMUhsUmJqdFAzMFJHbG9zS1lUbXZNSnA4dFRqeUpwUWZCS0VoQW1vc253Yl9Hek5xalV6aVo3WjRZT2hIeHpQM2YxajZiRF9mNHpueUJKWF85c3lLUUg5?oc=5)
+
+---
 
 ### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
 

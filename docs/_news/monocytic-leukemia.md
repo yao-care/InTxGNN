@@ -3,9 +3,9 @@ layout: default
 title: "leukemia (monocytic leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (monocytic leukemia). 3 articles, 17 related drugs."
+description: "Health news about leukemia (monocytic leukemia). 4 articles, 17 related drugs."
 permalink: /news/monocytic-leukemia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # leukemia (monocytic leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about leukemia (monocytic leukemia)?">
-<strong>leukemia (monocytic leukemia)</strong> currently has <strong>3 news articles</strong> and 17 related drugs.
+<strong>leukemia (monocytic leukemia)</strong> currently has <strong>4 news articles</strong> and 17 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Single Genetic Test Could Replace Multiple Tests for Leukemia - The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
+
+2026-12-10
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

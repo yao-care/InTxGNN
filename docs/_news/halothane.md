@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halothane. 6 predicted indications."
 permalink: /news/halothane/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Halothane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Halothane?">
-<strong>Halothane</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Halothane</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Halothane with the latest he
 <p><a href="{{ '/drugs/halothane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [Saumu Mbuvi Opens Up About Living With Bipolar Disorder, Urges Kenyans to Prioritise Mental Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTdYU2RzbEFoMm8tV0Z6T2RaNXE3ZHFMc3EweC03ZHNpY1VzZ3loWVktQ3k0eDVES2YzWXRQXzgySmU0X3pObkNmYTd5cktUdnBlRzhOV3Fnal9ieUdTQ2U0LUZhdVlEdmlPbUpsRVVYQjZSYkhhcVFTZDk5U2R1TlNSTURldXVLNVhoTWRlT1U0TG5oT0NvVXlfMFBIZVA3bUMxRzU1b1JkNDc4R2pFMTRDN3VPSzY5RXdmZ1JyZkVpZnRzRnNJRmRfb20?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Mpasho](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTdYU2RzbEFoMm8tV0Z6T2RaNXE3ZHFMc3EweC03ZHNpY1VzZ3loWVktQ3k0eDVES2YzWXRQXzgySmU0X3pObkNmYTd5cktUdnBlRzhOV3Fnal9ieUdTQ2U0LUZhdVlEdmlPbUpsRVVYQjZSYkhhcVFTZDk5U2R1TlNSTURldXVLNVhoTWRlT1U0TG5oT0NvVXlfMFBIZVA3bUMxRzU1b1JkNDc4R2pFMTRDN3VPSzY5RXdmZ1JyZkVpZnRzRnNJRmRfb20?oc=5)
+
+---
+
+### [Tyson Fury Describes Hearing Voices and Bipolar Diagnosis in Netflix Documentary on Mental Health](https://news.google.com/rss/articles/CBMijwFBVV95cUxObkxCVVZyQVZRb21UWkkwRnBSQl9TNnhtZ1Z5YV9HSWFUcENQYzd3b0NXczhDX1RqN05QVm55R0s4VW1ybTQyMVFMMkF6TGtTOFdPX0ZHa180d1YwaEF1aFBwaE5mNFMtcVNDM1Q5UW1mUDNEMWdPOWZrcjdSQmluazJhbVJFSmpSUzg2WEJybw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxObkxCVVZyQVZRb21UWkkwRnBSQl9TNnhtZ1Z5YV9HSWFUcENQYzd3b0NXczhDX1RqN05QVm55R0s4VW1ybTQyMVFMMkF6TGtTOFdPX0ZHa180d1YwaEF1aFBwaE5mNFMtcVNDM1Q5UW1mUDNEMWdPOWZrcjdSQmluazJhbVJFSmpSUzg2WEJybw?oc=5)
+
+---
+
+### [7 Things Nobody With Bipolar Disorder Wants to Hear - Yahoo News Singapore](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySU14Tm5DU0lsb2s1Q1FqODhKbzFsR3RhTkVoRENiMkc0QmlsVnkyRWFaMWsyeXhYRVNKNWVXWEh4dGRnZEI1OVBGRy1aZDY1NzFGcGhkS2RHU01QdnhyNkFXQ2hPRjNkWEF0ZS14VUdieG9kNmlpWDBsTHFNZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySU14Tm5DU0lsb2s1Q1FqODhKbzFsR3RhTkVoRENiMkc0QmlsVnkyRWFaMWsyeXhYRVNKNWVXWEh4dGRnZEI1OVBGRy1aZDY1NzFGcGhkS2RHU01QdnhyNkFXQ2hPRjNkWEF0ZS14VUdieG9kNmlpWDBsTHFNZw?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlZESkZXZUU1MEtVVFhDOHBFdFl3YXRfeWg4Z0pNTWdlbV84YmdEY1FRT0NoVWNuLWVnUXl2STRiQVlhZ1FlaXlhU1Q0WldPSWs3VHZuRjAwLVVoSnB4WjBHWHpzVnljczFFeWZoYkJ4cHoySnQ5b1hpQ293Ykt1LWhLYXFYNDJ0MWRZWWhURGRqTlJSLWN0WnNKSFdyUmFJTHVOalA1Ni1QeGNBWDMwaG0tdXB1akZkanhueXM3NS0?oc=5)
+
+---
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Why Is Alzamend Neuro (NASDAQ:ALZN) in Focus as Its Q2 FY2027 Loss Widens and the Bipolar Study Ends?](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHprb0JmNkp6N1Y3ejlyU0NEN0JMcTdSU3RsUDlVV3RiekpQRnA5bWk1aUZnSFZqejNfdDFLV1V0MlRFZnFMNWRqeUotdnRNUXFHSTBnMlpTVnNLYmdrdlhSS29mdVNzY04xT042em4wSThrM1N3aHB4RWdMcFB5NVFNMVk0ZS1XNnNyT1NaOXktZWpaTkZILURMYWd1TUNSMlltS0c2bzlhWmxvZzNFalYxVmRMSmxwaGhDNXhHRkJQdzIwLU1SZlREbjNodw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHprb0JmNkp6N1Y3ejlyU0NEN0JMcTdSU3RsUDlVV3RiekpQRnA5bWk1aUZnSFZqejNfdDFLV1V0MlRFZnFMNWRqeUotdnRNUXFHSTBnMlpTVnNLYmdrdlhSS29mdVNzY04xT042em4wSThrM1N3aHB4RWdMcFB5NVFNMVk0ZS1XNnNyT1NaOXktZWpaTkZILURMYWd1TUNSMlltS0c2bzlhWmxvZzNFalYxVmRMSmxwaGhDNXhHRkJQdzIwLU1SZlREbjNodw?oc=5)
+
+---
+
+### [Posterior Brain Synchrony Was Higher in Young Adults With Mixed Bipolar Depression](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
+
+---
 
 ### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
 

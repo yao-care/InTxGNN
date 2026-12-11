@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorcaserin. 4 predicted indications."
 permalink: /news/lorcaserin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Lorcaserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Lorcaserin?">
-<strong>Lorcaserin</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
+<strong>Lorcaserin</strong> currently has <strong>24 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 <p><a href="{{ '/drugs/lorcaserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+---
+
+### [Can obesity increase cancer risk? Doctor explain how excess body fat may affect hormones and raise the ri - The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cUxOTEM3RjlJRllrWWpjMTVuQmJnRmk5S2xyQ09TbFBuM1ZnNW1wbF9xSG55bEJpbEkyc29jRG01Uzc3aVIwN0IzZG9qenQ5WUtRR0oyU09Ud2d0eDRjcmJJd21SV3M0dUJCVjNhaFV5UkZXXzk1MXFmQ1dNWHlkSlZmSm5LMXBxWWd5X2dET1FfWExjcThhb05zenJnaGJUdXpKWGdXNUpVbEFvWTBTb1ZRR3k0QmRaanh6dnEwSUVFb19DbUJjeXVtQzQtT0Zzd29XLTVuVzdZN0ZTRWFyZHVfYUt4R0FINlRxdThoWnNLQTVhQjRPS2JzbFlwdGROY3JISDYxRzZXdVA4N1RLcm1PM1JmNzJqVzNNVVRCWk1ab9IBpAJBVV95cUxNUnJWOU9rMlpkNzNVUDNvY2M1UFNEa1ZFWlJLLV9pSnJySXp4a2NrOFJVc3lYRUVVU1VDeDdMMlJna2cycGYtRUJxOEFvQktYRHZCTXNVT0FTbWZpc3pMX0x6ZjRwRzRPOTNXN2xJeW9RM213QW9CU0VOSTNtbWV1UFRfMlhCUElkelFsRktwS0s2Wm9fZkhmRU5oY3lHN3pDSWhOYXdGTHJKWk1uMkFXOC04bFc3VlhDcWdvZ1pfWDMzM3FaekRxSlgwSXhfMUxIWjZTVW9VM1c3Sk1HVXNRXzE3bEc4Tl9rek9fMVd3enE1c2dvMVAtbmxuUjRlZFp2SzdQUHRJUzZyN3ZTV09adVROOTlQYmtBNkNsTnNHd0FzZGFN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cUxOTEM3RjlJRllrWWpjMTVuQmJnRmk5S2xyQ09TbFBuM1ZnNW1wbF9xSG55bEJpbEkyc29jRG01Uzc3aVIwN0IzZG9qenQ5WUtRR0oyU09Ud2d0eDRjcmJJd21SV3M0dUJCVjNhaFV5UkZXXzk1MXFmQ1dNWHlkSlZmSm5LMXBxWWd5X2dET1FfWExjcThhb05zenJnaGJUdXpKWGdXNUpVbEFvWTBTb1ZRR3k0QmRaanh6dnEwSUVFb19DbUJjeXVtQzQtT0Zzd29XLTVuVzdZN0ZTRWFyZHVfYUt4R0FINlRxdThoWnNLQTVhQjRPS2JzbFlwdGROY3JISDYxRzZXdVA4N1RLcm1PM1JmNzJqVzNNVVRCWk1ab9IBpAJBVV95cUxNUnJWOU9rMlpkNzNVUDNvY2M1UFNEa1ZFWlJLLV9pSnJySXp4a2NrOFJVc3lYRUVVU1VDeDdMMlJna2cycGYtRUJxOEFvQktYRHZCTXNVT0FTbWZpc3pMX0x6ZjRwRzRPOTNXN2xJeW9RM213QW9CU0VOSTNtbWV1UFRfMlhCUElkelFsRktwS0s2Wm9fZkhmRU5oY3lHN3pDSWhOYXdGTHJKWk1uMkFXOC04bFc3VlhDcWdvZ1pfWDMzM3FaekRxSlgwSXhfMUxIWjZTVW9VM1c3Sk1HVXNRXzE3bEc4Tl9rek9fMVd3enE1c2dvMVAtbmxuUjRlZFp2SzdQUHRJUzZyN3ZTV09adVROOTlQYmtBNkNsTnNHd0FzZGFN?oc=5)
+
+---
 
 ### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
 

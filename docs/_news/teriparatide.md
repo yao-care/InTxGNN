@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teriparatide. 9 predicted indications."
 permalink: /news/teriparatide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Teriparatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Teriparatide?">
-<strong>Teriparatide</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Teriparatide</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Teriparatide with the latest
 <p><a href="{{ '/drugs/teriparatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [A gut bacterium could help fight osteoporosis](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+---
 
 ### [MicroRNA cuts gum disease bone loss in mice, Japanese study finds - Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
 

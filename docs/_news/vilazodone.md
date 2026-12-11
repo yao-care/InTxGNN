@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Vilazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Vilazodone?">
-<strong>Vilazodone</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
+<strong>Vilazodone</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <p><a href="{{ '/drugs/vilazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+---
+
+### [Young Koreans Grapple With 'AI Depression' Amid Rapid Tech Change](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFxUmg1RlhEbWVfRnhzeEYxYThZMW9YdjBCWnlPdExlSUhnckVLOFFkMzgxc1VpZXczcDZPN1dpbGtEbW5tQ25JdmNLaFVnZEQ1TGN3ZG5aRV9FQ3BUNk40Zll6MHlPOGxJYkJnYzA2WHRfYl9EaDZUWHZSN0dGbHJ5bXNHeGhl?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFxUmg1RlhEbWVfRnhzeEYxYThZMW9YdjBCWnlPdExlSUhnckVLOFFkMzgxc1VpZXczcDZPN1dpbGtEbW5tQ25JdmNLaFVnZEQ1TGN3ZG5aRV9FQ3BUNk40Zll6MHlPOGxJYkJnYzA2WHRfYl9EaDZUWHZSN0dGbHJ5bXNHeGhl?oc=5)
+
+---
+
+### [Posterior Brain Synchrony Was Higher in Young Adults With Mixed Bipolar Depression](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
+
+---
 
 ### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
 
@@ -48,6 +78,16 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
+
+---
+
+### [When Anxiety, Depression, and Substance Use Overlap: Understanding Co-Occurring Disorders and the Road to Healing](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
 
 ---
 

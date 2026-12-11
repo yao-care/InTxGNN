@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 1 articles, 3 related drugs."
+description: "Health news about respiratory failure. 2 articles, 3 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>respiratory failure</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Looking Beyond the Lungs: A Case Report of Bedside Echocardiography in an 18-Year-Old Athlete With Hypoxemic Respiratory Failure and Acute Severe Mitral Regurgitation](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
+
+---
 
 ### [Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNk9xVGRnaXEtUXBrMFRqanpYWVZRWXBQZ3BoczRkWk9YUTNrd2VNcjdrWS1wNkJOMndxRWhlU3JMR1ZTckpsY2lmYnYyTFQtMFY5WGpyQ0l6YUlBNmFj?oc=5)
 

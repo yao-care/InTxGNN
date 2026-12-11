@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Bride calls off wedding over groom’s epilepsy, hair patch in UP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+---
+
+### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+2026-12-09 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+---
 
 ### [UP bride calls off wedding after learning groom suffers from epilepsy and wears hair patch to cover baldn - The Times of India](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMNIBwAJBVV95cUxPNVNXUFMza1EtNWFZWFNvbTlYY3Q2TXdqNEh4MXlYTmFFdG5yLWNuSE5hempGRDdsbzZKRC1remZ2dVpudlBpM2hOWkhmUjZySHNyUmk1ak9xN1g0VmFid1RwTVpCYlJWcDU5dFBYZldkLUVvRHN6SlpwMEwwTTNMRjNCNGVoYUhuazBhRjZWMVU3VktEYkRzOWFuOU15TkxNaUJ1cDNUMGtCSTlTZ0hCcTZ4Z0ZvOUZZUFR6MkpRNHF1MmZjTy1SSnhaeXluZFdPNXVSTTFHOEk0SzRHd2xRbU8yb3U1Rm1BRExjMFY2dzJjNWQ4dURiVnluZzFuTmhDNWhWNWRqVy1BR2d6V0thR01ReVFJQUJodDFTN0U0WUZvc0hXZ29JM21zWUxNVE1OYlpBbmVCSnRHQkFtUGdiMA?oc=5)
 

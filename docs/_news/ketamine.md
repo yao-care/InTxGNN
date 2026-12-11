@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults - Oxford Academic](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzF1UWFSUkJlUTN2VUsxUEFJWXF6UjVwb3c4cDU1cmloQmtXWU8zcHhjRDVtVm5ZTzFET0Rha3VsY01BYUdFVDJLQnAtTDFzb2NIc3pSRGtGTVdQbDZIclc5cEhTYkMyYlB6elo2VlRZUFBOQ2dwWnh3c21nZklKZWRSLWZERXllU1A3Umc1dzg3TDctb291clNwWU9hUE0?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [Oxford Academic](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzF1UWFSUkJlUTN2VUsxUEFJWXF6UjVwb3c4cDU1cmloQmtXWU8zcHhjRDVtVm5ZTzFET0Rha3VsY01BYUdFVDJLQnAtTDFzb2NIc3pSRGtGTVdQbDZIclc5cEhTYkMyYlB6elo2VlRZUFBOQ2dwWnh3c21nZklKZWRSLWZERXllU1A3Umc1dzg3TDctb291clNwWU9hUE0?oc=5)
+
+---
 
 ### [Ketamine-Dexmedetomidine in Pediatric Sedation and Anesthesia: A Systematic Review and Single-Arm Meta-Analysis of Clinical Outcomes and Adverse Events](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
 

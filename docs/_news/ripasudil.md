@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ripasudil. 8 predicted indications."
 permalink: /news/ripasudil/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ripasudil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ripasudil?">
-<strong>Ripasudil</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
+<strong>Ripasudil</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 <p><a href="{{ '/drugs/ripasudil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Regeneron Advances Early Test of New Glaucoma Drug](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUG5lZlFxaUl5eEtQeHRPN0lJU1hhRFFWZXdCZEUtcXJTZDdyNkY0WE5Id1MyaVlUbHlZZklFdHo4bEFoREgtcGdFbzdoT2F4OWdCRFA5S3JobmNvMzRJa0lELVBvODkxd3p0N0JvSmVTMzNyQ3R5dXF1TGpSbUx6TWU3ekFER3dreDVXeXBTTHFEek9zdk96NFVXUGhOMDlHSjhCSg?oc=5)
 
@@ -519,16 +519,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclFnWnlBZG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbi0zQlY3NmxuN0dpdXNiREE5TXhRN1NBZWNGaGxFdUFtNjA4dG5DYzNncmxWSDhJaVpkaWUyMlRiME51TlRjdVc3MHBueDNoX3B6VDRFbEp0MUNsaWpGaDJzdGR6dzloR3pFek9PdW1rN0xmWDBIc2RIUDNDTHVrekZ6eVBiMjBQeXgxVnhVLVBoRnlOakFvTDQxeHFBbDNnTFFkUFcxOWJBb214Q2d4TVp5SVNlUQ?oc=5)
-
----
-
-### [A neuro-symbolic framework for cross-hospital glaucoma detection from fundus images](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KcGVzQi1QdDBoOGxzTTZrSDRPNnk1NVlxcEpRRGlzTU50NGthQnJGUFN3eVZRYTJRRWV6YXF3S0QzZHNONlpqbzlFcjlSXzFDZldGZHdsbS1tRVpsa1NBMXFrdkg?oc=5)
-
-2026-11-11 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KcGVzQi1QdDBoOGxzTTZrSDRPNnk1NVlxcEpRRGlzTU50NGthQnJGUFN3eVZRYTJRRWV6YXF3S0QzZHNONlpqbzlFcjlSXzFDZldGZHdsbS1tRVpsa1NBMXFrdkg?oc=5)
 
 ---
 

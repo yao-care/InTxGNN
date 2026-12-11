@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
+
+---
 
 ### [Top Allergy News of 2026: 7 Most-Read Stories on HAE, Anaphylaxis, AGS](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
 
