@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (47)
+
+### [Higher Uric Acid Linked to Dyslipidemia in Chinese Health-Exam Adults](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">uric acid</span> <span class="news-indication-tag">dyslipidemia</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+---
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
+
+---
 
 ### [Blood levels of procalcitonin in patients with pulmonary tuberculosis and type 2 diabetes mellitus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
 
@@ -51,6 +71,36 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
+
+---
+
+### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+---
+
+### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+---
+
+### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5); “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
 
 ---
 
@@ -241,6 +291,16 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+---
+
+### [Maintain stable uric acid control by eating eggs, avoid these 3 types of meat](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
+
+2026-12-06 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
 
 ---
 

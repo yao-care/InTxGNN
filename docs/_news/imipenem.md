@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [City Hall steps up festive season food safety with free typhoid vaccination for food handlers - TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
+
+---
+
+### [City Hall to offer free typhoid vaccination to food handlers ahead of festive season - Capital FM Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUVpMU9IOUdvRGpZX3p2dXNRT205LUpNRUQ4TUVBOVNfNmxjS3Z3cnNHYlduWDNEdkhrZXRKal80QmllSEtEY202UGRuSXZCQzlIVlh3X1pMM0NtT3FFeEx2SUpnaW1yMVFRSnpIUDVJT0NuSVNVLUtDT0dnY3lDdWFyd3I4cGFuZHl3SjhBYXRnOGU1dWlTY0phQ0N2MmhtMWxJdGZ3Vmc4dHU5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUVpMU9IOUdvRGpZX3p2dXNRT205LUpNRUQ4TUVBOVNfNmxjS3Z3cnNHYlduWDNEdkhrZXRKal80QmllSEtEY202UGRuSXZCQzlIVlh3X1pMM0NtT3FFeEx2SUpnaW1yMVFRSnpIUDVJT0NuSVNVLUtDT0dnY3lDdWFyd3I4cGFuZHl3SjhBYXRnOGU1dWlTY0phQ0N2MmhtMWxJdGZ3Vmc4dHU5?oc=5) · [chagua.co.ke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXVsdEc4M3BqekNlT2k0TDZPZ2hxNWh6TUtJV3hCWGRNSXZYbkkyaF9RM3hTRDVvczhnTWFXZGM5Y0FIYk1nVVdxWThtM2RlRl8zWjFqVnU1bGNFYl83WjlRekVmWU9oakVUMDBINTRiQ2JpNUdmRHo5MEFvWTZ2ZnVZLVcxZjVlNkJURUl1M210MGhjMS1fU0pEQV9qaE9KWWZzNmJjOGtLUnFRVEh3eg?oc=5)
+
+---
 
 ### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
+
+---
+
+### [Typhoid Vi Polysaccharide Vaccine Market Outlook Reviews Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
 
 ---
 
@@ -70,6 +100,16 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTlFV0t2TWxMRmdId2o0dWNWcHJ4d1NyN3g5V1EzTDN6aGxkR0NTdS1laUtMQ2JTWDBVSnFMdC15TEJCLThrZmg4QmdTYzJsRVNkYnl1amNqTXhlNHZkcWZHbnc0NmhNMXVJWjVDMUwzampFVlV0X0NFbDhtbHRBdUxoUmZMYkZhS0p0UURodmVpdUVmM3RqLWlCa1VIbWNGQkhUa1VCLUx3UEpWUVVVX2IzTmpmQUdvd1piVS1NV0hDXzRMb3EtRnNRS0M3N1ZzSEhrcHZWc3FBUdIB3wFBVV95cUxQbnFyYzdBTml4UXV5emxNSTY2NGx6QktvUmk3SFlpRWdZcS1lNWNfNzRTelVOc29Ib2h4Sks0MHdfOG5MQ3B2Tkw1c3ZkZFlMTFJwZFRDVU44bnR5WlE0cEJPQjRLTG5ZV2h2aUNlM3BYNmRrbm5tRFNlbnM5NmhWNGkwUmlja0ZwNERRVHJJdGpFbFRweVhYZHFmalJoTWJCTXZna1JjMDFSVk54R0ZhRFZzZF9UR3otdF84QWdMdnN0ZUxqSXEwTkhhM1BxbTBkRTBEOHdfYmtxbTU4T3Nr?oc=5)
+
+---
+
+### [DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
 
 ---
 
@@ -280,16 +320,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [safety4sea](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRGWkxwbEdvRUdTRGo3QXJ4OVZZQWVXcm9hMzJfanRhSlBoS2lrSjJjcHdHV0MtMngxZlMxZUlXcDBsSmZ0RXd3QjhkMFRHR28tT2dieDFlWHgtOFRneVU3eEp1OWZ2TE9EcUVXQW9qVFJrRFVONGZWY0Z4aWp0NW5IT3FRNk0ySzVPclJLTXIxQXVQNllIRTk0LVF6bjh3?oc=5)
-
----
-
-### [A New Era In Pneumonia Prevention Must Reach Those at Greatest Risk - Respiratory Therapy](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmk1QTladmd0SG8zdmNlZ0p3QXlUWnY3bFdrb29mU3FXd0N2SWdtTlRKNC0wUWRQeVZYZXdHMUY4ckpvdDgyUmZDT0JRRnd3Tmd4WVRpNFNlREprVDJaSTJhaWlWTW41TmlKVF9UN2tzcENLQnZ3NDVST2liUUZxNGk3djVPUW5pTnQtdi1WRTdtTDAxbjBYZVduX0piUVZzRHBUQm9iMVRqbklfTWJ6THVjWQ?oc=5)
-
-2026-11-12 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmk1QTladmd0SG8zdmNlZ0p3QXlUWnY3bFdrb29mU3FXd0N2SWdtTlRKNC0wUWRQeVZYZXdHMUY4ckpvdDgyUmZDT0JRRnd3Tmd4WVRpNFNlREprVDJaSTJhaWlWTW41TmlKVF9UN2tzcENLQnZ3NDVST2liUUZxNGk3djVPUW5pTnQtdi1WRTdtTDAxbjBYZVduX0piUVZzRHBUQm9iMVRqbklfTWJ6THVjWQ?oc=5)
 
 ---
 

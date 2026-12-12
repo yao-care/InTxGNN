@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Bosentan News
@@ -27,13 +27,13 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 joint pain</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Higher Uric Acid Linked to Dyslipidemia in Chinese Health-Exam Adults](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">uric acid</span> <span class="news-indication-tag">dyslipidemia</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+---
+
+### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+---
+
+### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
+
+---
+
+### [Cold weather, what to eat for people with gout to avoid joint pain?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5); “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
+
+---
 
 ### [Some 'natural' food dyes tied to raised blood pressure and heart disease in new study - Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
 
@@ -229,6 +269,16 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVF
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
+
+---
+
+### [Maintain stable uric acid control by eating eggs, avoid these 3 types of meat](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
+
+2026-12-06 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5); “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjJXQV9BdGoyZW1qUkxsV2c4Unk4ZTFCN1BPbUFSTzVtM3k3aVBzU3FaZW5teGdfRm5UamNQNXZ5ZzFOVGE1b1ZpZW00UHg1eURINEhDcTNRQ1pzYTNpTlVwWE5DUmYtTkk4ZFQyUG5QNFhuQXdTRF93MjJsaU9SZnJIaUZMRzR6WEVYN1hVcXFJb1JoZHlhZ1F3a0U2RkRPdnZQN2czMk80ZWJsVDZ2MlNKUDJZMHFLNHRKdDJWVHhKV2hnUlVJ0gHbAUFVX3lxTE1OenVQSjc3bWp0Q3R0Mm1IUFNUSkowOF82Rjl6TmpnNUlfdlBxWjdmYmlxRXZMRWRCd1FVSkc4c3p5OURGcUwxbEpkakNYYmY1SDN1clh0VnZJcERXbGpnVENueV9kekctYUJBbGxLdnBwTTlIZWYwMmh2a0oxaWY1V3V3b0haS1BhUzlRcG9PcmJhM2pDVmtTcDZfSmJ4cWZoNHc3cF91Z2VXM3FWVEozSjVTNEVOUGhja3BWOGRrUC1yS2FnallJemloU2Y5OFpHQ05mWFN3dWZyQQ?oc=5)
-
----
-
-### [Rheumatoid Arthritis Takes a Psychological Toll Beyond Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
-2026-11-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
----
-
-### [Selexipag as a Therapeutic Alternative for Treprostinil-Induced Thrombocytopenia in Pulmonary Arterial Hypertension: A Case Report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZWNaNWZpN1gxWDFibHRfeV9tbTU1RVVFTTY0UmZyNWVGRFo5dFpUUFZuWlc5TXp0QWhhTVFabHp2RXZDNXRWUFMweUVoSWFSbzRYeS1KXzVTangzN2N2aUFQRjRBUlN6STFsVmpOV0RnMXNnRFlYWlZNUmR2VkxpcmhFTFRsNjY5WUJUWHZ3U0d0YU5teTN3TXdiOGUzRUxpZ0Y4bGxQbWljb2tweTlWelppRGZneTVKdy1GWGRBenE1Qi02cmV1d0c5c2ZpdEZ4T3lDaDFOandEVlIyS3JhU3hPOTd0YUo5cjRmNHlhS2JIMy16T3ZSSzhfWmlGVEVRWDRaVlJQWjB0WXdwWGE0MzVrSHliZWt6bkR6V3lBYm0?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Selexipag</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span> <span class="news-indication-tag">thrombocytopenia</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary arterial hypertension” → original (approved) indication</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZWNaNWZpN1gxWDFibHRfeV9tbTU1RVVFTTY0UmZyNWVGRFo5dFpUUFZuWlc5TXp0QWhhTVFabHp2RXZDNXRWUFMweUVoSWFSbzRYeS1KXzVTangzN2N2aUFQRjRBUlN6STFsVmpOV0RnMXNnRFlYWlZNUmR2VkxpcmhFTFRsNjY5WUJUWHZ3U0d0YU5teTN3TXdiOGUzRUxpZ0Y4bGxQbWljb2tweTlWelppRGZneTVKdy1GWGRBenE1Qi02cmV1d0c5c2ZpdEZ4T3lDaDFOandEVlIyS3JhU3hPOTd0YUo5cjRmNHlhS2JIMy16T3ZSSzhfWmlGVEVRWDRaVlJQWjB0WXdwWGE0MzVrSHliZWt6bkR6V3lBYm0?oc=5)
-
----
-
-### [Cochrane review challenges benefits of turmeric supplements for knee osteoarthritis](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
----
-
-### [Gout is on the rise – and excruciating. Why are sufferers still judged for it? - The Guardian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHNxZlBhYzlZNVAzcGpHeHZEQ21rdV9CQUFxVzl0azF1Wk81RHF1MWh6dFdMazQya0Z4WUF1SUlDWnhzM1ltNnRkOUxwdk9fOUtQczBycW1aRVk1eE1rZkp4djdRSGtTdlJWZG41OVV4TFcweW0tTlVtN29XQW80eWZtX2Zkcmlydl95OXpXMHpKaEZBYWVsN3ZsR2RFZl9lVGVtVThHSXRySDk2RHlJSHR3SHRtODJJNk1FVVN5RzNYay1ndWc?oc=5)
-
-2026-11-15 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHNxZlBhYzlZNVAzcGpHeHZEQ21rdV9CQUFxVzl0azF1Wk81RHF1MWh6dFdMazQya0Z4WUF1SUlDWnhzM1ltNnRkOUxwdk9fOUtQczBycW1aRVk1eE1rZkp4djdRSGtTdlJWZG41OVV4TFcweW0tTlVtN29XQW80eWZtX2Zkcmlydl95OXpXMHpKaEZBYWVsN3ZsR2RFZl9lVGVtVThHSXRySDk2RHlJSHR3SHRtODJJNk1FVVN5RzNYay1ndWc?oc=5)
-
----
-
-### [NAD Supplements Unnecessary for Healthy Adults](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEV4am9kcmpCVFQ1LVA1V1VzUklyYjBGdUZiRDdqM2JCV0FiQXB0eF9WYmhyVXI3dGFWbjcxdS1SaEd4c3VvZzdyQnJXbWlJZFBKOXFNZHRSWXdBcl9ySGpBZ0tENTR5VllGU2Y4bmwtT3FQSjBobGFvVkxXSjl4bUJiUXVFZ3d3?oc=5)
-
-2026-11-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEV4am9kcmpCVFQ1LVA1V1VzUklyYjBGdUZiRDdqM2JCV0FiQXB0eF9WYmhyVXI3dGFWbjcxdS1SaEd4c3VvZzdyQnJXbWlJZFBKOXFNZHRSWXdBcl9ySGpBZ0tENTR5VllGU2Y4bmwtT3FQSjBobGFvVkxXSjl4bUJiUXVFZ3d3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 12 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 13 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
-### [Covid-19 mRNA vaccines may improve lung cancer treatment outcomes, new study finds - India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwREtYTXF0RWpFYnlzNzk5ODdNcWhSdnVLNnhnbkVrcTQ4ZDdxS1NBOHVyaUFhbG5od3VESG1mSFczZ05JYlhELW5iVDRYM3J3czF2S29hTU4zTzNlWFQwMDJVQU5Qak9Va0lFMXR1UGJPUlFNbGpPd1FnODRxdEtpbFkwZm0xVHlNU2ZjRHMzX0hMeXpzWWhaS0dzWnZKQVo1SVVpYXRxWUx2NFVyLVdsS0dFdEhiWmxkblVMZXBTUmNkbnI0dUpWdExXT2drXy10Vnd30gHbAUFVX3lxTFAyM1RDbUJSUGhjb2JtZExFTFgtTVM4UWhHRFZNS2g5X1duOUdLM2hZNG5uVDZoa1h6MUhScUxDR3l0NmlNckVjQW10YkQxMExGbS02LUs4RDhXdTRfaUVRLWZXQ19LX252aE9YaXpqZ0xuUjFQUUN5ZzY5S2FieVRRRFBob0Y0ZjFTOUFXWGRWWkFTRmd2ZkE4NjRvOHpNU21LdU43TXltZ3ZZNmxDQVpCaWRZUlhiaTNCcm9od241ZGpqdFcyOVVLTXFTdnFxMU4yZVpGTkx0anZJQQ?oc=5)
+### [Melanoma Study Maps Checkpoint Interactions Beyond Protein Expression](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHUyTmtvSnRpcWdpXzhoclBwRVByX1p6NU53ZWp4clFZck4wTThtdDBPQldmVFdqZ2ZhV181Q0cxOXIzSjZvcFNKTkF1WEFxY05hTTM2a19fSXNxR2VlWUQ3RDZPRHNFdUlhQWdVWkVUYmFsVl9rV1cxb1FYZ0gyd20zbFZseXJ5TmhwSlJMTWdnNWFya21NSk9B?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHUyTmtvSnRpcWdpXzhoclBwRVByX1p6NU53ZWp4clFZck4wTThtdDBPQldmVFdqZ2ZhV181Q0cxOXIzSjZvcFNKTkF1WEFxY05hTTM2a19fSXNxR2VlWUQ3RDZPRHNFdUlhQWdVWkVUYmFsVl9rV1cxb1FYZ0gyd20zbFZseXJ5TmhwSlJMTWdnNWFya21NSk9B?oc=5)
+
+---
+
+### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
 
 2026-12-09
 
-Source: [India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwREtYTXF0RWpFYnlzNzk5ODdNcWhSdnVLNnhnbkVrcTQ4ZDdxS1NBOHVyaUFhbG5od3VESG1mSFczZ05JYlhELW5iVDRYM3J3czF2S29hTU4zTzNlWFQwMDJVQU5Qak9Va0lFMXR1UGJPUlFNbGpPd1FnODRxdEtpbFkwZm0xVHlNU2ZjRHMzX0hMeXpzWWhaS0dzWnZKQVo1SVVpYXRxWUx2NFVyLVdsS0dFdEhiWmxkblVMZXBTUmNkbnI0dUpWdExXT2drXy10Vnd30gHbAUFVX3lxTFAyM1RDbUJSUGhjb2JtZExFTFgtTVM4UWhHRFZNS2g5X1duOUdLM2hZNG5uVDZoa1h6MUhScUxDR3l0NmlNckVjQW10YkQxMExGbS02LUs4RDhXdTRfaUVRLWZXQ19LX252aE9YaXpqZ0xuUjFQUUN5ZzY5S2FieVRRRFBob0Y0ZjFTOUFXWGRWWkFTRmd2ZkE4NjRvOHpNU21LdU43TXltZ3ZZNmxDQVpCaWRZUlhiaTNCcm9od241ZGpqdFcyOVVLTXFTdnFxMU4yZVpGTkx0anZJQQ?oc=5)
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
 
 ---
 

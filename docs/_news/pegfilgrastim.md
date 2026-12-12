@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegfilgrastim. 2 predicted indications."
 permalink: /news/pegfilgrastim/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Pegfilgrastim News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pegfilgrastim?">
-<strong>Pegfilgrastim</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Pegfilgrastim</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Pegfilgrastim with the lates
 <p><a href="{{ '/drugs/pegfilgrastim/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Diabetes-Related Visual Impairment Rates Have Remained Steady For Decades - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
+
+---
 
 ### [Evidential deep learning for reliable diabetic retinopathy screening under domain shift](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
 

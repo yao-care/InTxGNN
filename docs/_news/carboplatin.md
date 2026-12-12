@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carboplatin. 9 predicted indications."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Carboplatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Carboplatin?">
-<strong>Carboplatin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Carboplatin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>rectum mucinous adenocarcinoma</li>
+<li class="indication-matched">rectum mucinous adenocarcinoma<span class="indication-tag">📰 rectal cancer</span></li>
 <li>colon mucinous adenocarcinoma</li>
 <li>adult germ cell tumor</li>
 <li>cervical mucinous adenocarcinoma</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Review Proposes Metabolic Reprogramming as a Seventh Factor in Rectal Cancer Radioresistance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzVpeFRJV013R0pPaDZkTDI0bDFqY3hGRnRTTTlqSWp2TXRHbUdSS1J1dTFzZmVJZTRVX0ZxcTFYQ2ZkRy1xbUo5YVlUZGNZZ1liRWZaY1NsWGdBSVhRazZNQ1czVWZyc1NaUjNyVl9SMU5QNXM4ZDZNdXNSamJkMjRrRzEwaE1Wd3lZRm5vWDJnSW9GRk9GMDR1aDBubXUtZGZmanpBSTRpdm9uaDktM1ZTMFFkdW1Y?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
+
+<span class="news-basis">Link: “rectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzVpeFRJV013R0pPaDZkTDI0bDFqY3hGRnRTTTlqSWp2TXRHbUdSS1J1dTFzZmVJZTRVX0ZxcTFYQ2ZkRy1xbUo5YVlUZGNZZ1liRWZaY1NsWGdBSVhRazZNQ1czVWZyc1NaUjNyVl9SMU5QNXM4ZDZNdXNSamJkMjRrRzEwaE1Wd3lZRm5vWDJnSW9GRk9GMDR1aDBubXUtZGZmanpBSTRpdm9uaDktM1ZTMFFkdW1Y?oc=5)
+
+---
 
 ### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ripasudil. 8 predicted indications."
 permalink: /news/ripasudil/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ripasudil News
@@ -69,6 +69,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXVsZ2c
 <span class="news-basis">Link: “eye pressure” → original (approved) indication</span>
 
 Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0VFaUsxdU1TNGx6M0lzaWdqc3pDVWRLS3pfbVpLN1h1MjBiSm9ETGZKbEhUbmFNZVFrYTNoQUpKaGRZckNLTG9kQTdHY2twWDhMbExiVkZUSXZxTGJlSlhld1c1TDJfUDUzRmttUm9zOHZrMmhLdS1mWkNMeWR5aXIxdw?oc=5)
+
+---
+
+### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 
 ---
 
@@ -509,16 +519,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEV4
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclFnWnlBZG1WLVE5RUhpQm80QnFDdEtEYm9zWW5hb2VzMTkwdFU1SF9hRnRlSmNadGhwTUJxWVJydVBQVnZ6WjFxaEJkeEdsekxlSFp6NXFkb1dLMTZIV0hjY1JxYkhQZXQ5d2Q5NjZFdEw2cko4eDlwUG5JRDRDSlpHZG9iWUlLcG5DRG9tRXpvNkNDeDN1NEg3djlUQjg0X2N6TkREbTFoWkFTdjUtMFZvNC1jYWZqa3FYQy1oZHd5cnJoSTVnb08wX2MwTUJKdkFKWGFXQ2tCTzdMbmtaejVrakZMWkdaeHc?oc=5)
-
----
-
-### [Low blood NAD levels track heart disease and hypertension, not aging - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbi0zQlY3NmxuN0dpdXNiREE5TXhRN1NBZWNGaGxFdUFtNjA4dG5DYzNncmxWSDhJaVpkaWUyMlRiME51TlRjdVc3MHBueDNoX3B6VDRFbEp0MUNsaWpGaDJzdGR6dzloR3pFek9PdW1rN0xmWDBIc2RIUDNDTHVrekZ6eVBiMjBQeXgxVnhVLVBoRnlOakFvTDQxeHFBbDNnTFFkUFcxOWJBb214Q2d4TVp5SVNlUQ?oc=5)
-
-2026-11-11 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbi0zQlY3NmxuN0dpdXNiREE5TXhRN1NBZWNGaGxFdUFtNjA4dG5DYzNncmxWSDhJaVpkaWUyMlRiME51TlRjdVc3MHBueDNoX3B6VDRFbEp0MUNsaWpGaDJzdGR6dzloR3pFek9PdW1rN0xmWDBIc2RIUDNDTHVrekZ6eVBiMjBQeXgxVnhVLVBoRnlOakFvTDQxeHFBbDNnTFFkUFcxOWJBb214Q2d4TVp5SVNlUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Progesterone. 6 predicted indications."
 permalink: /news/progesterone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Progesterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Progesterone?">
-<strong>Progesterone</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Progesterone</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Progesterone with the latest
 <p><a href="{{ '/drugs/progesterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [FDA Approves First Generic Progesterone Vaginal Gel for Infertility Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQno0MWRPNWlFY0Z5SWZIVXlaWkVyMjJLNHZwQmh6LTI4SU10NkdiNWJWVG9TUlRkX2w1V25zQlFGZXlDSjAyeTItcExtZnBYSUd1SDNMV2tUQnhieHpJdENXMzlZM0xSZGlnbGVXa2plUlNSUURYajR4anZ1NEdPNmdPRUxOVmxtUTM4bDBQZ2FoSjlqa0dobmdodHJoeWwtSHdqSnJpVHFVYXg3aV9WWTUwbDBLUWtaZlQ1d0VvcjRoejNKWElQY3V1TTZKWXVhN0ZzdVB5VdIB3AFBVV95cUxNaEFOUDJha3MwSTRWTVBQN2FBUG1BNXFyUjlWeTFXRmtRaTBfelVsMlV2cmp0cUo4cHBSalVkdGRsMXZHNDZQSjF0cVNDaTdVaEdxdXdJMUlsSlhVZ1pUOUZlYUdRVHNueFlsN1lHeWdkMVVCQUVnOEtOdFFpMWRYR3NITUx4WUtTRTdob1VwaEVUYlBBOUZJX0lobkZwT0pYeElNRVdfQVlZVE4wUG1Nc1FDeVBZMlVFUHBJMHA3TUlJZ2pzdzRrWm5ub1Nsemx4clRNbDdhaF9vSFY0?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Progesterone</span>
+
+<span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQno0MWRPNWlFY0Z5SWZIVXlaWkVyMjJLNHZwQmh6LTI4SU10NkdiNWJWVG9TUlRkX2w1V25zQlFGZXlDSjAyeTItcExtZnBYSUd1SDNMV2tUQnhieHpJdENXMzlZM0xSZGlnbGVXa2plUlNSUURYajR4anZ1NEdPNmdPRUxOVmxtUTM4bDBQZ2FoSjlqa0dobmdodHJoeWwtSHdqSnJpVHFVYXg3aV9WWTUwbDBLUWtaZlQ1d0VvcjRoejNKWElQY3V1TTZKWXVhN0ZzdVB5VdIB3AFBVV95cUxNaEFOUDJha3MwSTRWTVBQN2FBUG1BNXFyUjlWeTFXRmtRaTBfelVsMlV2cmp0cUo4cHBSalVkdGRsMXZHNDZQSjF0cVNDaTdVaEdxdXdJMUlsSlhVZ1pUOUZlYUdRVHNueFlsN1lHeWdkMVVCQUVnOEtOdFFpMWRYR3NITUx4WUtTRTdob1VwaEVUYlBBOUZJX0lobkZwT0pYeElNRVdfQVlZVE4wUG1Nc1FDeVBZMlVFUHBJMHA3TUlJZ2pzdzRrWm5ub1Nsemx4clRNbDdhaF9vSFY0?oc=5)
+
+---
+
+### [First Generic Progesterone Vaginal Gel Approved for Infertility - MedPage Today](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrYkpod2ExaDRkUWhfNlZ4VmdkNkNjTDJFQzdReEVObFhrSk9mWE1NMWQyRkZFUmYxSlE5SXJCT3RjTm1wRnN2MTY5M3dyVlNEWmw1Y0ZRSks2Xzkyb3pHbHl0bDcyT05zT3NqUW53?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Progesterone</span>
+
+<span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrYkpod2ExaDRkUWhfNlZ4VmdkNkNjTDJFQzdReEVObFhrSk9mWE1NMWQyRkZFUmYxSlE5SXJCT3RjTm1wRnN2MTY5M3dyVlNEWmw1Y0ZRSks2Xzkyb3pHbHl0bDcyT05zT3NqUW53?oc=5)
+
+---
 
 ### [Fibrocystic Breast Condition Market Analysis Highlights Industry Expansion and Potential Opportunities](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVhaDU3NDFuSFZvNTBtZER1aUFudWZOTzY4bmUtLVZSMk5adWtidFJsSE5WTjI0OE1OaUk1TzNrN0l0bmZEdWdGMmFObDJnQ2k5Z1ZMZWQ3WXNUc3U1aHNPSlk1bFY2ZmZxLUZkZ1JUNE8tUlplc0NxSXJ1N1pWdEFobG83cUw3M3JpQnV5b1ZlVTdpYkE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluconazole. 1 predicted indications."
 permalink: /news/fluconazole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Fluconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Fluconazole?">
-<strong>Fluconazole</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Fluconazole</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Fluconazole with the latest 
 <p><a href="{{ '/drugs/fluconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [Mereja](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
+
+---
+
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
+
+### [Garry Lee Thrush Obituary (2026) - Marion, OH - Affordable Cremation & Funeral Services of Ohio - Marion](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+---
+
+### [Unconscious person at rehab center on Thrush Dr, Canal Winchester OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

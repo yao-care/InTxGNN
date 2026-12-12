@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Reboxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Mental Disorders Linked to Worse Outcomes in Diabetes](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
+
+---
 
 ### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
 

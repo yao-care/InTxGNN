@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Diabetes-Related Visual Impairment Rates Have Remained Steady For Decades - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
+
+---
 
 ### [A gut bacterium could help fight osteoporosis](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+---
+
+### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 
 ---
 

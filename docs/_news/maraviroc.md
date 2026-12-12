@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
+
+2026-12-11 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Mereja](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
+
+---
 
 ### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
 
@@ -84,6 +94,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeTh
 
 ---
 
+### [I was told I had thrush after stinging down there - but it was deadly disease - The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZSUm8zSkl0MGpOZm0zUlFmVWZhcEpNdUJWNTlTdFVJVjE0Y0dvRl9KQ3ZLMVA1VGhPdjBlMnZHSUhxcE42Vy1LblVFaE5zRUdFcXVtYzAzQ1c1bjdwclpUenlraWUteGZvWmJYcjF3M0xuTnEwZmtwVDVhaGlCLVBfVllpTzRTdnNLTHFRYzc?oc=5)
+
+---
+
 ### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
@@ -94,6 +114,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 
 ---
 
+### [Garry Lee Thrush Obituary (2026) - Marion, OH - Affordable Cremation & Funeral Services of Ohio - Marion](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1MxV01rYzR3WVJRSWJ5SmRETlZnbDVBbTFhV2VNcGpnR1RPb1VwUG56ZVBaQWg5QTNMbmJJY1o3TGhiZVZOQzhram1DUEluMEp2ZWdRcEZqNHFSdkVrSzZLYTNYR3AyWF93OUw4dWJ0UEVEU3JoU3FFUw?oc=5)
+
+---
+
 ### [AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">lymphoma</span>
@@ -101,6 +131,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
+
+---
+
+### [Unconscious person at rehab center on Thrush Dr, Canal Winchester OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
 
 ---
 

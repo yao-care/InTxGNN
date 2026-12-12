@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 4 articles, 2 related drugs."
+description: "Health news about bone loss (osteoporosis). 5 articles, 2 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [A gut bacterium could help fight osteoporosis](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
 
 2026-12-10
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
+
+---
+
+### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 
 ---
 

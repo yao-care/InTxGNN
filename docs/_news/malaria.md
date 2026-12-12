@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 29 articles, 4 related drugs."
+description: "Health news about malaria. 31 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
 
 ### [Malaria gains under pressure as disease changes and progress slows](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
 
@@ -95,6 +103,14 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA
 2026-12-10
 
 Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+---
+
+### [Malaria vaccine roll-out: independent review finds strong uptake of new vaccine across Africa - Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
+
+2026-12-08
+
+Source: [Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
 
 ---
 

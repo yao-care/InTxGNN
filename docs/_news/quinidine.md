@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Quinidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Quinidine?">
-<strong>Quinidine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Quinidine</strong> currently has <strong>33 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">falciparum malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
 
@@ -122,6 +132,16 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
+
+---
+
+### [Malaria vaccine roll-out: independent review finds strong uptake of new vaccine across Africa - Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
 
 ---
 

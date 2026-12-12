@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [City Hall steps up festive season food safety with free typhoid vaccination for food handlers - TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
+
+---
+
+### [City Hall to offer free typhoid vaccination to food handlers ahead of festive season - Capital FM Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUVpMU9IOUdvRGpZX3p2dXNRT205LUpNRUQ4TUVBOVNfNmxjS3Z3cnNHYlduWDNEdkhrZXRKal80QmllSEtEY202UGRuSXZCQzlIVlh3X1pMM0NtT3FFeEx2SUpnaW1yMVFRSnpIUDVJT0NuSVNVLUtDT0dnY3lDdWFyd3I4cGFuZHl3SjhBYXRnOGU1dWlTY0phQ0N2MmhtMWxJdGZ3Vmc4dHU5?oc=5)
+
+2026-12-12 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUVpMU9IOUdvRGpZX3p2dXNRT205LUpNRUQ4TUVBOVNfNmxjS3Z3cnNHYlduWDNEdkhrZXRKal80QmllSEtEY202UGRuSXZCQzlIVlh3X1pMM0NtT3FFeEx2SUpnaW1yMVFRSnpIUDVJT0NuSVNVLUtDT0dnY3lDdWFyd3I4cGFuZHl3SjhBYXRnOGU1dWlTY0phQ0N2MmhtMWxJdGZ3Vmc4dHU5?oc=5) · [chagua.co.ke](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXVsdEc4M3BqekNlT2k0TDZPZ2hxNWh6TUtJV3hCWGRNSXZYbkkyaF9RM3hTRDVvczhnTWFXZGM5Y0FIYk1nVVdxWThtM2RlRl8zWjFqVnU1bGNFYl83WjlRekVmWU9oakVUMDBINTRiQ2JpNUdmRHo5MEFvWTZ2ZnVZLVcxZjVlNkJURUl1M210MGhjMS1fU0pEQV9qaE9KWWZzNmJjOGtLUnFRVEh3eg?oc=5)
+
+---
+
+### [Typhoid Vi Polysaccharide Vaccine Market Outlook Reviews Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+---
+
+### [DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+---
 
 ### [When surgery unmasks the typhoid fever epidemic in Niger: a multicentre retrospective cohort study of 2,931 ileal perforations (2014–2019)](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
 

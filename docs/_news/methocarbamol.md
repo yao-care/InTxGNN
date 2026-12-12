@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
+
+2026-12-09 <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
+
+---
+
+### [Biologic Therapy for Noninfectious Uveitis Linked to Higher Serious Infection and Cytopenia Risks](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEZqNEJSQWkzbXdVdWNIbVFMQTV0SDFvZ1lzMnVsc3Y3emlid0JIWFhWZnE3Z2FYc05Mb3pZZWNRWGM0WU1RdmpwT3ZTd09YX3daQnNnZVptdXJCUXJtSFE1UHlwMkRmTk40SUtWcUtlbERCX2RBb2NhWTFXajg1OW91TjhSOUtGTzdnVkV1NXlXaEk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEZqNEJSQWkzbXdVdWNIbVFMQTV0SDFvZ1lzMnVsc3Y3emlid0JIWFhWZnE3Z2FYc05Mb3pZZWNRWGM0WU1RdmpwT3ZTd09YX3daQnNnZVptdXJCUXJtSFE1UHlwMkRmTk40SUtWcUtlbERCX2RBb2NhWTFXajg1OW91TjhSOUtGTzdnVkV1NXlXaEk?oc=5)
+
+---
+
+### [Infection risk elevated with systemic biologic therapy for noninfectious uveitis - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOFNTNmZqWDQ0S1BVYUVZTEh2eGN0WWFhdUVqM085YURUWjRSd0V0b2NkclQ3RmlXS1gtZTBROVprSXV0elBlSkJzRHNQaVNfSU96MnFaV01PNUpNOEY5TzNFWEVTYWhJWV9EVHc5OUNuS3ZXMjJPVWtkb0RPSWJ0M2Jld0x1U3NYOFlZUV9zTHRKRUo1XzhNRQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOFNTNmZqWDQ0S1BVYUVZTEh2eGN0WWFhdUVqM085YURUWjRSd0V0b2NkclQ3RmlXS1gtZTBROVprSXV0elBlSkJzRHNQaVNfSU96MnFaV01PNUpNOEY5TzNFWEVTYWhJWV9EVHc5OUNuS3ZXMjJPVWtkb0RPSWJ0M2Jld0x1U3NYOFlZUV9zTHRKRUo1XzhNRQ?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3pBRU9fYUdxbUQ3alFvMk8tTnc4NzBzMDJDNVdSLWNnRkR3endvZnNKbkJlY2EwR1YyTkZ0ekdUMDl1ZXByNHVOVXBEUkpxQkNldHhjVThKRkpKeDRwcjJ1X3kyVk9MTjN6Y2RCWjY4V2JYcUVOZS0xVERCa2NkQ0Jkb3NEWGpNdjRCZzhlOHRKYThuTUNuQjkzSGpOclV2T2VCVkZSc1cyYUMySXhtd3RueWhKd3ZOcjJXUG5VOVhONks2dmZiZ1Zn?oc=5)
+
+---
+
+### [The Association Between PTSD and Noninfectious Uveitis in a Veteran Population](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1VaVzZNZDlPRy1KeXhENFBRMHdyRjI5c2hWdWNYUTBlUG1ycW1XU3AwOE1sMEt6QlpQVXd0b1JlazduSl9KaDhnZW1XVGtsYllmb2xWSFN5SGlIRFNqR1dUZHotdDB4U194Y3JUSm9oXzkybG85ck81b1hzeHlKSUpiQWRnTUtsdmpuYXJ5dVNuMjMxb19wRXZSLUlTcjZtUjc5VzFsM1JNX29i?oc=5)
+
+2026-12-09 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1VaVzZNZDlPRy1KeXhENFBRMHdyRjI5c2hWdWNYUTBlUG1ycW1XU3AwOE1sMEt6QlpQVXd0b1JlazduSl9KaDhnZW1XVGtsYllmb2xWSFN5SGlIRFNqR1dUZHotdDB4U194Y3JUSm9oXzkybG85ck81b1hzeHlKSUpiQWRnTUtsdmpuYXJ5dVNuMjMxb19wRXZSLUlTcjZtUjc5VzFsM1JNX29i?oc=5)
+
+---
 
 ### [Top Allergy News of 2026: 7 Most-Read Stories on HAE, Anaphylaxis, AGS](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
 
