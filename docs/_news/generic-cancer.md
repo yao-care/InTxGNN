@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "tumor News"
+title: "cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor. 50 articles, 23 related drugs."
+description: "Health news about cancer. 50 articles, 23 related drugs."
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-12
 ---
 
-# tumor News
+# cancer News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about tumor?">
-<strong>tumor</strong> currently has <strong>50 news articles</strong> and 23 related drugs.
+<p class="key-answer" data-question="What news is there about cancer?">
+<strong>cancer</strong> currently has <strong>50 news articles</strong> and 23 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “tumor” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -53,6 +53,14 @@ This page brings together the latest health news about “tumor” and lists the
 </div>
 
 ## Related News (50)
+
+### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+2026-12-12
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+---
 
 ### [Zolgensma’s Tumor Signal Is the Gene Therapy Industry’s Reckoning With Its Own Assumptions - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEhJMkVKWk5tU2Vpb05rcVpBeTg0ejV0RVVjSUxiNl9NNGRSNW8zSk44R2V0MHhiWi1kZTAtZzUzc3p4T01vTFEtemFjTlFsNDhyY2pMYVR6ZnZKRWhzYmNSRnpHdDE1YzVjWkQ3QVAtYnViZ19wVThzNm9PMEE0Z3l5TGJ2cHNaX0FjdGdEdWlGZFRmODA0MlRLQzVpWTFGSTlsbHBSSVNOZjdHbHh3anhtRDRmb1VOeUI2MHR2YjBKS0NCZGRYb3V3WUhveExLQVQ2blhUVXV3ZlNpZUxnZzd5QTMzSkh5?oc=5)
 
@@ -123,6 +131,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNV
 2026-12-12
 
 Source: [KCRA](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0tWZXpBeW4tNmNfYWpqa0U5SmRha3lvbkl4blQ3aG9ORFM1ZkJuZWI5TTlrT1lJMktsVzBZbTV6bDlYY09fZUJkaW5lMFdfTXc1Q0pVWnBFYWtZeURrZkhLZjE2cDdqSlk5T1dDS3lwbDBMMW0xUFF5X193aGNYcndNVDlDV3lxa1J4bTdtdTJWbWYyN1FRUndtRWJzMFhBUXZ0Sg?oc=5)
+
+---
+
+### [I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2TU4wNGkzVXBhZnJhQml1REtXdlVJcDUxMUlPdE9qS0JjenloZ3dwUm5JSlhVTnJxaG1wZEpYM1lMdTl2WlprSXowa3pYLWZicnNoMVk3YUVBWUE?oc=5)
+
+2026-12-12
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2TU4wNGkzVXBhZnJhQml1REtXdlVJcDUxMUlPdE9qS0JjenloZ3dwUm5JSlhVTnJxaG1wZEpYM1lMdTl2WlprSXowa3pYLWZicnNoMVk3YUVBWUE?oc=5)
 
 ---
 
@@ -230,6 +246,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS
 
 ---
 
+### [I watched my son suffocate in hospital as throat tumour blocked his airway](https://news.google.com/rss/articles/CBMiXkFVX3lxTE01QVhjT0FJOXdLOWktSGJrNGRLRjdTY1BvSzVHbzZsY2VBM2lrRmg2T0p5d1REMkdQVzVrUnNhZ1ROaXhpelBKZHpYUzRwd1RlWGRIbjd6V0U3bGFJU1E?oc=5)
+
+2026-12-11
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE01QVhjT0FJOXdLOWktSGJrNGRLRjdTY1BvSzVHbzZsY2VBM2lrRmg2T0p5d1REMkdQVzVrUnNhZ1ROaXhpelBKZHpYUzRwd1RlWGRIbjd6V0U3bGFJU1E?oc=5)
+
+---
+
 ### [Cannabis smoking is “probably carcinogenic to humans,” IARC determines - The Cancer Letter](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZWVhwWEIza2c5TV9ETjJUSTV1MXpic084eUlPcWV6MEx1aHNvZVhZb2cxdVoxUk5TV251d0tJNDBQNGRpNW1Db2xrU3B3ZzAxVVg2N0tjcnk?oc=5)
 
 2026-12-11
@@ -315,6 +339,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKU
 2026-12-11
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
+
+---
+
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+2026-12-11
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
 
 ---
 
@@ -419,38 +451,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGVCYXkyM
 2026-12-10
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6SjZ6RUwwdFgteTBTcUZRQmRFaEdxZmluUVFsT3FJZkJxOUEwRV9pUzhqWEp6bmN1SE1FQ3NpR0hMX1Z3Nk92dmluclo3dk9yYTRpMy1BZ0JtTy1MbXY4?oc=5)
-
----
-
-### [GENFIT Reports Two Confirmed Partial Responses for GNS561 With Trametinib in Advanced Bile Duct Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
-
-2026-12-10
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
-
----
-
-### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
-
-2026-12-10
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
-
----
-
-### [Could colorectal cancer in young adults have its roots in childhood?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
-
-2026-12-09
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
-
----
-
-### [Trial will compare two endoscopic ablation therapies for bile duct cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
-
-2026-12-09
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
 
 ---
 

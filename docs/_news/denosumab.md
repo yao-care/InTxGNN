@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Diabetes-Related Visual Impairment Rates Have Remained Steady For Decades - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
 
@@ -73,6 +73,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk
 <span class="news-basis">Link: “bone loss” → original (approved) indication</span>
 
 Source: [Bite Magazine](https://news.google.com/rss/articles/CBMingFBVV95cUxNS21xUWpIXzFMLW9SQTdqbXktaVd1am1PLTQ0WDRrUU9WdklTN0E5VXBJbmxJMXJleTNUbUgzZWpjMkNtb0pINUhrc0ZEenNVcTNPOHBGQjI2MTVFWlVQMGVDbWhyMXdiYmlWaFI2UVB6NEdOd1Y0a2JZWGJFVFZUb2VySC1VdjFOdXFINTJDcWd6enpsRS1xUkN6ZUlNZw?oc=5)
+
+---
+
+### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
 
 ---
 

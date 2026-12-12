@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 
 ## Related News (50)
 
+### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+---
+
 ### [Detecting Lung Cancer Earlier in Young Patients Takes More Than Lowering the Screening Age - ASCO Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnR6X3N6azdRekZXMHpYeWRybmt3cE1ENmh3QTVkN1FObXFHR3BaOGJhUVY0UDI3R3VtUGVwVGJCQ2lVeElQenphdDBFSUIteHA2a1pzdmxmdUhOY1VOV1NiZ0VVa0NmeTE5cUxNMmZ5N2xZNXNSbC1EclFLU1ZUT2paTEdXMHlQZnBWbWhmTzNVZ0otSV9vVUlaWHB2NlhUNU5tTU44Vm1UT0JvbjhCdDc1NnpZSUFI?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -121,6 +131,26 @@ Source: [India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwR
 
 ---
 
+### [A U.K. Mom Says Her 2-Year-Old Was Sent Home With Antihistamines, Then Bruises Showed Up Around His Eyes. Less Than a Week Later, Blood Tests Led Doctors to Suspect Leukemia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+---
+
+### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+---
+
 ### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
@@ -133,7 +163,7 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 
 ### [Can COVID-19 Vaccines Improve Lung Cancer Treatment? New Study Says Yes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXg2R3E5aVM2bjR6TjRpeGdjYWxGdEtDQTFFNDR5a3pVU2cxYXE2RlU5cFFLMHR5V3Y4d0ozVzA4d2duUUNKQlQ5UXowNXdVSUhBdE9wQVQtMHBoQUpjZHRCREROX2ZDakRoWlJhS0hTRFgzOTlZVkROM01VcjlMSVFpV1ZWTVJ3UUlrTTNNX201cXIzRzRTN1RoUlNYUlZhUHNzVzFkbmx5bjA?oc=5)
 
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">melanoma</span>
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
 
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
@@ -508,36 +538,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalV
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc2RRMFNIWW1VY3Z3cUE4dWZkYXhEd0paOHRaZFNRV2phWTNfZFctMDB4dnoxTENrMTZTZTEwbUU0eWtKa1VaeTI0b2k4Nld6VkxqVldfeFEyR3MzQzdlbXkwVlhjZWNtaHJLR0x0MEVGbVBfOTlTVV9ma3VfbTN2aTdUSUcyd2cyeGpaOHcwOHN5TVRsMlpKdENwa3lIM2g2WldmcWptajJJbnViZUs2X1QtNTlWcVhOSjUtcW1qMXp3UWxaWkVhZTJjMm5sNHB0RmFHT0VHU0FTRVNrU1VxNDhjaXpVRW5IbG9QRV9ZVdIB9AFBVV95cUxNWDJmcDFzelpjek1BcVh1YzkzSk9pM1JaMHBJUDRFam1CT1FNbjJsdXU1MUFCV3NTUkJWQTJUZGlVMWVYUWpJbTItZXQzdzdnYzFJYXdFNE9ST2tFTHBsZS1uTFpCSmJGdGtLdkdzM1NZY215dHZUeFhqazliaHdYWUw4d0VZaWllXzNzM1hvUWZabkxoQ2lwbnQ2U3Y3aTdkMWI2NzA5dHE5eXRLTXBKd0JrNlNwQmNBb1ZwZ1FpMmszWTJ1b1lLcFRiZnNndVVjZzBoQ1RDdGN3X2dVUG1YY0c2UlRON2pXTXBBaFdjajh2djNi?oc=5)
-
----
-
-### [ESMO 2026: Advancing Lung Cancer Prevention with Laura Mezquita](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamt6UnU0RERqcGowZHdqS193X2RSRGlKYnZDLXoxR0FxeGh1c1VmWG9nQ1A2VVNjSUtjNHJ0a2tkUlRKWVpENTBkb21zYVh4UTIyd2JmUl9hQ2prdHdrd29ZMmEycE9QdG1rMi1hX2Y0U1RvQ0ljX0Z2aXNpYWphX0o5ZE9LZ3FQOUhVaVdYX09ONGd2aURLTW5LTjNtaFhjb1czRmI2WUFfZWZXek0xUDZ0bE5ZSnJpVC02T0gwbEU4THc?oc=5)
-
-2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamt6UnU0RERqcGowZHdqS193X2RSRGlKYnZDLXoxR0FxeGh1c1VmWG9nQ1A2VVNjSUtjNHJ0a2tkUlRKWVpENTBkb21zYVh4UTIyd2JmUl9hQ2prdHdrd29ZMmEycE9QdG1rMi1hX2Y0U1RvQ0ljX0Z2aXNpYWphX0o5ZE9LZ3FQOUhVaVdYX09ONGd2aURLTW5LTjNtaFhjb1czRmI2WUFfZWZXek0xUDZ0bE5ZSnJpVC02T0gwbEU4THc?oc=5)
-
----
-
-### [Investigating the antitumor potential of Karakilçik wheatgrass juice against prostate and lung cancer cells through in vitro and in silico](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdFBGM1pxN0NoVVVKZ19fVjM2aVZWaC1ramRlRk5NSllWY1lpZ2FreUxDTFItdEs3aXhBQjhmaEdmWnB4MVZDUFFoWTJVYXlqRzJMRnIySllnbFg1RzBZ?oc=5)
-
-2026-11-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdFBGM1pxN0NoVVVKZ19fVjM2aVZWaC1ramRlRk5NSllWY1lpZ2FreUxDTFItdEs3aXhBQjhmaEdmWnB4MVZDUFFoWTJVYXlqRzJMRnIySllnbFg1RzBZ?oc=5)
-
----
-
-### [Interview: Sanjay Popat](https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXFGWlFVVkRmbEZGTUtyMThlN0h5aFItX1lDdzFJc3B2em5GZms0TDNnaGh1R3locUJwUHdLNFRiV3h2S1JBTVdtWU1UY1EzX2NkVFlEbFpyNmFTUy1sSEJvdVZBaWJyb3Q1clpSdVBmOGwxNVBWSWNB?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiekFVX3lxTE9MaXFGWlFVVkRmbEZGTUtyMThlN0h5aFItX1lDdzFJc3B2em5GZms0TDNnaGh1R3locUJwUHdLNFRiV3h2S1JBTVdtWU1UY1EzX2NkVFlEbFpyNmFTUy1sSEJvdVZBaWJyb3Q1clpSdVBmOGwxNVBWSWNB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+---
 
 ### [Single Genetic Test Could Replace Multiple Tests for Leukemia - The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
 
@@ -61,6 +71,26 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBV
 <span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+---
+
+### [A U.K. Mom Says Her 2-Year-Old Was Sent Home With Antihistamines, Then Bruises Showed Up Around His Eyes. Less Than a Week Later, Blood Tests Led Doctors to Suspect Leukemia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+---
+
+### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
 
 ---
 

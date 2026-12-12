@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Aliskiren?">
-<strong>Aliskiren</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Aliskiren</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 <p><a href="{{ '/drugs/aliskiren/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
 
 ### [Benefit of statins lasts decades for people at risk of heart disease, study finds - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUtOSnFuczRJQmxnMXVqaHlpbVgtQnJ2eVBjVTFobkY2a1ROVDQyb3dJUjRKY3lua0p4cGpPWHVvOTVzYkFuNVZ3Zk1FSTBwRDZteDRBZ1NQTlNLbnQ2d211OTJhQXo4dmxEMTZNUzJDMl9wRWl1dU1VRG1WVjByTHgzald4ZjZtTmU3UVJtcDRKUGIyRDBJQlA3SXl5UTd3S1piZVJlOGN0bzRUWkhFSndjUW12VDV3M1VwTnhqQkNUUER2djhQWjU2YVhSMGUxeFgxNETSAd8BQVVfeXFMTTJIdjZsWVhkaS1ib0xpNTR3MGJ3NnZYaGxQbzFvRUY0ZTdSajdsX1dRQ2NLak5wT0swYkc1T3ZWR3JkUk9JbzZLY2w4ZFk1eFZraHR6RlJMb0t4YWNfbUdscXdoaWRBcU5GLVJMQTUzMjg3blB4b2t0cUtTc1VtblRJaU5PWEhTYXNWaGR1RDNiVGtNWnNZamdWcWZpT0NhVEdPaVNSMVJPb2RhZV9CTXVtZXNvcVBnQVd0YmR0a1Z4c29kS1ZrMWQ4eVJpOVdyZzlRNWRJS1FMVE5WWXhVMA?oc=5)
 

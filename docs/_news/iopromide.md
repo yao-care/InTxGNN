@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2l
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
-
----
-
-### [Brushing your way to thicker hair? Electric comb promotes rapid hair regrowth in bald mice](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [BioTechniques](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5)
 
 ---
 

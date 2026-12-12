@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 
 ## Related News (50)
 
+### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
+
+---
+
 ### [CSF-1R Drug Curbs Breast Cancer Brain Metastases in Mouse Models](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHNYNUpaZU9jWHFmX2ZuNk1ySnJMSmVZQTJuSnVYaFU3WmcxOEVIWXNzcU9DNkN4UUhGemRlNlM2VnlYbkNqQlZzM2J5dnhIR3JkM1FwRVlxV0hhbGZvVXM2MVFaYkNwajVNZGM5b0hpN19DamozNHoxVWNoWlktdk1VWlBEQjhGM0tHcTB6Y0J6Y3M?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -174,6 +184,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05M
 
 ---
 
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+---
+
 ### [Preoperative MRI helps early breast cancer patients skip radiotherapy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
 
 2026-12-10 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -211,6 +231,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMihAJBVV95cUxQbE9x
 <span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
+
+---
+
+### [A U.K. Mom Says Her 2-Year-Old Was Sent Home With Antihistamines, Then Bruises Showed Up Around His Eyes. Less Than a Week Later, Blood Tests Led Doctors to Suspect Leukemia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+---
+
+### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbExD
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivgJBVV95cUxQYnozMXFGUVdoOGRUTDRnQVoxRGQ0Vy1YbGViRUtUTUM4UmNwUFl6cVpibmZEVU9BZUwzQi1UYnVoS3dzOGlkdGVhNElmRzIwRk0xeURod0lFYWtpa0ZyRmo3RFVQc3BJQm9OX1lPelpFcXBhV2hMU3UxYU1zVVBIRVVNUVNWYkRmSTJGYnVHR3gtU2FHM2hnTkV1UzJwNnVsSWVnWEFaSTRQV2NNTDgtTmxXUG5xOWptNWpsS1lKQmZOX2NVWUJQVjg5OW5pRUJGM1hkaW5hM2M2bUl1d292NkhjRGg4NXZldU5DZVlpeU5jVzh2R0ROTzhpSU9IZkt4cVV4akxUYjFObVBzSGFWT3JPTUtjUGJtQWpGMHFiSFdQLURmeTB6bTQwejZ5S3J6LVVzSmpvUzNEUm5BNmc?oc=5)
-
----
-
-### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
-
----
-
-### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">myeloid leukaemia</span> <span class="news-indication-tag">chronic myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
----
-
-### [200 Most Influential Cancer Papers Suggested by Sendurai Mani: How the 21-Gene Recurrence Score Predicts Breast Cancer Outcomes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UExvTUd2NTJPbENJVEpaaUprNkxwZFBtZmhnS2VaakcycHZKTEw3MVBJZkVtaHVETjZGMnppTTRzenEzRWt4cUFJUGRtS19ocW5MVGhSbkhwckxv?oc=5)
-
----
-
-### [Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Implementation of the IMPEDE Scoring Tool and Guideline-Directed VTE Prophylaxis in Patients Newly Diagnosed With Multiple Myeloma: A Prospective Study - Journal of Hematology Oncology Pharmacy](https://news.google.com/rss/articles/CBMizgJBVV95cUxOSnFUNEhIZ0FQeDBjZmY4cGVwVC1meWFDaVFzM1UxWHdoVFFvWDdQeHhjUXUwWGFtc1JxN1NKTjZqMWhCX05xcjYzLXJpTFZCTW54amJQWXBpNjYtUGRIdFJTQWtva3AzU3RTS1Q0bFFieTgyRlBzRHFjS18tQTFQNkRSQnFMdTR4Zmd3clNZWExjLXlDQ01YTlBYWDdWek5VTVJCdmhqbTdlV1c4cHI2YnBHelZJX2puNldXcU1zWjI0NGlqa2VsRHJXREVfUXJvNE9KYU9WNHVFSjcweUloTHZlUDNyb2YwQ1JMYXVmbzR1c0VqaXlNQTM3Wm50b21QSHBaQmpPLXQ4c2RrcV9Ga09EMDlWY2I3ZHl6MW5rempXZ25zSTMtbFdpbkQzWHJHNEZLSnNReGFpa0t0dDNoNUx4cXF6VTRzSjhpbGFn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Journal of Hematology Oncology Pharmacy](https://news.google.com/rss/articles/CBMizgJBVV95cUxOSnFUNEhIZ0FQeDBjZmY4cGVwVC1meWFDaVFzM1UxWHdoVFFvWDdQeHhjUXUwWGFtc1JxN1NKTjZqMWhCX05xcjYzLXJpTFZCTW54amJQWXBpNjYtUGRIdFJTQWtva3AzU3RTS1Q0bFFieTgyRlBzRHFjS18tQTFQNkRSQnFMdTR4Zmd3clNZWExjLXlDQ01YTlBYWDdWek5VTVJCdmhqbTdlV1c4cHI2YnBHelZJX2puNldXcU1zWjI0NGlqa2VsRHJXREVfUXJvNE9KYU9WNHVFSjcweUloTHZlUDNyb2YwQ1JMYXVmbzR1c0VqaXlNQTM3Wm50b21QSHBaQmpPLXQ4c2RrcV9Ga09EMDlWY2I3ZHl6MW5rempXZ25zSTMtbFdpbkQzWHJHNEZLSnNReGFpa0t0dDNoNUx4cXF6VTRzSjhpbGFn?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 11th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MGM4T2RULTZ4WDUtWUJSWnpmRWZLb0Q0MkVQNEx2N0xRSXJSejZXdUZkNjlBMWdNejdsMnhSSFpBQVZub1NjZDF1dzJwMGRRX2xmUVRHMnJNQUVIUHI2XzNPdUN6aHBianQ4d1d3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MGM4T2RULTZ4WDUtWUJSWnpmRWZLb0Q0MkVQNEx2N0xRSXJSejZXdUZkNjlBMWdNejdsMnhSSFpBQVZub1NjZDF1dzJwMGRRX2xmUVRHMnJNQUVIUHI2XzNPdUN6aHBianQ4d1d3?oc=5)
+
+---
 
 ### [Radiotherapy Relieves Pain in Myeloma-Related Fractures](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
 
@@ -46,6 +66,26 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “myeloma” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
+
+---
+
+### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 7th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZRTEtIbkdKQkotUV9qcFJrZ0JPUS1KS0dNWXlfX2YzLUpSV3U2UmpMaWZwdVRNY1lEV0VmLU1rWlo1VmJuQzlSSGljcUFTZWxCMzNDNzd3TWhJMU10WHlzWDRQRkU3bzZR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZRTEtIbkdKQkotUV9qcFJrZ0JPUS1KS0dNWXlfX2YzLUpSV3U2UmpMaWZwdVRNY1lEV0VmLU1rWlo1VmJuQzlSSGljcUFTZWxCMzNDNzd3TWhJMU10WHlzWDRQRkU3bzZR?oc=5)
 
 ---
 

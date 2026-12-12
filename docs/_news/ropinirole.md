@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [Review Reports Exposure-Associated Brain Differences in Children With ADHD, Autism](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWc0MUpaVUUxNkd4WWFkRmpfaUpWWGVpa0tkY1JmZjFqRXB3TVJlRmpmN2tlMW5oVi04MHROUzZPRnVhWnh1SDBSenBESGlpUFB1cGJRb1QzUGR5ZDBBZld1VlJPaTlONHZGYnd4Qzd4ckF3YzljdHJTYTZWRm1aR2N6LXJFQmlya09tWFZDV09ZTXRVRDFiaWVCbk0tZHJIdWJUaHRpNTF6dw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWc0MUpaVUUxNkd4WWFkRmpfaUpWWGVpa0tkY1JmZjFqRXB3TVJlRmpmN2tlMW5oVi04MHROUzZPRnVhWnh1SDBSenBESGlpUFB1cGJRb1QzUGR5ZDBBZld1VlJPaTlONHZGYnd4Qzd4ckF3YzljdHJTYTZWRm1aR2N6LXJFQmlya09tWFZDV09ZTXRVRDFiaWVCbk0tZHJIdWJUaHRpNTF6dw?oc=5)
+
+---
 
 ### [DBS implant reprogramming improves walking, balance in Parkinson’s patients: Study - ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
 
@@ -51,6 +61,86 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
+
+---
+
+### [Centanafadine Trials Show ADHD Symptom Gains, With Important Limits](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
+
+---
+
+### [Wearable sensors spotted the biggest ADHD-related movement differences during children's screen time at home—but they cannot diagnose ADHD - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnh3Mm54enFZMlBWMlBwUlFnVmFNaWdzc3oxWk5EellqSVNubnhmY2ZIaFdOMEdlOHRhdVZSRGV1TGxUa3Jhbzgza05QZWFXVzJjZEFrWEdWSWVWeUc0aTVqMk9CdmdrVHpqTVpVRmcwejRXU2lRdWJ3V1I3OVNKU1FncTBGMGoz?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnh3Mm54enFZMlBWMlBwUlFnVmFNaWdzc3oxWk5EellqSVNubnhmY2ZIaFdOMEdlOHRhdVZSRGV1TGxUa3Jhbzgza05QZWFXVzJjZEFrWEdWSWVWeUc0aTVqMk9CdmdrVHpqTVpVRmcwejRXU2lRdWJ3V1I3OVNKU1FncTBGMGoz?oc=5)
+
+---
+
+### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
+
+---
+
+### [Cost, travel and follow-ups stall ADHD care for families - Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
+
+---
+
+### [Demand for ADHD and autism assessments and support services - UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
+
+---
+
+### [Updated ADHD consensus statement elevates exercise, finds no benefit from supplements - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
+
+---
+
+### [Giants QB J.J. McCarthy on frostbite, ADHD and his redemption arc](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOai1vR0FhNHJDZnNMcFVWN015MlpISHVTRmZjdG9BU191d0ZNMWJuQjJCTmJFMzRmdm9Yd2dHc0NMZkhrRnFZazVaRTV6NVE3Q2lwLTVqV1FWNm9oQTNaTUF3TEprMHQwT1ZhYnU0c0diRkdnNnlYcTdQaWliYzNwMGVUcm4xTkVjY1RhQTFFeDBFSmV3b1M2bnN3QUs1UmZMUkZqM1I1ZU5zYUhnRXdETXhUQnoxR1RLdFUzY2t2ZGZ6ZFU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [DAZN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOai1vR0FhNHJDZnNMcFVWN015MlpISHVTRmZjdG9BU191d0ZNMWJuQjJCTmJFMzRmdm9Yd2dHc0NMZkhrRnFZazVaRTV6NVE3Q2lwLTVqV1FWNm9oQTNaTUF3TEprMHQwT1ZhYnU0c0diRkdnNnlYcTdQaWliYzNwMGVUcm4xTkVjY1RhQTFFeDBFSmV3b1M2bnN3QUs1UmZMUkZqM1I1ZU5zYUhnRXdETXhUQnoxR1RLdFUzY2t2ZGZ6ZFU?oc=5)
+
+---
+
+### [Telehealth has been a game changer for ADHD patients. The DEA is adding new restrictions. - Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVmWEE3T3k4M2VIWHNHMW1FRTNzeWxfaWtnbzJFYU5mNXRJRDdCMTE2aXljYlV3WWxNNXp6aExMOENqWXhRdDRBZzhTRmcwaERTVkJqb29BeURUQ3U3NjB0elNzNGRyMXVvR1FTcjhLSk80aU1KNjZ3LXVSZlJQTjlxMko5dHlmUFZlOUdLZmx4LW9XLV9zX0w3UzlPLXhqczhfeEFDMlBXSkxkYmUwSGd5YXJfUWpZVVE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVmWEE3T3k4M2VIWHNHMW1FRTNzeWxfaWtnbzJFYU5mNXRJRDdCMTE2aXljYlV3WWxNNXp6aExMOENqWXhRdDRBZzhTRmcwaERTVkJqb29BeURUQ3U3NjB0elNzNGRyMXVvR1FTcjhLSk80aU1KNjZ3LXVSZlJQTjlxMko5dHlmUFZlOUdLZmx4LW9XLV9zX0w3UzlPLXhqczhfeEFDMlBXSkxkYmUwSGd5YXJfUWpZVVE?oc=5)
 
 ---
 
@@ -451,36 +541,6 @@ Source: [Science|Business](https://news.google.com/rss/articles/CBMiqAFBVV95cUxO
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
 
 Source: [Science|Business](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUF2N2NzcmE3VkU2Nkk5SEo2SUZRUFZaTEpyS0FrOFA5TDJSSmRZOFZjMTlxN2pBTTVkM2VPMkJyMG5iZkljd2NzQVBjZEh2LWV6eVRLUF81cFZSTVFZaVByd2RqT1ZJR3JqNmV5SzNnQWlJTmRxVDAyOWdyMWMtQjdHN1daUHVXRnozeTlpZU9TcDVNdG1xSW9NTFBwcEV4NUtYWDh1emtBdGRCS0RZbWxSOA?oc=5)
-
----
-
-### [Scientists map 21 million brain cells, create detailed atlas of human brain - India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
-
-Source: [DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
 
 ---
 

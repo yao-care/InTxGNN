@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 30 articles, 18 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 39 articles, 18 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>30 news articles</strong> and 18 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>39 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -54,7 +54,79 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (39)
+
+### [Review Reports Exposure-Associated Brain Differences in Children With ADHD, Autism](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWc0MUpaVUUxNkd4WWFkRmpfaUpWWGVpa0tkY1JmZjFqRXB3TVJlRmpmN2tlMW5oVi04MHROUzZPRnVhWnh1SDBSenBESGlpUFB1cGJRb1QzUGR5ZDBBZld1VlJPaTlONHZGYnd4Qzd4ckF3YzljdHJTYTZWRm1aR2N6LXJFQmlya09tWFZDV09ZTXRVRDFiaWVCbk0tZHJIdWJUaHRpNTF6dw?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWc0MUpaVUUxNkd4WWFkRmpfaUpWWGVpa0tkY1JmZjFqRXB3TVJlRmpmN2tlMW5oVi04MHROUzZPRnVhWnh1SDBSenBESGlpUFB1cGJRb1QzUGR5ZDBBZld1VlJPaTlONHZGYnd4Qzd4ckF3YzljdHJTYTZWRm1aR2N6LXJFQmlya09tWFZDV09ZTXRVRDFiaWVCbk0tZHJIdWJUaHRpNTF6dw?oc=5)
+
+---
+
+### [Centanafadine Trials Show ADHD Symptom Gains, With Important Limits](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
+
+---
+
+### [Wearable sensors spotted the biggest ADHD-related movement differences during children's screen time at home—but they cannot diagnose ADHD - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnh3Mm54enFZMlBWMlBwUlFnVmFNaWdzc3oxWk5EellqSVNubnhmY2ZIaFdOMEdlOHRhdVZSRGV1TGxUa3Jhbzgza05QZWFXVzJjZEFrWEdWSWVWeUc0aTVqMk9CdmdrVHpqTVpVRmcwejRXU2lRdWJ3V1I3OVNKU1FncTBGMGoz?oc=5)
+
+2026-12-12
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnh3Mm54enFZMlBWMlBwUlFnVmFNaWdzc3oxWk5EellqSVNubnhmY2ZIaFdOMEdlOHRhdVZSRGV1TGxUa3Jhbzgza05QZWFXVzJjZEFrWEdWSWVWeUc0aTVqMk9CdmdrVHpqTVpVRmcwejRXU2lRdWJ3V1I3OVNKU1FncTBGMGoz?oc=5)
+
+---
+
+### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
+
+2026-12-12
+
+Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
+
+---
+
+### [Cost, travel and follow-ups stall ADHD care for families - Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
+
+2026-12-11
+
+Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
+
+---
+
+### [Demand for ADHD and autism assessments and support services - UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
+
+2026-12-11
+
+Source: [UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
+
+---
+
+### [Updated ADHD consensus statement elevates exercise, finds no benefit from supplements - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
+
+2026-12-11
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
+
+---
+
+### [Giants QB J.J. McCarthy on frostbite, ADHD and his redemption arc](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOai1vR0FhNHJDZnNMcFVWN015MlpISHVTRmZjdG9BU191d0ZNMWJuQjJCTmJFMzRmdm9Yd2dHc0NMZkhrRnFZazVaRTV6NVE3Q2lwLTVqV1FWNm9oQTNaTUF3TEprMHQwT1ZhYnU0c0diRkdnNnlYcTdQaWliYzNwMGVUcm4xTkVjY1RhQTFFeDBFSmV3b1M2bnN3QUs1UmZMUkZqM1I1ZU5zYUhnRXdETXhUQnoxR1RLdFUzY2t2ZGZ6ZFU?oc=5)
+
+2026-12-11
+
+Source: [DAZN](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOai1vR0FhNHJDZnNMcFVWN015MlpISHVTRmZjdG9BU191d0ZNMWJuQjJCTmJFMzRmdm9Yd2dHc0NMZkhrRnFZazVaRTV6NVE3Q2lwLTVqV1FWNm9oQTNaTUF3TEprMHQwT1ZhYnU0c0diRkdnNnlYcTdQaWliYzNwMGVUcm4xTkVjY1RhQTFFeDBFSmV3b1M2bnN3QUs1UmZMUkZqM1I1ZU5zYUhnRXdETXhUQnoxR1RLdFUzY2t2ZGZ6ZFU?oc=5)
+
+---
+
+### [Telehealth has been a game changer for ADHD patients. The DEA is adding new restrictions. - Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVmWEE3T3k4M2VIWHNHMW1FRTNzeWxfaWtnbzJFYU5mNXRJRDdCMTE2aXljYlV3WWxNNXp6aExMOENqWXhRdDRBZzhTRmcwaERTVkJqb29BeURUQ3U3NjB0elNzNGRyMXVvR1FTcjhLSk80aU1KNjZ3LXVSZlJQTjlxMko5dHlmUFZlOUdLZmx4LW9XLV9zX0w3UzlPLXhqczhfeEFDMlBXSkxkYmUwSGd5YXJfUWpZVVE?oc=5)
+
+2026-12-11
+
+Source: [Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHVmWEE3T3k4M2VIWHNHMW1FRTNzeWxfaWtnbzJFYU5mNXRJRDdCMTE2aXljYlV3WWxNNXp6aExMOENqWXhRdDRBZzhTRmcwaERTVkJqb29BeURUQ3U3NjB0elNzNGRyMXVvR1FTcjhLSk80aU1KNjZ3LXVSZlJQTjlxMko5dHlmUFZlOUdLZmx4LW9XLV9zX0w3UzlPLXhqczhfeEFDMlBXSkxkYmUwSGd5YXJfUWpZVVE?oc=5)
+
+---
 
 ### [HKUMed-Led Study Finds Little Added ADHD or Autism Risk From Antidepressants in Pregnancy - The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
 

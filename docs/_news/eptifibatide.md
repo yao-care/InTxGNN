@@ -194,6 +194,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0
 
 ---
 
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+---
+
 ### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
 
 2026-12-11 <span class="news-indication-tag">gout</span>
@@ -531,16 +541,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMipAFBVV95cU
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5)
-
----
-
-### [Why breast cancer is a national and regional priority - The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5)
 
 ---
 

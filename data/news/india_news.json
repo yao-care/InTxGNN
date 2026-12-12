@@ -1,10 +1,34 @@
 {
   "source": "india_news",
-  "fetched_at": "2026-12-12T08:27:22.504200+00:00",
+  "fetched_at": "2026-12-12T09:57:02.599284+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 85,
+  "health_related_count": 83,
   "news": [
+    {
+      "id": "a4a94d267137",
+      "title": "Life-Threatening Metabolic Acidosis and Acute Kidney Injury Associated With Persistent External Bilious Drainage Following Biliary Surgery: A Case Report - Cureus",
+      "published": "2026-12-12T09:43:08+00:00",
+      "summary": "Life-Threatening Metabolic Acidosis and Acute Kidney Injury Associated With Persistent External Bilious Drainage Following Biliary Surgery: A Case Report&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWVlxTkE1eUxxMnp4QzVyWGJ5MzdXR0kwM2NlTFNHcVc2UGVIYm9UQU9KTWttRm5FT01mU3VjbjF6dlpPV3R1elQyQ2gwU0dPbnZWVVRDSXd5dUtiYVNoSGE0TjZ0dE53WTVfTzdTTE5MdGluR3c4M19WR2lNaDBmeXU2Z1NjMW1qclV0NWw2QmpxZ0E1Ykt3RU5qSmVfdFZySjRVS2lBbGJrTHRCLXcwTkNsMnpzVUl4c1c5UGkwLWpPVnk2NjE3TzBTaDhSXzJHRE1jTnFIRlBUU0tJSGZiSGhBdFpaOFB1RXc1UzQyTmFVZ05mVjQ5U2V4SUFxZEtRT2xoQzZ3N1JtNmJaUlBoYVFJNmM2NjVXOTk4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "725ff9ca7e3e",
+      "title": "Four papers advance consensus on blood cancer classification - News-Medical",
+      "published": "2026-12-12T09:31:00+00:00",
+      "summary": "Four papers advance consensus on blood cancer classification&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5"
+        }
+      ]
+    },
     {
       "id": "d7c78be05675",
       "title": "HPV Infection and Cardiovascular Risk: A Possible Link in Women - EMJ",
@@ -54,6 +78,18 @@
       ]
     },
     {
+      "id": "6c8e904fa9c2",
+      "title": "Swiss lake mud reveals clues to microbial life from 2.7 billion years ago and ancient ocean conditions - KarloBag.eu",
+      "published": "2026-12-12T06:10:48+00:00",
+      "summary": "Swiss lake mud reveals clues to microbial life from 2.7 billion years ago and ancient ocean conditions&nbsp;&nbsp;KarloBag.euLarge sulfur isotope fractionation suggested during microbial sulfate reduction at low sulfate levels&nbsp;&nbsp;NatureSwiss lake mud helps uncover signs of microbial life from 2.7 billion years ago&nbsp;&nbsp;Phys.orgStudy Finds Microbial Sulfur Respiration in 2.7-Billion-Year-Old Rocks, Questioning Older Signatures&nbsp;&nbsp;Wisevoter",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnEzSms4QkcxNTdpUjNLd2dqRjk3SzRzQzR1NlFBcFRRcmFTRGNyaC1fZnEyUVpKcFA2a3dpNmdTLVZmd3dNTkpXU3hJazJlSU5xXzdiY1d1Si1JX2pZeTZVQVhTSm8xTGlXMkhMTG1ZRHJBSWNwUzRPT0JXcFFyR3RFeGRWZEUwYU5OSF8zTFd1Q2xiWjlDWkpYWFBtcnlFbUR3YlEwLWZvVzhUMkJ1Q0lVaUZmRTU0UFJERlp3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b1e643611027",
       "title": "Temporal changes in recorded pediatric respiratory healthcare utilization during the full-scale war in Western Ukraine: a regional descriptive study from Chernivtsi Oblast, 2022–2025 - Nature",
       "published": "2026-12-12T06:01:11+00:00",
@@ -78,14 +114,14 @@
       ]
     },
     {
-      "id": "64c73c880d51",
-      "title": "GLP-1 Medicines and Muscle Loss: Nutritionist Hena Nafis Emphasises the Role of Protein - webindia123",
-      "published": "2026-12-12T05:41:45+00:00",
-      "summary": "GLP-1 Medicines and Muscle Loss: Nutritionist Hena Nafis Emphasises the Role of Protein&nbsp;&nbsp;webindia123See more headlines and perspectives on Google News",
+      "id": "191585f2e366",
+      "title": "GLP-1 Medicines and Muscle Loss: Nutritionist Hena Nafis Emphasises the Role of Protein - ANI News",
+      "published": "2026-12-12T05:35:27+00:00",
+      "summary": "GLP-1 Medicines and Muscle Loss: Nutritionist Hena Nafis Emphasises the Role of Protein&nbsp;&nbsp;ANI NewsWhen should you actually worry about muscle loss on GLP-1s&nbsp;&nbsp;National GeographicYou Lost the Weight. Can You Still Climb Your Stairs?&nbsp;&nbsp;Coastal Breeze NewsResistance Training Limits Muscle Loss in Older Adults Taking Tirzepatide, Trial Finds&nbsp;&nbsp;Wisevoter",
       "sources": [
         {
-          "name": "webindia123",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OeXZfWXlyYllsVzV2bE1KTDgzSE1iNkx6aDFnTjBrNFU1TUxvcVVYTV9DckxMb3JFM0stam1xUnBxS0lHVkFid0dwaUd3OU43WndqRmgyMkYxQlEtVXRQTzhiY0xCRm5JWWlpMnBuMUZrZm8xd3dqa3g1TS1mQQ?oc=5"
+          "name": "ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbjhmWldoVHQ2MEttTlRzaEZJSnRad0FYWTJqV0pYaWZvWW5ZOWdDb05NeEMxdkY4N1hNX0xybnNOWHIteXdSZFk3LW43NmVlU0FWdWVfQ1VHS0UtTG5oS2lDNHo0cHRvUXhYZ29FekpMbWp6UENjNGJ5RlVRYUtZeGViZFg0YXQ4bzVVX3c3MDk2NWFBQ09RczR1WEpaYVRsQTJpRERNQjhJYS1sQ2dndmVTVnJ6X0IxbTJWc2VRbkZQcF95SGtUaHMtUU5pWXBURUZQdA?oc=5"
         }
       ]
     },
@@ -98,18 +134,6 @@
         {
           "name": "Cureus",
           "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOC0xZEVGTnlWbEVEdXB6bGdJOHhpMF80SjBTV3JlOVIwQ3VzOU15cHNNb0xRTVBJRUd0R0YwOTdac0ZidzR1UGEzeUFGVUJIX3p3WnYzR0pIQmp6QzRrb3kwTEh3NG5IQlZGMXJJU1VIaTFaQjFXd2xpcTR0aU4xZTZPQWJjY2U3WDMzZDhEdzlSTS1nOS1iS2NxcThkUk9WQUJOTVpvZE1oV0U0d1NDNzFWalpnVFhJU21kQWxSYU9ZNHNPWkhzb19lTzdmMEtmQ3AyT0xERVUyV2RLcjNhUGcza0hPVjBYTDE1TVBNdlFBQjVCRlRHNVhCNlpCZ2FyZEZSQ3M3RmhqZ0dzbFYxdnBlUEhkWlF3YjA0UEdqLXpyaGJs?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "54551ba9526a",
-      "title": "Pheochromocytomas and Paragangliomas in Young and Middle-Aged Patients: A Narrative Review of Clinical Features, Genetic Testing, Diagnosis, and Management - Cureus",
-      "published": "2026-12-12T05:17:54+00:00",
-      "summary": "Pheochromocytomas and Paragangliomas in Young and Middle-Aged Patients: A Narrative Review of Clinical Features, Genetic Testing, Diagnosis, and Management&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxONldxWWRDSjYyMWVBbDBRTlhzTGl6MGtOVUExbEYyU2tQem41b2RnYzRjNVQ5dzZIRTM5YTVQMHQ2Z2JCOWwwWktMLVdzVjI0c2ZDN2ZUN0gzLVFhWWw0eWhOMjcwM0pWWEdJb3hNZzc0R0JqVkU5Mnc5T09YTHdySWVkM0R4NllvcVNPaUlERklkZm44X0piNEtTSnprcUtqNTJMbGpNWU5LVHBpcTRqbGR6dUJCcFBzZXhfZWRtc3dmekpqakc4UTk1N2lxUXR5Y3pmRzJsR2FyTlN0VTdNM3BLQWxPOWJMVG9mRHRZd2VITmduMkwtbS1JMGlCRTJwX0gxUlE2ZG96TjRQdWp4M3RGc3ZTZFdZenc?oc=5"
         }
       ]
     },
@@ -162,18 +186,6 @@
       ]
     },
     {
-      "id": "8dccbbd0e9ee",
-      "title": "Association Between Body Mass Index and Serum Anti-Müllerian Hormone Among Infertile Women at a Sudanese Fertility Center: A Cross-Sectional Study - Cureus",
-      "published": "2026-12-12T03:02:53+00:00",
-      "summary": "Association Between Body Mass Index and Serum Anti-Müllerian Hormone Among Infertile Women at a Sudanese Fertility Center: A Cross-Sectional Study&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSllzMlA5VEpSRDZCY3Fra2pSQWppWFJQY3FjNzZKQTk5SFVFOXpGWVRxLWNOQXRmanlXcUNrWWFxUGtQaDJ2Z3RHQm1PZWlVSENqWFQ2QWc3VGpxRFVvUVNXTDB2RzgySzRGbHNNU0pPZUtuN3A1VFk4R3k3TnkzUk1xaFdkZFNodzJDTi0zMFU1bHlxSEQ1MGZ3Y0pVSFhnWE10bHdGTVoxT0F2UU1vajNrTmIzd2tHbENDQkMyZG8xRS04eXdwamphNTAwM3FjQ2Y2clVCS2NaWWhDUFNkOVpPQmRMTS1nR2hJaDZiVmhjcHY5djlzRTU0azN3cHJwUWo2UTdfS1FIc2pJSUs2Ng?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6376123b857f",
       "title": "Experimental vaccine targets a key mechanism of breast cancer drug resistance - News-Medical",
       "published": "2026-12-12T02:43:00+00:00",
@@ -189,7 +201,7 @@
       "id": "648e97e3da4b",
       "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next? - Universe Today",
       "published": "2026-12-12T02:05:00+00:00",
-      "summary": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?&nbsp;&nbsp;Universe TodayChina becomes third nation to collect dust from an asteroid&nbsp;&nbsp;The HinduChina’s Tianwen-2 scoops up sample from Earth’s ‘quasi-moon’&nbsp;&nbsp;CNNAsteroid Kamo’oalewa loyally followed Earth since its discovery in 2016 while secretly orbiting the Sun; C&nbsp;&nbsp;The Economic TimesA Chinese spacecraft has collected samples from an asteroid that follows Earth around the Sun; scientists hope the m",
+      "summary": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?&nbsp;&nbsp;Universe TodayChina becomes third nation to collect dust from an asteroid&nbsp;&nbsp;The HinduChina confirms Tianwen-2 collected its 1st samples from Kamo'oalewa&nbsp;&nbsp;NewsBytesAsteroid Kamo’oalewa loyally followed Earth since its discovery in 2016 while secretly orbiting the Sun; C&nbsp;&nbsp;The Economic TimesChina's Tianwen-2 spacecraft snags first-ever sample of a 'quasi-moon' near Earth, new video reveals&nb",
       "sources": [
         {
           "name": "Universe Today",
@@ -261,7 +273,7 @@
       "id": "a01e232fcd7b",
       "title": "Cannabis smoking is “probably carcinogenic to humans,” IARC determines - The Cancer Letter",
       "published": "2026-12-11T21:39:09+00:00",
-      "summary": "Cannabis smoking is “probably carcinogenic to humans,” IARC determines&nbsp;&nbsp;The Cancer LetterSmoking cannabis probably causes cancer, WHO says&nbsp;&nbsp;CNNThink cannabis is harmless because it is natural? Here is what smoking it can do&nbsp;&nbsp;FirstpostIARC Says Smoking Marijuana No More Harmful Than Eating Bread&nbsp;&nbsp;Science 2.0Cannabis smoke, IARC, and the expanding universe of chemical substances&nbsp;&nbsp;Genetic Literacy Project",
+      "summary": "Cannabis smoking is “probably carcinogenic to humans,” IARC determines&nbsp;&nbsp;The Cancer LetterSmoking cannabis probably causes cancer, WHO says&nbsp;&nbsp;CNNIARC Says Smoking Marijuana No More Harmful Than Eating Bread&nbsp;&nbsp;Science 2.0Think cannabis is harmless because it is natural? Here is what smoking it can do&nbsp;&nbsp;FirstpostCannabis smoke, IARC, and the expanding universe of chemical substances&nbsp;&nbsp;Genetic Literacy Project",
       "sources": [
         {
           "name": "The Cancer Letter",
@@ -366,18 +378,6 @@
       ]
     },
     {
-      "id": "3cd23ec8079a",
-      "title": "Making the relevance of water research explicit - Nature",
-      "published": "2026-12-11T16:09:38+00:00",
-      "summary": "Making the relevance of water research explicit&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PZEdrNE00amkzUnVjdkx1TW9XN0FJMG1lWnFLbWhtMGF6aTNJc1ZxZ1duQUp2VjNVb3dhYW9JWDhiQmRUUUo3UG5wOGd0bE9vMGVaTHNHNlBhZUhzWmFR?oc=5"
-        }
-      ]
-    },
-    {
       "id": "21a51236f408",
       "title": "Three-Lead Smartwatch ECG Detects Signs of Ischaemia - EMJ",
       "published": "2026-12-11T16:05:19+00:00",
@@ -429,7 +429,7 @@
       "id": "aca8e0b70635",
       "title": "Q&A: What we know about SARS-CoV-2 variant PJ.2.1 - Medical Xpress",
       "published": "2026-12-11T14:20:01+00:00",
-      "summary": "Q&amp;A: What we know about SARS-CoV-2 variant PJ.2.1&nbsp;&nbsp;Medical XpressPerijove, A New COVID Variant, Is Spreading. What Are the Symptoms?&nbsp;&nbsp;NewYork-PresbyterianAmerica’s Christmas gatherings face a new concern over virus exposure&nbsp;&nbsp;https://latination.com/What is the new ‘Perijove’ COVID variant and where has it spread?&nbsp;&nbsp;Al JazeeraA ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?&nbsp;&nbsp;Time Magazine",
+      "summary": "Q&amp;A: What we know about SARS-CoV-2 variant PJ.2.1&nbsp;&nbsp;Medical XpressWhat is the new ‘Perijove’ COVID variant and where has it spread?&nbsp;&nbsp;Al JazeeraPerijove, A New COVID Variant, Is Spreading. What Are the Symptoms?&nbsp;&nbsp;NewYork-PresbyterianPerijove follows six COVID variants that each drove U.S. waves&nbsp;&nbsp;qz.comAn update on the latest SARS-CoV-2 variant under monitoring – PJ.2.1&nbsp;&nbsp;NICD",
       "sources": [
         {
           "name": "Medical Xpress",
@@ -549,7 +549,7 @@
       "id": "ad1aa7125538",
       "title": "Researchers observe behaviour of neurons during tough decision-making - Press Trust of India",
       "published": "2026-12-11T10:53:17+00:00",
-      "summary": "Researchers observe behaviour of neurons during tough decision-making&nbsp;&nbsp;Press Trust of IndiaNew Study Reveals How Brain Cells Make Complex Decisions&nbsp;&nbsp;Rediff.comSingle neurons bear markers of complex thought&nbsp;&nbsp;The Transmitter: Neuroscience News and PerspectivesStudy uncovers how our brain codes complex problems&nbsp;&nbsp;EurekAlert!Prefrontal Neurons Track Optimal Solutions in Real Time&nbsp;&nbsp;Neuroscience News",
+      "summary": "Researchers observe behaviour of neurons during tough decision-making&nbsp;&nbsp;Press Trust of IndiaSee more headlines and perspectives on Google News",
       "sources": [
         {
           "name": "Press Trust of India",
@@ -702,14 +702,38 @@
       ]
     },
     {
+      "id": "f024ce9e350a",
+      "title": "Does swapping sugary drinks for fruit juice make a difference to how long you live? - News-Medical",
+      "published": "2026-12-11T00:21:00+00:00",
+      "summary": "Does swapping sugary drinks for fruit juice make a difference to how long you live?&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzBZdWVQb3ZyNHZsSDktSk9yRnM5RC1ZR214UDJEYlFLSFU4eXRTT2UwZ2t2UjZuOEU3czEtNFNoRlY2X2FFc0tvNlI4enAwMU5peTFqZjN1eDVORDF5TFZ6a1h5ZUI3NHJCSlkwZHJnYTFLUUdGYmdrM05QU2F0MzVnbkZkYUZYS2dZeFFyUW5ibXNIX0wwMnNHNFFPQW9ZWHM3ZUFhSm9ZUlpnS21Nekk4QVlPVGxybnFiOG1pTWdNaUJEeEpsdmNn?oc=5"
+        }
+      ]
+    },
+    {
       "id": "6fe64f89bd59",
       "title": "ChatGPT spots signs of a mini-stroke from user’s garbled messages - Android Authority",
       "published": "2026-12-10T21:11:00+00:00",
-      "summary": "ChatGPT spots signs of a mini-stroke from user’s garbled messages&nbsp;&nbsp;Android AuthorityChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCChatGPT Spots Stroke Signs In Computer Chat With 60-Year-Old Man: Why A Mini-Stroke Is A Warning&nbsp;&nbsp;NDTVChatGPT helps identify man's stroke after spotting jumbled words during chat&nbsp;&nbsp;InshortsChatGPT Alerts 60-Year-Old Man to Neurological Risk&nbsp;&nbsp;Brief IA",
+      "summary": "ChatGPT spots signs of a mini-stroke from user’s garbled messages&nbsp;&nbsp;Android AuthorityChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCChatGPT Spots Stroke Signs In Computer Chat With 60-Year-Old Man: Why A Mini-Stroke Is A Warning&nbsp;&nbsp;NDTVChatGPT flags 60-year-old man's incoherent messages as possible neurological episode: Here's what happened ...&nbsp;&nbsp;FirstpostJumbled words, confusing messages: How ChatGPT alerted a 60-year-old to a possible mini",
       "sources": [
         {
           "name": "Android Authority",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUEtUOGt3dk4yMzdHeTZ1QXFEeEFiT09kN0cyMFFjeGV5aFFKLXhvQjVYMmp2aDAwTDU5OTJ3M29CWWdDcEQ3SjlPTTVtYUlZNExzQlE5b3d3Ynk0aVpHbzBlRGZiNzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "af3b14f81e9d",
+      "title": "Engineering life and matter with synthetic biology - Nature",
+      "published": "2026-12-10T21:03:43+00:00",
+      "summary": "Engineering life and matter with synthetic biology&nbsp;&nbsp;NatureCells as ‘Factories’: How India is scaling synthetic biology&nbsp;&nbsp;The Indian ExpressBreakthrough: Scientists made a living cell from scratch. Then it reproduced&nbsp;&nbsp;New AtlasWe are closer than ever to building synthetic life&nbsp;&nbsp;New Scientist",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WTXRhRHN0OUFyNXVlRXNqUU1uQWg5MUFTbWd2MUdTX0RDM3VrdzhwVk8xenhFXzFobG1LUXBiWk9la1VDT3NXQnVKaHVmODVjNTFjbU1DUmFOWkJraF9J?oc=5"
         }
       ]
     },
@@ -762,14 +786,14 @@
       ]
     },
     {
-      "id": "9c995f81222d",
-      "title": "Severe UTIs linked to higher risk of bladder cancer-related death, study finds - The News International",
-      "published": "2026-12-10T13:47:00+00:00",
-      "summary": "Severe UTIs linked to higher risk of bladder cancer-related death, study finds&nbsp;&nbsp;The News International",
+      "id": "fc4a07576055",
+      "title": "Urinary Tract Infections Linked to Bladder Cancer Deaths - EMJ",
+      "published": "2026-12-10T13:04:47+00:00",
+      "summary": "Urinary Tract Infections Linked to Bladder Cancer Deaths&nbsp;&nbsp;EMJ",
       "sources": [
         {
-          "name": "The News International",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczRzQmxWSHpsaE5WYlRXUmVWeTg4SHdCUXFmZGxZLVMzRFJPaUtwTUVlVGo4c2RkWFFGWV9WZlNhMUtKRVlicTVnTEpQWFktWmlhMnJMeXJNNzE2VENNeUZkWURWNWh3bnA5Nmd2QXIxTEM0dlQ0SHphWWtJSmpUQTRKdnYyVHdFOWZWc0pKZnpkVFFpT3JQQ0VUWHI4cjdodEFJRzVReE42NXU0WDhHd3FQVmZWRTA4ekt30gG3AUFVX3lxTE9FSEw1dmNrUE1vQVItRTl6ZVhRblUtZVZvQV9OX2UwUW11NGRuTThHREx3LWNnOVgwYU1EWkxKMGlnNFI4OWFhMGRHcDNpZ0gtNGgtU0ZJY3MzaWVvM1A0dEFBRUlwV19sSjRrd3puaURyY1ZON1g2RkFMYVBQQk5BM0hiaFFGeTBfcmRnTUxCRUx1YVJVR2VzaXNIV3hWRm9rdTUyUUlhT2Y4R2lQSDN6dkNyckZsZw?oc=5"
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3M2Uy1Wa2hiR3cycWFqNmkzMzlGQVBmaE85dnkyYTFCN3BIWnY2SU9EcEU2Uk9GNC1qN1lSQnY3X3VubGFkR2RNa1Q3bGdsRkh4T2pBQk45aW1mMmxSQzJhVm5ZR0JUclF3eHBtTEZ1bkVab0FlZkRvYnVxclplV2tfWWRaRm11SzhRdWhBbmRtWE5jQUp5MW11V1UwQQ?oc=5"
         }
       ]
     },
@@ -834,18 +858,6 @@
       ]
     },
     {
-      "id": "7d3398dbd284",
-      "title": "Hers UK launches Polyendocrine Metabolic Ovarian Syndrome (PMOS) care, bringing personalised support to a long overlooked metabolic condition - Yahoo Finance",
-      "published": "2026-12-10T10:00:00+00:00",
-      "summary": "Hers UK launches Polyendocrine Metabolic Ovarian Syndrome (PMOS) care, bringing personalised support to a long overlooked metabolic condition&nbsp;&nbsp;Yahoo FinanceTreat the Woman, Not the Condition&nbsp;&nbsp;Hims & Hers NewsroomHers UK launches at-home PMOS care with clinician-led diagnosis and support&nbsp;&nbsp;FemTech World",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVlYVHZJSUZQUTEtOHFlNVZCaXROaEJreEgzR0dRQ3dRbUNsbmRuSXI3X1RueGtsYjVvV21hYnRiYlVfWmRXVFNaREZ1RExXdFRNU1VJVm11U3VoSlpkb3FBZ2txYVI5b19NSF9uY2QxREJCRlo1QkZCSy1NNURwV2FMakY0NzFjdkdzRGJvX1JMVlJ3NGdvQlpnTC1rcEtkNm9v?oc=5"
-        }
-      ]
-    },
-    {
       "id": "6cddcdd0b8d9",
       "title": "Gut bacteria DNA damage could aid colorectal cancer detection - India News Network",
       "published": "2026-12-10T08:45:12+00:00",
@@ -854,18 +866,6 @@
         {
           "name": "India News Network",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ebd731cbe047",
-      "title": "Causaly and Springer Nature agree AI content licensing deal - Research Information",
-      "published": "2026-12-10T08:45:01+00:00",
-      "summary": "Causaly and Springer Nature agree AI content licensing deal&nbsp;&nbsp;Research Information",
-      "sources": [
-        {
-          "name": "Research Information",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1F2RVNlNks0UEdxcnhBaVk1Uzh2Z0dRa0lZUnpIWVhVVFhENnFfVDRZV2JLbkJ3N0pBV0FUdE9zaU1TdzVVdGxnVlRlaHl6dTJtWnRGcVViN2t6X2lkQTN4ZkwyN0tWUEU2LTNzand3QlZKVGRzWlBzQnNYeTVtemJkYzdPb3VrTjZwN3RzN3V1eV9UZUVUVVY0V3VQeEttNUlNVA?oc=5"
         }
       ]
     },
@@ -890,18 +890,6 @@
         {
           "name": "Nature",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "299f7f031e3b",
-      "title": "New antiviral drug targets most common coronavirus variants affecting humans and animals - Medical Xpress",
-      "published": "2026-12-09T17:10:01+00:00",
-      "summary": "New antiviral drug targets most common coronavirus variants affecting humans and animals&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUWVzWlVZb1VxREtiZzhPVVFVYWMtTk5UcXY3cVVnUmYyNnM0US1VMWxmZDlHUzhoR28yeTlRbTN1V3R1d3dyczN1WEF1bXNxSEpXZllOTURsMks2UTk2dW5KbUxjZGVWdDZyb0VOZlZXZWV1VC1iNlk4YVZXOExiZjBBNkNpd2FWaFhFYmJXSQ?oc=5"
         }
       ]
     },
@@ -974,18 +962,6 @@
         {
           "name": "News-Medical",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlUwWDFGbk9mc3FQNlpobmIwb3doQ0dFTTR0dnd4UDgzYTNaTFdNMUhpOWc4TzFnWFdOU2JFTnZYUVRJUVQzeEZUOFFnU2Y1Y05wdFhEM0VtYjFJeDRVRGxPSEhRRWk5T0VWZ0RVeEYzaTJrMDk4NWphQjlVMlc5QWU0RVJpM2o4WjdwSXZJWFg2U0haRmVyMURJcXFUaHNQWjlGODFKbV84TktNSVRKUXZrdjl1ZXVLRzAzNw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "21077341f29e",
-      "title": "New resistance emerging in US Candida auris infections - CIDRAP",
-      "published": "2026-12-07T18:58:00+00:00",
-      "summary": "New resistance emerging in US Candida auris infections&nbsp;&nbsp;CIDRAPCDC warns of rising drug-resistant 'super bug' bacteria cases in US&nbsp;&nbsp;FOX WeatherNew complication has emerged in fight against rare yeast infection&nbsp;&nbsp;The IndependentGuest column: PASTEUR Act would help protect Americans against superbugs&nbsp;&nbsp;Herald BulletinYoung Commentary: Protecting Americans Against Superbugs&nbsp;&nbsp;the indiana citizen",
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUNuU1J0UDNuLXZMbXlBdy1iVXk3RjlKOEpibFgtei05Z2VBdWZPb3kwdmdyYzVGcFJhcTR1SFdQcGQwT2IzdHZKNXYtTE95M2ptQzZkY0lSQ2lKZTk4MVI0VDhNcE9RZGFlUkpYSmNCdDBJWm1sS2RhOENWcUJTZTdSVmF1dUFSdjNkakxXTGRYOWxreWw3UmVubw?oc=5"
         }
       ]
     },

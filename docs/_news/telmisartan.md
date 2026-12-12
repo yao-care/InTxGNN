@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5)
+
+---
+
+### [Narrative Review Finds No Validated Anticoagulation Window After Intracerebral Hemorrhage Surgery](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
 
 ---
 

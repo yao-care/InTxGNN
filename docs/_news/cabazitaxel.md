@@ -194,6 +194,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0
 
 ---
 
+### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
+
+---
+
 ### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
 
 2026-12-11 <span class="news-indication-tag">gout</span>
@@ -531,16 +541,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRv
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tS2tkbUtBdnJ2VjFzc2NEUkVIOWhmSzAtTmhReE1UTjJnZnZpWkNuOUkxSkNpdjNXd2lrN1ZKSWVQM1NxakwwdGN2VnYtZ0lWYzRLUmJGbkN4cFhnMWZF?oc=5)
-
----
-
-### [Imagion Biosystems (ASX:IBX) Opens HER2 Breast Cancer Trial Recruitment in the United States](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
 
 ---
 

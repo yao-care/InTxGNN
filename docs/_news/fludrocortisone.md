@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Gastric Lymphoma Found During Follow-Up of Localized AL Amyloidosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
+
+---
 
 ### [Gene therapy helps save the sight of siblings with rare eye disease - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYNEltVWxDVGhidHNlX1RmZkJNUmpZa0lybmR0MHo0VFRGZDgzUlVPdDRlR0FGUkNCUm8zUmxESUw4THZkZjB4MGpBeUIzaGttMWxZTUhRMnRWalpmeHVVNXVLX20xWThEa2dSSWpZc0ZRX2NnNF9ZQzcxSm9hWG4za1pGSDVEQy14YU5jOGQ5UnJPdUNCZ0tiYXRFRVF5OHZJWFFjS05kMDRBRS1tbms1OG44UWdmWk4tWXhR?oc=5)
 

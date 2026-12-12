@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
 

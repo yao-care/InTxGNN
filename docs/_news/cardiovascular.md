@@ -104,14 +104,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUt
 
 ---
 
-### [Moderate Drinking Associated with Lower Mortality in Long-Term Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHVfc2E1RmNjaE1xa09ZaFNpN1lzN3pDNnk5ZHljaGFSajhNbDRRVF84bWdXNEFVbVdtSVhpanJ2RXJQQ1U0R3pnMzVyMzVsQ3pxWklka2lWVVdIN1RxV29jcXpjMHJBNGFFcGZGenRCaGljNVZDWmJJcTM3ZVFBNEF2bEUwSFp6UklaWU9idF9tOVUzVDlTNXk4cEFJdXdwMXE0NVRhQjZMNmhzMVJwRXNFSQ?oc=5)
-
-2026-12-10
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHVfc2E1RmNjaE1xa09ZaFNpN1lzN3pDNnk5ZHljaGFSajhNbDRRVF84bWdXNEFVbVdtSVhpanJ2RXJQQ1U0R3pnMzVyMzVsQ3pxWklka2lWVVdIN1RxV29jcXpjMHJBNGFFcGZGenRCaGljNVZDWmJJcTM3ZVFBNEF2bEUwSFp6UklaWU9idF9tOVUzVDlTNXk4cEFJdXdwMXE0NVRhQjZMNmhzMVJwRXNFSQ?oc=5)
-
----
-
 ### [Study finds cardiovascular risk factors can emerge decades before heart attacks - India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
 
 2026-12-10
@@ -213,14 +205,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR
 2026-12-09
 
 Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
----
-
-### [Prior HDP Tied to Aortic Valve Calcification in Midlife](https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1J1bGlVdnY0VlVaWHpnczN6aGpKMHZTaEtfWksyckt0UVdWcllQWDlZbkVlTGJGRGVrRGlfNlNNVE5manBnd3BVMWE1SzNXWWptV1VfTzBSbktueTFmUUkwS296RFNWaXlMN3A0cHFTeGQ0M0g1aVFMZEt2YUd6TG81eFIwMXNkMjV6M0ZCd1N3dzFkZTlBN3lMYUJLUjFFSFYzNFZSSUt6c0Fm?oc=5)
-
-2026-12-08
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1J1bGlVdnY0VlVaWHpnczN6aGpKMHZTaEtfWksyckt0UVdWcllQWDlZbkVlTGJGRGVrRGlfNlNNVE5manBnd3BVMWE1SzNXWWptV1VfTzBSbktueTFmUUkwS296RFNWaXlMN3A0cHFTeGQ0M0g1aVFMZEt2YUd6TG81eFIwMXNkMjV6M0ZCd1N3dzFkZTlBN3lMYUJLUjFFSFYzNFZSSUt6c0Fm?oc=5)
 
 ---
 
@@ -429,6 +413,22 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFP
 2026-12-02
 
 Source: [Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1E2Wnlkb01RZlRjcFFHTVJYaXpZWHNjQjZMWkR1dm96OGszdUJGQkxtVUJvVmtsX1Y5Slh5SENuYktCVXM5aFVyeVlJWWZUOEhQQWZBRjZfc1hzN1BCV2pGRk9vRWZIci1wcXV6MlYtYUpZaUFuNHA5NXE0Sk1TSnhnbXZVOFFLYWQ3amxhVll5T1lNc2ZKOVBreTlqaGVJTGxHQWhWeC1tdw?oc=5)
+
+---
+
+### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+2026-12-02
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
+
+---
+
+### [Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
+
+2026-12-02
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
 
 ---
 

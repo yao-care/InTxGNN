@@ -105,7 +105,7 @@ Source: [India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwR
 
 ### [Can COVID-19 Vaccines Improve Lung Cancer Treatment? New Study Says Yes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXg2R3E5aVM2bjR6TjRpeGdjYWxGdEtDQTFFNDR5a3pVU2cxYXE2RlU5cFFLMHR5V3Y4d0ozVzA4d2duUUNKQlQ5UXowNXdVSUhBdE9wQVQtMHBoQUpjZHRCREROX2ZDakRoWlJhS0hTRFgzOTlZVkROM01VcjlMSVFpV1ZWTVJ3UUlrTTNNX201cXIzRzRTN1RoUlNYUlZhUHNzVzFkbmx5bjA?oc=5)
 
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">melanoma</span>
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
 
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 

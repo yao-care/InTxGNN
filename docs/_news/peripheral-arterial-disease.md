@@ -3,9 +3,9 @@ layout: default
 title: "peripheral artery disease (peripheral arterial disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peripheral artery disease (peripheral arterial disease). 2 articles, 2 related drugs."
+description: "Health news about peripheral artery disease (peripheral arterial disease). 4 articles, 2 related drugs."
 permalink: /news/peripheral-arterial-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # peripheral artery disease (peripheral arterial disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about peripheral artery disease (peripheral arterial disease)?">
-<strong>peripheral artery disease (peripheral arterial disease)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>peripheral artery disease (peripheral arterial disease)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “peripheral artery dise
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Peripheral Artery Disease Care at UVA Health: Expanding Access Through the Cath Lab - UVA Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5)
+
+2026-12-11
+
+Source: [UVA Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5)
+
+---
+
+### [When Leg Pain Signals More Than Fatigue: Manipal Hospitals Treats Peripheral Arterial Disease Through Minimally Invasive Atherectomy](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcWJiSXN4QU9LTW9iUUNzTUhSZDlseTlzYmlGb1ptYWNPR2huWWFCNFlwZXFjakpDRmFWekwwak43cDZYaERYbEJkUlRFZjgzaUhscVdDLUZzRXRsbUVWcVlSWGZOMHNhR183dDduZi1fZmIyRmRwSXdJVlo1Zk5qbDVxX21UZHVaell3c1Q3ZFlQTGV5ZjBVdlVjZlU5Qlc2eDZhWHh4MDk0TTM3VXRYNTM5U3dWLVF3UEdrX2N0allSbjRUeURpdHE1VjEzTWdXSUtZcFVwTlRXRHdnRTNiSTh1Wm0ybW9qZ0gwWnRwc0Y?oc=5)
+
+2026-12-11
+
+Source: [Newspatrolling.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcWJiSXN4QU9LTW9iUUNzTUhSZDlseTlzYmlGb1ptYWNPR2huWWFCNFlwZXFjakpDRmFWekwwak43cDZYaERYbEJkUlRFZjgzaUhscVdDLUZzRXRsbUVWcVlSWGZOMHNhR183dDduZi1fZmIyRmRwSXdJVlo1Zk5qbDVxX21UZHVaell3c1Q3ZFlQTGV5ZjBVdlVjZlU5Qlc2eDZhWHh4MDk0TTM3VXRYNTM5U3dWLVF3UEdrX2N0allSbjRUeURpdHE1VjEzTWdXSUtZcFVwTlRXRHdnRTNiSTh1Wm0ybW9qZ0gwWnRwc0Y?oc=5)
+
+---
 
 ### [Mini review traces peripheral artery disease risk profiling and validation gaps](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
 

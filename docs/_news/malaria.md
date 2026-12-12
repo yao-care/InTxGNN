@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 31 articles, 4 related drugs."
+description: "Health news about malaria. 32 articles, 4 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
@@ -55,6 +55,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOL
 2026-12-11
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
+
+---
+
+### [India cut its malaria rate by 77%. Why does it still account for half its region’s reported cases? - Open Magazine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3dkRjZ1Y0FIM3p0bHdkTUhDX053V3NjM0h1TGN0dHJjS0l3NkY0X0cxMkJEaE1nRlNwNVFHRlAwdGFqR2J0Q0YzbzJJLWpucU1JNzZ6YzR1VGxFbXFXZ3FfQThQb3gzUkxfZ29pcy1hWFB0QXlkSVE5TUxwX1dNMGhPaFVZd1dzSmx4Y3FCSWdNaVNCOGhRblh2VTNuaUU0c3M1MGdkTnBza084LVRMOTlRVVZkem1YcG5Fb2tKQ3NLWXp3WTVB?oc=5)
+
+2026-12-11
+
+Source: [Open Magazine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3dkRjZ1Y0FIM3p0bHdkTUhDX053V3NjM0h1TGN0dHJjS0l3NkY0X0cxMkJEaE1nRlNwNVFHRlAwdGFqR2J0Q0YzbzJJLWpucU1JNzZ6YzR1VGxFbXFXZ3FfQThQb3gzUkxfZ29pcy1hWFB0QXlkSVE5TUxwX1dNMGhPaFVZd1dzSmx4Y3FCSWdNaVNCOGhRblh2VTNuaUU0c3M1MGdkTnBza084LVRMOTlRVVZkem1YcG5Fb2tKQ3NLWXp3WTVB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
@@ -83,6 +83,16 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2h
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
+
+---
+
+### [16 and Pregnant Alum Whitney Purvis Sentenced to 20 Years in Prison in Fentanyl Death Case](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnVJRmt4VkJNUXEwZlA2WHFmSlJMdm9MZ1lLZUhKaGphbHhYeVpyUFB0TEstYm5haEwxMUIxUkNWVEdwaDZNWEg0bmJvNmQzT0tuLWVic19hX0hvY2QxdVFYMlNaMEJHQXRwbzhtLW1aVE9LWWhVb3N1SlVESlFkMnR3bnpmeFZyQS1tdkNQYVNkMi1pYUl1ZVpPMEFzOE5vOGgtcmNNWXBjNXZSYVlwbzIwNW1ER29h?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Fentanyl</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnVJRmt4VkJNUXEwZlA2WHFmSlJMdm9MZ1lLZUhKaGphbHhYeVpyUFB0TEstYm5haEwxMUIxUkNWVEdwaDZNWEg0bmJvNmQzT0tuLWVic19hX0hvY2QxdVFYMlNaMEJHQXRwbzhtLW1aVE9LWWhVb3N1SlVESlFkMnR3bnpmeFZyQS1tdkNQYVNkMi1pYUl1ZVpPMEFzOE5vOGgtcmNNWXBjNXZSYVlwbzIwNW1ER29h?oc=5)
 
 ---
 

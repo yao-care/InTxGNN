@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atosiban. 10 predicted indications."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Atosiban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Atosiban?">
-<strong>Atosiban</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Atosiban</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Atosiban with the latest hea
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
-<li>vascular disease</li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
 <li>diffuse alopecia areata</li>
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Atosiban with the latest hea
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Atosiban with the latest hea
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+---
+
+### [SinoMed Rises After Its Vascular Disease Treatment Device Gains EU Certifications - Yicai Global](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnFjSmlRQ0duM0cyeUhsOFdTOVIySGtPc2hwWEJvVXJ2ODZabnhIQU9jWnNqMnp2ZDJGTE1VNFlDX3BNa2doQVJTVWdKMXhfVUUxQUxFNHZHWGpnQlVta3RpcUVJUVUtbDdfZEhyNEF5YTV6dWlXTGdGOS1TLXhzNk1QTmVOM2ZnRTNHd1BMWlpmZ3JmOXlVYU9ZUmx4b2xjLUh6THJyd3lidGQ5TjYwYXkyb3A?oc=5)
+
+2026-12-11 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [Yicai Global](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnFjSmlRQ0duM0cyeUhsOFdTOVIySGtPc2hwWEJvVXJ2ODZabnhIQU9jWnNqMnp2ZDJGTE1VNFlDX3BNa2doQVJTVWdKMXhfVUUxQUxFNHZHWGpnQlVta3RpcUVJUVUtbDdfZEhyNEF5YTV6dWlXTGdGOS1TLXhzNk1QTmVOM2ZnRTNHd1BMWlpmZ3JmOXlVYU9ZUmx4b2xjLUh6THJyd3lidGQ5TjYwYXkyb3A?oc=5)
 
 ---
 

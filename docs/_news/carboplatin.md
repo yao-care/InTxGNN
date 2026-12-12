@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Carboplatin?">
-<strong>Carboplatin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Carboplatin</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Review Proposes Metabolic Reprogramming as a Seventh Factor in Rectal Cancer Radioresistance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzVpeFRJV013R0pPaDZkTDI0bDFqY3hGRnRTTTlqSWp2TXRHbUdSS1J1dTFzZmVJZTRVX0ZxcTFYQ2ZkRy1xbUo5YVlUZGNZZ1liRWZaY1NsWGdBSVhRazZNQ1czVWZyc1NaUjNyVl9SMU5QNXM4ZDZNdXNSamJkMjRrRzEwaE1Wd3lZRm5vWDJnSW9GRk9GMDR1aDBubXUtZGZmanpBSTRpdm9uaDktM1ZTMFFkdW1Y?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 <span class="news-basis">Link: “rectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzVpeFRJV013R0pPaDZkTDI0bDFqY3hGRnRTTTlqSWp2TXRHbUdSS1J1dTFzZmVJZTRVX0ZxcTFYQ2ZkRy1xbUo5YVlUZGNZZ1liRWZaY1NsWGdBSVhRazZNQ1czVWZyc1NaUjNyVl9SMU5QNXM4ZDZNdXNSamJkMjRrRzEwaE1Wd3lZRm5vWDJnSW9GRk9GMDR1aDBubXUtZGZmanpBSTRpdm9uaDktM1ZTMFFkdW1Y?oc=5)
+
+---
+
+### [PEARLY Trial: 5-Year Carboplatin Benefit in HRDetect-High TNBC](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TNC1yemtqUnlUbkdkYUJuLXZfMFdzeWc4b2dYd0tsLUk3dGsxMVFnVTJVcXRRTTA2bl9kMDE5YXNfd0R4YUtVYXlnSUYtTXozZ25VaU1kcGh2TDBHWEZIRHFn?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Carboplatin</span>
+
+<span class="news-basis">Link: “carboplatin” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TNC1yemtqUnlUbkdkYUJuLXZfMFdzeWc4b2dYd0tsLUk3dGsxMVFnVTJVcXRRTTA2bl9kMDE5YXNfd0R4YUtVYXlnSUYtTXozZ25VaU1kcGh2TDBHWEZIRHFn?oc=5)
 
 ---
 

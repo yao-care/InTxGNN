@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Adenosine. 1 predicted indications."
 permalink: /news/adenosine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Adenosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Adenosine?">
-<strong>Adenosine</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Adenosine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Adenosine with the latest he
 <p><a href="{{ '/drugs/adenosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [MUSC Health tests new treatment for ventricular tachycardia - The Times and Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemw2aFlYT0kzMFNqVzZWdlRWTk14Y2NTSC1lVktZeUkxeGxURG50ZWhqOGc4a1NkU3NGSXJIVzBKT1UyTFlHMExZbjdNN2ZZS3h1ZHBZTzhNQjY5NWhFS0NsX2ZKYUk5bnB2SXdWZ0pESWNnVS1jWF9zNi1rQUdSUGJmSEFfTnphTWNMRDZB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [The Times and Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemw2aFlYT0kzMFNqVzZWdlRWTk14Y2NTSC1lVktZeUkxeGxURG50ZWhqOGc4a1NkU3NGSXJIVzBKT1UyTFlHMExZbjdNN2ZZS3h1ZHBZTzhNQjY5NWhFS0NsX2ZKYUk5bnB2SXdWZ0pESWNnVS1jWF9zNi1rQUdSUGJmSEFfTnphTWNMRDZB?oc=5)
+
+---
 
 ### [Unilateral Pleural Effusion as the Initial Manifestation of Systemic Lupus Erythematosus: A Diagnostic Challenge With Initially Negative Serology and Elevated Pleural Adenosine Deaminase](https://news.google.com/rss/articles/CBMixwJBVV95cUxObmFjb2dIWW1rUnRzbDRnemJtV3VXbl9sbFNPQld5Y25FYmt2Z2Jkd21GQXRZQ0xWTnQ1Y3psQXdwcnUxczFWb3QzT2FCZ1oyY2tjV0xhOGx5eU1XMzVKVTU5WXVEbmxRb2pvV2UyWW81RFprMmNBWUs4VkloN0VHQ1dfYjRXTU5Ed2lQeGtRR1M5SjlMOGJ0TjhIS1JnRXBfWHJ4Vkp2YXVIX2paQ1B4QnJFS1R3QkxrdFZLX0otcGI5NjFtbGZxVjgtczROQ3VTYUtvT3hMb0FrQWJOTzRxZzVJTVBjYXZ1TWxBSDhEVHhvYWFLSUdiZ2tUMm8zNy1HYkN2eWN1S1RteVd4cjAxVG5PUEo0eW9pVXg2aTZqZHpxT3dlOEc2THNtMzhtdTVBMkVCS3U3dUpuZGE1cm43SzF4ZDliNHM?oc=5)
 
