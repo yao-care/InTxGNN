@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Bicalutamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 </div>
 
 ## Related News (50)
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
 
 ### [CSF-1R Drug Curbs Breast Cancer Brain Metastases in Mouse Models](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHNYNUpaZU9jWHFmX2ZuNk1ySnJMSmVZQTJuSnVYaFU3WmcxOEVIWXNzcU9DNkN4UUhGemRlNlM2VnlYbkNqQlZzM2J5dnhIR3JkM1FwRVlxV0hhbGZvVXM2MVFaYkNwajVNZGM5b0hpN19DamozNHoxVWNoWlktdk1VWlBEQjhGM0tHcTB6Y0J6Y3M?oc=5)
 
@@ -211,6 +221,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMihAJBVV95cUxQbE9x
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHI5NkRPSzJXTTF1WEtHMHZ0TEphWFkwdk5fS1dWRVZ4Vl9wTUZoOGZ6cldGMmJjX0JISkhjc2MzVVJYSlRURzR0TU5PRTB0MV9QTG1ubXB0Yko2Tk9FLWN5N2s2cTRYTmRaODRfYUNWaFphQlFMbXZsV1ZNV1BxQ2p2amNmZk81V1VYUEpVMFdwbzIzSGllNDE5MGlZVGNjcGY5aGY5Y1VnSDdLbDM5SXI4U0huNjZPOEU3emp1cGROVmlzMGZPczZFYS0?oc=5)
+
+---
+
+### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeU1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtYmdCRTB3VERIZ2JZZUZsczVGRlBwVmJfM2x3c1VYZDROb084Uy12bWVrbGlUYmRaRzh3Z01HS2g4cWpHaklUbHljc25tNGpZYmFMX0Z1aklnMFJXMjZjd0dxQnRFTWFH?oc=5)
-
----
-
-### [Can AI Detect Breast Cancer Earlier? UK Begins Trial With 700,000 Women](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTYyREVEQlQxTl94VGJIRlozRzZYcVRUU05paGtJTnp3Um1rQzA3dFZyQU1WSXNDYVI2b0tyRTRHc3g0RjFCamxYdk8zMWRJenpJc3Uxa3Y2MFZZVGxYNGtMQWtGc3JETGkzQW9HMW93RjdvS01zbGNiTXNyYUgya2lCS2V1dWxkdm95Q05lNGhQc3hob25TaWpjZFVHU3ZQWXBxSV9TRU9adFZkRFRwY1ZnVzk1QXZkYi1JbEZn?oc=5)
-
-2026-11-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTYyREVEQlQxTl94VGJIRlozRzZYcVRUU05paGtJTnp3Um1rQzA3dFZyQU1WSXNDYVI2b0tyRTRHc3g0RjFCamxYdk8zMWRJenpJc3Uxa3Y2MFZZVGxYNGtMQWtGc3JETGkzQW9HMW93RjdvS01zbGNiTXNyYUgya2lCS2V1dWxkdm95Q05lNGhQc3hob25TaWpjZFVHU3ZQWXBxSV9TRU9adFZkRFRwY1ZnVzk1QXZkYi1JbEZn?oc=5)
-
----
-
-### [Siddhartha Yadav: New Class of Partially Functional BRCA2 Variants is Associated with Moderate Breast Cancer Risk](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOHZfV0wwemVTNl9TVVA0MldKOG5xa0JibXRMRl9SOUxmenAyRG5rZFRNTnd0NTNHX2JramluVTdVTldRczBaY1hJQ0ltbWdiWldUUDNZdDE5QjhTUUM1b1pZZDV5cjJCcjNwNnNtWFlZcmdqWVE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOHZfV0wwemVTNl9TVVA0MldKOG5xa0JibXRMRl9SOUxmenAyRG5rZFRNTnd0NTNHX2JramluVTdVTldRczBaY1hJQ0ltbWdiWldUUDNZdDE5QjhTUUM1b1pZZDV5cjJCcjNwNnNtWFlZcmdqWVE?oc=5)
 
 ---
 

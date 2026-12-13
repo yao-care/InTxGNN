@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 30 articles, 16 related drugs."
+description: "Health news about high blood pressure (hypertension). 32 articles, 16 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>30 news articles</strong> and 16 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>32 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (30)
+## Related News (32)
 
 ### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
 
@@ -60,6 +60,14 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm8
 2026-12-12
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
 
 ---
 
@@ -84,6 +92,14 @@ Source: [BGNES](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRll
 2026-12-09
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
+
+---
+
+### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+2026-12-09
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <li>angiodysplasia of stomach</li>
 <li class="indication-matched">respiratory failure<span class="indication-tag">📰 respiratory failure</span></li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li>idiopathic spontaneous coronary artery dissection</li>
+<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [A clinical dataset of COVID-19 and other pneumonia patients with respiratory failure treated with helmet continuous positive airway pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
 
 ---
 

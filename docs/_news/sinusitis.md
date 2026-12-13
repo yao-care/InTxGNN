@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 1 articles, 2 related drugs."
+description: "Health news about sinusitis. 3 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>sinusitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+---
+
+### [Sinusitis Treatment Market: Innovations and Developments from Leading Companies Driving Industry Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+---
 
 ### [Chronic sinusitis linked to higher risk of multiple inflammatory diseases: Study](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
 

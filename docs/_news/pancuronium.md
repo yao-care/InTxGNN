@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pancuronium. 10 predicted indications."
 permalink: /news/pancuronium/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Pancuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pancuronium?">
-<strong>Pancuronium</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Pancuronium</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Pancuronium with the latest 
 <li>cauda equina syndrome</li>
 <li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
 <li>obsolete neurogenic bladder (disease)</li>
-<li>neurocirculatory asthenia</li>
+<li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li>familial mitral valve prolapse</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pancuronium with the latest 
 <p><a href="{{ '/drugs/pancuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">soldier's heart</span>
+
+<span class="news-basis">Link: “soldier's heart” → predicted indication “neurocirculatory asthenia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+---
 
 ### [UEG Week 2026: Highlights in Irritable Bowel Syndrome Research](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR2lmMnJNS3IzY2s5UlZsLXRUV2c2V0JJRkotU3g2cmxhUmRwNmdsYWYxVnJFMTFHNXJ1Q1Y5SFM0UVJlcGo1MTU3WURpX3NvLUJ2RnJPb1NTQlVEMjNGeklaNXdWcjJfZldHV2dZMEhiOS1OSUIzcm0xRE15OGg1Ql9QSS1rQXA1X29MdHVPanltZjF0UEpTNHdyZEl2dkp5d3hfT25GdW93Q2J3RUhJYXByWGtoZTZQWWJqbHRTNw?oc=5)
 

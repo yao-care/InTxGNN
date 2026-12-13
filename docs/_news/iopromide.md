@@ -113,6 +113,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0
 
 ---
 
+### [Pollution Face Is Real: What Toxic Winter Smog Is Quietly Doing to Your Pores and Pigmentation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
+
+---
+
 ### [Hands and feet deformed after 10 years of taking traditional gout medicine bought online.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2JnSDRmQ3RScUVRSzM0S25pVmtCQWVlQTVVZURabFA4NFAwVC1RX0ZrMlRYVTVCUWlLenVXUlBIdERBb1pJckVlRVgxWjVtVjdBUU1sMEc1TTRaMnNRdHVGeG5jZy1GeW5YZW5rY085WTRGN09uNXBkWnpWd09tbG5DT2dpNlk3N0tkVjJTdVhDTDNmUWhzREo?oc=5)
 
 2026-12-11 <span class="news-indication-tag">gout</span>
@@ -530,16 +540,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxO
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
----
-
-### [Single Injection May Help Protect Cartilage and Slow Osteoarthritis, shows Nature Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
 
 ---
 

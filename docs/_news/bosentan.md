@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>pseudoxanthoma elasticum, forme fruste</li>
@@ -72,6 +72,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 
 ---
 
+### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+---
+
 ### [Doctors warn: Man suffers joint deformity from self-medication for gout.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
 
 2026-12-11 <span class="news-indication-tag">gout</span>
@@ -79,6 +89,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0FKU0d5ZnJrVnNuSUg0Z05zbDk1alVrTHVMM2Q4X0lFQ2kzc0hBbWRubDBwZlJlblNHNW1JYzlMMV9UWXkzOE9hYzgzWEZIckNWWEhDOGxwNlJXeHJhNjBWYjJDdDQ1alBZY2RHdGNHX2g3RjVNXzhRUkh6RTNQUEdKZzcyNV9mT1ZfZUZxci03Rll6ZmxLZlo?oc=5)
+
+---
+
+### [Pollution Face Is Real: What Toxic Winter Smog Is Quietly Doing to Your Pores and Pigmentation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
 
 ---
 
@@ -152,6 +172,16 @@ Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFht
 
 ---
 
+### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+---
+
 ### [Bengaluru man, 69, pays Rs 50,000 for hair growth treatment, suffers dizziness, chest pain and high BP af - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxOMFNMa1VncFdOUDVNR05BYm9ud00td3FEWkE3Qlh5bW03em9uNGNYajRnTnNKVDhZWXJuYzJxVVhCemJYaUsxTmR6eXlzbWlUZXkwSVVGNE9meENucnFjOWc4ZjVhRVRTTUJTYTVua0ZHVXhPXzFjWnFoUWpuN2d1S1ZxQWdUY3lHbWJOdHU0VWl0ZGlTUDBtRG9GM1kyeHpLVU84OHFfekNKSzNiaFVnQi1ab1h4cm5PbUVLQWFxQkxrb09ROWZENW1uMlQ1SWVJUVZybmtNT0ZpczR4UTBZVE13Vi1aVmlNX3NCY243RTJjSERqbU95clFWcW9XRHBPYWdmQ1hfWTZCakptZmtmOVVCZFRlbVFDY0pMZDlWQ1hHRm1xWXBFVHo1UjdLLWtfMVo3RXU2THdwWnZCTURQaWxLd0JnUHNWXzViSFhxa2ZGc2cwN3dHemFQT2lkY3RsakdNX1dRV1MzWTB2T3NGajVOUXlSbzVoNHNPNFI1YTJ5RVpnVlAtSG9wMzhHcjdlUHF2ak5zQXhzY3h3Y3dlNTNnc3hjdFhVWUI3UtIBsgNBVV95cUxQdE1hSGREeUpraDN5d2p3YmY4bnlkT2Q4ZTdVNUxrQ3M5SG1GZ3V4NElxZmVpNjNQVGg1T1RMTG12REYybTg1eEIwckQwbC1ia0ZocFVQZ0RwXzRKS3dOaUUtaFF4dXRDR1hIYWNGcDZ1TWVoWWFkckZNUklQbGQ3N3RFcW9XOEVwY0ZlNHRINzlkUjFnYkV4MUNrZXNzRjhqOV9aQkdkU0FfV3E2cUg5NU9QU3lsR2hUN2l3OUI2NkNYb1VGSldLZThmVEo4M1FEOXhqTFg5SjZCWXhqRUh4ZlVONGY4WEtjblQyTUYzamhwRUduaEZvdVBfWkJ3MFJUNm03WEYwTFl6dFhYTmVKcUwtWTg3TmQ4NlVFVmNTSzZ0dU1vdHR1UENMeUdYZ3JaYk1rTG5lUVRDMEc0MVhmcm56aTU4eVppQmx4amM1LW9FRllSZ1Bwb0xUbGtXTTNvd0tvb1NRUTlmQ2V5SENnNUprTEJDOTdWVEZEYmNvMmM5T2ZWX25tVnRYOGFGemxmdFp3UVp3WF9fT2ZQZWVmVi1nM1lYV3lBTnlHTDdpS1h1Zw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">high BP</span> <span class="news-indication-tag">chest pain</span>
@@ -164,7 +194,7 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cU
 
 ### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
-2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">myocardial infarction</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -509,36 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQO
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlVrRnpwZVR0cXJJY0VWV3dMMjNPcUN4NGc2SlZvQmIxQ2g4d2pPTHZVY0M2QkszdzZyTnYyRXdOUXRVRWJCMmc3S1FFNkR5NVhtcG84OVVSQ1cyNXRTbWlyQXVFQTZSVGJCYWtDQnlVd0I3UmFJaE0tTWZhX2lJeGFKQ3lLem04TDAyYmR5S0NONExPaFkybThsS0dfYWxweWRwQnBHdERQRTI2SnZGWGVvQkMwcWRwVEZCYVhUMEpLb0IzZ2JrYmgwaWNsS0pBaVV3?oc=5)
-
----
-
-### [Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [Six people with severe rheumatoid arthritis had tried up to eight drugs without lasting success. After a single infusion of engineered immune cells, three went into remission and stopped all their medication - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
----
-
-### [Rheumatoid arthritis doesn’t begin with aching joints. Biological processes start years before](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
 
 ---
 

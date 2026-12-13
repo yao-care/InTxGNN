@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethanol. 2 predicted indications."
 permalink: /news/ethanol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Ethanol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ethanol?">
-<strong>Ethanol</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Ethanol</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Ethanol with the latest heal
 <p><a href="{{ '/drugs/ethanol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers - The Maritime Executive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaU9PUG5DVTFTVFlJT3ZDb3cydE1WOHEtTnA5NVh6SS1zU1lYY2RBWWJ1c0w5Y0V1d2NucThOaVVOZGlFQ0RQcm5DeDh4NTV6OXFiV3hYR1hTZXlOR2l6Q1RkSVRJR0JUb1AzUVBDaFRJTGttU3B0eDZ0SHRJdWVpNHQ0NE5nMEhyZDBtU29jLWQ3REZMeHplZjQ3Rlk5ZEJTMWp4RFNPX1R4VlVXUzZwbDdR?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Ethanol</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “ethanol” → the news mentions this drug</span>
+
+Source: [The Maritime Executive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaU9PUG5DVTFTVFlJT3ZDb3cydE1WOHEtTnA5NVh6SS1zU1lYY2RBWWJ1c0w5Y0V1d2NucThOaVVOZGlFQ0RQcm5DeDh4NTV6OXFiV3hYR1hTZXlOR2l6Q1RkSVRJR0JUb1AzUVBDaFRJTGttU3B0eDZ0SHRJdWVpNHQ0NE5nMEhyZDBtU29jLWQ3REZMeHplZjQ3Rlk5ZEJTMWp4RFNPX1R4VlVXUzZwbDdR?oc=5)
+
+---
 
 ### [Feeling Mentally Exhausted Already? Pollution, Poor Sleep And Dehydration Could Be To Blame](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li>PAGOD syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
 <li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 Addison's disease</span></li>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li>necrobiosis lipoidica</li>
 <li>nephrotic syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+---
+
+### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+---
 
 ### [The Addison's Disease Market Is Projected to Grow to $3.53 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
 

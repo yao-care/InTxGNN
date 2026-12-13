@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+2026-12-12
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+---
+
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
 2026-12-12
@@ -109,6 +117,14 @@ Source: [South West Londoner](https://news.google.com/rss/articles/CBMiywFBVV95c
 2026-12-10
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUtOSnFuczRJQmxnMXVqaHlpbVgtQnJ2eVBjVTFobkY2a1ROVDQyb3dJUjRKY3lua0p4cGpPWHVvOTVzYkFuNVZ3Zk1FSTBwRDZteDRBZ1NQTlNLbnQ2d211OTJhQXo4dmxEMTZNUzJDMl9wRWl1dU1VRG1WVjByTHgzald4ZjZtTmU3UVJtcDRKUGIyRDBJQlA3SXl5UTd3S1piZVJlOGN0bzRUWkhFSndjUW12VDV3M1VwTnhqQkNUUER2djhQWjU2YVhSMGUxeFgxNETSAd8BQVVfeXFMTTJIdjZsWVhkaS1ib0xpNTR3MGJ3NnZYaGxQbzFvRUY0ZTdSajdsX1dRQ2NLak5wT0swYkc1T3ZWR3JkUk9JbzZLY2w4ZFk1eFZraHR6RlJMb0t4YWNfbUdscXdoaWRBcU5GLVJMQTUzMjg3blB4b2t0cUtTc1VtblRJaU5PWEhTYXNWaGR1RDNiVGtNWnNZamdWcWZpT0NhVEdPaVNSMVJPb2RhZV9CTXVtZXNvcVBnQVd0YmR0a1Z4c29kS1ZrMWQ4eVJpOVdyZzlRNWRJS1FMVE5WWXhVMA?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+2026-12-10
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
 
 ---
 
@@ -216,6 +232,14 @@ Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
+### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+2026-12-09
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+---
+
 ### [Stopping GLP-1 Treatment Linked to Higher Cardiovascular Risk](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVQa1ZkbV9jODNEWVJZTFdPajJqUlNnbmdNSnlXcHZFdHd6X0FBbzlEQzJyMTlVeXhoRU5Ld1J5Z2Z2T0NkNW1ScTBXX1JtdDR2b1NDY0ZUakE1X1FXdERVaE1qZDZxYjR2ZUVqOVNHTC1uSGRwTmtTS3ZSRVJVLTVTVWx1MUdETEFnTzF6aWxmUHJBMjZHM0h0NlA3RFROUEVwVE90bDM?oc=5)
 
 2026-12-08
@@ -253,6 +277,14 @@ Source: [Morningstar](https://news.google.com/rss/articles/CBMikAJBVV95cUxNclByY
 2026-12-07
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
+
+### [Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
+
+2026-12-07
+
+Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFl
 2026-12-03
 
 Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
----
-
-### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
-
-2026-12-03
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
-
----
-
-### [Beyond relative risk: Translating hypertensive pregnancy into equitable cardiovascular disease prevention](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFPM3pHQmxnT25SbG51M25Pb0Yzd1lTOTM3bC1ZUlI5Z2lWUWxORjJSbXVSQW1hZGY3d3E5OTB3bElQdXJnaWszUjhKTzJmTHFNRGFlSl9zSUsyUTE2UnFzTElWUmdRbFQ3bjR6bVk1ZzFlN1lWWkIxODRfM2I?oc=5)
-
-2026-12-02
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFPM3pHQmxnT25SbG51M25Pb0Yzd1lTOTM3bC1ZUlI5Z2lWUWxORjJSbXVSQW1hZGY3d3E5OTB3bElQdXJnaWszUjhKTzJmTHFNRGFlSl9zSUsyUTE2UnFzTElWUmdRbFQ3bjR6bVk1ZzFlN1lWWkIxODRfM2I?oc=5)
-
----
-
-### [Nova Scotia Health joins the Canadian Alliance of Cardiovascular Centres - Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1E2Wnlkb01RZlRjcFFHTVJYaXpZWHNjQjZMWkR1dm96OGszdUJGQkxtVUJvVmtsX1Y5Slh5SENuYktCVXM5aFVyeVlJWWZUOEhQQWZBRjZfc1hzN1BCV2pGRk9vRWZIci1wcXV6MlYtYUpZaUFuNHA5NXE0Sk1TSnhnbXZVOFFLYWQ3amxhVll5T1lNc2ZKOVBreTlqaGVJTGxHQWhWeC1tdw?oc=5)
-
-2026-12-02
-
-Source: [Nova Scotia Health](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1E2Wnlkb01RZlRjcFFHTVJYaXpZWHNjQjZMWkR1dm96OGszdUJGQkxtVUJvVmtsX1Y5Slh5SENuYktCVXM5aFVyeVlJWWZUOEhQQWZBRjZfc1hzN1BCV2pGRk9vRWZIci1wcXV6MlYtYUpZaUFuNHA5NXE0Sk1TSnhnbXZVOFFLYWQ3amxhVll5T1lNc2ZKOVBreTlqaGVJTGxHQWhWeC1tdw?oc=5)
-
----
-
-### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
-
-2026-12-02
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
 
 ---
 

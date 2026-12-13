@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ifosfamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
 
 ### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
 
@@ -194,6 +204,16 @@ Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhud
 
 ---
 
+### [GLP-1 Drugs Linked to 39% Lower Second Cancer Risk in Chronic Lymphocytic Leukemia Patients](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
+
+---
+
 ### [Preoperative MRI helps early breast cancer patients skip radiotherapy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5)
 
 2026-12-10 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -241,6 +261,16 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0
 <span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+---
+
+### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
-
----
-
-### [FDA Approves First New Hormone Therapy in Over 20 Years for Early-Stage Breast Cancer - The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTndNeWJrN3I1UDdDOXBWNlVfYnVfTUJjZU5PSnlYVC1MdjV1Z0N5VWNTSFJsTGhhMVNRbkYzQ1o0bWxFZUh3RndiU2FPUEtTYm9YREN3Sjl6OUpZV3ItY3d2S1lZNXBKdldObzM0WVpQRG1fd2tRUmlaYXNjN0dFUFh6bVo1NTc0RTB0TTZOZUQxS3ZwbjJwR2M5ZE9TbW1aNTVXNzR2WktUUmhaaGY1MTU1OFhtX1VhakNrdQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTndNeWJrN3I1UDdDOXBWNlVfYnVfTUJjZU5PSnlYVC1MdjV1Z0N5VWNTSFJsTGhhMVNRbkYzQ1o0bWxFZUh3RndiU2FPUEtTYm9YREN3Sjl6OUpZV3ItY3d2S1lZNXBKdldObzM0WVpQRG1fd2tRUmlaYXNjN0dFUFh6bVo1NTc0RTB0TTZOZUQxS3ZwbjJwR2M5ZE9TbW1aNTVXNzR2WktUUmhaaGY1MTU1OFhtX1VhakNrdQ?oc=5)
-
----
-
-### [Giredestrant reduces early recurrence risk in ER-positive breast cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbExDdG1FM21sSVVJZ1JTQjgyaGJGdzVwaHJ4Y2l5TEhMT0Y4bGVwZWxTMm9XS0dET1BWVjlUUnRiMGxRYXp5WUR3a0UxbTNrNzBtSTFxaVZTYlhkT2U4cVFtVnJWNjlpS1BxYjljc2lPeTFEQmVmal9oTlZEU1dvZ2l3ZGpSbElGdllRakNXWm9weUxTMVRqbkcwOFJJQlpkOXdxUGcydzVYV2loNHN1UjR6Z0M0blR6Ykhv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbExDdG1FM21sSVVJZ1JTQjgyaGJGdzVwaHJ4Y2l5TEhMT0Y4bGVwZWxTMm9XS0dET1BWVjlUUnRiMGxRYXp5WUR3a0UxbTNrNzBtSTFxaVZTYlhkT2U4cVFtVnJWNjlpS1BxYjljc2lPeTFEQmVmal9oTlZEU1dvZ2l3ZGpSbElGdllRakNXWm9weUxTMVRqbkcwOFJJQlpkOXdxUGcydzVYV2loNHN1UjR6Z0M0blR6Ykhv?oc=5)
-
----
-
-### [2MM: Pharma Roundup – Dazodalibep Improves Sjögren Symptoms, Semaglutide Reduces Childhood BMI, Giredestrant Lowers Breast Cancer Recurrence Risk, and Antidepressants Show Sustained Benefits [November 29th, 2026] - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivgJBVV95cUxQYnozMXFGUVdoOGRUTDRnQVoxRGQ0Vy1YbGViRUtUTUM4UmNwUFl6cVpibmZEVU9BZUwzQi1UYnVoS3dzOGlkdGVhNElmRzIwRk0xeURod0lFYWtpa0ZyRmo3RFVQc3BJQm9OX1lPelpFcXBhV2hMU3UxYU1zVVBIRVVNUVNWYkRmSTJGYnVHR3gtU2FHM2hnTkV1UzJwNnVsSWVnWEFaSTRQV2NNTDgtTmxXUG5xOWptNWpsS1lKQmZOX2NVWUJQVjg5OW5pRUJGM1hkaW5hM2M2bUl1d292NkhjRGg4NXZldU5DZVlpeU5jVzh2R0ROTzhpSU9IZkt4cVV4akxUYjFObVBzSGFWT3JPTUtjUGJtQWpGMHFiSFdQLURmeTB6bTQwejZ5S3J6LVVzSmpvUzNEUm5BNmc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivgJBVV95cUxQYnozMXFGUVdoOGRUTDRnQVoxRGQ0Vy1YbGViRUtUTUM4UmNwUFl6cVpibmZEVU9BZUwzQi1UYnVoS3dzOGlkdGVhNElmRzIwRk0xeURod0lFYWtpa0ZyRmo3RFVQc3BJQm9OX1lPelpFcXBhV2hMU3UxYU1zVVBIRVVNUVNWYkRmSTJGYnVHR3gtU2FHM2hnTkV1UzJwNnVsSWVnWEFaSTRQV2NNTDgtTmxXUG5xOWptNWpsS1lKQmZOX2NVWUJQVjg5OW5pRUJGM1hkaW5hM2M2bUl1d292NkhjRGg4NXZldU5DZVlpeU5jVzh2R0ROTzhpSU9IZkt4cVV4akxUYjFObVBzSGFWT3JPTUtjUGJtQWpGMHFiSFdQLURmeTB6bTQwejZ5S3J6LVVzSmpvUzNEUm5BNmc?oc=5)
 
 ---
 

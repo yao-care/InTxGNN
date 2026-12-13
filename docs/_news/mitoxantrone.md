@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 
 ## Related News (50)
 
+### [One Patient Had Yearlong Stability During Combined Lung Cancer Treatment](https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5)
+
+---
+
 ### [Beyond lung health: How rising AQI levels and air pollution can impact cancer patients and their treatmen - The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -48,6 +58,26 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
+
+---
+
+### [Review Maps Mechanical Signals in NSCLC, but Treatment Sequence Remains Untested](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRWNXMwVi05ZDNVdTZVaUtqWVEtZTlwZkZhWkttOHQ3YXRDSFM1dndMcUdsY0pfNmRBMVFKUXI1a3dkbkNPUjhXVXVjX1FvYXVucEpXOGE4eXRVOW1TOXlITnZmNnZSTU5yei1ITXNvTXVVUlpaODExUnlSUWlqY1JiSlFEcWNmNTd3a1JTbm02bUxZM1k1SmN4SVJYRFdDVkdHclZUZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRWNXMwVi05ZDNVdTZVaUtqWVEtZTlwZkZhWkttOHQ3YXRDSFM1dndMcUdsY0pfNmRBMVFKUXI1a3dkbkNPUjhXVXVjX1FvYXVucEpXOGE4eXRVOW1TOXlITnZmNnZSTU5yei1ITXNvTXVVUlpaODExUnlSUWlqY1JiSlFEcWNmNTd3a1JTbm02bUxZM1k1SmN4SVJYRFdDVkdHclZUZw?oc=5)
+
+---
+
+### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5); “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
 
 ---
 
@@ -81,6 +111,56 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2
 
 ---
 
+### [Persistent dry cough, followed by a medical examination revealing simultaneous diagnosis of two types of lung cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkh2YnlFY0tnZDN1dVpQREpDNUdSTjhxQmxrUElvbTJhTExoakFvR3NIQTE0azJIck5BUjE0X2lWcVVvaldHdlBzOTAtWUpxb0otOGt1b3N5MFBOWVg4M3dzUFQwVW1URUZKRzJOcndYYzVPQmdwUDI0OXBvRmVXbnA0OE0wOUpUZ1REVzhDU20taVNnU1Jn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkh2YnlFY0tnZDN1dVpQREpDNUdSTjhxQmxrUElvbTJhTExoakFvR3NIQTE0azJIck5BUjE0X2lWcVVvaldHdlBzOTAtWUpxb0otOGt1b3N5MFBOWVg4M3dzUFQwVW1URUZKRzJOcndYYzVPQmdwUDI0OXBvRmVXbnA0OE0wOUpUZ1REVzhDU20taVNnU1Jn?oc=5)
+
+---
+
+### [LINC01996 restrains lung cancer cells in preclinical experiments](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHY4VjFYUmw4bG94SC02NWZDb1VUTFBnVElrMkFQeHRqWG1jVmU5WkI0LUUzSU1OUEhRU0xBTWROZlh3UlE0ZG8zQlR2NTNGU3hsQVAxQUR0bEp6SDBMWmE0a2drSWZqbE43Mk5XXzJNaHlNb01sV3RaZFlDQ0NaQkY3SWIzOXZIQ3VUTThOdXlNZzg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHY4VjFYUmw4bG94SC02NWZDb1VUTFBnVElrMkFQeHRqWG1jVmU5WkI0LUUzSU1OUEhRU0xBTWROZlh3UlE0ZG8zQlR2NTNGU3hsQVAxQUR0bEp6SDBMWmE0a2drSWZqbE43Mk5XXzJNaHlNb01sV3RaZFlDQ0NaQkY3SWIzOXZIQ3VUTThOdXlNZzg?oc=5)
+
+---
+
+### [PET/CT Measures Were Associated With Pathology in 51 NSCLC Patients](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVVxdVBYVUxIZWNUSTRNbE0xMzZmb2RuNHk1MXFydTlGa2NVMlZYUUxhZjlOMU1yb2ktZGE5M1h5Qy1HWHdpX25GdEJrRDU1ODRTdTNSZE1YUzA5MDlJRm5EMjBtU1czYVRlRkRrTmNyVWN5anNGTXVHY2c4bXZ4UFlmZEJ5b2dHTGUtdzZKLW1rSnhPY2hZ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVVxdVBYVUxIZWNUSTRNbE0xMzZmb2RuNHk1MXFydTlGa2NVMlZYUUxhZjlOMU1yb2ktZGE5M1h5Qy1HWHdpX25GdEJrRDU1ODRTdTNSZE1YUzA5MDlJRm5EMjBtU1czYVRlRkRrTmNyVWN5anNGTXVHY2c4bXZ4UFlmZEJ5b2dHTGUtdzZKLW1rSnhPY2hZ?oc=5)
+
+---
+
+### [Moroccan Hospital Cohort Shows Rising Lung Cancer Caseload, Persistent Late Diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
+
+---
+
+### [Review Finds Short-Term Signals, but No Reliable Lung Cancer Decoction Ranking](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFRzUkJPQV9aM0VyTHhXQXJLcmw3Njh1NHhQTGc2RzBlYTU5SDdtb1hVS0FHMUFxTm1Vb3VZdzhsT3pTdUltS1UwZHA3VmZRTEJ6N3lnYjhoMlBJRXo2U0lRdHpVVzR0dU5oTGZKcHl3V3hyWEtLNWdicDBNc1M2aHNRaGNyN3RZS2dlbE9GMXAzTU9YMUlFcVpnck1NeE1CZ1dBbA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFRzUkJPQV9aM0VyTHhXQXJLcmw3Njh1NHhQTGc2RzBlYTU5SDdtb1hVS0FHMUFxTm1Vb3VZdzhsT3pTdUltS1UwZHA3VmZRTEJ6N3lnYjhoMlBJRXo2U0lRdHpVVzR0dU5oTGZKcHl3V3hyWEtLNWdicDBNc1M2aHNRaGNyN3RZS2dlbE9GMXAzTU9YMUlFcVpnck1NeE1CZ1dBbA?oc=5)
+
+---
+
 ### [AI Models Improve Oral Cancer Classification Accuracy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKUm1TOHNnQzFhbEtNb3ZzRnNIRHYwRnlDZEo4c2QtM3c4ZjA0Q0pKT2p0ODIwN1JSZFBOUEU0T2lKbndZejhrZFFHYkFteWljd0FNN0RBVXEzb3pJZUtYM0NpUE5QWUpMVEVKdHNOdmdkTmttc2ZmOTV0WHBwV2lqeXJ1dER0RGtoN0NDSDVxQWQ4Z0ppV0U?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
@@ -98,6 +178,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKU
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
+
+---
+
+### [GLP-1 Drugs Linked to 39% Lower Second Cancer Risk in Chronic Lymphocytic Leukemia Patients](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
 
 ---
 
@@ -448,96 +538,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpm
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
----
-
-### [‘It’s the UK's biggest cancer killer’: 9 lung cancer symptoms women should always take seriously - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
----
-
-### [Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
----
-
-### [13.3% of lung cancer patients never smoked: 5 notes - Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
----
-
-### [Demographics, Environmental Exposures, and Smoking Status Among Individuals With Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
----
-
-### [Mayo Clinic cancer center receives $35M - Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
-
----
-
-### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
-
----
-
-### [Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Tyrosine</span> <span class="news-indication-tag">myeloid leukaemia</span> <span class="news-indication-tag">chronic myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
----
-
-### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Pemetrexed</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5); “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
-
----
-
-### [Unseen Carcinogens: Biomass Smoke and Domestic Air Hazards as Non-Tobacco Cancer Drivers - Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
 
 ---
 

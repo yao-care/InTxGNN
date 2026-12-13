@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
-<li>lissencephaly</li>
+<li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
 <li>alexia</li>
 <li>respiratory malformation</li>
 <li>Rienhoff syndrome</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Smooth Brain Capital (SMOOTH) - $0.00008732](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">smooth brain</span>
+
+<span class="news-basis">Link: “smooth brain” → predicted indication “lissencephaly” (L5)</span>
+
+Source: [Bleap](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
+
+---
 
 ### [Drug-Coated Balloon-Only Percutaneous Coronary Intervention (PCI) for Diffuse Left Anterior Descending Coronary Artery Disease (8-9 cm): A Case Report With Six-Month Angiographic Follow-Up](https://news.google.com/rss/articles/CBMixAJBVV95cUxOYWFSMWtBT0xGTGg5bFMxRFl6R1ZsdXF1aUhCa21VbnNwRGd1ZXZNT0dCWDhvNnRIXzRLWjR4R0hfd0tUR0JHcVhZVFZFUTFJeF9kSnVZYnFjQzlJMlhzbGM0MlB0Nk9JVndzYmJ6RWFWeExteWIxbk9zbG1KbWhocmIzcVZXekMwS3J2bzMwaWhEdmZDVF9OdU16U2JPdi14cG9SbUFPOWhXdEVQeldtV3JTbHVxZmQ4VHNTczA4aDV6N3l5SlVQSFBvY1M1YUVMVUV1YmM1MGIwSWlLd2VMeGp4clBuYmpYRER0MUhwcWYweHBMeDl3VkJwRS1iWFhXa0pIOHdSRXRrcVlnYmtXdnlTSElFSUZWWTJhS0E1cGdCUGpXblF6dngzcGhQTzBqdVM4c2pRRThBb3ktaG9Sbm1JSE8?oc=5)
 

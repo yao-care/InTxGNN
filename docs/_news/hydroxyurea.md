@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Hydroxyurea News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 </div>
 
 ## Related News (50)
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
 
 ### [CSF-1R Drug Curbs Breast Cancer Brain Metastases in Mouse Models](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHNYNUpaZU9jWHFmX2ZuNk1ySnJMSmVZQTJuSnVYaFU3WmcxOEVIWXNzcU9DNkN4UUhGemRlNlM2VnlYbkNqQlZzM2J5dnhIR3JkM1FwRVlxV0hhbGZvVXM2MVFaYkNwajVNZGM5b0hpN19DamozNHoxVWNoWlktdk1VWlBEQjhGM0tHcTB6Y0J6Y3M?oc=5)
 
@@ -107,6 +117,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLXd3NC1tRUF4SWw0SlZSN3Q1bFFialhFQUwtczVZWHEwcGItazhNcTJWblY3T2N3SGlreDAtLUZaY1ktSXVERW95RzBSeFhrZnNFb2p6dkR0MHJEOEUtUlJEQjQ1azVwMWRYcDhYaDR5OEZ5S0NNdExlWnFZaUlZQWRCdmNrTEZFYXNGNXdZSDlQT1lQbVRvRXgxOExLZw?oc=5)
+
+---
+
+### [Intismeran plus pembrolizumab lowers melanoma recurrence in phase 3 trial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
 
 ---
 
@@ -247,6 +267,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMihAJBVV95cUxQbE9xUjgxN0NFa3lGemt5ODM1cV9Ra0JGRjlFbTktVXpWOXY4X1ZlLV9fbnN1M0FNcDFDazY5MnFKSjFsUWRRY3MxZElRTG5PQjZzUW9iWGd3OGNhZkh5UHZpVmx1LXViRGhBUEhXRXJaajFmcGx2eVFycS02clVuMlpCTkY4SERvUXJ3amlvZzB3ZEtZX2VEa1NEdzd4MXhLSi0ySEprbFY5YkhpMW1xdHY5OWNtYTFySHdGY0hSSjdnREpUbmdJdG1Bd3htVlVSTE4tU21kRWdyQk0xNnFaaU5wUjRkR0QzZ3huMUN3a3Y1czhKN0RrMDU1S1BzWG5xVS1zVg?oc=5)
+
+---
+
+### [Melanoma has attacked further organs and taken away Jadwiga’s ability to walk. The 40-year-old mother needs help to continue her treatment - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQVlBUUZYbVNyREJXd04xRDZwWWtWT3pzQTJjTUoyRDRTamNubk9pU2hFd1RnR1FLeDZLSGxsLURZdHRZTVFvSTY3cmgweThvMWFkQVNTZm5GdEdzWVNsSXgyOUJGTTQtNFBDTUNB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQVlBUUZYbVNyREJXd04xRDZwWWtWT3pzQTJjTUoyRDRTamNubk9pU2hFd1RnR1FLeDZLSGxsLURZdHRZTVFvSTY3cmgweThvMWFkQVNTZm5GdEdzWVNsSXgyOUJGTTQtNFBDTUNB?oc=5)
+
+---
+
+### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxN
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVByc044Y1B2c2h4Uk9qUzRQWW1wQjNfal9KSk9HcVluUG1BS3k0WUJVaUFRT0ppOTFNOFd0R3NoelRPX1ZrRjVDYlZUbDVhbkdqemxqRERmY0FfZTF0aVY5b2VKZ2ZlcmNuYUwtRGxwTS1lQ2puakNCS3FpQU8tUVFJdmpOYloyN3FFay1WVzcyZC1pUXZqREd1ZEwwTFZu?oc=5)
-
----
-
-### [Beyond Iron: Vitamin D Supplementation Enhances Anemia Recovery, Finds AIIMS New Delhi Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
----
-
-### [Breast cancer without lumps is rising faster, study finds 33,600 women at risk in US - India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDdXJBU1pwLThXSEJaSGR6VHE3ZUFZUFlCUmVVTktSRzE3a2p5VnJGTFpuQTNLekFBa0kwWTdrcUtzeXIyanp0UDhlOTk3NkhZSVBaaVExYXNZYmFKWTZKWncwcEhramNOUmJiU2ZNWUpWSmtHWjE4TFBzRV8xUUZBRExKSmFnLXJLYUVBRjdKRlNpa1lzN1pJZlZUWmVfQmlOM1BoRDJrdWZCMkFxamdLNGdZZUYxSG5Ya0UxZzI0ZFRjOE1SWkJweVFYMmpxVnJVVG9KQdIB3AFBVV95cUxNX3lQaklDeTUwcmk3V0dFb2VfdElidVVJV0dpSGh5cnY4Q0tobXczcmwzZG1yeDFrN0EzR1h0RndlaVYzZnpGRkwzalpSQTBIQ1NYNzgtQTEyd0pQeE1RbDhBaVZ2ekNCZC1MUEZtU1FlZ3RWemdhTTgzRjZmVHFsVmYzODcyNXpVWjNRSzFQSkd2azJaZ0NlS013SUo2QzJCWkZyZzh4UGtCVkpwTzNpNHJlckpWa01DOFlid1VxRDdfNExqVmMzN3VmWUJmLVJuUGlnYk1aWlo3SUlL?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDdXJBU1pwLThXSEJaSGR6VHE3ZUFZUFlCUmVVTktSRzE3a2p5VnJGTFpuQTNLekFBa0kwWTdrcUtzeXIyanp0UDhlOTk3NkhZSVBaaVExYXNZYmFKWTZKWncwcEhramNOUmJiU2ZNWUpWSmtHWjE4TFBzRV8xUUZBRExKSmFnLXJLYUVBRjdKRlNpa1lzN1pJZlZUWmVfQmlOM1BoRDJrdWZCMkFxamdLNGdZZUYxSG5Ya0UxZzI0ZFRjOE1SWkJweVFYMmpxVnJVVG9KQdIB3AFBVV95cUxNX3lQaklDeTUwcmk3V0dFb2VfdElidVVJV0dpSGh5cnY4Q0tobXczcmwzZG1yeDFrN0EzR1h0RndlaVYzZnpGRkwzalpSQTBIQ1NYNzgtQTEyd0pQeE1RbDhBaVZ2ekNCZC1MUEZtU1FlZ3RWemdhTTgzRjZmVHFsVmYzODcyNXpVWjNRSzFQSkd2azJaZ0NlS013SUo2QzJCWkZyZzh4UGtCVkpwTzNpNHJlckpWa01DOFlid1VxRDdfNExqVmMzN3VmWUJmLVJuUGlnYk1aWlo3SUlL?oc=5)
-
----
-
-### [Smartphone Apps Poor at Detecting Skin Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
-
----
-
-### [Beyond HER2 Blockade: How Estrogen Receptor Crosstalk Drives Resistance and Redefines HR+/HER2+ Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
 
 ---
 

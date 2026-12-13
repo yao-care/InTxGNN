@@ -3,7 +3,7 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 6 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 8 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
+
+2026-12-11
+
+Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
+
+---
+
+### [Keep Your Holidays and New Year Free From Allergies and Asthma - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
+
+2026-12-10
+
+Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
+
+---
 
 ### [Full text: Does an innovative approach to inhalation therapy in asthma and chronic obstructive pulmonary disease translate into clinical benefits? An analysis of data on ease of use, patient preferences, and error rates in the handling of the Spiromax® inhaler b](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
 

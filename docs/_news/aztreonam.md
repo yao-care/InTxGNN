@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
 <li>epiglottitis</li>
-<li>monoclonal gammopathy</li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>xanthogranulomatous pyelonephritis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [The Gonorrhea Therapeutics Market Industry Outlook Improves Driven by Increasing Global Demand - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
 

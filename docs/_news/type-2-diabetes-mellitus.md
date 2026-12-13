@@ -3,7 +3,7 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 30 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 31 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>30 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>31 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Walking daily may not be enough to control blood sugar, endocrinologist shares what else people with diabetes need to do | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxNbi1WZ2tSTGRUeU9tb0o3RmI4QWE2eFQxdW9Qcko1TjN4WTYwQUFjdlNkRGtOQXpkMGtwZ1Z4WEc0MXJXWWVEbzFZaGRMWlBoUEhjMjE4WUdIbVZJTHRPMmR6WVo0U3NqMDZsNmV2c18ycGRDTGxQeURQaHJUMlRyN1lMNUJUYl9GbzhKczdKNVFVMU1ibmlfYnRMN3FVNko5bTU1YWJfcDJqTjl3NkI2ejFKblp1WTM3MnZTQ3VqVC1pUFRCSVlFRHdFZHU2SVo1V19tQ3oteDRRUjNoU1VTVll1aE9qVEFhWlhfb1NnUXBSUVNHaXllRExaTDhmcUp5c2p0RnI2ZlF4MGhPd2xtbnhqVlJCa1nSAZwCQVVfeXFMTnNiTi01aWZIdFd3T2l3T0RNT0dsSlBpbUY0VU5HWHM1VldlV1UydmlGb3JpRjBEQ3hhM0lHalBNRzctcUpTNVAzTjRkUE16dGllWEtPWmQyRGtVejBTRzlhalN4TF9ITUlHNHVvUUlFM0hnMHFxZ0NKOUQyVHFYa2Y2QmtScEswalVtb3lKaklWUHBqSlhEYTc0TGJlakJrTlFEQWRHVV9JZHd2T2F1U0NnbmZfMWF2ZlNFeE5WR3VKN05nTFd5MHNsd2szWndwNGo2akRaell2TkdmS25CWHU2OEFEY3luNUR0bVU5NllXZ0dZOWdtX0ZUcldKUzlwNFp2enR2VzN0UmpCT1NUZXI4aVpEVXdKMmo3WEE?oc=5)
 
@@ -75,6 +75,14 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMihAJBVV95cUx
 2026-12-11
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhuVkduQmZQQnh2S2duMzV0N3lmN3RCekhqY2R4RGtFbHY2blFXd1hWZVRLWXl0SlYzWmlCVF9hSGVzejVnMldLdlQ0NWw1Qk9RQU53cV9QZXRGUk9kc2ZvZUZTY3Zra2NwUWlXaVUzM0owVDEtVWxFNFktUmlHemdhSFZCVXlIMW81bFN3ZFBoLS1MT0YyUEsyb1V5TG5SbEQ3RzllOXc3X3ZWOWhHdGRGOFFpRjBuYXBTaV9aeGFMZw?oc=5)
+
+---
+
+### [Rising blood sugar over time may affect brain health in midlife - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2V2X1pnRDlmWE9rdUFmV2x0SVRWN0EzRjZIcHVFQnQwQmcxdjJGVmh0bXlieGE3R3RyQzI3SzFuX1ZQbTJNTHQzYXFodXZHRmw5cWlyVUtEOVYzbUttTEVyZHY5UnZYenlwZnltNXdVOFo4SGhzdURUbTVRYkRVOGR3U0QyNi1UWTVNOFVnYUtjVzlsWmdpWFI3eWJjUjlkc3hTeFJrY05uenp5bTFtbzR4NA?oc=5)
+
+2026-12-09
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2V2X1pnRDlmWE9rdUFmV2x0SVRWN0EzRjZIcHVFQnQwQmcxdjJGVmh0bXlieGE3R3RyQzI3SzFuX1ZQbTJNTHQzYXFodXZHRmw5cWlyVUtEOVYzbUttTEVyZHY5UnZYenlwZnltNXdVOFo4SGhzdURUbTVRYkRVOGR3U0QyNi1UWTVNOFVnYUtjVzlsWmdpWFI3eWJjUjlkc3hTeFJrY05uenp5bTFtbzR4NA?oc=5)
 
 ---
 

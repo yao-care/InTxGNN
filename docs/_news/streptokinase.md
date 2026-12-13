@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+---
+
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
 2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
@@ -159,9 +169,19 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUt
 
 ---
 
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+---
+
 ### [Study finds cardiovascular risk factors can emerge decades before heart attacks - India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
 
-2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -299,6 +319,16 @@ Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
+### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+---
+
 ### [Stopping GLP-1 Treatment Linked to Higher Cardiovascular Risk](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHVQa1ZkbV9jODNEWVJZTFdPajJqUlNnbmdNSnlXcHZFdHd6X0FBbzlEQzJyMTlVeXhoRU5Ld1J5Z2Z2T0NkNW1ScTBXX1JtdDR2b1NDY0ZUakE1X1FXdERVaE1qZDZxYjR2ZUVqOVNHTC1uSGRwTmtTS3ZSRVJVLTVTVWx1MUdETEFnTzF6aWxmUHJBMjZHM0h0NlA3RFROUEVwVE90bDM?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cardiovascular</span>
@@ -346,6 +376,16 @@ Source: [Morningstar](https://news.google.com/rss/articles/CBMikAJBVV95cUxNclByY
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
+
+### [Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVBOTXphUTB5TlhGRnZoZkI3ZnFvWWlwcTFBVkFJcE5TeksxTml3dHkyZXoxbG5vdXhRU0lMMGUzUXFKNlA4MzZZaHlTMUNWc2dRNWxhV0xzeDlYMVNXcUFaZHNVUkpQd3FieGdhbEhtM2hRUTRrZUtQVWE0ZnlONzB3bjFCaWRteS1YNklPZjFvTlRsSVFUMVp2RjRtUk94OWx6TzFsQTNNeC1peVVIYlRUcmpmM0NOVndKNTM0eDBYYlpTcDNMUG5R?oc=5)
-
----
-
-### [Lexicon Pharmaceuticals to Participate in the 23rd Global Cardiovascular Clinical Trialists (CVCT) Forum - The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
-
----
-
-### [Pre-eclampsia doubles risk of serious cardiovascular events, study finds - FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
----
-
-### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
 
 ---
 

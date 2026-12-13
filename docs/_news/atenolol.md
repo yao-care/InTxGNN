@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
+
+---
+
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
 2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
@@ -79,6 +89,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 
 ---
 
+### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
+
+---
+
 ### [Three-Lead Smartwatch ECG Detects Signs of Ischaemia](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1pSYTZsb2Z2SlpfZkdmSDhldnE0aGYtdlZ0VERSb2p4WERONUZwTXZkUXA2enlid0xGc2ZUeEFrUzdEQmdTS1lkdmtBTHNZOGRSV0RSUXRPTmZGZlo2cldVWkd5OVFTbGZmS0kxQlJhRVdLVmM4SHpIUXdfeThIMERjSGtQd1ZCa0t6NGJja1JEY0pmVWwyVGJaWFc?oc=5)
 
 2026-12-11 <span class="news-indication-tag">heart attack</span>
@@ -86,6 +106,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1pSYTZsb2Z2SlpfZkdmSDhldnE0aGYtdlZ0VERSb2p4WERONUZwTXZkUXA2enlid0xGc2ZUeEFrUzdEQmdTS1lkdmtBTHNZOGRSV0RSUXRPTmZGZlo2cldVWkd5OVFTbGZmS0kxQlJhRVdLVmM4SHpIUXdfeThIMERjSGtQd1ZCa0t6NGJja1JEY0pmVWwyVGJaWFc?oc=5)
+
+---
+
+### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
 
 ---
 
@@ -136,16 +166,6 @@ Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lx
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYkZYQWZoaE83d2Jma3VvU2RJRDZ3Z1B3ZXItTzMyWmtlZkU0THV2V0p2Vm9YWXRVcTl3R2F3SXlSekttS3Z6b0pzRmx4YVp0a1ptQjdGVnVLdUtQX0dHRDdoY1lTMnIyZmw2UnJETks0ZHlmMXlxcFV1MDVLejNHSWFobzZ4XzNDMkxqYWJVbE5pZklKZTNwbVVuTC00MVJXSzFxbW1tVndiZjN3QXNhMkdnUW9NRTdJelhSTHRMWkZsNkJXNldR0gHMAUFVX3lxTE80ZjVWcldsVmNLdUh1MFpiN2VtNkhnWUVtY216cjFxSVozSUhrNXpWUkFBS3hGNHdjeVBQZUJQRl81a2I2bzJrTFdXSjZ0MU1vZEhxZmJUSzM4b2FtMW5HVmd3MF9tR2RKdTBTMXl2V2piNDZWVWdUbk1QUnpnNlhnUzlUdERORXVES1dPTjNzOVd1bDd2NXpZTUJVMDB6eGkzTG9Jc2xRZUVsSUpQR3BxTUN1eUZ4UVhfNmFYakx4WDdHWEVHTGF4TFpGWQ?oc=5)
-
----
-
-### [Study finds cardiovascular risk factors can emerge decades before heart attacks - India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
 
 ---
 
@@ -269,6 +289,16 @@ Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cU
 
 ---
 
+### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
+
+---
+
 ### [Bengaluru man, 69, pays Rs 50,000 for hair growth treatment, suffers dizziness, chest pain and high BP af - The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cUxOMFNMa1VncFdOUDVNR05BYm9ud00td3FEWkE3Qlh5bW03em9uNGNYajRnTnNKVDhZWXJuYzJxVVhCemJYaUsxTmR6eXlzbWlUZXkwSVVGNE9meENucnFjOWc4ZjVhRVRTTUJTYTVua0ZHVXhPXzFjWnFoUWpuN2d1S1ZxQWdUY3lHbWJOdHU0VWl0ZGlTUDBtRG9GM1kyeHpLVU84OHFfekNKSzNiaFVnQi1ab1h4cm5PbUVLQWFxQkxrb09ROWZENW1uMlQ1SWVJUVZybmtNT0ZpczR4UTBZVE13Vi1aVmlNX3NCY243RTJjSERqbU95clFWcW9XRHBPYWdmQ1hfWTZCakptZmtmOVVCZFRlbVFDY0pMZDlWQ1hHRm1xWXBFVHo1UjdLLWtfMVo3RXU2THdwWnZCTURQaWxLd0JnUHNWXzViSFhxa2ZGc2cwN3dHemFQT2lkY3RsakdNX1dRV1MzWTB2T3NGajVOUXlSbzVoNHNPNFI1YTJ5RVpnVlAtSG9wMzhHcjdlUHF2ak5zQXhzY3h3Y3dlNTNnc3hjdFhVWUI3UtIBsgNBVV95cUxQdE1hSGREeUpraDN5d2p3YmY4bnlkT2Q4ZTdVNUxrQ3M5SG1GZ3V4NElxZmVpNjNQVGg1T1RMTG12REYybTg1eEIwckQwbC1ia0ZocFVQZ0RwXzRKS3dOaUUtaFF4dXRDR1hIYWNGcDZ1TWVoWWFkckZNUklQbGQ3N3RFcW9XOEVwY0ZlNHRINzlkUjFnYkV4MUNrZXNzRjhqOV9aQkdkU0FfV3E2cUg5NU9QU3lsR2hUN2l3OUI2NkNYb1VGSldLZThmVEo4M1FEOXhqTFg5SjZCWXhqRUh4ZlVONGY4WEtjblQyTUYzamhwRUduaEZvdVBfWkJ3MFJUNm03WEYwTFl6dFhYTmVKcUwtWTg3TmQ4NlVFVmNTSzZ0dU1vdHR1UENMeUdYZ3JaYk1rTG5lUVRDMEc0MVhmcm56aTU4eVppQmx4amM1LW9FRllSZ1Bwb0xUbGtXTTNvd0tvb1NRUTlmQ2V5SENnNUprTEJDOTdWVEZEYmNvMmM5T2ZWX25tVnRYOGFGemxmdFp3UVp3WF9fT2ZQZWVmVi1nM1lYV3lBTnlHTDdpS1h1Zw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">high BP</span> <span class="news-indication-tag">chest pain</span>
@@ -281,7 +311,7 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMirANBVV95cU
 
 ### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
-2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">myocardial infarction</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication; “myocardial infarction” → original (approved) indication</span>
 
@@ -346,6 +376,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhz
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
+
+### [Can You Have a Heart Attack Without Clogged Coronary Arteries? - The People's Pharmacy](https://news.google.com/rss/articles/CBMilwFBVV95cUxORWxBV3A5ZHRSbVdrTXMxWEg5WEZnLUJIWVlvR21rZkNKT2ZHREVpb3MtTUozd1ZFSzZIT0sxeWszN3JDdDU3Y2JrbFhYTXpLSkRuRUtUU2c0T0RoeTRYTnNQcVJKaDhPUTdQZkRJaFdUM1MxSEd2QjlmM3VCdlhILXRCeXhSNkU1QkNwcnhRTnZVYkVhYk9v?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMilwFBVV95cUxORWxBV3A5ZHRSbVdrTXMxWEg5WEZnLUJIWVlvR21rZkNKT2ZHREVpb3MtTUozd1ZFSzZIT0sxeWszN3JDdDU3Y2JrbFhYTXpLSkRuRUtUU2c0T0RoeTRYTnNQcVJKaDhPUTdQZkRJaFdUM1MxSEd2QjlmM3VCdlhILXRCeXhSNkU1QkNwcnhRTnZVYkVhYk9v?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRF9
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
----
-
-### [Elevated blood pressure below hypertension threshold linked to artery damage: Study - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0pMa3ZpUTZpdEtocDVQM3g0MXNCWExBYWRzNHNHNDZBdVBpMVQ2MGpzMVNBU3hydy1Pemp6Szl3YlVmc0ZPYTF0SUtNMXFTaF9uTGNDNlFySWlkbzh2X216SjdNaUhNZW55RkRMU282NUVRZkVOS0Y4RW5Na2J3RXZpWXRfRVlFdXNkLUJpbjg0Y2RnVEJGdk9wZE9ZdmU5ZHpTUWlSQVpKakkx?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0pMa3ZpUTZpdEtocDVQM3g0MXNCWExBYWRzNHNHNDZBdVBpMVQ2MGpzMVNBU3hydy1Pemp6Szl3YlVmc0ZPYTF0SUtNMXFTaF9uTGNDNlFySWlkbzh2X216SjdNaUhNZW55RkRMU282NUVRZkVOS0Y4RW5Na2J3RXZpWXRfRVlFdXNkLUJpbjg0Y2RnVEJGdk9wZE9ZdmU5ZHpTUWlSQVpKakkx?oc=5)
-
----
-
-### [How toxic air is fueling the diabetes crisis | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzFZVEJLaUJPNjlYUmVlMW1WV2syRUtpcjU2SUxvQjBjTzdBX1NNSkF5Q2JaY3d0ZHZxMHZSVVV2UXB1TUQ2N2pzeHRxbmtpN1lTN1dyc0pvY2h5MDNXaHBrV0lnR1pYMkNpNEY1c09NSlRzRTBzMjZmQl9WWUtfZHJZUEVfcWR0NEk1aXBVYTgzTzM3UWdyc2lTY3otMWgxX0F4X09VRmRTV0daaEFOU1E5cnZKUHBmdkQ0c3dR0gHDAUFVX3lxTE40MnUwWWlZNjhTVnN3cndBd3ZZTUZUVlhldWhCZGNlMTBiUHBlaG5NcTFlTkhlekZpbnRYb1JvQnVpZEhIZ3VlSXUzRm5RUmdCUnhBZnpjcWtEY2VncWpXdTNqb3ZtU19iQ1QydGdQZnlaeGlrVGlvWk5ZeDVkemRUSjZuNWxlVVBlMUtfbUdPTmJiYjBvRHpqc2VjUEdMWGl3UGJ0SGJJSFBKWkgyamh6blA0Z0ROa3JtMlJuTjlmbFVxTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzFZVEJLaUJPNjlYUmVlMW1WV2syRUtpcjU2SUxvQjBjTzdBX1NNSkF5Q2JaY3d0ZHZxMHZSVVV2UXB1TUQ2N2pzeHRxbmtpN1lTN1dyc0pvY2h5MDNXaHBrV0lnR1pYMkNpNEY1c09NSlRzRTBzMjZmQl9WWUtfZHJZUEVfcWR0NEk1aXBVYTgzTzM3UWdyc2lTY3otMWgxX0F4X09VRmRTV0daaEFOU1E5cnZKUHBmdkQ0c3dR0gHDAUFVX3lxTE40MnUwWWlZNjhTVnN3cndBd3ZZTUZUVlhldWhCZGNlMTBiUHBlaG5NcTFlTkhlekZpbnRYb1JvQnVpZEhIZ3VlSXUzRm5RUmdCUnhBZnpjcWtEY2VncWpXdTNqb3ZtU19iQ1QydGdQZnlaeGlrVGlvWk5ZeDVkemRUSjZuNWxlVVBlMUtfbUdPTmJiYjBvRHpqc2VjUEdMWGl3UGJ0SGJJSFBKWkgyamh6blA0Z0ROa3JtMlJuTjlmbFVxTQ?oc=5)
 
 ---
 

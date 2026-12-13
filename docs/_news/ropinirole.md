@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Ropinirole News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 </div>
 
 ## Related News (50)
+
+### [How DBS surgery is transforming advanced Parkinson's care - The Week](https://news.google.com/rss/articles/CBMiugFBVV95cUxOelpLSTdGN1NLdDZtQ0l2Q3BHblI1aGtyUTJzNTFmb0xlRmtpcXVYM0l4VjgyeHZwVXY1ZE5TYnlDM08ydEtSa2pYMW4xNGZFQUJEcU9DWXZ1Z29uSmxJMkZOZ2hiTVZaQU85TDB5ZGxmVzRSV0JSaXN0NGFmVWF5NjJMTlF6MmlRT0tmUDRYcG5iRGQ2bE8zdEFoQkJ5bnFTTDJQSGZSakpUY1U3NXg1U3JWTzhLTW9kd1HSAcoBQVVfeXFMT1JPWTY5dFlzNDdIci1qeDR0ajBOM0FWQnlMZHpDazhpd2c3U3k5MEZVdW5pQ2lNWjJFSE13OERsOG04c0lHUTJaNVl0T2EwRVowWm45WGFZQW5HdlExbEdVczVfZHV2UVNxN1VBWjFsRzV3MU40UUxseDFSVUtDWXRMTmFqMUlLQUtQLWM0QXhjUDlKMUh4aHBFOWlZT1NVc2h6cWRKLWI5SGdMTHFiYURzWU5GUml5UmMxRWxWUVVvODFsN1FnYWI4Zw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMiugFBVV95cUxOelpLSTdGN1NLdDZtQ0l2Q3BHblI1aGtyUTJzNTFmb0xlRmtpcXVYM0l4VjgyeHZwVXY1ZE5TYnlDM08ydEtSa2pYMW4xNGZFQUJEcU9DWXZ1Z29uSmxJMkZOZ2hiTVZaQU85TDB5ZGxmVzRSV0JSaXN0NGFmVWF5NjJMTlF6MmlRT0tmUDRYcG5iRGQ2bE8zdEFoQkJ5bnFTTDJQSGZSakpUY1U3NXg1U3JWTzhLTW9kd1HSAcoBQVVfeXFMT1JPWTY5dFlzNDdIci1qeDR0ajBOM0FWQnlMZHpDazhpd2c3U3k5MEZVdW5pQ2lNWjJFSE13OERsOG04c0lHUTJaNVl0T2EwRVowWm45WGFZQW5HdlExbEdVczVfZHV2UVNxN1VBWjFsRzV3MU40UUxseDFSVUtDWXRMTmFqMUlLQUtQLWM0QXhjUDlKMUh4aHBFOWlZT1NVc2h6cWRKLWI5SGdMTHFiYURzWU5GUml5UmMxRWxWUVVvODFsN1FnYWI4Zw?oc=5)
+
+---
+
+### [Adults With ADHD Are Nearly Twice as Likely to Develop Dementia, Pitt Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpiUGF0Q1p1MU5abFRtQlBWYkhta3ZhOUs5UEllY2N6Sjd3SUlJeG12RmQwRlRoSnd0X1hXRDM3bnhNOTdfR21tN0w3TFhWSVE0ZkRzY3FMbEp4VVpZRldLZFdCUzFoWkk0dVBNdE15ZzczaTRyMTllUkg2WHBWRGZyX1l1REkySnNSdHFR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpiUGF0Q1p1MU5abFRtQlBWYkhta3ZhOUs5UEllY2N6Sjd3SUlJeG12RmQwRlRoSnd0X1hXRDM3bnhNOTdfR21tN0w3TFhWSVE0ZkRzY3FMbEp4VVpZRldLZFdCUzFoWkk0dVBNdE15ZzczaTRyMTllUkg2WHBWRGZyX1l1REkySnNSdHFR?oc=5)
+
+---
 
 ### [Review Reports Exposure-Associated Brain Differences in Children With ADHD, Autism](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWc0MUpaVUUxNkd4WWFkRmpfaUpWWGVpa0tkY1JmZjFqRXB3TVJlRmpmN2tlMW5oVi04MHROUzZPRnVhWnh1SDBSenBESGlpUFB1cGJRb1QzUGR5ZDBBZld1VlJPaTlONHZGYnd4Qzd4ckF3YzljdHJTYTZWRm1aR2N6LXJFQmlya09tWFZDV09ZTXRVRDFiaWVCbk0tZHJIdWJUaHRpNTF6dw?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
-
----
-
-### [TU Delft and LUMC contribute to the largest brain atlas ever created](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFFpdUx1bmh5SktFZ053elRVcEZKd0VhN3cxTFNMZVZqNDhpY04xSnM1SFJnTy1LNTBLeUlqeTJCYVo5Z3VFTGVtNEQ1UHVRaHc1VHliQ0NpSFZMdFk5LVFqdkFyNEo4dGJfZ1Y4Rmd0QzM0aFlramNaaHRfZkh0aG1VMDVET3FpZThHN1RhUjdla3poRkpoTTQwX2ZvZDl2TzNOcmJ5S20?oc=5)
-
-2026-11-16 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
-
-Source: [Science|Business](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFFpdUx1bmh5SktFZ053elRVcEZKd0VhN3cxTFNMZVZqNDhpY04xSnM1SFJnTy1LNTBLeUlqeTJCYVo5Z3VFTGVtNEQ1UHVRaHc1VHliQ0NpSFZMdFk5LVFqdkFyNEo4dGJfZ1Y4Rmd0QzM0aFlramNaaHRfZkh0aG1VMDVET3FpZThHN1RhUjdla3poRkpoTTQwX2ZvZDl2TzNOcmJ5S20?oc=5)
-
----
-
-### [TU Delft and LUMC Contribute to the Largest Brain Atlas Ever Created: First Results Published](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUF2N2NzcmE3VkU2Nkk5SEo2SUZRUFZaTEpyS0FrOFA5TDJSSmRZOFZjMTlxN2pBTTVkM2VPMkJyMG5iZkljd2NzQVBjZEh2LWV6eVRLUF81cFZSTVFZaVByd2RqT1ZJR3JqNmV5SzNnQWlJTmRxVDAyOWdyMWMtQjdHN1daUHVXRnozeTlpZU9TcDVNdG1xSW9NTFBwcEV4NUtYWDh1emtBdGRCS0RZbWxSOA?oc=5)
-
-2026-11-16 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
-
-Source: [Science|Business](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUF2N2NzcmE3VkU2Nkk5SEo2SUZRUFZaTEpyS0FrOFA5TDJSSmRZOFZjMTlxN2pBTTVkM2VPMkJyMG5iZkljd2NzQVBjZEh2LWV6eVRLUF81cFZSTVFZaVByd2RqT1ZJR3JqNmV5SzNnQWlJTmRxVDAyOWdyMWMtQjdHN1daUHVXRnozeTlpZU9TcDVNdG1xSW9NTFBwcEV4NUtYWDh1emtBdGRCS0RZbWxSOA?oc=5)
 
 ---
 

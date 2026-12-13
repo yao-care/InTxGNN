@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 6 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 7 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [What's Going Around in Metro Detroit: Influenza, COVID, sinus infections - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1RaU1NhMzFPM1dQbmx6QXAxWE9TZTZ4SE91eUVZZnJ5NVBwaE00RXEzaEJDQlcyTmQzWXJVMDQ2TW9UNnFtN1NKYXA3RXZzd2Z5Y2RLdi03djdUcUtBT2RLaG5FWElRUjh2WjlXYlg1ejNrRzJZNW5wMzFDUmhRekpaT3FTQUJIWnJmMmhiRHBSZ1g3VV9sT0ZrRE1Da2ZrLV9rdy1rYWRORUREQmNQaVJjcG41ZkQxX0paZm4yYw?oc=5)
+
+2026-12-11
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1RaU1NhMzFPM1dQbmx6QXAxWE9TZTZ4SE91eUVZZnJ5NVBwaE00RXEzaEJDQlcyTmQzWXJVMDQ2TW9UNnFtN1NKYXA3RXZzd2Z5Y2RLdi03djdUcUtBT2RLaG5FWElRUjh2WjlXYlg1ejNrRzJZNW5wMzFDUmhRekpaT3FTQUJIWnJmMmhiRHBSZ1g3VV9sT0ZrRE1Da2ZrLV9rdy1rYWRORUREQmNQaVJjcG41ZkQxX0paZm4yYw?oc=5)
+
+---
 
 ### [Influenza, Common Cold Or Something Else? Understanding Winter Respiratory Infections In Children](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
 

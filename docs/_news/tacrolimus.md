@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,14 +27,14 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>parapsoriasis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
 
 ### [Scientists use AI to create ‘skin atlas’ in research into conditions | Cambridge News - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
 
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
+
+---
+
+### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2); “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+---
+
+### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">seborrheic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2); “dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
 
 ---
 
@@ -73,6 +93,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSj
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+---
+
+### [Skin Rash Types, Pictures, COVID, Causes, Cream, Treatment](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WeUxwekl5dkc2U2JzcF9NdjFMcHdFNVhsVllYUFpNZEI5bGVJU01FX3g4OWJhclRQanhDcU4xX1k5TFhodktRMlAzMkhPVzJQZVpLMGNUWQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">skin rash</span>
+
+<span class="news-basis">Link: “skin rash” → original (approved) indication</span>
+
+Source: [MedicineNet](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WeUxwekl5dkc2U2JzcF9NdjFMcHdFNVhsVllYUFpNZEI5bGVJU01FX3g4OWJhclRQanhDcU4xX1k5TFhodktRMlAzMkhPVzJQZVpLMGNUWQ?oc=5)
 
 ---
 

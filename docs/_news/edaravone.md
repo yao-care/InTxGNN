@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/edaravone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Edaravone News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Edaravone. 2 predicted indications."
+permalink: /news/edaravone/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/edaravone/">
-<meta http-equiv="refresh" content="0; url=/drugs/edaravone/">
-<script>location="/drugs/edaravone/"</script>
-<a href="/drugs/edaravone/">/drugs/edaravone/</a>
-</html>
+
+# Edaravone News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Edaravone?">
+<strong>Edaravone</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Edaravone with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li>heparin cofactor 2 deficiency</li>
+<li>factor 5 excess with spontaneous thrombosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (1)
+
+### [Oral Edaravone may dramatically Improve Functional Recovery After a stroke, phase 3 trial - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ29KakZMRW04ODE5TGdkV2o4aHFFTmdIZTktSzJPQjE4cnpHVUk4cDB1ZG9QcVYwbk93MzE5X3h0eTJRa3RIbEdtTUxlM1dnWWo1enJ5ZEhhcW56ZVlFQlRRUGE0RWpEVWdsRnNmMzBqTUhsNDAxQjJYWGpyQmxSV2RXTS14dnRtZXZXRkVXTU9VSWpod1FZcW1lMHgyQlpRMUExM2RSRVBCRHFxbUxaYVFJOE0yRkJ0VnQ4ZmFhazdMM3FFeXJVcFdLQUl5MWU4cFd0Nk55azZHUWRWNUJ1STktbVprUdIB6wFBVV95cUxOTHdTVHR2MzZWOWU0T043Y3ZoNVFXVXZsZ0p1Q3dPNy1RWEI0OFZpbVI5bzJpbnlHaC1SYUg1bTBJNjJEOEYxaDI3cklsZTI2dnhFSWZDU1YwZlVYYW5PQXdzdzdJUEtFNUNPT0RPVExXNllydWRuelowVjRrblZXNFVlSklnRkc0R2xSZlpFTTA3LTVuY0dGdUI5cEZGbjFFNUFfMGRERWtDbjItN29Mc1EzeDdYZjNBV1JMbVZhcHhIMUV6RW9OeW8wM2JsN1hYTnN2X2FDWWpSbTNKSHVpZkpyS2t2RXg0MEtj?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Edaravone</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “edaravone” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ29KakZMRW04ODE5TGdkV2o4aHFFTmdIZTktSzJPQjE4cnpHVUk4cDB1ZG9QcVYwbk93MzE5X3h0eTJRa3RIbEdtTUxlM1dnWWo1enJ5ZEhhcW56ZVlFQlRRUGE0RWpEVWdsRnNmMzBqTUhsNDAxQjJYWGpyQmxSV2RXTS14dnRtZXZXRkVXTU9VSWpod1FZcW1lMHgyQlpRMUExM2RSRVBCRHFxbUxaYVFJOE0yRkJ0VnQ4ZmFhazdMM3FFeXJVcFdLQUl5MWU4cFd0Nk55azZHUWRWNUJ1STktbVprUdIB6wFBVV95cUxOTHdTVHR2MzZWOWU0T043Y3ZoNVFXVXZsZ0p1Q3dPNy1RWEI0OFZpbVI5bzJpbnlHaC1SYUg1bTBJNjJEOEYxaDI3cklsZTI2dnhFSWZDU1YwZlVYYW5PQXdzdzdJUEtFNUNPT0RPVExXNllydWRuelowVjRrblZXNFVlSklnRkc0R2xSZlpFTTA3LTVuY0dGdUI5cEZGbjFFNUFfMGRERWtDbjItN29Mc1EzeDdYZjNBV1JMbVZhcHhIMUV6RW9OeW8wM2JsN1hYTnN2X2FDWWpSbTNKSHVpZkpyS2t2RXg0MEtj?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

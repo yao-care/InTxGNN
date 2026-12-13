@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
 
 ### [A clinical dataset of COVID-19 and other pneumonia patients with respiratory failure treated with helmet continuous positive airway pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+---
+
+### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
 
 ---
 
@@ -90,6 +100,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+---
+
+### [Sinusitis Treatment Market: Innovations and Developments from Leading Companies Driving Industry Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQek5laVBzMkxZQllianY1M3RBSUtublB5Zmx4akhUOG1nQTN2WVlKamFRWF92MEZlSmhrc0Nta1h6NHBVdWcxQWNld0l4WlFfMWhvU1lRbTQzRWx6NUZLUUN2MXBGc2JQeW5iLTR6TkgtUWpscEtXbWFYVTZFbFFSUzVmU1RFZ3lRbXo3cjNwREJ5QlFvUlhrNnNQVnc?oc=5)
 
 ---
 
