@@ -3,9 +3,9 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 9 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 10 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # anaemia (anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Normal ferritin levels for women may still miss low iron](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3AtX3JIbjZVTlFhdlhZVElvaWNYYlQ0QTI3MGU0ckFVZ0JXcUM5UC1ZWWRZeTZDNmVUWXNIbGlGM2pPNlJSTVFOajVxOVBVbUl1ZDd0VG1hamMyY2F3dlpOTzdnXzVPaXEzMkUzcXBxMldubXNNS1I3d3NTa3BhRDdLTHl2QXgyc0p6ZU8wVDNsek0?oc=5)
+
+2026-12-13
+
+Source: [KevinMD.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3AtX3JIbjZVTlFhdlhZVElvaWNYYlQ0QTI3MGU0ckFVZ0JXcUM5UC1ZWWRZeTZDNmVUWXNIbGlGM2pPNlJSTVFOajVxOVBVbUl1ZDd0VG1hamMyY2F3dlpOTzdnXzVPaXEzMkUzcXBxMldubXNNS1I3d3NTa3BhRDdLTHl2QXgyc0p6ZU8wVDNsek0?oc=5)
+
+---
 
 ### [New KDIGO Guideline: 6 Key Recommendations for Anemia in CKD](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5)
 

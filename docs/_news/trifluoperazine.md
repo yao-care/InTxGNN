@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Trifluoperazine?">
-<strong>Trifluoperazine</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Trifluoperazine</strong> currently has <strong>41 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Trifluoperazine with the lat
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (41)
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+---
 
 ### [Anxiety May Start In The Heart, Not Only The Mind](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
 
@@ -132,16 +142,6 @@ Source: [Newsmax](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUZvU2NIa
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
-
----
-
-### [Pollution Face Is Real: What Toxic Winter Smog Is Quietly Doing to Your Pores and Pigmentation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
 
 ---
 
@@ -442,36 +442,6 @@ Source: [Science|Business](https://news.google.com/rss/articles/CBMiqAFBVV95cUxO
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Science|Business](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUF2N2NzcmE3VkU2Nkk5SEo2SUZRUFZaTEpyS0FrOFA5TDJSSmRZOFZjMTlxN2pBTTVkM2VPMkJyMG5iZkljd2NzQVBjZEh2LWV6eVRLUF81cFZSTVFZaVByd2RqT1ZJR3JqNmV5SzNnQWlJTmRxVDAyOWdyMWMtQjdHN1daUHVXRnozeTlpZU9TcDVNdG1xSW9NTFBwcEV4NUtYWDh1emtBdGRCS0RZbWxSOA?oc=5)
-
----
-
-### [Scientists map 21 million brain cells, create detailed atlas of human brain - India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
 
 ---
 

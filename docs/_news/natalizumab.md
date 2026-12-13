@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>parapsoriasis</li>
-<li class="indication-matched">psoriasis<span class="indication-tag">📰 skin disease</span></li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Scientists use AI to create ‘skin atlas’ in research into conditions | Cambridge News - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
 
@@ -246,16 +246,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEFULUJV
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1RKZ0lJSWZKZFZILTBCMVFhLTRYdFNGTDV1akRDX0RRSXZBUXcyOGNXakNCWVhXcGlTSjdRYlVxUWk2Yk5HWnNNVDFZSk9OdVlFRUVpM3Z2M2ZqRUxBaUxhLTFENnRwWHVuM2FKcUdQajFneUlsWmZhYWtuRHZ2S0pkbzFYX3ZYa2dWdEMwX0VNTmpsSF9IUno0X2JIV2FaTUFSeE1HM0lHTjlEV2plYw?oc=5)
-
----
-
-### [Evening Preference Linked to Inflammatory Skin Disease](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVoyVE9ZejU2OVJjVXhTWVJFaU9PZGRleS1keUxZc2dJZUR3OWdOZGEtRmpKU1NnQkVFX196c00xRVZla2NhRmZCZ2ZRMERPTmJGM1Vsa09sdm8xRUFkczdBUG44cU1Sb205blFVWVpjSjRMM3lCanpZTUNNWVBwcGpLWFE0WWtscG5zQjdIck4tQ2pvZkpTMkctQjk2TXJQ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">skin disease</span>
-
-<span class="news-basis">Link: “skin disease” → predicted indication “psoriasis” (L4)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVoyVE9ZejU2OVJjVXhTWVJFaU9PZGRleS1keUxZc2dJZUR3OWdOZGEtRmpKU1NnQkVFX196c00xRVZla2NhRmZCZ2ZRMERPTmJGM1Vsa09sdm8xRUFkczdBUG44cU1Sb205blFVWVpjSjRMM3lCanpZTUNNWVBwcGpLWFE0WWtscG5zQjdIck4tQ2pvZkpTMkctQjk2TXJQ?oc=5)
 
 ---
 

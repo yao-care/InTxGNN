@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Case Report Describes Suspected Brain Aspergillosis in Child With Influenza A](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWlqQUQ1em5PMmc0QkR1dVZnQ3p5M3lpZld2bEVEbGJENDBGSVdQekRIN2dnc1kxUEM2cTEwd1BkNmtUWndJXzR0U2d2Uk1OVTVTOVFIWGhGVkJoa0pxVlAzakxwTnR6V3pqdUhFTkZXSnB3enM5ak9ndEFQNmt3VG4xY1FiOS1Kb0NOcUxDYk9OMW5na2JkS2FRS2lldDVQYktIaQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWlqQUQ1em5PMmc0QkR1dVZnQ3p5M3lpZld2bEVEbGJENDBGSVdQekRIN2dnc1kxUEM2cTEwd1BkNmtUWndJXzR0U2d2Uk1OVTVTOVFIWGhGVkJoa0pxVlAzakxwTnR6V3pqdUhFTkZXSnB3enM5ak9ndEFQNmt3VG4xY1FiOS1Kb0NOcUxDYk9OMW5na2JkS2FRS2lldDVQYktIaQ?oc=5)
+
+---
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, sinus infections - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1RaU1NhMzFPM1dQbmx6QXAxWE9TZTZ4SE91eUVZZnJ5NVBwaE00RXEzaEJDQlcyTmQzWXJVMDQ2TW9UNnFtN1NKYXA3RXZzd2Z5Y2RLdi03djdUcUtBT2RLaG5FWElRUjh2WjlXYlg1ejNrRzJZNW5wMzFDUmhRekpaT3FTQUJIWnJmMmhiRHBSZ1g3VV9sT0ZrRE1Da2ZrLV9rdy1rYWRORUREQmNQaVJjcG41ZkQxX0paZm4yYw?oc=5)
 

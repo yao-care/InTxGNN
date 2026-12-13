@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
+
+---
+
+### [Diabetic retinopathy: Why do you need an eye test even if you see clearly - India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0TlBkdUtjSU9BZEZKeHhhdE9NY3RRTnJYa2NtQUV1OXdfTl9zQ1BRR040QXV4U252c2JBNEhqTGR0QUdCVjVFVHYxR1FIdHBQRmlIN2JnNDdnazFRZE1ZU05DTlZhd2JzYW1oTTBVZlE2czJyMC1EM0xRZFJDWEtzd1d3RjNQVzlzWm56ZF80MUZEcEZ0cVkwZUF2TjJ4N3NlQmFXNEZhT09JTXNTd2ozb9IBuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0TlBkdUtjSU9BZEZKeHhhdE9NY3RRTnJYa2NtQUV1OXdfTl9zQ1BRR040QXV4U252c2JBNEhqTGR0QUdCVjVFVHYxR1FIdHBQRmlIN2JnNDdnazFRZE1ZU05DTlZhd2JzYW1oTTBVZlE2czJyMC1EM0xRZFJDWEtzd1d3RjNQVzlzWm56ZF80MUZEcEZ0cVkwZUF2TjJ4N3NlQmFXNEZhT09JTXNTd2ozb9IBuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh?oc=5)
+
+---
+
 ### [Diabetes can threaten your eyesight: 10.1 crore Indians are diabetic, 7 warning signs you should not ignore - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNalZ0UjZkTVhlXzJ2SFNkbWtUSVFMMnR3Z0xvSVg2NUN2elVQNzhHYlZUQzJGa3M0VlRzZ0VtY2hPUGRmRmtTYW5BVFRnNnVjRzhGOUpDWHZTNTItd3hKT3luN0hzQWxqMy0tX1hPUHBTWFk5dXI2SUdCT3dwZlYwMmc0MVdobU5QeVhKQnpMQjlTLVZEYTREVUdNLWR5OFN3NUNYNFNER0xzZVdtSWpHV3p4ZEXSAboBQVVfeXFMTm56ZE9MZERCRjZISVg2aTRFV2NyZTROTmdLWERkazVwVERNN2htaGUtNVNZWEdPMnJFZktyS3VSQXdXSE5rZ0dyU1VyTnk0S3RmVklsRlpWbXFYNlMzdFowMGFZSWdqY0ZvZWdaTzVTbjlBZlAyZDl0WlVwQ3ZUYW5zRU9MMlpaZXo3UDNyd2NlNUYzc21FX21RcnJtcFhjNkt5cW9nUWFMZHJ4dURsdEF5TVdMV2QyY2FB?oc=5)
 
 2026-12-12 <span class="news-indication-tag">diabetes</span>
@@ -303,6 +323,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxONDN3
 
 ---
 
+### [Women are the biggest users of GLP-1 drugs, so why is research into their specific health needs lagging behind?](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpdElEaDFCVmtPbVY5cGpWOXhWZzRtRzRXY3J3VHpJRFNqcS1xaEl2Mld3RTgxYm1pRU52TmFJYmppQjVFTUR2Y2JITlluUHBtRmtlbmdKZmF0NDNwYmNJUmNMWFBza2x1WnVWSkl6UVBUd1BfTXYtTzhIVUpJT1FNa1lzSjNxUFlkY2RsUlo3WGktUTlxMEk0bHFSX0RCZTZCSmphWnpvMFdnLTg3S211VC1OS0pLa2Fac0p0ZnVTVFA3MERHUkNVVnVYS3VYdDc2dEh2TGNwdmpRRWZWYU1xR09qRHdzamwxeU5n?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpdElEaDFCVmtPbVY5cGpWOXhWZzRtRzRXY3J3VHpJRFNqcS1xaEl2Mld3RTgxYm1pRU52TmFJYmppQjVFTUR2Y2JITlluUHBtRmtlbmdKZmF0NDNwYmNJUmNMWFBza2x1WnVWSkl6UVBUd1BfTXYtTzhIVUpJT1FNa1lzSjNxUFlkY2RsUlo3WGktUTlxMEk0bHFSX0RCZTZCSmphWnpvMFdnLTg3S211VC1OS0pLa2Fac0p0ZnVTVFA3MERHUkNVVnVYS3VYdDc2dEh2TGNwdmpRRWZWYU1xR09qRHdzamwxeU5n?oc=5)
+
+---
+
 ### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
 
 2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -510,36 +540,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMizgFBVV95cU
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkVVZUs0YlFNTXZYSTZjVkJ3ektueFoxQnhYWndrbWUzb0xOVjdFTkZLcGExSzNjQ2E2ZFNhM05YamZldnRGY2pmQnktQS1XTDFhWHFPS0JnNlNORXV5UG1lSFNscHRzZmd5LVhweWVrRGJaRWJhU2NtQ2Vhb1ZsWkxqOHJFTkU2bC01TGtZM2hMWTNhdkYwMlpJY3pKNkpMMmc1d1JRTHBkS0xBQ0oyWnB5WGYybkdqdnFYcldsTnNrTV9VZ0dTVHFHX0xtZ1RiV3JQRNIB2wFBVV95cUxPLU9kdnlXbzE0MU1vYjFwNWlsbjBBYXFUd05BaUlaTGRzZjB2THMwNWpMZTh4UTVxTkg1U1ZmWG1ybkxXdlhZTUJmZjNCOHNTa2JLYkp6MWRoWXVkRzRfZzl4VHI2aC03cjF0UTVKSXZScHl1eHBKV3YwWU1sQ2xaaFg5YzRPWnZ0aFdZdkFmQlVHTlJxVEJYZ1JpRUtaS1JGVk44OFVwLS1kMjA1RXI0Z0JmS3l2MkhnaU5hbXExbGhpOG9yaEppVFhRb0gtMzI4QWxWRUJvNUlyLTQ?oc=5)
-
----
-
-### [As GLP-1 Therapies Reshape Diabetes Care, Experts Say Nutrition Cannot Be An Afterthought - ETV Bharat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkEtRDJPSlFVdjgwc1puWXpBYzhTSS1OSmZVck85U21jZ19nM2RfWGQyRkYxQmVjenluNEhWYmxSeEEzZEtyajBxcHJRV3RzQVo0SEJXWGtWeWJTTE9mN2xFN1RfcXhVelBTeVljeUl4cWwzNzk1cVZEckNBakxma2JtMFBYRVc4blRQLXZURTB4Smlk0gGaAUFVX3lxTFA5cW1GdHM4TEpMOFRDcHp3S2kzRTNXMWhoeG1BNW02bC1JSnJxcEdCLThsRU1vcE90dGlZVGMwU1hyejZYMzA0X3FOSnBrVE14c013QVFOa256VDRQUGp4WnE0c3FBMUpzYlE3aGpDNmRHb29TRTVKdVRKTTIyekJMMkZsSnRmRlZobS1BWW93T3VVVElHTkVaZFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkEtRDJPSlFVdjgwc1puWXpBYzhTSS1OSmZVck85U21jZ19nM2RfWGQyRkYxQmVjenluNEhWYmxSeEEzZEtyajBxcHJRV3RzQVo0SEJXWGtWeWJTTE9mN2xFN1RfcXhVelBTeVljeUl4cWwzNzk1cVZEckNBakxma2JtMFBYRVc4blRQLXZURTB4Smlk0gGaAUFVX3lxTFA5cW1GdHM4TEpMOFRDcHp3S2kzRTNXMWhoeG1BNW02bC1JSnJxcEdCLThsRU1vcE90dGlZVGMwU1hyejZYMzA0X3FOSnBrVE14c013QVFOa256VDRQUGp4WnE0c3FBMUpzYlE3aGpDNmRHb29TRTVKdVRKTTIyekJMMkZsSnRmRlZobS1BWW93T3VVVElHTkVaZFE?oc=5)
-
----
-
-### [WHO issues first guidelines on Type 1 diabetes in adults: What are they, why do they matter - CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
-
----
-
-### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 ---
 

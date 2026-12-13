@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 
 ## Related News (50)
 
+### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
+
+---
+
 ### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -216,7 +226,7 @@ Source: [KSL](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhud
 
 ### [Pollution Face Is Real: What Toxic Winter Smog Is Quietly Doing to Your Pores and Pigmentation](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
 
-2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">anxiety</span>
+2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span>
 
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
@@ -531,16 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEF
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
----
-
-### [A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
 
 ---
 

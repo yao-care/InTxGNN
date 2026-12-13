@@ -3,7 +3,7 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 20 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 19 articles, 2 related drugs."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Scientists use AI to create ‘skin atlas’ in research into conditions | Cambridge News - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
 
@@ -181,14 +181,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEFULUJV
 2026-11-18
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1RKZ0lJSWZKZFZILTBCMVFhLTRYdFNGTDV1akRDX0RRSXZBUXcyOGNXakNCWVhXcGlTSjdRYlVxUWk2Yk5HWnNNVDFZSk9OdVlFRUVpM3Z2M2ZqRUxBaUxhLTFENnRwWHVuM2FKcUdQajFneUlsWmZhYWtuRHZ2S0pkbzFYX3ZYa2dWdEMwX0VNTmpsSF9IUno0X2JIV2FaTUFSeE1HM0lHTjlEV2plYw?oc=5)
-
----
-
-### [Evening Preference Linked to Inflammatory Skin Disease](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVoyVE9ZejU2OVJjVXhTWVJFaU9PZGRleS1keUxZc2dJZUR3OWdOZGEtRmpKU1NnQkVFX196c00xRVZla2NhRmZCZ2ZRMERPTmJGM1Vsa09sdm8xRUFkczdBUG44cU1Sb205blFVWVpjSjRMM3lCanpZTUNNWVBwcGpLWFE0WWtscG5zQjdIck4tQ2pvZkpTMkctQjk2TXJQ?oc=5)
-
-2026-11-13
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVoyVE9ZejU2OVJjVXhTWVJFaU9PZGRleS1keUxZc2dJZUR3OWdOZGEtRmpKU1NnQkVFX196c00xRVZla2NhRmZCZ2ZRMERPTmJGM1Vsa09sdm8xRUFkczdBUG44cU1Sb205blFVWVpjSjRMM3lCanpZTUNNWVBwcGpLWFE0WWtscG5zQjdIck4tQ2pvZkpTMkctQjk2TXJQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 25 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 26 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Srinivas Chilukuri: Rethinking WPRT in Node-Negative Prostate Cancer](https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0xfWFM3ZDF1OGhaUUk4Q29xem1oclV4emJ0OG5obWlMdjBnbFhjd29lNHRsR1ItUGl1aG9aQVd1N3Z2cHNsbk9XTGVXMkQyOGxza0x3NU9HZFN4cS1PN2lhdmNpYi10VUNGMU5rZXlpcTZUelRsWWRHdWJjbVljRnJB?oc=5)
+
+2026-12-13
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0xfWFM3ZDF1OGhaUUk4Q29xem1oclV4emJ0OG5obWlMdjBnbFhjd29lNHRsR1ItUGl1aG9aQVd1N3Z2cHNsbk9XTGVXMkQyOGxza0x3NU9HZFN4cS1PN2lhdmNpYi10VUNGMU5rZXlpcTZUelRsWWRHdWJjbVljRnJB?oc=5)
+
+---
 
 ### [What breast cancer in the family means for men and prostate cancer screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9WdS1ZSEhudFdHSG1BTzJfT0VBVzNTRW5TZV9EaTFkZE9YSjMtZWVkTzBldDNCUEp6V2hxVjh5cjBIMlR4bGdnaGZZZV8xMTRDOVFNakJDUjQyR1hSVFdPTmZGVXNlRndNckxxck13Uzh3NW04Wm9Yb00tNlA0c05HSkpfb0p1NmtUWk4xQ2NzbWszdVZYRUFxX005ZWFTRmFhOENEdlVNaElhaHo1RUozdw?oc=5)
 

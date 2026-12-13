@@ -51,6 +51,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPc
 
 ---
 
+### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+---
+
 ### [Beyond lung health: How rising AQI levels and air pollution can impact cancer patients and their treatmen - The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95c
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
----
-
-### [Lung cancer’s ‘long middle’ leaves some behind - Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
 
 ---
 

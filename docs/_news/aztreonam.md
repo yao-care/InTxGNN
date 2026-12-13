@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 

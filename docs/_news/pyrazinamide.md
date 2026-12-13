@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
 
@@ -111,6 +111,16 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines - Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
 
 ---
 

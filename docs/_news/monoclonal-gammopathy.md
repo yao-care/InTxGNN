@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "monoclonal gammopathy News"
+title: "MGUS (monoclonal gammopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monoclonal gammopathy. 1 articles, 11 related drugs."
+description: "Health news about MGUS (monoclonal gammopathy). 2 articles, 11 related drugs."
 permalink: /news/monoclonal-gammopathy/
 last_modified_at: 2026-12-13
 ---
 
-# monoclonal gammopathy News
+# MGUS (monoclonal gammopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about monoclonal gammopathy?">
-<strong>monoclonal gammopathy</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
+<p class="key-answer" data-question="What news is there about MGUS (monoclonal gammopathy)?">
+<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “monoclonal gammopathy” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “MGUS” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “monoclonal gammopathy�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+2026-12-13
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 

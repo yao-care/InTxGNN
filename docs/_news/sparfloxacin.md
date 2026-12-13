@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Sparfloxacin?">
-<strong>Sparfloxacin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Sparfloxacin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Sparfloxacin with the latest
 <p><a href="{{ '/drugs/sparfloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
+
+---
 
 ### [A clinical dataset of COVID-19 and other pneumonia patients with respiratory failure treated with helmet continuous positive airway pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
 

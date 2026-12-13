@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Common cold: What actually works for a stuffy nose, scratchy throat and sneezing? Doctors expose popular remedies that may not help - The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 

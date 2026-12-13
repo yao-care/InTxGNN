@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 2 articles, 5 related drugs."
+description: "Health news about common cold. 3 articles, 5 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>common cold</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Common cold: What actually works for a stuffy nose, scratchy throat and sneezing? Doctors expose popular remedies that may not help - The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
+
+2026-12-13
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
+
+---
 
 ### [Influenza, Common Cold Or Something Else? Understanding Winter Respiratory Infections In Children](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
 

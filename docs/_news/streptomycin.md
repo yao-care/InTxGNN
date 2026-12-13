@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
 
@@ -141,6 +141,16 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhyTXM0aWFsSnBuUzMwMEFFYmFiaUhWc3k3am9odXJMam9yUlRHZDhPcnROQk05aklXaU1Ba3AzLUhKSEV1X1BjVWxuSTJSOV85Z1JIb0pBbW5uMUxhYWt4SlhwLTZXMTVGQXZDZU4wRFdTTHB4SVRVWGlMSU1LNEI1M0lKeldzZDI5UzRxd3liSEw1RHE3WkRrVi1ObnVBZzJqbkhhX1RTLWRLNDYxeVVwdWp1NW5x?oc=5)
+
+---
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines - Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
 
 ---
 

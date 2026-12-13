@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amantadine?">
-<strong>Amantadine</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
+<strong>Amantadine</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Amantadine with the latest h
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [New study reveals hidden cause of Parkinson's, offers hope for future treatments - The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
+
+---
 
 ### [How DBS surgery is transforming advanced Parkinson's care - The Week](https://news.google.com/rss/articles/CBMiugFBVV95cUxOelpLSTdGN1NLdDZtQ0l2Q3BHblI1aGtyUTJzNTFmb0xlRmtpcXVYM0l4VjgyeHZwVXY1ZE5TYnlDM08ydEtSa2pYMW4xNGZFQUJEcU9DWXZ1Z29uSmxJMkZOZ2hiTVZaQU85TDB5ZGxmVzRSV0JSaXN0NGFmVWF5NjJMTlF6MmlRT0tmUDRYcG5iRGQ2bE8zdEFoQkJ5bnFTTDJQSGZSakpUY1U3NXg1U3JWTzhLTW9kd1HSAcoBQVVfeXFMT1JPWTY5dFlzNDdIci1qeDR0ajBOM0FWQnlMZHpDazhpd2c3U3k5MEZVdW5pQ2lNWjJFSE13OERsOG04c0lHUTJaNVl0T2EwRVowWm45WGFZQW5HdlExbEdVczVfZHV2UVNxN1VBWjFsRzV3MU40UUxseDFSVUtDWXRMTmFqMUlLQUtQLWM0QXhjUDlKMUh4aHBFOWlZT1NVc2h6cWRKLWI5SGdMTHFiYURzWU5GUml5UmMxRWxWUVVvODFsN1FnYWI4Zw?oc=5)
 

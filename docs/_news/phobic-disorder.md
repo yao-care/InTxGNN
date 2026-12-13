@@ -3,9 +3,9 @@ layout: default
 title: "phobia (phobic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phobia (phobic disorder). 7 articles, 2 related drugs."
+description: "Health news about phobia (phobic disorder). 10 articles, 2 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # phobia (phobic disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about phobia (phobic disorder)?">
-<strong>phobia (phobic disorder)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>phobia (phobic disorder)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “phobia” and lists th
 </ul>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+2026-12-13
+
+Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+---
+
+### [Home of Phobia (2004)](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+2026-12-12
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGJsOFJQZFlkOHNiLXJwcHBoNEs1aTg5YXlvNHhtd3hPUTJZRmh0bVM3X1Etd1lfUjVrLVBWRkpPNUhsOWl0WmdFMHpFRzNYV09IalZGQ0xsb3BIdUxxck1FOGoyVEpwVFZ4N3JwREhxX1RLVmVpVk9TQjBYT0FWLWg2emtpbXpLbHc?oc=5)
+
+---
+
+### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+2026-12-11
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+---
 
 ### [Lily-Rose Depp sparks debate over unusual food phobia](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5)
 

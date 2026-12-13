@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 
@@ -128,6 +128,16 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines - Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
+
+2026-12-08 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
 
 ---
 

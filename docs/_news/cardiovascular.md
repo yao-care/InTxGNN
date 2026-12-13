@@ -32,6 +32,22 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
+
+2026-12-13
+
+Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
+
+---
+
+### [❤️ Heart attack and stroke: signs detectable 30 years earlier?](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJFWFhXUWtPWENMVkZpYksxZFRGb1BlMXk1Z0cwSS13LXMtUF9seHY0WjMzcFlkX1YxZm1wQVdwUHRBSGhfaG5zLVMxTUE0bk40cjFray1BYXVNSGZoamZYMGR0eHNRbEFCcGxRRTZUTTFzUUpVdElnOFJBemg3WWYtWlNZYjR6SS1Daw?oc=5)
+
+2026-12-13
+
+Source: [Techno-Science](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJFWFhXUWtPWENMVkZpYksxZFRGb1BlMXk1Z0cwSS13LXMtUF9seHY0WjMzcFlkX1YxZm1wQVdwUHRBSGhfaG5zLVMxTUE0bk40cjFray1BYXVNSGZoamZYMGR0eHNRbEFCcGxRRTZUTTFzUUpVdElnOFJBemg3WWYtWlNZYjR6SS1Daw?oc=5)
+
+---
+
 ### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
 
 2026-12-12
@@ -45,6 +61,14 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 2026-12-12
 
 Source: [Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
+
+---
+
+### [PIEZO1’s Cardiovascular Effects Shift With Cell Type and Disease Stage](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFEOVF2akVYbEhZeVJTUzBCLTFrLXkzTVZqT0hZYzZFMEJPS2VVcndXUnVEVURGbEtPOFJmTmpwTU1SR3ZLaXU3bkcxd05vSVN1aDVzeE0yczBrS1lYbXo1MHRIdDRwb3BMR3Q5ZDFYUVNrV2wyOS15MTJDUzF3M3Y5Qkpzck04WUQyRXNaZjlPMkctd0hPNld3?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFEOVF2akVYbEhZeVJTUzBCLTFrLXkzTVZqT0hZYzZFMEJPS2VVcndXUnVEVURGbEtPOFJmTmpwTU1SR3ZLaXU3bkcxd05vSVN1aDVzeE0yczBrS1lYbXo1MHRIdDRwb3BMR3Q5ZDFYUVNrV2wyOS15MTJDUzF3M3Y5Qkpzck04WUQyRXNaZjlPMkctd0hPNld3?oc=5)
 
 ---
 
@@ -80,11 +104,27 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVT
 
 ---
 
+### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
+
+2026-12-10
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
+
+---
+
 ### [CardioDiabAI for explainable and calibrated multi-task prediction of heart disease and diabetes from heterogeneous clinical data](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dk1mTTk2c0FlTG1zaUQ0cWUtbFN5X0VRV04zWUNKbXgxb21NMXNod0l6RUFSUk5sbzl5MEpHTWw2Qkw3QVJOcXhJRVNRcVFrNUVVdllDMUNGRF9VUE1J?oc=5)
 
 2026-12-10
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dk1mTTk2c0FlTG1zaUQ0cWUtbFN5X0VRV04zWUNKbXgxb21NMXNod0l6RUFSUk5sbzl5MEpHTWw2Qkw3QVJOcXhJRVNRcVFrNUVVdllDMUNGRF9VUE1J?oc=5)
+
+---
+
+### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
+
+2026-12-10
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
 
 ---
 
@@ -109,6 +149,14 @@ Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lx
 2026-12-10
 
 Source: [South West Londoner](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlNkSThyLVpRTjB5VTE1cHA1YktEQnpuT1p3OHR0RjZVZ0ZTUE1OMFFNbnlBakhab0Jtd3ptYkRReVhPekFCbl95ODk3Z2Rib2dWWGMyaFVOTDFCZ1RtaXFYelRWclA2Y29pUWgwbmVka0I1cjdsaU4yQlQtejRmVldoZDVCZFI0Y1FlTUV4dm5BRlRsa0VxbWtfT1RIWEd6OWZxU20wQXc0aWRpTTRsTmF2VTRVNHQ3VTRmYS1WNlNxZU1Vc1pWekE3MA?oc=5)
+
+---
+
+### [FDA clears Stryker's peripheral IVL system - Cardiovascular Business](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaThkOFM0ZWN5b2lwei1rVnB4Z3hfeHVxcTk5RldKUUoxRFNvQTRidTFOaWgxSml6cThvR0FHcUJqQ29NZzc4aGRvd2ppdlVsRG8zOGVMNXAzSVJkc3g4Xzl3N1BlcEhXcF9wWXQtRVc5UUQxVEJyaEx6ajAtZGVCUzJSV2tFYmJQX3pNRnRSSndxeE5tY2c3eDdFY2V3VmFsTFdWOW5vdVFOOThTU2Rabm00TnU?oc=5)
+
+2026-12-10
+
+Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaThkOFM0ZWN5b2lwei1rVnB4Z3hfeHVxcTk5RldKUUoxRFNvQTRidTFOaWgxSml6cThvR0FHcUJqQ29NZzc4aGRvd2ppdlVsRG8zOGVMNXAzSVJkc3g4Xzl3N1BlcEhXcF9wWXQtRVc5UUQxVEJyaEx6ajAtZGVCUzJSV2tFYmJQX3pNRnRSSndxeE5tY2c3eDdFY2V3VmFsTFdWOW5vdVFOOThTU2Rabm00TnU?oc=5)
 
 ---
 
@@ -197,6 +245,14 @@ Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiz
 2026-12-09
 
 Source: [MedTech Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5)
+
+---
+
+### [‘Rewired’ immunity raises heart disease risk even after treatment of hypertension](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
+
+2026-12-09
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
 
 ---
 
@@ -373,62 +429,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZ
 2026-12-04
 
 Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTY5bVNJV2Q5ZFJxbklid1UweWw2a3NleHo0dWZ4Z2Y4aVYyd0FRWEM1WmE1MWdzc05JNURmX090cnVFVjFZSEh0NW5TN1YwUE9ueHFXTXJmN3lsTTFmdUJyQTVHYWozQnNZS0p0Z0FHcXgzSHA5YTdzZkZlbXhKalJObU5nTWNh?oc=5)
-
----
-
-### [GSK launches phase 3 trial of Shingrix vaccine against cardiovascular events](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5)
-
-2026-12-04
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5)
-
----
-
-### [Blood pressure and cardiovascular risk in non-proteinuric CKD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYzAxNlptOF9CM2dkcU04U2VzZ1NtZHhEb1Q2c2hYLXZQMlVIUVR1R1dpeGJUTkVUajNacHFPcWcxeUhqdVNTMGg4a2tET1lzeXdTLUs4UFRzSkYtN0pj?oc=5)
-
-2026-12-04
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYzAxNlptOF9CM2dkcU04U2VzZ1NtZHhEb1Q2c2hYLXZQMlVIUVR1R1dpeGJUTkVUajNacHFPcWcxeUhqdVNTMGg4a2tET1lzeXdTLUs4UFRzSkYtN0pj?oc=5)
-
----
-
-### [Q&A with Amanda Verma: When pregnancy and heart disease meet - WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
-
-2026-12-03
-
-Source: [WashU Medicine](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWh4a00wNmstejcxMFJ2NWQ3U2ZMQndaV0JrOEs3aWZUYTNxZEs4QVp5b25NY2x5WllqbFdRa0xHNmZxYzBqNWZVVFVGakVHZEprVkQzSUZMR0doekxOUW52UUdESVdzcHdrZDdPeXV1OFlqYTBvdURaRmxtdVdNT0RBZXlPOEhZN3ZlNklvOUpaRmhmdEE?oc=5)
-
----
-
-### [FDA approves Boston Scientific’s coronary IVL catheter - Cardiovascular Business](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVBOTXphUTB5TlhGRnZoZkI3ZnFvWWlwcTFBVkFJcE5TeksxTml3dHkyZXoxbG5vdXhRU0lMMGUzUXFKNlA4MzZZaHlTMUNWc2dRNWxhV0xzeDlYMVNXcUFaZHNVUkpQd3FieGdhbEhtM2hRUTRrZUtQVWE0ZnlONzB3bjFCaWRteS1YNklPZjFvTlRsSVFUMVp2RjRtUk94OWx6TzFsQTNNeC1peVVIYlRUcmpmM0NOVndKNTM0eDBYYlpTcDNMUG5R?oc=5)
-
-2026-12-03
-
-Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVBOTXphUTB5TlhGRnZoZkI3ZnFvWWlwcTFBVkFJcE5TeksxTml3dHkyZXoxbG5vdXhRU0lMMGUzUXFKNlA4MzZZaHlTMUNWc2dRNWxhV0xzeDlYMVNXcUFaZHNVUkpQd3FieGdhbEhtM2hRUTRrZUtQVWE0ZnlONzB3bjFCaWRteS1YNklPZjFvTlRsSVFUMVp2RjRtUk94OWx6TzFsQTNNeC1peVVIYlRUcmpmM0NOVndKNTM0eDBYYlpTcDNMUG5R?oc=5)
-
----
-
-### [Lexicon Pharmaceuticals to Participate in the 23rd Global Cardiovascular Clinical Trialists (CVCT) Forum - The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
-
-2026-12-03
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMijAJBVV95cUxOeUYycHFqZUJPLXhFV0xGVjA0bkZoWEp0WGNET0hBdE4wZ1h1dW1QY3BoZ0NXdEluRVZ0R1lLLW9SWWtOZUFINDR4ZWh2Sk1hOWZWWVNsZDBtdFk3NTNVMFlCdlBwMF9tbHl1aXhzTmhiQVAyRkN3TzhuQ01rMGJKTTNDaGdmZ0VGYVQzTTJWcnpqSE1idFpqSklHbl9EUXF5dmRUQWhFdGh4M0F2SXI0ckczTVFRRHV3OHAtUG56RHNiVEFJcnhTNGxZdVNBcUpCVjNrOXNkNUZhTWVmU05tbEoxTzVfa1VWaWg0Zmszc19MT21zRXFDNV9KTkFvQUJFcDJmSWd0bVo0TDdT0gGMAkFVX3lxTE55RjJwcWplQk8teEVXTEZWMDRuRmhYSnRYY0RPSEF0TjBnWHV1bVBjcGhnQ1d0SW5FVnRHWUstb1JZa05lQUg0NHhlaHZKTWE5ZlZZU2xkMG10WTc1M1UwWUJ2UHAwX21seXVpeHNOaGJBUDJGQ3dPOG5DTWswYkpNM0NoZ2ZnRUZhVDNNMlZyempITWJ0WmpKSUduX0RRcXl2ZFRBaEV0aHgzQXZJcjRyRzNNUVFEdXc4cC1QbnpEc2JUQUlyeFM0bFl1U0FxSkJWM2s5c2Q1RmFNZWZTTm1sSjFPNV9rVVZpaDRmazNzX0xPbXNFcUM1X0pOQW9BQkVwMmZJZ3RtWjRMN1M?oc=5)
-
----
-
-### [Pre-eclampsia doubles risk of serious cardiovascular events, study finds - FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
-
-2026-12-03
-
-Source: [FemTech World](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFlWd0FHcm5hNXRvdDIyMUkteGZ2TDhETC1ZZ2htYWNjMHRudFY1OFdhSTNoekRpUV9BWDFXZnhKaWFqcGJJU3FQRW9RT1FfeEM2RmJ2MVhfUTBfYlVFSDNNQU5fWFFKWnpTSGJqXzd5VDZBZS1aV01zWm5YaS05cC1VRE9LODNEUl96NHpSakI1TW1Va1NCY0ttT2lxN2VjYWxuLVhoUXdWY0NReEJpei1lU29OUGxkcFFHX0ljcnc?oc=5)
-
----
-
-### [Pregnancy Hypertension Raises Risk of Heart Disease and Stroke - Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
-
-2026-12-03
-
-Source: [Greek City Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGlMTEh0bG5vS2F0aEw2SE0yY1E1ckIzRVFiVzlTMEd0clFIOUZjNGg0QUVEalNNV0o2clg2SHROWVJlcXFwNTE3VDZYbXNHY3BLTlBQRHdRTlVPOFR4U3NiOFNnRkd6VnUxUURoV3cteVB1OVpKRFJPcFNsM1hfSjk4b25IMTBvM3Nvbk4tNXdBNVpfdEVhTWFsaDJQWHpSaUxv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Chlorpromazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorpromazine?">
-<strong>Chlorpromazine</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Chlorpromazine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 <p><a href="{{ '/drugs/chlorpromazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (4)
 
 ### [Wife had disability group III and a mental disorder, but the Military Medical Commission refused the husband a deferment: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeWR4MFhObXRpT1Nud2ItbkMzSlhmbGp3WlZxUG8ybXVNRlZTbzlaazh2Qy1RbndjN2Y5ZElEQktNYUJsM1dRZXRPX2pvdzM0VkJMNG9wYnBSQ1YydTg1cEN2U3ZSWk9kV1dDUFRJQnp6REdVb2tkcG5Xcm5GYk9uSWVDdTMwS1ZuZUd5Y3NQeVBsOE5Ba2llbmlla2h5WmZzUWZoUUE3a3doVTN6NDRDWXBTVzVQQzdXXzhiTWlkX0dqbDlZMGlxd2hneDFDbU1NanNvUDd6MlFVNmJyUHNUcDZPWVhVZlBTWkhvUW9vVFhSSldEbi1n?oc=5)
 
@@ -80,36 +80,6 @@ Source: [Science|Business](https://news.google.com/rss/articles/CBMiqAFBVV95cUxO
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Science|Business](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUF2N2NzcmE3VkU2Nkk5SEo2SUZRUFZaTEpyS0FrOFA5TDJSSmRZOFZjMTlxN2pBTTVkM2VPMkJyMG5iZkljd2NzQVBjZEh2LWV6eVRLUF81cFZSTVFZaVByd2RqT1ZJR3JqNmV5SzNnQWlJTmRxVDAyOWdyMWMtQjdHN1daUHVXRnozeTlpZU9TcDVNdG1xSW9NTFBwcEV4NUtYWDh1emtBdGRCS0RZbWxSOA?oc=5)
-
----
-
-### [Scientists map 21 million brain cells, create detailed atlas of human brain - India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDhwem43WmY2ZmFoQ0ZXM2oybVlIekphWGxwNU83NTFOQWMzc3dJa0l4Z2xoY01VX0FhQTg4ZmhFZDFoTDY3ak9wZzdoNlVmSk1uaWFGVldXcTM0ZWwzRFJEdjg1RnB2RlBvNWx0anozNkRad1VYYzZIU1ZfVzNZWmR1dnladmFJai1KRUdKQmRHaUxfN2x1blhuOUdrZWEwUEQwNUQ1NU1CM3BqQTBrWXF6MHZJMVlLZnc4eVRVcXFONGlRc01LOVlTYXg1QdIB0wFBVV95cUxPMW85eU9VQklhTWl5VnB5Y1k5X1JmNG93QnlJc19NcHNHREx3V1ZMODh5YXg2dkRTYmxZQk9MZkZLOEQwa1E2YlZKX18tY2pfaUQ0bjQ3S1BpSU8yaFVpN3d6Q3RQaUZGNnVpTmRTZ2xUOThGc2M4cUw1WXlLZHNmYWlIVXJDeWpuTWZqWUlVelJzRlNKWUV2YVprNm1LZTFjWEdCV0ZaUWcwdXpKQzFLUlpibGdsaXk3SlRMQmZFaEdWZ3JQRU1Rc0xBbTcyQU5ub1dv?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [DD India](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhPVFJBbzRCWkZGcFFCdjJJWVVBenpLOFNZZGpvYnh6aXM3VnRQUW5HS3k0ZTZweXBxd2FWelJaSTNCM3JITllxcHl4Q2d5UWtBQ01wa1M4RExMWm5RWmdnV18wTnUtaUpYZk1CWDRoNnkzUDZSaHFwVjNfemdBZjZSaFlwMlRoMTU5WmpVSVJLN0RRWHZvU2lvVFFWNXhodEVJ?oc=5)
-
----
-
-### [Scientists develop smarter version of existing Parkinson’s gene therapy - DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
-
-2026-11-13 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJwOUtYY19WUHp1YzhYUFJQbXJyTkN3YVBLRmkwdTMxVkRqR1VUYnJxUnlCdDZNbWI3bnh3QnFHa0NfVjN5cDFIZkRfeHM4U3NlU2J1OWhldEd0V2t3ZzVCWWFsZW81bW9CLThxRUdERHk3LXZrZ2Z4YzBlUERhTks5TDEtUzJuWjZpODl2bVpqVGZIU19rWnRmWEQ?oc=5)
 
 ---
 
