@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 32 articles, 4 related drugs."
+description: "Health news about malaria. 34 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>34 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,29 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [World Health Organization’s Report on Global Malaria Disease - Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
+
+2026-12-12
+
+Source: [Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
+
+### [Insecticide resistance profiles of malaria vectors: Evidence to inform vector control in eight endemic states of India](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
+
+2026-12-11
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cefprozil News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 </div>
 
 ## Related News (20)
+
+### [A clinical dataset of COVID-19 and other pneumonia patients with respiratory failure treated with helmet continuous positive airway pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+---
 
 ### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0hBWG5tcXpYUEVyMHowTEgwVWpGNWtDc3gwVEdxMi1XZWN5aUZuRDZLNGljOXR5QnR2VVFLNEVYeEhHWXdOSG5XUjdnVU50b180UjRJbDh2V3ZCZVRhZVplV2FHSXpoMGtnemt2Tm53UnJQbTBHNjd2dTBZaEFzaWlMZ0xKSzJRenQ1SjhkUm92MXo1X1BmU2VUdllNQ0JfUjRVREYtVnIweFVtMU5Zcm5oOUhCb0pOSkt4ekJBbUp6TEZPTmpBTlo0R2FEWmlXNUdobEFVV0ZkcjN1RGZQbVkwbXFSVTZZZGNUeE9XRlJpWDE2VTR3dHlRVGZlaU5mUWZnMHZIcGMwZGdENjk5b1hEb2gwMWhoV090WnhONnd1U2RlQmw4aVl6Vk9DYUEtcXFXb0JleGk1dV9uTFlveGljUHI5bFZLXzI4UXAxRDVTX1ZacDRXMEFoM0cwNExn?oc=5)
 
@@ -231,16 +241,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOM
 <span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
-
----
-
-### [World Pneumonia Day: Why early detection and medical access matter at sea](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRGWkxwbEdvRUdTRGo3QXJ4OVZZQWVXcm9hMzJfanRhSlBoS2lrSjJjcHdHV0MtMngxZlMxZUlXcDBsSmZ0RXd3QjhkMFRHR28tT2dieDFlWHgtOFRneVU3eEp1OWZ2TE9EcUVXQW9qVFJrRFVONGZWY0Z4aWp0NW5IT3FRNk0ySzVPclJLTXIxQXVQNllIRTk0LVF6bjh3?oc=5)
-
-2026-11-12 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
-
-Source: [safety4sea](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRGWkxwbEdvRUdTRGo3QXJ4OVZZQWVXcm9hMzJfanRhSlBoS2lrSjJjcHdHV0MtMngxZlMxZUlXcDBsSmZ0RXd3QjhkMFRHR28tT2dieDFlWHgtOFRneVU3eEp1OWZ2TE9EcUVXQW9qVFJrRFVONGZWY0Z4aWp0NW5IT3FRNk0ySzVPclJLTXIxQXVQNllIRTk0LVF6bjh3?oc=5)
 
 ---
 

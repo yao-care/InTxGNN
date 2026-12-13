@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Abbott launches next-generation Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUC0wS2VoRm1NNXN3ODdNeF9IUzUtOGp5aVZ4Z25DNTNpeDh2TzhrYnVwYVp0TnRtd1FFVGVlTm5rZF9mVVVNS2hhRFR6LUpKdmxRR1Y3NmVYNjlYbnUyN0ZycGdJdDRkb09qOW1qV1BYMU9QUEQ2Q3FRTk9na25HV3dMV1VHSHBBQ0ZXLWtCV1VGb2EtenAtZ044QW8zRFJnOWcyLTdpdHNZVWt4bnQxQ1EtOFkzUGxwMTN3bFMzdWhJc0UxbzV1bnVkeVp2Y1U5TERNX2NKRDlQajdTeDRuRTB1Z05nNG5XX1N0SE1QVHBndUhqSmRLcDhGcDMtZm5xZWlIVGdR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUC0wS2VoRm1NNXN3ODdNeF9IUzUtOGp5aVZ4Z25DNTNpeDh2TzhrYnVwYVp0TnRtd1FFVGVlTm5rZF9mVVVNS2hhRFR6LUpKdmxRR1Y3NmVYNjlYbnUyN0ZycGdJdDRkb09qOW1qV1BYMU9QUEQ2Q3FRTk9na25HV3dMV1VHSHBBQ0ZXLWtCV1VGb2EtenAtZ044QW8zRFJnOWcyLTdpdHNZVWt4bnQxQ1EtOFkzUGxwMTN3bFMzdWhJc0UxbzV1bnVkeVp2Y1U5TERNX2NKRDlQajdTeDRuRTB1Z05nNG5XX1N0SE1QVHBndUhqSmRLcDhGcDMtZm5xZWlIVGdR?oc=5)
+
+---
 
 ### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tuberculosis. 18 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # tuberculosis News
@@ -38,7 +38,7 @@ This page brings together the latest health news about “tuberculosis” and li
 
 ### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
 
-2026-12-11
+2026-12-12
 
 Source: [News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
 

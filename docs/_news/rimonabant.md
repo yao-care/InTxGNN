@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Rimonabant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>35 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,107 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (35)
+
+### [Jitendra Singh calls for scientific and collective action to tackle India’s growing obesity epidemic - DD News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVBxemxDVUNOWFE3TDczU2NnOUtUNm83QUh2dU04SnI4TkVtdUJGVnhpOG9mNzdrRDNCUWt2eTY5NmZKZ0lYa2YzWXNCRm5NcDJQVndtejZnR2RWbmJYaDdVeTVtbGVibTNZQ1lpRjRpSkZSVEl4ZFlOazR6UXZjN2NfRzdHS1ZLZWVPcHlQOVhPejlRTlhRdGx5Rzl4anRwdXdCek5HYnVMUmQtdktsRVdQaVdrN29tc1U1MnhvZi01SEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVBxemxDVUNOWFE3TDczU2NnOUtUNm83QUh2dU04SnI4TkVtdUJGVnhpOG9mNzdrRDNCUWt2eTY5NmZKZ0lYa2YzWXNCRm5NcDJQVndtejZnR2RWbmJYaDdVeTVtbGVibTNZQ1lpRjRpSkZSVEl4ZFlOazR6UXZjN2NfRzdHS1ZLZWVPcHlQOVhPejlRTlhRdGx5Rzl4anRwdXdCek5HYnVMUmQtdktsRVdQaVdrN29tc1U1MnhvZi01SEE?oc=5)
+
+---
+
+### [Union minister Jitendra Singh calls for collective effort to control India’s ‘obesity epidemic’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGUzWTlpWTNlUlVfNm83b0hOUlV6UllTS1dpUXJhWlhmQ0ZYY3lkV1ZlNjNpdWF4VnFPMDlEWmI2VVZDZU9nQjZoU2hReGRKenF3QkIyUHlzRS1XWDFraGg3YVJjaDR1UUtrbjdRXy1hNjJ2T3M5cllPNTVCY2VqWlA2amxaaGp2dmlVbG9LMFJBaU5KX2RZZ2laLUZZS184NWtfSjdDNUJCQ2J2TksxdjB0Q0RGSWN0UXRGYXFPY0gyS2dQUnfSAcsBQVVfeXFMT3p0dEQ0QnE2Q3BSajZvM29EQnd4ZnpzdUw0RlJjNVFQRlNXZ3h1TUNWUEtrRjM5LWhnbWJCanV3VUxLVEh3bzhQWUxzQTY3aTA0UWJsWGU2aHYtNzlYY2VsbTdrSkFCV3JWNVBsSVNOUldpUzB3Wlo4S2V2dC03UlM4U1J5ZHRKS2ZkOUJuY0trcXBLOVdfT0s5QXk2TkxRcllTMnEtUWZtcGZiMlNJVDJ4S1pFSG5VTGNGMTVPWlZZUldtRlZnUkNnWEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGUzWTlpWTNlUlVfNm83b0hOUlV6UllTS1dpUXJhWlhmQ0ZYY3lkV1ZlNjNpdWF4VnFPMDlEWmI2VVZDZU9nQjZoU2hReGRKenF3QkIyUHlzRS1XWDFraGg3YVJjaDR1UUtrbjdRXy1hNjJ2T3M5cllPNTVCY2VqWlA2amxaaGp2dmlVbG9LMFJBaU5KX2RZZ2laLUZZS184NWtfSjdDNUJCQ2J2TksxdjB0Q0RGSWN0UXRGYXFPY0gyS2dQUnfSAcsBQVVfeXFMT3p0dEQ0QnE2Q3BSajZvM29EQnd4ZnpzdUw0RlJjNVFQRlNXZ3h1TUNWUEtrRjM5LWhnbWJCanV3VUxLVEh3bzhQWUxzQTY3aTA0UWJsWGU2aHYtNzlYY2VsbTdrSkFCV3JWNVBsSVNOUldpUzB3Wlo4S2V2dC03UlM4U1J5ZHRKS2ZkOUJuY0trcXBLOVdfT0s5QXk2TkxRcllTMnEtUWZtcGZiMlNJVDJ4S1pFSG5VTGNGMTVPWlZZUldtRlZnUkNnWEE?oc=5)
+
+---
+
+### [Cost-utility analysis of adding a digital intervention to health behavior counseling to prevent childhood obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
+
+---
+
+### [Born by C-section – bound for obesity?](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
+
+---
+
+### [GLP-1 Receptor Agonists May Complement CPAP in Obesity-Related Sleep Apnea: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5hOG5Xb0dsQ1FKcjU5ZDdVT3REeDlqcmlmcTZTMGNnWnNZMXVwUTNTMHcteHQ0Q1VidjdzVi01azQ0N3RGSTNkdEh3blZPdEhIREY4U2hWOUt1SG5pUnRzYWJkNDdzMVNvQjlLb2pqRGE3LXZBQnpOQTdTVVN6ZGlobDVuUU9sTkdpUmpNYm1Ec1l6WUdON2o4c3FSUDNyX1dKXy1RWWwtUDVfUXNhQ3pjQ1o3em44akNyYWMxa1JVVFBEc0dtbG96ckxQVXFUdnc3dGQxbThOb0XSAeABQVVfeXFMUGJub0tBamRoMzVkeFhlSmhFakI2Ry1uWXRsNll5eHkwcGEtcnN5OGk3bm9NbzRDR2tFbjdtRTk4c00yY1dJTEMyQ3dBU0MxSnNfeHY1akExMUliZ0dtV3gyUkgtM1QtdVVqTWkyS0VRaUZrNWZlcnJmd3lub2N4U01XTERYaTJrWFg4aVdqM3FEOV8yR0ZUemVIeUhBeFVwbWlIemhYbDlESXVLSWplVlNQMUs5MDZTZUFjZ000Ql8ycF9HRVYtWmRIWlhkWWd5OVlrSDNSMXJJdHltUGRBME8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5hOG5Xb0dsQ1FKcjU5ZDdVT3REeDlqcmlmcTZTMGNnWnNZMXVwUTNTMHcteHQ0Q1VidjdzVi01azQ0N3RGSTNkdEh3blZPdEhIREY4U2hWOUt1SG5pUnRzYWJkNDdzMVNvQjlLb2pqRGE3LXZBQnpOQTdTVVN6ZGlobDVuUU9sTkdpUmpNYm1Ec1l6WUdON2o4c3FSUDNyX1dKXy1RWWwtUDVfUXNhQ3pjQ1o3em44akNyYWMxa1JVVFBEc0dtbG96ckxQVXFUdnc3dGQxbThOb0XSAeABQVVfeXFMUGJub0tBamRoMzVkeFhlSmhFakI2Ry1uWXRsNll5eHkwcGEtcnN5OGk3bm9NbzRDR2tFbjdtRTk4c00yY1dJTEMyQ3dBU0MxSnNfeHY1akExMUliZ0dtV3gyUkgtM1QtdVVqTWkyS0VRaUZrNWZlcnJmd3lub2N4U01XTERYaTJrWFg4aVdqM3FEOV8yR0ZUemVIeUhBeFVwbWlIemhYbDlESXVLSWplVlNQMUs5MDZTZUFjZ000Ql8ycF9HRVYtWmRIWlhkWWd5OVlrSDNSMXJJdHltUGRBME8?oc=5)
+
+---
+
+### [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
+
+---
+
+### [How to Help Patients With Obesity Navigate Plateaus and Weight Regain - Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
+
+---
+
+### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+---
+
+### [How Social Media May Contribute to Obesity Risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGhRWDlpdW1TQXB2NG54WE5pSExXbm91MEY2VFBCWFJ2WHVJN3BDU0VNV3Q0Rk8zNVVTQU5FUGJGWW5Jd3Y2QnZBcUQ1WUNVT3k5S0ZFZlZvY1YwVE00VmZPZXVaTVRqZ1Q0NWlfTUFoZWI1Z25ac1V0Q1luS0xpWGFnYjIxM25yM1l1ZzQ2MVZkMTA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [HealthCentral](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGhRWDlpdW1TQXB2NG54WE5pSExXbm91MEY2VFBCWFJ2WHVJN3BDU0VNV3Q0Rk8zNVVTQU5FUGJGWW5Jd3Y2QnZBcUQ1WUNVT3k5S0ZFZlZvY1YwVE00VmZPZXVaTVRqZ1Q0NWlfTUFoZWI1Z25ac1V0Q1luS0xpWGFnYjIxM25yM1l1ZzQ2MVZkMTA?oc=5)
+
+---
+
+### [Trends in healthy weight prevalence among adults in Chongqing, China, 2013–2023: findings from four consecutive representative cross-sectional surveys | International Journal of Obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bEFOTk5EaFR3cjFteWJyY3FrQWplZ0NFQlcteXZUSks3NU9lQk5jeGRHcDgyRC1oamFZNDQ5YVczSWRYalJKcFpoTVdJb1JWcVF3cDRoZDJVSU42Y0dr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bEFOTk5EaFR3cjFteWJyY3FrQWplZ0NFQlcteXZUSks3NU9lQk5jeGRHcDgyRC1oamFZNDQ5YVczSWRYalJKcFpoTVdJb1JWcVF3cDRoZDJVSU42Y0dr?oc=5)
+
+---
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
 
@@ -68,6 +168,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cU
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
+
+---
+
+### [Krystal Biotech stock initiated at Overweight by JPMorgan on Vyjuvek growth](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzBoVHpVRU5UTUstdFd6bFNOMkF2STNFNl9oSnIzYkRMRk1nbm1JaHZJd1pNbHR5ZlVOWEpuTjRtS2xSdTJ5VkVoUU1sNXM4MGpTcjBFelhDWFIwdmF4TDE1a1ljRWdCT0FpNXVmM3UtZ3poUG90eFp3MmN1QU83NlNLNENSc0VnbGFkejFUTVZNbnNaRXVzYU9lUGVfN0JGX2x0TFh6QUREQVUtTkl1V3JKcnlNQkhrVDVDa1hHaUNob1p2bVppVUNSQUZ6MFVv?oc=5)
+
+2026-12-08 <span class="news-indication-tag">overweight</span>
+
+<span class="news-basis">Link: “overweight” → original (approved) indication</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzBoVHpVRU5UTUstdFd6bFNOMkF2STNFNl9oSnIzYkRMRk1nbm1JaHZJd1pNbHR5ZlVOWEpuTjRtS2xSdTJ5VkVoUU1sNXM4MGpTcjBFelhDWFIwdmF4TDE1a1ljRWdCT0FpNXVmM3UtZ3poUG90eFp3MmN1QU83NlNLNENSc0VnbGFkejFUTVZNbnNaRXVzYU9lUGVfN0JGX2x0TFh6QUREQVUtTkl1V3JKcnlNQkhrVDVDa1hHaUNob1p2bVppVUNSQUZ6MFVv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Health experts call for early intervention to combat substance abuse - Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → original (approved) indication</span>
+
+Source: [Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
+
+---
 
 ### [Police arrest 43 over drug abuse in Yobe - Daily Trust](https://news.google.com/rss/articles/CBMickFVX3lxTE84UGs1SlJyUDRLVE9vUkszSUN0VlRqcXRWdkNSMDhuRXhUTjdpaFNCNzJvNTZrWWJidXZ3aTFNWWgxc0tMZlBaVU1HcDB1QldMalFIdDBGSXZpeTBvczl5emtmencweEczeS1lUnRvWUc2UQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Daunorubicin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 </div>
 
 ## Related News (50)
+
+### [Beyond lung health: How rising AQI levels and air pollution can impact cancer patients and their treatmen - The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
+
+---
 
 ### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
 
@@ -171,6 +181,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXg2R3E5aVM2bjR6TjRpeGdjYWxGdEtDQTFFNDR5a3pVU2cxYXE2RlU5cFFLMHR5V3Y4d0ozVzA4d2duUUNKQlQ5UXowNXdVSUhBdE9wQVQtMHBoQUpjZHRCREROX2ZDakRoWlJhS0hTRFgzOTlZVkROM01VcjlMSVFpV1ZWTVJ3UUlrTTNNX201cXIzRzRTN1RoUlNYUlZhUHNzVzFkbmx5bjA?oc=5)
+
+---
+
+### [Lung Cancer Screening Uptake Remains Stalled at 18%](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkNkS2l5WDkwbzc5UUQ1LXNvTmR3bzI1eFl0cHZBdDVWcE8tcHJBbE41WXQ3Z3BDTXAyWG1JT0pfTklIamxoc1JzY3pQeVFQMEdfZDVEN0dTdDl1LU9zNVU4bU1TMHhXSFYtZlRLNWItUDItc3Z3aWlsa0MzSnRfV1hVS2dHVjNfNzd3UVBicDdTckJta2lvaXA3TQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkNkS2l5WDkwbzc5UUQ1LXNvTmR3bzI1eFl0cHZBdDVWcE8tcHJBbE41WXQ3Z3BDTXAyWG1JT0pfTklIamxoc1JzY3pQeVFQMEdfZDVEN0dTdDl1LU9zNVU4bU1TMHhXSFYtZlRLNWItUDItc3Z3aWlsa0MzSnRfV1hVS2dHVjNfNzd3UVBicDdTckJta2lvaXA3TQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTD
 <span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “blood cancer” → original (approved) indication</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3Foc3F3eXhKd29FUWpqc2tvSjgwUkJIWHllcUdvcFp4WWtQcUpqQ0hKTlNJaEtWX2NrX3ZUS2tMd2dsZ3FhREtqekJUeWVwSmtHYWs5bE5zUW5HSEw3c0RFVXFaQ2RuRGF4TVFySU5VYzlVN1ZfS0VqaGpKSVI1cDVoeS1qakXSAYwBQVVfeXFMTm9sR3lNUkxDUU1aZHlqNHFReTRaMVJEcXJ2SEsyeTFMRnVWYTMzQXVaY3FlaUw2RHVzNUZRV0VHTUhNa1p6MGtvQlpGNkdwYlZpeG9ENEhKYlJRd1hqMlhKdE5kWEVJdXNZckFUODRDd1RBdFBxLTlkTk5fNjdVRTE1ZWh5NkdzRE5SaFk?oc=5)
-
----
-
-### [From lung cancer in non-smokers to rising breast cancer deaths: South India's cancer profile is changing - The South First](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0Q3dDVnSF9Pd0g0cmhqV0k1dk5YTW5jcHhZQjNGZkRMeUhOOGdudTRYdW83dUM2Z0c4LVVHZUUwSWcxbXJoUXBkMHBhbkRqTDlwM1VSQ2FhbUxMbW55ZUZIN0NGdjNxb3ZjZ0gtQ0NxUWdEcnlqWXAxczl1ektialN6Y1NSMFFWZ2RXcTF4Y0I5d09uaU9jNUJGSWdlM0t1M0ticzNjYTlKR3l6clJTS3RHVUxCdWJRNkdtcEdTRXVLSzVYTUJfQzM5UEtPZzBuREE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0Q3dDVnSF9Pd0g0cmhqV0k1dk5YTW5jcHhZQjNGZkRMeUhOOGdudTRYdW83dUM2Z0c4LVVHZUUwSWcxbXJoUXBkMHBhbkRqTDlwM1VSQ2FhbUxMbW55ZUZIN0NGdjNxb3ZjZ0gtQ0NxUWdEcnlqWXAxczl1ektialN6Y1NSMFFWZ2RXcTF4Y0I5d09uaU9jNUJGSWdlM0t1M0ticzNjYTlKR3l6clJTS3RHVUxCdWJRNkdtcEdTRXVLSzVYTUJfQzM5UEtPZzBuREE?oc=5)
-
----
-
-### [How air pollution contributes to lung cancer even in people who have never smoked](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhYYW43bjg5S0xta1VoQ25XRlg2VGNwVGJjS1UzZENVMS1UY01YUTFuTDZhRzBIcW80S0tUY3F2MFlQM3UwcWhkVy1iNnVKN0s2RVhJNUJaN2FtMVpKVzNCVGNqOVRmMWxWaGozZ084X0RNSHl3UFZWSDdBT05DcVpUNl9uWlhwMENYRlBpZ1VEVjZhM2c0R3ptSlEzUFppSUtRMFJuZGlDSUN0eUFTWXFqbEZUU1k?oc=5)
-
-2026-11-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhYYW43bjg5S0xta1VoQ25XRlg2VGNwVGJjS1UzZENVMS1UY01YUTFuTDZhRzBIcW80S0tUY3F2MFlQM3UwcWhkVy1iNnVKN0s2RVhJNUJaN2FtMVpKVzNCVGNqOVRmMWxWaGozZ084X0RNSHl3UFZWSDdBT05DcVpUNl9uWlhwMENYRlBpZ1VEVjZhM2c0R3ptSlEzUFppSUtRMFJuZGlDSUN0eUFTWXFqbEZUU1k?oc=5)
 
 ---
 

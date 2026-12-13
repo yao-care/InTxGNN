@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 19 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 20 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
 
@@ -101,6 +101,14 @@ Source: [TAPinto](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX
 2026-12-09
 
 Source: [Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk94dk5maUtXdk9TcThsV1h0dXoxRkpTZkxSQ2xCcl9jY3dMbHl6ZkFuM2RoaDNmZzJJNWJ3N2ZDb3RuakxnY0d2VVM4YUoyWkFuS3RPVk5sOU5jSVo0cjRzejd5endrdHFlUllIcXFkenJ3bXRTQ1R5cUhwUDdRX0xCdUZINldoeU4yVFp6Q1V0Mk5VZ0tZNmhQYjByM25ydjJ5YzQ0ODB0em8yWHY5SzdDdWVBQVU?oc=5)
+
+---
+
+### [Experts warn against demonising all processed foods](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS29seUp1bjRGRU1LeTE5cU1rOWdTX1hEZUtRRmdHNTF2aks1Rl9YTFUxTXB3NGZCcE14cGtmZlpGSDd4Mm5ISTBuWGlBY2NnOHAxcGpBcE1YWU9iN183ODYwLVlya2tTWm9wN1JUOUJsdFNfMVoxbnZoWFZ3eW9BWkowbHRtaS1MTDZKb09IU0hWMXBvcWVxTEQyRzBFanZmNkVQLUF4Q2VCMVU?oc=5)
+
+2026-12-09
+
+Source: [FoodNavigator.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS29seUp1bjRGRU1LeTE5cU1rOWdTX1hEZUtRRmdHNTF2aks1Rl9YTFUxTXB3NGZCcE14cGtmZlpGSDd4Mm5ISTBuWGlBY2NnOHAxcGpBcE1YWU9iN183ODYwLVlya2tTWm9wN1JUOUJsdFNfMVoxbnZoWFZ3eW9BWkowbHRtaS1MTDZKb09IU0hWMXBvcWVxTEQyRzBFanZmNkVQLUF4Q2VCMVU?oc=5)
 
 ---
 

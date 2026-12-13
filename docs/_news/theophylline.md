@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [New COVID-19 strain PJ.2.1 spreads across Europe as patients report severe sore throat like swallowing a blade - UkrMedia News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTVBTHVGMnBtOVNfSkxrMmgxaVpkWi1UZlBrMEtNWmx1YlUwTzNrbjgyajREcEYtblJXbXNGTEJDcTdDS1RBNGlMRTlfWDh2aVFzVklVNk5UQmk4WmVQdEVCSmxJSlJxeFotREMxSGwyNy1pWGxOak0tRW42UExMYy1kUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [UkrMedia News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTVBTHVGMnBtOVNfSkxrMmgxaVpkWi1UZlBrMEtNWmx1YlUwTzNrbjgyajREcEYtblJXbXNGTEJDcTdDS1RBNGlMRTlfWDh2aVFzVklVNk5UQmk4WmVQdEVCSmxJSlJxeFotREMxSGwyNy1pWGxOak0tRW42UExMYy1kUQ?oc=5)
+
+---
+
+### [Full text: Does an innovative approach to inhalation therapy in asthma and chronic obstructive pulmonary disease translate into clinical benefits? An analysis of data on ease of use, patient preferences, and error rates in the handling of the Spiromax® inhaler b](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
+
+---
 
 ### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5)
 

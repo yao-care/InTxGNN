@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [New COVID-19 strain PJ.2.1 spreads across Europe as patients report severe sore throat like swallowing a blade - UkrMedia News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTVBTHVGMnBtOVNfSkxrMmgxaVpkWi1UZlBrMEtNWmx1YlUwTzNrbjgyajREcEYtblJXbXNGTEJDcTdDS1RBNGlMRTlfWDh2aVFzVklVNk5UQmk4WmVQdEVCSmxJSlJxeFotREMxSGwyNy1pWGxOak0tRW42UExMYy1kUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [UkrMedia News](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTVBTHVGMnBtOVNfSkxrMmgxaVpkWi1UZlBrMEtNWmx1YlUwTzNrbjgyajREcEYtblJXbXNGTEJDcTdDS1RBNGlMRTlfWDh2aVFzVklVNk5UQmk4WmVQdEVCSmxJSlJxeFotREMxSGwyNy1pWGxOak0tRW42UExMYy1kUQ?oc=5)
+
+---
 
 ### [Top Allergy News of 2026: 7 Most-Read Stories on HAE, Anaphylaxis, AGS](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hczcyZ241VUU2NHFrMW93bjZteU1GUTE3RE5WZEtxVlFTeUNQcS00LU9IV2dzMkZ4TklVczEyd2hnSEt0ZjdkMndWOXNWVXlGN2JaN1I0eUVOR1Y5SHk4?oc=5)
 

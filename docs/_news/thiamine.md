@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiamine. 3 predicted indications."
 permalink: /news/thiamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Thiamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Thiamine?">
-<strong>Thiamine</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Thiamine</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,13 @@ This page combines the AI-predicted indications for Thiamine with the latest hea
 <li><strong>Predicted indications (3)</strong>:<ul>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>primary hereditary glaucoma</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Thiamine Trial Finds No Bicarbonate Benefit, Shorter ICU Stays](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlQ3UjY2aFJaMTJTYkk3eGNfREpxRmVoR2VxUHF5al9BRk00REVlZVpkQjAtUWMzaHpMODJrMFNsZEFMSVAxalczZ1JBWHVFa205ZEhIS3lIeHB4Z1VsYnlLbzlHRXdNSDV4ZjVxMGFMX3pEd0RjYnl3ZGdsM3RNSTNJR2FWN1pBODhMOFdBcw?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Thiamine with the latest hea
 <span class="news-basis">Link: “thiamine” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlQ3UjY2aFJaMTJTYkk3eGNfREpxRmVoR2VxUHF5al9BRk00REVlZVpkQjAtUWMzaHpMODJrMFNsZEFMSVAxalczZ1JBWHVFa205ZEhIS3lIeHB4Z1VsYnlLbzlHRXdNSDV4ZjVxMGFMX3pEd0RjYnl3ZGdsM3RNSTNJR2FWN1pBODhMOFdBcw?oc=5)
+
+---
+
+### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 
 ---
 

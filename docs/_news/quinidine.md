@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Quinidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Quinidine?">
-<strong>Quinidine</strong> currently has <strong>34 news articles</strong>, with 1 predicted indications.
+<strong>Quinidine</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [World Health Organization’s Report on Global Malaria Disease - Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
+
+### [Insecticide resistance profiles of malaria vectors: Evidence to inform vector control in eight endemic states of India](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Didanosine. 3 predicted indications."
 permalink: /news/didanosine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Didanosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Didanosine?">
-<strong>Didanosine</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
+<strong>Didanosine</strong> currently has <strong>38 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Didanosine with the latest h
 <p><a href="{{ '/drugs/didanosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [DBS implant reprogramming improves walking, balance in Parkinson’s patients: Study - ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
 
@@ -414,16 +414,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGd
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
----
-
-### [The Liver Meeting 2026 Highlights Hepatitis Delta, PBC Targets, MASH Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3YwY3ZIc0daR0NuaWo4SEp2YllRdlM3c0w0VjB5U3hBbjNmMDJVRTkxU3k3Tkk1aF9MdENJRklvdkNjQjNjWmFTdVBjZTJZR3UzVU01T19Mc3BzTXQwd0dfREJubDVxa04zam5xREtoRHdxZ2RNTDdZYXctZWQ0dlUyQ0wwNnFpQ1FMbU9mRG9PWmszbk9odXoycGtodzg?oc=5)
-
-2026-11-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3YwY3ZIc0daR0NuaWo4SEp2YllRdlM3c0w0VjB5U3hBbjNmMDJVRTkxU3k3Tkk1aF9MdENJRklvdkNjQjNjWmFTdVBjZTJZR3UzVU01T19Mc3BzTXQwd0dfREJubDVxa04zam5xREtoRHdxZ2RNTDdZYXctZWQ0dlUyQ0wwNnFpQ1FMbU9mRG9PWmszbk9odXoycGtodzg?oc=5)
 
 ---
 

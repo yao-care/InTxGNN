@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Thiopental News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Thiopental?">
-<strong>Thiopental</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Thiopental</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
@@ -79,6 +79,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UU
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
+
+---
+
+### [Health experts call for early intervention to combat substance abuse - Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
 
 ---
 

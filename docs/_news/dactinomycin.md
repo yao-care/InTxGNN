@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [AI Models Achieve Up To 98.35% Accuracy In Oral Cancer Detection - News Mobile](https://news.google.com/rss/articles/CBMingFBVV95cUxPcHBWU0NXOGduQUYyekFGUEtCUmg5R0dIZG9EdUxVbU1nUEtMU3BoUjU0TDU3aFJGbGpNeUJzMnMweGZHd1M3eDRiNnlqZHRvVC05dVIyV1VVSENIQTB3UEktdW9DWTVhTEJHUWxaTjVNTGFCZnNJQUlYbUw0ZnFEaE9VU1ZscWh5d2dxUDZHYURfX3NWZWRGUWFtLXBTQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [News Mobile](https://news.google.com/rss/articles/CBMingFBVV95cUxPcHBWU0NXOGduQUYyekFGUEtCUmg5R0dIZG9EdUxVbU1nUEtMU3BoUjU0TDU3aFJGbGpNeUJzMnMweGZHd1M3eDRiNnlqZHRvVC05dVIyV1VVSENIQTB3UEktdW9DWTVhTEJHUWxaTjVNTGFCZnNJQUlYbUw0ZnFEaE9VU1ZscWh5d2dxUDZHYURfX3NWZWRGUWFtLXBTQQ?oc=5)
+
+---
+
+### [Study Links Neutrophil CD18 and CD36 to Metastatic Oral Cancer](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzhob2RTeVBQcXRkWVVZakU1SVFVS3p4dU5HQUs0Q29jb1BmN0ZTcHVndUJqVkRiY0xUSG1HRmJsTzFWazN6Z0xCcThpLTFKVDhjeGR3c0hLeV9TQm82ODhiSzl4RWYwTmdfb1prNFR6MlhNUDJCTjc1Uno2SjZtMWRwU2FYMnlRZ0RWQVFCOUo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzhob2RTeVBQcXRkWVVZakU1SVFVS3p4dU5HQUs0Q29jb1BmN0ZTcHVndUJqVkRiY0xUSG1HRmJsTzFWazN6Z0xCcThpLTFKVDhjeGR3c0hLeV9TQm82ODhiSzl4RWYwTmdfb1prNFR6MlhNUDJCTjc1Uno2SjZtMWRwU2FYMnlRZ0RWQVFCOUo?oc=5)
+
+---
 
 ### [AI Models Improve Oral Cancer Classification Accuracy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKUm1TOHNnQzFhbEtNb3ZzRnNIRHYwRnlDZEo4c2QtM3c4ZjA0Q0pKT2p0ODIwN1JSZFBOUEU0T2lKbndZejhrZFFHYkFteWljd0FNN0RBVXEzb3pJZUtYM0NpUE5QWUpMVEVKdHNOdmdkTmttc2ZmOTV0WHBwV2lqeXJ1dER0RGtoN0NDSDVxQWQ4Z0ppV0U?oc=5)
 
@@ -45,6 +65,16 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKUm1TOHNnQzFhbEtNb3ZzRnNIRHYwRnlDZEo4c2QtM3c4ZjA0Q0pKT2p0ODIwN1JSZFBOUEU0T2lKbndZejhrZFFHYkFteWljd0FNN0RBVXEzb3pJZUtYM0NpUE5QWUpMVEVKdHNOdmdkTmttc2ZmOTV0WHBwV2lqeXJ1dER0RGtoN0NDSDVxQWQ4Z0ppV0U?oc=5)
+
+---
+
+### [“Oral Cancer Cases on the Rise in Karnataka” Dental Surgeons Play Key Role in Early Detection-Dr. Nadimul Hoda - City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
 
 ---
 
@@ -225,16 +255,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleE
 <span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmV2eDNDRGJMTGFsQmlFN3dQTmhtNFFaWGlFdWRCYzBYbnBWUmV6YTlLdnZNYTVoTjV1N2RHV1ZrZllLbUJuSTYycTBLTXFteC11aGJubElzWkxwbUg3eVd3ZjcwRUxxX2ZrMVlIZHh4LWpGZDRLUjZvbzNoUV9Pakp2VC1Db3pyaWZVTFl5OFdBWG56Q1lmd1h3WXVDWDc3d3c?oc=5)
-
----
-
-### [The Liver Meeting 2026 Highlights Hepatitis Delta, PBC Targets, MASH Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3YwY3ZIc0daR0NuaWo4SEp2YllRdlM3c0w0VjB5U3hBbjNmMDJVRTkxU3k3Tkk1aF9MdENJRklvdkNjQjNjWmFTdVBjZTJZR3UzVU01T19Mc3BzTXQwd0dfREJubDVxa04zam5xREtoRHdxZ2RNTDdZYXctZWQ0dlUyQ0wwNnFpQ1FMbU9mRG9PWmszbk9odXoycGtodzg?oc=5)
-
-2026-11-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3YwY3ZIc0daR0NuaWo4SEp2YllRdlM3c0w0VjB5U3hBbjNmMDJVRTkxU3k3Tkk1aF9MdENJRklvdkNjQjNjWmFTdVBjZTJZR3UzVU01T19Mc3BzTXQwd0dfREJubDVxa04zam5xREtoRHdxZ2RNTDdZYXctZWQ0dlUyQ0wwNnFpQ1FMbU9mRG9PWmszbk9odXoycGtodzg?oc=5)
 
 ---
 

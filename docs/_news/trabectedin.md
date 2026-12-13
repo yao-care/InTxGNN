@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Trabectedin News
@@ -52,6 +52,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1N5Sk9PejJyNGEzbzhuSWtXdTd5b0VJNTA0a3gtd0h6NkFPZlV5eG5pQk9NX3BXamVZUzAxRHZIemNPTEVSRWdDNlBSdk41TG05XzFuNGVlR0F3blBDZGtGcmZpWkxrM1lVc1c5RDZBampGSTRLVGZ6Y1dnNXN0b0xRZDdNbV9vTjU0?oc=5)
+
+---
+
+### [Spanish Experts Outline Multidisciplinary Care for Advanced Ovarian Cancer](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnBmRi1qX3NYZ2xxeXUxbHlDdDQ5UXZEVXJfOXZhUFQzN3VYM1pKd3MweHFBVDh6S290SEJBR0IwbVhsOG1jSFNYR2lCa255SHRTbUREWDhacHZMN0xQWDNUdjBiVzB2U3BQOGtDQ3FZZUtuY1hBTkkwRE93UjdRcmZnMkVZdkVPVVRVTllFV041ZE9BVUxyWUpJQ0VKVFlo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnBmRi1qX3NYZ2xxeXUxbHlDdDQ5UXZEVXJfOXZhUFQzN3VYM1pKd3MweHFBVDh6S290SEJBR0IwbVhsOG1jSFNYR2lCa255SHRTbUREWDhacHZMN0xQWDNUdjBiVzB2U3BQOGtDQ3FZZUtuY1hBTkkwRE93UjdRcmZnMkVZdkVPVVRVTllFV041ZE9BVUxyWUpJQ0VKVFlo?oc=5)
 
 ---
 
@@ -102,6 +112,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLXd3NC1tRUF4SWw0SlZSN3Q1bFFialhFQUwtczVZWHEwcGItazhNcTJWblY3T2N3SGlreDAtLUZaY1ktSXVERW95RzBSeFhrZnNFb2p6dkR0MHJEOEUtUlJEQjQ1azVwMWRYcDhYaDR5OEZ5S0NNdExlWnFZaUlZQWRCdmNrTEZFYXNGNXdZSDlQT1lQbVRvRXgxOExLZw?oc=5)
+
+---
+
+### [PMV Pharma reports 46% response rate for rezatapopt in ovarian cancer trial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnVNTWRGNjkwOVdZbWw2cjMzLWVfeF83bzVubHRmTU0ybWhCQWlVUWUtWkdVVlVIZzZwcS15cWJSdEtXUVhIOFd0S0hCamJxLUxmYTFmVjNzb2Nxa2JqR0VURldjTGRaUnlLQXZvR3gzcVFnMDRib2p5cklSam5FcWxXVHlXWVZNQVIyaGV6VWlEZU1qOEszMVpkRjNnaXlOMU9pQktBOEk1MlMwd19OVFA4N1VNRzAtQTVsc2dtdEhEZw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
----
-
-### [AI Model Reads Tumor Slides to Predict Ovarian Cancer Drug Response - Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
-
----
-
-### [Jazz to Present New Zanidatamab Data in HER2-Positive Breast Cancer at SABCS 2026](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
 
 ---
 

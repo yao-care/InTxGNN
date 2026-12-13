@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoxsuprine. 10 predicted indications."
 permalink: /news/isoxsuprine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Isoxsuprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Isoxsuprine?">
-<strong>Isoxsuprine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Isoxsuprine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Isoxsuprine with the latest 
 <p><a href="{{ '/drugs/isoxsuprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [A clinical dataset of COVID-19 and other pneumonia patients with respiratory failure treated with helmet continuous positive airway pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVWZDdlVVZmY1WjRCSlRadDhsNmpaOGw0ZklWNHU0bzdyVWxtNTdtendtc0FLc0l6V3JRRVJBMUktYV9UUEx1Zmh6c3RwbmFQdUNYenFQSUhr?oc=5)
+
+---
 
 ### [Looking Beyond the Lungs: A Case Report of Bedside Echocardiography in an 18-Year-Old Athlete With Hypoxemic Respiratory Failure and Acute Severe Mitral Regurgitation](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
 

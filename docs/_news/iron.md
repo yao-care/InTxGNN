@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Hephaestin Variant Limits Iron Buildup in Laboratory Cell Tests](https://news.google.com/rss/articles/CBMikgFBVV95cUxQekZoRjVURkRvV2w4RkNpQ243QzJKVmQ0V0hwcEhaVGN6ZDk1ZjZCdE5DclNIaC1feFd6NEgxaWFtcDQwenRWd0xndGhZdW51eHBqQVYyQ3VZYW5oUmM2WnNnbDlEMlk3Vi1LYzd2aTFnTWUwYTJGQkM2TGR1ZDJ0dnBibEJEd1p5c2s2WWh4NHpLdw?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQekZoRjVURkRvV2w4RkNpQ243QzJKVmQ0V0hwcEhaVGN6ZDk1ZjZCdE5DclNIaC1feFd6NEgxaWFtcDQwenRWd0xndGhZdW51eHBqQVYyQ3VZYW5oUmM2WnNnbDlEMlk3Vi1LYzd2aTFnTWUwYTJGQkM2TGR1ZDJ0dnBibEJEd1p5c2s2WWh4NHpLdw?oc=5)
+
+---
 
 ### [Properties of the two-orbital Hubbard model originally proposed for the iron pnictides: A variational Monte Carlo study - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2eWgzbHlTNFZxdDhsemczSGVzaU1Jb0p2aVp2eUVfdFJ0eW5sNDRMSEhsVGJTVTBtZVZQcVFyN1JremVIQ0s3VFZqVWJ6Qk5PVHlRNWdQQ2JhUHRmYUh1NFlWZw?oc=5)
 

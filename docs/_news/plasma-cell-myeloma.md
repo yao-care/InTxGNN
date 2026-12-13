@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 9 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 10 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Implementation of the IMPEDE Scoring Tool and Guideline-Directed VTE Prophylaxis in Patients Newly Diagnosed With Multiple Myeloma: A Prospective Study - Journal of Hematology Oncology Pharmacy](https://news.google.com/rss/articles/CBMizgJBVV95cUxOSnFUNEhIZ0FQeDBjZmY4cGVwVC1meWFDaVFzM1UxWHdoVFFvWDdQeHhjUXUwWGFtc1JxN1NKTjZqMWhCX05xcjYzLXJpTFZCTW54amJQWXBpNjYtUGRIdFJTQWtva3AzU3RTS1Q0bFFieTgyRlBzRHFjS18tQTFQNkRSQnFMdTR4Zmd3clNZWExjLXlDQ01YTlBYWDdWek5VTVJCdmhqbTdlV1c4cHI2YnBHelZJX2puNldXcU1zWjI0NGlqa2VsRHJXREVfUXJvNE9KYU9WNHVFSjcweUloTHZlUDNyb2YwQ1JMYXVmbzR1c0VqaXlNQTM3Wm50b21QSHBaQmpPLXQ4c2RrcV9Ga09EMDlWY2I3ZHl6MW5rempXZ25zSTMtbFdpbkQzWHJHNEZLSnNReGFpa0t0dDNoNUx4cXF6VTRzSjhpbGFn?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Journal of Hematology Oncology Pharmacy](https://news.google.com/rss/ar
 2026-12-11
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE15MGM4T2RULTZ4WDUtWUJSWnpmRWZLb0Q0MkVQNEx2N0xRSXJSejZXdUZkNjlBMWdNejdsMnhSSFpBQVZub1NjZDF1dzJwMGRRX2xmUVRHMnJNQUVIUHI2XzNPdUN6aHBianQ4d1d3?oc=5)
+
+---
+
+### [International Myeloma Foundation Celebrates Introduction of the Medicare Cancer Affordability and Protection (MCAP) Act](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMGVWclhqYWotNmZBejVnWk5fXzZpbFhwWno0UWVnM3psMU1lU1otQnQxWWtuOFktVGtsOTlpVmEtMHlxNk9YWTRHd29xaWduU0tGMGZsSVhvWUZIRUQtZDQycVBQNTlocUU3UVRRZmoyd05hVml4ZWVOY01QSmpkVEJWNDMxRldhazdlVlpCaWRlUlBZMkVyRFZuekg4b2NoUjRiUWQzODdIdmlWbjBzMWxpMExMWTVLU19fbEVEdHYxM2RZR01YaEJkcmp0WFJtdzV6aUZ0WTJ3aHU3NV9zU2thQV9hcGx3b2kzVDZBV0hTeVJ0S0E5QTVkcFZUYll3S0tya1JhTTUtQQ?oc=5)
+
+2026-12-11
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMGVWclhqYWotNmZBejVnWk5fXzZpbFhwWno0UWVnM3psMU1lU1otQnQxWWtuOFktVGtsOTlpVmEtMHlxNk9YWTRHd29xaWduU0tGMGZsSVhvWUZIRUQtZDQycVBQNTlocUU3UVRRZmoyd05hVml4ZWVOY01QSmpkVEJWNDMxRldhazdlVlpCaWRlUlBZMkVyRFZuekg4b2NoUjRiUWQzODdIdmlWbjBzMWxpMExMWTVLU19fbEVEdHYxM2RZR01YaEJkcmp0WFJtdzV6aUZ0WTJ3aHU3NV9zU2thQV9hcGx3b2kzVDZBV0hTeVJ0S0E5QTVkcFZUYll3S0tya1JhTTUtQQ?oc=5)
 
 ---
 

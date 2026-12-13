@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "drug abuse (substance abuse/dependence) News"
+title: "substance abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug abuse (substance abuse/dependence). 3 articles, 2 related drugs."
+description: "Health news about substance abuse (substance abuse/dependence). 4 articles, 2 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
-# drug abuse (substance abuse/dependence) News
+# substance abuse (substance abuse/dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
-<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about substance abuse (substance abuse/dependence)?">
+<strong>substance abuse (substance abuse/dependence)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “drug abuse” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “substance abuse” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “drug abuse” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Health experts call for early intervention to combat substance abuse - Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
+
+2026-12-08
+
+Source: [Kashmir News Service](https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05yZ2RoekxITWJaRGRMSVZHRW05eE9VTG8tT3hkT3RvbndqYmJQVllpbFU0UkNxOUx5MFp0bXpuV1hXZUhzWXo1bG1qZjhvYk1OYzlIdlB1YzRzS2dJWmx6S2NGOF9nWk5ZYVdvbDdqeUk3ZDVxVVh6dWdoZ1BRMXU3VmVEVG1aVGd4RUJNWkpWc1RnX0pYYTlyeGQzQlg4ODdjcw?oc=5)
+
+---
 
 ### [Police arrest 43 over drug abuse in Yobe - Daily Trust](https://news.google.com/rss/articles/CBMickFVX3lxTE84UGs1SlJyUDRLVE9vUkszSUN0VlRqcXRWdkNSMDhuRXhUTjdpaFNCNzJvNTZrWWJidXZ3aTFNWWgxc0tMZlBaVU1HcDB1QldMalFIdDBGSXZpeTBvczl5emtmencweEczeS1lUnRvWUc2UQ?oc=5)
 
