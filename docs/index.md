@@ -67,46 +67,44 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## What is Drug Repurposing?
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most listed products in these data
 
-Drug repurposing (also known as drug repositioning) is the process of finding new therapeutic uses for existing approved drugs. This approach can significantly reduce the time and cost of drug development.
+| Medicine | Products not discontinued | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lv }} of {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.no_current.size > 0 %}
+### Medicines whose listed products are all discontinued
 
-## How It Works
+These medicines appear in the compiled Indian medicine price dataset, but all of their products are marked discontinued there. CDSCO approval status is not included in these data.
 
-InTxGNN uses the TxGNN graph neural network to predict potential new indications for drugs listed in the [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset), a public GitHub dataset.
+| Medicine | Products in these data | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.no_current %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}{% if site.data.local_facts.no_current_more > 0 %}
+…and {{ site.data.local_facts.no_current_more }} more.
+{% endif %}{% endif %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-1. **Data Collection**: We collect drug data from the Indian Medicine Dataset (GitHub)
-2. **Knowledge Graph Mapping**: Drugs are mapped to the TxGNN knowledge graph
-3. **Prediction**: Machine learning identifies potential new drug-disease relationships
-4. **Evidence Collection**: Supporting evidence is gathered from clinical trials, PubMed, and other sources
+Facts on a report page that were checked against the compiled Indian medicine price dataset and corrected; each page lists its corrections in its Review Log.
+
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
+
+## More about this site
+
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ## Important Disclaimer
 
 {: .warning }
 > This website is for **research purposes only**. The predictions shown here are computational and have not been clinically validated. They do not constitute medical advice. Always consult healthcare professionals for medical decisions.
 
-## Resources
-
-- [Drug Reports](/drugs/) - Browse drug repurposing predictions
-- [FHIR API](/fhir/metadata) - Access data via FHIR R4 API
-- [About](/about/) - Learn more about this project
-
-## Data Sources
-
-- [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) - Public medicine dataset on GitHub (CDSCO approval status is not included)
-- [DrugBank](https://go.drugbank.com/) - Drug database
-- [ClinicalTrials.gov](https://clinicaltrials.gov/) - Clinical trial registry
-- [PubMed](https://pubmed.ncbi.nlm.nih.gov/) - Biomedical literature
-- [TxGNN](https://zitniklab.hms.harvard.edu/projects/TxGNN/) - Graph neural network trained on a knowledge graph
-
 ---
 
 *Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }}*
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See
-<a href="{{ '/about/' | relative_url }}">About</a> for company details, the TxGNN model
-background, and the full list of sites in this product line.
