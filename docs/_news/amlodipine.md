@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 <span class="news-basis">Link: “silent stroke” → predicted indication “MRI defined brain infarct” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
+
+---
+
+### [Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
 
 ---
 

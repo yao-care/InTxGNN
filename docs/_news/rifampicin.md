@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Rifampicin News
@@ -191,6 +191,16 @@ Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFht
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
+
+### [Recurrent bowel perforations after HIV therapy raise tuberculosis IRIS diagnostic puzzle](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1M
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
-
----
-
-### [Gout is on the rise – and excruciating. Why are sufferers still judged for it? - The Guardian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHNxZlBhYzlZNVAzcGpHeHZEQ21rdV9CQUFxVzl0azF1Wk81RHF1MWh6dFdMazQya0Z4WUF1SUlDWnhzM1ltNnRkOUxwdk9fOUtQczBycW1aRVk1eE1rZkp4djdRSGtTdlJWZG41OVV4TFcweW0tTlVtN29XQW80eWZtX2Zkcmlydl95OXpXMHpKaEZBYWVsN3ZsR2RFZl9lVGVtVThHSXRySDk2RHlJSHR3SHRtODJJNk1FVVN5RzNYay1ndWc?oc=5)
-
-2026-11-15 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHNxZlBhYzlZNVAzcGpHeHZEQ21rdV9CQUFxVzl0azF1Wk81RHF1MWh6dFdMazQya0Z4WUF1SUlDWnhzM1ltNnRkOUxwdk9fOUtQczBycW1aRVk1eE1rZkp4djdRSGtTdlJWZG41OVV4TFcweW0tTlVtN29XQW80eWZtX2Zkcmlydl95OXpXMHpKaEZBYWVsN3ZsR2RFZl9lVGVtVThHSXRySDk2RHlJSHR3SHRtODJJNk1FVVN5RzNYay1ndWc?oc=5)
 
 ---
 

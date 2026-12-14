@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cabazitaxel News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>hereditary persistence of fetal hemoglobin-sickle cell disease syndrome</li>
 <li>sickle cell-hemoglobin E disease syndrome</li>
 <li>HIV infectious disease</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 </ul></li>
@@ -294,6 +294,16 @@ Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFht
 
 ---
 
+### [The goiter spread deep into the chest cavity after many years of hyperthyroidism.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
+
+---
+
 ### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">liver cancer</span>
@@ -531,16 +541,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01Tzkyc
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
-
----
-
-### [Night shifts and breast cancer risk: new study finds no link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
 
 ---
 

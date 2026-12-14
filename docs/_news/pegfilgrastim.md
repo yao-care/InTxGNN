@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegfilgrastim. 2 predicted indications."
 permalink: /news/pegfilgrastim/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Pegfilgrastim News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pegfilgrastim?">
-<strong>Pegfilgrastim</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Pegfilgrastim</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Pegfilgrastim with the lates
 <p><a href="{{ '/drugs/pegfilgrastim/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Diabetic retinopathy: Why do you need an eye test even if you see clearly - India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0TlBkdUtjSU9BZEZKeHhhdE9NY3RRTnJYa2NtQUV1OXdfTl9zQ1BRR040QXV4U252c2JBNEhqTGR0QUdCVjVFVHYxR1FIdHBQRmlIN2JnNDdnazFRZE1ZU05DTlZhd2JzYW1oTTBVZlE2czJyMC1EM0xRZFJDWEtzd1d3RjNQVzlzWm56ZF80MUZEcEZ0cVkwZUF2TjJ4N3NlQmFXNEZhT09JTXNTd2ozb9IBuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh?oc=5)
 
@@ -93,16 +93,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
----
-
-### [World Diabetes Day 2026: Experts share irreversible harm pre-diabetes causes before symptoms even appear](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
-
-2026-11-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZVViLVB4R0d4TnJWMWlwMVRvZndRbWh0VlNZTk94ZWx1X1BYeHhGOEo2YmJwTXc3QU1oejk5TWpMU01Pb1lra2ctX2JSWEx5MTFnY2xoQ0NSdnhyN1BWd1VPQ05KYjRUWjR4NDc0cUZNV2xlOTBBdk1OY0dVLVlxRW5vQXNWVURIb1ZqVnVHakJ0alF1bTlCb0gycjJfZDJwRzg5ZnBEdXZ6MG9teGJBb3pPamVIMHN1ZDU3VjZTUDEwRWFfMkhlaG1xeFdPa0p5b1FjMjZJcDBTYTNuNk40Mm5DemRNRnk1THRFZkw2X1BOVTh0d3fSAfsBQVVfeXFMTm96c3Y0RkVzYW9SSUd5UVZ1TzBJbEY5NUlycDZpZ0R0dkgtUWNkS0pJVUhjRjRzcXRmZW5HVHY3bmFINU5XTHpFRnh1RWQ2eWFMdVdBVkxXbFAtNDZUdUNZbDkzYUhjYmtIZGgzYXNsX0ZLbUo2VElJSXFxbjdvMV9oSk4zVzA4eGFZT0ZSQ1NFRGR2SHZZNXYySjlUVXNqTUlkbHFRdzc5OGNfZzBlWFlRbXVZdXV2ZFUwSVotRXJvNUIzSmdiQnEtVFBMNlNwVTYzemZ6NUVvRHV3cF9xSzE0NXpkQzhSTW1oMnFLZ1RYWFhGMWdqNW92RG8?oc=5)
 
 ---
 

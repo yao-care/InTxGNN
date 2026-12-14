@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorescein. 10 predicted indications."
 permalink: /news/fluorescein/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fluorescein News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorescein?">
-<strong>Fluorescein</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Fluorescein</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Fluorescein with the latest 
 <li>hemoglobinopathy</li>
 <li>heparin cofactor 2 deficiency</li>
 <li>thrombophilia</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li>partial deletion of the short arm of chromosome 16</li>
 <li>beta-thalassemia with other manifestations</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fluorescein with the latest 
 <p><a href="{{ '/drugs/fluorescein/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
@@ -121,6 +121,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
+
+---
+
+### [The goiter spread deep into the chest cavity after many years of hyperthyroidism.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3JleHhDb3ZVU0dOZ2ZXVTlFVVdzRGVqZkZsd21SNVllNDdsanFCR3BjNlc2bDZhT283MlFqY19rUm9aa3M1ZFlaSlhDTUl3bUQzbFMybll5RFgyN3E5dUJ6XzJDdy1ZRkJKcjJ2UF9TRkxMM0VaQkp6UjJIYmYwMEJOZjQ1N0RhTmU4Nw?oc=5)
 
 ---
 

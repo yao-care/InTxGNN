@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [Taking melatonin to sleep? Major study raises questions about heart failure risk - India Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajV3QmFXcUxvT2VoOElxVzZEY2NnaXdOX1N5ZGczRFZCSHVoTjI2X3BSZ1ZhWWRTNkFscWlleE1oUkNyZ2RrenJBaVZ5WE95Q21HaHN5aEFrU1l1aFZyQkdBZ2Z6RkN0QWVKbWExdWFPRThmT3Q1WTRhc2FobzRwLUVZWHJOb1k3NVRtM21PUUNOb1lWSmQ4NUNVUTNCWnpCbTl1d0hPRjIzZG5MaDdvLUtPZ0hVUlJCVmNfX1dyWGNLQdIBxwFBVV95cUxOMU92eWR0ZDA4VG03Qld4SWNtZEQ0a05wM0ctQnNpN00yZXJRZzZrSlE4TVlhY3NyNFpwTWUxdWhmRzNKbEpfeHFtZ3kzWUNET1NGTzM5ZWU2QUc5U0MxbnhhYkc4aC02TmlqLVppLU5GeFVRdDBfTG4yWV9LcDQ0RkhjRWJsLWRvelJjSFFpVDFPangwMC1ZME1HNlI0R1hsaGhJRnU3MEFSRlVfY3FDOWZMdXQ3TWhoUFYwMnB4X2V3M1ptWDgw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajV3QmFXcUxvT2VoOElxVzZEY2NnaXdOX1N5ZGczRFZCSHVoTjI2X3BSZ1ZhWWRTNkFscWlleE1oUkNyZ2RrenJBaVZ5WE95Q21HaHN5aEFrU1l1aFZyQkdBZ2Z6RkN0QWVKbWExdWFPRThmT3Q1WTRhc2FobzRwLUVZWHJOb1k3NVRtM21PUUNOb1lWSmQ4NUNVUTNCWnpCbTl1d0hPRjIzZG5MaDdvLUtPZ0hVUlJCVmNfX1dyWGNLQdIBxwFBVV95cUxOMU92eWR0ZDA4VG03Qld4SWNtZEQ0a05wM0ctQnNpN00yZXJRZzZrSlE4TVlhY3NyNFpwTWUxdWhmRzNKbEpfeHFtZ3kzWUNET1NGTzM5ZWU2QUc5U0MxbnhhYkc4aC02TmlqLVppLU5GeFVRdDBfTG4yWV9LcDQ0RkhjRWJsLWRvelJjSFFpVDFPangwMC1ZME1HNlI0R1hsaGhJRnU3MEFSRlVfY3FDOWZMdXQ3TWhoUFYwMnB4X2V3M1ptWDgw?oc=5)
+
+---
+
+### [AI analysis of CT scans can create heart ‘fitness’ score](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdXalRRU3lVRzI1dFlRVFVkV0VvTkFSSnFBc2FIY2dLc0xicUtGZXR1VVdVczU1MUhXcDJ6bHk1ZF9EX2hsNEp2eU5sV09TQTNYNjRMQXhTTnN4aGp1NXdhZVcxazdzYlhfVVU2VWswZTlUc053WC1MZG5nWDBzNmJ6UU9Ddw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdXalRRU3lVRzI1dFlRVFVkV0VvTkFSSnFBc2FIY2dLc0xicUtGZXR1VVdVczU1MUhXcDJ6bHk1ZF9EX2hsNEp2eU5sV09TQTNYNjRMQXhTTnN4aGp1NXdhZVcxazdzYlhfVVU2VWswZTlUc053WC1MZG5nWDBzNmJ6UU9Ddw?oc=5)
+
+---
 
 ### [High ultraprocessed food intake doubles the risk of a certain type of heart failure](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pIcGp1RzJ3TVFyWVB0WVAycENnT01LTC1OZjNuQ2FIYkdua3FfdlVSNlJHWGtOcjNZZ1g2TFFpSTBYaUIxWjhURktSVzNZSTNSU19ZMTdfbUtkc2Z5WlRRR01nNFJNV2dXcm9SN0tvUmFqN2o2WDhaV2xmbjBYZU5HTTI2dFE0b0FSQkdXRWwyMmgwQ1hCTEw3OGFXZ1JGczYzQm81TFhUemtvaDhNTS03SEFwSk9sN1hIRy11NTFVcVVzUnRZU09Saw?oc=5)
 

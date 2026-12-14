@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 4 articles, 3 related drugs."
+description: "Health news about indigestion (dyspepsia). 5 articles, 3 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Fitness instructor thought heart attack was indigestion - The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd0U5WDBtSW5QcjhJdW9lREhLenZyMWZkV3JIaXJCSzZlS01CQU9VYXl2ZEJaRFhoOG02N2lyOGUyMy1OMnhHTVEzTVZVZ3k5YlNJbnhOT1EtVnRPYzhka2dINTF5V3pQd0JqVGZTSVBaZWxPekNmUVBPRms?oc=5)
+
+2026-12-13
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd0U5WDBtSW5QcjhJdW9lREhLenZyMWZkV3JIaXJCSzZlS01CQU9VYXl2ZEJaRFhoOG02N2lyOGUyMy1OMnhHTVEzTVZVZ3k5YlNJbnhOT1EtVnRPYzhka2dINTF5V3pQd0JqVGZTSVBaZWxPekNmUVBPRms?oc=5)
+
+---
 
 ### [K-Celeb Irene Reveals Indigestion Symptoms Linked to Sleep Deprivation and Stress](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpSeTgwV0NaWFpwWXczWXRzQ0pFLTJ4ckVfTzNBRDdwZUZHT1N3QUVEN1RLNThFTHRXRTU0ZVE4b0FFNTE4bjU2ZENoVjdiVmdMWGI1dWUyLVY2QjR3d3JXZW1fa1dFUkNfU3Noc3VIR2tjeHBLVktqLXFzRmJsUDFjRnFjRHJmSmc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Available Evidence Supports Biological Heterogeneity of Long COVID](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
+
+---
 
 ### [Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
 

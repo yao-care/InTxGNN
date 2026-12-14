@@ -3,9 +3,9 @@ layout: default
 title: "preeclampsia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about preeclampsia. 3 articles, 1 related drugs."
+description: "Health news about preeclampsia. 4 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # preeclampsia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about preeclampsia?">
-<strong>preeclampsia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>preeclampsia</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “preeclampsia” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [An ELABELA-based model for predicting preeclampsia in early gestation: a prospective cohort study in a Southwest Chinese population](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+2026-12-11
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+---
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 

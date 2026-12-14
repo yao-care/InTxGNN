@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Nearly 4 in 10 participants in 27-city study found to have fatty liver; Pacific OneHealth marks Gut Health Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
+
+---
 
 ### [Jitendra Singh calls for scientific and collective action to tackle India’s growing obesity epidemic - DD News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVBxemxDVUNOWFE3TDczU2NnOUtUNm83QUh2dU04SnI4TkVtdUJGVnhpOG9mNzdrRDNCUWt2eTY5NmZKZ0lYa2YzWXNCRm5NcDJQVndtejZnR2RWbmJYaDdVeTVtbGVibTNZQ1lpRjRpSkZSVEl4ZFlOazR6UXZjN2NfRzdHS1ZLZWVPcHlQOVhPejlRTlhRdGx5Rzl4anRwdXdCek5HYnVMUmQtdktsRVdQaVdrN29tc1U1MnhvZi01SEE?oc=5)
 
@@ -152,6 +162,16 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRX
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cUxOTEM3RjlJRllrWWpjMTVuQmJnRmk5S2xyQ09TbFBuM1ZnNW1wbF9xSG55bEJpbEkyc29jRG01Uzc3aVIwN0IzZG9qenQ5WUtRR0oyU09Ud2d0eDRjcmJJd21SV3M0dUJCVjNhaFV5UkZXXzk1MXFmQ1dNWHlkSlZmSm5LMXBxWWd5X2dET1FfWExjcThhb05zenJnaGJUdXpKWGdXNUpVbEFvWTBTb1ZRR3k0QmRaanh6dnEwSUVFb19DbUJjeXVtQzQtT0Zzd29XLTVuVzdZN0ZTRWFyZHVfYUt4R0FINlRxdThoWnNLQTVhQjRPS2JzbFlwdGROY3JISDYxRzZXdVA4N1RLcm1PM1JmNzJqVzNNVVRCWk1ab9IBpAJBVV95cUxNUnJWOU9rMlpkNzNVUDNvY2M1UFNEa1ZFWlJLLV9pSnJySXp4a2NrOFJVc3lYRUVVU1VDeDdMMlJna2cycGYtRUJxOEFvQktYRHZCTXNVT0FTbWZpc3pMX0x6ZjRwRzRPOTNXN2xJeW9RM213QW9CU0VOSTNtbWV1UFRfMlhCUElkelFsRktwS0s2Wm9fZkhmRU5oY3lHN3pDSWhOYXdGTHJKWk1uMkFXOC04bFc3VlhDcWdvZ1pfWDMzM3FaekRxSlgwSXhfMUxIWjZTVW9VM1c3Sk1HVXNRXzE3bEc4Tl9rek9fMVd3enE1c2dvMVAtbmxuUjRlZFp2SzdQUHRJUzZyN3ZTV09adVROOTlQYmtBNkNsTnNHd0FzZGFN?oc=5)
+
+---
+
+### [Sweetened drinks not linked to obesity-related cancer in Spain — News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM3lNd0JGaDlYYUVneGt6WHFpdzRTZW9sUXlRU2huWTMtZko2ejZJTXFZUXAyU2hvSTNyZUtRQ1Fuc3hDSTdFT2pBQkxsSFdOVnpkRmV1bFlnOW93Y0ctVEEyMU9yNFdteng4Rnd3bWhNVXRxQUpUUFNXSkNqdVpIYkZmVkE0QTlEX3VidExEeUFlM1dRcERmSjZEZnJ0T1JmS0pzdmtMRlFJWXkyZFUwX0xf?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM3lNd0JGaDlYYUVneGt6WHFpdzRTZW9sUXlRU2huWTMtZko2ejZJTXFZUXAyU2hvSTNyZUtRQ1Fuc3hDSTdFT2pBQkxsSFdOVnpkRmV1bFlnOW93Y0ctVEEyMU9yNFdteng4Rnd3bWhNVXRxQUpUUFNXSkNqdVpIYkZmVkE0QTlEX3VidExEeUFlM1dRcERmSjZEZnJ0T1JmS0pzdmtMRlFJWXkyZFUwX0xf?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Small Case Series Links Sinecatechins Regimens With Wart Clearance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Farms.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUhaY05fc0didmRSMUowVmppVV9rZXZBQ1F6M0wxYzBSeVBjSmYzeHhjV1NORzE0aU90ZWhkSjRlcFpQYU94R0tKLVN3Mk5fRUpiX2x4bGZHV01FVEZDb1lOUEVZNTYxX3F6ZUdaOGx2cWE5SExZRGRxdXd5WE5aX2ZSU2dxN1VYeTRMbURrT1k2aVZIWWt3VFhfU0o?oc=5)
+
+---
+
+### [Available Evidence Supports Biological Heterogeneity of Long COVID](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
 
 ---
 

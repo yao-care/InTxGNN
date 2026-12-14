@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Natalizumab News
@@ -111,7 +111,7 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR
 
 ### [Major Adverse Cardiovascular Events Associated With Biologic use in Psoriasis or Psoriatic Arthritis: A Nationwide Cohort Study - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAya0ZIMVU5c3NkZndMdjVub2lvWjltYkFpTi1tNUlPU2NkREJmOFFzZDJpOFVFLTJIRkJJeHlnLW4yMzRSSEpaWktiY2VZOWRFbmtV?oc=5)
 
-2026-12-08 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span>
+2026-12-08 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span> <span class="news-drug-tag">Methotrexate</span>
 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 

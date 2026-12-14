@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leucovorin. 2 predicted indications."
 permalink: /news/leucovorin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Leucovorin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Nearly 56% of India’s Women of Reproductive Age Are Anaemic – SAMPADA Survey](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [FACTLY](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
+
+---
 
 ### [Normal ferritin levels for women may still miss low iron](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3AtX3JIbjZVTlFhdlhZVElvaWNYYlQ0QTI3MGU0ckFVZ0JXcUM5UC1ZWWRZeTZDNmVUWXNIbGlGM2pPNlJSTVFOajVxOVBVbUl1ZDd0VG1hamMyY2F3dlpOTzdnXzVPaXEzMkUzcXBxMldubXNNS1I3d3NTa3BhRDdLTHl2QXgyc0p6ZU8wVDNsek0?oc=5)
 

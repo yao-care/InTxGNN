@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (45)
+
+### [The Insomnia Market Is Expected to Grow Steadily at a 6.3% CAGR Until 2030 - The National Law Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPaGZvQ1Y0UDltNnYxUWQ3eDYySTlSenpSczJKc2VYakpXZGNlTkF1cTgxTEoxOTltNmgydHV1QktMT09lNHB3V2RubWJ4NU5CanRlME44T3pIMTdvaVdSRVhnRUVhM1J3cXRRTC0xTTA5V3NKWnBjYUJUVTdVZG1fY2tnNGk0SWJJYW43R0hWeHp6MWwtLUN4Q2N4UmVpZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPaGZvQ1Y0UDltNnYxUWQ3eDYySTlSenpSczJKc2VYakpXZGNlTkF1cTgxTEoxOTltNmgydHV1QktMT09lNHB3V2RubWJ4NU5CanRlME44T3pIMTdvaVdSRVhnRUVhM1J3cXRRTC0xTTA5V3NKWnBjYUJUVTdVZG1fY2tnNGk0SWJJYW43R0hWeHp6MWwtLUN4Q2N4UmVpZw?oc=5)
+
+---
+
+### [#SHOWBIZ: Why Gillian Chung sniffs apples and oranges before bed to beat insomnia - NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklmZ1NLQllGQ2Rfb2pGa1B4a1B3ZzNmZGxaUDR2QXBKLUx3bGd3VGtEaGZDTFB1cXNQb1pMYkl1dkhYMzJ0RG0wWEVNaC0yWmdrYWV6RzFkMFZjS3R3WENnWkNlYU1jZDdCU1NqN3NpT2loVjZ3UmptQlFHN1A1YVhDZWJnMTItc2Y2cDhOQU42ekZ5TmYyRHRSdnJtc0JBbEIwM0FrRnVDVVdXRVFZOVRvTmZmaE3SAbwBQVVfeXFMTjNjMGNjNmM0eWJxbUJJR3dNS1ZPMGl1ak5HUlhoTVBULURLOVZtQzhlbVBDMEFBQmNkZzdacEc3aHpaN3o0SHMySkV5N1BGX0lYTnVIdmZEanpRTkdvZjVNWHR4N0VHX1ZDaFZPZWVnRlZFVzF1aVIweWhQVXNmNzZJSnhFZmNWcThlaG51VllwUGxGZTNweGhuS2tiTldIT0tzZXlxelM1M1N5azBOTzBlaG9jY3FTZWJfaHI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklmZ1NLQllGQ2Rfb2pGa1B4a1B3ZzNmZGxaUDR2QXBKLUx3bGd3VGtEaGZDTFB1cXNQb1pMYkl1dkhYMzJ0RG0wWEVNaC0yWmdrYWV6RzFkMFZjS3R3WENnWkNlYU1jZDdCU1NqN3NpT2loVjZ3UmptQlFHN1A1YVhDZWJnMTItc2Y2cDhOQU42ekZ5TmYyRHRSdnJtc0JBbEIwM0FrRnVDVVdXRVFZOVRvTmZmaE3SAbwBQVVfeXFMTjNjMGNjNmM0eWJxbUJJR3dNS1ZPMGl1ak5HUlhoTVBULURLOVZtQzhlbVBDMEFBQmNkZzdacEc3aHpaN3o0SHMySkV5N1BGX0lYTnVIdmZEanpRTkdvZjVNWHR4N0VHX1ZDaFZPZWVnRlZFVzF1aVIweWhQVXNmNzZJSnhFZmNWcThlaG51VllwUGxGZTNweGhuS2tiTldIT0tzZXlxelM1M1N5azBOTzBlaG9jY3FTZWJfaHI?oc=5)
+
+---
+
+### [Suffering from prolonged insomnia, the woman repeatedly experienced sleepwalking episodes.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dwZ3BmcXhoam81ZU5ORFZYT0E0c0FPRjVld0lkNXhoT2ZROVpwV1lDUHJWSXplVkhsTjNJTGtyM2I1bWJkaTB4UEgxUXplUi0zVGhZZE5aZFNpZGluTXBwbW1tZUd2SUsxWGktR0ZfNURnZUJuQ3pvZXFsOEpidzY5ckVqcVU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dwZ3BmcXhoam81ZU5ORFZYT0E0c0FPRjVld0lkNXhoT2ZROVpwV1lDUHJWSXplVkhsTjNJTGtyM2I1bWJkaTB4UEgxUXplUi0zVGhZZE5aZFNpZGluTXBwbW1tZUd2SUsxWGktR0ZfNURnZUJuQ3pvZXFsOEpidzY5ckVqcVU?oc=5)
+
+---
 
 ### [Adults With ADHD Are Nearly Twice as Likely to Develop Dementia, Pitt Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpiUGF0Q1p1MU5abFRtQlBWYkhta3ZhOUs5UEllY2N6Sjd3SUlJeG12RmQwRlRoSnd0X1hXRDM3bnhNOTdfR21tN0w3TFhWSVE0ZkRzY3FMbEp4VVpZRldLZFdCUzFoWkk0dVBNdE15ZzczaTRyMTllUkg2WHBWRGZyX1l1REkySnNSdHFR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaliplatin. 4 predicted indications."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Oxaliplatin News
@@ -37,6 +37,46 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Nemolizumab Appears Tolerable in Patients With Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFlNZWxneTRfSUJiNGZvQ3RVTFVTMkQ2Wk5NVzV6dnJoTk9ROWM2MFhmZW9rdWhFdzRYSkszUjJYTnBYdDhweTk5NTlqOXRQRHFIU044aDNOeW1UYjlMUjdNek9ibXluWG1MTFlMY1FDZzZDUkE2WVNyTnU1R1RuV0dEQ3dGR0xtUnVWMTg4b3lIQ0ZVekhna1lYQzhVYU5DYkVNc3NUTTZkUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFlNZWxneTRfSUJiNGZvQ3RVTFVTMkQ2Wk5NVzV6dnJoTk9ROWM2MFhmZW9rdWhFdzRYSkszUjJYTnBYdDhweTk5NTlqOXRQRHFIU044aDNOeW1UYjlMUjdNek9ibXluWG1MTFlMY1FDZzZDUkE2WVNyTnU1R1RuV0dEQ3dGR0xtUnVWMTg4b3lIQ0ZVekhna1lYQzhVYU5DYkVNc3NUTTZkUQ?oc=5)
+
+---
+
+### [Severe UTI Linked to Higher Bladder Cancer Mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEtacm4yYjNrbWtxMzNubng1cElEM1p0WGpXQTg4ODFidDBVS1ROQmtUOUREQVp6RWxaVW81NUVnVjNMZzBQcHBnMDZBQkUtM1RmV1lOaEYzX05jWEVWRFA2Z1hUQ1h2bk5kQTFmdTl4TkJXc0ZpblhndHVsek42SGF5RzVJdU1YY3FjYWxLMzVCVzB0MVpNZmg1c0xWU2dPWXA3XzZfaw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEtacm4yYjNrbWtxMzNubng1cElEM1p0WGpXQTg4ODFidDBVS1ROQmtUOUREQVp6RWxaVW81NUVnVjNMZzBQcHBnMDZBQkUtM1RmV1lOaEYzX05jWEVWRFA2Z1hUQ1h2bk5kQTFmdTl4TkJXc0ZpblhndHVsek42SGF5RzVJdU1YY3FjYWxLMzVCVzB0MVpNZmg1c0xWU2dPWXA3XzZfaw?oc=5)
+
+---
+
+### [SAARC Oncologists Recommend Affordable Lung Cancer Treatments to Improve Access Across South Asia - The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
+
+---
+
+### [Targeted Therapies Show Promise in Advanced Bowel and Pancreatic Cancer Treatment - The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJhTFIzeDNoY0I5QjkyZTFHRURXNW5KX0pnbXQ5WWpoM2wxalA5U3VuTTRhUFRSMWlmT05uRE5nTFU1bVU5ay1ZblpQS0NfS20xNXdGd3p0a1dxczVIVWxyekozQk1fc3F2NnUyMzMyTlljWXhnV0FGTTRtZlNUTHQwajQ4SXlyVXZtT2wxVmRfUFB4UU92c1FBVGlvUDRDcVJsWUExWnJtS2hNaFFZQmd1LTNLY28?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJhTFIzeDNoY0I5QjkyZTFHRURXNW5KX0pnbXQ5WWpoM2wxalA5U3VuTTRhUFRSMWlmT05uRE5nTFU1bVU5ay1ZblpQS0NfS20xNXdGd3p0a1dxczVIVWxyekozQk1fc3F2NnUyMzMyTlljWXhnV0FGTTRtZlNUTHQwajQ4SXlyVXZtT2wxVmRfUFB4UU92c1FBVGlvUDRDcVJsWUExWnJtS2hNaFFZQmd1LTNLY28?oc=5)
+
+---
 
 ### [As WHO agency flags cannabis smoke as possible cancer risk, Bengaluru doctors urge caution - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaGx3QXh0VlZTTXhYYWdqN1BpdnBzd3l6bU9iakJmZkJsM213cDNVZWJmOF9HODBUUDlZa0lRdmNZdmlGaEllR0JaVFBxWlVPS0c4YmxKVGk4SWh4a1Nqcjlwbm9tUkRaTkdzSmhBVXhha3FabVEyQ21IYjBnSUptazhRWUU3OVVxaERfZ1VaX1o3Um9UUmZwVmZXTV9fNXEzTF9IUWl1ZmZ4cVFZOUN1MUZ0d2ljZ2RRT3QzQWU1cUt0M085VlJBajVOZXlWWVFJcWNvMmJJdHhUN3c2ZDFrWTFSMXBodTFJYlRKdlgtYmUxbmk4MkFtYl930gH_AUFVX3lxTE5SNGFBMlpaLVdZVWhmdF8tVE1YTDQ1YTBVV1ZxUE84eUQ0SjZndHNxa3Zpc3M3YkxBSXRQSGZFNWJQcWtyaFNvM1BsWDhwall6TGtEdHhWQ1NUQmhGWFRBQ29KVFQxYUFpWlNJLUlKWWRmODA2X0wtSWptS282Yk9KVzlzMFNMeHFzeUVuUmVlRF9taGdMb0x4ZnQ4MjF2YUNYZ3FoQmlQRVhjaWxKZDlzYUx4eWFpaHRsRFZjLU1QajlsUU9iRm9DR0N1aU1UN29VdTVUOFVWMndkczYxNmhwOXZoTEtWU3dGWmNpLWJYRWpoLTNCTElUdGM3NVVlcw?oc=5)
 
@@ -75,6 +115,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0xfWFM
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMiekFVX3lxTFA3VktGV0p6eEFCQmhRYmhBRnZnTl9ldFhXMkUwOThTUmctdjRUb1gwVGtuZG1ZUGdwT1RMZVU5U3lEdEg2bWNfdnlEdzBoWHpyc1I0b3ZEcW4tcFRKT3RIVUQyOENxeXM2dW41MUo4RE9GNzlHUjJDVjJ30gF6QVVfeXFMUDdWS0ZXSnp4QUJCaFFiaEFGdmdOX2V0WFcyRTA5OFNSZy12NFRvWDBUa25kbVlQZ3BPVExlVTlTeUR0SDZtY192eUR3MGhYenJzUjRvdkRxbi1wVEpPdEhVRDI4Q3F5czZ1bjUxSjhET0Y3OUdSMkNWMnc?oc=5)
+
+---
+
+### [When Cortisol Signals Cancer: Cushing's Syndrome Due to Adrenocortical Carcinoma](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
 
 ---
 
@@ -138,6 +188,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwR
 
 ---
 
+### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+---
+
 ### [State level variation in self reported cancer diagnosis among adults aged 45 years and older in India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45dUtJS0Z4UERhQ3lFSXFQaEFnSU1KeWpTVzBHaTI4XzZUTmZjeFpnZHpRV3NtUm1WUTB5MUhvTWowZ0FhWUk0eGtBa0M4cDFuZWk5OW9TbVFZZXFPWUE0?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -150,7 +210,7 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45dUtJS0Z4UE
 
 ### [Beyond lung health: How rising AQI levels and air pollution can impact cancer patients and their treatmen - The Times of India](https://news.google.com/rss/articles/CBMimwJBVV95cUxQbll4RnN6Y2puN3BvMThGelIwcUY2aEIwMzY4MC02WExNbkw0Yy1fQlN5NHFoamhjTTFGcEtPa1JwQjlNclQ0RVZ2UlYzbXNDV1llLTlMQzkyWHd4RWxwM0Mwdy1CWGw2eW9NMkp1RXl4NTRHMWo0Q2FDUXVYTUV5NTRHaGNyYzUxUmpiaDlWM051NFZVdVNnLWFMNzVGWUhVQVlqWHd6N3g1TWV1WG5vR0lraHRKUlU2LWh1cHhuc0NtdmtiSGNjQWF6by1YMS1xVW1DdTVsRE9oVGNhaWMtTzAyNHFPUEtCMFpfN3Q5dWc4aTRGREdEVTZlS2VCam5hdGhEbmhfMThJZF9venB3SFhRd3dxWXk4WnBB0gGgAkFVX3lxTFBhYjRFMklETmp4RjBMMU85c0pKbERJVF9XeC15eERwZVM3eUw1eHhnZktRTXVIR2JHejBiTUp3SW1vblJrdUFIdU1paTZSaDZyWDAtVEM3ekxDaXlOczhKLU5FVlBaUVJTbW1lbHN0bVVjdkVkRXdYQkJqSmhXaUk5ejg1amh1dUlzSTR0OTRaTDdUbmViRVNzdm5leE5OV3hvSy1XM0xiS1BySnZnNTRuNjBXbXMyOXdvQkJBa0hSMTB2TVB2bzMtMVRGejZHUkNIME5HdFZqV2tRQmEzQXpPT2w2MUhXMy16elFTcVJCZUkzNzY5Q2d0TkltdV9sZVN6ZE8yQmNOTDZCUXhUa0JONkV4aEpKRWRTeDd4REFOMw?oc=5)
 
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+2026-12-12 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
@@ -235,6 +295,16 @@ Source: [News Mobile](https://news.google.com/rss/articles/CBMingFBVV95cUxPcHBWU
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0NhTURrWWRSX0E5bFlEbnhTeU56LVRVVkwyVWYxV01HZWlNNUFsYnhiNFdmaVJXR09vQXZVczJ2Vmh5NXpIREdsZkhXaFRJR0xfc1loV2NPYVlrVTRYTzJMTEJNaGJpemJLZExFTHlCdTVhZW5wQ0FEMFdxTXhqVHh5QzE5REhQM0ZoUmZnZ01MSnhXRlpLLTRXUGdlQUhYS1J2RDlYdjZIeC1xYjN0cWRkYXAtN01RcHoxZVNGUVlyMnRrYkHSAcYBQVVfeXFMT1NGaUlsRGloWjdrNjFVUW05Q3owUlF2ZUc2Z2VVTnRYSDZKa29NSEhzeTVGeFZVaUh6dEJIam16enI4OEpBMGFLR0JTSHoyRzJLUEpTemFwd0hBNklCelhydHFUQTRfXzh6VjdaOVBvX2JiTllYTnZFWldjTVNna0lmeG91dWZFYmE0NXB4Uk9uVVRmQTlQbHdvQ1NiWVo5S3psREVqT2FTYkhsazJkNDZCblp0MVFaZkRpMVpoeTNHUDhzb09B?oc=5)
+
+---
+
+### [Case Links Possible Liver Tumor Regression With IgG4 Inflammation](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1FWN3I2NWp2Rm9rUk4yVk50Vk0wLVFTSC1GM3lLRXJoRVNoWFRmaVVVbWt2dDJQSG5QYXEyMzRFT1oyUGtsWEV2WWR3RjZmWERCXzlOLWV3eU5RdFJvU01xd2V5NzNsM2hJdzg5R1NMa0ZVbHF3VklfeWo2amRXcVU3cU1PSDdzLU9CdjY3T1J4bms0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1FWN3I2NWp2Rm9rUk4yVk50Vk0wLVFTSC1GM3lLRXJoRVNoWFRmaVVVbWt2dDJQSG5QYXEyMzRFT1oyUGtsWEV2WWR3RjZmWERCXzlOLWV3eU5RdFJvU01xd2V5NzNsM2hJdzg5R1NMa0ZVbHF3VklfeWo2amRXcVU3cU1PSDdzLU9CdjY3T1J4bms0?oc=5)
 
 ---
 
@@ -428,6 +498,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2TU4wNGkzVXBhZ
 
 ---
 
+### [Suffering from Basedow for 10 years, a 68-year-old man has a thyroid tumor compressing his trachea, leaving only 4 mm](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUVaN0trOS1GT2JpT2FfcDBUU1dXMG1HNVMxMGRXamNwblhSQnBSenN5UU1zaXpIS1VkTUEycGVIX0NTbGwzZ1I0Z3NKSFk0M05ZLXhpS3kxQ0Uzd2VFT2Y0V1dGMklhSnl6endSQ2V3bDM0T3gwN2RvLUR6NGh0bGlsS2VkLVdyOG1Fb08xdjZqWS0tNGhnT1VzYmkzb21xOXV0a21OQ01vbS1FQ2RiaUUwRlJVZnhFa1Z3aWVZQnJOZW5pRmZ5S1lfN0luVW1YYVFDLQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeUVaN0trOS1GT2JpT2FfcDBUU1dXMG1HNVMxMGRXamNwblhSQnBSenN5UU1zaXpIS1VkTUEycGVIX0NTbGwzZ1I0Z3NKSFk0M05ZLXhpS3kxQ0Uzd2VFT2Y0V1dGMklhSnl6endSQ2V3bDM0T3gwN2RvLUR6NGh0bGlsS2VkLVdyOG1Fb08xdjZqWS0tNGhnT1VzYmkzb21xOXV0a21OQ01vbS1FQ2RiaUUwRlJVZnhFa1Z3aWVZQnJOZW5pRmZ5S1lfN0luVW1YYVFDLQ?oc=5)
+
+---
+
 ### [CTCF Shows Varied Cancer Associations Across Seven Digestive Tumor Types](https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9ja001ejA5LUFOd1did0F3eTVLazUzZGZIeTdJTUJiUXZhYW9Ca0ZkWTBRcnlTRWdPb1JrelZiYjNiYTVsT1pOMWU5aTYyWHd4elNCbXJlMWVNSE9xcmpYSEszQmt4M0c5a3JvcjB2b1BjUV9Yczdpemh4ZTc2QTB0b1VyRGtWOEZzMGZIVlhndUtZM0UyWnVtc0cyZw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cancer</span>
@@ -455,86 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0E1M2s3aEZqYTBQM3RoY25CNDZKT1lnbFJuSFNoTkpnM3lXQ3FmYUFZY2lHZndHZEx5ajFWNWVwTjFBWnZQSTBud094cVJaSTBwLTU3QTZWQjBGcUZZbE1VcGc4Qmg1MEp5em1seFVSX2tmbFBiUVFKRnNNMldTMTFsQWhNRDVaTjB3UDdNXzB0NnBRdmNNOGtmdy1XOUk?oc=5)
-
----
-
-### [Spanish Registry Links Breast Cancer Relapse Timing to Tumor Features](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNnRRbTlDdzVVSzZzdXc3OE55ek5OY2FrOXF0S0NNZTFUYndOZmFPZGh5b3A2SlEyUWxQV0x1WHRydnVYdFp2T1UzQzVwYUJpS1lQOU9mNENWUUlCZjN6eUlUYXlwTkJrVGI4OFhFZWFyWEd6dnZhVXJrRWNjNHFyQTlfY3RSMUs0QndYdXM4dkwwbTYxMnE5OVBR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNnRRbTlDdzVVSzZzdXc3OE55ek5OY2FrOXF0S0NNZTFUYndOZmFPZGh5b3A2SlEyUWxQV0x1WHRydnVYdFp2T1UzQzVwYUJpS1lQOU9mNENWUUlCZjN6eUlUYXlwTkJrVGI4OFhFZWFyWEd6dnZhVXJrRWNjNHFyQTlfY3RSMUs0QndYdXM4dkwwbTYxMnE5OVBR?oc=5)
-
----
-
-### [Review Finds Eclipta Cancer Evidence Remains Preclinical and Uneven](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3A1U0F3UVkwM2Jjd2UtaEVVSFF5VE1LM3NMd1RIQ3czcFBrdmlIS2FWVXBXZHhscERwZFYzTUsxbm4wb3czVVNnUzRGZm5nem5adzdXZmQxUWdnTmdUWEVldENNX2JsT3lTRThVUEx1ZW5DTWpCYUNSTnprcExIdzV1ajBmemhJS3lLSXBHX2xrRnowSUVz?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3A1U0F3UVkwM2Jjd2UtaEVVSFF5VE1LM3NMd1RIQ3czcFBrdmlIS2FWVXBXZHhscERwZFYzTUsxbm4wb3czVVNnUzRGZm5nem5adzdXZmQxUWdnTmdUWEVldENNX2JsT3lTRThVUEx1ZW5DTWpCYUNSTnprcExIdzV1ajBmemhJS3lLSXBHX2xrRnowSUVz?oc=5)
-
----
-
-### [Cell-Free DNA May Trace Tumor Lineage, but Not Metastatic Sites](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGVOM0Z3elJ4WGVkZTJwMUhqeXBQTkFHN2tNM2pfbmdtYmp0bWNQenRXd3N3ZjJoWGlNWXExTU5LMXlyZGNBSmNURWNDazZGZmpmX08xYllXTGFWeXlMeG4xT3dXMHg4MFVPd2ZtVW9pQUlHTnhvZ3dfTUR6bnZnNDdOOG1YOVhRcWNnd2xIVzA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGVOM0Z3elJ4WGVkZTJwMUhqeXBQTkFHN2tNM2pfbmdtYmp0bWNQenRXd3N3ZjJoWGlNWXExTU5LMXlyZGNBSmNURWNDazZGZmpmX08xYllXTGFWeXlMeG4xT3dXMHg4MFVPd2ZtVW9pQUlHTnhvZ3dfTUR6bnZnNDdOOG1YOVhRcWNnd2xIVzA?oc=5)
-
----
-
-### [Vorasidenib Held Off Low-Grade Brain Tumor Growth for a Median 44 Months in Longer INDIGO Trial Follow-Up - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONHJFaU50MW16c3VySGFxd1pjTFpGQTI1NU5zbGZHZk5oNTFVUjMwbHVBM3Baa3l5QU5YUFp4aHFicnhSeWpLYXl4YnFaclF5WHRzR1dpWVdCNy1QTnJNYkFQSVdhbVIwYVp0Xzg0QU9mdjRGNzFCSEtyYTQ2cHB4NUMzSDJJbWtweWpDN3FITFJzQQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxONHJFaU50MW16c3VySGFxd1pjTFpGQTI1NU5zbGZHZk5oNTFVUjMwbHVBM3Baa3l5QU5YUFp4aHFicnhSeWpLYXl4YnFaclF5WHRzR1dpWVdCNy1QTnJNYkFQSVdhbVIwYVp0Xzg0QU9mdjRGNzFCSEtyYTQ2cHB4NUMzSDJJbWtweWpDN3FITFJzQQ?oc=5)
-
----
-
-### [Moroccan Hospital Cohort Shows Rising Lung Cancer Caseload, Persistent Late Diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
-
----
-
-### [Experimental vaccine targets a key mechanism of breast cancer drug resistance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmtmaVdYaHU2SFVWaHZLaWNEd0ZXajVNNGc5czBham1PX0RDREtZckxBNHFxSkJ0cU9XUzliRU5FeHI0LWxZUE1INmxuV1QwSGNCclh6djA4T0gyQmt3OHZaR21WR3hoUnVYZlBqYXN2aHJIeWpaYnBBbjlGOXh0NlAwZWF1X2p5T21INUkyX3FfMkpVYnVCNHlpdy00T1A5NkpqVUNaR0NpRW1lRHo1dkVvVkhsMndoR0U1azY0LUVmS2c?oc=5)
-
----
-
-### [Nectin-4 Drug Shrank Tumors in Half of Pretreated Triple-Negative Breast Cancer Patients at Higher Dose in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGdkLTZnbTl0ZlIwMFUyM0tGNGpWczk4c1o4TFFnQ2diYWsydlNXcUtTS1c4LWlTSkVHanhYXzJzS1E4QlJNdmZvd1JXVkpyYk91R0VXTVdCckFHS2tGOEdHUzg4RENwU0xEc0ZqWkpVYndaZUs2NmtNTkMtXzdqLWs4OXRjN1dzbmdpZzNB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGdkLTZnbTl0ZlIwMFUyM0tGNGpWczk4c1o4TFFnQ2diYWsydlNXcUtTS1c4LWlTSkVHanhYXzJzS1E4QlJNdmZvd1JXVkpyYk91R0VXTVdCckFHS2tGOEdHUzg4RENwU0xEc0ZqWkpVYndaZUs2NmtNTkMtXzdqLWs4OXRjN1dzbmdpZzNB?oc=5)
-
----
-
-### [Radiotherapy Completion Was Linked to Survival in a Breast Cancer Cohort](https://news.google.com/rss/articles/CBMingFBVV95cUxOLXd3NC1tRUF4SWw0SlZSN3Q1bFFialhFQUwtczVZWHEwcGItazhNcTJWblY3T2N3SGlreDAtLUZaY1ktSXVERW95RzBSeFhrZnNFb2p6dkR0MHJEOEUtUlJEQjQ1azVwMWRYcDhYaDR5OEZ5S0NNdExlWnFZaUlZQWRCdmNrTEZFYXNGNXdZSDlQT1lQbVRvRXgxOExLZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLXd3NC1tRUF4SWw0SlZSN3Q1bFFialhFQUwtczVZWHEwcGItazhNcTJWblY3T2N3SGlreDAtLUZaY1ktSXVERW95RzBSeFhrZnNFb2p6dkR0MHJEOEUtUlJEQjQ1azVwMWRYcDhYaDR5OEZ5S0NNdExlWnFZaUlZQWRCdmNrTEZFYXNGNXdZSDlQT1lQbVRvRXgxOExLZw?oc=5)
 
 ---
 

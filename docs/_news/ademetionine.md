@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ademetionine. 10 predicted indications."
 permalink: /news/ademetionine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Ademetionine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ademetionine?">
-<strong>Ademetionine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Ademetionine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ademetionine with the latest
 <p><a href="{{ '/drugs/ademetionine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “colonic neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+---
 
 ### [Review Proposes Metabolic Reprogramming as a Seventh Factor in Rectal Cancer Radioresistance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzVpeFRJV013R0pPaDZkTDI0bDFqY3hGRnRTTTlqSWp2TXRHbUdSS1J1dTFzZmVJZTRVX0ZxcTFYQ2ZkRy1xbUo5YVlUZGNZZ1liRWZaY1NsWGdBSVhRazZNQ1czVWZyc1NaUjNyVl9SMU5QNXM4ZDZNdXNSamJkMjRrRzEwaE1Wd3lZRm5vWDJnSW9GRk9GMDR1aDBubXUtZGZmanpBSTRpdm9uaDktM1ZTMFFkdW1Y?oc=5)
 

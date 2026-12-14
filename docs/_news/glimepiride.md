@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Glimepiride News
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [Association Between Hypovitaminosis D and Poor Glycemic Control in Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnREQybE96Xy1FTHBDZVE4MWpmVmc0SmFvbEpaNlVvQ0ZrUWJONG5fWFg1SENtVnJCcHhJbjNQQ25lc0R0dnFpby1ORDlES2JWX0VRT3FHaC01cE9RS3pnLUs3cmQwME1BNEpHdlhCZjJXSGU3WmlpN19JSzg3Q3hRd1ZDQ2F1Tm8xVGlZOVdrTkFaSmM0dlI3VHhlb1dBRGxiT0tfR1lNRUhERmVmQllId01qRE9KS0R4UW9JVkhYdnZwN3JaWW0tc2xFMC1vUXdfcnlrVi1sRld0LW91V1hFTjZrcUVBXzk5WGZRUGpERC11S1dzYXdNZVpYSy1F?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
+
+<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnREQybE96Xy1FTHBDZVE4MWpmVmc0SmFvbEpaNlVvQ0ZrUWJONG5fWFg1SENtVnJCcHhJbjNQQ25lc0R0dnFpby1ORDlES2JWX0VRT3FHaC01cE9RS3pnLUs3cmQwME1BNEpHdlhCZjJXSGU3WmlpN19JSzg3Q3hRd1ZDQ2F1Tm8xVGlZOVdrTkFaSmM0dlI3VHhlb1dBRGxiT0tfR1lNRUhERmVmQllId01qRE9KS0R4UW9JVkhYdnZwN3JaWW0tc2xFMC1vUXdfcnlrVi1sRld0LW91V1hFTjZrcUVBXzk5WGZRUGpERC11S1dzYXdNZVpYSy1F?oc=5)
+
+---
+
+### [5 cheap habits to ward off blood sugar spikes - Fox News](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xZUJrZGFyVEo4ZkpuS25oSkE0d1R6X01zWjF1SVpZNHBwdjg0UUZCNzNwc0ZvVXpLUXNldHR4eGRRLXlKYlBLTmNKdkVwR1hiZm9tMHc5UW9xZ1Q3RFc2eXlCTVdydmdJdmpvblR6SkJVckc2VkdSbi1HMW1SQdIBgwFBVV95cUxNREZRbkJTLS12NDlWcnRkVEY2WFJTT3ctUld1d0pFOUdBYThjVFdjYTVnVGxqMi1WQUpMd3dNX3VuSlZwOWRlbjB6MzhRbXdZMHZXVG1TM1MwRmdzdEg4aXF5ZmpCNkNLY1VJOXd3NHA4Q3g2aUtMb3dLQXE3bjhtcmVGZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xZUJrZGFyVEo4ZkpuS25oSkE0d1R6X01zWjF1SVpZNHBwdjg0UUZCNzNwc0ZvVXpLUXNldHR4eGRRLXlKYlBLTmNKdkVwR1hiZm9tMHc5UW9xZ1Q3RFc2eXlCTVdydmdJdmpvblR6SkJVckc2VkdSbi1HMW1SQdIBgwFBVV95cUxNREZRbkJTLS12NDlWcnRkVEY2WFJTT3ctUld1d0pFOUdBYThjVFdjYTVnVGxqMi1WQUpMd3dNX3VuSlZwOWRlbjB6MzhRbXdZMHZXVG1TM1MwRmdzdEg4aXF5ZmpCNkNLY1VJOXd3NHA4Q3g2aUtMb3dLQXE3bjhtcmVGZw?oc=5)
+
+---
+
+### [Lose the fat, build more muscle: Getting the most from GLP-1 medication | The Straits Times - newspaper](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1ZYcUVCN1pXOWc0a3pYQVRQZzJSeEdpVUE2T1Vhak9FN2Y1ZU9aN2pNTVNLc1BIbXRrOXZpVGFmcGM3RGk1YnlZNV8yNDFacDMxWjZjUEtlYl96YTcyRTIzWDUtUlE4djJjSkhJeDVyZUN0d0xIby1yT0lNYVFCZVF6YmxablBsUGo4S0pRU1dXZ3hJUnMybkJSNjZEazM3eG02NWlaZ3lDTjRRNGlROWdQMklSdmRRc3RSQUphSzd1RjEyZ0hn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1ZYcUVCN1pXOWc0a3pYQVRQZzJSeEdpVUE2T1Vhak9FN2Y1ZU9aN2pNTVNLc1BIbXRrOXZpVGFmcGM3RGk1YnlZNV8yNDFacDMxWjZjUEtlYl96YTcyRTIzWDUtUlE4djJjSkhJeDVyZUN0d0xIby1yT0lNYVFCZVF6YmxablBsUGo4S0pRU1dXZ3hJUnMybkJSNjZEazM3eG02NWlaZ3lDTjRRNGlROWdQMklSdmRRc3RSQUphSzd1RjEyZ0hn?oc=5)
+
+---
+
+### [Seongdong-gu Expands Hypertension and Diabetes Medical Expense Support to All Ages, Up to KRW 80,000 a Year](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
+
+---
 
 ### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
 
@@ -203,6 +243,16 @@ Source: [Business Standard](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 
 ---
 
+### [People with diabetes and high blood fat need to be careful when eating watery sweet soup](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjdjMnA0d1lEc2lSZERxMHVUVzJEc2d4NC1UWWk4NUFfRVBhWjRLdDBGeVdxOGJEaGF6Vk5obDVBNUVuNkdDRW9jdVFYaGFEVno3OW9DQVdNenlaT0luS0psa0NxTXhJWVZ4R2pFeU5fd1VmUnVBUEFKWFZiQXZfWG1naWVwaFYtOTU2dmxfUzd3N3E2OXczeXZ3VUxYUlFTWDRMUmlkUUhMQjRiNE9Qb0V1ZFdfV25q?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjdjMnA0d1lEc2lSZERxMHVUVzJEc2d4NC1UWWk4NUFfRVBhWjRLdDBGeVdxOGJEaGF6Vk5obDVBNUVuNkdDRW9jdVFYaGFEVno3OW9DQVdNenlaT0luS0psa0NxTXhJWVZ4R2pFeU5fd1VmUnVBUEFKWFZiQXZfWG1naWVwaFYtOTU2dmxfUzd3N3E2OXczeXZ3VUxYUlFTWDRMUmlkUUhMQjRiNE9Qb0V1ZFdfV25q?oc=5)
+
+---
+
 ### [Diabetes-Related Visual Impairment Rates Have Remained Steady For Decades - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV95cUxNejBJZkE1akYyemE3TDVmRjRfQ0tVVWRBQ0xiOVhqU3IwT3FQSEtSYjk5eGRUYVBvbF96aExWeVF4SzM3bDVlUmJqem1oRExJTjVwaHpGd0lESnBsTk1uZDh3WkdNM1FIS2xMWlFPelVVbDQ3SnVxMnVxWGV1YUtCX1dhbzZqeGdoN3BQdkhMV2FGUEFXWWhBTkVxRnBJQjRmbXdMM2VTYWpEZXBKSldLOVZ4THQ2c2s?oc=5)
 
 2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
@@ -290,6 +340,16 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
+
+---
+
+### [Metabolomic signatures link dietary patterns to type 2 diabetes risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2eEptRkYwWWotNE9qS3FfVm1BcE1jOHV5dG03ZXI3bGpBSHQzR2VUeDN1d2R4LUNBSTBsZWY3Zy1fRkw0MGgxVEg1YjYxZ1hVb0E4TGZ1UUlHLWxzaUlB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2eEptRkYwWWotNE9qS3FfVm1BcE1jOHV5dG03ZXI3bGpBSHQzR2VUeDN1d2R4LUNBSTBsZWY3Zy1fRkw0MGgxVEg1YjYxZ1hVb0E4TGZ1UUlHLWxzaUlB?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Meghalaya Monitor](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
-
----
-
-### [Air Pollution Linked with Impaired Diabetes Glucose Regulation](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVJLUxzbmw5cUpXdWZ5NVFsWnpGMGlVMEQtazlnNko2RUh0elMzaGFlX2dHN0ZtQzFhcldIWlZWTWV0d1BkU2tjSlUzU0hVUkU5UEc2aDhWQUtmU3p6WkJUOW1sQ0xTck90VFJEM0RMTWFvTGNISHhYV3hYXzJyd3NtdHJWWlREckNtR2h0Z185eE00cEJzbjN3bGRPcF9XUVRLRk44Yw?oc=5)
-
----
-
-### [Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMivgJBVV95cUxNSHN5OGY5ZFFFdTJqV2dPV1RfZFJJbzVaZWE5UWZaS0NiYUJNaXFybVpvdFBocGUyYUV1SjJCVXBmckNRU2l6VFRaNEV3N1hkOEJOenNxS2NQdUsxWHdYbDZjNkhqRHJod04xNHV4Zjh4Ym5JcHotb0JtVUJCVldZbGVhVGdTWnRnbE15YWlETEltZFpKSGNTa0xhOHpCb1B4NktIRV9FZHpqMUJDSHoxVTJuOW8zTndtLW43SS16Zy1sdU5jRktlYXdydm5SMjRXSlJEMXBRbVVGaHhzaDd6NkJORTlCWHRWYkliR1B2WFI2NTF0eWdjMllnRnRuUzlpcFhsbE11NzVNTGtpNERQOElESExKOWVrMUpjbThib0g4c2Npc0c0SVVwZDJLVkxXcnpXUUp2cjU2d3dpa2c?oc=5)
-
----
-
-### [Frequency and Correlation Between Impaired Vibration Perception and Reduced Estimated Glomerular Filtration Rate in Long-Standing Type 2 Diabetes Mellitus: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNR01vZ2JEM0k4UU00RkdFRXNjRkFvdGdnY0NqMER4WDRYa0xkT1hxaUl1VnJzMm9MMHM1SVBZN3FPbTFKWjZRY3NreTBicHR5TkU4dnZ6NmZiZVpMVkRXcl9GQi0zTE1lWHZMM0FyTWh1d1FobG9JWjBhdkNLQlExdl9NeVROUWh5S2J2cGRfcVhBdHFTZUVLNHhyOHZLZEs2elVaa3hnTnNPU1F2dzdYeVJvOHpiZmZQajBzZmppNTJCZ25FbGJCaHc1cEh3OTFMNTZXZlVKOF9NR3FtTVZjb2tBLWxjQmp0ZHh4WWFGdEhRLU5PQnZRZVhuU25xalU5TVFPbHQ5ZmJ3YmJ3aVpxSEsyZ3pUaV9qeGR4ZmRmakRRNlNnRW41Q0swejU5UnVwZVlzb2pYUXJZLWJ6RXVFZWx0bkc1RG1tUVJCcm9xSTlZclZrT1lz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNR01vZ2JEM0k4UU00RkdFRXNjRkFvdGdnY0NqMER4WDRYa0xkT1hxaUl1VnJzMm9MMHM1SVBZN3FPbTFKWjZRY3NreTBicHR5TkU4dnZ6NmZiZVpMVkRXcl9GQi0zTE1lWHZMM0FyTWh1d1FobG9JWjBhdkNLQlExdl9NeVROUWh5S2J2cGRfcVhBdHFTZUVLNHhyOHZLZEs2elVaa3hnTnNPU1F2dzdYeVJvOHpiZmZQajBzZmppNTJCZ25FbGJCaHc1cEh3OTFMNTZXZlVKOF9NR3FtTVZjb2tBLWxjQmp0ZHh4WWFGdEhRLU5PQnZRZVhuU25xalU5TVFPbHQ5ZmJ3YmJ3aVpxSEsyZ3pUaV9qeGR4ZmRmakRRNlNnRW41Q0swejU5UnVwZVlzb2pYUXJZLWJ6RXVFZWx0bkc1RG1tUVJCcm9xSTlZclZrT1lz?oc=5)
-
----
-
-### [Probable Pleural Actinomycosis Presenting as Empyema in a Patient With Type 2 Diabetes Mellitus: A Case Report](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmtnSG8zVk1oSE1raEZpVDZLN2RvWmFpUTd2Qzk2eG5qVzJqX1Bjd3FrMVo1a2dqUmtCQl9kN2oxUTVYcGlsYkhlVmZzWlB6UDlmaDJUcE9GeWlUeHR2SmxndHFYMXdjYmFlV2h0YTl4amNrSjJtRmdCcTdzckZFWFRJSS1ydFBxVTl5R0pkOENadlpmUkhsM0U5Zm5laVd2Qm1Vb2tlb1laX0F2TUozVnV6aFRCNnRMY1M5X2VuVm9wUHVaRGcxSWg1QXpLVkFzYzFYRWNnN002SERENGhGLWVn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmtnSG8zVk1oSE1raEZpVDZLN2RvWmFpUTd2Qzk2eG5qVzJqX1Bjd3FrMVo1a2dqUmtCQl9kN2oxUTVYcGlsYkhlVmZzWlB6UDlmaDJUcE9GeWlUeHR2SmxndHFYMXdjYmFlV2h0YTl4amNrSjJtRmdCcTdzckZFWFRJSS1ydFBxVTl5R0pkOENadlpmUkhsM0U5Zm5laVd2Qm1Vb2tlb1laX0F2TUozVnV6aFRCNnRMY1M5X2VuVm9wUHVaRGcxSWg1QXpLVkFzYzFYRWNnN002SERENGhGLWVn?oc=5)
-
----
-
-### [Six chair exercises to try after every meal: ‘Benefits can be greater when…’ - The Indian Express](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGM4akxBZVJUZVNiTndPejJhcjZlUHVCM0oxdHFaeGhWQTloVW9lanlYc25vbVh1NUdXd0tlNlBWTUZlQXJrUHpLcDVRR0g0ajdRZnd6VnB1V2VVeDRIcTctbVZsYm0tWC1Lb2RUeGRSSXNXWnlOZklFS2RkYUFwOWNVcFhySWhxRG5jWWNFb2t3ZndNWUozd0xMLTBVak5teVdPbC1NdnkyRE43c2dxRlJvVktxMFU1dWpBdkUxU0ZSZkhSQ2NCTm9OdXpnQdIB1AFBVV95cUxQazBfSDNfMDNZTXR0cnNZNVBBbGozbzJianpDUlJUTkFHNzRveFhYb1dTNDY2OUgwaGhkN0x2SmRhazAtMjdxb2h5Z1FpQmRiNzJTRDRENnJta2dubnpwTm1URERtUEltQS1OUlNRR0NlanFYZDRSRFpTTkRKSkE0dnJZOWFta3BtT29xX28tWUloVkozbE1lc3JrdG9GcWFCLV9KUTZIX2xXMHNNcDNONGZQenZ4RW1uQTExYkIydFFrQnlneVl4S1RXUy1RRm9ubWszcQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGM4akxBZVJUZVNiTndPejJhcjZlUHVCM0oxdHFaeGhWQTloVW9lanlYc25vbVh1NUdXd0tlNlBWTUZlQXJrUHpLcDVRR0g0ajdRZnd6VnB1V2VVeDRIcTctbVZsYm0tWC1Lb2RUeGRSSXNXWnlOZklFS2RkYUFwOWNVcFhySWhxRG5jWWNFb2t3ZndNWUozd0xMLTBVak5teVdPbC1NdnkyRE43c2dxRlJvVktxMFU1dWpBdkUxU0ZSZkhSQ2NCTm9OdXpnQdIB1AFBVV95cUxQazBfSDNfMDNZTXR0cnNZNVBBbGozbzJianpDUlJUTkFHNzRveFhYb1dTNDY2OUgwaGhkN0x2SmRhazAtMjdxb2h5Z1FpQmRiNzJTRDRENnJta2dubnpwTm1URERtUEltQS1OUlNRR0NlanFYZDRSRFpTTkRKSkE0dnJZOWFta3BtT29xX28tWUloVkozbE1lc3JrdG9GcWFCLV9KUTZIX2xXMHNNcDNONGZQenZ4RW1uQTExYkIydFFrQnlneVl4S1RXUy1RRm9ubWszcQ?oc=5)
-
----
-
-### [Eating isn’t the only thing that affects blood sugar: 3 hidden triggers to know - The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkVVZUs0YlFNTXZYSTZjVkJ3ektueFoxQnhYWndrbWUzb0xOVjdFTkZLcGExSzNjQ2E2ZFNhM05YamZldnRGY2pmQnktQS1XTDFhWHFPS0JnNlNORXV5UG1lSFNscHRzZmd5LVhweWVrRGJaRWJhU2NtQ2Vhb1ZsWkxqOHJFTkU2bC01TGtZM2hMWTNhdkYwMlpJY3pKNkpMMmc1d1JRTHBkS0xBQ0oyWnB5WGYybkdqdnFYcldsTnNrTV9VZ0dTVHFHX0xtZ1RiV3JQRNIB2wFBVV95cUxPLU9kdnlXbzE0MU1vYjFwNWlsbjBBYXFUd05BaUlaTGRzZjB2THMwNWpMZTh4UTVxTkg1U1ZmWG1ybkxXdlhZTUJmZjNCOHNTa2JLYkp6MWRoWXVkRzRfZzl4VHI2aC03cjF0UTVKSXZScHl1eHBKV3YwWU1sQ2xaaFg5YzRPWnZ0aFdZdkFmQlVHTlJxVEJYZ1JpRUtaS1JGVk44OFVwLS1kMjA1RXI0Z0JmS3l2MkhnaU5hbXExbGhpOG9yaEppVFhRb0gtMzI4QWxWRUJvNUlyLTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkVVZUs0YlFNTXZYSTZjVkJ3ektueFoxQnhYWndrbWUzb0xOVjdFTkZLcGExSzNjQ2E2ZFNhM05YamZldnRGY2pmQnktQS1XTDFhWHFPS0JnNlNORXV5UG1lSFNscHRzZmd5LVhweWVrRGJaRWJhU2NtQ2Vhb1ZsWkxqOHJFTkU2bC01TGtZM2hMWTNhdkYwMlpJY3pKNkpMMmc1d1JRTHBkS0xBQ0oyWnB5WGYybkdqdnFYcldsTnNrTV9VZ0dTVHFHX0xtZ1RiV3JQRNIB2wFBVV95cUxPLU9kdnlXbzE0MU1vYjFwNWlsbjBBYXFUd05BaUlaTGRzZjB2THMwNWpMZTh4UTVxTkg1U1ZmWG1ybkxXdlhZTUJmZjNCOHNTa2JLYkp6MWRoWXVkRzRfZzl4VHI2aC03cjF0UTVKSXZScHl1eHBKV3YwWU1sQ2xaaFg5YzRPWnZ0aFdZdkFmQlVHTlJxVEJYZ1JpRUtaS1JGVk44OFVwLS1kMjA1RXI0Z0JmS3l2MkhnaU5hbXExbGhpOG9yaEppVFhRb0gtMzI4QWxWRUJvNUlyLTQ?oc=5)
 
 ---
 

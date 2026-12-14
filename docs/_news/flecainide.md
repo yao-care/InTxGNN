@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Flecainide News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Doctors Confirm Mini-Stroke After ChatGPT Detects Confusion in User's Text Messages - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnYyZklCV2hWZnZ6ak01b0xGbHBNYUR1aTJYcy1UNUh3ei1ObjBvaUJYX2Vrd19nTlA3YWRFbE1FV1NvNWljSE45MGhrVFpDbVdZcnh5LUc4bFNoZzFtX1QxOExMbng1R0ZRSGNVNU8wYTJfd3EtVzdGTVFHYXB1T08xVi00clFDTWtpTnljRkxfUGtOcFlvMTNqN3I0VUhPVlVtRjdPaWhVMF9GZVpqWk1lUnBWWEI0TDVJbHAwX3dQLVliTmZiZDFhTlZ1SnVkSHVhTzNB0gHWAUFVX3lxTE5WdjJmSUJXaFZmdnpqTTVvTEZscE1hRHVpMlhzLVQ1SHd6LU5uMG9pQlhfZWt3X2dOUDdhZEVsTUVXU281aWNITjkwaGtUWkNtV1lyeHktRzhsU2hnMW1fVDE4TExueDVHRlFIY1U1TzBhMl93cS1XN0ZNUUdhcHVPTzFWLTRyUUNNa2lOeWNGTF9Qa05wWW8xM2o3cjRVSE9WVW1GN09paFUwX0ZlWmpaTWVScFZYQjRMNUlscDBfd1AtWWJOZmJkMWFOVnVKdWRIdWFPM0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnYyZklCV2hWZnZ6ak01b0xGbHBNYUR1aTJYcy1UNUh3ei1ObjBvaUJYX2Vrd19nTlA3YWRFbE1FV1NvNWljSE45MGhrVFpDbVdZcnh5LUc4bFNoZzFtX1QxOExMbng1R0ZRSGNVNU8wYTJfd3EtVzdGTVFHYXB1T08xVi00clFDTWtpTnljRkxfUGtOcFlvMTNqN3I0VUhPVlVtRjdPaWhVMF9GZVpqWk1lUnBWWEI0TDVJbHAwX3dQLVliTmZiZDFhTlZ1SnVkSHVhTzNB0gHWAUFVX3lxTE5WdjJmSUJXaFZmdnpqTTVvTEZscE1hRHVpMlhzLVQ1SHd6LU5uMG9pQlhfZWt3X2dOUDdhZEVsTUVXU281aWNITjkwaGtUWkNtV1lyeHktRzhsU2hnMW1fVDE4TExueDVHRlFIY1U1TzBhMl93cS1XN0ZNUUdhcHVPTzFWLTRyUUNNa2lOeWNGTF9Qa05wWW8xM2o3cjRVSE9WVW1GN09paFUwX0ZlWmpaTWVScFZYQjRMNUlscDBfd1AtWWJOZmJkMWFOVnVKdWRIdWFPM0E?oc=5)
+
+---
+
+### [AI Could Transform Stroke Care by Speeding Up Diagnosis and Reducing Treatment Delays - The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGpYS1diVzB6Ylg5UW9jckZpMWQ5Y1JpZ0U4enpBaUJQTlREUXZjS3JlQmlHMzRzU2lLX0NDVGFXckE1NmVhSnhWaVltazBXN2I3UlJSMHYzM21tbTJpVy1GSl9nYjJRaEY4Zzd4TEIwMnlaZmtVLXFLZl9jd19JYVl3c0FlSHZYRUxYdjZsRDg3SmZLeC1VeDlrZ2JLQ2xBQlNtUExBOW0tMUpBbDk0cDVkTUt6dE1ScGdsdg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGpYS1diVzB6Ylg5UW9jckZpMWQ5Y1JpZ0U4enpBaUJQTlREUXZjS3JlQmlHMzRzU2lLX0NDVGFXckE1NmVhSnhWaVltazBXN2I3UlJSMHYzM21tbTJpVy1GSl9nYjJRaEY4Zzd4TEIwMnlaZmtVLXFLZl9jd19JYVl3c0FlSHZYRUxYdjZsRDg3SmZLeC1VeDlrZ2JLQ2xBQlNtUExBOW0tMUpBbDk0cDVkTUt6dE1ScGdsdg?oc=5)
+
+---
 
 ### [Marko Stunt Injured in Memphis Wrestling Match Despite Previous Risk of Paralysis - Yahoo Sports](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmF6bGZReEtaeGxZVnFFOEUtV0hxcDNmLXBkTEszeVNFNW84R2QtaEFNM0pRNjV2aEY2QWxXeW1rLVY5eW84SVBGT3I3ZGpWdlYxRWVlUTVSdlhyaEd5S0tGZV9xV0lGT1h0Rk56bGI0RmprTEdiZUhZekxsRndpc1ItSmVMNVlfUmhBNE5yNHBpb0R6V0dLOWhEM2o?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXS
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
-
----
-
-### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
----
-
-### [Understanding Justin Bieber’s facial paralysis - The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
 
 ---
 

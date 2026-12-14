@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # heart disease (cardiovascular) News
@@ -31,6 +31,38 @@ This page brings together the latest health news about “heart disease” and l
 </div>
 
 ## Related News (50)
+
+### [Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: Study - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDVvRFUySlhYSmRRZkJnQnExRjhlcEFYR0NyX0E1QUFZUHlLVTRzbXBhU3N4ZU9FcWV5Z3l4bHd1UzlPaUhsWld2V0dTMm0wWW91c1MyaDBMaW9nMjJHa19GajloeUJSTWNXV0x0YkVJTkhFaXlldkkteEVDeHJSR3RESEw2RlozbDRRVnhXb1M5OXJfbkNVLWkxVHRUZEk3WjlPVTByRUphRUdzZ0M4dHJJeklILWxVcEw5aEt0RGtrQXJyY2c?oc=5)
+
+2026-12-14
+
+Source: [DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDVvRFUySlhYSmRRZkJnQnExRjhlcEFYR0NyX0E1QUFZUHlLVTRzbXBhU3N4ZU9FcWV5Z3l4bHd1UzlPaUhsWld2V0dTMm0wWW91c1MyaDBMaW9nMjJHa19GajloeUJSTWNXV0x0YkVJTkhFaXlldkkteEVDeHJSR3RESEw2RlozbDRRVnhXb1M5OXJfbkNVLWkxVHRUZEk3WjlPVTByRUphRUdzZ0M4dHJJeklILWxVcEw5aEt0RGtrQXJyY2c?oc=5)
+
+---
+
+### [AI analysis of CT scans can create heart ‘fitness’ score](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdXalRRU3lVRzI1dFlRVFVkV0VvTkFSSnFBc2FIY2dLc0xicUtGZXR1VVdVczU1MUhXcDJ6bHk1ZF9EX2hsNEp2eU5sV09TQTNYNjRMQXhTTnN4aGp1NXdhZVcxazdzYlhfVVU2VWswZTlUc053WC1MZG5nWDBzNmJ6UU9Ddw?oc=5)
+
+2026-12-14
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdXalRRU3lVRzI1dFlRVFVkV0VvTkFSSnFBc2FIY2dLc0xicUtGZXR1VVdVczU1MUhXcDJ6bHk1ZF9EX2hsNEp2eU5sV09TQTNYNjRMQXhTTnN4aGp1NXdhZVcxazdzYlhfVVU2VWswZTlUc053WC1MZG5nWDBzNmJ6UU9Ddw?oc=5)
+
+---
+
+### [Transcatheter heart valve replacement saves 73-year-old man with severe heart disease.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
+
+2026-12-14
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
+
+---
+
+### [Cardiovascular Risk Factors Rise Among Post-9/11 Veterans - U.S. Medicine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmFSUGs2OFNSU29qbzIyR0JZczhFVXVzeDliMjdFN2Jha0lNLWNCZ0lRMTNuS3Y0SVpHSWh2elpydTBCODYwMHgzVjVpVzE2a0R3STZaVU4yTjRGU1dnUkNnUk1MOVV6UTZLN0V3dG5UUVNXVlBhVmlqY2pxVDE4NG44MzlNRkRYclRCNnBsbjdmdm5pSG9lTWJsSE41Z0Fka2d2M0V6QWhseUpPMXZaWTBmOTVPMFlZNkEwaDlDR091UQ?oc=5)
+
+2026-12-13
+
+Source: [U.S. Medicine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmFSUGs2OFNSU29qbzIyR0JZczhFVXVzeDliMjdFN2Jha0lNLWNCZ0lRMTNuS3Y0SVpHSWh2elpydTBCODYwMHgzVjVpVzE2a0R3STZaVU4yTjRGU1dnUkNnUk1MOVV6UTZLN0V3dG5UUVNXVlBhVmlqY2pxVDE4NG44MzlNRkRYclRCNnBsbjdmdm5pSG9lTWJsSE41Z0Fka2d2M0V6QWhseUpPMXZaWTBmOTVPMFlZNkEwaDlDR091UQ?oc=5)
+
+---
 
 ### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
 
@@ -101,6 +133,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWVG
 2026-12-11
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
+
+---
+
+### [Men and Women Have Unique Risks When It Comes to Heart Disease - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
+
+2026-12-10
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVMQVBOeTBZdGdMLUE4amdZQ0pydzM0UDE3SC1TdnI5R3NveVRsNGlaWUF0R2ZBWlRiYzY2RWFxQW81bk1CdzJPOHlzUmUxbURpWHRmUEhfaTJsekdqZkJSazZWcThEYUNBcGRlamZXNUJ5NTMwZXNZNjVxQjZuc2FjY2x5ZHlTTWNKN2o0QW5hNGw1REh6UnRqWUJ0VmtiZURF?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTQz
 2026-12-04
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
----
-
-### [Blood pressure drugs may help keep stroke at bay even in low-risk individuals - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nUjBETEVaRjg0M0owY2FkeXdfX3RmRi1fWE1rT0RNekFlUHNJaFJkNWVqUXgwc3Z0LVR0UGNYMTZkS3RzeW1QV2x6ZWg2NkVFVGRB?oc=5)
-
-2026-12-04
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nUjBETEVaRjg0M0owY2FkeXdfX3RmRi1fWE1rT0RNekFlUHNJaFJkNWVqUXgwc3Z0LVR0UGNYMTZkS3RzeW1QV2x6ZWg2NkVFVGRB?oc=5)
-
----
-
-### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
-2026-12-04
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
----
-
-### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
-
-2026-12-04
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
-
----
-
-### [Rich countries dominate clinical trials. World’s sickest populations are left out](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZalhXTXRQSUNSNTBUT0dEMm42UzNkLVBKYzdLTExQRzM4V0k0T3ZTNU9Vc3ZUWnM4azVYMVB0aXVic2hldzNZbUtRRzkxR0otaWhuaXhpQVRFUEptck1wNFRsZHUtbUw0UUFUWlItcmxfX1JQMi1PUENhWlRacHdrc2RvYldhcXRGRW11YW05T2dqbdIBngFBVV95cUxPUmIyaHVtU2VmYzF5dlVKay0zR2JGTmFKU2FpbFl1UTk2SVYxY1JnUUdCVUxiNGxCb3J4cHItV2kzRzZ0ZFVoeWRnZC02NWVjYUh4dTBrQjRLY1hMb0FEYlZ5cFd2dzVpQWg2Q3FHcjZfb3g0SlZKODlrY2FXS0J6ampUVktTeG9DRjU3UURacTJWQ21YZkNKYnNEVUM2QQ?oc=5)
-
-2026-12-04
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlGOVlZalhXTXRQSUNSNTBUT0dEMm42UzNkLVBKYzdLTExQRzM4V0k0T3ZTNU9Vc3ZUWnM4azVYMVB0aXVic2hldzNZbUtRRzkxR0otaWhuaXhpQVRFUEptck1wNFRsZHUtbUw0UUFUWlItcmxfX1JQMi1PUENhWlRacHdrc2RvYldhcXRGRW11YW05T2dqbdIBngFBVV95cUxPUmIyaHVtU2VmYzF5dlVKay0zR2JGTmFKU2FpbFl1UTk2SVYxY1JnUUdCVUxiNGxCb3J4cHItV2kzRzZ0ZFVoeWRnZC02NWVjYUh4dTBrQjRLY1hMb0FEYlZ5cFd2dzVpQWg2Q3FHcjZfb3g0SlZKODlrY2FXS0J6ampUVktTeG9DRjU3UURacTJWQ21YZkNKYnNEVUM2QQ?oc=5)
-
----
-
-### [GSK Starts Phase III Shingrix Cardiovascular Trial - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTY5bVNJV2Q5ZFJxbklid1UweWw2a3NleHo0dWZ4Z2Y4aVYyd0FRWEM1WmE1MWdzc05JNURmX090cnVFVjFZSEh0NW5TN1YwUE9ueHFXTXJmN3lsTTFmdUJyQTVHYWozQnNZS0p0Z0FHcXgzSHA5YTdzZkZlbXhKalJObU5nTWNh?oc=5)
-
-2026-12-04
-
-Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTY5bVNJV2Q5ZFJxbklid1UweWw2a3NleHo0dWZ4Z2Y4aVYyd0FRWEM1WmE1MWdzc05JNURmX090cnVFVjFZSEh0NW5TN1YwUE9ueHFXTXJmN3lsTTFmdUJyQTVHYWozQnNZS0p0Z0FHcXgzSHA5YTdzZkZlbXhKalJObU5nTWNh?oc=5)
 
 ---
 

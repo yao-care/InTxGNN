@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [An ELABELA-based model for predicting preeclampsia in early gestation: a prospective cohort study in a Southwest Chinese population](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+2026-12-11 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+---
 
 ### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
 

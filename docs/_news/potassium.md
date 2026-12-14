@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [From sodium–potassium balance to food is medicine: recent advances in nutrition and blood pressure management 2025](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRkJDbnRpNDlvcTdpNjdlNXFKSllXSTk5Q1YzaU5OenhyS1B2a2haeEQtVVZScENmdU5qcy1talU5bGpic0JSd3o3OW9fQU5fdktFUFEwLXBTU1Rsd1ZV?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Potassium</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRkJDbnRpNDlvcTdpNjdlNXFKSllXSTk5Q1YzaU5OenhyS1B2a2haeEQtVVZScENmdU5qcy1talU5bGpic0JSd3o3OW9fQU5fdktFUFEwLXBTU1Rsd1ZV?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
 
