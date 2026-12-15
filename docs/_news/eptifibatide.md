@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eptifibatide. 10 predicted indications."
 permalink: /news/eptifibatide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Eptifibatide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Eptifibatide with the latest
 
 ## Related News (50)
 
+### [Life after treatment: Why cancer survivorship demands comprehensive care - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
+
+---
+
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
 2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -61,6 +71,16 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cU
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
+
+### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
 
 ---
 
@@ -194,6 +214,26 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZHRKb
 
 ---
 
+### [Cancer Trial Finds Some Patients Can Stop Breast Cancer Treatment](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdFJwTzFTeVpFelNrdl8xV3FBSU5LeVhzMlJtbjhBejRKMEZDV01TcE40TmdNcGFDcTlxZnIwQng3Yy03VlZkWW03dk0yUXNFaUFFR1ZUUWdDbVNlSzFBdzk2SmJQWVAx?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdFJwTzFTeVpFelNrdl8xV3FBSU5LeVhzMlJtbjhBejRKMEZDV01TcE40TmdNcGFDcTlxZnIwQng3Yy03VlZkWW03dk0yUXNFaUFFR1ZUUWdDbVNlSzFBdzk2SmJQWVAx?oc=5)
+
+---
+
+### [I Have Metastatic Breast Cancer. Good Scans Don’t End the Fear | Opinion](https://news.google.com/rss/articles/CBMihwFBVV95cUxObXg1OFJZTGR3dkV5UXVUd0wtcWxSWjdzdFU4RnFTTTRKQXNidkcyME56VmxWN1FRZ1d5blNDdE5pN3ZJenlhdkdQZWNnUVZ0QjJudnlLbDVVd2dEazVQV3YtMk1wbE95M0w0UlEwc2NWVWxnalhEQktZZmJVcVl3TVdZQWFPbXM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMihwFBVV95cUxObXg1OFJZTGR3dkV5UXVUd0wtcWxSWjdzdFU4RnFTTTRKQXNidkcyME56VmxWN1FRZ1d5blNDdE5pN3ZJenlhdkdQZWNnUVZ0QjJudnlLbDVVd2dEazVQV3YtMk1wbE95M0w0UlEwc2NWVWxnalhEQktZZmJVcVl3TVdZQWFPbXM?oc=5)
+
+---
+
 ### [Supplemental Breast MRI Cuts Early Detection Failure in AI-Flagged Women](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">AFib</span>
@@ -281,6 +321,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMihAJBVV95cUxQbE9x
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
+
+---
+
+### [New MSK tool separated metastatic breast cancer patients by progression risk—but it cannot yet guide treatment - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxNck9nUzdhN3BJVFNLdjJaVjVwSWlsYXhSanBPSXlWSFFrazlYNWF4Nks4aldsa19SMUZrdFFwdHh3eUx4OURyVXE4R3NDbGhLakNZcHNTTUhwdzMtZXZsZFM2YWpfdG43c1hJUEU4aGxMd0NmV2w0dnp6T2l4SjY0LThsNExGZ0FMcHlFcUlrWFd2Zw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVv
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
-
----
-
-### [Does Turmeric Help Osteoarthritis? Review Finds Limited Benefit](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
----
-
-### [Night shifts and breast cancer risk: new study finds no link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
----
-
-### [A drug to help keep common breast tumours at bay](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50WE9mUmdtbnMxaU8tOGJkR1o5YVRLMzJvNzNFUmxlZ3RPeDVPdjhHQmRJMG5pZFc1MTZXOFZyQW9TMVZlbE1UeFZ2TVlYQ19xYkVMbjNxT1RCaDV1dTNj?oc=5)
-
----
-
-### [Fred Hutch at SABCS: Leading innovation in HR+/HER2 metastatic breast cancer and helping deliver the first new endocrine therapy in more than 20 years | Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMzZDZmRvd19ILTN0TTNrc2RNd2FQdWg5aDctRUptYlpGVl85ckQzNUJxSEk3ejV5UWt4M3ptMmF5Q1EzeFc0Qk1qYUUwT2cwUzhfaFFkaEgwRzhoM2thZXcteUZMN0tjNXVVSTRfa0tYODhtNWttdlpWRGk0LU5KcnM1TjFEX2hwaEJLYkF3ZDJibW41a3ZwR3JkcXpVajBBZlNtdWd5aUV4d3RaZkxvYUd3Zkl4Ui1qUXB5d3VGQW8wN0NGSFZGYkcyTVAycERZMWpvdlVnaWJKMmF3NVM2Z0V4eXZlN181dzRqQmdfZk5pMTJCc1dOajB2aDdVdmkzZVpoZTUtMXd2aXotUzBn0gGPAkFVX3lxTFAzNkNmZG93X0gtM3RNM2tzZE13YVB1aDloNy1FSm1iWkZWXzlyRDM1QnFISTd6NXlRa3gzem0yYXlDUTN4VzRCTWphRTBPZzBTOF9oUWRoSDBHOGgza2Fldy15Rkw3S2M1dVVJNF9rS1g4OG01a212WlZEaTQtTkpyczVOMURfaHBoQktiQXdkMmJtbjVrdnBHcmRxelVqMEFmU211Z3lpRXh3dFpmTG9hR3dmSXhSLWpRcHl3dUZBbzA3Q0ZIVkZiRzJNUDJwRFkxam92VWdpYkoyYXc1UzZnRXh5dmU3XzV3NGpCZ19mTmkxMkJzV05qMHZoN1V2aTNlWmhlNS0xd3Zpei1TMGc?oc=5)
-
----
-
-### [A novel Rb1/p16 immunohistochemistry composite score associated with early progression during CDK4/6 inhibitor treatment in HR+/HER2- metastatic breast cancer: A prospective real-world study in an egyptian cohort](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tS2tkbUtBdnJ2VjFzc2NEUkVIOWhmSzAtTmhReE1UTjJnZnZpWkNuOUkxSkNpdjNXd2lrN1ZKSWVQM1NxakwwdGN2VnYtZ0lWYzRLUmJGbkN4cFhnMWZF?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tS2tkbUtBdnJ2VjFzc2NEUkVIOWhmSzAtTmhReE1UTjJnZnZpWkNuOUkxSkNpdjNXd2lrN1ZKSWVQM1NxakwwdGN2VnYtZ0lWYzRLUmJGbkN4cFhnMWZF?oc=5)
 
 ---
 

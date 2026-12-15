@@ -1,16 +1,132 @@
 ---
-layout: id_redirect
-permalink: /news/xylitol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Xylitol News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Xylitol. 1 predicted indications."
+permalink: /news/xylitol/
+last_modified_at: 2026-12-15
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/xylitol/">
-<meta http-equiv="refresh" content="0; url=/drugs/xylitol/">
-<script>location="/drugs/xylitol/"</script>
-<a href="/drugs/xylitol/">/drugs/xylitol/</a>
-</html>
+
+# Xylitol News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Xylitol?">
+<strong>Xylitol</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Xylitol with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (1)</strong>:<ul>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/xylitol/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (5)
+
+### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+---
+
+### [Why do experts warn that 'even one case of meningococcal disease is too many'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+---
+
+### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+2026-12-13 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
+
+### [Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+---
+
+### [Systematic Review Finds Sparse Recent US Data on Meningococcal Disease Sequelae](https://news.google.com/rss/articles/CBMipwFBVV95cUxObk0xZ29UTXNubWoyU1Q0T3RfTUxtVmJEOG9OWmNMcldjWENObzhfWUNfN2NlY2s2cHhyWGlJN2xyNDdYenhNd29oaEtyb00zemd6SF9fSnUxQksxWHdoY0tYMkxMaWQwNDlCUlNtQWRnMzRDTjQtbXA4RVJKUmRKek9ITzcyUWxQTWU0cGZramZiQS0yMkhvODUycm9NeEFjUDVJRVlMaw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxObk0xZ29UTXNubWoyU1Q0T3RfTUxtVmJEOG9OWmNMcldjWENObzhfWUNfN2NlY2s2cHhyWGlJN2xyNDdYenhNd29oaEtyb00zemd6SF9fSnUxQksxWHdoY0tYMkxMaWQwNDlCUlNtQWRnMzRDTjQtbXA4RVJKUmRKek9ITzcyUWxQTWU0cGZramZiQS0yMkhvODUycm9NeEFjUDVJRVlMaw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -3,9 +3,9 @@ layout: default
 title: "diabetic retinopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic retinopathy. 6 articles, 7 related drugs."
+description: "Health news about diabetic retinopathy. 7 articles, 7 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # diabetic retinopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic retinopathy?">
-<strong>diabetic retinopathy</strong> currently has <strong>6 news articles</strong> and 7 related drugs.
+<strong>diabetic retinopathy</strong> currently has <strong>7 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about â€œdiabetic retinopathyâ€
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
+
+2026-12-14
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
+
+---
 
 ### [Diabetic retinopathy: Why do you need an eye test even if you see clearly - India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0TlBkdUtjSU9BZEZKeHhhdE9NY3RRTnJYa2NtQUV1OXdfTl9zQ1BRR040QXV4U252c2JBNEhqTGR0QUdCVjVFVHYxR1FIdHBQRmlIN2JnNDdnazFRZE1ZU05DTlZhd2JzYW1oTTBVZlE2czJyMC1EM0xRZFJDWEtzd1d3RjNQVzlzWm56ZF80MUZEcEZ0cVkwZUF2TjJ4N3NlQmFXNEZhT09JTXNTd2ozb9IBuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh?oc=5)
 

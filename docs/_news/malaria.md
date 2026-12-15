@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 34 articles, 4 related drugs."
+description: "Health news about malaria. 35 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>34 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>35 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Malaria Successes Show Signs of Stalling](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZfTEs0ams3Wl9BVzhGOXdmY2RWU3gwQ3FGN2ozU2h2R0l0NHFDV0tHbmYwTU5pazJSR2ZpMkFpTkx4SUliR2Z6RzJNOVBmeTZTRVJ1TDE4bXQzQjZjVEExbldCMTFWVDFMMlYxUEdMQWpoOWtlSkVobjR2WnlFVklIMzEwLWFmeXhGTm0?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZfTEs0ams3Wl9BVzhGOXdmY2RWU3gwQ3FGN2ozU2h2R0l0NHFDV0tHbmYwTU5pazJSR2ZpMkFpTkx4SUliR2Z6RzJNOVBmeTZTRVJ1TDE4bXQzQjZjVEExbldCMTFWVDFMMlYxUEdMQWpoOWtlSkVobjR2WnlFVklIMzEwLWFmeXhGTm0?oc=5)
+
+---
 
 ### [World Health Organization’s Report on Global Malaria Disease - Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
 

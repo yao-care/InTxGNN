@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's (Parkinson disease). 11 articles, 8 related drugs."
+description: "Health news about parkinson's (Parkinson disease). 13 articles, 8 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's (Parkinson disease)?">
-<strong>parkinson's (Parkinson disease)</strong> currently has <strong>11 news articles</strong> and 8 related drugs.
+<strong>parkinson's (Parkinson disease)</strong> currently has <strong>13 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “parkinson's” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+2026-12-15
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+---
 
 ### [Parkinson's disease: New study finds toxic protein build-up outside the brain - CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2FUaXh3bXJUVk9VNW94RTVobWtIbmdxZVlXT2M3eFZ4RlZRX0pmaUxSaEk0aHI3VE5mUnNDSkw3aVFVUldpV2FESTZmZV83Z3pzcWJyTEdvelQ1eVVFN1gxdjVhaGN3Rzl3ZjBUQkFvYTZmYWFkRHJSVlZhQkNCTTg2aUE2YVFNTksxaTZlZURCcmlwLTZpbUF5U2tmaUVWQkdfb1BtSDhrbmlBaVVHN3NQSzRKNEtveHJCQUFkVF9BYjBfU3BBcmprU0d4OFhi0gHWAUFVX3lxTFBkVWpqckNOaWJTNG5jR2ZFWW1CcWRHczhVcnhjNzdxZVVQZWtLQm16LTJvTlh4ZkZZVnhjLUxiYUVlXzQ4b2VxMnM3ZHBtNnF4S0dNWUIyUG1wblBUZmw5YVpUQ29UbDIzdS1KM1FjS2VZT0VmZkp5LXhRZjV5S1dRN291RDVsZUhwSXZBUTVDcm5wdWJzR0JrSTMybTQ3dkdSbTQ0a1NJVzNMYjRvVXZWdkZPcG1zM3NRVnVzSHdROTdrUmlxRUphY1ROR2xWWTBlWkxNTWc?oc=5)
 
@@ -76,6 +84,14 @@ Source: [The Week](https://news.google.com/rss/articles/CBMiugFBVV95cUxOelpLSTdG
 2026-12-12
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
+
+---
+
+### [Carly Simon, 'You're So Vain' singer, opens up about Parkinson's diagnosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+2026-12-10
+
+Source: [KMBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
 
 ---
 

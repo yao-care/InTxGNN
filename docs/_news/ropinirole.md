@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Ropinirole News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+---
+
 ### [Parkinson's disease: New study finds toxic protein build-up outside the brain - CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2FUaXh3bXJUVk9VNW94RTVobWtIbmdxZVlXT2M3eFZ4RlZRX0pmaUxSaEk0aHI3VE5mUnNDSkw3aVFVUldpV2FESTZmZV83Z3pzcWJyTEdvelQ1eVVFN1gxdjVhaGN3Rzl3ZjBUQkFvYTZmYWFkRHJSVlZhQkNCTTg2aUE2YVFNTksxaTZlZURCcmlwLTZpbUF5U2tmaUVWQkdfb1BtSDhrbmlBaVVHN3NQSzRKNEtveHJCQUFkVF9BYjBfU3BBcmprU0d4OFhi0gHWAUFVX3lxTFBkVWpqckNOaWJTNG5jR2ZFWW1CcWRHczhVcnhjNzdxZVVQZWtLQm16LTJvTlh4ZkZZVnhjLUxiYUVlXzQ4b2VxMnM3ZHBtNnF4S0dNWUIyUG1wblBUZmw5YVpUQ29UbDIzdS1KM1FjS2VZT0VmZkp5LXhRZjV5S1dRN291RDVsZUhwSXZBUTVDcm5wdWJzR0JrSTMybTQ3dkdSbTQ0a1NJVzNMYjRvVXZWdkZPcG1zM3NRVnVzSHdROTdrUmlxRUphY1ROR2xWWTBlWkxNTWc?oc=5)
 
 2026-12-13 <span class="news-indication-tag">parkinson's</span>
@@ -56,9 +66,9 @@ Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2FUaXh
 
 ### [New study reveals hidden cause of Parkinson's, offers hope for future treatments - The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
 
-2026-12-13 <span class="news-indication-tag">parkinson disease</span>
+2026-12-13 <span class="news-indication-tag">parkinson's</span>
 
-<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
 
@@ -201,6 +211,16 @@ Source: [Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
+
+---
+
+### [Carly Simon, 'You're So Vain' singer, opens up about Parkinson's diagnosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [KMBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
-
----
-
-### [Pre-recruitment ADHD not linked to recognized service-related PTSD in IDF conscripts](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
----
-
-### [Live Webinar December 3: The Invisible Connections Between ADHD, Autism, and Chronic Pain Syndromes](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
 
 ---
 

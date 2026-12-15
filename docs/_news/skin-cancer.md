@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 14 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 19 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (19)
+
+### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
+
+2026-12-15
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
+
+---
+
+### [Lytix’s ruxotemitide-Keytruda combo induces 59% pathological complete response rate in melanoma](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lrbUV0bHN5bW9uejN1cG5yX0E4QXdobWdqcTlJZDg1blNaWkJfUElTaDFKUTNwbU5NdXUyOXFnTDE3TUl1cExFS2NteTFHUFc4bTA2MHVVVDAtY3I3czN1eTAzdVBGNnFzY0JKSUNoUEFmRmxVeEgzQkxfY3BhZW9pTnFWSkYzeVU0a0tCMGdLbm80Um91QVdHRlhKMTZfWTQzb0VGQ0hXZll0RTRrU1kwM3B1cWZ4NDRjaTBFd2h0ZDIwdDBjY2VTSnAzXzdD?oc=5)
+
+2026-12-15
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lrbUV0bHN5bW9uejN1cG5yX0E4QXdobWdqcTlJZDg1blNaWkJfUElTaDFKUTNwbU5NdXUyOXFnTDE3TUl1cExFS2NteTFHUFc4bTA2MHVVVDAtY3I3czN1eTAzdVBGNnFzY0JKSUNoUEFmRmxVeEgzQkxfY3BhZW9pTnFWSkYzeVU0a0tCMGdLbm80Um91QVdHRlhKMTZfWTQzb0VGQ0hXZll0RTRrU1kwM3B1cWZ4NDRjaTBFd2h0ZDIwdDBjY2VTSnAzXzdD?oc=5)
+
+---
+
+### [Melanoma Drugs Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN Presswire](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnE5YU8tc3VxZEpmRE5YWFg4cVpRajJOeElSZ0dmb3d4R2xsM3BXR2NTUURZUGlmU1ZwMjZSRHZoa3hVbExaQ05mbkV2b1gzTW1xQnlCTWVtSnBlbUpCNlNVaDBGZGFGUGdCNHNtRFZVcFg1ZXJlUU1hamhVY3hyN3ZMY3pNUnpvNnVQRjhCazBLZG90SjE3bnMwMm1ic1JmR2NsVFlsRGliX01UdFFaMld0dFdEaExvaVFNRmFuNXN5MUdPQk4yaFRqVGFCbGtpaUxRcXpJOWZOUHJG?oc=5)
+
+2026-12-15
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnE5YU8tc3VxZEpmRE5YWFg4cVpRajJOeElSZ0dmb3d4R2xsM3BXR2NTUURZUGlmU1ZwMjZSRHZoa3hVbExaQ05mbkV2b1gzTW1xQnlCTWVtSnBlbUpCNlNVaDBGZGFGUGdCNHNtRFZVcFg1ZXJlUU1hamhVY3hyN3ZMY3pNUnpvNnVQRjhCazBLZG90SjE3bnMwMm1ic1JmR2NsVFlsRGliX01UdFFaMld0dFdEaExvaVFNRmFuNXN5MUdPQk4yaFRqVGFCbGtpaUxRcXpJOWZOUHJG?oc=5)
+
+---
+
+### [According to the Latest Research by The Business Research Company, the Global Melanoma Therapeutics Market - EIN News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHVnTFNNd2dmMkJtRXBkLU5qRVAzd2lieFgwVlFINDJuVlk2Y3NiNGxveW9LNUFkZDFWLVZtM3BNNjJFWUx4dks5bEFMbWJHczlMYXo4Zk9PLXFmTVdxRnkxRldheG9XbXlaNDdYMGlDOW5OUzdIOExncXljZ2tRME5MclhZVm91Yi0yUnF1LUVSVGhaWnVpLTFsYk1QeE9LU3c4c0lWR0JPcFEzZXY5bFp6NTg1cHBLRmp4b3hRNFRjSjJEMUIzbEQ4WGtrSUo1SDhnV2RGX0ItRVdoQURCTw?oc=5)
+
+2026-12-15
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHVnTFNNd2dmMkJtRXBkLU5qRVAzd2lieFgwVlFINDJuVlk2Y3NiNGxveW9LNUFkZDFWLVZtM3BNNjJFWUx4dks5bEFMbWJHczlMYXo4Zk9PLXFmTVdxRnkxRldheG9XbXlaNDdYMGlDOW5OUzdIOExncXljZ2tRME5MclhZVm91Yi0yUnF1LUVSVGhaWnVpLTFsYk1QeE9LU3c4c0lWR0JPcFEzZXY5bFp6NTg1cHBLRmp4b3hRNFRjSjJEMUIzbEQ4WGtrSUo1SDhnV2RGX0ItRVdoQURCTw?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+2026-12-15
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+---
 
 ### [Intismeran plus pembrolizumab lowers melanoma recurrence in phase 3 trial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
 

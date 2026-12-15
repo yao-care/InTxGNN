@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [49 heart attack cases in last 48 hours, winter chill takes health toll in Valley | The Morning Standard - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+---
 
 ### [Sakina Itoo urges people to take precautions amid rise in winter heart attacks - Rising Kashmir](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzM1VnhVX1VlaEJkdlZtZWN2M1JSMjliSWI5LVZaSnl0VlgwRGpzQ3RsYkVjUEFXVVdTUU9mUm91d2RPNTM1b1R2bDRZRGFUTGJlTkZ1eGJHbDBDQlRhVWtuTXlNU3I1UnM3Tk9LYWJUS0FhV3ZCNmYtbkJzOGhTMThITmNNYnkxb2pmQm1sVHppVzRzS0FmYTRqMHM5b0xJa2ZQSVprTjNtNi03SUtwMFJhZnVIUm5TdG0xNnFOdGdQSXJ2UDh2alZCV2JyaDRkblFxT3FQMGZaZDlH?oc=5)
 
@@ -531,16 +541,6 @@ Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
----
-
-### [Seonix Bio Tests Polygenic Risk Scoring for Glaucoma, Other Eye Diseases](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ1Q2ktRmNBQVFlWS1hUTFHcVVJRi01Mmh4aElkb0JCU0NqRjJZeHh0UXJXM1JLUVMwNUdaMDdQNExXYzl1cFRZTkEyUFVxandwWUNUSElhMGdjNUZObUJoOEVodVphYjJJMW00amY1eExaX1dUbEt3OHJSazRGNHRjWDdxYzRuczFB?oc=5)
 
 ---
 

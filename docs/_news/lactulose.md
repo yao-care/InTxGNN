@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Winter constipation: Doctors advise more water, fibre intake and movement - DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
+
+---
+
+### [GLP-1 Therapies and everyday nutrition: What Indian specialists say about balanced metabolic care - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSlc2QmtwT1J4d0FSajdIekRuX3dyQ09tbGpJMktvdHdZRl9GVXBjTGJLMUZvUnZwQXhNVGtHRWlrYnBmMERpbVk0WExIRUNOSnZ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSlc2QmtwT1J4d0FSajdIekRuX3dyQ09tbGpJMktvdHdZRl9GVXBjTGJLMUZvUnZwQXhNVGtHRWlrYnBmMERpbVk0WExIRUNOSnZ3?oc=5)
+
+---
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 

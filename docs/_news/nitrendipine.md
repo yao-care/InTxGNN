@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrendipine. 3 predicted indications."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nitrendipine News
@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Nitrendipine with the latest
 </div>
 
 ## Related News (44)
+
+### [49 heart attack cases in last 48 hours, winter chill takes health toll in Valley | The Morning Standard - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+---
+
+### [José Miguel Láinez recommends keeping eating and sleeping routines to avoid migraines at Christmas](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
+
+---
 
 ### [Sakina Itoo urges people to take precautions amid rise in winter heart attacks - Rising Kashmir](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzM1VnhVX1VlaEJkdlZtZWN2M1JSMjliSWI5LVZaSnl0VlgwRGpzQ3RsYkVjUEFXVVdTUU9mUm91d2RPNTM1b1R2bDRZRGFUTGJlTkZ1eGJHbDBDQlRhVWtuTXlNU3I1UnM3Tk9LYWJUS0FhV3ZCNmYtbkJzOGhTMThITmNNYnkxb2pmQm1sVHppVzRzS0FmYTRqMHM5b0xJa2ZQSVprTjNtNi03SUtwMFJhZnVIUm5TdG0xNnFOdGdQSXJ2UDh2alZCV2JyaDRkblFxT3FQMGZaZDlH?oc=5)
 
@@ -454,26 +474,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMk
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
-
----
-
-### [NAD Supplements Unnecessary for Healthy Adults](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEV4am9kcmpCVFQ1LVA1V1VzUklyYjBGdUZiRDdqM2JCV0FiQXB0eF9WYmhyVXI3dGFWbjcxdS1SaEd4c3VvZzdyQnJXbWlJZFBKOXFNZHRSWXdBcl9ySGpBZ0tENTR5VllGU2Y4bmwtT3FQSjBobGFvVkxXSjl4bUJiUXVFZ3d3?oc=5)
-
-2026-11-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEV4am9kcmpCVFQ1LVA1V1VzUklyYjBGdUZiRDdqM2JCV0FiQXB0eF9WYmhyVXI3dGFWbjcxdS1SaEd4c3VvZzdyQnJXbWlJZFBKOXFNZHRSWXdBcl9ySGpBZ0tENTR5VllGU2Y4bmwtT3FQSjBobGFvVkxXSjl4bUJiUXVFZ3d3?oc=5)
-
----
-
-### [Endothelial Dysfunction as a Mediator of Hypertension and Cardiovascular Risk: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclFnWnlBZG1WLVE5RUhpQm80QnFDdEtEYm9zWW5hb2VzMTkwdFU1SF9hRnRlSmNadGhwTUJxWVJydVBQVnZ6WjFxaEJkeEdsekxlSFp6NXFkb1dLMTZIV0hjY1JxYkhQZXQ5d2Q5NjZFdEw2cko4eDlwUG5JRDRDSlpHZG9iWUlLcG5DRG9tRXpvNkNDeDN1NEg3djlUQjg0X2N6TkREbTFoWkFTdjUtMFZvNC1jYWZqa3FYQy1oZHd5cnJoSTVnb08wX2MwTUJKdkFKWGFXQ2tCTzdMbmtaejVrakZMWkdaeHc?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNclFnWnlBZG1WLVE5RUhpQm80QnFDdEtEYm9zWW5hb2VzMTkwdFU1SF9hRnRlSmNadGhwTUJxWVJydVBQVnZ6WjFxaEJkeEdsekxlSFp6NXFkb1dLMTZIV0hjY1JxYkhQZXQ5d2Q5NjZFdEw2cko4eDlwUG5JRDRDSlpHZG9iWUlLcG5DRG9tRXpvNkNDeDN1NEg3djlUQjg0X2N6TkREbTFoWkFTdjUtMFZvNC1jYWZqa3FYQy1oZHd5cnJoSTVnb08wX2MwTUJKdkFKWGFXQ2tCTzdMbmtaejVrakZMWkdaeHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # paralysis (stroke) News
@@ -264,6 +264,14 @@ Source: [NDTV Profit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOC1xT
 
 ---
 
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+---
+
 ### [A man asked ChatGPT for help with his computer, and the chatbot noticed signs of a stroke](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZuZGhDYm9Vdy0xNVV1N2NNX3FEdml5WVhLY283dDNaN3A1TEtxcFk1aHZhVHJxaHB5U2QwT2hvME1weVZ4V0ttdmRmRzB2WGdqbkpjVVZLaEI0em8tNkVr0gFuQVVfeXFMTk5CREVQcWk4NWJqMWJjd0p1M0Q5clZVN2RfbXloUFNsbXV4LVd5dDNSbGR5cmlzbktpSEV1YzJ3LVg1eGRsZHZyaDFvTTI5NFNhMzJDQ19hejMzOURfLVd2d1ZnaTZwaVhlX1lxd1E?oc=5)
 
 2026-12-10
@@ -421,14 +429,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQ
 2026-12-07
 
 Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
----
-
-### [Understanding Justin Bieber’s facial paralysis - The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
-
-2026-12-07
-
-Source: [The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
 
 ---
 

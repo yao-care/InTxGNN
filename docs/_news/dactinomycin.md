@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Dactinomycin News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <li>relapsing-remitting multiple sclerosis</li>
 <li class="indication-matched">liver sarcoma<span class="indication-tag">📰 liver cancer</span></li>
 <li>upper aerodigestive tract neoplasm</li>
-<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 head and neck cancer</span></li>
+<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 oral cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
@@ -75,6 +75,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKU
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
+
+---
+
+### [Smoking as a Primary Risk Factor for Oral Cancer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0JFSXE4dUMwR200a0RTOEdKZHM3V0ZEb21LYml1Qi1Ba1lLMGI1QUdQWUlac1Nqd3RGakNuTVF0d2RMUV90ODNqUVFSdWRub2hWcGg3WFpwbE1pLWlacDVjSjVEbnpBYTVpOF9BY0tpVEJ6WmNVb1ZQa0J1WFpjcC0zMGVwR0lU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0JFSXE4dUMwR200a0RTOEdKZHM3V0ZEb21LYml1Qi1Ba1lLMGI1QUdQWUlac1Nqd3RGakNuTVF0d2RMUV90ODNqUVFSdWRub2hWcGg3WFpwbE1pLWlacDVjSjVEbnpBYTVpOF9BY0tpVEJ6WmNVb1ZQa0J1WFpjcC0zMGVwR0lU?oc=5)
 
 ---
 
@@ -255,16 +265,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mamxOZ2pxYz
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleEJyVVNTQW1PZ0lkbE83MU5YeFNRU1FybF8taFVTS3VBZGo2TXpZRHA0am96eS1lMmNtQk9vQjFsT1daZk4xdFltYmNpeXlnX2l3cjlkYklz?oc=5)
-
----
-
-### [Predicting Head and Neck Cancer Swallowing Risks Over Time](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmV2eDNDRGJMTGFsQmlFN3dQTmhtNFFaWGlFdWRCYzBYbnBWUmV6YTlLdnZNYTVoTjV1N2RHV1ZrZllLbUJuSTYycTBLTXFteC11aGJubElzWkxwbUg3eVd3ZjcwRUxxX2ZrMVlIZHh4LWpGZDRLUjZvbzNoUV9Pakp2VC1Db3pyaWZVTFl5OFdBWG56Q1lmd1h3WXVDWDc3d3c?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">head and neck cancer</span>
-
-<span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmV2eDNDRGJMTGFsQmlFN3dQTmhtNFFaWGlFdWRCYzBYbnBWUmV6YTlLdnZNYTVoTjV1N2RHV1ZrZllLbUJuSTYycTBLTXFteC11aGJubElzWkxwbUg3eVd3ZjcwRUxxX2ZrMVlIZHh4LWpGZDRLUjZvbzNoUV9Pakp2VC1Db3pyaWZVTFl5OFdBWG56Q1lmd1h3WXVDWDc3d3c?oc=5)
 
 ---
 

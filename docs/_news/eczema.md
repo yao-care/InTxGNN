@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 13 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 15 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [New Human Skin Map Tracking 3.7 Million Cells Help Understand Why Eczema & Psoriasis Recur In The Same Spots - Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRKeU9UVEFnU0JsM1ByQ21QanJPekpmemp6LWhKaW0yZ1htV25UTHJFbldHNjY1a3cxOEFzWU9qdUFHMEZyLWZmcVNzNU9MWmdxcnljSk0xRkdXQU9mUmFkNWxCSkN4Mko5ZkpEbTBpWlBlRngtT0FWVVAxcC1sbmRsN0FRX2tycUZTc2gza09RMU5lS091NXh6TzR6c1pnV0E0SDhIUnllcG9MVTF5NzFFcWFDTy13aVZOOEpSUWRiOFZua3AyNUNrcWx6Smhhd3VvazZvWnRvQVdmQ3FtamVQRXJkLXd0REUtLXdFVmJmMnJIRERV?oc=5)
+
+2026-12-14
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRKeU9UVEFnU0JsM1ByQ21QanJPekpmemp6LWhKaW0yZ1htV25UTHJFbldHNjY1a3cxOEFzWU9qdUFHMEZyLWZmcVNzNU9MWmdxcnljSk0xRkdXQU9mUmFkNWxCSkN4Mko5ZkpEbTBpWlBlRngtT0FWVVAxcC1sbmRsN0FRX2tycUZTc2gza09RMU5lS091NXh6TzR6c1pnV0E0SDhIUnllcG9MVTF5NzFFcWFDTy13aVZOOEpSUWRiOFZua3AyNUNrcWx6Smhhd3VvazZvWnRvQVdmQ3FtamVQRXJkLXd0REUtLXdFVmJmMnJIRERV?oc=5)
+
+---
 
 ### [AI-Assisted Atopic Dermatitis Assessment Predicts Disease Relapse](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
 
@@ -46,6 +54,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDL
 2026-12-12
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
+
+---
+
+### [Treating Atopic Dermatitis in Skin of Color - Medscape Reference](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnBmRHFRWmgzMy1aVGN6RTQwT01kclBLYVBZQURRb3VkZnN1UGxNTEJjcmxPY19nSnZDOWdQTF9fOUxKLU82QTFkWk5iOGFIN2hkZERQNktsWXQwNFloTDBERU1GaGZyWWExc0VoNGxYc1lNbTVIdGdROHBRak90am9EaHRVWlFOOUpFVW9fZW9wbHU4WWtYUXZpd2RyS3BEcEJqQnNpalV4QQ?oc=5)
+
+2026-12-10
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnBmRHFRWmgzMy1aVGN6RTQwT01kclBLYVBZQURRb3VkZnN1UGxNTEJjcmxPY19nSnZDOWdQTF9fOUxKLU82QTFkWk5iOGFIN2hkZERQNktsWXQwNFloTDBERU1GaGZyWWExc0VoNGxYc1lNbTVIdGdROHBRak90am9EaHRVWlFOOUpFVW9fZW9wbHU4WWtYUXZpd2RyS3BEcEJqQnNpalV4QQ?oc=5)
 
 ---
 

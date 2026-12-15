@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leucovorin. 2 predicted indications."
 permalink: /news/leucovorin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Leucovorin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [The dangers of downplaying new health survey’s findings about anaemia among Indian women](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt5ZUswVnh2WlVaUjMxUGc5MENYMjl4dlYySURyTDRxWUZoaGZxbnNVeUZxVUNMaEo2b0JRUkVhcUJFVGpiOGh3UEc1QTkxZG9kVXhkOGFxYkNYcEVkaTZIWFJ5MDM4bFQtdXhmWmZNbS1CVHVQSFZMUV9FUlhFRndVcTFwb09Ybjk3TWM2MC1kWnZpbks2SUlod1Rtem9WQ1BFT2RCazF5TXBhSGpkMWNsYUsyc1ltclRn0gHDAUFVX3lxTE5mcERwN3pWN2lTRlFWNnk0QXJwbHlZZHI0VURSWGRZQzZKb1lOWEE3d2duRnB4YU9Jb2lyQjhxLUpUTkRGVzBqaEpyQWVJbnlYa0tNQVlRRU93SW1uTXdEbUdxeDdsa2gzeTJwbkFRWVo5Zjl0YlNHaTdMQUNRSVVkWGw4TVBxVkd1bG1uYThJUmFYd0tteWoybDhFZGZ4aWdncENSR3p3cnlIUE16NkREVjRXcXlhT0h1MlZnQ1RvQ1Zoaw?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [Scroll.in](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt5ZUswVnh2WlVaUjMxUGc5MENYMjl4dlYySURyTDRxWUZoaGZxbnNVeUZxVUNMaEo2b0JRUkVhcUJFVGpiOGh3UEc1QTkxZG9kVXhkOGFxYkNYcEVkaTZIWFJ5MDM4bFQtdXhmWmZNbS1CVHVQSFZMUV9FUlhFRndVcTFwb09Ybjk3TWM2MC1kWnZpbks2SUlod1Rtem9WQ1BFT2RCazF5TXBhSGpkMWNsYUsyc1ltclRn0gHDAUFVX3lxTE5mcERwN3pWN2lTRlFWNnk0QXJwbHlZZHI0VURSWGRZQzZKb1lOWEE3d2duRnB4YU9Jb2lyQjhxLUpUTkRGVzBqaEpyQWVJbnlYa0tNQVlRRU93SW1uTXdEbUdxeDdsa2gzeTJwbkFRWVo5Zjl0YlNHaTdMQUNRSVVkWGw4TVBxVkd1bG1uYThJUmFYd0tteWoybDhFZGZ4aWdncENSR3p3cnlIUE16NkREVjRXcXlhT0h1MlZnQ1RvQ1Zoaw?oc=5)
+
+---
 
 ### [Nearly 56% of India’s Women of Reproductive Age Are Anaemic – SAMPADA Survey](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Minoxidil News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 </div>
 
 ## Related News (50)
+
+### [49 heart attack cases in last 48 hours, winter chill takes health toll in Valley | The Morning Standard - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
+
+---
 
 ### [Sakina Itoo urges people to take precautions amid rise in winter heart attacks - Rising Kashmir](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzM1VnhVX1VlaEJkdlZtZWN2M1JSMjliSWI5LVZaSnl0VlgwRGpzQ3RsYkVjUEFXVVdTUU9mUm91d2RPNTM1b1R2bDRZRGFUTGJlTkZ1eGJHbDBDQlRhVWtuTXlNU3I1UnM3Tk9LYWJUS0FhV3ZCNmYtbkJzOGhTMThITmNNYnkxb2pmQm1sVHppVzRzS0FmYTRqMHM5b0xJa2ZQSVprTjNtNi03SUtwMFJhZnVIUm5TdG0xNnFOdGdQSXJ2UDh2alZCV2JyaDRkblFxT3FQMGZaZDlH?oc=5)
 
@@ -531,16 +541,6 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzMzMHhtWWFP
 <span class="news-basis">Link: “baldness” → original (approved) indication</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [South Asian and Black women face greater heart risks after hypertensive disorders of pregnancy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlFUQzNBMGM4enVRam5xcHFEekJjeWRaVUhiSVcwTGIwZnNXcE5pRGJITmFkeEh4ZWZYTGEweXNHZTdVZmRuUEhjaTJvS3l1cVhiN0ExYlJGODN6RmlYY3BLVjRleUNVVWJzOVBZa2FWcDJUUE5naWdvbGp6dE9ObUVzTFRZSElSUm9uRmJtdXVNdUJqS0VvSlhudDI2MTBZWF8zX2QzTE9DTXhPN3dTUjduanR5RVRVc3FoS2lWZGVLLWpDTHpyeWlHcnM2SWU5ejZEb1dmb0h4dw?oc=5)
 
 ---
 

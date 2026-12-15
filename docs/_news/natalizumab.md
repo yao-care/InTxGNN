@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [New Human Skin Map Tracking 3.7 Million Cells Help Understand Why Eczema & Psoriasis Recur In The Same Spots - Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRKeU9UVEFnU0JsM1ByQ21QanJPekpmemp6LWhKaW0yZ1htV25UTHJFbldHNjY1a3cxOEFzWU9qdUFHMEZyLWZmcVNzNU9MWmdxcnljSk0xRkdXQU9mUmFkNWxCSkN4Mko5ZkpEbTBpWlBlRngtT0FWVVAxcC1sbmRsN0FRX2tycUZTc2gza09RMU5lS091NXh6TzR6c1pnV0E0SDhIUnllcG9MVTF5NzFFcWFDTy13aVZOOEpSUWRiOFZua3AyNUNrcWx6Smhhd3VvazZvWnRvQVdmQ3FtamVQRXJkLXd0REUtLXdFVmJmMnJIRERV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRKeU9UVEFnU0JsM1ByQ21QanJPekpmemp6LWhKaW0yZ1htV25UTHJFbldHNjY1a3cxOEFzWU9qdUFHMEZyLWZmcVNzNU9MWmdxcnljSk0xRkdXQU9mUmFkNWxCSkN4Mko5ZkpEbTBpWlBlRngtT0FWVVAxcC1sbmRsN0FRX2tycUZTc2gza09RMU5lS091NXh6TzR6c1pnV0E0SDhIUnllcG9MVTF5NzFFcWFDTy13aVZOOEpSUWRiOFZua3AyNUNrcWx6Smhhd3VvazZvWnRvQVdmQ3FtamVQRXJkLXd0REUtLXdFVmJmMnJIRERV?oc=5)
+
+---
 
 ### [Scientists use AI to create ‘skin atlas’ in research into conditions | Cambridge News - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
 
@@ -111,7 +121,7 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR
 
 ### [Major Adverse Cardiovascular Events Associated With Biologic use in Psoriasis or Psoriatic Arthritis: A Nationwide Cohort Study - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAya0ZIMVU5c3NkZndMdjVub2lvWjltYkFpTi1tNUlPU2NkREJmOFFzZDJpOFVFLTJIRkJJeHlnLW4yMzRSSEpaWktiY2VZOWRFbmtV?oc=5)
 
-2026-12-08 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span> <span class="news-drug-tag">Methotrexate</span>
+2026-12-08 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span>
 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 

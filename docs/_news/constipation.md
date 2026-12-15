@@ -3,9 +3,9 @@ layout: default
 title: "constipation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about constipation. 1 articles, 4 related drugs."
+description: "Health news about constipation. 3 articles, 4 related drugs."
 permalink: /news/constipation/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # constipation News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about constipation?">
-<strong>constipation</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>constipation</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “constipation” and li
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Winter constipation: Doctors advise more water, fibre intake and movement - DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
+
+2026-12-15
+
+Source: [DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
+
+---
+
+### [GLP-1 Therapies and everyday nutrition: What Indian specialists say about balanced metabolic care - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSlc2QmtwT1J4d0FSajdIekRuX3dyQ09tbGpJMktvdHdZRl9GVXBjTGJLMUZvUnZwQXhNVGtHRWlrYnBmMERpbVk0WExIRUNOSnZ3?oc=5)
+
+2026-12-15
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSlc2QmtwT1J4d0FSajdIekRuX3dyQ09tbGpJMktvdHdZRl9GVXBjTGJLMUZvUnZwQXhNVGtHRWlrYnBmMERpbVk0WExIRUNOSnZ3?oc=5)
+
+---
 
 ### [Doctors explain constipation in young adults: Effects of sedentary lifestyle, stress and eating habits on gut health | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
 

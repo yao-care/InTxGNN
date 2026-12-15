@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### [Ultraprocessed food consumption associated with risk of heart failure, study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
+
+---
 
 ### [Taking melatonin to sleep? Major study raises questions about heart failure risk - India Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajV3QmFXcUxvT2VoOElxVzZEY2NnaXdOX1N5ZGczRFZCSHVoTjI2X3BSZ1ZhWWRTNkFscWlleE1oUkNyZ2RrenJBaVZ5WE95Q21HaHN5aEFrU1l1aFZyQkdBZ2Z6RkN0QWVKbWExdWFPRThmT3Q1WTRhc2FobzRwLUVZWHJOb1k3NVRtM21PUUNOb1lWSmQ4NUNVUTNCWnpCbTl1d0hPRjIzZG5MaDdvLUtPZ0hVUlJCVmNfX1dyWGNLQdIBxwFBVV95cUxOMU92eWR0ZDA4VG03Qld4SWNtZEQ0a05wM0ctQnNpN00yZXJRZzZrSlE4TVlhY3NyNFpwTWUxdWhmRzNKbEpfeHFtZ3kzWUNET1NGTzM5ZWU2QUc5U0MxbnhhYkc4aC02TmlqLVppLU5GeFVRdDBfTG4yWV9LcDQ0RkhjRWJsLWRvelJjSFFpVDFPangwMC1ZME1HNlI0R1hsaGhJRnU3MEFSRlVfY3FDOWZMdXQ3TWhoUFYwMnB4X2V3M1ptWDgw?oc=5)
 
@@ -228,6 +238,16 @@ Source: [FoodNavigator.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+---
+
+### [Bruno Mars' father Peter Hernandez's cause of death revealed: Official record lists respiratory failure, - The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cUxPSlV6VHJUdldVTkJGRkZPLWdpdjZRRThZbXlYQThSeEItME5ZMm8xVXNOYzVSc0RkeGh5aDFmWWJDYWp2UXpWd3hsSVprWkhhTjEtWG5ZWUprcnV1SmJDZU9OTW1IeV83dS1OQVM5NVlGOVU3dV9CVDBUTk9fUjdtLXduNl9XWDRCV2dpWmw5ZXo5VFVrUlFpdkRsYkxPUXZsRElXc245YVQyX3dlVlNlaFhEYnM4YURfQXVhYjdLczJOMEtFdW5vN05WNWNTWXpvMGdPekJVYWxQaGNVWFpiQVltU1hJaXQ2M2x0U1o4bTk5WEcyaExIWlYzZVY0a2FKVmp4MHJFa09aUjBwdzc3YWxhTWRJeUg1WVY5Qkl3cTExaGRreGg1UzBRbGxDWDJMTEI5RFkzTTkzSmM4Wkx0aXNNRlBPNFXSAcwCQVVfeXFMT1BYZkk2Yk1JX29IZW5qWmZtS1ZVRlBvVVNnSG5HQlBwNVNzc05XNi1LRGo2djZ1bGdfTXBtZGlXN01DamhEdkZNQkVYU1RFWDBwRVlUS3hZbHNtMF92MzM2N2Uyc3dlUTdYX3FnYU5IclowTkx0bDJmeVlTSXBFZDZSSEZKaU94MnpERUNrR294YzNJNS1JRDB5UGFrMGt5X3BFYjduVFMtal9jYzVIRm9haXh6bVZQVUZBRXdUYXRZNVp1V1BGOVQ0MTAyOEtXM2dGaVhTdDlNOUdsYjdqQ0VQclh4b3NEX0xDNnNYTkFBYjRhQ0txRDREYnl0dlR5U3dvRmVFOUxKVnVHYnNzQVp1ejlZb1hhQmFBWU5CTTdXaDRhX2dKSUpkdThURy12Sks1eXE0SmQ5M1AwWXpLY1dHdmlsMzVHOGxTZ1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMixwJBVV95cUxPSlV6VHJUdldVTkJGRkZPLWdpdjZRRThZbXlYQThSeEItME5ZMm8xVXNOYzVSc0RkeGh5aDFmWWJDYWp2UXpWd3hsSVprWkhhTjEtWG5ZWUprcnV1SmJDZU9OTW1IeV83dS1OQVM5NVlGOVU3dV9CVDBUTk9fUjdtLXduNl9XWDRCV2dpWmw5ZXo5VFVrUlFpdkRsYkxPUXZsRElXc245YVQyX3dlVlNlaFhEYnM4YURfQXVhYjdLczJOMEtFdW5vN05WNWNTWXpvMGdPekJVYWxQaGNVWFpiQVltU1hJaXQ2M2x0U1o4bTk5WEcyaExIWlYzZVY0a2FKVmp4MHJFa09aUjBwdzc3YWxhTWRJeUg1WVY5Qkl3cTExaGRreGg1UzBRbGxDWDJMTEI5RFkzTTkzSmM4Wkx0aXNNRlBPNFXSAcwCQVVfeXFMT1BYZkk2Yk1JX29IZW5qWmZtS1ZVRlBvVVNnSG5HQlBwNVNzc05XNi1LRGo2djZ1bGdfTXBtZGlXN01DamhEdkZNQkVYU1RFWDBwRVlUS3hZbHNtMF92MzM2N2Uyc3dlUTdYX3FnYU5IclowTkx0bDJmeVlTSXBFZDZSSEZKaU94MnpERUNrR294YzNJNS1JRDB5UGFrMGt5X3BFYjduVFMtal9jYzVIRm9haXh6bVZQVUZBRXdUYXRZNVp1V1BGOVQ0MTAyOEtXM2dGaVhTdDlNOUdsYjdqQ0VQclh4b3NEX0xDNnNYTkFBYjRhQ0txRDREYnl0dlR5U3dvRmVFOUxKVnVHYnNzQVp1ejlZb1hhQmFBWU5CTTdXaDRhX2dKSUpkdThURy12Sks1eXE0SmQ5M1AwWXpLY1dHdmlsMzVHOGxTZ1E?oc=5)
 
 ---
 

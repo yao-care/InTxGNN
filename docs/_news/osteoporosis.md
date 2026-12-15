@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 5 articles, 2 related drugs."
+description: "Health news about bone loss (osteoporosis). 6 articles, 2 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [New Perspectives on Osteoporosis Care](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+2026-12-15
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+---
 
 ### [A gut bacterium could help fight osteoporosis](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWd0cXhTc3FOcW1UOURubmVwQ0ZUbmFNRXNJNUdyNWpkRllIT1VnVmUwZVRaTENEcEgxYUJwdG9KcGZCRDFpWG9lSlJISndiSk1maDhfeTVCX3dmWkxNQUpaTElDOTZ4NnhBeDM4STRDMV90TWROaTJVVW1QZlZTZDQ2cTc?oc=5)
 

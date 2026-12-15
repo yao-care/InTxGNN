@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 6 articles, 5 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 7 articles, 5 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Abbott Launches Next Generation Hepatitis C Test](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhBMTdnTks5Z3dSNkcyS1pNa05ROTZqUUxCWkVYeVo5RTk2NVo4bEV1elViVTVNTlM1alVDRGV1anZHcUlLVFdIV21QeW9wYzF2akl3NmZNNFhUWG9qXzZ5UFpqM2prNFMtNWd3Mm9NVkpTNFNXd3lFaG5EaHZIY04wcTFucHJNMVR6Q0R5Q1lKMDJmQTJFemtwekM1dkdhaUc4eHpaX08?oc=5)
+
+2026-12-14
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhBMTdnTks5Z3dSNkcyS1pNa05ROTZqUUxCWkVYeVo5RTk2NVo4bEV1elViVTVNTlM1alVDRGV1anZHcUlLVFdIV21QeW9wYzF2akl3NmZNNFhUWG9qXzZ5UFpqM2prNFMtNWd3Mm9NVkpTNFNXd3lFaG5EaHZIY04wcTFucHJNMVR6Q0R5Q1lKMDJmQTJFemtwekM1dkdhaUc4eHpaX08?oc=5)
+
+---
 
 ### [Abbott launches next-generation Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies](https://news.google.com/rss/articles/CBMijwJBVV95cUxPYnJNVHRkR2ctUEJpR1F2VWpnQzVwUDZnZzQ3WWRJZHB1WjFkNUx5Q3gwQ282eFFGbHZxY0YxZ1FremptWk9ZRnhqbFZUWUwzam14aXBsTlV5bmdpWXZkQmxvR3pQOWVpYlFGbEdnNFFub2NUVmdKMzBhbUV4Wl9DSjd6RmN6RjRfUEYxd2dVUmNUeHN5REJ0a3RfTE4zRU1Zem5tM2ZjN1d3cllveElvMEJPXzUtNlVqVjU3aHRERG9xRDN0VWJobGg4NVp0RUNZY0o2Y3VfZzg4eGwtY2RqVzZfNGdRTTM0azl3bkNSd3EtYTkteXZ2U0NmUzZfUHo5VTRyeWc5dzZHTzhJRV9z?oc=5)
 

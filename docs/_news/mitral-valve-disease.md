@@ -3,9 +3,9 @@ layout: default
 title: "mitral valve disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mitral valve disease. 1 articles, 2 related drugs."
+description: "Health news about mitral valve disease. 2 articles, 2 related drugs."
 permalink: /news/mitral-valve-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # mitral valve disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mitral valve disease?">
-<strong>mitral valve disease</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>mitral valve disease</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about â€œmitral valve diseaseâ€
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Study into canine myxomatous mitral valve disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT21ZbXJDbmRGSGRURGNrR2QwcXF5WEstel9MY0NqbVBTSXJTVFhRVHJpWDNaYzVUdVFnYmhQTTFWTm5kbzlhbU9ENWJ4M2FfVVhRajZuUk5vV205Y3NTeGFkR0JDSldCX0hMTFR3cDZJcGdncEJJcmpnT1BhQ1Nzd216RVdIOVJaQk5tWjBLN3VWSUYxejFWVUJhQ2E0NGxqNHc?oc=5)
+
+2026-12-10
+
+Source: [VetSurgeon](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT21ZbXJDbmRGSGRURGNrR2QwcXF5WEstel9MY0NqbVBTSXJTVFhRVHJpWDNaYzVUdVFnYmhQTTFWTm5kbzlhbU9ENWJ4M2FfVVhRajZuUk5vV205Y3NTeGFkR0JDSldCX0hMTFR3cDZJcGdncEJJcmpnT1BhQ1Nzd216RVdIOVJaQk5tWjBLN3VWSUYxejFWVUJhQ2E0NGxqNHc?oc=5)
+
+---
 
 ### [Is Heart Disease Written in Their DNA? New Research Explores Mitral Valve Disease in Maltese Dogs - Vet Candy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1F6dzVQcWZYc0RFVXJWVHJ6SWt5WnV1Z1VtTjBtcWRlTmtiNFFYYVRsU25zS3EySkVhNC1xVDJLcXM5RjRDMHNSaUw5bnphQkphWEdQNUZ4UGRUUEtyU1dnS1JsWTlEaWlFbDJ6N3NFOVRpWlZqT3hhVEFBOW9WNUVVRG85Q2RjaXJabS1JdWlwLTRrTDhj?oc=5)
 

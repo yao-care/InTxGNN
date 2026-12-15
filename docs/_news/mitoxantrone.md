@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Mitoxantrone News
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 
 ## Related News (50)
 
+### [More Than 1 in 8 Diagnosed With Lung Cancer Never Smoked - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2RGSjVQWFBzeUdfZVdBWDI3elpIczl5dVU0alFGVG5kR1hMMUZIeDlDdFJwR3RwSUtKRG53Z0QxOGV3V2FDNVNVSHc4cVFGMWVqQjVvQ19KYzZaLVVrYm41Mk5jNXBEeGI2WHpkcXkyNnNJelJEakFBV0VWclp0bGlQbl80eHc0TjRkNHNscUFCQkRHbUdla05fclUwdW9rRlVBLWtR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2RGSjVQWFBzeUdfZVdBWDI3elpIczl5dVU0alFGVG5kR1hMMUZIeDlDdFJwR3RwSUtKRG53Z0QxOGV3V2FDNVNVSHc4cVFGMWVqQjVvQ19KYzZaLVVrYm41Mk5jNXBEeGI2WHpkcXkyNnNJelJEakFBV0VWclp0bGlQbl80eHc0TjRkNHNscUFCQkRHbUdla05fclUwdW9rRlVBLWtR?oc=5)
+
+---
+
+### [SAARC Experts Call For Affordable Lung Cancer Care - BW Healthcare World](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEJPQXhzZXduNlB2QlI4dGtaZ0NXcUFPVVozcldRZGNiZU9qMVM1blBfUThKQm0zYmVtcUpBUW9XZUZBU09PU0ZSd29hdlo0eUdwWjdyMU84cTBsVDdCUE5JV01JWFhZY0lEYm5BWDMwdk9SRkV0Tm9EdmZfcmNFbURPRjBxLVgwVkpmVmlrTU05RkpHaVVFLVBkYkY5aXRk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEJPQXhzZXduNlB2QlI4dGtaZ0NXcUFPVVozcldRZGNiZU9qMVM1blBfUThKQm0zYmVtcUpBUW9XZUZBU09PU0ZSd29hdlo0eUdwWjdyMU84cTBsVDdCUE5JV01JWFhZY0lEYm5BWDMwdk9SRkV0Tm9EdmZfcmNFbURPRjBxLVgwVkpmVmlrTU05RkpHaVVFLVBkYkY5aXRk?oc=5)
+
+---
+
+### [Mesothelioma and lung cancer drive 40,000 EU workplace cancer diagnoses - The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWhJemh2OFRzTzYtR09VTGZUcENyTWdscHBRYjBRb2hGTlhFd1MxeWtMSy1rYXV2OUJwWW9CM2VRcWg5TUZYaFVRb3hLdHZDTEdvcEVtRzB3OVVXa3NIdXRSX3ktOTFDWWNrVlVrbEpRTVotOTRUYlZGZ1JIQ2VlOHgxbnh2SVlfSlNua3N2V1VNOVZlSmZ1MUZiZ29uUFFMTHljOFVkaXdnZkJB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWhJemh2OFRzTzYtR09VTGZUcENyTWdscHBRYjBRb2hGTlhFd1MxeWtMSy1rYXV2OUJwWW9CM2VRcWg5TUZYaFVRb3hLdHZDTEdvcEVtRzB3OVVXa3NIdXRSX3ktOTFDWWNrVlVrbEpRTVotOTRUYlZGZ1JIQ2VlOHgxbnh2SVlfSlNua3N2V1VNOVZlSmZ1MUZiZ29uUFFMTHljOFVkaXdnZkJB?oc=5)
+
+---
+
 ### [SAARC Oncologists Recommend Affordable Lung Cancer Treatments to Improve Access Across South Asia - The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -48,6 +78,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
+
+---
+
+### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9TeERoVTRKU
 
 ---
 
+### [Elevated cases of blood cancer found near Aliso Canyon - Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
+
+---
+
 ### [“Oral Cancer Cases on the Rise in Karnataka” Dental Surgeons Play Key Role in Early Detection-Dr. Nadimul Hoda - City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
@@ -218,6 +268,16 @@ Source: [ASCO Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT
 <span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
+
+---
+
+### [Smoking as a Primary Risk Factor for Oral Cancer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0JFSXE4dUMwR200a0RTOEdKZHM3V0ZEb21LYml1Qi1Ba1lLMGI1QUdQWUlac1Nqd3RGakNuTVF0d2RMUV90ODNqUVFSdWRub2hWcGg3WFpwbE1pLWlacDVjSjVEbnpBYTVpOF9BY0tpVEJ6WmNVb1ZQa0J1WFpjcC0zMGVwR0lU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0JFSXE4dUMwR200a0RTOEdKZHM3V0ZEb21LYml1Qi1Ba1lLMGI1QUdQWUlac1Nqd3RGakNuTVF0d2RMUV90ODNqUVFSdWRub2hWcGg3WFpwbE1pLWlacDVjSjVEbnpBYTVpOF9BY0tpVEJ6WmNVb1ZQa0J1WFpjcC0zMGVwR0lU?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RN
 <span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
-
----
-
-### [Decathlon’s Aurelien Paret-Peintre announces ‘malignant’ blood cancer diagnosis - The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
-
----
-
-### [How One Molecule Drives Oral Cancer Spread - QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [QS GEN](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbzRxbVZtUTRWSlZ1dHdCaEJtekhfU0JiNDJSWVVtaGRqcnlUSVRzN3NaYXFKOGVfaENXVXVxaUY3WHMtN3FvQUJ2WHJnbGp5a0JCX0RoaDV3ZjJHQ3NOSU5hd1VxN3J1MmNPeFZGYw?oc=5)
-
----
-
-### [Can Air Pollution Increase The Risk Of Oral Cancer? Here's What Doctors Say - Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMNIBywFBVV95cUxQaTJXUVk0MGVEU2s4ajJHbkRGQUtLaUwyZUg5eEVuVzFBM0ZIUFB5NS1Obk9LMG5ySTlzV2ExOV9NSVBwV2V4Z3A5SHpCdWZ6S0ljNEozbVRkOWphWlJ6RUFfcnR5SVVvMktVdHBuOG44ZjhsMEFiU3AyS2ZqTm55OTBDVkVZbFRMUHNGRVRlRk9saWpDcm1YVl81Rnd6UGlzSjQ3QWUxTWNsUVNpU2JnRGFwcVJwaHFucWQwalV2RlBFSUNGV1h4ckdkMA?oc=5)
-
----
-
-### [The unspoken battle: Northern Marianas confronts the human toll of oral cancer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [RNZ](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY3JTem9wc2J4NF94ck9ZQVBmRVkyOFlNdG93MHBfQWQ5dTR1blRoNVpHUFlYa1k3ZGRTaVFYSmx5Z3dEU2xNclczLUxoUEtzbXBxUjI3dllnbTN4WEVvY1Q4aEh6ZXFXZC1UVFM3OHFrMUgtYkpOOXIzV3cyaERGUXBiR291RTRKSkdsOFZlQWx5SUdoV05oNE42T1NBU2l2WmpielJPdUVYRUFBVndFMGROVA?oc=5)
-
----
-
-### [CCA takes oral cancer fight to schools, communities to prevent future cases - Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
-
----
-
-### [Faeth Therapeutics at Citi annual global healthcare conference: oral cancer bet - Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 23 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 24 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Ultraprocessed food consumption associated with risk of heart failure, study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
+
+2026-12-15
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
+
+---
 
 ### [Taking melatonin to sleep? Major study raises questions about heart failure risk - India Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajV3QmFXcUxvT2VoOElxVzZEY2NnaXdOX1N5ZGczRFZCSHVoTjI2X3BSZ1ZhWWRTNkFscWlleE1oUkNyZ2RrenJBaVZ5WE95Q21HaHN5aEFrU1l1aFZyQkdBZ2Z6RkN0QWVKbWExdWFPRThmT3Q1WTRhc2FobzRwLUVZWHJOb1k3NVRtM21PUUNOb1lWSmQ4NUNVUTNCWnpCbTl1d0hPRjIzZG5MaDdvLUtPZ0hVUlJCVmNfX1dyWGNLQdIBxwFBVV95cUxOMU92eWR0ZDA4VG03Qld4SWNtZEQ0a05wM0ctQnNpN00yZXJRZzZrSlE4TVlhY3NyNFpwTWUxdWhmRzNKbEpfeHFtZ3kzWUNET1NGTzM5ZWU2QUc5U0MxbnhhYkc4aC02TmlqLVppLU5GeFVRdDBfTG4yWV9LcDQ0RkhjRWJsLWRvelJjSFFpVDFPangwMC1ZME1HNlI0R1hsaGhJRnU3MEFSRlVfY3FDOWZMdXQ3TWhoUFYwMnB4X2V3M1ptWDgw?oc=5)
 
