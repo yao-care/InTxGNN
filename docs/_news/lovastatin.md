@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lovastatin. 1 predicted indications."
 permalink: /news/lovastatin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Lovastatin News
@@ -57,7 +57,7 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-12 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
 
 <span class="news-basis">Link: “high cholesterol” → original (approved) indication</span>
 

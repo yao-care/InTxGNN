@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Pattern of Comorbidities and Their Association With Treatment Outcomes Among Older Adults With Tuberculosis in a District Government Tuberculosis Unit](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
+
+---
 
 ### [Blood levels of procalcitonin in patients with pulmonary tuberculosis and type 2 diabetes mellitus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
 

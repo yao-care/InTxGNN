@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
+
+### [Interaction effects of asthma severity and control on the mental health of children with asthma: findings from a South-Eastern Nigeria Tertiary Hospital - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 
@@ -147,26 +157,6 @@ Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJC
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
-
----
-
-### [How indoor air pollution affects newborns and their developing lungs](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
-
-2026-11-16 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Firstpost](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
-
----
-
-### [Wildfire Smoke Exposure in Pregnancy Linked to Kids’ Asthma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
-
-2026-11-16 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
 
 ---
 

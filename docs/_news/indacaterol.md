@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
 
 ### [When Strength Suddenly Slips Away: Larisa’s Journey to a Myositis Diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
 

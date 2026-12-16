@@ -3,9 +3,9 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 8 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 7 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # wheezing (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
+
+### [Interaction effects of asthma severity and control on the mental health of children with asthma: findings from a South-Eastern Nigeria Tertiary Hospital - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
+
+2026-12-16
+
+Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
+
+---
 
 ### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
 
@@ -77,22 +85,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNj
 2026-11-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
-
----
-
-### [How indoor air pollution affects newborns and their developing lungs](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
-
-2026-11-16
-
-Source: [Firstpost](https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG9EVUI2TTE5UldQaUxmR0pyQ2Z5WFRGSVd1ZVNxREpFNTZfT2F3cW1MYVJNVnU3TTF3bXdIWUFmNlpzMkxJVk1GR1c2VFh1R0t3aV9panVoQXJ4N1NCWkZOYlkxZUhQU2RVZHpscXQ3M0RXNlN4OFV6WEwzNDFyM2E4XzE1XzJLME9iSG5DZVd6SFdVVnRRUWp5MkRxSlE0aWJaQmhzT0NVS0EwUDFYODZXT2ZDWGkyZWfSAb8BQVVfeXFMTVlxcGMtZ0ZVVUZTWlFtalhFaFNXWWY0MHFLWDJNbFJCWHNYTkJVNGpZXzdONkxEV1V4cmxZRXUzV0ZHNnhLWUxsUnozWVBranNMZmczSEZlNG00Zk1lX0ZkUTRicDRMT3B4d0xwcTdyU1JlcmpiMWcybmxRNXRwN21BUTVaQnBZYW02TEt0QXRGWTdqZlJGRjdQXy1ZRldSdFRFVmowMXVCbG55elNNdk9SMTVROUxYTTF0RW5LSUk?oc=5)
-
----
-
-### [Wildfire Smoke Exposure in Pregnancy Linked to Kids’ Asthma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
-
-2026-11-16
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2xwT1lyVndNVUp5R3A0Y2JHRUUyT0pveGQwWGxFYzc5ckdvWndJWVJZd29XbjdSTEd6MU4tUV9XYWNDa2U5a0NBUDR0bDNHQTdGRVFVeG5TLUUwcWJwQWpjdmktWm1sRFU0NzhIUXlRSklNY08teERpbmNlQ3c1WVZlcTJYRWF5WkNxVXB2V1BiNy12SHYtNTVTMTJSWkV5T0RxMEZlSDkzY00?oc=5)
 
 ---
 

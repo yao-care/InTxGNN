@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eptifibatide. 10 predicted indications."
 permalink: /news/eptifibatide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Eptifibatide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Eptifibatide with the latest
 </div>
 
 ## Related News (50)
+
+### [[68Ga/177Lu]Ga/Lu-KK02: a PARP-targeting radiotheranostic pair for imaging and radionuclide therapy of triple-negative breast cancer | npj Breast Cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1WbzM1c2g4NEVTN21Lc2w3a0FKb2hEbDJNNE82dG1ZcVhYYkIzZWI3N1hJNzNRTGlWTDZEN09MbVRUVmtuWlVLaENScERFUUt1Si1ydGV0N3Jv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1WbzM1c2g4NEVTN21Lc2w3a0FKb2hEbDJNNE82dG1ZcVhYYkIzZWI3N1hJNzNRTGlWTDZEN09MbVRUVmtuWlVLaENScERFUUt1Si1ydGV0N3Jv?oc=5)
+
+---
 
 ### [Life after treatment: Why cancer survivorship demands comprehensive care - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4
 <span class="news-basis">Link: “gouty arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
----
-
-### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
 ---
 

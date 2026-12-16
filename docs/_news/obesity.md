@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 41 articles, 3 related drugs."
+description: "Health news about overweight (obesity). 40 articles, 3 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>41 news articles</strong> and 3 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>40 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [AstraZeneca to Buy Rhythm for $11.2 Billion as Rare Obesity Becomes New Weight-Loss Battleground - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNl9oLTR6SUNOczgxb216RXd0ODF0VV9sWWFEb3RfMnh6dk1zblk4UkZIMUpoY1pOT2xVYjV4Qy1FR1VKekgycUQ5MDBLNE5JUm1lbVJwVmllc0VMSXlSN1R5bUp1Mi1OY1V3WVVZeXludkZ3NlE?oc=5)
 
@@ -47,14 +47,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNl9
 2026-12-15
 
 Source: [AstraZeneca](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzZYMk9SUjBNVmRrZE1DSl9vRVY1cHZsWlBuZEZHMW9sOFhnTHRuc0JFd2w4MDdmQWN2aHJkTTJwVUQycFVzekZLZ3V3YTIzSGNyU3hlSUlpVGZKYzEtckFzSU1IWjA4c0dNeUJwWVUzeGFuVVgtTTN6MGZNRzcydDI1MDkyYXBSamV3cEpCc1pxeGVGQ3FXU19mRUZ5ZE9JeW1xTWUtSUlKbndJTkViUA?oc=5)
-
----
-
-### [Nearly 4 in 10 participants in 27-city study found to have fatty liver; Pacific OneHealth marks Gut Health Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
-
-2026-12-14
-
-Source: [TheWire.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Counterview](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
+
+---
 
 ### [The dangers of downplaying new health survey’s findings about anaemia among Indian women](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt5ZUswVnh2WlVaUjMxUGc5MENYMjl4dlYySURyTDRxWUZoaGZxbnNVeUZxVUNMaEo2b0JRUkVhcUJFVGpiOGh3UEc1QTkxZG9kVXhkOGFxYkNYcEVkaTZIWFJ5MDM4bFQtdXhmWmZNbS1CVHVQSFZMUV9FUlhFRndVcTFwb09Ybjk3TWM2MC1kWnZpbks2SUlod1Rtem9WQ1BFT2RCazF5TXBhSGpkMWNsYUsyc1ltclRn0gHDAUFVX3lxTE5mcERwN3pWN2lTRlFWNnk0QXJwbHlZZHI0VURSWGRZQzZKb1lOWEE3d2duRnB4YU9Jb2lyQjhxLUpUTkRGVzBqaEpyQWVJbnlYa0tNQVlRRU93SW1uTXdEbUdxeDdsa2gzeTJwbkFRWVo5Zjl0YlNHaTdMQUNRSVVkWGw4TVBxVkd1bG1uYThJUmFYd0tteWoybDhFZGZ4aWdncENSR3p3cnlIUE16NkREVjRXcXlhT0h1MlZnQ1RvQ1Zoaw?oc=5)
 

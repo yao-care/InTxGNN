@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
 
@@ -222,16 +222,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
-
----
-
-### [A cancer vaccine made for one patient? What Hyderabad's RNA Foundry is building - India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
 
 ---
 

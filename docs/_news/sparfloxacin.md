@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sparfloxacin. 9 predicted indications."
 permalink: /news/sparfloxacin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Sparfloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Sparfloxacin?">
-<strong>Sparfloxacin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Sparfloxacin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Sparfloxacin with the latest
 <p><a href="{{ '/drugs/sparfloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
 
@@ -250,16 +250,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cU
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
----
-
-### [Pneumonia is no mere ‘severe cold.’ It is the 2nd-leading cause of death among older Koreans. - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
-
-2026-11-16 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
 
 ---
 

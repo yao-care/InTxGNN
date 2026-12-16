@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # heart attack (myocardial infarction) News
@@ -128,6 +128,14 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVT
 
 ---
 
+### [Cardiac arrest symptoms to know after Don McLean’s death - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0ZLLVZ1WHNYMlE2NzBuaFdRLV9qQ3JPeTBZbFdfb3Z1dWUzVVlHVnVzeVNnN1JxSkpySWFUZldYemZmY1A4aUU4QXYyZUU3RGROZ0c5QjFZMlZhWWZqUWFrZzJ4Z1VnZUpVTHpwWXlxOUtFbldXZFVyNkpqTTlOMFpIbE4tWEVpV0k0YVF5MXFxRWVhY3RkMFNFcldOMVc0WVM0Q0JpZU43Z0pXSWpjWWdJNi1kTVhLMkhR?oc=5)
+
+2026-12-11
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0ZLLVZ1WHNYMlE2NzBuaFdRLV9qQ3JPeTBZbFdfb3Z1dWUzVVlHVnVzeVNnN1JxSkpySWFUZldYemZmY1A4aUU4QXYyZUU3RGROZ0c5QjFZMlZhWWZqUWFrZzJ4Z1VnZUpVTHpwWXlxOUtFbldXZFVyNkpqTTlOMFpIbE4tWEVpV0k0YVF5MXFxRWVhY3RkMFNFcldOMVc0WVM0Q0JpZU43Z0pXSWpjWWdJNi1kTVhLMkhR?oc=5)
+
+---
+
 ### [Global adoption of a new universal definition of myocardial infarction - The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybkswbWluWWE3dVVFNlNsWjZILXF4aFk3cE52LVNaTTBRb3lCZl9lVlFYX0JnZF9qdlBGdXcwY1NBbFMtZEhVNV9SUFVTR09pSlBTaVlmdFA1NW8tZlM5UkhVcGpCTVhnVDFkR2xFaXFGQm93YUdtNmxoQXo5TFotNWdDQ3VfSVdRR0dnRHQxbnJZSWc?oc=5)
 
 2026-12-11
@@ -141,6 +149,14 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybk
 2026-12-10
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
+
+---
+
+### [Cardiac arrest symptoms to know after Don McLean’s death - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
+
+2026-12-10
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2
 2026-11-26
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVFhXck4xZzhPd3lGXzdlek8xQXpHVndMeEJaWHNERFJaalJ1TlBhYlhPckxqQUhUb0IxMmRvUGNrY1ptcFZDRkhFb3FnamthX1RrWWRrVmR1SjBFb1RaOHQ2WVgwUk9oQm1wVXZha1hfQ01zYmxVcnNkc2p0WnlVZ21uZ0FVSmNtb3lEMzB5T3R6V0hsWUVyNE10dlhsTnBRbW9oZTFIM05DdWh3RV90SlhUSElubTBuYXMzd3o3bVcxQmM4aHhSRHBnV2hoOHk2dWxEQ2JRRGI3VVQyQTVuRGZn?oc=5)
-
----
-
-### [Your heart disease risk may start building decades earlier than you think](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
-
-2026-11-24
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
-
----
-
-### [Early warning signs predict heart attack and stroke decades ahead](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
-
-2026-11-23
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOelp0SGtKc3hjcUN1eV9TbXdRajZtLXhvMVhsb0FfREN4S3prWXpTUXc0a25sYk5SM3E0U3QyOHBldUlPYzV3ZEVlekptUzVNYlc0TERNcEE2Y01pNlpseXdjbEFjUldQV3lKY04xdUFYYmFwYjJxZFViYTFEbXNfU3prTzJiUTRyY0tWRzNxZHFQZm9kc1JubndDWmtSc1NVZGwzZGR6Q2JreFROcTMxYU5FUQ?oc=5)
 
 ---
 

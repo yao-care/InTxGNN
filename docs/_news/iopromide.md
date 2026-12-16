@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Iopromide News
@@ -100,6 +100,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURz
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [Turmeric supplements have little to no effect on knee pain or function, a major new review has found - The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
 
 ---
 

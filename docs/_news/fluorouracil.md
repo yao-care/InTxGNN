@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorouracil. 10 predicted indications."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Fluorouracil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorouracil?">
-<strong>Fluorouracil</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Fluorouracil</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fluorouracil with the latest
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [The leading cause of liver cancer, doctors point out the warning signs.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
+
+---
 
 ### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "lymphoma (primary cutaneous B-cell lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma (primary cutaneous B-cell lymphoma). 24 articles, 10 related drugs."
+description: "Health news about lymphoma (primary cutaneous B-cell lymphoma). 26 articles, 10 related drugs."
 permalink: /news/primary-cutaneous-b-cell-lymphoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # lymphoma (primary cutaneous B-cell lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma (primary cutaneous B-cell lymphoma)?">
-<strong>lymphoma (primary cutaneous B-cell lymphoma)</strong> currently has <strong>24 news articles</strong> and 10 related drugs.
+<strong>lymphoma (primary cutaneous B-cell lymphoma)</strong> currently has <strong>26 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,23 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [Atrazine Lawsuit Links Decades of Weed Killer Exposure to Non-Hodgkin’s Lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+2026-12-15
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+---
 
 ### [ASH 2026: Brukinsa plus rituximab challenges chemotherapy in frontline mantle cell lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTRNMnVCVEI0YXFpNERKNTNGYUI1TkhFOHdlSWQxR1o1QURXQlJHU0ZKNFZybU5JeXc3OXVjY3BfUXRxc1VQTTJkUGhGTmVVV3Y1MW9tWVJnbkk1emJ3Q2FLYU9Dam5JV3FzZ0VORURyeE9nWWo0bUQ5cDJCcnNKTGdNR0lfRTRndmk2Qkt5MkZPTnpHM2MybmFVUnd2Y0IzZEZHOG5BZEtKb0Q1Y29HVi0weFNsN3hLamJrbHRrQm1wLVB5bzhneXhQS3pncUVib3BzOEJ1MTRWTmc?oc=5)
 

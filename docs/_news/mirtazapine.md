@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Mirtazapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Mirtazapine?">
-<strong>Mirtazapine</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Mirtazapine</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Teen Depression Falls, But Treatment Gap Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+---
 
 ### [Mental Disorders Linked to Worse Outcomes in Diabetes](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "constipation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about constipation. 3 articles, 4 related drugs."
+description: "Health news about constipation. 4 articles, 4 related drugs."
 permalink: /news/constipation/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # constipation News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about constipation?">
-<strong>constipation</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>constipation</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “constipation” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Ozempic teeth: Do game-changing weight-loss and diabetes drugs come at a cost to oral health? - The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+2026-12-16
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+---
 
 ### [Winter constipation: Doctors advise more water, fibre intake and movement - DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
 

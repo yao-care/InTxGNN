@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribavirin. 9 predicted indications."
 permalink: /news/ribavirin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Ribavirin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ribavirin?">
-<strong>Ribavirin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Ribavirin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ribavirin with the latest he
 <p><a href="{{ '/drugs/ribavirin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis b</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L1)</span>
+
+Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
 
 ### [Abbott Launches Next Generation Hepatitis C Test](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhBMTdnTks5Z3dSNkcyS1pNa05ROTZqUUxCWkVYeVo5RTk2NVo4bEV1elViVTVNTlM1alVDRGV1anZHcUlLVFdIV21QeW9wYzF2akl3NmZNNFhUWG9qXzZ5UFpqM2prNFMtNWd3Mm9NVkpTNFNXd3lFaG5EaHZIY04wcTFucHJNMVR6Q0R5Q1lKMDJmQTJFemtwekM1dkdhaUc4eHpaX08?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Srinivas Chilukuri: Rethinking WPRT in Node-Negative Prostate Cancer](https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0xfWFM3ZDF1OGhaUUk4Q29xem1oclV4emJ0OG5obWlMdjBnbFhjd29lNHRsR1ItUGl1aG9aQVd1N3Z2cHNsbk9XTGVXMkQyOGxza0x3NU9HZFN4cS1PN2lhdmNpYi10VUNGMU5rZXlpcTZUelRsWWRHdWJjbVljRnJB?oc=5)
 
@@ -286,16 +286,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTURRRWpra3h1
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Oncology Central](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEJrVEFYb1RnLWlqdFpjMVBSTmVUbi1nQkdwd09ZZkwwaGYwTjJsbFNLcFJSXzc5ckJ1azlLdFdzQThXd3hYb2lIX3VMVEZRdURkajQ5dy1BVG9SMUFHVHl4WXN0TWhfWFZWeGFTS2s3d0JuLTJiR3d5TThyTnc0VVJqN3VucjVLM0RsWVBjb1pGTXNsWUZTV2IteG9UOGstR0JzMA?oc=5)
-
----
-
-### [Prostate cancer diagnostic test could reduce unnecessary intensive treatments - Healthcare Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGdndHdzMVBXMXRCTTFGeGgxOEkxWndPYUhFTVpVakx3dnVJWUdjSWNxU0ZtS003Zk5lZVVCakhZVzJIa1kwajVheXhOd3oxYXFBa2hrQ3pMdUQ0N0Y0Z2stdUVySDZyYkh2dWxpUzY4SER2U2s4b1BnSlZaejBXT05yQzZRdDNseUMwNWdhUDBpQkwwRk9oOUkxNUFlaTFSNGpDbjVGQ0NoU1ZaaDBhcjhOMA?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [Healthcare Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGdndHdzMVBXMXRCTTFGeGgxOEkxWndPYUhFTVpVakx3dnVJWUdjSWNxU0ZtS003Zk5lZVVCakhZVzJIa1kwajVheXhOd3oxYXFBa2hrQ3pMdUQ0N0Y0Z2stdUVySDZyYkh2dWxpUzY4SER2U2s4b1BnSlZaejBXT05yQzZRdDNseUMwNWdhUDBpQkwwRk9oOUkxNUFlaTFSNGpDbjVGQ0NoU1ZaaDBhcjhOMA?oc=5)
 
 ---
 

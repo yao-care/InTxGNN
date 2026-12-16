@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Vilazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vilazodone?">
-<strong>Vilazodone</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
+<strong>Vilazodone</strong> currently has <strong>31 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <p><a href="{{ '/drugs/vilazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Teen Depression Falls, But Treatment Gap Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+---
 
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 

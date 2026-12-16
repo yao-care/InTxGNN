@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 24 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 28 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (24)
+## Related News (28)
+
+### [Palliative Care Rose in High-Risk Heart Failure, but Stayed Uncommon](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
+
+---
+
+### [Optimizing Same-Day Emergency Care Heart Failure Pathways: A Quality Improvement Audit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+---
+
+### [New real-world evidence and heart failure guidelines - Medical Republic](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVFpR1ZYbzUtR3ZfbmJXblE5SGJMbmtRVFl2ck5icVc4NGw3ZkVKM3lZZWt1YlR1VTV4d3hqOWY2VFF4S3QyLXplOHV1Q2oyZlp2Z0dCaUFMRnk0NDdGaFQ3bDlzblBkTU00VVNWTnV0U3Z2ZFpZWmlmNldvNElvOEUyakRXVVg5Y21lQ3hqRGYzRnhvd1AzMzFn?oc=5)
+
+2026-12-16
+
+Source: [Medical Republic](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVFpR1ZYbzUtR3ZfbmJXblE5SGJMbmtRVFl2ck5icVc4NGw3ZkVKM3lZZWt1YlR1VTV4d3hqOWY2VFF4S3QyLXplOHV1Q2oyZlp2Z0dCaUFMRnk0NDdGaFQ3bDlzblBkTU00VVNWTnV0U3Z2ZFpZWmlmNldvNElvOEUyakRXVVg5Y21lQ3hqRGYzRnhvd1AzMzFn?oc=5)
+
+---
+
+### [New strategy helping patients with heart failure](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0pCMUxPc0dJc0pQRXIxZnE2THdkLUw1aWx2MnBGV0ZkQlBrZ0hWeHc5ZnVPZ2NQS3JBY0dpUXFScHN4RGM3azAydjhiOXludDNYZFZoanlZWlloV0drdFRWN0RfVkF3ajBCX1lVVUFRZlZWa1g3MDlLTkpKbi1hQUl0dzM5OW5YODFHNWxJOUJjWWRTZ3F1N2Q0N0h4VTBJM1BnTHZkX0dRMzdRUTdmZHhTMGNMM056c1R4ZDRfNEl5V2JZU3RR?oc=5)
+
+2026-12-15
+
+Source: [WQAD](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0pCMUxPc0dJc0pQRXIxZnE2THdkLUw1aWx2MnBGV0ZkQlBrZ0hWeHc5ZnVPZ2NQS3JBY0dpUXFScHN4RGM3azAydjhiOXludDNYZFZoanlZWlloV0drdFRWN0RfVkF3ajBCX1lVVUFRZlZWa1g3MDlLTkpKbi1hQUl0dzM5OW5YODFHNWxJOUJjWWRTZ3F1N2Q0N0h4VTBJM1BnTHZkX0dRMzdRUTdmZHhTMGNMM056c1R4ZDRfNEl5V2JZU3RR?oc=5)
+
+---
 
 ### [Ultraprocessed food consumption associated with risk of heart failure, study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
 

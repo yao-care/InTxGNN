@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Ozempic teeth: Do game-changing weight-loss and diabetes drugs come at a cost to oral health? - The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+---
 
 ### [Winter constipation: Doctors advise more water, fibre intake and movement - DD India](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVZmRjZfLVBJOTkxUDRKZlplUmxLeVBSTnFPZVRtOUtLUEVNMi1GMk54bW1OckF1TUxobVpWcDFyYWRabkJ4VGFIVVY4ak1zTHdvanFDdnoxRTNLTTB1cy03QV9aV2NHTFVWR21uMGJFd3NkNmVYazA5VUk1bmQwVXR1VjZKa2RBSWpJX0tDT3R4dnhJSll5NWtDajdMS1JiZlY2bA?oc=5)
 

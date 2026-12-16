@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teneligliptin. 8 predicted indications."
 permalink: /news/teneligliptin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Teneligliptin News
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 </div>
 
 ## Related News (50)
+
+### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
+
+---
+
+### [South Africa: MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care - MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
+
+---
+
+### [Ozempic teeth: Do game-changing weight-loss and diabetes drugs come at a cost to oral health? - The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+---
 
 ### [Better Medication Adherence and Glycemic Control Linked to Improved Quality of Life in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMigAJBVV95cUxNUC1Id1RqUF9iVy1OUTl0VUlrMzZLdXVUQ2R6VVhVQWY1bTZTSXZGdEgtYWxtWDFhNjJWbWZtOURkMzVWdENENFJBWndZZEo1YUNJTFQ0OVBGeGNabkI2Rk9zT2J4NUVER0J1WVhaR05vdkt2NUFtaUw2U3FOQkdDemdGSHRZNEJRVXBuc2FhRWVZNnBWd0UwaDNrMEh1OEJsUFh4b0NxYmJET01uRDNIeWFJSUpGTkp2Vk5PMWRWVEZiMEhzbDRMTl9Ld2RMTWVldHpXdVVoTmZvU2lycF9TSnpSa09hb3QyM1ozcXQ1SmI3RnRTWTE3bnpiV2U2c0Yw0gGGAkFVX3lxTFBqR1lXWVMxa3ZSV09aQzIwNlJKMWdwQXJYaU5IU1N0cklDVkkzRElpNDZwbEFORUk4SWNBcl91MVM5eUtyTHJQczQ5QS0wRlB4NTZobWRxNXVHQzVYcmVwSWpIcVFsQUh0NW9MbVJSM2dTYWk1YWVvM2k0aE9TOGVuTGp1NUFkb3A0OTNhMDlwLUN2VGxaZ2RFc1pBTFhSRkJVem44RmdTdGx5TTRYcU4xTGEzSFNmU0lCd0g5VGZGMHdLYjBHcmpzMmNOR0JRaFJudkhzODVlemFUMExWbEZoemdxWjRpMlFUdXRLUEVlZTR4MnVhNzZtSml1TFMwYTdtSmN5UXc?oc=5)
 
@@ -174,7 +204,7 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-12 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
@@ -509,36 +539,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1N
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
-
----
-
-### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stomach ulcer</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
----
-
-### [Air Pollution and Blood Sugar: Can Cleaner Air Help? - Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMickFVX3lxTFBhdlVQaDNqY0NsVWhrdjBoUFExeGlxYktFWV9fbFBvNE1zY0cxQS1HbHRzTEhQbmNMR3d0OXB3Rk5RUWpIcmw0Yzh3SF9zTW55RnI1NWFSLVh0eXBidk5VVWl1bUVxU1Ftc1c5YXlVcE9fUQ?oc=5)
-
----
-
-### [Why India Finds Diabetes and High Cholesterol Late, and What an Early Check Actually Looks Like - First India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHpCUE8wUDh6cG1kSy1zX2VZeHpOU19semJOaW5jVEdtTW9vWW84ZGtQNEYzOHNoR2VGT284dVo0ZVVYSDc3SFBrcFNET3JBWTJtWjNvM0I3UktWSkNyMU9RaV9lY0piUXdLZ3JveGo0cWpVa1k0WS1VU2IxZFBNU2EwcFlVWm5qME9IT0Fhcl9RT3NiYldtNzlCTVVjcWdsNkV4OHA3VWdJN1gwM3dNS1pHQ0l1WlRwWUg0a1dXdkNLOXUtNU9WZ3hWWi1KUGtaQ3h5R2RjOGVrMldWdVdFWHJ2RzM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [First India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHpCUE8wUDh6cG1kSy1zX2VZeHpOU19semJOaW5jVEdtTW9vWW84ZGtQNEYzOHNoR2VGT284dVo0ZVVYSDc3SFBrcFNET3JBWTJtWjNvM0I3UktWSkNyMU9RaV9lY0piUXdLZ3JveGo0cWpVa1k0WS1VU2IxZFBNU2EwcFlVWm5qME9IT0Fhcl9RT3NiYldtNzlCTVVjcWdsNkV4OHA3VWdJN1gwM3dNS1pHQ0l1WlRwWUg0a1dXdkNLOXUtNU9WZ3hWWi1KUGtaQ3h5R2RjOGVrMldWdVdFWHJ2RzM?oc=5)
 
 ---
 

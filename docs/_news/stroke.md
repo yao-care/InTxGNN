@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # paralysis (stroke) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “paralysis” and lists
 </div>
 
 ## Related News (50)
+
+### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
+
+2026-12-15
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
+
+---
+
+### [ChatGPT may have saved a man's life after spotting signs of a stroke in his messages - HT Tech](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUFhsZ2pZcWJkZ3o1Z3E0bHZqdFpoTkx6VnZzTS1qdEFmMzF4Q1JFczFneDZOQkY0azcyaFYwaXUtQ2dTX3JrN2tfN2ZpSFNQWnBHSTBqbmVaR1pwdmpCSWc4dmtXMllRQWtfdE03N0ZkN2NJNm53ZzltMC1rU1NyOGRCZ0piNUJJOU9uNnN4WjZzelktT0twUTBETnE5eUtUaEtsNEllaU1NOFpZZjU2ZUx6Z2I4NDlYRWRDU3o4LU1iQjA2UTFZcWtiekdUajhLNnFYMllMUTV1VXFMOE0zQ3h6OTFfdw?oc=5)
+
+2026-12-14
+
+Source: [HT Tech](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUFhsZ2pZcWJkZ3o1Z3E0bHZqdFpoTkx6VnZzTS1qdEFmMzF4Q1JFczFneDZOQkY0azcyaFYwaXUtQ2dTX3JrN2tfN2ZpSFNQWnBHSTBqbmVaR1pwdmpCSWc4dmtXMllRQWtfdE03N0ZkN2NJNm53ZzltMC1rU1NyOGRCZ0piNUJJOU9uNnN4WjZzelktT0twUTBETnE5eUtUaEtsNEllaU1NOFpZZjU2ZUx6Z2I4NDlYRWRDU3o4LU1iQjA2UTFZcWtiekdUajhLNnFYMllMUTV1VXFMOE0zQ3h6OTFfdw?oc=5)
+
+---
 
 ### [Doctors Confirm Mini-Stroke After ChatGPT Detects Confusion in User's Text Messages - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnYyZklCV2hWZnZ6ak01b0xGbHBNYUR1aTJYcy1UNUh3ei1ObjBvaUJYX2Vrd19nTlA3YWRFbE1FV1NvNWljSE45MGhrVFpDbVdZcnh5LUc4bFNoZzFtX1QxOExMbng1R0ZRSGNVNU8wYTJfd3EtVzdGTVFHYXB1T08xVi00clFDTWtpTnljRkxfUGtOcFlvMTNqN3I0VUhPVlVtRjdPaWhVMF9GZVpqWk1lUnBWWEI0TDVJbHAwX3dQLVliTmZiZDFhTlZ1SnVkSHVhTzNB0gHWAUFVX3lxTE5WdjJmSUJXaFZmdnpqTTVvTEZscE1hRHVpMlhzLVQ1SHd6LU5uMG9pQlhfZWt3X2dOUDdhZEVsTUVXU281aWNITjkwaGtUWkNtV1lyeHktRzhsU2hnMW1fVDE4TExueDVHRlFIY1U1TzBhMl93cS1XN0ZNUUdhcHVPTzFWLTRyUUNNa2lOeWNGTF9Qa05wWW8xM2o3cjRVSE9WVW1GN09paFUwX0ZlWmpaTWVScFZYQjRMNUlscDBfd1AtWWJOZmJkMWFOVnVKdWRIdWFPM0E?oc=5)
 
@@ -413,22 +429,6 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEliejh
 2026-12-08
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
-
----
-
-### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
-
-2026-12-07
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
-
----
-
-### [Non-invasive brain stimulation therapy attempting to ‘break the stroke recovery plateau’ lands US$125,000 SVINnovation prize - NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
-
-2026-12-07
-
-Source: [NeuroNews International](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdlFHV1l4OFNxOUpxaWJKY2hwLXpEN3VnZlZ4Z1h5OUxJaUZEeks0dXduc1VORms5TFJVMmVwbVNwclN1dkItb2F2eVRyVHJ2bzBJYmpzSFpQOVpYSzZmbVVid3ZLRVZ4T3VycGZXS2VBdWhPb0tlMnRaZEhNLUZuRklKeXFEdDluZkp1LXdscEJXWFV2ZHMtOVJGTkFTemVLcF9IYzlGMkJndUdic2QxTUJteFVFYmdxbXpoS3BLZ2VDMmF6T0ZQRjduWmhqTWhtSmpzbTh2MVhqdTJERDlHVnRtaXpmUlpCWjc3Qg?oc=5)
 
 ---
 

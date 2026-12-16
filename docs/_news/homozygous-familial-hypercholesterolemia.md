@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "homozygous familial hypercholesterolemia News"
+title: "HoFH (homozygous familial hypercholesterolemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about homozygous familial hypercholesterolemia. 1 articles, 6 related drugs."
+description: "Health news about HoFH (homozygous familial hypercholesterolemia). 3 articles, 6 related drugs."
 permalink: /news/homozygous-familial-hypercholesterolemia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
-# homozygous familial hypercholesterolemia News
+# HoFH (homozygous familial hypercholesterolemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about homozygous familial hypercholesterolemia?">
-<strong>homozygous familial hypercholesterolemia</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about HoFH (homozygous familial hypercholesterolemia)?">
+<strong>HoFH (homozygous familial hypercholesterolemia)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “homozygous familial hypercholesterolemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “HoFH” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “homozygous familial hy
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+---
+
+### [Lomitapide Review Finds Near-50% LDL-C Reduction in HoFH](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWI0YktMY1RlMzk0OEk4YWpJVDB4bF9Qc21iVHduS1ZEQ3dnVVZfX3EydlIzZ1JYVjk3d3ZTRVVBZUtNQzJSYWphajU3RzBUMEp0bmVvcjh6TWZocjFTYmhKTjJ0MGtaZFRtR0ttRXpCT0hobmhqNERORmpMTEdsbFJLOGttSWM?oc=5)
+
+---
 
 ### [Homozygous Familial Hypercholesterolemia Market Size,](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
 

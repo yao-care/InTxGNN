@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
 
 ### [Common cold: What actually works for a stuffy nose, scratchy throat and sneezing? Doctors expose popular remedies that may not help - The Times of India](https://news.google.com/rss/articles/CBMiogJBVV95cUxPem5VcnBWc2RGWTB3T3o5aG5yZnN6emhwY2E2bXlqMGdBNzd5a2kycFZsR3djMjc4RlUzanAzTVhrMXFCaDNSRGgtWkxSUThpZ3JaQkM0NjdCMDZaOXBiY28xa1lCMEtjclFNM3JsNDBIYXVTbFg1N3lUcHNpUjliSVl4aElPb2xmbl9mSzZwREl0dlMySGdWRTFSM0IyR0cweGZBaFJTemtJYVpOLWozREVsLVloZEd2dzNxSG52SzFjV0w0NFNBdFR0dFRuTTB5NWE1S2tOU1RreGVHM1RUMXdPMGp3NFJTenlXS3AzZ00zcEpfZk0tQTlKc2dqNHZ1UWRCMXhyb0ZSeU5zaFRZSkhrUTFFampvTXMxVlN1R3VkUdIBqgJBVV95cUxNSnVGTjI4Z0xkbEo1MktNU0Qyd1I3NEZNRE9WSUlJajNoaWs1SnZDZVhxNGd4SVNmeTQ1bFo0dnNSeGx4bFZUaHRudXFUb3RVRVNLVm5QLU9mNzRQSkl6SVFWMDM4aFN6YXl2T0tGa3ZoX0tSU0dBNGx5MGQ1ZEsxRjE5NjhzUmo5ZXp0djY4aE8wbUJId25QaG9ic2piZjdSaTRkYjIzcHhpMVk1azBlNmZzV3JKUm8zRjVDU1U4VGpDcW5BcFk1ckhFazJtbmNpMlVzRW9UeU1ZYUxFcGRuRmpuU0JBcHNpN21aXzY1QkJHdURtZEsyWTFoYUtQeXJkQ2ZST3VId3FCNTlIdHd0alNybTg1WFJ0YkhUUXBfTzk1akUzY29rTDN3?oc=5)
 

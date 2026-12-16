@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>45 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Palliative Care Rose in High-Risk Heart Failure, but Stayed Uncommon](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
+
+---
+
+### [Optimizing Same-Day Emergency Care Heart Failure Pathways: A Quality Improvement Audit](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+---
+
+### [New real-world evidence and heart failure guidelines - Medical Republic](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVFpR1ZYbzUtR3ZfbmJXblE5SGJMbmtRVFl2ck5icVc4NGw3ZkVKM3lZZWt1YlR1VTV4d3hqOWY2VFF4S3QyLXplOHV1Q2oyZlp2Z0dCaUFMRnk0NDdGaFQ3bDlzblBkTU00VVNWTnV0U3Z2ZFpZWmlmNldvNElvOEUyakRXVVg5Y21lQ3hqRGYzRnhvd1AzMzFn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Medical Republic](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVFpR1ZYbzUtR3ZfbmJXblE5SGJMbmtRVFl2ck5icVc4NGw3ZkVKM3lZZWt1YlR1VTV4d3hqOWY2VFF4S3QyLXplOHV1Q2oyZlp2Z0dCaUFMRnk0NDdGaFQ3bDlzblBkTU00VVNWTnV0U3Z2ZFpZWmlmNldvNElvOEUyakRXVVg5Y21lQ3hqRGYzRnhvd1AzMzFn?oc=5)
+
+---
+
+### [New strategy helping patients with heart failure](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0pCMUxPc0dJc0pQRXIxZnE2THdkLUw1aWx2MnBGV0ZkQlBrZ0hWeHc5ZnVPZ2NQS3JBY0dpUXFScHN4RGM3azAydjhiOXludDNYZFZoanlZWlloV0drdFRWN0RfVkF3ajBCX1lVVUFRZlZWa1g3MDlLTkpKbi1hQUl0dzM5OW5YODFHNWxJOUJjWWRTZ3F1N2Q0N0h4VTBJM1BnTHZkX0dRMzdRUTdmZHhTMGNMM056c1R4ZDRfNEl5V2JZU3RR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [WQAD](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0pCMUxPc0dJc0pQRXIxZnE2THdkLUw1aWx2MnBGV0ZkQlBrZ0hWeHc5ZnVPZ2NQS3JBY0dpUXFScHN4RGM3azAydjhiOXludDNYZFZoanlZWlloV0drdFRWN0RfVkF3ajBCX1lVVUFRZlZWa1g3MDlLTkpKbi1hQUl0dzM5OW5YODFHNWxJOUJjWWRTZ3F1N2Q0N0h4VTBJM1BnTHZkX0dRMzdRUTdmZHhTMGNMM056c1R4ZDRfNEl5V2JZU3RR?oc=5)
+
+---
 
 ### [Ultraprocessed food consumption associated with risk of heart failure, study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWnhxYmgxREVvTkluc2FuZ2hWMGVtUmxTMkVRbVdHSEcwU0dydTdNOV9jTmo3VFUwY1dDU1Z0VWpCYUE2empNUzUyNlIxLTNSb2NZTDZQM0JOTDVHck1aeW83bnVueWJiU0dYUURTbHdvcENlT0ZvZTFYci1rQkZXUk53V1hHQzF6MGwtaEgyOVctVlE3ZXpXTjctT1F4NUJNTmxmWmZtNnlySmN4Q055NzhBdmpma1M5VkFrQTh3NHJhMVR2MXRMVFdn0gHPAUFVX3lxTE1RZ080RW1FalJ5cE1jb2x2UzJNX3o5UDBqY080Y2dVVkVNdVRDR3VCTlpsSU92R3pmT3MwWlAyV3RDdXdNbGpxTUIycUcyWGFGaTY0WWhGNkRHSUNoRWM2WXd4LXhpS1ZYUlZQejVPcUUtQi1ZY2ZBOWhVOW1jUDVFd3QxXzQ0X0tKRUtWZEdtV0pVVmNzU1czX0JCdkZDNHhVN2JLbFEwZmJBM2tSZ0YtcTdwVlFkclBpZkhwSVh5SlUydmo4RzRrQW94b09fRQ?oc=5)
 
@@ -98,6 +138,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQnRaT3UwVW
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
+
+### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
 
 ---
 

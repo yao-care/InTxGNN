@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Favipiravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Case Report Describes Suspected Brain Aspergillosis in Child With Influenza A](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWlqQUQ1em5PMmc0QkR1dVZnQ3p5M3lpZld2bEVEbGJENDBGSVdQekRIN2dnc1kxUEM2cTEwd1BkNmtUWndJXzR0U2d2Uk1OVTVTOVFIWGhGVkJoa0pxVlAzakxwTnR6V3pqdUhFTkZXSnB3enM5ak9ndEFQNmt3VG4xY1FiOS1Kb0NOcUxDYk9OMW5na2JkS2FRS2lldDVQYktIaQ?oc=5)
 
@@ -104,16 +104,6 @@ Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/r
 <span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
----
-
-### [Older Adults Receiving High-Dose Flu Shots Show Lower Alzheimer's Risk: Study - Health and Me](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRqRWtZOUQyakdxSDgyZkpLTXJIaGhtUmZYUk1neVA3c0J0dUJQQ2RMZDl3VWs3OXlWUGZjQ0Rad3Zqa2ZZRnB2eHYtbm5oTGZDaVVKMjV3MFAzdTJOMmxKTXlsTnZmVDRPSVBfZFJQSm4yX0YteVdGeWMwblE2Y0NnOVdISjZPdXZVSjBQWGhWczhIQWZHTDloN0loZGV6QUZrbUd4UEFFTmVBaGIwYVQ2T0RFd2lDV1RiSFJyMGJXODFlRnBlTjM5SGFTUThKSnRF?oc=5)
-
-2026-11-16 <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “influenza” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnRqRWtZOUQyakdxSDgyZkpLTXJIaGhtUmZYUk1neVA3c0J0dUJQQ2RMZDl3VWs3OXlWUGZjQ0Rad3Zqa2ZZRnB2eHYtbm5oTGZDaVVKMjV3MFAzdTJOMmxKTXlsTnZmVDRPSVBfZFJQSm4yX0YteVdGeWMwblE2Y0NnOVdISjZPdXZVSjBQWGhWczhIQWZHTDloN0loZGV6QUZrbUd4UEFFTmVBaGIwYVQ2T0RFd2lDV1RiSFJyMGJXODFlRnBlTjM5SGFTUThKSnRF?oc=5)
 
 ---
 
