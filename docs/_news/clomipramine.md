@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Clomipramine News
@@ -27,13 +27,13 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety disorder</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>paranoid personality disorder</li>
 <li>schizotypal personality disorder</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+---
 
 ### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
@@ -169,6 +179,16 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVl
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUnBlcmc0Rm1hSGc2NmhqakZxaHE3ckRqSVlrMUZGT01Oc1c0NjBRbldYTFBqbjNkcjA2UXZzRGZqT1JsSHhWRlgtQWhRLXpsSkhoUHVhU2dDd2FLQXFLX3JDMlYtaXNWZU5VNmI0OHE3eldMNnZEazZPZ0xRVzBMZERkc19fWkdtWFNldzduQXFXckQ5ekJTZFg1SjFBT2F4U3RkTFBRZzJlWkhvcmhndnFIbWhzOEl0by1HcUtxOE81SlRFbFRzQ2Qxc0FpaVN1eGhOb2NxUDZUOGVZUFA0bjhKZ9IB6AFBVV95cUxQTXEya2hLS3R2MjRRbE9DUmxHUzhKWGJJLTJfOG96SmRyRjRFMEVXbXZobGZyTEpTRjlqb2xUX1A5RkMyN3FUTG4yOXNlTkx0bThnMlZSU2lPdXVfcnczVU42OTJBTDlHam5pTGU2MDlCTUJPNG5LU3o5Q1VuVW11ZDEzVTZuNW9LMkg0U3pHX0p4LTFiRFQ2V1BxYzNjMnBjdk5jdzBCcURtQW1MdVdUMGdYUzJXeFhmVmdFU0h3UEw1ZEZ5eGgtcEFUdHJKaUM3R0gtbEtJUDBnZ21rYVNIcTFhMWdmZ2Vq?oc=5)
+
+---
+
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
 
 ---
 
@@ -302,6 +322,16 @@ Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2F
 
 ---
 
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
+
 ### [ADHD medication during pregnancy: found no increased risk of neurodevelopmental disorders in the child - Folkehelseinstituttet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
 
 2026-12-10 <span class="news-indication-tag">ADHD</span>
@@ -379,6 +409,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
+
+---
+
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmE
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
 
 Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFh5b3lpRlBqZmtkcFRMVFJ0LWJyTElNVWNNN0llOTFJNkpNS19JQWpWX2xleGxmQUtYSWdkV2dNaFpsZUMxWmVtNHhXN0VraHZnRjdGMVVLeC1FVEU0Vkp1SU1RM0tYUUZlcklUSUZscFhXMV9McVMyaWx4cUx1UVpySUVsaF9LMGVVSU1nS1g4SFhYODZNX3V0V044TkZUeU9WOGdzblJ1M1lkWlk3N1BvS3RlLXgy0gHAAUFVX3lxTE9kNkItdGNnYlNLOENTTmtiVGM2SW4yeldnYWVmWFRjbGlJQ0lLUWZsaGkwZkVNVHc3ckdlVTAwcXBNMHJGQlowUU9za1lyNGd0cXdUYVUzWm40MlVPVENRR3hGOW1aWmcyT1ljeWdWTjdfRm9hN29OdE5CU3NpYmVzODcxSE1HblpzQ2taQ0NMYXJKTDJYdlJwR191cjR5THc1NTlxd2hhNGpfWHFvMEd1dGlzbldqaDE5SjdHdk92Rw?oc=5)
-
----
-
-### [Repeated Depression Remission With Improvement in Anxiety- and Trauma-Related Symptoms Following Sequential Intermittent Theta Burst Stimulation Courses: A Case Report](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
----
-
-### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
----
-
-### [The Emotional and Social Impact of Pet-Related Anxiety - Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
-
----
-
-### [Forecast Report on the Generalized Anxiety Disorder Market Including Segment Analysis and Strategic Industry Insights - EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L2); “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 22 articles, 16 related drugs."
+description: "Health news about osteoarthritis. 23 articles, 16 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>22 news articles</strong> and 16 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>23 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+2026-12-16
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
 
 ### [Osteoarthritis Review Maps How Joint Forces Shape Disease](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
 

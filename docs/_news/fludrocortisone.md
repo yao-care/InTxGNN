@@ -162,6 +162,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa
 
 ---
 
+### [Q&A: Veterinary ophthalmologist debunks common myths about eye disease and discusses diagnostic tips](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+2026-12-11 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMixgFBVV95cUxQam10MThYdmhhcmMyYXY2NC0teTRlRWppQ0lIQkoyV1J2SXJvdUc3eEItb3Z5bnFGbVFMb2R6bVI2U0pQNkxzSkZCb3haSjcycFVOVmpyT2JKYk0yeGNCV0lRR3ZlZHZFaDdDRXhtd1ZTXzFoSzllOHlzRkRoNEt2QkdHRHFFUEs5NU5GSnZaUHNZSmpIZkQxVnZYQngyNkJKZ20yc0xvUU52eHVRUm1qSmdFVHZtMGJ3SnJQTVZPYXBYU3Q3R1E?oc=5)
+
+---
+
 ### [Gene therapy helps save the sight of siblings with rare eye disease - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGxYNEltVWxDVGhidHNlX1RmZkJNUmpZa0lybmR0MHo0VFRGZDgzUlVPdDRlR0FGUkNCUm8zUmxESUw4THZkZjB4MGpBeUIzaGttMWxZTUhRMnRWalpmeHVVNXVLX20xWThEa2dSSWpZc0ZRX2NnNF9ZQzcxSm9hWG4za1pGSDVEQy14YU5jOGQ5UnJPdUNCZ0tiYXRFRVF5OHZJWFFjS05kMDRBRS1tbms1OG44UWdmWk4tWXhR?oc=5)
 
 2026-12-10 <span class="news-indication-tag">eye disease</span>
@@ -379,16 +389,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04V3dJSkZZN3
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [theherald.co.za](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc1NudERjWkdhRWxnTEl0ZzA2MDM2MXlIdG90VzFMekhoLWtqVVEyOEt1WHhvZS1nWnhCaTRHN1IycWpickE3VTdfVERxTktPVGE2ckw4OUUzZHU1X2U3RXhnYzZyY0RhcmFaeUpvckNxbmtWRzhZQktlZHBuYmhfUjEwT05pYmlJNThtNGE3V2JWR3RBbmtiREs3c0xxcDZYV2ExWGN3YkhRLTNBUVRaNzE5Z3hvdm9qUWRIMTUxZXBNMm8?oc=5)
-
----
-
-### [Restricted Diffusion in Cerebral Toxoplasmosis Mimicking Primary Central Nervous System Lymphoma in Newly Diagnosed Advanced HIV: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
-
-2026-11-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">toxoplasmosis</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
 
 ---
 

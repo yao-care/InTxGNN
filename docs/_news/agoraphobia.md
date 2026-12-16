@@ -1,0 +1,85 @@
+---
+layout: default
+title: "agoraphobia News"
+parent: Health News
+nav_exclude: true
+description: "Health news about agoraphobia. 4 articles, 16 related drugs."
+permalink: /news/agoraphobia/
+last_modified_at: 2026-12-16
+---
+
+# agoraphobia News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about agoraphobia?">
+<strong>agoraphobia</strong> currently has <strong>4 news articles</strong> and 16 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “agoraphobia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/agomelatine/' | relative_url }}">Agomelatine</a></li>
+<li><a href="{{ '/drugs/amineptine/' | relative_url }}">Amineptine</a></li>
+<li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Desvenlafaxine</a></li>
+<li><a href="{{ '/drugs/duloxetine/' | relative_url }}">Duloxetine</a></li>
+<li><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Fluvoxamine</a></li>
+<li><a href="{{ '/drugs/levomilnacipran/' | relative_url }}">Levomilnacipran</a></li>
+<li><a href="{{ '/drugs/mianserin/' | relative_url }}">Mianserin</a></li>
+<li><a href="{{ '/drugs/moclobemide/' | relative_url }}">Moclobemide</a></li>
+<li><a href="{{ '/drugs/olanzapine/' | relative_url }}">Olanzapine</a></li>
+<li><a href="{{ '/drugs/pimozide/' | relative_url }}">Pimozide</a></li>
+<li><a href="{{ '/drugs/reboxetine/' | relative_url }}">Reboxetine</a></li>
+<li><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">Tranylcypromine</a></li>
+<li><a href="{{ '/drugs/trazodone/' | relative_url }}">Trazodone</a></li>
+<li><a href="{{ '/drugs/vilazodone/' | relative_url }}">Vilazodone</a></li>
+<li><a href="{{ '/drugs/zolpidem/' | relative_url }}">Zolpidem</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+2026-12-13
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+---
+
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
+
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
+
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+2026-12-09
+
+Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

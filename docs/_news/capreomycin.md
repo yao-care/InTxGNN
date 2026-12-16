@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Capreomycin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
 
 ### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
 
@@ -530,16 +540,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tk
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5); “joint pain” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1FNZUktZVM5eFZoUUdKVTgyd2d0REg0b29YWXFjVloyWFV6Z01SbW95QWhPajRhZy1GRjRtY0Y5N1JFc2psOVFwQjdzU0JTcGJWSmtIWjdrYkdmWDJtT085ZGZjVnNrZFFWcmJsMzdrSFNzcV8zTlRETDlTQWpldg?oc=5)
-
----
-
-### [Mercy Health expert offers tips for protecting bone and joint health in cold weather](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjJXQV9BdGoyZW1qUkxsV2c4Unk4ZTFCN1BPbUFSTzVtM3k3aVBzU3FaZW5teGdfRm5UamNQNXZ5ZzFOVGE1b1ZpZW00UHg1eURINEhDcTNRQ1pzYTNpTlVwWE5DUmYtTkk4ZFQyUG5QNFhuQXdTRF93MjJsaU9SZnJIaUZMRzR6WEVYN1hVcXFJb1JoZHlhZ1F3a0U2RkRPdnZQN2czMk80ZWJsVDZ2MlNKUDJZMHFLNHRKdDJWVHhKV2hnUlVJ0gHbAUFVX3lxTE1OenVQSjc3bWp0Q3R0Mm1IUFNUSkowOF82Rjl6TmpnNUlfdlBxWjdmYmlxRXZMRWRCd1FVSkc4c3p5OURGcUwxbEpkakNYYmY1SDN1clh0VnZJcERXbGpnVENueV9kekctYUJBbGxLdnBwTTlIZWYwMmh2a0oxaWY1V3V3b0haS1BhUzlRcG9PcmJhM2pDVmtTcDZfSmJ4cWZoNHc3cF91Z2VXM3FWVEozSjVTNEVOUGhja3BWOGRrUC1yS2FnallJemloU2Y5OFpHQ05mWFN3dWZyQQ?oc=5)
-
-2026-11-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5); “joint pain” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjJXQV9BdGoyZW1qUkxsV2c4Unk4ZTFCN1BPbUFSTzVtM3k3aVBzU3FaZW5teGdfRm5UamNQNXZ5ZzFOVGE1b1ZpZW00UHg1eURINEhDcTNRQ1pzYTNpTlVwWE5DUmYtTkk4ZFQyUG5QNFhuQXdTRF93MjJsaU9SZnJIaUZMRzR6WEVYN1hVcXFJb1JoZHlhZ1F3a0U2RkRPdnZQN2czMk80ZWJsVDZ2MlNKUDJZMHFLNHRKdDJWVHhKV2hnUlVJ0gHbAUFVX3lxTE1OenVQSjc3bWp0Q3R0Mm1IUFNUSkowOF82Rjl6TmpnNUlfdlBxWjdmYmlxRXZMRWRCd1FVSkc4c3p5OURGcUwxbEpkakNYYmY1SDN1clh0VnZJcERXbGpnVENueV9kekctYUJBbGxLdnBwTTlIZWYwMmh2a0oxaWY1V3V3b0haS1BhUzlRcG9PcmJhM2pDVmtTcDZfSmJ4cWZoNHc3cF91Z2VXM3FWVEozSjVTNEVOUGhja3BWOGRrUC1yS2FnallJemloU2Y5OFpHQ05mWFN3dWZyQQ?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 47 articles, 16 related drugs."
+description: "Health news about high blood pressure (hypertension). 48 articles, 16 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>47 news articles</strong> and 16 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>48 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+2026-12-16
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+---
 
 ### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
 

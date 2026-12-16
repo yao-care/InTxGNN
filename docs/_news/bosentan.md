@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+---
+
 ### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
@@ -269,6 +279,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVlTd0
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUM4ZWJkRHEwUE1sVnRSYlNVQkhxR2RNVHlvRXpVUVpfYlhzMTVsUm1PTEhOREZ3bHRuY25FRGlCVVFRX3NwUFFhclpUekVkVEx2b09LZ3Z0M1RkRDVpT2N6WWxGdlZBNHp2ZHVtMmg4WnlKdWI2WlNsb3FZVTF0UTNJMXE0aHNJQkJyRENycFBKZzN6TkQtU2tJbzVuNDNCb2dHbWZYUS0?oc=5)
+
+---
+
+### [Bosentan reduces precapillary PH detection in systemic sclerosis, study finds - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzBsbXpaaDRWT3U0NGhkd3hEYkxuMjlrdEgzZnd2MHN3WHgyRlJXZEVSQk1iYXptdXkyTHduejlNdkktejh0T252QTRRT0xFaFhSNl90TzlGQkZrWDUtNllEdEJNWHM5X0RQRXJhcHFvR3VGSFlQaVYtdTJISzNxdHNsSzZNVnNyX1Fja1Nub3dhem40bXBySnNIbkozU2VxVnJJdnJDTkVITWZFX1JuZXg1TjNjQklYb2o5Q1pNbDdMR2JPNHNmcGc2YV9YZw?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Bosentan</span>
+
+<span class="news-basis">Link: “bosentan” → the news mentions this drug</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzBsbXpaaDRWT3U0NGhkd3hEYkxuMjlrdEgzZnd2MHN3WHgyRlJXZEVSQk1iYXptdXkyTHduejlNdkktejh0T252QTRRT0xFaFhSNl90TzlGQkZrWDUtNllEdEJNWHM5X0RQRXJhcHFvR3VGSFlQaVYtdTJISzNxdHNsSzZNVnNyX1Fja1Nub3dhem40bXBySnNIbkozU2VxVnJJdnJDTkVITWZFX1JuZXg1TjNjQklYb2o5Q1pNbDdMR2JPNHNmcGc2YV9YZw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVD
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
----
-
-### [What Most People Miss About High Blood Pressure During Pregn - ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHktZndmZnVqTmJzYXFSZXkxbElmcldibWdsRUc3ODYtQTVYQWpkdndOQldpQ1pNNTcyQmtWVzZLZVB6X0J6eTIwZ1FwcmlMX0tGVTBsNlc2eVktV3hfWGdFWTNwMDFIRnpuZHUzQ0lSM09hT1lvVGE2RDZzci1XaVFkdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHktZndmZnVqTmJzYXFSZXkxbElmcldibWdsRUc3ODYtQTVYQWpkdndOQldpQ1pNNTcyQmtWVzZLZVB6X0J6eTIwZ1FwcmlMX0tGVTBsNlc2eVktV3hfWGdFWTNwMDFIRnpuZHUzQ0lSM09hT1lvVGE2RDZzci1XaVFkdw?oc=5)
-
----
-
-### [A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the ri - The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
 
 ---
 

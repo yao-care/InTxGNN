@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Clozapine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
 
 ### [Adults With ADHD Are Nearly Twice as Likely to Develop Dementia, Pitt Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpiUGF0Q1p1MU5abFRtQlBWYkhta3ZhOUs5UEllY2N6Sjd3SUlJeG12RmQwRlRoSnd0X1hXRDM3bnhNOTdfR21tN0w3TFhWSVE0ZkRzY3FMbEp4VVpZRldLZFdCUzFoWkk0dVBNdE15ZzczaTRyMTllUkg2WHBWRGZyX1l1REkySnNSdHFR?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use: Experts - Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
 
 ---
 

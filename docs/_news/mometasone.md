@@ -125,6 +125,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0Yl
 
 ---
 
+### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Indacaterol</span> <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “mometasone” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+---
+
 ### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">mycosis fungoides</span>
@@ -292,16 +302,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcV
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04V3dJSkZZN3pfdjNEOG9EMkl1TGtReHNLaXVqRm5wdWlWcTVnVGVjVk9CQkZSZEN3TFRNS0txNGp2UWJIMXFwZGRuNmFaZXFuT1NRMVBDVFhZUmpVZG0w?oc=5)
-
----
-
-### [Restricted Diffusion in Cerebral Toxoplasmosis Mimicking Primary Central Nervous System Lymphoma in Newly Diagnosed Advanced HIV: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
-
-2026-11-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">toxoplasmosis</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
 
 ---
 

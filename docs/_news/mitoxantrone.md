@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Mitoxantrone News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 </div>
 
 ## Related News (50)
+
+### [Toward clinically trustworthy oral lesion classification via distribution-aware imbalance correction and site supervision on smartphone images](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+---
 
 ### [More Than 1 in 8 Diagnosed With Lung Cancer Never Smoked - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2RGSjVQWFBzeUdfZVdBWDI3elpIczl5dVU0alFGVG5kR1hMMUZIeDlDdFJwR3RwSUtKRG53Z0QxOGV3V2FDNVNVSHc4cVFGMWVqQjVvQ19KYzZaLVVrYm41Mk5jNXBEeGI2WHpkcXkyNnNJelJEakFBV0VWclp0bGlQbl80eHc0TjRkNHNscUFCQkRHbUdla05fclUwdW9rRlVBLWtR?oc=5)
 
@@ -528,16 +538,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cU
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
-
----
-
-### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 
 ---
 

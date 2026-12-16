@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimozide. 10 predicted indications."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Pimozide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pimozide?">
-<strong>Pimozide</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Pimozide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 <li>faciodigitogenital syndrome</li>
 <li>Malan overgrowth syndrome</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → original (approved) indication</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
+
+### [Agoraphobia Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
+
+---
 
 ### [Adults With ADHD Are Nearly Twice as Likely to Develop Dementia, Pitt Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpiUGF0Q1p1MU5abFRtQlBWYkhta3ZhOUs5UEllY2N6Sjd3SUlJeG12RmQwRlRoSnd0X1hXRDM3bnhNOTdfR21tN0w3TFhWSVE0ZkRzY3FMbEp4VVpZRldLZFdCUzFoWkk0dVBNdE15ZzczaTRyMTllUkg2WHBWRGZyX1l1REkySnNSdHFR?oc=5)
 
@@ -164,6 +184,16 @@ Source: [Reason Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ
 
 ---
 
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
+
 ### [Overview of the Tourette Syndrome Market: Key Industry Trends and Future Prospects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
 
 2026-12-11 <span class="news-indication-tag">tourette syndrome</span>
@@ -191,6 +221,16 @@ Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
+
+---
+
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
 
 ---
 
@@ -261,6 +301,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
+
+---
+
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 
@@ -491,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
----
-
-### [Collegium at Piper Sandler conference: adhd gains offset pain erosion By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJMLTNOcEhUc0hEWGlubUMzVGVSWG9yM2dBVkFBNktJUEEwRDdlMUdMTUd6YjVXRml3SGZsdnlhRTl6dGo0N2pBUWwxNVpmWkFDTm9ndUpGMnl0cl8zNlU3TEJSanE5ZGI2eng5d0pUQ0EwdzNrT3Y4NHpfb3hoZEpuc2V3TkZXaTNTZm5qamRob1E4R1Z3aFpOV2gxTHptY0p3ZmlhSnZqZWxzd2E1eEp4S3llWFJ1MWVHR0xhaVhqYW1Hc3VrVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJMLTNOcEhUc0hEWGlubUMzVGVSWG9yM2dBVkFBNktJUEEwRDdlMUdMTUd6YjVXRml3SGZsdnlhRTl6dGo0N2pBUWwxNVpmWkFDTm9ndUpGMnl0cl8zNlU3TEJSanE5ZGI2eng5d0pUQ0EwdzNrT3Y4NHpfb3hoZEpuc2V3TkZXaTNTZm5qamRob1E4R1Z3aFpOV2gxTHptY0p3ZmlhSnZqZWxzd2E1eEp4S3llWFJ1MWVHR0xhaVhqYW1Hc3VrVQ?oc=5)
-
----
-
-### [Approval of oveporexton as a pathophysiology-specific treatment for narcolepsy type 1](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
 
 ---
 

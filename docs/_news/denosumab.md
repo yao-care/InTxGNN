@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Study Looks at Prevalence of Diabetic Retinopathy Assessment - Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
+
+---
 
 ### [New Perspectives on Osteoporosis Care](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
 

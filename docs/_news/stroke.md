@@ -32,11 +32,27 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [Bilateral mechanoreception discrimination based on bihemispheric somatosensory response patterns is associated with proprioception and motor function after stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
+
+---
+
 ### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
 
 2026-12-15
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
+
+---
+
+### [European study: planetary-health diet adherence linked to approximately 40% lower stroke risk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
+
+2026-12-15
+
+Source: [Dairynews.today](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
 
 ---
 
@@ -232,6 +248,14 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZ
 
 ---
 
+### [ChatGPT Alerts 60-Year-Old Man to Neurological Risk - Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
+
+2026-12-11
+
+Source: [Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
+
+---
+
 ### [Jumbled words, confusing messages: How ChatGPT alerted a 60-year-old to a possible mini-stroke - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUmJxLWtTVmdudjN0MEtQTjR0WlJGSHlfbGNzVHoyUEREOEU5S0QtWXB4Sy1PMTF4ZjV1ZnU1Y0g0RktBR3V4WHJqR1VSM1hfZU5fQ2E4NHV3dmwtY1daenZZOEpDZF96V1FCMHo1dFAtSlJxNzZ3X1ViSE14ZVhQN3FlNmN5TC1WMmxOdmVRSWdOSVlXRlYwSkZ5dU5nUFVfQW1tS2NhSVhldXBCQ0NKc2RxSEQ2ZnRVR0F2Ni1SOHRFN0FQY0wyYXdueVdnZE93SHBteUhaQ2YzcXPSAeABQVVfeXFMTng3dGMzWXpLWHdGQkxyaDlsaF9yb2tZaUp6cWJ2TjVRbDg4YXJmRW9wVm5NV3A4Z0wyaEpyXzVRTlE3LXFNbWRnNllHLWRRaW9EZFRKMmw5NTBZUWtoZGMwaXhUWE04akt4V0QxVjl6UnZyd0JleVRwQkFEcDhqMjNTRmpWNlQyX0ZmLXF4a1VPbnVzZjJac0VEVkc4X3AxWFU1NVhIakpISS05dFpXdEw1LWJkX0wtLTNUYUZ4OHpja1NaZG81UE1PLXVHX21KYjBsUWNvSHBlYVhMazFnTEs?oc=5)
 
 2026-12-11
@@ -405,30 +429,6 @@ Source: [Human Resources Director](https://news.google.com/rss/articles/CBMiywFB
 2026-12-08
 
 Source: [Hollywood Life](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkZVamNfSGc4aXdUWkNLTWhEZ05ZTUJHTDJXT0hEY3pHYlZ3ZFdNNE50aGZlWG1xNUJxcFB3NTRuNzlvQ3Q3dUlTeHUwWVNoMndaMzY3UUhKbThNc0JfS0gtUDBlc0t1cWVYa3NhZXUyVzZ2U1V1MVVqZmszZG5MWlN5SVotTHPSAYwBQVVfeXFMTVRXWFRZQVlyNVpRaEpWdmFIdDNFMWFzWFpDR3drcVhjeVlhcENMVVVCZzh2SExSdm9reVRocWROME01Y0VlWXNRMWFrai1JSng2M1FMSzI0SDhaNk9JNXpQLTAwZmRyd0Y3cWdOUk85WENBUHdGLTl5M0hGd01KdVE2cks0UW5kb2xTX2Y?oc=5)
-
----
-
-### [Macon Family Drives Hours to Alpharetta for Son's Paralysis Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
-
-2026-12-08
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
-
----
-
-### [Bristol Palin shares update about facial paralysis – 'Still jacked up' - USA Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEliejhHeF95dU15WTRuRE1ScE1BWEw0dE4ycElEam15TzJKanNlclBzVGNyS1p4VjNMZkhRY3hXOXNVRE1QNEVjeFB4LTNVaTFMTlpRMDA4ZjVUQmZaQ0I0QkVLeFBNT2xlcXRDSXZUdndHem1mWkZFYUctYWxZdFo4TXNvYWMxbVRDNXcweW14S0RFZW95aUc2dWQ3d2lqMVo5YWh5NjJJWkZJaUx4QlE1WXgxS2Z1Um1FUTNjWE5OUUtyWFN3NllmZ1R3QlYzVnc?oc=5)
-
-2026-12-08
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEliejhHeF95dU15WTRuRE1ScE1BWEw0dE4ycElEam15TzJKanNlclBzVGNyS1p4VjNMZkhRY3hXOXNVRE1QNEVjeFB4LTNVaTFMTlpRMDA4ZjVUQmZaQ0I0QkVLeFBNT2xlcXRDSXZUdndHem1mWkZFYUctYWxZdFo4TXNvYWMxbVRDNXcweW14S0RFZW95aUc2dWQ3d2lqMVo5YWh5NjJJWkZJaUx4QlE1WXgxS2Z1Um1FUTNjWE5OUUtyWFN3NllmZ1R3QlYzVnc?oc=5)
-
----
-
-### [Winter Raises Heart Attack Risk in Kashmir: Dr Imran | The Global Kashmir - newspaper](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
-
-2026-12-08
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUxfVUJXSm9VeGt5ekhzMDZlU2h1YXlxelRiUlE2VEQxWmdrZ29QbU8zWHZHUlJsNzF5aWtmX0JPb0tUV3p3NktBaHBRQjFSQ2pWckVRSFEya01aZG8zOVY1LUJiYlRqbjhxNlZINjBFOTRZMVlqVGxDNGUzREFsRjN2TXMzQ3BGbFZJMm1ybkY1ZEc1bFhRWnRRSFpnaDBKNWgzVWhsU0Zjazk1TWpUZkpR?oc=5)
 
 ---
 

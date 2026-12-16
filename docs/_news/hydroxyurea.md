@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [Clinicopathological Profile and Fetomaternal Outcomes of Severe Anemia in Third-Trimester Pregnancy: An Observational Study](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
+
+---
+
 ### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
 
 2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
@@ -87,6 +97,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lrbUV0
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnE5YU8tc3VxZEpmRE5YWFg4cVpRajJOeElSZ0dmb3d4R2xsM3BXR2NTUURZUGlmU1ZwMjZSRHZoa3hVbExaQ05mbkV2b1gzTW1xQnlCTWVtSnBlbUpCNlNVaDBGZGFGUGdCNHNtRFZVcFg1ZXJlUU1hamhVY3hyN3ZMY3pNUnpvNnVQRjhCazBLZG90SjE3bnMwMm1ic1JmR2NsVFlsRGliX01UdFFaMld0dFdEaExvaVFNRmFuNXN5MUdPQk4yaFRqVGFCbGtpaUxRcXpJOWZOUHJG?oc=5)
+
+---
+
+### [Study finds hormonal link to anaemia in pregnant women beyond iron deficiency](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
 
 ---
 
@@ -177,6 +197,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUl
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+---
+
+### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
 
 ---
 
@@ -297,16 +327,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGNyaUZ0QWd5QmxkWDlWNHhBM3c1dS1wdFBGSVZEQ0tTQzZWLVNPNWhYZHZnM3lGcXlYanJkbldxZ21lMEJrbUloa0FEUDg5ZFdiS180OFhNc29ZMFBtX05UOHJDODVpQnRrcTZTNFcwNTZWbUo3Z1lpQkNrMWVxN3JtTG1KbWxrQlVSUVBmYWhRZXA5aFBKcmZrZDNkV0ZvTC0zTE1GXzd6ekI4UTFxa2VMMA?oc=5)
-
----
-
-### [Why Adjuvant Pembrolizumab Fell Short in Triple-Negative Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnIyY2loY0d5YmZBQUQza1VZcGJpTWFMcGlEeUFaWExFeUNHNGNVaW02UWthZmd5aW5qUmRNVUtEbkx5QkRVMVZaaDlSOHlHRF9uTWZGRkduakFkQU1UVlpSbkYtZ0VBNEJHeU1KQlBmbUR4YVN1WHh3Z2xQUHQtaEc0VU1xMXR3MTE0SnpPRko3YVZnTWdBaFR2Rm1CMHJON2FvRlBQZkc?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
-
----
-
-### [Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's - The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
-
----
-
-### [The Colon Cancer Symptom You Should Never Ignore – and Why it’s so Often Misdiagnosed - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
 
 ---
 

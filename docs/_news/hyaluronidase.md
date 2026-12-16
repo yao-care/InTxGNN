@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hyaluronidase. 10 predicted indications."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Hyaluronidase News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 </div>
 
 ## Related News (17)
+
+### [Study Looks at Prevalence of Diabetic Retinopathy Assessment - Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
+
+---
 
 ### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
 
@@ -201,16 +211,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVI
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
----
-
-### [Progesterone Dermatitis (Progestogen Hypersensitivity) Presenting as a Polymorphic Drug Eruption After Oral Norethisterone: A Case Report](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
 ---
 

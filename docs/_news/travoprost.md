@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [SCAD Celebrates 32 Years of Spreading Holiday Joy at Union Mission - The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+---
+
+### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+---
+
 ### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
@@ -111,6 +131,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb09kdENLdk8xbkozZkVGVE1WWVMxeG42RUlaT18tdTdCT1NtS1FhOXVneE9zMGtsR21fQnNrSHZzOWtZLVdMVWlCODVxem1ETERrNTlodWtfakNYRVkw?oc=5)
+
+---
+
+### [SCAD SERVE celebrates 32 Years of holiday giving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
----
-
-### [Doctors flag kidney disease, hypertension risks after ex-Bengal minister Mitra dies of cardiac arrest in sleep - The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
-
----
-
-### [IPHA supported ICHCA Congress: an effective teaching, research and networking platform advancing care in children and adolescents with hypertension worldwide - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
-
----
-
-### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 
 ---
 

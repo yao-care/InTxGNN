@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 28 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 29 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Eating more ultra-processed food linked to eight major health risks, study of 8.8 million people finds](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE15?oc=5)
+
+2026-12-16
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE15?oc=5)
+
+---
 
 ### [Palliative Care Rose in High-Risk Heart Failure, but Stayed Uncommon](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
 

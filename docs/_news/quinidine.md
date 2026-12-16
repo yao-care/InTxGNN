@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Quinidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Quinidine?">
-<strong>Quinidine</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
+<strong>Quinidine</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+---
 
 ### [Malaria Successes Show Signs of Stalling](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZfTEs0ams3Wl9BVzhGOXdmY2RWU3gwQ3FGN2ozU2h2R0l0NHFDV0tHbmYwTU5pazJSR2ZpMkFpTkx4SUliR2Z6RzJNOVBmeTZTRVJ1TDE4bXQzQjZjVEExbldCMTFWVDFMMlYxUEdMQWpoOWtlSkVobjR2WnlFVklIMzEwLWFmeXhGTm0?oc=5)
 

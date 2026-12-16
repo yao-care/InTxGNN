@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>23 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>25 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
 
 ### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
 
@@ -83,6 +93,16 @@ Source: [CUHK Communications and Public Relations Office](https://news.google.co
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [Allergic disease diagnosis linked to risk for endometriosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2x4ZG82cDVoTm5ENXNyMHZRZ1p4ODBNTDNhX1l0SUhramFUZmh4dEpHREVxLU1KWWlzMHd2TWZSWGpTbjl5cDRWV1ZYd2RJWURCOUt2all4MkZFVGg4NHV6WlROVERUQ0tYOFVDdUlLWURrVVZfMmhxcjdkeFdZcmkwMUZfV3V3cXd5Q3c3VDV0THVpMDFzN3ZvM2xwa2h0eVFqOFdKODhzd3M3Mk5YMQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Healio](https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2x4ZG82cDVoTm5ENXNyMHZRZ1p4ODBNTDNhX1l0SUhramFUZmh4dEpHREVxLU1KWWlzMHd2TWZSWGpTbjl5cDRWV1ZYd2RJWURCOUt2all4MkZFVGg4NHV6WlROVERUQ0tYOFVDdUlLWURrVVZfMmhxcjdkeFdZcmkwMUZfV3V3cXd5Q3c3VDV0THVpMDFzN3ZvM2xwa2h0eVFqOFdKODhzd3M3Mk5YMQ?oc=5)
 
 ---
 

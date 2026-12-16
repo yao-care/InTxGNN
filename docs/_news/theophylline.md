@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (21)
+
+### [Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
+
+2026-12-16 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
+
+---
 
 ### [Interaction effects of asthma severity and control on the mental health of children with asthma: findings from a South-Eastern Nigeria Tertiary Hospital - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
 
@@ -47,6 +57,56 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMinwJBVV95cUxPWDI2Qy1NZHZyeHBtNUNoUkh4bmcyZUNOYXZCZkJJRUNFenZ4NWt6TGZOeTB3RWpzUy1hV3VVaW9qaVdCenZNUXQtVHg0dTZaOEM4WFpwZ0lXWWY1R2U4LUFaaUpEOXJVaGNQdUJJSjIyNEtpdENiX2lvT0VjUlFlem1OTWdXVVdHLWxqbG0tQkNBa0JqVmVjV0RfUUFKZTd6ZS1PeGE0QTVRb0poOGdHRGxWLUdwdl9aNHRtUTFLelNnX3o2NEkxTHlnNEVCVFRyWGVTa29sTFVUUWJBUzlTcXRPX1FWWUFNa2RHM25NdGp0eEtjeUoxRXczX3R3eDRMTnV1aUt2YUJKNWt4czlrc1hfUXVpWlBaUXdyREZiUQ?oc=5)
+
+---
+
+### [BGF Benefit in Asthma Spans T2 Biomarkers, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlJQc21reW9aVUpRYmc3TWpUY0hmMG44OUtHSjFNWGliZV9Ba1pfcERGWXZRTnFXMjkya21zQlNQNkdvcFBuWXBhUHdlV2VlakJIdWU3U2Etc2h1UFRyWnNkRFZSaGoxWmlMSUFKWkFWanZJY2tqMFNLQUpTVmtqNkZHZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlJQc21reW9aVUpRYmc3TWpUY0hmMG44OUtHSjFNWGliZV9Ba1pfcERGWXZRTnFXMjkya21zQlNQNkdvcFBuWXBhUHdlV2VlakJIdWU3U2Etc2h1UFRyWnNkRFZSaGoxWmlMSUFKWkFWanZJY2tqMFNLQUpTVmtqNkZHZw?oc=5)
+
+---
+
+### [Study: First days of life may determine child’s risk for asthma, allergies](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb20yMVJmdWxfQ0dpXzdZWXVGTVJNU1dYTFlROEFYWGxib0g1NTBnNVdScnRXRlFlU3ZBWV9pWVBCZTlWdVpGV3UyVWVkSW9PM1NsREhyR2VtbUx1dVlJMmdHUm9HV3h6Sm9wYWlVSDk4ZXBOd2ZOZkhBNjJIT1NHNVhUdG14RURNcDNTb3c?oc=5)
+
+---
+
+### [Study finds asthma, allergy-related immune patterns may begin in first weeks of life](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5)
+
+---
+
+### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Indacaterol</span> <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+---
+
+### [Infant Nasal Swabs Reveal Early Asthma and Allergy Risk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkhvVEE3Y1VNNF96azYzaUxueU9EbFU4R3JWa0JYSlpBT0xVczJkcl9EVUFkNVI0YWY5cmNkNEZQTkYyV0tBRXViRVhjUE5aVUdBZ1NtX2VyQVZfN2hMc0s0d0dJVjM0emhNWWRlRG9sa3pBSkVrSEltdjNDcU91T2pNMDROMDQxaGg3a19VQ1NfMWVmNE1aTjJfOVJqQm8zMTR5bjZpa0puS0E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkhvVEE3Y1VNNF96azYzaUxueU9EbFU4R3JWa0JYSlpBT0xVczJkcl9EVUFkNVI0YWY5cmNkNEZQTkYyV0tBRXViRVhjUE5aVUdBZ1NtX2VyQVZfN2hMc0s0d0dJVjM0emhNWWRlRG9sa3pBSkVrSEltdjNDcU91T2pNMDROMDQxaGg3a19VQ1NfMWVmNE1aTjJfOVJqQm8zMTR5bjZpa0puS0E?oc=5)
 
 ---
 
@@ -87,6 +147,36 @@ Source: [American College of Allergy Asthma and Immunology](https://news.google.
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGp1ZmNfOW5xYi0xeHE1ZWdtTDNrSk1zckhSLVdRMlJjS0thNVhKdDFaRkgwcER4MVJVQ0dVWm10Ry1oY3ZEVnRzeENSQ082ZHhYQk9MTTl6aHQzNkdyTVRTV0FrN19jTnRDN3hQbzBGek1PbDRueVZvYWFyYzJnMHp0Q0UtcGxBd1FGMW1Dbw?oc=5)
+
+---
+
+### [Long Chau's asthma mortality reduction initiative marks a leading continental conference.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFVKSThkaW9VUFdzZXBHaVhSU0lLMWR4bjAzTld6ZzNWVGZOb0x4YnJLOTd0ZHhVVmlqOXBYa1dXcnBwTUcyczhJRGg3WmxMLTBLLUVYeGRVQ0NfZUhjaXl2M0ROS0RlUXVyNlVBMHAzTjAwaXNPU3FvNWJBUllONzNmNGlyZ0xDemRGUFdPUFhxYVpJclZBeW9WcnJwSkhnOHlZRHN1UQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFVKSThkaW9VUFdzZXBHaVhSU0lLMWR4bjAzTld6ZzNWVGZOb0x4YnJLOTd0ZHhVVmlqOXBYa1dXcnBwTUcyczhJRGg3WmxMLTBLLUVYeGRVQ0NfZUhjaXl2M0ROS0RlUXVyNlVBMHAzTjAwaXNPU3FvNWJBUllONzNmNGlyZ0xDemRGUFdPUFhxYVpJclZBeW9WcnJwSkhnOHlZRHN1UQ?oc=5)
+
+---
+
+### [Allergy & Asthma Network Hosts Free Virtual Expo for Patients and Caregivers Jan. 19-21 - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnlxdGVpOTZpUndOTHhMckNKNm4zTURBM2t4NzVERG1xMVpsZ29qbDFOQjdzLWZQX2g4YzUwZ2hGVHduX3l1ZGw5TUw1VWV0UXJUOU9yek1lUEdyUk5wNFRtUDVOMDRoakVhcUVFNEZrcFQwN1NpajdxMVhjMy1wTjNxTUkxSXVTbC1WSWtyTjhrOGo3MUxtVmV3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnlxdGVpOTZpUndOTHhMckNKNm4zTURBM2t4NzVERG1xMVpsZ29qbDFOQjdzLWZQX2g4YzUwZ2hGVHduX3l1ZGw5TUw1VWV0UXJUOU9yek1lUEdyUk5wNFRtUDVOMDRoakVhcUVFNEZrcFQwN1NpajdxMVhjMy1wTjNxTUkxSXVTbC1WSWtyTjhrOGo3MUxtVmV3?oc=5)
+
+---
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Pattern of Comorbidities and Their Association With Treatment Outcomes Among Older Adults With Tuberculosis in a District Government Tuberculosis Unit](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
 
@@ -298,16 +298,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
-
----
-
-### [Severe Disseminated Tuberculosis in Late Pregnancy During Infliximab Therapy for Crohn’s Disease Complicated by a Paradoxical Inflammatory Reaction](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
 
 ---
 

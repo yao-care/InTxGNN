@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Clinicopathological Profile and Fetomaternal Outcomes of Severe Anemia in Third-Trimester Pregnancy: An Observational Study](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
+
+---
 
 ### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
 Source: [Counterview](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
+
+---
+
+### [Study finds hormonal link to anaemia in pregnant women beyond iron deficiency](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
 
 ---
 

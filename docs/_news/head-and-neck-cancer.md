@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 16 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 17 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Toward clinically trustworthy oral lesion classification via distribution-aware imbalance correction and site supervision on smartphone images](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+2026-12-16
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+---
 
 ### [AI Models Achieve Up To 98.35% Accuracy In Oral Cancer Detection - News Mobile](https://news.google.com/rss/articles/CBMingFBVV95cUxPcHBWU0NXOGduQUYyekFGUEtCUmg5R0dIZG9EdUxVbU1nUEtMU3BoUjU0TDU3aFJGbGpNeUJzMnMweGZHd1M3eDRiNnlqZHRvVC05dVIyV1VVSENIQTB3UEktdW9DWTVhTEJHUWxaTjVNTGFCZnNJQUlYbUw0ZnFEaE9VU1ZscWh5d2dxUDZHYURfX3NWZWRGUWFtLXBTQQ?oc=5)
 

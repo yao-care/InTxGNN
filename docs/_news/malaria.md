@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 35 articles, 4 related drugs."
+description: "Health news about malaria. 36 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>35 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>36 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-16
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+---
 
 ### [Malaria Successes Show Signs of Stalling](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZfTEs0ams3Wl9BVzhGOXdmY2RWU3gwQ3FGN2ozU2h2R0l0NHFDV0tHbmYwTU5pazJSR2ZpMkFpTkx4SUliR2Z6RzJNOVBmeTZTRVJ1TDE4bXQzQjZjVEExbldCMTFWVDFMMlYxUEdMQWpoOWtlSkVobjR2WnlFVklIMzEwLWFmeXhGTm0?oc=5)
 

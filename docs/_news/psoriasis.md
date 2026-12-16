@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 20 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 21 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Skin Atlas Reveals Why Eczema and Psoriasis Return](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnNPVnBmTUxheEhpQmxRdmtLb3g1VGtHYV9lSXhydGhHUDBtaks0dnF4MFV3YXMwTGxobldRQldPVWY0VkdxRmh6OHhVcEI3NjJLLUxDeVpDSHJuLWVHaFpHbkpXcW5BUG5UVEs0anpwYUJOZGlIVERseUtoZU51c1FXZGVNZlNXdjliX204Q3dhZXlJOWVvM0ZNZw?oc=5)
+
+2026-12-16
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnNPVnBmTUxheEhpQmxRdmtLb3g1VGtHYV9lSXhydGhHUDBtaks0dnF4MFV3YXMwTGxobldRQldPVWY0VkdxRmh6OHhVcEI3NjJLLUxDeVpDSHJuLWVHaFpHbkpXcW5BUG5UVEs0anpwYUJOZGlIVERseUtoZU51c1FXZGVNZlNXdjliX204Q3dhZXlJOWVvM0ZNZw?oc=5)
+
+---
 
 ### [New Human Skin Map Tracking 3.7 Million Cells Help Understand Why Eczema & Psoriasis Recur In The Same Spots - Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWRKeU9UVEFnU0JsM1ByQ21QanJPekpmemp6LWhKaW0yZ1htV25UTHJFbldHNjY1a3cxOEFzWU9qdUFHMEZyLWZmcVNzNU9MWmdxcnljSk0xRkdXQU9mUmFkNWxCSkN4Mko5ZkpEbTBpWlBlRngtT0FWVVAxcC1sbmRsN0FRX2tycUZTc2gza09RMU5lS091NXh6TzR6c1pnV0E0SDhIUnllcG9MVTF5NzFFcWFDTy13aVZOOEpSUWRiOFZua3AyNUNrcWx6Smhhd3VvazZvWnRvQVdmQ3FtamVQRXJkLXd0REUtLXdFVmJmMnJIRERV?oc=5)
 

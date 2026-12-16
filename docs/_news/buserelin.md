@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Radiation Triggers Translational Rewiring in Prostate Cancer Cells](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrbWhxbWd2bG1GdEZLeUl3YlNNYzBFSS02Q0RFUEI4anlWYnN2ZWlDVnQ0RXdQaVBkeGg4aUFzdV9jQ0JoNzlsTjV5eHY1SWxwcUhrZUg3Y21Kd3VLaW83MVR0MTJPRm5CNE1DbmFyNzRERDl5UlJlT25ZckdpTkZWTjBfM0x3OF9ma3MtcXdhSGczSThoWVFBSTJYVE40WEx4a2hJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrbWhxbWd2bG1GdEZLeUl3YlNNYzBFSS02Q0RFUEI4anlWYnN2ZWlDVnQ0RXdQaVBkeGg4aUFzdV9jQ0JoNzlsTjV5eHY1SWxwcUhrZUg3Y21Kd3VLaW83MVR0MTJPRm5CNE1DbmFyNzRERDl5UlJlT25ZckdpTkZWTjBfM0x3OF9ma3MtcXdhSGczSThoWVFBSTJYVE40WEx4a2hJ?oc=5)
+
+---
 
 ### [Srinivas Chilukuri: Rethinking WPRT in Node-Negative Prostate Cancer](https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0xfWFM3ZDF1OGhaUUk4Q29xem1oclV4emJ0OG5obWlMdjBnbFhjd29lNHRsR1ItUGl1aG9aQVd1N3Z2cHNsbk9XTGVXMkQyOGxza0x3NU9HZFN4cS1PN2lhdmNpYi10VUNGMU5rZXlpcTZUelRsWWRHdWJjbVljRnJB?oc=5)
 

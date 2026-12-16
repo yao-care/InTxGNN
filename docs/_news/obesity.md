@@ -3,7 +3,7 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 40 articles, 3 related drugs."
+description: "Health news about overweight (obesity). 41 articles, 3 related drugs."
 permalink: /news/obesity/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>40 news articles</strong> and 3 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>41 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+2026-12-16
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+---
 
 ### [AstraZeneca to Buy Rhythm for $11.2 Billion as Rare Obesity Becomes New Weight-Loss Battleground - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNl9oLTR6SUNOczgxb216RXd0ODF0VV9sWWFEb3RfMnh6dk1zblk4UkZIMUpoY1pOT2xVYjV4Qy1FR1VKekgycUQ5MDBLNE5JUm1lbVJwVmllc0VMSXlSN1R5bUp1Mi1OY1V3WVVZeXludkZ3NlE?oc=5)
 
@@ -162,11 +170,11 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM
 
 ---
 
-### [Sugary drinks and cancer risk: does the rest of your diet matter?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
 2026-12-10
 
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
 ---
 

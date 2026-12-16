@@ -41,13 +41,43 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 
 ## Related News (50)
 
-### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
 
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span> <span class="news-indication-tag">endometriosis</span>
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+---
+
+### [Toward clinically trustworthy oral lesion classification via distribution-aware imbalance correction and site supervision on smartphone images](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
+
+---
+
+### [Radiation Triggers Translational Rewiring in Prostate Cancer Cells](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrbWhxbWd2bG1GdEZLeUl3YlNNYzBFSS02Q0RFUEI4anlWYnN2ZWlDVnQ0RXdQaVBkeGg4aUFzdV9jQ0JoNzlsTjV5eHY1SWxwcUhrZUg3Y21Kd3VLaW83MVR0MTJPRm5CNE1DbmFyNzRERDl5UlJlT25ZckdpTkZWTjBfM0x3OF9ma3MtcXdhSGczSThoWVFBSTJYVE40WEx4a2hJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrbWhxbWd2bG1GdEZLeUl3YlNNYzBFSS02Q0RFUEI4anlWYnN2ZWlDVnQ0RXdQaVBkeGg4aUFzdV9jQ0JoNzlsTjV5eHY1SWxwcUhrZUg3Y21Kd3VLaW83MVR0MTJPRm5CNE1DbmFyNzRERDl5UlJlT25ZckdpTkZWTjBfM0x3OF9ma3MtcXdhSGczSThoWVFBSTJYVE40WEx4a2hJ?oc=5)
+
+---
+
+### [Inflammation, Drug-Carrying Nanoparticles, and Radiation May Improve Cancer Therapy](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlhVajExWkNiSi1CZjdKY1M2MWFCUldqMlFmZWJJaU5DMTg0UmNqR2piOFhJNm1NU3E0QXFUdlNuVkNzNk9ldFNkbXVGMXFaMHlPUGtkcE5SU05WUlJpT2xXcEZTVWJ4N3FmMmxEblR5RFZVcWpaS1NVZnRQNGdCLXNFODVLWU9vYi1GWGhia0pNMVlZVW1Tdl96ZUl0R0NzSWtvUWdTTTNhcGhhZEdYeTdrZ9IBuAFBVV95cUxNcVBCRWo4S2h6RVdiOHU2X284NVdzeWY1MjYyb0FTMXVuSjhXM3Q1Ymhia3FRbzl5NnNKZVhBVjJBNEcxTlRNYVVLT3lXQm5yYVpBT3pVMG05cFBsMjJkYzk0ak1BVElUWktlSGNaaXlob0FEcVZ4ODYxTWJrMkVnNUcxUDRsbGtWRWRYWmk1cnJwaHVITkRRNldka1YyTlRpbTN0UVF6Z2JoQ1l2dThkb25oM1U1VWc2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [StatNano](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlhVajExWkNiSi1CZjdKY1M2MWFCUldqMlFmZWJJaU5DMTg0UmNqR2piOFhJNm1NU3E0QXFUdlNuVkNzNk9ldFNkbXVGMXFaMHlPUGtkcE5SU05WUlJpT2xXcEZTVWJ4N3FmMmxEblR5RFZVcWpaS1NVZnRQNGdCLXNFODVLWU9vYi1GWGhia0pNMVlZVW1Tdl96ZUl0R0NzSWtvUWdTTTNhcGhhZEdYeTdrZ9IBuAFBVV95cUxNcVBCRWo4S2h6RVdiOHU2X284NVdzeWY1MjYyb0FTMXVuSjhXM3Q1Ymhia3FRbzl5NnNKZVhBVjJBNEcxTlRNYVVLT3lXQm5yYVpBT3pVMG05cFBsMjJkYzk0ak1BVElUWktlSGNaaXlob0FEcVZ4ODYxTWJrMkVnNUcxUDRsbGtWRWRYWmk1cnJwaHVITkRRNldka1YyTlRpbTN0UVF6Z2JoQ1l2dThkb25oM1U1VWc2?oc=5)
 
 ---
 
@@ -61,6 +91,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhdUtMREJCdk
 
 ---
 
+### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span> <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+
+---
+
 ### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
@@ -68,6 +108,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhdUtMREJCdk
 <span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
+
+---
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “Hodgkins lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
 
 ---
 
@@ -488,56 +538,6 @@ Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlJ0alNUSHh2OFVmbWZ6OW9jd1F1RlNQZGxUckNueGhCMDl4VnNxbFpDNHJLbWNIVVdhejJ6bEVySFlLZ1liMnZlZ3pNaHhNTHVBREZEVEM3ZnhwTlBCLXhyX3FMZEIwakxJX0dGdjVMbk13bzdYLXpLalhUemRLT1N0c2JUUlVKNGRIUnd2bWNTRzRDTnpIWmN2SWw3Ui1PNDk5T3B0clY1Tkx1M3FBNWhsYnRXZ3BreFdPV20xOVpJYkR5LTRMRFdMNnJCT01aS1c3ajRqaWxtelp2ZW10ekw5Xy0ycVNV?oc=5)
-
----
-
-### [GP issues cancer warning urging people to get one common night-time symptom checked - The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVRHc19IeTNaQWtDZVdEdW5xN0UzbEhTWDJwUnl3RTJaZzdRQW00b09xSmlPRGEzU1kwYlA2dl9oOXhkUHZ3MzNRQ1ZPMVNmbUxiLTNpcFh5VTVzZVN1NWx6Rk9UN2tTZi1tdjVsYnpCQjFocnRHR2t2SmJhZWJPYTFqMkpPY1F1cEQxMERIV1BZVjJqS0FYU0J3X3BBcldBa0RJRjJzQXdYa2ZLMlVMV0h5bDJZUkRxVG1zVGlzVjhNR3fSAb8BQVVfeXFMTWMzY0dYMW5hY2VQUWxMRWdZdUc3alYzY3hoWEFCZC1PN25rRzBMZTMyWUZRSXlCU0YxYktXYmdnMDJkX25zS0FnZ05qTFdSd0NwTFV0cG9sYXhjUVBHeEU3bWFhNTFGbC1GRkZINjFlODJ2cXA0eGJPQ05JQm9qXzF6QVhpdVJucUZpMmhjbUpvUWxQbHZoODV2RDRIX1NneVRDOV9oakZjcmZWRjVHbFpOT29abTdaVG1sYjNwLU0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVRHc19IeTNaQWtDZVdEdW5xN0UzbEhTWDJwUnl3RTJaZzdRQW00b09xSmlPRGEzU1kwYlA2dl9oOXhkUHZ3MzNRQ1ZPMVNmbUxiLTNpcFh5VTVzZVN1NWx6Rk9UN2tTZi1tdjVsYnpCQjFocnRHR2t2SmJhZWJPYTFqMkpPY1F1cEQxMERIV1BZVjJqS0FYU0J3X3BBcldBa0RJRjJzQXdYa2ZLMlVMV0h5bDJZUkRxVG1zVGlzVjhNR3fSAb8BQVVfeXFMTWMzY0dYMW5hY2VQUWxMRWdZdUc3alYzY3hoWEFCZC1PN25rRzBMZTMyWUZRSXlCU0YxYktXYmdnMDJkX25zS0FnZ05qTFdSd0NwTFV0cG9sYXhjUVBHeEU3bWFhNTFGbC1GRkZINjFlODJ2cXA0eGJPQ05JQm9qXzF6QVhpdVJucUZpMmhjbUpvUWxQbHZoODV2RDRIX1NneVRDOV9oakZjcmZWRjVHbFpOT29abTdaVG1sYjNwLU0?oc=5)
-
----
-
-### [When Cortisol Signals Cancer: Cushing's Syndrome Due to Adrenocortical Carcinoma](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
-
----
-
-### [The rete ovarii: Can it answer infertility and cancer questions? Scientists speak out - The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3hQMXMzenpfM2RDZHlvWVMxVEM0UmhNdXYzZ0xuVlBFbXRKZmNleTF6eUMxYzM5cTIySEx1dDRsbVFSQkJIXzNrTnUyNkVRbEpOYkRwTFZud3Z0VnBzVFF3TzdHejl2Ny1MOE1OX0dtUk05eHVJMjNsUXg4QVBIZVcxZUppWXJHODFTQTdBVzlyMFllN3g1ZGdHRWcwb2VoNl95QkdQalkwQUxGeFF5QjczZ0ZHek1zaWdVYlpDbkZYZ0XSAb8BQVVfeXFMTTh3UFVkMDRLTkRfcWFoQjNFcWRsQlh5ZWhzajRUVkplZ3g5ZnBpS0xPZ0tkZWpmemRSWXZLTEtlcnc4TGVRSkh6QWhxUWloc0FtOTVxLWZaNUJrUlM2RmN1WjVFUFpJdlpvUE52bkJBQTNCWlpaSU5EV21mWFlhNTdiMkVBeXlKazVGcXpwaVpDbThITy13S1JFQ2VfYjFpbFViXzRkZmRuc2lraXpReTYtcFNEeFBwSWt4YWFsY3c?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3hQMXMzenpfM2RDZHlvWVMxVEM0UmhNdXYzZ0xuVlBFbXRKZmNleTF6eUMxYzM5cTIySEx1dDRsbVFSQkJIXzNrTnUyNkVRbEpOYkRwTFZud3Z0VnBzVFF3TzdHejl2Ny1MOE1OX0dtUk05eHVJMjNsUXg4QVBIZVcxZUppWXJHODFTQTdBVzlyMFllN3g1ZGdHRWcwb2VoNl95QkdQalkwQUxGeFF5QjczZ0ZHek1zaWdVYlpDbkZYZ0XSAb8BQVVfeXFMTTh3UFVkMDRLTkRfcWFoQjNFcWRsQlh5ZWhzajRUVkplZ3g5ZnBpS0xPZ0tkZWpmemRSWXZLTEtlcnc4TGVRSkh6QWhxUWloc0FtOTVxLWZaNUJrUlM2RmN1WjVFUFpJdlpvUE52bkJBQTNCWlpaSU5EV21mWFlhNTdiMkVBeXlKazVGcXpwaVpDbThITy13S1JFQ2VfYjFpbFViXzRkZmRuc2lraXpReTYtcFNEeFBwSWt4YWFsY3c?oc=5)
-
----
-
-### [Dr Amir Khan warns common sleep symptom is reason to see GP - cancer sign](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jRTI2dDU2VWpCRW1XNndPQVNxY3NPTEJjb3hjbFdRUVE0bnp5Q3RUVFZkVHFyY1N4dFc5VTJIZGdWbkw1WWctMUlQUFZTY0lEeUptTlpUSk5nSTh1Qm5RQUl0V2RUN1IzT2FpN2hJa1I1UWFJUnRnNWpTWQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jRTI2dDU2VWpCRW1XNndPQVNxY3NPTEJjb3hjbFdRUVE0bnp5Q3RUVFZkVHFyY1N4dFc5VTJIZGdWbkw1WWctMUlQUFZTY0lEeUptTlpUSk5nSTh1Qm5RQUl0V2RUN1IzT2FpN2hJa1I1UWFJUnRnNWpTWQ?oc=5)
-
----
-
-### [Dr Amir Khan says you must see GP with this sleep symptom — cancer sign - Cambridge News](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlNjcG5PVUE3UU42ZlhPem1meGRUX2sxWHFqSUs5dk1lRWdkX1lsZzZIekltTjV5LVN1blpqZmFySVUteFhicWp2c2g0Z2swbUswNmo4S0N0Wl9jaUdnb1BkTVVyaURsNjI4V3VveFFMZm42cElrYjExcExHSUNFWQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Hodgkins lymphoma” (L3)</span>
-
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlNjcG5PVUE3UU42ZlhPem1meGRUX2sxWHFqSUs5dk1lRWdkX1lsZzZIekltTjV5LVN1blpqZmFySVUteFhicWp2c2g0Z2swbUswNmo4S0N0Wl9jaUdnb1BkTVVyaURsNjI4V3VveFFMZm42cElrYjExcExHSUNFWQ?oc=5)
 
 ---
 

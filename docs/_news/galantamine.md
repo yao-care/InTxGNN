@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
 
 ### [Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzBva1NNVm90Z1NxZTI3M29nOFVmVGtlb3VPSnhvOTZzcmVaVDh0N3R6Tnh4VVJQVFNEX29XQlRka0NJeTNubmJxaWM2ZVFuVmUxR09JMnpNMkotb05uMVN2TjhpT2xibjQ0dmg2YUwzMk5qWkYwTmwzSEdYdmVjYXdEQ1NjMnloeWhDbEtuWTJHdDNCcFRNX3FNNXVEOXRKMmhEUXk1RkpwVHhsRjc2QjVrLUl6WGJKcVFhSjJLeXpkQWZ0LXJKVjJweVNvZmZ6UHp0ag?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzBva1NNVm90Z1NxZTI3M29nOFVmVGtlb3VPSnhvOTZzcmVaVDh0N3R6Tnh4VVJQVFNEX29XQlRka0NJeTNubmJxaWM2ZVFuVmUxR09JMnpNMkotb05uMVN2TjhpT2xibjQ0dmg2YUwzMk5qWkYwTmwzSEdYdmVjYXdEQ1NjMnloeWhDbEtuWTJHdDNCcFRNX3FNNXVEOXRKMmhEUXk1RkpwVHhsRjc2QjVrLUl6WGJKcVFhSjJLeXpkQWZ0LXJKVjJweVNvZmZ6UHp0ag?oc=5)
+
+---
+
+### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
 
 ---
 

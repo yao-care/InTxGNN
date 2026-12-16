@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Omalizumab News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
+
+---
+
+### [Omalizumab add-on therapy reduces exacerbations among responders: A pooled NNT analysis from 5 phase 3 studies - ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [ERS - European Respiratory Society](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0xqZHUyMWZUU3BNSUUxMlMxemQ0NzNIV1psMHlpUDRFQnUtc2dPTjRzMlE3SDhfYXAwTzhCZGNib0dpZF9NQlBoektPOXBhaHprMU4wWjBIZDA4cjRCbmlBR01sQWxyN3piVWNLMFVBVVVFUzlaZ3dvUVpPbjlzOUw5UQ?oc=5)
 
 ---
 
@@ -150,16 +160,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmU
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
-
----
-
-### [Progesterone Dermatitis (Progestogen Hypersensitivity) Presenting as a Polymorphic Drug Eruption After Oral Norethisterone: A Case Report](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Norethisterone</span> <span class="news-drug-tag">Progesterone</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
 ---
 

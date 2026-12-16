@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
 <li>peripheral vascular disease</li>
-<li class="indication-matched">peripheral arterial disease<span class="indication-tag">📰 peripheral artery disease</span></li>
+<li class="indication-matched">peripheral arterial disease<span class="indication-tag">📰 peripheral arterial disease</span></li>
 <li>partial deletion of the short arm of chromosome 16</li>
 </ul></li>
 </ul>
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 </div>
 
 ## Related News (50)
+
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
+
+### [Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: study - The Hindu](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5tLU51YUEwQU90RTVDa0V4VmtDYTlzNDlScFFFX0JiYUhwSmJNVTZGMllnRm9GUDRETVd1azRoQ1VNRmFXSlhhXzFqdHpoM2pJVHVwSnRrUDZkZE9ubXhiRHhlM1lIUFhXbHFNSjAxVkEwcGZ2bGpFSE8waWQxalBGM0JWLU5WVHpSU1hVLWlJQWc5SEViSWhXU2pZNV9TRXQ1M19iSDE3cUxRN3dmTFlicmNsTWRod3pIZkJURmJmQXF6YS1reFZubTJpUzhtdGJiekp1Wl95XzlHUDV2UFBaSWZFb3F1WEJUb3hsMmJZ0gH7AUFVX3lxTE1JZEVRaVd0X2hIX3NwUk4yOFVSSVREZWFwV2s0bXJOYVNTTFBjOWpyalIxYlhtSmJpQnRaYmtyTjVpYmZkZDhPNUdZekVkSXNHR2FWWWpOWkJ4bDVjc2ZSc0x2Zld3cS1oLXlvcTZOOU1ON3NBZzdKX09OREJFVHZIMXZlNVV0b254eUNHbGNQZWhHY3RsaFF6cTBXZGZuV0hIa1cxZUxLMndJaXp3STZBVm1HQmlBbzZpdkpFYlNOUWJZbkJ3bDdkenlFNGFBdnJTemVENngwcjRNSENqYTdyOWlqdHBMNnlqeC1uQ1ZGN3dXdGF6X3JPdmdJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5tLU51YUEwQU90RTVDa0V4VmtDYTlzNDlScFFFX0JiYUhwSmJNVTZGMllnRm9GUDRETVd1azRoQ1VNRmFXSlhhXzFqdHpoM2pJVHVwSnRrUDZkZE9ubXhiRHhlM1lIUFhXbHFNSjAxVkEwcGZ2bGpFSE8waWQxalBGM0JWLU5WVHpSU1hVLWlJQWc5SEViSWhXU2pZNV9TRXQ1M19iSDE3cUxRN3dmTFlicmNsTWRod3pIZkJURmJmQXF6YS1reFZubTJpUzhtdGJiekp1Wl95XzlHUDV2UFBaSWZFb3F1WEJUb3hsMmJZ0gH7AUFVX3lxTE1JZEVRaVd0X2hIX3NwUk4yOFVSSVREZWFwV2s0bXJOYVNTTFBjOWpyalIxYlhtSmJpQnRaYmtyTjVpYmZkZDhPNUdZekVkSXNHR2FWWWpOWkJ4bDVjc2ZSc0x2Zld3cS1oLXlvcTZOOU1ON3NBZzdKX09OREJFVHZIMXZlNVV0b254eUNHbGNQZWhHY3RsaFF6cTBXZGZuV0hIa1cxZUxLMndJaXp3STZBVm1HQmlBbzZpdkpFYlNOUWJZbkJ3bDdkenlFNGFBdnJTemVENngwcjRNSENqYTdyOWlqdHBMNnlqeC1uQ1ZGN3dXdGF6X3JPdmdJ?oc=5)
+
+---
 
 ### [Tracking kidney function could help predict heart disease death](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjR3dE8yeGlfZVFtTlk4d3Rua2xZX3NxcmxvS1hVbGg4R1F6a3czZHBQUGFncEJCZF84MHVldU5od1lNb0t6M0M5dnFiUGxzWWMxWVNJZlNGY0h4Z3ptODZZQ3lfZy1BSkhWdXRId1I2Q2FiM0QyV2Q3dnM0REppbVJRYTF5VG5CdExZOG5LUml2ejlzaEtYVVZUckZpbER0cGJDVWhNdGhaQ2duLTVkYg?oc=5)
 
@@ -206,16 +226,6 @@ Source: [Techno-Science](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
----
-
-### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Global Agriculture](https://news.google.com/rss/articles/CBMiugFBVV95cU
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
-
----
-
-### [Mini review traces peripheral artery disease risk profiling and validation gaps](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">peripheral artery disease</span>
-
-<span class="news-basis">Link: “peripheral artery disease” → predicted indication “peripheral arterial disease” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
 
 ---
 

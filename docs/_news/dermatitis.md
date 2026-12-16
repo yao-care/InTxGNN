@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 10 articles, 7 related drugs."
+description: "Health news about dermatitis. 9 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
+<strong>dermatitis</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [AI-Assisted Atopic Dermatitis Assessment Predicts Disease Relapse](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
 
@@ -113,14 +113,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmU
 2026-11-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
-
----
-
-### [Progesterone Dermatitis (Progestogen Hypersensitivity) Presenting as a Polymorphic Drug Eruption After Oral Norethisterone: A Case Report](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
-
-2026-11-16
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZkRZR3E3NmU2WmpTQXVjdFFwYnU2RzFfNnB3SDVaNEFTV0pCdkZsZ3YybjlrZnFDakdreURZVk1TdW9fVmpqSnQ0bXJjUnZ5NnJGbGtWbmpsSzNZd05Tc3dLWUxqb0FLNmgtVWJiRnpqMEZ3bXpDTC10dHFwX2VVWnIyS3J4RGNodnZHRGVBdF9JbEJ1UUVyWWJSbVZJZ01kMFVWblVnMUV5TmZqQUVzd1dNQ09NaWxVaEZEeEJVeUJKVkJYYkRXOWxQS3dVSElIT2Fva09RWEVuUlBzaVN0SEh5dmNjd3BFektXSjJTZ214T3M1OEZnZFA1OE1tR0hnYWZN?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Methoxsalen?">
-<strong>Methoxsalen</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Methoxsalen</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 <p><a href="{{ '/drugs/methoxsalen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
 
@@ -299,16 +299,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04V3dJSkZZN3pfdjNEOG9EMkl1TGtReHNLaXVqRm5wdWlWcTVnVGVjVk9CQkZSZEN3TFRNS0txNGp2UWJIMXFwZGRuNmFaZXFuT1NRMVBDVFhZUmpVZG0w?oc=5)
-
----
-
-### [Restricted Diffusion in Cerebral Toxoplasmosis Mimicking Primary Central Nervous System Lymphoma in Newly Diagnosed Advanced HIV: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
-
-2026-11-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">toxoplasmosis</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Domperidone?">
-<strong>Domperidone</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Domperidone</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Domperidone with the latest 
 <p><a href="{{ '/drugs/domperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Fitness instructor thought heart attack was indigestion - The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd0U5WDBtSW5QcjhJdW9lREhLenZyMWZkV3JIaXJCSzZlS01CQU9VYXl2ZEJaRFhoOG02N2lyOGUyMy1OMnhHTVEzTVZVZ3k5YlNJbnhOT1EtVnRPYzhka2dINTF5V3pQd0JqVGZTSVBaZWxPekNmUVBPRms?oc=5)
 
@@ -62,16 +62,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpS
 <span class="news-basis">Link: “indigestion” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqR0hkMWEtTlRhaFZxYmY1NUtMVi1TZWx5OHgwUVBWVlZxemU2T1ZLVXFHekk1R2xzU2JCaHVuc2xQVlZNMnN2clZYRmJXUHlHeUtkc2VlOEh5Z1Z1ZnFZQ0hWbw?oc=5)
-
----
-
-### [Capsule Sponge Tests Recommended in Draft NICE Guidance](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGlJMlYzeE1VUldVY3Q5a3hnMzJNVEZlZ2M0NU1oTnpvODVHblJfX1NqNVpDaDZSWXoxWXhwWnYwVkk5VWdERGFWV0sxSUZ5TnhDY1BjYmxpbWNOdVRzMmtJRFcyNWtwSE5MQ2VNWGpYN0JacUc4X0RjUV9SYXVOcEJTNEhuTWloalNvdzJ0bDlrSEtDcEZqNjJiTmxoSDBMbFRvWQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">indigestion</span>
-
-<span class="news-basis">Link: “indigestion” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGlJMlYzeE1VUldVY3Q5a3hnMzJNVEZlZ2M0NU1oTnpvODVHblJfX1NqNVpDaDZSWXoxWXhwWnYwVkk5VWdERGFWV0sxSUZ5TnhDY1BjYmxpbWNOdVRzMmtJRFcyNWtwSE5MQ2VNWGpYN0JacUc4X0RjUV9SYXVOcEJTNEhuTWloalNvdzJ0bDlrSEtDcEZqNjJiTmxoSDBMbFRvWQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Fat jab warning after man, 69, dies with BRAIN damage triggered by vitamin deficiency - The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+---
 
 ### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Counterview](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
+
+---
+
+### [Study finds hormonal link to anaemia in pregnant women beyond iron deficiency](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMEp6czlxRHhqeDJvZkVJS0lRVml3STFXbm5BOERsOElGc2pIU1VoZFVxX3ozazk1MVZvX0M4ak02VTJwZXA0cFRaeVI1ZGNVQU15bXVTY3dDYjhMNHM3Z0R2aE1NWGduUVE?oc=5)
 
 ---
 
@@ -216,16 +236,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMidkFVX3lxTE01N1MyS1pPS1NWb054RmVSSU5odlZQSEtGYnNlZjNWME1Vd0pXeUM1bGlfZmVTN2FEeTVKZm9Ja0pYNEwyRVRXSlJpR181NDlRU1lQUGlkUDNtZTdybFBFamZSZzdlQ1FzTG9lZUFUaEx6UGJPZXc?oc=5)
-
----
-
-### [Hypophosphatemic Osteomalacia Associated With Long-Term Intravenous Iron Sucrose in an Anuric Hemodialysis Patient: A Case Report](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSGhlSV9BYjNUUEpadUNPRkc5ZFFYWEttTFdBSVllLTNMNWRPZ2p1MENwbGFpSFg4U2F2aXlpNlBKUzh0Tm5vRlZVYXRzbFBpWGhJTmxhWDZvaE1IS1hLUmM1Yjl6ZkdJNUh6NTRGSUNsZnk5Qk5xa2dCckl6SW40TGl1eGlKYy1CUVZyeW1UNWNnbURkamNWNWhFa01nRVdyWGI0Y0RiaFRpSjMwYmJ0ZFppQ3RQUFF1cjlMSVoteFFDU3A2UDk2RHFQbGtYeHJJMUs0Z1lGYkFSd1h2S0ZZTUhFY1pSQ1hMamdwTWtPblduUnJuNWxIcElmZw?oc=5)
-
-2026-11-16 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSGhlSV9BYjNUUEpadUNPRkc5ZFFYWEttTFdBSVllLTNMNWRPZ2p1MENwbGFpSFg4U2F2aXlpNlBKUzh0Tm5vRlZVYXRzbFBpWGhJTmxhWDZvaE1IS1hLUmM1Yjl6ZkdJNUh6NTRGSUNsZnk5Qk5xa2dCckl6SW40TGl1eGlKYy1CUVZyeW1UNWNnbURkamNWNWhFa01nRVdyWGI0Y0RiaFRpSjMwYmJ0ZFppQ3RQUFF1cjlMSVoteFFDU3A2UDk2RHFQbGtYeHJJMUs0Z1lGYkFSd1h2S0ZZTUhFY1pSQ1hMamdwTWtPblduUnJuNWxIcElmZw?oc=5)
 
 ---
 

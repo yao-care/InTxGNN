@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+---
+
+### [Kashmir reports spike in heart attacks amid sub-zero temperatures; doctors explain the risks - The Indian Express](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2pSUFB0M2VxUnlMQXZzcFF3TUROTjl4RWhrVDFNY1JHVW5DZlZhVHd2bUFZQVZDOFJOLTRXZUdtQXZIeWViaUExMG5NMHlGNjNndkhVclBzMVhfTHkxM0s1eEdRZUNIZWdzOUJHR3JhY0l4N29UVjBzOXlKaGJXWWt3bWR6ZGNaNmgwbGtCcFZla0N1ZDEzZ0tLa1lSZkNnaE1qOGJMaUJGd1JyaXNJbkkxTlRySUhFcHJnT1g2MTVkYU9jVWkwdDJaUks4MWZkMHhlcVJHRkhoMHMyM0VxRDk2VE5kQVpQcXfSAfABQVVfeXFMTjloZm4zNkFxUGZ1Yl9DMU9DaDhnWV9oai1CVHAxU3JXSHc0UVM2ek9nVHJCVGZOZWdOUFgyWkVfUjB3cmlwYUdvWHV6SkRUWW9hTzAzZlRaRVM5Ml9ZSlh2YkY4TWstbEp5MWRXMmNMM1paSzBCU0NWdGpxRmdUd1NlNTNCNlFNS3Y5YmFVLUktLUZxLVU3UG9RcUJoMjhNb0JDNDM4UHJuZ3JPNHpZNFVlOTQ3RUlkOUpVT3lUc1k3Ymp1WDVYaTdVMEtXMVFiRVhBVUdHcmhKb2Jpb2wzVlJHWV9kd2JWVks4T0x0SU5T?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2pSUFB0M2VxUnlMQXZzcFF3TUROTjl4RWhrVDFNY1JHVW5DZlZhVHd2bUFZQVZDOFJOLTRXZUdtQXZIeWViaUExMG5NMHlGNjNndkhVclBzMVhfTHkxM0s1eEdRZUNIZWdzOUJHR3JhY0l4N29UVjBzOXlKaGJXWWt3bWR6ZGNaNmgwbGtCcFZla0N1ZDEzZ0tLa1lSZkNnaE1qOGJMaUJGd1JyaXNJbkkxTlRySUhFcHJnT1g2MTVkYU9jVWkwdDJaUks4MWZkMHhlcVJHRkhoMHMyM0VxRDk2VE5kQVpQcXfSAfABQVVfeXFMTjloZm4zNkFxUGZ1Yl9DMU9DaDhnWV9oai1CVHAxU3JXSHc0UVM2ek9nVHJCVGZOZWdOUFgyWkVfUjB3cmlwYUdvWHV6SkRUWW9hTzAzZlRaRVM5Ml9ZSlh2YkY4TWstbEp5MWRXMmNMM1paSzBCU0NWdGpxRmdUd1NlNTNCNlFNS3Y5YmFVLUktLUZxLVU3UG9RcUJoMjhNb0JDNDM4UHJuZ3JPNHpZNFVlOTQ3RUlkOUpVT3lUc1k3Ymp1WDVYaTdVMEtXMVFiRVhBVUdHcmhKb2Jpb2wzVlJHWV9kd2JWVks4T0x0SU5T?oc=5)
+
+---
+
 ### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
@@ -241,7 +261,7 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 
 ### [Winter chill raises heart attack concerns; SMHS receives 28 cases in 36 hours - Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
 
-2026-12-12 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-12 <span class="news-indication-tag">heart attack</span>
 
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
@@ -516,26 +536,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJq
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
----
-
-### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
-
----
-
-### [India’s Hypertension Prevention Challenge Must Begin In School Classrooms - ETV Bharat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXpBaWUxaW5XblZJUmItaFJOOGtJdjZ0ZXJ5MGZwcU1GcHpoWDJ1cXhzNm56WTNNenhoOFZ1aEZtS1pKZ2o0eWVSSnlhbHBOLXZlbmhGUFBXZWNLeE44bjlUc1hpbkVTTW9ZTHVYVENMWFMwQjVZVjBVRmVSb3hPaVhHVkZOSXoxNEhmZUhPTzduOVJka3V4N3dmc0Mtek50UTdyaXZPek5TdndSb040YjFVU3BWZTJVZnhPS2JWaDLSAcYBQVVfeXFMTXB6dmZ1eF9Lc1FhLXV3dHNxeXM2Nk1iWFhDZTJMM3dnWUtkbGxxUzU5QThfR2hEbWFiVlFwMnp4NGdjaXB5dUV0c1lHaUNhTWU5bW5mUTl1Z3hlZkNQSGpjdlFxeUVpUDRrTXM0SEhuYk1ybC1qUlBhdmJJMDZCSmw5b2pBa3lqc1MyRGNhNkp3aVZUazhSN29NNEUzUzRFc0xsUlJYazIwZkhVMzN6a1F0ZFlQUTlWWE03bWpKbUU3MVJCeU93?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXpBaWUxaW5XblZJUmItaFJOOGtJdjZ0ZXJ5MGZwcU1GcHpoWDJ1cXhzNm56WTNNenhoOFZ1aEZtS1pKZ2o0eWVSSnlhbHBOLXZlbmhGUFBXZWNLeE44bjlUc1hpbkVTTW9ZTHVYVENMWFMwQjVZVjBVRmVSb3hPaVhHVkZOSXoxNEhmZUhPTzduOVJka3V4N3dmc0Mtek50UTdyaXZPek5TdndSb040YjFVU3BWZTJVZnhPS2JWaDLSAcYBQVVfeXFMTXB6dmZ1eF9Lc1FhLXV3dHNxeXM2Nk1iWFhDZTJMM3dnWUtkbGxxUzU5QThfR2hEbWFiVlFwMnp4NGdjaXB5dUV0c1lHaUNhTWU5bW5mUTl1Z3hlZkNQSGpjdlFxeUVpUDRrTXM0SEhuYk1ybC1qUlBhdmJJMDZCSmw5b2pBa3lqc1MyRGNhNkp3aVZUazhSN29NNEUzUzRFc0xsUlJYazIwZkhVMzN6a1F0ZFlQUTlWWE03bWpKbUU3MVJCeU93?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Goserelin?">
-<strong>Goserelin</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Goserelin</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Goserelin with the latest he
 <p><a href="{{ '/drugs/goserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Goserelin with the latest he
 <span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+
+---
+
+### [Allergic disease diagnosis linked to risk for endometriosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2x4ZG82cDVoTm5ENXNyMHZRZ1p4ODBNTDNhX1l0SUhramFUZmh4dEpHREVxLU1KWWlzMHd2TWZSWGpTbjl5cDRWV1ZYd2RJWURCOUt2all4MkZFVGg4NHV6WlROVERUQ0tYOFVDdUlLWURrVVZfMmhxcjdkeFdZcmkwMUZfV3V3cXd5Q3c3VDV0THVpMDFzN3ZvM2xwa2h0eVFqOFdKODhzd3M3Mk5YMQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Healio](https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2x4ZG82cDVoTm5ENXNyMHZRZ1p4ODBNTDNhX1l0SUhramFUZmh4dEpHREVxLU1KWWlzMHd2TWZSWGpTbjl5cDRWV1ZYd2RJWURCOUt2all4MkZFVGg4NHV6WlROVERUQ0tYOFVDdUlLWURrVVZfMmhxcjdkeFdZcmkwMUZfV3V3cXd5Q3c3VDV0THVpMDFzN3ZvM2xwa2h0eVFqOFdKODhzd3M3Mk5YMQ?oc=5)
 
 ---
 

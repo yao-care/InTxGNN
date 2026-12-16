@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Bilateral mechanoreception discrimination based on bihemispheric somatosensory response patterns is associated with proprioception and motor function after stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
+
+---
+
 ### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
 
 2026-12-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
+
+---
+
+### [European study: planetary-health diet adherence linked to approximately 40% lower stroke risk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Dairynews.today](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
 
 ---
 
@@ -293,6 +313,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZ
 
 ---
 
+### [ChatGPT Alerts 60-Year-Old Man to Neurological Risk - Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
+
+---
+
 ### [Jumbled words, confusing messages: How ChatGPT alerted a 60-year-old to a possible mini-stroke - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUmJxLWtTVmdudjN0MEtQTjR0WlJGSHlfbGNzVHoyUEREOEU5S0QtWXB4Sy1PMTF4ZjV1ZnU1Y0g0RktBR3V4WHJqR1VSM1hfZU5fQ2E4NHV3dmwtY1daenZZOEpDZF96V1FCMHo1dFAtSlJxNzZ3X1ViSE14ZVhQN3FlNmN5TC1WMmxOdmVRSWdOSVlXRlYwSkZ5dU5nUFVfQW1tS2NhSVhldXBCQ0NKc2RxSEQ2ZnRVR0F2Ni1SOHRFN0FQY0wyYXdueVdnZE93SHBteUhaQ2YzcXPSAeABQVVfeXFMTng3dGMzWXpLWHdGQkxyaDlsaF9yb2tZaUp6cWJ2TjVRbDg4YXJmRW9wVm5NV3A4Z0wyaEpyXzVRTlE3LXFNbWRnNllHLWRRaW9EZFRKMmw5NTBZUWtoZGMwaXhUWE04akt4V0QxVjl6UnZyd0JleVRwQkFEcDhqMjNTRmpWNlQyX0ZmLXF4a1VPbnVzZjJac0VEVkc4X3AxWFU1NVhIakpISS05dFpXdEw1LWJkX0wtLTNUYUZ4OHpja1NaZG81UE1PLXVHX21KYjBsUWNvSHBlYVhMazFnTEs?oc=5)
 
 2026-12-11 <span class="news-indication-tag">stroke</span>
@@ -510,36 +540,6 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Daily Beast](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHZJOFNybHF5MGZlYm5teXVQUTBzblBYZ1FPRTc0dmtGcmY1NGQ5c2QwTUxpd0l6dmZZYjZsNmx2a0NlU1JGNjRIQk5EM2N2MGF3a2hnSmoyd2FFZkppdkVuY1F4NkU0TTYyVThzUlBsZ1J4TnA2Mk5pVmU2YmpRM0REZFJqQ3FMeUYyeE9sbkhOdlFENnR1akh3?oc=5)
-
----
-
-### [HR execs warn of decision paralysis as 2027 planning pressure mounts - Human Resources Director](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWJldjFmb2xMWTR5eGRyMV9kMnFidzlqZl8yMmhaNGFDX3ZVTjZMZlJQWjk1a0dfYUduakI5WmRhaUpwZXpZNjY1TWhVUVo5THNKS2xMYWxKY2N4alJ1VVZRc3d2bUVLQ1d6eHZVMVpkV0NodjVVWjN6SFdDZTQtWU5VWlF1bVFrRGRHbDY3RGFBWWhQR2pDUXdjdzNQVWczMkNCVWIxdE9ZalRBNUw3TlRaYkg3Skdsc3d5TEFoSXZGbXNGWVF2LXhIUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Human Resources Director](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWJldjFmb2xMWTR5eGRyMV9kMnFidzlqZl8yMmhaNGFDX3ZVTjZMZlJQWjk1a0dfYUduakI5WmRhaUpwZXpZNjY1TWhVUVo5THNKS2xMYWxKY2N4alJ1VVZRc3d2bUVLQ1d6eHZVMVpkV0NodjVVWjN6SFdDZTQtWU5VWlF1bVFrRGRHbDY3RGFBWWhQR2pDUXdjdzNQVWczMkNCVWIxdE9ZalRBNUw3TlRaYkg3Skdsc3d5TEFoSXZGbXNGWVF2LXhIUQ?oc=5)
-
----
-
-### [Bristol Palin’s Health: Everything We Know About Her Facial Paralysis - Hollywood Life](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkZVamNfSGc4aXdUWkNLTWhEZ05ZTUJHTDJXT0hEY3pHYlZ3ZFdNNE50aGZlWG1xNUJxcFB3NTRuNzlvQ3Q3dUlTeHUwWVNoMndaMzY3UUhKbThNc0JfS0gtUDBlc0t1cWVYa3NhZXUyVzZ2U1V1MVVqZmszZG5MWlN5SVotTHPSAYwBQVVfeXFMTVRXWFRZQVlyNVpRaEpWdmFIdDNFMWFzWFpDR3drcVhjeVlhcENMVVVCZzh2SExSdm9reVRocWROME01Y0VlWXNRMWFrai1JSng2M1FMSzI0SDhaNk9JNXpQLTAwZmRyd0Y3cWdOUk85WENBUHdGLTl5M0hGd01KdVE2cks0UW5kb2xTX2Y?oc=5)
-
-2026-12-08 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Hollywood Life](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkZVamNfSGc4aXdUWkNLTWhEZ05ZTUJHTDJXT0hEY3pHYlZ3ZFdNNE50aGZlWG1xNUJxcFB3NTRuNzlvQ3Q3dUlTeHUwWVNoMndaMzY3UUhKbThNc0JfS0gtUDBlc0t1cWVYa3NhZXUyVzZ2U1V1MVVqZmszZG5MWlN5SVotTHPSAYwBQVVfeXFMTVRXWFRZQVlyNVpRaEpWdmFIdDNFMWFzWFpDR3drcVhjeVlhcENMVVVCZzh2SExSdm9reVRocWROME01Y0VlWXNRMWFrai1JSng2M1FMSzI0SDhaNk9JNXpQLTAwZmRyd0Y3cWdOUk85WENBUHdGLTl5M0hGd01KdVE2cks0UW5kb2xTX2Y?oc=5)
-
----
-
-### [Macon Family Drives Hours to Alpharetta for Son's Paralysis Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhjR2VPZWw4ZFJFWkJIYXZTYURSRk5OZ2ZXZ0dBUTc5Nm51YmJDU0pXaXhFV2U5TEZkVEJ4UnBrOFNTcHVNOFNGUUFnUmlLbF81b2hkVWpzYkRBTGVNNjNPdEwtVnZZZjZBMUVtb05tZDBLNnRDRzZveEowVm5zU3lTRjBiYlhqSWE2WFVXZ0p6eGdwSi1fb1FR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Rofecoxib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Rofecoxib?">
-<strong>Rofecoxib</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Rofecoxib</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 <p><a href="{{ '/drugs/rofecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
 
 ### [WAT Medical Explores Targeted Neuromodulation in Migraine Management at the American Headache Society (AHS) 2026 Scottsdale Headache Symposium - PR Newswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGNUM010SUp1MTdMQWFRSFFOUjR6eEFJQU56Wk5ZdjZrMHNBdjFZRno4MkFOclF0QS1feUdGS0toWV9iZmhTN2RlNklpOU9zMDNMb2kxRGNvUjBDdUJub2QwNGNjQWYtUGxnTTN4M2FwajB0dFhYd2lWZVpBM01zRW1hVHdPaWxjdUJqdm92Z3RKU1FSQlZTSVQ2MXhMUjFsUjhXMzQ4M0FRcm9abUR2SVNWR3JqOGxIdm1VVU1EMVFKbUtwb2J3S2I2Mm5jR0hqb0FxZXRFZ0hiNXJqVER4eU9EX2tQdmhGSjJuZTdyWkNfc2xoNHNUQkxTS3JONlFQTnhqUTNZd2ZvQkcyMVdGZzNTNkprTklMWmhmS2pKVE5FUQ?oc=5)
 

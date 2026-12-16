@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
-<li>alexia</li>
+<li class="indication-matched">alexia<span class="indication-tag">📰 alexia</span></li>
 <li>respiratory malformation</li>
 <li>Rienhoff syndrome</li>
 </ul></li>
@@ -39,7 +39,87 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (11)
+
+### [Many of the Cheekz Burgers employees are happy about the restaurant\'s relocation to Sandusky\'s western edge. This would include (from left) Lexi Jordan, Erica Hosko, Alexia Hunter, Jaden Mira-Bick and Ashley Fugitt. - Sandusky Register](https://news.google.com/rss/articles/CBMibEFVX3lxTE85aDdNVmJNTGY3Tl9lM25yeUdNRlB2RkVyX2RkQnR5R1p3aTNxWnF6Nm5VOGJXeWZrUmlyNC1XY3RkYjA5RnRhSUNrYnNraWVxZEp2VHBWX3pDZFk5TXgyamJIeXpxaUt5YWNhbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Sandusky Register](https://news.google.com/rss/articles/CBMibEFVX3lxTE85aDdNVmJNTGY3Tl9lM25yeUdNRlB2RkVyX2RkQnR5R1p3aTNxWnF6Nm5VOGJXeWZrUmlyNC1XY3RkYjA5RnRhSUNrYnNraWVxZEp2VHBWX3pDZFk5TXgyamJIeXpxaUt5YWNhbw?oc=5)
+
+---
+
+### [Alexia Palacios-Peters, Peggy Duncan and Mal Sandie sworn in as Coronado trustees - The Coronado News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3ZCWHJ1YjdVNm5VMU1iWERxQXpnT2Z4VjFGY2g0XzE0UlVHVkFCZERxOWNBWEt6dmpzQVVfV1F4bWZndjRyVXNtT2E1QUwzWFNjMmlta3Z1NDZ4TlltRkFGcEg0ekY5TU0tcnZBektaN2I2SU1nbkVKcW1rR2htMW1WWFplWFRybVBtaEZ6V05HNFprMmI1cUJVV0tOWklfUVh5cl9GZnFibjV6Zm5KM0dULWhybVpu?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [The Coronado News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3ZCWHJ1YjdVNm5VMU1iWERxQXpnT2Z4VjFGY2g0XzE0UlVHVkFCZERxOWNBWEt6dmpzQVVfV1F4bWZndjRyVXNtT2E1QUwzWFNjMmlta3Z1NDZ4TlltRkFGcEg0ekY5TU0tcnZBektaN2I2SU1nbkVKcW1rR2htMW1WWFplWFRybVBtaEZ6V05HNFprMmI1cUJVV0tOWklfUVh5cl9GZnFibjV6Zm5KM0dULWhybVpu?oc=5)
+
+---
+
+### [Futbol Americas - Futbol W: Alexia Putellas Tops ESPN Top 50 Women's Players](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTOWZtVjdzV0hSUGREVVJJNG9jTV9sRnpmemJfWk1mMWlFaVozZWF0QnBHNWJpUHA0QlhVbG9OTTlUVVhnQ0I5a1Q3cUM0ZkFEaDdzTFlxMHM0dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [ESPN](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTOWZtVjdzV0hSUGREVVJJNG9jTV9sRnpmemJfWk1mMWlFaVozZWF0QnBHNWJpUHA0QlhVbG9OTTlUVVhnQ0I5a1Q3cUM0ZkFEaDdzTFlxMHM0dw?oc=5)
+
+---
+
+### [Merida, Yucatan’s Alexia Briviesca represents Mexico at Miss Earth 2026 in Ermita, Manila - CONAN Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUThnc2dOOWxyYzdoczl0aE5DVU9tODJJT2VuVElhRk1Na0ROaXNvRjBXc244aEhjeGhrQklxTFVhcUNkdUc1VS14Rkl2aXhyblhxejRkTHVUUGpQQzdVWHNNN1VYLUY5X2VpZUhn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [CONAN Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUThnc2dOOWxyYzdoczl0aE5DVU9tODJJT2VuVElhRk1Na0ROaXNvRjBXc244aEhjeGhrQklxTFVhcUNkdUc1VS14Rkl2aXhyblhxejRkTHVUUGpQQzdVWHNNN1VYLUY5X2VpZUhn?oc=5)
+
+---
+
+### [Sailing: Alexia Barrier and The Famous Project finalists for the 2026 Sailors of the Year title](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORzEwTmhISnR1NjBYa3Vha3ZpVFhZZV80NHhwRW1GS1ZqdXpiWW02cGV5Uzc1SkhYTzNHVV9NRFBwaDBuSzhtLWtnei03STBUbkhIYXB5Y2dWNGlYNWpTdDc2Zlo1QVhGWVROSmRlOUtzUFR5LVJwc2VMVE53aFl1aVV5N1ZHTTNROGZ1Wm1OejRZbWM3WXE3cVBKTWVPNGRRNmE3bVlpVmhCN3VmSUoyZjBkUUcxVVZaeERLMTQyMnJ4Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [www.nice-premium.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORzEwTmhISnR1NjBYa3Vha3ZpVFhZZV80NHhwRW1GS1ZqdXpiWW02cGV5Uzc1SkhYTzNHVV9NRFBwaDBuSzhtLWtnei03STBUbkhIYXB5Y2dWNGlYNWpTdDc2Zlo1QVhGWVROSmRlOUtzUFR5LVJwc2VMVE53aFl1aVV5N1ZHTTNROGZ1Wm1OejRZbWM3WXE3cVBKTWVPNGRRNmE3bVlpVmhCN3VmSUoyZjBkUUcxVVZaeERLMTQyMnJ4Zw?oc=5)
+
+---
+
+### [Why Alexia Putellas swapped Barcelona for the London City Lionesses](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGp3UFVGcG1mVUlPS3RQMS1DZTlhMzdaY3lQQjcySUlkeFh2enRvQ000S1lFZFlyZVE0V2thMnViVjJzWUM0WXBhT2ktRHI3eFBiN05BVFhZR2hxWmdRT1dZcHBLelVtcmFCX09vVUcxWXVFTnVhSVh5Ni1rRjhkY3prbWtkMUptNHpSRF9kV1N2NE00c1A1T3UyNFVqS0JsMy01OC0yVTI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [ESPN](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGp3UFVGcG1mVUlPS3RQMS1DZTlhMzdaY3lQQjcySUlkeFh2enRvQ000S1lFZFlyZVE0V2thMnViVjJzWUM0WXBhT2ktRHI3eFBiN05BVFhZR2hxWmdRT1dZcHBLelVtcmFCX09vVUcxWXVFTnVhSVh5Ni1rRjhkY3prbWtkMUptNHpSRF9kV1N2NE00c1A1T3UyNFVqS0JsMy01OC0yVTI?oc=5)
+
+---
+
+### [Alexia Putellas receives her ESPN FC Women's Rank award](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZF9QT0EwT0ZGdjJYcnd5cmFoaEM5TVpENThVTjZhbzFUQjI3TzJMRng3VE5iSzJ6M2tFYTBYOXc5d0FiMU1mTEtDb3ltUTJ1cHFFLTdJS2w3blk0eEZ6SHVZTEtNeDdrdGY2WDRMeDl2LWNHbW9idjBoNV9acWlQZDdjcHFnQ3RqTGRrX0lxaFY1MWpiRXcwaXNVNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [ESPN](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZF9QT0EwT0ZGdjJYcnd5cmFoaEM5TVpENThVTjZhbzFUQjI3TzJMRng3VE5iSzJ6M2tFYTBYOXc5d0FiMU1mTEtDb3ltUTJ1cHFFLTdJS2w3blk0eEZ6SHVZTEtNeDdrdGY2WDRMeDl2LWNHbW9idjBoNV9acWlQZDdjcHFnQ3RqTGRrX0lxaFY1MWpiRXcwaXNVNA?oc=5)
+
+---
+
+### [▶️ The Voice - The Voice: Alexia Jayy Takes Lady Marmalade To Another Level](https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRG42ZDkyTjlBYUowc3U4ODRrQ1E3SzZQd3hOc1dGUFd3UEctUDg0akd1X052OEQ4RnNiM2JTeGx6ZTkzUndfeUZUOFZfWFVFdDloNmlDZV9wUlZLOEN6azg1V09SYmxFdUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRG42ZDkyTjlBYUowc3U4ODRrQ1E3SzZQd3hOc1dGUFd3UEctUDg0akd1X052OEQ4RnNiM2JTeGx6ZTkzUndfeUZUOFZfWFVFdDloNmlDZV9wUlZLOEN6azg1V09SYmxFdUE?oc=5)
+
+---
 
 ### [Smooth Brain Capital (SMOOTH) - $0.00008732](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OYUQ4YVlQX3BWMzdKWmN0VUo3eVJ3WEs3N3JFTU0yUC1Ha2psendzcUlqQWVkdUZ2dHlmNF9EYzZ3RU9TZ3ljZm9oT0dhRkdxNjAzeGdsSlZwLXRLRlVIdg?oc=5)
 
