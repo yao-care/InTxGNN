@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 23 articles, 16 related drugs."
+description: "Health news about osteoarthritis. 24 articles, 16 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>23 news articles</strong> and 16 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>24 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Patients seek reliable evidence and safety checks for repurposed osteoarthritis drugs](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
+
+2026-12-17
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
+
+---
 
 ### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
 

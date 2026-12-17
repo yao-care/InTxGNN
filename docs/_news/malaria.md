@@ -3,9 +3,9 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 36 articles, 4 related drugs."
+description: "Health news about malaria. 37 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # malaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>36 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>37 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
+
+2026-12-17
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
+
+---
 
 ### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
 

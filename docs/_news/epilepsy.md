@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "seizures (epilepsy) News"
+title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 11 articles, 5 related drugs."
+description: "Health news about fits (epilepsy). 12 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
-# seizures (epilepsy) News
+# fits (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
+<strong>fits (epilepsy)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,13 +34,21 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [IISc scientists find potential epilepsy treatment using pomegranate compound - Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
 
 2026-12-12
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
+
+---
+
+### [Enough iron, but anaemic: ICMR-NIN studies Hyderabad pregnant women, challenges one-size-fits-all approach - The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
+
+2026-12-12
+
+Source: [The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
 
 ---
 

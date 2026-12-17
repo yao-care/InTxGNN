@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Cabazitaxel News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
+
+### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
+
+---
+
+### [Cheltenham physiotherapy clinic invests in 'cutting edge' radiofrequency technology to treat muscle and joint pain](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
+
+---
+
+### [Persistent joint pain warrants attention - Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+---
 
 ### [[68Ga/177Lu]Ga/Lu-KK02: a PARP-targeting radiotheranostic pair for imaging and radionuclide therapy of triple-negative breast cancer | npj Breast Cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1WbzM1c2g4NEVTN21Lc2w3a0FKb2hEbDJNNE82dG1ZcVhYYkIzZWI3N1hJNzNRTGlWTDZEN09MbVRUVmtuWlVLaENScERFUUt1Si1ydGV0N3Jv?oc=5)
 
@@ -501,46 +541,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm9KOU11emt5LW9tQk5fWE94UkNSXzdfdHpYODg2WjVyckpGMzRoZkRRQWhNRkZzNlNZbTZWLU0tYVBVenQ3NnlWWVBLRUZSclc5aDBYWUtrYUFNeXIxWmZNUXNEMXlHanRldzRnc1V2Z1dsQXdrTEM3ZWxxamg4eGx3UGZGa0VucXRGbzFPQQ?oc=5)
-
----
-
-### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
-
----
-
-### [Maintain stable uric acid control by eating eggs, avoid these 3 types of meat](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
-
-2026-12-06 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
-
----
-
-### [Up all night, every night: Could years of working the night shift quietly affect prostate health? Here's - The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmxadnBIUE4tTGlWR05RUlhYcW5aN08ySGU2T0NaOE8zRlMwWmJUMmNmVFB1QW5iM2lBMm1kX0NpeWtQcFhNcTBsQnZ5Z3F2aWZDRWpHWWFSWHVqb2FLWVZ4SnJFeDlaVDhmVUJXaXF3aWpKU0Y3dkdhTXlKVHZST0NpTzNiMHk3OVR3LUNhQ0VTQkFMV2JTUy1hWTFHakVxcHIwd0FHUlNMWUthQ3pvRHJrOGNYTjY5QkNFS2xTakRWdmIwdF9Sb0duc3REOTJuWEVqenRUd0FtWmJaYmR5RzFDWkFCaFQzT2FSS2ZyZWh0WWU0QkRtbFpkWGphb2IwTGFZdlhfYkR3ckpRTUxYRXVwcUhJMWdhd1NDaW9RMGhzZkdiNl9WTkF2ZDhwMWZiaDd6VXRkUUTSAb4CQVVfeXFMTkdkdHhHaThuZ01WZ0VyeVZxbE93NC1nUS1jYWY0MzRTVktGVTl4ekF2dTZCWTZwdnppWVlsT0dwc09TUDJ2Y3pfcjBGcXE2T0thYTNjUWgzeGlSdjFHMEVwNDdib0VNSFVXbjVFNDJvY2FNTXRtNlVGQzhGMW9LeUtLUHhveFcwV3YtVHFqVUJHNXZTZ3NkSUI0VUpHMC15VWJ1ZDBUZ1lWYUV6djdsamFTS1Q4SkdkWE9yQXM4WmZYQ2xyRlpaTjEwaXA0dk9SaUJLX2RKV3ZteGg5SmM0b0VJTi1EZ0Q5aTJhY2VpOTBPMFo2T1VNMGc1X0ltNU1FZVlXbjhIQ1RGelRxcGxQSzBXVDBNY2tqLTRQSjJESkpwaExsOUc2ZllKZXdqVGdkSHc5WEE1X050M0tpcmhn?oc=5)
-
----
-
-### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
 
 ---
 

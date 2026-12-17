@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trihexyphenidyl. 10 predicted indications."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Trihexyphenidyl News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 </div>
 
 ## Related News (50)
+
+### [Iron Deficiency Studies: Serum Ferritin Levels Lower in Kids with ADHD](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDg4VkV6Tjg4bW9LUjhRNlVDOXVUUVczWG1DdjBseDZhVVU2cFBZLXNNZWJRek4zSHgwQURLX3loN1V6Q3B3M1ppQjJBTlNYc3VTS0hGbzV4bVpmbWx5bDJfVlVYdjNKcWRBblE0Ukt6UmwtZDBVNUhkeF95dw?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDg4VkV6Tjg4bW9LUjhRNlVDOXVUUVczWG1DdjBseDZhVVU2cFBZLXNNZWJRek4zSHgwQURLX3loN1V6Q3B3M1ppQjJBTlNYc3VTS0hGbzV4bVpmbWx5bDJfVlVYdjNKcWRBblE0Ukt6UmwtZDBVNUhkeF95dw?oc=5)
+
+---
+
+### [Peter Lovatt: Ten Weeks of Improvised Dance Sharpened Thinking in Parkinson's Patients, and the Effect Outlasted the Classes - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+---
 
 ### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use: Experts - Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
----
-
-### [Insufficient Evidence of Systemic Autism and ADHD Overdiagnosis, Debate Argues](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVC0zVV9PaTlXZExHMEZfcGpFUzZxWU1rRkxhZnVqYWhpNEUzZ3BVYzkxdGlLektHZm9uOWdrbERUZGo4VzJlX1VGaUxCVklnTWZFeEY0QlBEYlRjU3RSbVQ2VGc1eUx6SWlFUjY2NWZZMWVXQXdyV2NaUDdvd05KWDhNUDRRa1JsRDg3NmVtZk1NZWQ2Nzh5cUtTOW52SkdnQXhLeg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVC0zVV9PaTlXZExHMEZfcGpFUzZxWU1rRkxhZnVqYWhpNEUzZ3BVYzkxdGlLektHZm9uOWdrbERUZGo4VzJlX1VGaUxCVklnTWZFeEY0QlBEYlRjU3RSbVQ2VGc1eUx6SWlFUjY2NWZZMWVXQXdyV2NaUDdvd05KWDhNUDRRa1JsRDg3NmVtZk1NZWQ2Nzh5cUtTOW52SkdnQXhLeg?oc=5)
 
 ---
 

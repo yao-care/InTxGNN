@@ -3,9 +3,9 @@ layout: default
 title: "joint pain (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about joint pain (rheumatoid arthritis). 13 articles, 48 related drugs."
+description: "Health news about joint pain (rheumatoid arthritis). 17 articles, 48 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # joint pain (rheumatoid arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about joint pain (rheumatoid arthritis)?">
-<strong>joint pain (rheumatoid arthritis)</strong> currently has <strong>13 news articles</strong> and 48 related drugs.
+<strong>joint pain (rheumatoid arthritis)</strong> currently has <strong>17 news articles</strong> and 48 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -80,7 +80,39 @@ This page brings together the latest health news about “joint pain” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
+
+### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
+
+2026-12-16
+
+Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
+
+---
+
+### [Cheltenham physiotherapy clinic invests in 'cutting edge' radiofrequency technology to treat muscle and joint pain](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
+
+2026-12-16
+
+Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
+
+---
+
+### [Persistent joint pain warrants attention - Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+2026-12-16
+
+Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+---
 
 ### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 

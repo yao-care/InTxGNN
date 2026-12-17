@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Fludarabine News
@@ -44,9 +44,19 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 
 ## Related News (50)
 
+### [Air pollution raises lung cancer risk: One in four cases not linked to smoking, say oncologists - Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzBQNXJNclFHUGpuRWtDc1d0RW5JUFJibUhNcE13RVQyX3o1TEw2b3c0N19PMjlBTE9OM3lBSlltaFFuRzhURTg2bURzTFhDOWNlV0loeUQ0Tkk1LVIxUVBoM2FNRjlLRlVWc2YyNDdWTThJY2ZXZncxODRGcVFsVTFZV0QxZVk4WW80NjQ4QTg4ajlYdnRlcmVEY2w4RXgtVTQ2RUVFekpjcFBzWWw1Wjd5OE1GZkNCOFZmc2lFTFdiTC1RZ3lrUUt2ZkJZWldJWGJWcnFOMW5jd29kWU1aSDkyZUhvcG9YaWlTWkZYNkluMm_SAfgBQVVfeXFMTjNtck9ydVJENWE3RXM5QVRhU29yWFQxSGdtQ1Bwc3RNRWFIbnZPMFFlM3Jvd21RT3p4TnM5R0hiOUdGbllLNWdzTGpTYjcydVZRb3F3V0NWcDdGYXAzN3VsZl9kTUduZDV0YVBXcGJtNWFwWno5b21xV2JZLVBkeE1VYXlONl9oQjNnYWpqWGJkMENPcE5STlhORjV3YndUblhTS09TclIwdW1XYjExSl9FeHR2LUY0NUxKWFh4ZUVpZldOeEdXNnVhYlUzcmhDVGdtOFhwQTU1QTdkcW5mQ0NYRWFIYmFmbm15UjV0MWJDem84b2dwOHA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzBQNXJNclFHUGpuRWtDc1d0RW5JUFJibUhNcE13RVQyX3o1TEw2b3c0N19PMjlBTE9OM3lBSlltaFFuRzhURTg2bURzTFhDOWNlV0loeUQ0Tkk1LVIxUVBoM2FNRjlLRlVWc2YyNDdWTThJY2ZXZncxODRGcVFsVTFZV0QxZVk4WW80NjQ4QTg4ajlYdnRlcmVEY2w4RXgtVTQ2RUVFekpjcFBzWWw1Wjd5OE1GZkNCOFZmc2lFTFdiTC1RZ3lrUUt2ZkJZWldJWGJWcnFOMW5jd29kWU1aSDkyZUhvcG9YaWlTWkZYNkluMm_SAfgBQVVfeXFMTjNtck9ydVJENWE3RXM5QVRhU29yWFQxSGdtQ1Bwc3RNRWFIbnZPMFFlM3Jvd21RT3p4TnM5R0hiOUdGbllLNWdzTGpTYjcydVZRb3F3V0NWcDdGYXAzN3VsZl9kTUduZDV0YVBXcGJtNWFwWno5b21xV2JZLVBkeE1VYXlONl9oQjNnYWpqWGJkMENPcE5STlhORjV3YndUblhTS09TclIwdW1XYjExSl9FeHR2LUY0NUxKWFh4ZUVpZldOeEdXNnVhYlUzcmhDVGdtOFhwQTU1QTdkcW5mQ0NYRWFIYmFmbm15UjV0MWJDem84b2dwOHA?oc=5)
+
+---
+
 ### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
 
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
@@ -174,6 +184,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwQ3
 
 ---
 
+### [Why women must prioritise their health: A doctor's message on cancer awareness - The Week](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGpRNWNUa3AxYS13M2EyM3RpQlI0ai1uU3dkbnFLdEJnZTh3UE9aSVdJRTJRUGVNSEp3LVpKbXpvR2JrakQxY29nakVITWZ2Y2poUTRWd0VtZ3R0SVNOeWhQWW9OZmFralVQb3o4ZXg3aXlxODJYUmM4MWVkWmZuZG4xX2ZpNzVoaXJjSjJwN0pNM0EtN285MlRzeWhiLXpFN2FtSHhSelZhYUI2RnlyQW4tZWVtQzdwUXBSYmc0NzE3b1JjZ2fSAcsBQVVfeXFMTXZaYkswakYwU1B5TUFMYlBSckt1blkwQ2JWOHdMaThTeDRJLUwxdWFMV25hdF9nTFZLM0JsWlNLY1NsMXl4bHFKdHNLZ0tPYWN2cGdaQXZGeGdJX0p1MU9DVUhXVU1fVFltR21zczdYNkRlMjlHa0tmMGVucThNeVJyTm51TVZIMzZtWnd0SW9lbk5JQWVtd1o3U3h4dnRxZ2J3dE5MN0ZGaDFLZk8yZ2FVUk04T1FWWGdTanFsQ0Z5VHVkd0dBajhUdkk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGpRNWNUa3AxYS13M2EyM3RpQlI0ai1uU3dkbnFLdEJnZTh3UE9aSVdJRTJRUGVNSEp3LVpKbXpvR2JrakQxY29nakVITWZ2Y2poUTRWd0VtZ3R0SVNOeWhQWW9OZmFralVQb3o4ZXg3aXlxODJYUmM4MWVkWmZuZG4xX2ZpNzVoaXJjSjJwN0pNM0EtN285MlRzeWhiLXpFN2FtSHhSelZhYUI2RnlyQW4tZWVtQzdwUXBSYmc0NzE3b1JjZ2fSAcsBQVVfeXFMTXZaYkswakYwU1B5TUFMYlBSckt1blkwQ2JWOHdMaThTeDRJLUwxdWFMV25hdF9nTFZLM0JsWlNLY1NsMXl4bHFKdHNLZ0tPYWN2cGdaQXZGeGdJX0p1MU9DVUhXVU1fVFltR21zczdYNkRlMjlHa0tmMGVucThNeVJyTm51TVZIMzZtWnd0SW9lbk5JQWVtd1o3U3h4dnRxZ2J3dE5MN0ZGaDFLZk8yZ2FVUk04T1FWWGdTanFsQ0Z5VHVkd0dBajhUdkk?oc=5)
+
+---
+
 ### [Infertility in men indicates an increased risk of health problems in later life, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHNKZWdzRHhyY0p4NFB5b3BxMERpczlzeVlQZmFJckxyQmllWUl5M19ZNGFKakF5bFBkYVN1aG5RRmJtZ1hFWXp6R185cW1sMzBOQ0VBWDVEZzUwV25xa29leVJJOVE5YXo3ZWtFRXRuanY1eERXWE1HM2F2dkp4RlRPdElUY2tUNmMwMVAyeTFOYlZEM3N2ek0tTjd2dTR6a2gtM281VmZtcEZNV19Idk1BLWEwQUhaTUNVanFXVGFyQjBZMEE4dEdwWVA2SUxEcmY2aTdHMFlBUQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
@@ -181,6 +201,26 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwQ3
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHNKZWdzRHhyY0p4NFB5b3BxMERpczlzeVlQZmFJckxyQmllWUl5M19ZNGFKakF5bFBkYVN1aG5RRmJtZ1hFWXp6R185cW1sMzBOQ0VBWDVEZzUwV25xa29leVJJOVE5YXo3ZWtFRXRuanY1eERXWE1HM2F2dkp4RlRPdElUY2tUNmMwMVAyeTFOYlZEM3N2ek0tTjd2dTR6a2gtM281VmZtcEZNV19Idk1BLWEwQUhaTUNVanFXVGFyQjBZMEE4dEdwWVA2SUxEcmY2aTdHMFlBUQ?oc=5)
+
+---
+
+### [Male infertility could be an early warning sign of other diseases](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnQ0R2tJSFNwTkxWVlZfblhyMGR1WHl2dEQwY3h6eXlzWDFEdFVNZGt1WERsck1icjlLMzFyS3JrRDJsS3l3eFFjRzhxa2d4RU9ITmJkTmhmMzBKTWZYNjhEZGZIY3d0ODdsaVg3S3pNSjVwalVPOHE4OGxwZzBMaVdJNjU4WnBTc1hZVUZnWHVROWNYNk5YeGxoT3NPM3JMdU9N?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnQ0R2tJSFNwTkxWVlZfblhyMGR1WHl2dEQwY3h6eXlzWDFEdFVNZGt1WERsck1icjlLMzFyS3JrRDJsS3l3eFFjRzhxa2d4RU9ITmJkTmhmMzBKTWZYNjhEZGZIY3d0ODdsaVg3S3pNSjVwalVPOHE4OGxwZzBMaVdJNjU4WnBTc1hZVUZnWHVROWNYNk5YeGxoT3NPM3JMdU9N?oc=5)
+
+---
+
+### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFlNZWxn
 <span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3dDazJFemZQUXEzQXBHSENKcXRTa0o3N1ladzNDNkx0eDN5M3J1Z1doeTJoLTBmNnUyLVJ0Z1JJR1k4QVRBVXU0RnBtWi1SdzA2bzNJNmpGdWctOVBncmJlZ3d2aThqVm5FWU16ME83RlBSdzgxWDI1S1BmODlRRU5ZQnc3TDlocFlzTjBLcGp4YzA2QUFUNjFyTUJUclBFZ2hiM19LSk9WYWtXVTZZQVVyWdIBugFBVV95cUxNTmlOT0ZlRU9qNnA3OEhlRU15cDJCSGdLcmFJRGRxYU9ld3oxNlA0RnB2SThVcmZvNGFRMDVMVFQ0LTNFUF9Ibm9XN1VMR1RuRUYzc2tEU2wxTzBzTERxd0lVaXRyZ0hTbHYwV1F6OEhtc1JaYXlzLUlKaHpDSzlDSFNJVVFwSmVxMjNJLWFEOHpIbmFYUkZhU2RpU1FWUTkxSjRKenpsZVdZdElkWmxsMHZtOUx5U1QwTHc?oc=5)
-
----
-
-### [Targeted Therapies Show Promise in Advanced Bowel and Pancreatic Cancer Treatment - The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJhTFIzeDNoY0I5QjkyZTFHRURXNW5KX0pnbXQ5WWpoM2wxalA5U3VuTTRhUFRSMWlmT05uRE5nTFU1bVU5ay1ZblpQS0NfS20xNXdGd3p0a1dxczVIVWxyekozQk1fc3F2NnUyMzMyTlljWXhnV0FGTTRtZlNUTHQwajQ4SXlyVXZtT2wxVmRfUFB4UU92c1FBVGlvUDRDcVJsWUExWnJtS2hNaFFZQmd1LTNLY28?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXJhTFIzeDNoY0I5QjkyZTFHRURXNW5KX0pnbXQ5WWpoM2wxalA5U3VuTTRhUFRSMWlmT05uRE5nTFU1bVU5ay1ZblpQS0NfS20xNXdGd3p0a1dxczVIVWxyekozQk1fc3F2NnUyMzMyTlljWXhnV0FGTTRtZlNUTHQwajQ4SXlyVXZtT2wxVmRfUFB4UU92c1FBVGlvUDRDcVJsWUExWnJtS2hNaFFZQmd1LTNLY28?oc=5)
-
----
-
-### [Factors associated with receiving early palliative care among patients with metastatic cancer: a retrospective cohort study using routinely collected data from a tertiary hospital in Thailand | Thatayu | Palliative Medicine in Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FZVWNkblA1Ni1qbmQ5U2prMDhqRlVWd0wtYWpLcDlsMjV0Ym9Ya3ZFWTFrVjFkRGFpMS1xQW5pTy1KcHYxYzk1Y2JQYS1xX3dpQncxRGMzTzFxNEMxclJtcnRkWmlGbFBvSlJWOGVHTUVFNmJaZXhZMGt0UnN0ZHYwUGczdFoz?oc=5)
-
----
-
-### [Severe UTI Linked to Higher Bladder Cancer Mortality](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEtacm4yYjNrbWtxMzNubng1cElEM1p0WGpXQTg4ODFidDBVS1ROQmtUOUREQVp6RWxaVW81NUVnVjNMZzBQcHBnMDZBQkUtM1RmV1lOaEYzX05jWEVWRFA2Z1hUQ1h2bk5kQTFmdTl4TkJXc0ZpblhndHVsek42SGF5RzVJdU1YY3FjYWxLMzVCVzB0MVpNZmg1c0xWU2dPWXA3XzZfaw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEtacm4yYjNrbWtxMzNubng1cElEM1p0WGpXQTg4ODFidDBVS1ROQmtUOUREQVp6RWxaVW81NUVnVjNMZzBQcHBnMDZBQkUtM1RmV1lOaEYzX05jWEVWRFA2Z1hUQ1h2bk5kQTFmdTl4TkJXc0ZpblhndHVsek42SGF5RzVJdU1YY3FjYWxLMzVCVzB0MVpNZmg1c0xWU2dPWXA3XzZfaw?oc=5)
-
----
-
-### [SAARC Oncologists Recommend Affordable Lung Cancer Treatments to Improve Access Across South Asia - The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFBOQmVfcXZPUk54V3FTZWxjZ3FmYjZ5dGRLVXhQTGczQzZ6TVFSMjBtRUxyWFZmLTZqZDJneEdfc1RoalJYZnF4LWtTWXdSNUx5UGVfd0I3a3Zqa2tyVnNGazJhVklDZ09MMERjU2hIT1VmV3BGZzE1aEZtRU11Qnltb1dYbjg0ZEswcW1WaUpWQWd0NVIxaE81QjVMaDRtNFRiemZpZVRRakQ3LUZITk1xa08tWGZxblF5VXdPSjZaWElQOXBtZjdGRTM?oc=5)
 
 ---
 

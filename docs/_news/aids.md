@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 45 articles, 12 related drugs."
+description: "Health news about aids. 46 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>45 news articles</strong> and 12 related drugs.
+<strong>aids</strong> currently has <strong>46 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [The Global OTC Sleep Aids Medication Market Is Projected to Grow at a 7.8% CAGR Throughout the Forecast Period - EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+2026-12-17
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+---
 
 ### [Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt - NASA Science (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2ZZUjlHNkdMakNGRVBhT0NSTTFoNzA0OHQ1aElJTHNBU3dSRXR0N29pLU14SGRBSURQTlVleGpER0FTMjFmWjNTWlpzaWtwb1ZNU0wybk93UThiUjU5ZUdvY2lraDdkYWRLQjlSYkdEb3l2c09NUFhzall3RXFJVmE5UXh2eVR5d09SaFYxVndLdC1TMnUzRUZYNUVlWURKU2daNXA5eWNYOS01MzU3RXEyYzRDdw?oc=5)
 

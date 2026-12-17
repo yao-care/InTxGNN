@@ -3,9 +3,9 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 16 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 17 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # wheezing (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
 
@@ -69,6 +69,14 @@ Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb
 2026-12-15
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5)
+
+---
+
+### [Winter alert for asthma patients: Symptoms, prevention tips & more - Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5IZ0c2M0t3OWFBMUg3dWtWWDM4bE03Q2dxckZiWHhXa05ld0haOUJzRVN0WXVTYmdOUlNSOGZwWXc3ZHJJTktGUkJFQmlTV1hJeGkxWXl6Qm92dHREU3BCaTlLeHczd1Q1WVZqVnR2dEZHTXdFZHZSYzZhTWJvV29sMWJRZlpwTGtHNDhMbkhhNVhnSjJMcmR5Tm0xOWxyT1VTeDJSeVdtRTljRGJvWTRoZGotbGZN?oc=5)
+
+2026-12-14
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5IZ0c2M0t3OWFBMUg3dWtWWDM4bE03Q2dxckZiWHhXa05ld0haOUJzRVN0WXVTYmdOUlNSOGZwWXc3ZHJJTktGUkJFQmlTV1hJeGkxWXl6Qm92dHREU3BCaTlLeHczd1Q1WVZqVnR2dEZHTXdFZHZSYzZhTWJvV29sMWJRZlpwTGtHNDhMbkhhNVhnSjJMcmR5Tm0xOWxyT1VTeDJSeVdtRTljRGJvWTRoZGotbGZN?oc=5)
 
 ---
 

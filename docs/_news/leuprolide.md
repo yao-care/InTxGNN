@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leuprolide. 2 predicted indications."
 permalink: /news/leuprolide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Leuprolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>25 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>27 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Patients seek reliable evidence and safety checks for repurposed osteoarthritis drugs](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
+
+---
 
 ### [Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
+
+---
+
+### [Endometriosis affects 1 in 10 women – and its effects go far beyond the reproductive system - Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZVlrdVlTYkdYeElUSkdPLWxJR0h1cW54bVFVTVZmcHVxVGVSRUhmRVNDUmJKcnhwZ3JaM3F3THNvVE9hS0tIQllqQUU3b0lzTnQ2WE9NSVI3bWdJbkhFSzhpQWFGdXE4ZVFtUGRhTzdjNUR3bHNRU3V5Y0pxT0EyTURRcmdKdml0Zm9jbkJSajNnTC04cjJ6am5OWDd3YktENzBISGl1czFzTTREMGtEd0FTSEFGUEpvVTNNM1hMdlI3Y1FGb3dyVzJMX3FfNDFmMUEtVmZBN3FVLUpVRk1iYUY2bTZVSTlDOXduUE1KS29uWGNQV0VSVVRtTzBSZWtibF8zVEgyczVsa2FvVzJkS3hVWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZVlrdVlTYkdYeElUSkdPLWxJR0h1cW54bVFVTVZmcHVxVGVSRUhmRVNDUmJKcnhwZ3JaM3F3THNvVE9hS0tIQllqQUU3b0lzTnQ2WE9NSVI3bWdJbkhFSzhpQWFGdXE4ZVFtUGRhTzdjNUR3bHNRU3V5Y0pxT0EyTURRcmdKdml0Zm9jbkJSajNnTC04cjJ6am5OWDd3YktENzBISGl1czFzTTREMGtEd0FTSEFGUEpvVTNNM1hMdlI3Y1FGb3dyVzJMX3FfNDFmMUEtVmZBN3FVLUpVRk1iYUY2bTZVSTlDOXduUE1KS29uWGNQV0VSVVRtTzBSZWtibF8zVEgyczVsa2FvVzJkS3hVWQ?oc=5)
 
 ---
 

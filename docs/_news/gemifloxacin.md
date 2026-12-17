@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemifloxacin. 10 predicted indications."
 permalink: /news/gemifloxacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Gemifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Gemifloxacin?">
-<strong>Gemifloxacin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Gemifloxacin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Gemifloxacin with the latest
 <p><a href="{{ '/drugs/gemifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Coroner Links Brittany Murphy Death to Pneumonia and Anemia](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+---
 
 ### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
 

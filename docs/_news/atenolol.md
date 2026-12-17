@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Indigestion or a Heart Attack? The Christmas Warning Signs Not to Sit Through - Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
+
+---
 
 ### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
 
@@ -96,6 +106,26 @@ Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYThvVG56NGRsQ3VkSWlaZ2ZLXzJyeFJwRlNuSVdGRGQtSVBYZWpmbGRSbV9UbWhxU1B2TmsxeUZlMDZuVFlfNF9FMmRpamlaZzAzV0ZXQmFUWWs5UkRqakFJcU5PWG9jdkJrbmwxcmVwZnNJUGtoMWt5UmFoaldXWXJ1d3dRUnphNWM5UmV4bktZRUowanRJ?oc=5)
+
+---
+
+### [Trajectories of Cardiovascular Risk Factors, Biomarkers Diverge Decades Before Events - The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+---
+
+### [Indian-administered Kashmir sees 50 heart attack cases in 48 hours as winter intensifies - Asia News Network](https://news.google.com/rss/articles/CBMitAFBVV95cUxPelVNeE5oRnh1ak1OYlJfZkFUOHJyYkh5YWFmT3NyemFLV25nWjdraVlqX0daVkJHbHdZWDd4c1YzV05sbXJXTzJNWEdxb01BZkl1Z2hYaE90OEE3Uk9xbnQ2aFd5YVYtZGd6Tnl1djVFcjk4RE83aVEweXp1MWQ2TXJxUkZQQXJjM2xOSkEteEctdlFsSm1DZkhxVlpHM0hSTjhGTlpiZ3VKdjFPME1XRjRfdjc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Asia News Network](https://news.google.com/rss/articles/CBMitAFBVV95cUxPelVNeE5oRnh1ak1OYlJfZkFUOHJyYkh5YWFmT3NyemFLV25nWjdraVlqX0daVkJHbHdZWDd4c1YzV05sbXJXTzJNWEdxb01BZkl1Z2hYaE90OEE3Uk9xbnQ2aFd5YVYtZGd6Tnl1djVFcjk4RE83aVEweXp1MWQ2TXJxUkZQQXJjM2xOSkEteEctdlFsSm1DZkhxVlpHM0hSTjhGTlpiZ3VKdjFPME1XRjRfdjc?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1N
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSllwc3RmakNFT0ExX0dVaElMcWgyTzNkQkhrcmlUbHk1TW90VnZ4MG5lbkZsbVliOFByWU1wV0tUNzRicjZ4aVRWNnVIRExZR3RWalhDelhUYWJXekY0S1lLU1hRa2cxTHVkdTJhR0g1YmlGZGpmdnA0U25Cc2RqZ2Z6YjVsTWxTeE1VdXVGYw?oc=5)
-
----
-
-### [‘Rewired’ immunity raises heart disease risk even after treatment of hypertension](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
----
-
-### [These heart attack and stroke warning signs could appear decades before an emergency, study suggests - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
-
----
-
-### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's (Parkinson disease). 13 articles, 8 related drugs."
+description: "Health news about parkinson's (Parkinson disease). 14 articles, 8 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's (Parkinson disease)?">
-<strong>parkinson's (Parkinson disease)</strong> currently has <strong>13 news articles</strong> and 8 related drugs.
+<strong>parkinson's (Parkinson disease)</strong> currently has <strong>14 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “parkinson's” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Peter Lovatt: Ten Weeks of Improvised Dance Sharpened Thinking in Parkinson's Patients, and the Effect Outlasted the Classes - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+2026-12-16
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+---
 
 ### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
 

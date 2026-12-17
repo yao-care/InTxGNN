@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Melphalan. 6 predicted indications."
 permalink: /news/melphalan/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Melphalan News
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1WbzM1c2g4NEVTN21Lc2w3a0FKb2hEbDJNNE82dG1ZcVhYYkIzZWI3N1hJNzNRTGlWTDZEN09MbVRUVmtuWlVLaENScERFUUt1Si1ydGV0N3Jv?oc=5)
+
+---
+
+### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxN
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVByc044Y1B2c2h4Uk9qUzRQWW1wQjNfal9KSk9HcVluUG1BS3k0WUJVaUFRT0ppOTFNOFd0R3NoelRPX1ZrRjVDYlZUbDVhbkdqemxqRERmY0FfZTF0aVY5b2VKZ2ZlcmNuYUwtRGxwTS1lQ2puakNCS3FpQU8tUVFJdmpOYloyN3FFay1WVzcyZC1pUXZqREd1ZEwwTFZu?oc=5)
-
----
-
-### [Breast cancer without lumps is rising faster, study finds 33,600 women at risk in US - India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDdXJBU1pwLThXSEJaSGR6VHE3ZUFZUFlCUmVVTktSRzE3a2p5VnJGTFpuQTNLekFBa0kwWTdrcUtzeXIyanp0UDhlOTk3NkhZSVBaaVExYXNZYmFKWTZKWncwcEhramNOUmJiU2ZNWUpWSmtHWjE4TFBzRV8xUUZBRExKSmFnLXJLYUVBRjdKRlNpa1lzN1pJZlZUWmVfQmlOM1BoRDJrdWZCMkFxamdLNGdZZUYxSG5Ya0UxZzI0ZFRjOE1SWkJweVFYMmpxVnJVVG9KQdIB3AFBVV95cUxNX3lQaklDeTUwcmk3V0dFb2VfdElidVVJV0dpSGh5cnY4Q0tobXczcmwzZG1yeDFrN0EzR1h0RndlaVYzZnpGRkwzalpSQTBIQ1NYNzgtQTEyd0pQeE1RbDhBaVZ2ekNCZC1MUEZtU1FlZ3RWemdhTTgzRjZmVHFsVmYzODcyNXpVWjNRSzFQSkd2azJaZ0NlS013SUo2QzJCWkZyZzh4UGtCVkpwTzNpNHJlckpWa01DOFlid1VxRDdfNExqVmMzN3VmWUJmLVJuUGlnYk1aWlo3SUlL?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDdXJBU1pwLThXSEJaSGR6VHE3ZUFZUFlCUmVVTktSRzE3a2p5VnJGTFpuQTNLekFBa0kwWTdrcUtzeXIyanp0UDhlOTk3NkhZSVBaaVExYXNZYmFKWTZKWncwcEhramNOUmJiU2ZNWUpWSmtHWjE4TFBzRV8xUUZBRExKSmFnLXJLYUVBRjdKRlNpa1lzN1pJZlZUWmVfQmlOM1BoRDJrdWZCMkFxamdLNGdZZUYxSG5Ya0UxZzI0ZFRjOE1SWkJweVFYMmpxVnJVVG9KQdIB3AFBVV95cUxNX3lQaklDeTUwcmk3V0dFb2VfdElidVVJV0dpSGh5cnY4Q0tobXczcmwzZG1yeDFrN0EzR1h0RndlaVYzZnpGRkwzalpSQTBIQ1NYNzgtQTEyd0pQeE1RbDhBaVZ2ekNCZC1MUEZtU1FlZ3RWemdhTTgzRjZmVHFsVmYzODcyNXpVWjNRSzFQSkd2azJaZ0NlS013SUo2QzJCWkZyZzh4UGtCVkpwTzNpNHJlckpWa01DOFlid1VxRDdfNExqVmMzN3VmWUJmLVJuUGlnYk1aWlo3SUlL?oc=5)
 
 ---
 

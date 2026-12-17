@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Danazol. 9 predicted indications."
 permalink: /news/danazol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Danazol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Danazol?">
-<strong>Danazol</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Danazol</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Danazol with the latest heal
 <p><a href="{{ '/drugs/danazol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Endometriosis affects 1 in 10 women – and its effects go far beyond the reproductive system - Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZVlrdVlTYkdYeElUSkdPLWxJR0h1cW54bVFVTVZmcHVxVGVSRUhmRVNDUmJKcnhwZ3JaM3F3THNvVE9hS0tIQllqQUU3b0lzTnQ2WE9NSVI3bWdJbkhFSzhpQWFGdXE4ZVFtUGRhTzdjNUR3bHNRU3V5Y0pxT0EyTURRcmdKdml0Zm9jbkJSajNnTC04cjJ6am5OWDd3YktENzBISGl1czFzTTREMGtEd0FTSEFGUEpvVTNNM1hMdlI3Y1FGb3dyVzJMX3FfNDFmMUEtVmZBN3FVLUpVRk1iYUY2bTZVSTlDOXduUE1KS29uWGNQV0VSVVRtTzBSZWtibF8zVEgyczVsa2FvVzJkS3hVWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZVlrdVlTYkdYeElUSkdPLWxJR0h1cW54bVFVTVZmcHVxVGVSRUhmRVNDUmJKcnhwZ3JaM3F3THNvVE9hS0tIQllqQUU3b0lzTnQ2WE9NSVI3bWdJbkhFSzhpQWFGdXE4ZVFtUGRhTzdjNUR3bHNRU3V5Y0pxT0EyTURRcmdKdml0Zm9jbkJSajNnTC04cjJ6am5OWDd3YktENzBISGl1czFzTTREMGtEd0FTSEFGUEpvVTNNM1hMdlI3Y1FGb3dyVzJMX3FfNDFmMUEtVmZBN3FVLUpVRk1iYUY2bTZVSTlDOXduUE1KS29uWGNQV0VSVVRtTzBSZWtibF8zVEgyczVsa2FvVzJkS3hVWQ?oc=5)
+
+---
 
 ### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
 

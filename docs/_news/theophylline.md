@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
 
@@ -87,6 +87,16 @@ Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5)
+
+---
+
+### [Winter alert for asthma patients: Symptoms, prevention tips & more - Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5IZ0c2M0t3OWFBMUg3dWtWWDM4bE03Q2dxckZiWHhXa05ld0haOUJzRVN0WXVTYmdOUlNSOGZwWXc3ZHJJTktGUkJFQmlTV1hJeGkxWXl6Qm92dHREU3BCaTlLeHczd1Q1WVZqVnR2dEZHTXdFZHZSYzZhTWJvV29sMWJRZlpwTGtHNDhMbkhhNVhnSjJMcmR5Tm0xOWxyT1VTeDJSeVdtRTljRGJvWTRoZGotbGZN?oc=5)
+
+2026-12-14 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5IZ0c2M0t3OWFBMUg3dWtWWDM4bE03Q2dxckZiWHhXa05ld0haOUJzRVN0WXVTYmdOUlNSOGZwWXc3ZHJJTktGUkJFQmlTV1hJeGkxWXl6Qm92dHREU3BCaTlLeHczd1Q1WVZqVnR2dEZHTXdFZHZSYzZhTWJvV29sMWJRZlpwTGtHNDhMbkhhNVhnSjJMcmR5Tm0xOWxyT1VTeDJSeVdtRTljRGJvWTRoZGotbGZN?oc=5)
 
 ---
 

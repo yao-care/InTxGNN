@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorcaserin. 4 predicted indications."
 permalink: /news/lorcaserin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lorcaserin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Lorcaserin?">
-<strong>Lorcaserin</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
+<strong>Lorcaserin</strong> currently has <strong>42 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,11 +36,11 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 <p><a href="{{ '/drugs/lorcaserin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
 
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
@@ -205,6 +205,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cU
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM3lNd0JGaDlYYUVneGt6WHFpdzRTZW9sUXlRU2huWTMtZko2ejZJTXFZUXAyU2hvSTNyZUtRQ1Fuc3hDSTdFT2pBQkxsSFdOVnpkRmV1bFlnOW93Y0ctVEEyMU9yNFdteng4Rnd3bWhNVXRxQUpUUFNXSkNqdVpIYkZmVkE0QTlEX3VidExEeUFlM1dRcERmSjZEZnJ0T1JmS0pzdmtMRlFJWXkyZFUwX0xf?oc=5)
+
+---
+
+### [Sugary drinks and cancer risk: does the rest of your diet matter?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
 
 ---
 

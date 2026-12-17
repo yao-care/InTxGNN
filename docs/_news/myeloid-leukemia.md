@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "blood cancer (myeloid leukemia) News"
+title: "leukemia (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (myeloid leukemia). 23 articles, 18 related drugs."
+description: "Health news about leukemia (myeloid leukemia). 24 articles, 18 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
-# blood cancer (myeloid leukemia) News
+# leukemia (myeloid leukemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about blood cancer (myeloid leukemia)?">
-<strong>blood cancer (myeloid leukemia)</strong> currently has <strong>23 news articles</strong> and 18 related drugs.
+<p class="key-answer" data-question="What news is there about leukemia (myeloid leukemia)?">
+<strong>leukemia (myeloid leukemia)</strong> currently has <strong>24 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “blood cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “leukemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -53,7 +53,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
+
+---
 
 ### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
 

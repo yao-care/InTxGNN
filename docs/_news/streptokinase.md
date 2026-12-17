@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Streptokinase News
@@ -59,6 +59,16 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5
 
 ---
 
+### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+---
+
 ### [Tracking kidney function could help predict heart disease death](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjR3dE8yeGlfZVFtTlk4d3Rua2xZX3NxcmxvS1hVbGg4R1F6a3czZHBQUGFncEJCZF84MHVldU5od1lNb0t6M0M5dnFiUGxzWWMxWVNJZlNGY0h4Z3ptODZZQ3lfZy1BSkhWdXRId1I2Q2FiM0QyV2Q3dnM0REppbVJRYTF5VG5CdExZOG5LUml2ejlzaEtYVVZUckZpbER0cGJDVWhNdGhaQ2duLTVkYg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart disease</span>
@@ -76,6 +86,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjR3
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Research Horizons](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVE9ISDFCN3F5SjhOdTdvLTFta1d0QlZoeEJtaFMtUWg2U2V1TEZlSGpySEVFZjRMaFFReGJaak16d3ZSWWpyTm5XU3BwSWlDN1psMHhWcjE1MGdUMmo5WUY5bjFLcEI3dlBPQm1XNnJ0NHExY1BTSHlrMm8zUXFkbHpZU3B5eGdqeUZsY1ZLY3pBZG5XdU5KS3JCNC1vcnJVSVVyZEZrN3NfQzAyeUhxeTlhTDA1OXZjaTl3eGEyNkNmMENock92TkNJLWp6dnBEelhLeHNn?oc=5)
+
+---
+
+### [Trajectories of Cardiovascular Risk Factors, Biomarkers Diverge Decades Before Events - The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDL
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTXFmT2RUUlA5UTFTUEtabGlTZk5yU2xlaUJKLVRiZ2tEOUJTQ2l5V05WRk00cVFtOGpaVVVla2IxTTFUMmJLZHdOdHNKUktsa0JZa28waGYyWUNkLUhV?oc=5)
-
----
-
-### [28-Year Swedish Study Reopens the Moderate Drinking Debate - Global Agriculture](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHRjN0pHWnZNSl9zOGI0WFlCb1ZmSXk1WDJHZWNRWjZDamJ3NlhYamsyd0dydU50eE9FNWxTeTZ3b1ViZW9OOTRLYmNPajh1eC16eHJ0R0tObUxEOGpwbGM5NGpRRXhfSWltdUxqX0dQVzN4aDdMMV9qSVVoeG9RZmJXdUNweUlXeVV3VzEtRzNuUENNZ1RkSUtUNEh3SEhOYnM3T21ZVUFtRWFoXzN4TlhwTmUwRjJsbmc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Global Agriculture](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHRjN0pHWnZNSl9zOGI0WFlCb1ZmSXk1WDJHZWNRWjZDamJ3NlhYamsyd0dydU50eE9FNWxTeTZ3b1ViZW9OOTRLYmNPajh1eC16eHJ0R0tObUxEOGpwbGM5NGpRRXhfSWltdUxqX0dQVzN4aDdMMV9qSVVoeG9RZmJXdUNweUlXeVV3VzEtRzNuUENNZ1RkSUtUNEh3SEhOYnM3T21ZVUFtRWFoXzN4TlhwTmUwRjJsbmc?oc=5)
-
----
-
-### [Two Psoriasis Therapies Linked to Fewer Cardiovascular Events](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR0VjakZqZ0FQTDRtb2JZSERBX1IxcXdBc0RMNjhjLVpIRHFuQ09GeXZqYzVpYWN3MHpURVpnOGxBVDZvRUlxUHJXWFVfaktGQnRNWkNQRnNmNDNodkozLXVUeUlIcFVlQ002a3VLQzRIMjYzODM1Vmw1MTdEeXBkREVxUnVLU25vLXdSbW5nTFpkb1NwTWR2ajZBUHFNYmlxQQ?oc=5)
 
 ---
 

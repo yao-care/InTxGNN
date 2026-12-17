@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Flecainide News
@@ -53,6 +53,26 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYj
 
 ---
 
+### [Protein Delivery Linked to Lower Odds of Poor Outcomes After Severe Stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1VtQmFIV0dSNEptazVSbUNKZEx2bjhaV2tCN1ZMMEJQNHZ4MzdTQzNlb2RSVlRSZDFTdTYyNm9KUExCakwtd21TbnZ0UWRZSFBGWEVXNkxTWThOSXk2NWN2RFFESUdyOFpueFB2SHdCLU9EMmg3dkhmODBIS0pzaDAwaFNfZTBDbXdMckhDMjdxdktMLXFzcmNNNXBuWXdE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1VtQmFIV0dSNEptazVSbUNKZEx2bjhaV2tCN1ZMMEJQNHZ4MzdTQzNlb2RSVlRSZDFTdTYyNm9KUExCakwtd21TbnZ0UWRZSFBGWEVXNkxTWThOSXk2NWN2RFFESUdyOFpueFB2SHdCLU9EMmg3dkhmODBIS0pzaDAwaFNfZTBDbXdMckhDMjdxdktMLXFzcmNNNXBuWXdE?oc=5)
+
+---
+
+### [Trajectories of Cardiovascular Risk Factors, Biomarkers Diverge Decades Before Events - The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+---
+
 ### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
 
 2026-12-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
@@ -70,6 +90,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Dairynews.today](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
+
+---
+
+### [People who followed the Planetary Health Diet most closely had a 40% lower stroke risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWt0azgxWWxoajY3YkZTTE1ySXdwVzRHb2RIdU5yLVNKSTVQMUk0SG1LNGxORUJ2eUhReGgwNVg0QUxpSHVGTVl5R3FOT3A5S0pIWkhVYi0zZ1hmdjNyaHNtRUhiTXhSQmpVZXkzSGhJWVN4QzVSOTNuYlBseEptMEVVNU4tS2ZfaE5zTWZza3RxclJYRlF3dHhxZ0FoeHlBSnVQNkx1eV9zNXlNbk9zdWV0cDYzNDJ6bDhEdmRQU1FmeGprNVhaNVFkR2NWVzdP?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWt0azgxWWxoajY3YkZTTE1ySXdwVzRHb2RIdU5yLVNKSTVQMUk0SG1LNGxORUJ2eUhReGgwNVg0QUxpSHVGTVl5R3FOT3A5S0pIWkhVYi0zZ1hmdjNyaHNtRUhiTXhSQmpVZXkzSGhJWVN4QzVSOTNuYlBseEptMEVVNU4tS2ZfaE5zTWZza3RxclJYRlF3dHhxZ0FoeHlBSnVQNkx1eV9zNXlNbk9zdWV0cDYzNDJ6bDhEdmRQU1FmeGprNVhaNVFkR2NWVzdP?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldH
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
----
-
-### [Lebanon: Traffic paralysis and protests by Hezbollah supporters in Beirut and the Bekaa Valley - صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
-
----
-
-### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
-
----
-
-### [Bristol Palin Shares New Video of Her ‘Jacked Up’ Facial Paralysis - The Daily Beast](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHZJOFNybHF5MGZlYm5teXVQUTBzblBYZ1FPRTc0dmtGcmY1NGQ5c2QwTUxpd0l6dmZZYjZsNmx2a0NlU1JGNjRIQk5EM2N2MGF3a2hnSmoyd2FFZkppdkVuY1F4NkU0TTYyVThzUlBsZ1J4TnA2Mk5pVmU2YmpRM0REZFJqQ3FMeUYyeE9sbkhOdlFENnR1akh3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Daily Beast](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHZJOFNybHF5MGZlYm5teXVQUTBzblBYZ1FPRTc0dmtGcmY1NGQ5c2QwTUxpd0l6dmZZYjZsNmx2a0NlU1JGNjRIQk5EM2N2MGF3a2hnSmoyd2FFZkppdkVuY1F4NkU0TTYyVThzUlBsZ1J4TnA2Mk5pVmU2YmpRM0REZFJqQ3FMeUYyeE9sbkhOdlFENnR1akh3?oc=5)
 
 ---
 

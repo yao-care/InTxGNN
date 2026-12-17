@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [The Global OTC Sleep Aids Medication Market Is Projected to Grow at a 7.8% CAGR Throughout the Forecast Period - EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+---
 
 ### [Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt - NASA Science (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2ZZUjlHNkdMakNGRVBhT0NSTTFoNzA0OHQ1aElJTHNBU3dSRXR0N29pLU14SGRBSURQTlVleGpER0FTMjFmWjNTWlpzaWtwb1ZNU0wybk93UThiUjU5ZUdvY2lraDdkYWRLQjlSYkdEb3l2c09NUFhzall3RXFJVmE5UXh2eVR5d09SaFYxVndLdC1TMnUzRUZYNUVlWURKU2daNXA5eWNYOS01MzU3RXEyYzRDdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primidone. 3 predicted indications."
 permalink: /news/primidone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Primidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Primidone?">
-<strong>Primidone</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Primidone</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <p><a href="{{ '/drugs/primidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [IISc scientists find potential epilepsy treatment using pomegranate compound - Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
+
+---
+
+### [Enough iron, but anaemic: ICMR-NIN studies Hyderabad pregnant women, challenges one-size-fits-all approach - The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">fits</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
 
 ---
 
