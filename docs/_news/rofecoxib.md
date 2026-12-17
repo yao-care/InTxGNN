@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 
 ## Related News (50)
 
+### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRDkyS0d6UTluYnpqb3N2ZDl1VnZGQ1ZFX0poX2RHVi1WTzUyd1pobnJkVWNidHVXUmRCTy1RQjFpVzhxam1FTmY5NVUzQkkyZzRTNkhyWk8zYUVuVDRYSGZCQU5PS2N6MXNwblJxbzN2MktsUTNGOUV1b1VqVHJHWUZXbXowZkwtV0tadDFtMFMyTGEyX1dCTEVXWlFicU5fbE9oSkstS2pzNklTWGpWeTlzUTdZMjFvTW5ZejdrbGdBT3lYNzNjYlFiSEdGVDI0Q0E2c3YtRDduVno1?oc=5)
+
+---
+
 ### [Patients seek reliable evidence and safety checks for repurposed osteoarthritis drugs](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
@@ -70,6 +80,26 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
+
+---
+
+### [5 tips: Optimizing glucocorticoid use in rheumatoid arthritis - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
+
+---
+
+### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa
 <span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjJXQV9BdGoyZW1qUkxsV2c4Unk4ZTFCN1BPbUFSTzVtM3k3aVBzU3FaZW5teGdfRm5UamNQNXZ5ZzFOVGE1b1ZpZW00UHg1eURINEhDcTNRQ1pzYTNpTlVwWE5DUmYtTkk4ZFQyUG5QNFhuQXdTRF93MjJsaU9SZnJIaUZMRzR6WEVYN1hVcXFJb1JoZHlhZ1F3a0U2RkRPdnZQN2czMk80ZWJsVDZ2MlNKUDJZMHFLNHRKdDJWVHhKV2hnUlVJ0gHbAUFVX3lxTE1OenVQSjc3bWp0Q3R0Mm1IUFNUSkowOF82Rjl6TmpnNUlfdlBxWjdmYmlxRXZMRWRCd1FVSkc4c3p5OURGcUwxbEpkakNYYmY1SDN1clh0VnZJcERXbGpnVENueV9kekctYUJBbGxLdnBwTTlIZWYwMmh2a0oxaWY1V3V3b0haS1BhUzlRcG9PcmJhM2pDVmtTcDZfSmJ4cWZoNHc3cF91Z2VXM3FWVEozSjVTNEVOUGhja3BWOGRrUC1yS2FnallJemloU2Y5OFpHQ05mWFN3dWZyQQ?oc=5)
-
----
-
-### [Migraine Plus Smoking Tied to Higher Stroke Risk in Women](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnZOVzB4bU1NYzc3R250MkJHc1JEUVRvQjdiNk0tR3BKcG4yZDZxWHA3RU42UHJFUUFQb3J6bGowc2tIVlE4SVlFRC1xQjFObTJzbWo1cE9DekpNRmhsZVJ2VkVuVk9oSGZWRi1WNy1SSVNxSU1BV05OckdTRHVwZmdONlVJa01KNzB3dGt2VjZtenVVTDhsTzlBUnBjT3lLbkNEMFFpV2FZNXhtZWc?oc=5)
-
-2026-11-23 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnZOVzB4bU1NYzc3R250MkJHc1JEUVRvQjdiNk0tR3BKcG4yZDZxWHA3RU42UHJFUUFQb3J6bGowc2tIVlE4SVlFRC1xQjFObTJzbWo1cE9DekpNRmhsZVJ2VkVuVk9oSGZWRi1WNy1SSVNxSU1BV05OckdTRHVwZmdONlVJa01KNzB3dGt2VjZtenVVTDhsTzlBUnBjT3lLbkNEMFFpV2FZNXhtZWc?oc=5)
-
----
-
-### [Rheumatoid Arthritis Takes a Psychological Toll Beyond Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
-2026-11-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
----
-
-### [Cochrane review challenges benefits of turmeric supplements for knee osteoarthritis](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication; “osteoarthritis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
 
 ---
 

@@ -64,6 +64,16 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB
 
 ---
 
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
 ### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">parkinson's</span>
@@ -531,16 +541,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVJZeFR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZZ21ZOWFsOFdlckVueDJyODQwS01ZVldFUU44Zk1CSkg5UnlvRGU0N3NfaXBwMGZoM1ExTjd6NGdHQ21aV3ktRy1FejhmbmxhZTgyNS1qcm9iTWpmX1RWbUtwUdIBXEFVX3lxTFB2RE5mUGg2T0RjOVgxa1JnQjF0QW1hZ25xem9MclU1c1AzS25OeWxRakRVbkFPd1JqcUN2dnBNZzUxN3MteGZzb01pWGV3ajhLb3F4NXpqcDZfY0pm?oc=5)
-
----
-
-### [3 Unnoticed Ways Girls May ‘Mask’ ADHD In School - HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
 
 ---
 

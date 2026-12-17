@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hyaluronidase. 10 predicted indications."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Hyaluronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Hyaluronidase?">
-<strong>Hyaluronidase</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Hyaluronidase</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Study Looks at Prevalence of Diabetic Retinopathy Assessment - Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
 
@@ -201,16 +201,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
-
----
-
-### [Barraquer Eye Hospital UAE Offers Complimentary Retinal Screenings to Mark World Diabetes Day](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
-
-2026-11-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
-
-Source: [Zawya](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlM1MWlyamthTDBTZ20zU2tZS2VvT2ZDSVhWTS1qZzZBVnFxYi0weWs1SkFyWkNaVU94TF93bWo4VHBGX2NQTXhObEJCZUtFbTQzbnRPNUZuTzh2ampHMGh5Z0dWVjc0SGdtR2pjV2lQb2V4SzVqbGNQcWpBU1ZRVUY3aVV5M0VmMlpoWndOX3VMQmh4eUwtd3l5VV9WYUNtQmctdGdIYm1tYkNVTkUzaEZNN0M2cEJDRWJNZWZIRGxRMlB3ODlBNWRkRHhBN3BIRThvcFdaQ3VQS2pYTS1PaE52MURzNGhmRS1v?oc=5)
 
 ---
 

@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -138,6 +138,16 @@ Source: [WQAD](https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0pCMUxPc0dJ
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [Richard's Recovery From Respiratory Failure and Traumatic Brain Injury - Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
+
+2026-12-15 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
 
 ---
 
@@ -288,6 +298,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRG
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
+
+---
+
+### [How Shaina Rainford's Hair Loss Nightmare Inspired Bask & Lather](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [MadameNoire](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [European Society of Cardiology](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
-
----
-
-### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
-
----
-
-### [An electric comb could help reverse baldness. It has outperformed minoxidil in mice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
-2026-12-04 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
 
 ---
 

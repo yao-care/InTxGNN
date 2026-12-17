@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Effects of functional training on motor function in individuals with chronic schizophrenia: a randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
+
+---
+
+### [New approaches to treatments for schizophrenia considered in the 2026 Hodge Public Lecture - Cardiff University](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3kxZEE4WndiSEVFWXZwQUNYV0NtNzZTM3ZxVTNwS2QyeFNqSDFKWTBVdmwwUWlfQzRUVk1IaGpTT2hWdUVIWTlFdnc2Z2J1X0JvN2p2VjlRdEs5N2dqMkgyNXJJX1RXYzhfVXVnYVJxMzhQQTlOQVJ3ZEstMThBVS1IOVBWeTdsS0VMenFZSFJhdWloa3R0SHdtaDZ2Wjg1VFpVRUJMcVVaT1NURThIX3Z2RTFDeFFBSkdVX0IwOHRpc2tlWm9scEdROHZ5RVk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Cardiff University](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3kxZEE4WndiSEVFWXZwQUNYV0NtNzZTM3ZxVTNwS2QyeFNqSDFKWTBVdmwwUWlfQzRUVk1IaGpTT2hWdUVIWTlFdnc2Z2J1X0JvN2p2VjlRdEs5N2dqMkgyNXJJX1RXYzhfVXVnYVJxMzhQQTlOQVJ3ZEstMThBVS1IOVBWeTdsS0VMenFZSFJhdWloa3R0SHdtaDZ2Wjg1VFpVRUJMcVVaT1NURThIX3Z2RTFDeFFBSkdVX0IwOHRpc2tlWm9scEdROHZ5RVk?oc=5)
+
+---
+
+### [Wayne County triple homicide suspect’s competency called into question due to schizophrenia, ‘delusional beliefs’ - ABC4 Utah](https://news.google.com/rss/articles/CBMigwJBVV95cUxNampsdHZsTmRMUk1jUzkyTHB3QUpKc1VHdTJ2NFVicFMwa01RZFA4bExCczlLTkRQZzZjTzJJN093Z0hLdjJLTXNLc0dvUjZuNmlQTHM4QUUyckRLYzJETVlIc0trR3pORnFpREFKbTNaQU8xVGhRU3lEVVc3TGE3T2x2QXMwYmFXbzZXMGZheVBqcnd2TmI1aGU4a0tIU3d0WnI5VVVZMDhWb1pWaU5aU3RnZnJfcmRyRnZwYUozRzhVb05jNmUxQ0FJMHNDaXBjc09JYVRFRUplVEt1cW05LUZfc1Btbld6MGpya1EtQlVvTmF3bnVFVV9VTGRFb2xtYXdN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [ABC4 Utah](https://news.google.com/rss/articles/CBMigwJBVV95cUxNampsdHZsTmRMUk1jUzkyTHB3QUpKc1VHdTJ2NFVicFMwa01RZFA4bExCczlLTkRQZzZjTzJJN093Z0hLdjJLTXNLc0dvUjZuNmlQTHM4QUUyckRLYzJETVlIc0trR3pORnFpREFKbTNaQU8xVGhRU3lEVVc3TGE3T2x2QXMwYmFXbzZXMGZheVBqcnd2TmI1aGU4a0tIU3d0WnI5VVVZMDhWb1pWaU5aU3RnZnJfcmRyRnZwYUozRzhVb05jNmUxQ0FJMHNDaXBjc09JYVRFRUplVEt1cW05LUZfc1Btbld6MGpya1EtQlVvTmF3bnVFVV9VTGRFb2xtYXdN?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTZJWkNrbnF0QnViWTBnNkF4TzdfV0xhYnByd1BGeGFLZUNDYnpoQXA0Mi1hLUpicHlwVWYxSlNNdTNMb2FwSjhPYTA4YllfelFWRzlYZ0pKTm9xLWp1djFieGhaNXFVbjFjNHd6OExOYWNsMFo4MmdxQWV0b1R3dUYwVTM0RDNpQ0MwWlV3?oc=5)
+
+---
+
+### [Navigating schizophrenia with Johnny Crowder | Bloom](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2S2VLYy1mM0o1RVJOMklxMldLNFd0eUNDWVRDUFNnR3o2bXFEaThCaEtRLXBVZXBvTjZPck1vNWRidjMwZ3llb1FQWUs2cjg0M3MyeUFCYUtBTER6b1J2NkRtVlNhNWF6SXp3SElvTkRydFh6d25qZWo1RUNmY0dGWFZ6RXJQcEQ?oc=5)
+
+---
+
+### [Murder accused ‘unequivocally’ suffering from schizophrenia when he stabbed his stepfather 18 times, court hears - Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+---
 
 ### [Peter Lovatt: Ten Weeks of Improvised Dance Sharpened Thinking in Parkinson's Patients, and the Effect Outlasted the Classes - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
 

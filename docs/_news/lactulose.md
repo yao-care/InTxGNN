@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Kidney Stone Recurrence Linked to Modest Urine Volume Increases](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
+
+---
+
+### [High-Protein Diets and Kidney Stone Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+---
 
 ### [Ozempic teeth: Do game-changing weight-loss and diabetes drugs come at a cost to oral health? - The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
 

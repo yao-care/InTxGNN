@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Dilli Ki Sardi Is Here! Chilly Morning, Foggy Roads And A Full-On Winter Feel - Times Now](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMHFHQzVWSUZONVdVOXFFZnVHNEV3UGVoaGVuNkFZUG1DTHByc2g2ZXF6Y1RCdkhGWjZadjM4SE5hbzlObW1ya09UdXVia2NNd2otQS1GbU5aQXJ4QjB5MklERGR0Y1c5S2FZcEFld3ZuemhTWEFCM3ZMV09qOGZVOTVoeXhhSWkxSWt4UG1EMVdhNExPRVJDa0x4bzZydURUOGYtcEJSdmZVWFpXS2ZKbEFoUXlnLTFyampzc1lfdHd4ZjVxXzZZ0gHMAUFVX3lxTE9zRk1MalR5UXUwemVpQnE3VUh2bkszSGQ0WnlLeE5xTzB3NmhYRUU2N0x6WnRkYXNqVkJIdGZ4WnFycVRtdmlmbVBsekJWanNhQzdfQmM4aFZiV2pJTmpTYUljWEMxbzFxZ1g1aVVGZ2JTVTZFMHN2REFjV1RnWDdBX2puTExGd1pSLVQ4bDFycWVXeEd3R2lXbG1LN1ZSWTBTcnR6bXR6bmdkeFRiTFVNN3RpNmFLWjVENC16RHF5QjVjRklSS3VkMDdVaQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sardi</span>
+
+<span class="news-basis">Link: “sardi” → predicted indication “common cold” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMHFHQzVWSUZONVdVOXFFZnVHNEV3UGVoaGVuNkFZUG1DTHByc2g2ZXF6Y1RCdkhGWjZadjM4SE5hbzlObW1ya09UdXVia2NNd2otQS1GbU5aQXJ4QjB5MklERGR0Y1c5S2FZcEFld3ZuemhTWEFCM3ZMV09qOGZVOTVoeXhhSWkxSWt4UG1EMVdhNExPRVJDa0x4bzZydURUOGYtcEJSdmZVWFpXS2ZKbEFoUXlnLTFyampzc1lfdHd4ZjVxXzZZ0gHMAUFVX3lxTE9zRk1MalR5UXUwemVpQnE3VUh2bkszSGQ0WnlLeE5xTzB3NmhYRUU2N0x6WnRkYXNqVkJIdGZ4WnFycVRtdmlmbVBsekJWanNhQzdfQmM4aFZiV2pJTmpTYUljWEMxbzFxZ1g1aVVGZ2JTVTZFMHN2REFjV1RnWDdBX2puTExGd1pSLVQ4bDFycWVXeEd3R2lXbG1LN1ZSWTBTcnR6bXR6bmdkeFRiTFVNN3RpNmFLWjVENC16RHF5QjVjRklSS3VkMDdVaQ?oc=5)
+
+---
 
 ### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
+
+### [A Michelin-Starred Christmas: Chef Antonello Sardi's Spaghetti Gentile - Food & Beverage Magazine](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXNFOWFKREtjZDFITHhRWkpRS0Z1VEdlNktRZF9sdnYwZzhBY2JxTTB0QWJ4ek0yeDcxcmU2UlNJXzhQVWJxU2hTaWtESjcwNlhlREdXNzVQZTVLVFlBSWxzd3lERC15THhLZWZJNkU1dHhERmlXaDBDbjlGaDI4RGVkUGk0LUhGM2d4MFpNNVRKdGI1VlhWQzlEUDk0cTRE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sardi</span>
+
+<span class="news-basis">Link: “sardi” → predicted indication “common cold” (L5)</span>
+
+Source: [Food & Beverage Magazine](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXNFOWFKREtjZDFITHhRWkpRS0Z1VEdlNktRZF9sdnYwZzhBY2JxTTB0QWJ4ek0yeDcxcmU2UlNJXzhQVWJxU2hTaWtESjcwNlhlREdXNzVQZTVLVFlBSWxzd3lERC15THhLZWZJNkU1dHhERmlXaDBDbjlGaDI4RGVkUGk0LUhGM2d4MFpNNVRKdGI1VlhWQzlEUDk0cTRE?oc=5)
 
 ---
 

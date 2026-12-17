@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
 ### [Indigestion or a Heart Attack? The Christmas Warning Signs Not to Sit Through - Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
@@ -49,6 +59,36 @@ Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX
 
 ---
 
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
 ### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span>
@@ -56,6 +96,26 @@ Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
 
 ---
 
@@ -126,6 +186,16 @@ Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Asia News Network](https://news.google.com/rss/articles/CBMitAFBVV95cUxPelVNeE5oRnh1ak1OYlJfZkFUOHJyYkh5YWFmT3NyemFLV25nWjdraVlqX0daVkJHbHdZWDd4c1YzV05sbXJXTzJNWEdxb01BZkl1Z2hYaE90OEE3Uk9xbnQ2aFd5YVYtZGd6Tnl1djVFcjk4RE83aVEweXp1MWQ2TXJxUkZQQXJjM2xOSkEteEctdlFsSm1DZkhxVlpHM0hSTjhGTlpiZ3VKdjFPME1XRjRfdjc?oc=5)
+
+---
+
+### [Livingstone's Recovery From COVID-19, Sepsis, and Heart Attack - Kindred Hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnZ6SS1jVXNtM3VWajRmZ0Q5d3YtRXVtNU42RjAwTmh0b3VIc3BQR3pPNk5lQ1FTakJua1RnSFVEY3FuQ3dDZ1ZJQ2xIT2JlNDJOeDJfdmd5MV9OTFRGbFE0YmttQkMxVV91REZKdUtRTkpoQl9INy1KNUpQMS1BYlBZaDN5bFNKcUZ5ODk2ZHNUeklxM0ZmSTc4WVNOZ1YtcTBDT0pPQ3ZDZWs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnZ6SS1jVXNtM3VWajRmZ0Q5d3YtRXVtNU42RjAwTmh0b3VIc3BQR3pPNk5lQ1FTakJua1RnSFVEY3FuQ3dDZ1ZJQ2xIT2JlNDJOeDJfdmd5MV9OTFRGbFE0YmttQkMxVV91REZKdUtRTkpoQl9INy1KNUpQMS1BYlBZaDN5bFNKcUZ5ODk2ZHNUeklxM0ZmSTc4WVNOZ1YtcTBDT0pPQ3ZDZWs?oc=5)
 
 ---
 
@@ -466,76 +536,6 @@ Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiq
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Above the Law](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSzJrTUVqYnNiMVlJd0ZYcGFDWW9BSVR2Y0NsUFFUaHBfbEVIMjg5R3FyVU14MjVXLS0xdDBZY00zMXY1MlpkbVJzSWZWMjFISmQ2Rk1MbC1wMGhSRW1DNU82OW5qaklBWVdCMkRiZkN4RWEzU3d4dGlWUVhrajJKRkg3RWhxeTc4M2Y5Y2RQcEhJc3lON2FRalQ5dlNPWS1DcFZBZkdpM3RLZVg3a3dXOXpNRHRYTXJWMjViS0dIeTAyU2pxMFEw?oc=5)
-
----
-
-### [A cardiologist named the greens that can protect arteries from blockages and reduce the risk of a heart attack](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG1RalJ6R3VpdVJOUVp1cVpNb1hQVkdhU1VTYnMzU2NEdURLRkcxY0I0N0ZBRVJZMW53S1M5dE9aVHZrSWRkdk5vSkJwTzJYQlRsanNCYkFOTHFxZDNaTkxUUWFuR2dnVTJVUmlXamZmVzIwV3d2Mk9RR182dzN3bDRyNDBjdDJCQmpNZ3JoYlAwRkwxVHY3elpnRC1KYk0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeG1RalJ6R3VpdVJOUVp1cVpNb1hQVkdhU1VTYnMzU2NEdURLRkcxY0I0N0ZBRVJZMW53S1M5dE9aVHZrSWRkdk5vSkJwTzJYQlRsanNCYkFOTHFxZDNaTkxUUWFuR2dnVTJVUmlXamZmVzIwV3d2Mk9RR182dzN3bDRyNDBjdDJCQmpNZ3JoYlAwRkwxVHY3elpnRC1KYk0?oc=5)
-
----
-
-### [He had a heart attack on the field! Christian Eriksen has bid farewell to the green pitches.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1VSR3ZfdDVmNmZXZ0k3NzZQMXlrUmRvN3ZHWDlsbGdROGhqY3B4XzVqV0hHRERfZzJ1bE5wZEhSWFVFT2RNY3FKcXo4QkY0bEN1TUhESzBybENoYWZ3QnRGNGwwVVRDMFNJd2FXZl9xcWtNUEhxOVVuSFJjbmgzTTZTYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Haberler.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1VSR3ZfdDVmNmZXZ0k3NzZQMXlrUmRvN3ZHWDlsbGdROGhqY3B4XzVqV0hHRERfZzJ1bE5wZEhSWFVFT2RNY3FKcXo4QkY0bEN1TUhESzBybENoYWZ3QnRGNGwwVVRDMFNJd2FXZl9xcWtNUEhxOVVuSFJjbmgzTTZTYw?oc=5)
-
----
-
-### [High blood pressure rewires immune system, increasing heart disease risk](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [BGNES](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5) · [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Senior journalist Shashi Shekhar dies of heart attack in Ranchi - The Pioneer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1pqUml5U0xaSVBrUGVUM1pUb19RVjBrdGVFS3hMSVRIZWRuOFoyR3lEMGxKc2s2eDJQSllyTGc4T1BWMWcwN1dZUDR2dGZYajR3VHBjZ1VCTnpYTEU2VzJENmw5RnozandMMFc5ZDNlYUFscWpZcFRZWmY0NHZsT1RUYUl2N09BMG15ZXlMV1N6c0dURHFERVB30gGnAUFVX3lxTE1ralp6cmk3WVhqVUpYVE1PbW1CTDBpeHpVZTk5SnpkZUQ1Rzh0dDJ1QXlWRUtCeFpOUVVQbXc4Ym1NQmFsS3hhbmE1WFN0SkZpZGJWaXJEVTNDMFB2X3pyZHpGRVp5ZFFwSGNvWmVqS08wajlSdVVXYkRpY1lhekRCVHFVWWN6SExKNHFsMGNJdFo0UUdvbENXSUpnNExJVklmeWp1SFpV?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [The Pioneer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1pqUml5U0xaSVBrUGVUM1pUb19RVjBrdGVFS3hMSVRIZWRuOFoyR3lEMGxKc2s2eDJQSllyTGc4T1BWMWcwN1dZUDR2dGZYajR3VHBjZ1VCTnpYTEU2VzJENmw5RnozandMMFc5ZDNlYUFscWpZcFRZWmY0NHZsT1RUYUl2N09BMG15ZXlMV1N6c0dURHFERVB30gGnAUFVX3lxTE1ralp6cmk3WVhqVUpYVE1PbW1CTDBpeHpVZTk5SnpkZUQ1Rzh0dDJ1QXlWRUtCeFpOUVVQbXc4Ym1NQmFsS3hhbmE1WFN0SkZpZGJWaXJEVTNDMFB2X3pyZHpGRVp5ZFFwSGNvWmVqS08wajlSdVVXYkRpY1lhekRCVHFVWWN6SExKNHFsMGNJdFo0UUdvbENXSUpnNExJVklmeWp1SFpV?oc=5)
-
----
-
-### [Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Advancing a nationwide system of care for stroke, heart attack in Saudi Arabia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
-
----
-
-### [Jon May Obituary: Waconia Man Dies Aged 41 After Heart Attack](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSllwc3RmakNFT0ExX0dVaElMcWgyTzNkQkhrcmlUbHk1TW90VnZ4MG5lbkZsbVliOFByWU1wV0tUNzRicjZ4aVRWNnVIRExZR3RWalhDelhUYWJXekY0S1lLU1hRa2cxTHVkdTJhR0g1YmlGZGpmdnA0U25Cc2RqZ2Z6YjVsTWxTeE1VdXVGYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSllwc3RmakNFT0ExX0dVaElMcWgyTzNkQkhrcmlUbHk1TW90VnZ4MG5lbkZsbVliOFByWU1wV0tUNzRicjZ4aVRWNnVIRExZR3RWalhDelhUYWJXekY0S1lLU1hRa2cxTHVkdTJhR0g1YmlGZGpmdnA0U25Cc2RqZ2Z6YjVsTWxTeE1VdXVGYw?oc=5)
 
 ---
 

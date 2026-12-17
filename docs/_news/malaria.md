@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 37 articles, 4 related drugs."
+description: "Health news about malaria. 38 articles, 4 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>37 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,21 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
 
 2026-12-17
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
+
+---
+
+### [Bhutan certified malaria-free by WHO - Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
+
+2026-12-16
+
+Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
 
 ---
 

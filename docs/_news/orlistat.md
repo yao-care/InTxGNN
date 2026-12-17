@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 
 ## Related News (42)
 
+### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+---
+
 ### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -442,16 +452,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZm
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJxek1WNWZQV1I3TUh1MFdTbzZZM3h1M1lBRklwZnc4NzRfa2lMeDd0MllfM1dwQkdwRlZ1VTRlNFZVUU9SZktrOUl5MDM2bkR4QjdYTGo2MFVFUFgwSm1JZm9idzNPeWhhdy1SeTI4T3EweXFfVlk1dGtjSUp3dUlfeGFSU0F2Q0Mya2kxMVRSQ2pXcVF3?oc=5)
-
----
-
-### [Investigational retatrutide reduced knee osteoarthritis pain and body weight versus placebo in adults with obesity - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUxQb254MjBrNV9jUlFGcTd2NTNPZ0VKb2Z5RUJ4NVVubmRMLTZZWlRDVDJfUnRXMF92UkJoREZtSndOUDV1N19XMW03amlPM0NxRzQzdFhKbXJvRnRlb0d3ZHlYbkJqMXdmUVZIY3Vvb3czbnR2N1RoZGpxdGt3a3o1N0dhdUZGbEpEcWlHZ3hhYUhvY2tsRDNSaXU1N2pkSkswU3Jxdno5dkdiM2xaNWIwckstcnlTeWR0djZwdnVDY0pjTjk0R0pFcXE0WnJVZkxfUkFJSEs2dE5LZzRPcA?oc=5)
-
-2026-11-17 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUxQb254MjBrNV9jUlFGcTd2NTNPZ0VKb2Z5RUJ4NVVubmRMLTZZWlRDVDJfUnRXMF92UkJoREZtSndOUDV1N19XMW03amlPM0NxRzQzdFhKbXJvRnRlb0d3ZHlYbkJqMXdmUVZIY3Vvb3czbnR2N1RoZGpxdGt3a3o1N0dhdUZGbEpEcWlHZ3hhYUhvY2tsRDNSaXU1N2pkSkswU3Jxdno5dkdiM2xaNWIwckstcnlTeWR0djZwdnVDY0pjTjk0R0pFcXE0WnJVZkxfUkFJSEs2dE5LZzRPcA?oc=5)
 
 ---
 

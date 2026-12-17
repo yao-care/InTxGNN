@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Novel chalcone/cyanopyridine tethered urea fragment as anti-proliferative agents via tyrosine kinase inhibitors](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NEoyZXVQNXZuLWVCazg3NmhWTjdvXzlGemhWU0ZyZnVoZXEzNllvRXlJWEpoTWcyaTZDdTBhUzJGYklLVHUwZ19CUTdJNUt3VGduM0RjZ2VONGFlWFAw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Tyrosine</span>
+
+<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NEoyZXVQNXZuLWVCazg3NmhWTjdvXzlGemhWU0ZyZnVoZXEzNllvRXlJWEpoTWcyaTZDdTBhUzJGYklLVHUwZ19CUTdJNUt3VGduM0RjZ2VONGFlWFAw?oc=5)
+
+---
 
 ### [POTS Abdominal Pain Study Finds No Biochemical Evidence of AHP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
 

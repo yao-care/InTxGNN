@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Evogliptin with the latest h
 
 ## Related News (50)
 
+### [Low Levels of a Common Mineral Tied to Clots in Diabetes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMElrOElhU2p4UXo2Z3pLODRyb0tWelJuakZXZVFNMjZqZU96Rzk1eVEwNldGUl95UWl1OGM2UlBINHdmUUxqcl9ZU2dMTEpEdGtYZlBtR19MbFgzX0tDeTc0VkN1NGFHZG9fSldkVEFySFlFYnQwSUtpQ1lYZzZJLWJ3RFUzVE1OSGpHYWZ2Zl9fVzVGQVpTSk9vSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMElrOElhU2p4UXo2Z3pLODRyb0tWelJuakZXZVFNMjZqZU96Rzk1eVEwNldGUl95UWl1OGM2UlBINHdmUUxqcl9ZU2dMTEpEdGtYZlBtR19MbFgzX0tDeTc0VkN1NGFHZG9fSldkVEFySFlFYnQwSUtpQ1lYZzZJLWJ3RFUzVE1OSGpHYWZ2Zl9fVzVGQVpTSk9vSQ?oc=5)
+
+---
+
+### [Metabolic surgery: an underrepresented component of type 2 diabetes mellitus management](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWkNrT1ZUTnRRbUthcEpITWJpekZPUTdYS2NfN2hzMVJfWFdkaEFPRkYydFFraDVZdVcwaW9Bd2RMYWM1bGZmcTBtMGZleWtUemszMVlHb2c2bm8xLTFV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
+
+<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWkNrT1ZUTnRRbUthcEpITWJpekZPUTdYS2NfN2hzMVJfWFdkaEFPRkYydFFraDVZdVcwaW9Bd2RMYWM1bGZmcTBtMGZleWtUemszMVlHb2c2bm8xLTFV?oc=5)
+
+---
+
+### [He Died Less Than Four Months After June — Johnny Cash Cause of Death: The Diabetes Complications Confirmed in Nashville](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0FzTnRmNEFDVnNmcVNOMmdMWF9iQWlHZklYanoyUDNLSGpNbWZqMFBkM0kwa2I5SG5KR2JDbnZldDlremxldGFZSjc5aXlyeXFsME16N3RZdi1nUjNWVEJrcXk0b0JwYUpHSy1lbEExUXVUZFRWampmTW1QcERGcDgxYVVTZzgwTG5sc1ZzLWFjOVJ5T01vVjVxczIwcWhlUlZZRV9OMWpwdDM4OW1hYnhCSlgwbzFMWkVZZXd0LVA0c1hkdklqRm5nVXBOWnpTZjBzYkNRNnphQ3M?oc=5)
+
+---
+
+### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+---
+
 ### [Obesity may increase the risk of the most common type of stomach cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -46,6 +86,16 @@ This page combines the AI-predicted indications for Evogliptin with the latest h
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+---
+
+### [Rethinking Metabolic Liver Disease: Interview with Zobair Younossi](https://news.google.com/rss/articles/CBMitgFBVV95cUxOelNyTGx6OFh4MDJ2M0Zza0x4ZHB5N1NFcW5VZ29JMDJwSTlGX01heV80UkRVWnlhMDkxRVlIOThuNVI3aVZqSnNMVDZqaEdmSWhhSXlYNVVWdEx0Vm9meVJDOHkxdFlQREJibFctVVAxbS1BUGpIbXZpNW1VV3BXYVJHS1dTdDNrdHlnakxEd2dqQ2YtX2U5cFh2dWJpZnFObkJjcnA0bElkb3BjRFAyUFBxYTM1QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxOelNyTGx6OFh4MDJ2M0Zza0x4ZHB5N1NFcW5VZ29JMDJwSTlGX01heV80UkRVWnlhMDkxRVlIOThuNVI3aVZqSnNMVDZqaEdmSWhhSXlYNVVWdEx0Vm9meVJDOHkxdFlQREJibFctVVAxbS1BUGpIbXZpNW1VV3BXYVJHS1dTdDNrdHlnakxEd2dqQ2YtX2U5cFh2dWJpZnFObkJjcnA0bElkb3BjRFAyUFBxYTM1QQ?oc=5)
 
 ---
 
@@ -136,6 +186,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPWllod1BnRE
 <span class="news-basis">Link: “diabetes mellitus” → original (approved) indication</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSzJTaUsxa19heWg5SjhQWUJyMi1yb1k4cmpibHdjY1lFRzBfeGtBQk03MnNWc2lMV3FZTE53V2RFZkJTQW5sOHNkRWVmOGVjaW1PVlNsNVRhUGlmbUlwd3Y0elVGWGlLRzlrdG9XNlNlUlhIYWNDS3Uwb1pQSm8?oc=5)
+
+---
+
+### [Diabetes control: Secret sugar gate in muscle](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFR0dWJEdHRPWDJGUHlCT2FDWDBjd1lSOVdqTkttR2REenFJeDhnbkl6TTRzNl9ZeU83SEZKSE9zQThFUUlUbVU5YnZjeVhCZ0R3LWpCVVRXdjlTMUM1WjQzRmVCY0RDY1VsbnozRmZleVJfbHI4Mk9UaHJjMndpZHJiaHlwdE9fTlAxMEt1M0Rqajh1UGxNME93M1dRZWZpNGtzdTlkaWVac0xXZmp2UFVqQ19tQdIBvAFBVV95cUxORnRCV2ZjZzJfamJ3VTBWdGN2SXhWd2RaVGYwbG5hTjZKMmw5R1lWWkJUdHdhRFhsbUEzUEVxSDhMZF9sQjNtNWR1bGgwRHllYVUtcG5lRGc1RnlBRl9MZ3RvU2xTWWg3Y2ZPa1Z3dWtwMnFlUENzVVp4eHpRc2tMemE1Tm5HM1dZRE5fcldXbWI0SlFWd1VvR3lwQkE0bmEzY3FXOTJETUhRZDM2ZlhYanB0N1dmZ3d1MkczSw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFR0dWJEdHRPWDJGUHlCT2FDWDBjd1lSOVdqTkttR2REenFJeDhnbkl6TTRzNl9ZeU83SEZKSE9zQThFUUlUbVU5YnZjeVhCZ0R3LWpCVVRXdjlTMUM1WjQzRmVCY0RDY1VsbnozRmZleVJfbHI4Mk9UaHJjMndpZHJiaHlwdE9fTlAxMEt1M0Rqajh1UGxNME93M1dRZWZpNGtzdTlkaWVac0xXZmp2UFVqQ19tQdIBvAFBVV95cUxORnRCV2ZjZzJfamJ3VTBWdGN2SXhWd2RaVGYwbG5hTjZKMmw5R1lWWkJUdHdhRFhsbUEzUEVxSDhMZF9sQjNtNWR1bGgwRHllYVUtcG5lRGc1RnlBRl9MZ3RvU2xTWWg3Y2ZPa1Z3dWtwMnFlUENzVVp4eHpRc2tMemE1Tm5HM1dZRE5fcldXbWI0SlFWd1VvR3lwQkE0bmEzY3FXOTJETUhRZDM2ZlhYanB0N1dmZ3d1MkczSw?oc=5)
 
 ---
 
@@ -476,66 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
-
----
-
-### [Taking GLP-1 drugs for diabetes? What happens if you get pregnant?](https://news.google.com/rss/articles/CBMisgFBVV95cUxONDN3cmlQZmlxR1RNSWNvWTF1Zk1xczlPUlZwYVVkTDZRVFA5N1JFVTgyWmtNcGt5R0RfeHdranFVYk01MVpfX1FNdlNLbzQ0aGtLYmhYR2NCUmN4Zk5vbjhmcVhoNzN5bFR0YjRUZUhLZXYzQnQ5T09VbVFOcHFUZTdZVDNBQ2lTaTBFdFVNZlVrNzR3alVuQVQ2XzZXUEpEalhEUFZqVEdTS3V3YlRsRTBB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxONDN3cmlQZmlxR1RNSWNvWTF1Zk1xczlPUlZwYVVkTDZRVFA5N1JFVTgyWmtNcGt5R0RfeHdranFVYk01MVpfX1FNdlNLbzQ0aGtLYmhYR2NCUmN4Zk5vbjhmcVhoNzN5bFR0YjRUZUhLZXYzQnQ5T09VbVFOcHFUZTdZVDNBQ2lTaTBFdFVNZlVrNzR3alVuQVQ2XzZXUEpEalhEUFZqVEdTS3V3YlRsRTBB?oc=5)
-
----
-
-### [Women are the biggest users of GLP-1 drugs, so why is research into their specific health needs lagging behind?](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpdElEaDFCVmtPbVY5cGpWOXhWZzRtRzRXY3J3VHpJRFNqcS1xaEl2Mld3RTgxYm1pRU52TmFJYmppQjVFTUR2Y2JITlluUHBtRmtlbmdKZmF0NDNwYmNJUmNMWFBza2x1WnVWSkl6UVBUd1BfTXYtTzhIVUpJT1FNa1lzSjNxUFlkY2RsUlo3WGktUTlxMEk0bHFSX0RCZTZCSmphWnpvMFdnLTg3S211VC1OS0pLa2Fac0p0ZnVTVFA3MERHUkNVVnVYS3VYdDc2dEh2TGNwdmpRRWZWYU1xR09qRHdzamwxeU5n?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2xpdElEaDFCVmtPbVY5cGpWOXhWZzRtRzRXY3J3VHpJRFNqcS1xaEl2Mld3RTgxYm1pRU52TmFJYmppQjVFTUR2Y2JITlluUHBtRmtlbmdKZmF0NDNwYmNJUmNMWFBza2x1WnVWSkl6UVBUd1BfTXYtTzhIVUpJT1FNa1lzSjNxUFlkY2RsUlo3WGktUTlxMEk0bHFSX0RCZTZCSmphWnpvMFdnLTg3S211VC1OS0pLa2Fac0p0ZnVTVFA3MERHUkNVVnVYS3VYdDc2dEh2TGNwdmpRRWZWYU1xR09qRHdzamwxeU5n?oc=5)
-
----
-
-### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
-
----
-
-### [Rising blood sugar over time may affect brain health in midlife - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2V2X1pnRDlmWE9rdUFmV2x0SVRWN0EzRjZIcHVFQnQwQmcxdjJGVmh0bXlieGE3R3RyQzI3SzFuX1ZQbTJNTHQzYXFodXZHRmw5cWlyVUtEOVYzbUttTEVyZHY5UnZYenlwZnltNXdVOFo4SGhzdURUbTVRYkRVOGR3U0QyNi1UWTVNOFVnYUtjVzlsWmdpWFI3eWJjUjlkc3hTeFJrY05uenp5bTFtbzR4NA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2V2X1pnRDlmWE9rdUFmV2x0SVRWN0EzRjZIcHVFQnQwQmcxdjJGVmh0bXlieGE3R3RyQzI3SzFuX1ZQbTJNTHQzYXFodXZHRmw5cWlyVUtEOVYzbUttTEVyZHY5UnZYenlwZnltNXdVOFo4SGhzdURUbTVRYkRVOGR3U0QyNi1UWTVNOFVnYUtjVzlsWmdpWFI3eWJjUjlkc3hTeFJrY05uenp5bTFtbzR4NA?oc=5)
-
----
-
-### [Are sugar-free foods really healthy? Why does informed consumer choice matter for better transparency](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWJldHowcGxNNEtDNmJNX1MtNmpVX05CS3RTcEJjQjh0XzR5ZmEyck1BMHZwMjBiY2ZxYnF0eElWWlcwTU5qTFVoQWZheE1fMzFkVTM5RDhnS211eXVjRi1sZXBBTl9rdGdLeGNJeUMxd0U3dFRrd2x3QVZ3eExCOWQwNDJLM0JGai0wQlYwODNxSGk2V3JBN3owaW9ITzlKMjE5bW42LWxLV0RIM2p5dzJkdGVlb3Ywc2E2eWVUZHZFYS1qQWJLR0otbjRfa2E2UTJwUi1DYWlYdmdzS3VIa2xwMNIB6AFBVV95cUxNWjJUZWdWeC0wUEZVSjgxWW5oc1pBMmVJcVJsSkpXTVA4RWlMQUk1TUtFbE8xZ3czeDVDblF5TWt6X1Vrd0h0NVkyWml5YmZ5eXk2dUh2cnJIenRSalgxUlJyUXoxd2NVZDhiQzFla0ZmZE8zVUM5a0pEQmNYN1BhMW9TRzV5WXNzU3l3bW4xWFZDREI0Q2ZVLXJkNEJDb0NFYzdHLXNtOGctX004R282U0M2cUxsVlcwb19la21QTkVDNGd3UWZLN2FuYkhqckhmOExQM3lsb0V3S09xcndwcnRCTzlwbzk2?oc=5)
-
-2026-12-09 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [WION](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWJldHowcGxNNEtDNmJNX1MtNmpVX05CS3RTcEJjQjh0XzR5ZmEyck1BMHZwMjBiY2ZxYnF0eElWWlcwTU5qTFVoQWZheE1fMzFkVTM5RDhnS211eXVjRi1sZXBBTl9rdGdLeGNJeUMxd0U3dFRrd2x3QVZ3eExCOWQwNDJLM0JGai0wQlYwODNxSGk2V3JBN3owaW9ITzlKMjE5bW42LWxLV0RIM2p5dzJkdGVlb3Ywc2E2eWVUZHZFYS1qQWJLR0otbjRfa2E2UTJwUi1DYWlYdmdzS3VIa2xwMNIB6AFBVV95cUxNWjJUZWdWeC0wUEZVSjgxWW5oc1pBMmVJcVJsSkpXTVA4RWlMQUk1TUtFbE8xZ3czeDVDblF5TWt6X1Vrd0h0NVkyWml5YmZ5eXk2dUh2cnJIenRSalgxUlJyUXoxd2NVZDhiQzFla0ZmZE8zVUM5a0pEQmNYN1BhMW9TRzV5WXNzU3l3bW4xWFZDREI0Q2ZVLXJkNEJDb0NFYzdHLXNtOGctX004R282U0M2cUxsVlcwb19la21QTkVDNGd3UWZLN2FuYkhqckhmOExQM3lsb0V3S09xcndwcnRCTzlwbzk2?oc=5)
-
----
-
-### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
 
 ---
 

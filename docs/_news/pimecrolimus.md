@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimecrolimus. 3 predicted indications."
 permalink: /news/pimecrolimus/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pimecrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>18 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
+
+---
 
 ### [Skin Atlas Reveals Why Eczema and Psoriasis Return](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnNPVnBmTUxheEhpQmxRdmtLb3g1VGtHYV9lSXhydGhHUDBtaks0dnF4MFV3YXMwTGxobldRQldPVWY0VkdxRmh6OHhVcEI3NjJLLUxDeVpDSHJuLWVHaFpHbkpXcW5BUG5UVEs0anpwYUJOZGlIVERseUtoZU51c1FXZGVNZlNXdjliX204Q3dhZXlJOWVvM0ZNZw?oc=5)
 

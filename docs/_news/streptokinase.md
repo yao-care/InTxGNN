@@ -49,6 +49,16 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YV
 
 ---
 
+### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+---
+
 ### [Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: study - The Hindu](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5tLU51YUEwQU90RTVDa0V4VmtDYTlzNDlScFFFX0JiYUhwSmJNVTZGMllnRm9GUDRETVd1azRoQ1VNRmFXSlhhXzFqdHpoM2pJVHVwSnRrUDZkZE9ubXhiRHhlM1lIUFhXbHFNSjAxVkEwcGZ2bGpFSE8waWQxalBGM0JWLU5WVHpSU1hVLWlJQWc5SEViSWhXU2pZNV9TRXQ1M19iSDE3cUxRN3dmTFlicmNsTWRod3pIZkJURmJmQXF6YS1reFZubTJpUzhtdGJiekp1Wl95XzlHUDV2UFBaSWZFb3F1WEJUb3hsMmJZ0gH7AUFVX3lxTE1JZEVRaVd0X2hIX3NwUk4yOFVSSVREZWFwV2s0bXJOYVNTTFBjOWpyalIxYlhtSmJpQnRaYmtyTjVpYmZkZDhPNUdZekVkSXNHR2FWWWpOWkJ4bDVjc2ZSc0x2Zld3cS1oLXlvcTZOOU1ON3NBZzdKX09OREJFVHZIMXZlNVV0b254eUNHbGNQZWhHY3RsaFF6cTBXZGZuV0hIa1cxZUxLMndJaXp3STZBVm1HQmlBbzZpdkpFYlNOUWJZbkJ3bDdkenlFNGFBdnJTemVENngwcjRNSENqYTdyOWlqdHBMNnlqeC1uQ1ZGN3dXdGF6X3JPdmdJ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart disease</span>
@@ -66,6 +76,16 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWQyV25KYkJxbHdmUGNWS291SmdhTzkzN2Rqb2VDRC15MFZ3aUJhRDhBM25IZVRwbGJ5WUxBZXdQOENaTnN1akpwZjBBdFc0N2huRU9JbFdaa004UUtTcUU2UDU2bzdzV3dJWkhxanNEdXdhS1RmZ3Rwck9WanRsSWk4VUZjUnc3Y0dDM3NXU1hUdlM0Tm1RSWVBaw?oc=5)
+
+---
+
+### [Rethinking Metabolic Liver Disease: Interview with Zobair Younossi](https://news.google.com/rss/articles/CBMitgFBVV95cUxOelNyTGx6OFh4MDJ2M0Zza0x4ZHB5N1NFcW5VZ29JMDJwSTlGX01heV80UkRVWnlhMDkxRVlIOThuNVI3aVZqSnNMVDZqaEdmSWhhSXlYNVVWdEx0Vm9meVJDOHkxdFlQREJibFctVVAxbS1BUGpIbXZpNW1VV3BXYVJHS1dTdDNrdHlnakxEd2dqQ2YtX2U5cFh2dWJpZnFObkJjcnA0bElkb3BjRFAyUFBxYTM1QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxOelNyTGx6OFh4MDJ2M0Zza0x4ZHB5N1NFcW5VZ29JMDJwSTlGX01heV80UkRVWnlhMDkxRVlIOThuNVI3aVZqSnNMVDZqaEdmSWhhSXlYNVVWdEx0Vm9meVJDOHkxdFlQREJibFctVVAxbS1BUGpIbXZpNW1VV3BXYVJHS1dTdDNrdHlnakxEd2dqQ2YtX2U5cFh2dWJpZnFObkJjcnA0bElkb3BjRFAyUFBxYTM1QQ?oc=5)
 
 ---
 
@@ -96,6 +116,16 @@ Source: [Research Horizons](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
+
+---
+
+### [Medical City Denton launches high-tech cardiovascular and critical care services - Community Impact Newspaper](https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1N1Y0FucERYXzBXMlVia01Yb1RKQnlRTDhWY1VzWnRmcGpsQjV0V2FJYjZwZFZ0d1Q1MkVWRVRHaDRESFRjQ2pwdmVQZllZMnRVUXRqbTNxN04yXzBhdUVpbmdFaHJLRFh5QTY3Tm1XWkk3cnRXUEtBMUswV0t4cjdJZGVmenR1S3pwd1pDUzlJQy1iTnZTNkg5aVJ6QjdJVlZYMTVpZ29hR2tXcUw2VjM1OThVek1VOU1GVnhoV0tWR0xoVnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Community Impact Newspaper](https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1N1Y0FucERYXzBXMlVia01Yb1RKQnlRTDhWY1VzWnRmcGpsQjV0V2FJYjZwZFZ0d1Q1MkVWRVRHaDRESFRjQ2pwdmVQZllZMnRVUXRqbTNxN04yXzBhdUVpbmdFaHJLRFh5QTY3Tm1XWkk3cnRXUEtBMUswV0t4cjdJZGVmenR1S3pwd1pDUzlJQy1iTnZTNkg5aVJ6QjdJVlZYMTVpZ29hR2tXcUw2VjM1OThVek1VOU1GVnhoV0tWR0xoVnc?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSk
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
-
----
-
-### [Oura joins ARPA-H project using AI for heart disease - MedTech Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [MedTech Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5)
-
----
-
-### [‘Rewired’ immunity raises heart disease risk even after treatment of hypertension](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
----
-
-### [Optimal cut-off values for lipid indices in predicting cardiovascular events: a 10-year cohort study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTXFmT2RUUlA5UTFTUEtabGlTZk5yU2xlaUJKLVRiZ2tEOUJTQ2l5V05WRk00cVFtOGpaVVVla2IxTTFUMmJLZHdOdHNKUktsa0JZa28waGYyWUNkLUhV?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTXFmT2RUUlA5UTFTUEtabGlTZk5yU2xlaUJKLVRiZ2tEOUJTQ2l5V05WRk00cVFtOGpaVVVla2IxTTFUMmJLZHdOdHNKUktsa0JZa28waGYyWUNkLUhV?oc=5)
 
 ---
 

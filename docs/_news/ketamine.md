@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Ketamine Is A Confusingly Effective 'Miracle Drug' For Depression, Neuroscientist Explains Its Curious Biochemistry](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
+
+---
 
 ### [Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults - Oxford Academic](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzF1UWFSUkJlUTN2VUsxUEFJWXF6UjVwb3c4cDU1cmloQmtXWU8zcHhjRDVtVm5ZTzFET0Rha3VsY01BYUdFVDJLQnAtTDFzb2NIc3pSRGtGTVdQbDZIclc5cEhTYkMyYlB6elo2VlRZUFBOQ2dwWnh3c21nZklKZWRSLWZERXllU1A3Umc1dzg3TDctb291clNwWU9hUE0?oc=5)
 

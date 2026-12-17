@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 18 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 19 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
 
@@ -86,6 +86,14 @@ Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQ
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHUyTmtvSnRpcWdpXzhoclBwRVByX1p6NU53ZWp4clFZck4wTThtdDBPQldmVFdqZ2ZhV181Q0cxOXIzSjZvcFNKTkF1WEFxY05hTTM2a19fSXNxR2VlWUQ3RDZPRHNFdUlhQWdVWkVUYmFsVl9rV1cxb1FYZ0gyd20zbFZseXJ5TmhwSlJMTWdnNWFya21NSk9B?oc=5)
+
+---
+
+### [MRI Radiomics Predicted Survival Risk in a Small Melanoma Brain Metastasis Group](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
 
 ---
 

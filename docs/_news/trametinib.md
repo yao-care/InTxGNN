@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
 
@@ -102,6 +102,16 @@ Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQ
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHUyTmtvSnRpcWdpXzhoclBwRVByX1p6NU53ZWp4clFZck4wTThtdDBPQldmVFdqZ2ZhV181Q0cxOXIzSjZvcFNKTkF1WEFxY05hTTM2a19fSXNxR2VlWUQ3RDZPRHNFdUlhQWdVWkVUYmFsVl9rV1cxb1FYZ0gyd20zbFZseXJ5TmhwSlJMTWdnNWFya21NSk9B?oc=5)
+
+---
+
+### [MRI Radiomics Predicted Survival Risk in a Small Melanoma Brain Metastasis Group](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
 
 ---
 

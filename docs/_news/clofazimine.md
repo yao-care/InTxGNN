@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Clofazimine?">
-<strong>Clofazimine</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
+<strong>Clofazimine</strong> currently has <strong>40 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
+
+---
+
+### [Bhutan certified malaria-free by WHO - Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
 
 ---
 

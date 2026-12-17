@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Wisconsin has highest measles activity in the US as cases top 2.6K - Iron Mountain Daily News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnNhdy1tb3BNLWhiSEYwdmswNzNQT0hONFY4OHRRa3Z1Rks3YVRXTUJ4S0k3cm5xUV9EbENHNmNGdU5hTjlPQ0RvcW54cGpiN0V0elAxUko4OWJ0NTNMdHpsYTFhZ3R2Z3hFVzFsYjdwTGdpTE5BZ3pTSjVnQWN2cGFiXzY3RGxoTHJ3Wms4aEVwNTVzeE5HZmx3QWV3LUZpQmVfUUpaWVlOQ3dPQS15a0ZUMWp0SGlYS2tqOWNmSlh4SHlLOXB6TQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Iron Mountain Daily News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnNhdy1tb3BNLWhiSEYwdmswNzNQT0hONFY4OHRRa3Z1Rks3YVRXTUJ4S0k3cm5xUV9EbENHNmNGdU5hTjlPQ0RvcW54cGpiN0V0elAxUko4OWJ0NTNMdHpsYTFhZ3R2Z3hFVzFsYjdwTGdpTE5BZ3pTSjVnQWN2cGFiXzY3RGxoTHJ3Wms4aEVwNTVzeE5HZmx3QWV3LUZpQmVfUUpaWVlOQ3dPQS15a0ZUMWp0SGlYS2tqOWNmSlh4SHlLOXB6TQ?oc=5)
+
+---
 
 ### [Iron Deficiency Studies: Serum Ferritin Levels Lower in Kids with ADHD](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDg4VkV6Tjg4bW9LUjhRNlVDOXVUUVczWG1DdjBseDZhVVU2cFBZLXNNZWJRek4zSHgwQURLX3loN1V6Q3B3M1ppQjJBTlNYc3VTS0hGbzV4bVpmbWx5bDJfVlVYdjNKcWRBblE0Ukt6UmwtZDBVNUhkeF95dw?oc=5)
 
@@ -91,7 +101,7 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3lQUl
 
 ### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
 
-2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+2026-12-15 <span class="news-drug-tag">Folic Acid</span> <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 

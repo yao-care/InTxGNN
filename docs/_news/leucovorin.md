@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>28 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Persistent Winter Fatigue: Could It Be Anaemia, Thyroid Dysfunction Or A Respiratory Problem?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1U0UzJIZGl0NEFhWE5fMS1hVU9xMDI4czdtUXdCS3VvOFN3YldaWDBKTnBiQXliSV9teFNXN1pIR0I3ZmVkV1RCbVFoZjdvR2l5RDc0bVQtRS1zRnlON05YbE83MS1CaUdJX0lFR1FaUEZpSDFNUHRleUI5TkEycjFKMjZnYkVUVndfRDZUU0dkZ1pGSFdGZUdIUnp4b3VtODdfdEp5dlBzUTFlNmRQbWJESFpOVV9FdkNrNE1yT1NGY09HemVWVnd3SkhEX3NaTEJvUV9lTEdtQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1U0UzJIZGl0NEFhWE5fMS1hVU9xMDI4czdtUXdCS3VvOFN3YldaWDBKTnBiQXliSV9teFNXN1pIR0I3ZmVkV1RCbVFoZjdvR2l5RDc0bVQtRS1zRnlON05YbE83MS1CaUdJX0lFR1FaUEZpSDFNUHRleUI5TkEycjFKMjZnYkVUVndfRDZUU0dkZ1pGSFdGZUdIUnp4b3VtODdfdEp5dlBzUTFlNmRQbWJESFpOVV9FdkNrNE1yT1NGY09HemVWVnd3SkhEX3NaTEJvUV9lTEdtQQ?oc=5)
+
+---
 
 ### [Clinicopathological Profile and Fetomaternal Outcomes of Severe Anemia in Third-Trimester Pregnancy: An Observational Study](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
 
@@ -68,7 +78,7 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 
 ### [Maternal anaemia: Why India’s oldest pregnancy problem persists](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ19HRVRoN3hkVkxBNENGeFJJUkdoQVc2aGwzbXh6NU05U3BfY1kxZm8xTkgxUUFqNzAwNGlDVlBFQUJTV0lvSmo5X3dZZlhpR2l2UElHSkFKck82bjFBRzRYVzF5WUNWcm4zWGxiaE5Ha29OVUFBWW5rSEhrYk9RMg?oc=5)
 
-2026-12-15 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+2026-12-15 <span class="news-drug-tag">Folic Acid</span> <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
 
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
@@ -133,6 +143,16 @@ Source: [Scroll.in](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
 Source: [FACTLY](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
+
+---
+
+### [Advancements in Hereditary Hemolytic Anemia Therapies, With Hanny Al-Samkari, MD](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtFcUphUnNSQWNUMTRya0ZfRloxa3ZOM3lac24wdFU1YThHcndBUDNGdFhlWTJIbTN5ZFdhRnJBMHMtZkhTaGlrbVhXUEtoeGtTNXk3WlZkaVBSRTZTQVB4VEJzTUc4dTJ5YzItcWdqWXVHT2JLbHhRTG56T2pFczFhaktMdi1LUndFY2F2a25hZlRzeVVqcnk3eTI2NXFTdUlOTXF4NFJQeDg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtFcUphUnNSQWNUMTRya0ZfRloxa3ZOM3lac24wdFU1YThHcndBUDNGdFhlWTJIbTN5ZFdhRnJBMHMtZkhTaGlrbVhXUEtoeGtTNXk3WlZkaVBSRTZTQVB4VEJzTUc4dTJ5YzItcWdqWXVHT2JLbHhRTG56T2pFczFhaktMdi1LUndFY2F2a25hZlRzeVVqcnk3eTI2NXFTdUlOTXF4NFJQeDg?oc=5)
 
 ---
 
