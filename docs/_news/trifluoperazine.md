@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Trifluoperazine?">
-<strong>Trifluoperazine</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Trifluoperazine</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trifluoperazine with the lat
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Effects of functional training on motor function in individuals with chronic schizophrenia: a randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
 
@@ -62,6 +62,16 @@ Source: [Cardiff University](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [ABC4 Utah](https://news.google.com/rss/articles/CBMigwJBVV95cUxNampsdHZsTmRMUk1jUzkyTHB3QUpKc1VHdTJ2NFVicFMwa01RZFA4bExCczlLTkRQZzZjTzJJN093Z0hLdjJLTXNLc0dvUjZuNmlQTHM4QUUyckRLYzJETVlIc0trR3pORnFpREFKbTNaQU8xVGhRU3lEVVc3TGE3T2x2QXMwYmFXbzZXMGZheVBqcnd2TmI1aGU4a0tIU3d0WnI5VVVZMDhWb1pWaU5aU3RnZnJfcmRyRnZwYUozRzhVb05jNmUxQ0FJMHNDaXBjc09JYVRFRUplVEt1cW05LUZfc1Btbld6MGpya1EtQlVvTmF3bnVFVV9VTGRFb2xtYXdN?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTZJWkNrbnF0QnViWTBnNkF4TzdfV0xhYnByd1BGeGFLZUNDYnpoQXA0Mi1hLUpicHlwVWYxSlNNdTNMb2FwSjhPYTA4YllfelFWRzlYZ0pKTm9xLWp1djFieGhaNXFVbjFjNHd6OExOYWNsMFo4MmdxQWV0b1R3dUYwVTM0RDNpQ0MwWlV3?oc=5)
+
+---
+
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
 
 ---
 

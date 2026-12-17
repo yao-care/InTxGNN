@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tenoxicam?">
-<strong>Tenoxicam</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Tenoxicam</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ This page combines the AI-predicted indications for Tenoxicam with the latest he
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tenoxicam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
 
 ### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
 

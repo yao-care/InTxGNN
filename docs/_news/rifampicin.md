@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>multiple endocrine neoplasia</li>
 <li>acne (disease)</li>
 <li>conjunctivitis (disease)</li>
@@ -50,7 +50,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
-Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRDkyS0d6UTluYnpqb3N2ZDl1VnZGQ1ZFX0poX2RHVi1WTzUyd1pobnJkVWNidHVXUmRCTy1RQjFpVzhxam1FTmY5NVUzQkkyZzRTNkhyWk8zYUVuVDRYSGZCQU5PS2N6MXNwblJxbzN2MktsUTNGOUV1b1VqVHJHWUZXbXowZkwtV0tadDFtMFMyTGEyX1dCTEVXWlFicU5fbE9oSkstS2pzNklTWGpWeTlzUTdZMjFvTW5ZejdrbGdBT3lYNzNjYlFiSEdGVDI0Q0E2c3YtRDduVno1?oc=5)
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
 ---
 
@@ -141,6 +141,16 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cU
 <span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGlpTndzaFJ6dzFaMEltMUN2bDdaLVdxOE83QWxQQkVIRTB1a3BlWm0xZm1ET0pZd1Vud1RWQ1MzLTRwcThVVUFCNW43YUFfQWthQkx2YlF2eWFtZ20ycXIzRmd0UE5mLUFzVnktbXJFbmpJUXBBeV9xcVd0ZWdHRF85ck0xWmstc0dlbENLamQ1bENaYklCN3Zn?oc=5)
+
+---
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0z
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
-2026-11-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
 
 ---
 

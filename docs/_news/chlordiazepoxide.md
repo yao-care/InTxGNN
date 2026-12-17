@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 
 ## Related News (50)
 
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+---
+
 ### [Insufficient evidence supporting medicinal cannabis for insomnia - New Zealand Doctor](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzloZGFLLTFsODhDQ3NlQWNsNXloZUYxTnF0VU93b19OMXBManp3d1BjOENaZGhhdWtuRVNreG1weGxQZzVNMVRWU3c2dklPQUI1Y1ZUVHpGdjlsVVpzcUhQUkduc0Y4MDcyYl9iaThvcGFhX3RjUUFSRVlSTHpvZ3VraDA0U3Q0SU5zZFZHTU8wazBpLVBwNzFmMmJOc3Z1SHd0bC00ZF9BOHBOVjlzRDln?oc=5)
 
 2026-12-16 <span class="news-indication-tag">insomnia</span>
@@ -531,16 +541,6 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Delimitation will harm the country: Chinta Mohan - The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">chinta</span>
-
-<span class="news-basis">Link: “chinta” → original (approved) indication</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
 
 ---
 

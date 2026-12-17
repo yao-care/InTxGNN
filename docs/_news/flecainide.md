@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
+
 ### [Bilateral mechanoreception discrimination based on bihemispheric somatosensory response patterns is associated with proprioception and motor function after stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
 
 2026-12-16 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [Haberler.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtr
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
-
----
-
-### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
 
 ---
 

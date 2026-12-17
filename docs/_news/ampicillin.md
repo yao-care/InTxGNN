@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,34 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li class="indication-matched">gingivitis<span class="indication-tag">📰 bleeding gums</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>pericoronitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+---
 
 ### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GQ1F6QkQ0dUZ0Z1h3blFzX1U3TjZfN3drR3RLQTEtT2VUR1p6RXRiQmd1QTVQSTRoS2FRNWJ1aGxGMHBUN09SVXFlUUl6alkxRVZr?oc=5)
 

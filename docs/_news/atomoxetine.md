@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 
 ## Related News (50)
 
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
 ### [Iron Deficiency Studies: Serum Ferritin Levels Lower in Kids with ADHD](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDg4VkV6Tjg4bW9LUjhRNlVDOXVUUVczWG1DdjBseDZhVVU2cFBZLXNNZWJRek4zSHgwQURLX3loN1V6Q3B3M1ppQjJBTlNYc3VTS0hGbzV4bVpmbWx5bDJfVlVYdjNKcWRBblE0Ukt6UmwtZDBVNUhkeF95dw?oc=5)
 
 2026-12-16 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
-
----
-
-### [Pre-recruitment ADHD not linked to recognized service-related PTSD in IDF conscripts](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
 
 ---
 

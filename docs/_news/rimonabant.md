@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### [Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
 
 ### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
 

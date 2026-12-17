@@ -3,7 +3,7 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 17 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 18 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
 
@@ -69,6 +69,14 @@ Source: [WPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnJqbjBzeTVNb
 2026-12-15
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsQTNvV0ZuZk92MzlDLWVuMEZkeWdhaVB1M0NKUFBhOHpyVllJbHFCTHhlZ1hZa21GT3pyZm9CdUlCMmhYZTdFV0RWOHZldkxCdGZVb1VKLVdwN285?oc=5)
+
+---
+
+### [Santiago Quirce calls for more efficient treatments for severe asthma and rhinosinusitis](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
+
+2026-12-14
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2dqTnh6djYtRU82bDZ5ZlZHV2FHNi1fV2xURlBsR0RlUzFJeFZ3M0d1MUdMSHk4cUR4cjlLOF9QQnlNUmNJOG5fX0VKbF9jdlRaeXVuWmRTN1dEQjg0SURiZUhJREhTeTQ2MV9fWjUxSDFDNXpvd3FpdUNubmtwZEhjYTY5b083aXFmaFhkTGlRRi1OSWt1NkUwS0pzTW1sRUdsS0llSWNlWHpQLWpFU0R4c1hvOTA1ck5sWkh4cUhHZ9IBxwFBVV95cUxQcEQ1MXJ5VC1kczlRXy1KUGplS3V2RUY1X2ZOamNYTllsLW8wSEdRV0JYSU80blVaSXNPYnFyd1piOVhNS2Fud1pyTlU2WXZlQ3pBdk9zRG1xMVFDMy1UUnRUaFlRMXdGUHYwZVluYkZoSVAtOXJlUlIwcUswSDBTYkpFb29pZ3JySmF3Szh5cUZ2NENhVmNfN3RuMWU1bld4Y0ZlbFR1dWp4ZUFTOXFydEFoVmVuRHpndzVSWU5mRnhuVkUwZERj?oc=5)
 
 ---
 

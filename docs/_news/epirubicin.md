@@ -61,6 +61,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 
 ---
 
+### [The next frontier in blood cancer research is between hospital visits - Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
+
+---
+
 ### [More Than 1 in 8 Diagnosed With Lung Cancer Never Smoked - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2RGSjVQWFBzeUdfZVdBWDI3elpIczl5dVU0alFGVG5kR1hMMUZIeDlDdFJwR3RwSUtKRG53Z0QxOGV3V2FDNVNVSHc4cVFGMWVqQjVvQ19KYzZaLVVrYm41Mk5jNXBEeGI2WHpkcXkyNnNJelJEakFBV0VWclp0bGlQbl80eHc0TjRkNHNscUFCQkRHbUdla05fclUwdW9rRlVBLWtR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhME
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
----
-
-### [Demographics, Environmental Exposures, and Smoking Status Among Individuals With Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
 
 ---
 

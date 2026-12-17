@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [‘Chemotherapy not for common cold’: Alld HC quashes Badaun man’s detention - The Times of India](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0pBMUtuLUNnUkZVWS1pdjA1Q0RFUjBsQklkbnp2amVuMDR5RmNVdDlSNTJWR3loR0ZTQm5KNE9aUDRTOUJxc2drdFBoU3VnT29LaE5ZMVlSNUVaTE9iRTJINDRTbTlFSE9TU2tLVGJWOGhFWHFObTZYcHRrd2VINGMybzVCck5tMGFCem8xRW1tVnZiOEd1Vmt0WWJDblJNbGtxaXdHZFg1b0tmNGtKOVRvM2pIaU4ySVRvZm9QekwxRzUxcWxBdnRWdTAwTUozQWgzbEhLaFdGTXZrS3ZsX9IB5gFBVV95cUxPOEtLdjV0TTd6eThOYjB5aTdvVFpjRDNmTHFnZ0Y4R3RjcVZQdzZHR3FFTGFPQ05CNnc5T0h5RV9Wb1ZveVhBT2VNOVAwc09JY01USHJJTFl0c2RTaFhKYy16U1dHVGlqMFE4cUltVUJLS3piWFZ4UHpTUXdGYklVbG1vWEYybGdsaW44STRDMGFIWTNnbjJuNHg1TEZXZGJiOVpDWUVzYWYwWldYT21OdndjSTBGeURqcU1POHpzZE9qRklUWlZVLXFzWDlNOUxDT3MtZ2hmYnBZbTBKenJyWkJ4bEdGQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0pBMUtuLUNnUkZVWS1pdjA1Q0RFUjBsQklkbnp2amVuMDR5RmNVdDlSNTJWR3loR0ZTQm5KNE9aUDRTOUJxc2drdFBoU3VnT29LaE5ZMVlSNUVaTE9iRTJINDRTbTlFSE9TU2tLVGJWOGhFWHFObTZYcHRrd2VINGMybzVCck5tMGFCem8xRW1tVnZiOEd1Vmt0WWJDblJNbGtxaXdHZFg1b0tmNGtKOVRvM2pIaU4ySVRvZm9QekwxRzUxcWxBdnRWdTAwTUozQWgzbEhLaFdGTXZrS3ZsX9IB5gFBVV95cUxPOEtLdjV0TTd6eThOYjB5aTdvVFpjRDNmTHFnZ0Y4R3RjcVZQdzZHR3FFTGFPQ05CNnc5T0h5RV9Wb1ZveVhBT2VNOVAwc09JY01USHJJTFl0c2RTaFhKYy16U1dHVGlqMFE4cUltVUJLS3piWFZ4UHpTUXdGYklVbG1vWEYybGdsaW44STRDMGFIWTNnbjJuNHg1TEZXZGJiOVpDWUVzYWYwWldYT21OdndjSTBGeURqcU1POHpzZE9qRklUWlZVLXFzWDlNOUxDT3MtZ2hmYnBZbTBKenJyWkJ4bEdGQQ?oc=5)
+
+---
+
+### ['Chemotherapy Isn't Administered For Common Cold': Allahabad High Court Says NSA Should Be Invoked Only... - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+---
 
 ### [Dilli Ki Sardi Is Here! Chilly Morning, Foggy Roads And A Full-On Winter Feel - Times Now](https://news.google.com/rss/articles/CBMixwFBVV95cUxPMHFHQzVWSUZONVdVOXFFZnVHNEV3UGVoaGVuNkFZUG1DTHByc2g2ZXF6Y1RCdkhGWjZadjM4SE5hbzlObW1ya09UdXVia2NNd2otQS1GbU5aQXJ4QjB5MklERGR0Y1c5S2FZcEFld3ZuemhTWEFCM3ZMV09qOGZVOTVoeXhhSWkxSWt4UG1EMVdhNExPRVJDa0x4bzZydURUOGYtcEJSdmZVWFpXS2ZKbEFoUXlnLTFyampzc1lfdHd4ZjVxXzZZ0gHMAUFVX3lxTE9zRk1MalR5UXUwemVpQnE3VUh2bkszSGQ0WnlLeE5xTzB3NmhYRUU2N0x6WnRkYXNqVkJIdGZ4WnFycVRtdmlmbVBsekJWanNhQzdfQmM4aFZiV2pJTmpTYUljWEMxbzFxZ1g1aVVGZ2JTVTZFMHN2REFjV1RnWDdBX2puTExGd1pSLVQ4bDFycWVXeEd3R2lXbG1LN1ZSWTBTcnR6bXR6bmdkeFRiTFVNN3RpNmFLWjVENC16RHF5QjVjRklSS3VkMDdVaQ?oc=5)
 

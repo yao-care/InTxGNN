@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Codeine. 3 predicted indications."
 permalink: /news/codeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Codeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Codeine?">
-<strong>Codeine</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Codeine</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,14 +28,24 @@ This page combines the AI-predicted indications for Codeine with the latest heal
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
 <li>nasal cavity disease</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>allergic urticaria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 

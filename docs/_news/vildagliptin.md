@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 
 ## Related News (50)
 
+### [2027 ADA Standards of Care: Diagnosis and Classification](https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1UckQwLWdpY09rSmN0NC1FSzRtZndqQVNlSURQQ2tQYmZjZDlqVk9hdDd2MlVVbWVIQW9DZk1GWkJETlk2LUUxYW41VVZYSUE0OUxaZExJeVJ0RlhGRWhlb2FCcmhyRGF0RXNPUGFLTjBSTjFURS1nZ2dNQTVQQnFiMXN5LUE4N3BGU2kxcl8zYUhDYlNEcFFmMjR1dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1UckQwLWdpY09rSmN0NC1FSzRtZndqQVNlSURQQ2tQYmZjZDlqVk9hdDd2MlVVbWVIQW9DZk1GWkJETlk2LUUxYW41VVZYSUE0OUxaZExJeVJ0RlhGRWhlb2FCcmhyRGF0RXNPUGFLTjBSTjFURS1nZ2dNQTVQQnFiMXN5LUE4N3BGU2kxcl8zYUhDYlNEcFFmMjR1dw?oc=5)
+
+---
+
+### [Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
+### [Male infertility may be an early warning sign of other health problems](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTd2ZnJnRzB3OWdRNFNLd3hOby1OaU9XVFZKbGxJTDNadEdtdzZCYUFaQzNESkI4WDJfckpsWHY1eUNJTGhCZEtNYWJDeGJ1bTEtcTJMOU1KeWUwSlVtdDgxLW9vWkdRRURFTDVncTg1QWxEOExuaG5RVGM1bXRVNGlqWlh6T0VJLW1sVXM1ejhRMXRhZTQwS2NhdlE2NVRTLXF5cTQ2NmZTRUh0U3ItX2Y5azdRQlNlMGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTd2ZnJnRzB3OWdRNFNLd3hOby1OaU9XVFZKbGxJTDNadEdtdzZCYUFaQzNESkI4WDJfckpsWHY1eUNJTGhCZEtNYWJDeGJ1bTEtcTJMOU1KeWUwSlVtdDgxLW9vWkdRRURFTDVncTg1QWxEOExuaG5RVGM1bXRVNGlqWlh6T0VJLW1sVXM1ejhRMXRhZTQwS2NhdlE2NVRTLXF5cTQ2NmZTRUh0U3ItX2Y5azdRQlNlMGc?oc=5)
+
+---
+
 ### [Low Levels of a Common Mineral Tied to Clots in Diabetes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMElrOElhU2p4UXo2Z3pLODRyb0tWelJuakZXZVFNMjZqZU96Rzk1eVEwNldGUl95UWl1OGM2UlBINHdmUUxqcl9ZU2dMTEpEdGtYZlBtR19MbFgzX0tDeTc0VkN1NGFHZG9fSldkVEFySFlFYnQwSUtpQ1lYZzZJLWJ3RFUzVE1OSGpHYWZ2Zl9fVzVGQVpTSk9vSQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabetes</span>
@@ -130,6 +160,16 @@ Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ281WS1CY1hTVGR5NldrbDNYUFptZXZhTlFyWkhXNXFYZmtQRDZhRmdDZ2FzQk5lUkpIMkhxVXZfZUowZ2pjLWM1NjRzakpnYUluYURybTRvZy1hbDhlck1UN3ZqQi1xa2YzdUNIVWdEMzBwN3JxRmZwa0pfQ1VRWUFEVWtGejVjU3lqZUZpUHVBWWtZYlV3c0U4SEluV0pPUTU2a0c3UUJReGItcURHR3FZZ3ZDZXd2QXpaSEFBbTk3cFk?oc=5)
+
+---
+
+### [Ottai’s AI-Enabled Glucose Monitoring Trial Breaks New Ground in Neonatal Diabetes Care - BioPharma APAC](https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXh1ajZaX3otdVBMWnN0ZlpMSGd3bXdzbFczYXAwX3pYckwtNUNnZXRvYlRtTmwwSURjdWNqcE8xTDR0MTdEVDBWOEkwS3BTN0VWVWszN0U5Zmt0dU1VOEt0TEtMc2VZNXpmeGc5UTIzVTlCVjB0REhGcW1telRZMW0teXdaUGxfZkd2VTR0cl9hckZoaUlzazd5R3dNLXNnRXVPS0FWYVBCV0hBNloteUNTMUotVGZoYmw0V3RUbGtndmQ3T3hGWTJ3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXh1ajZaX3otdVBMWnN0ZlpMSGd3bXdzbFczYXAwX3pYckwtNUNnZXRvYlRtTmwwSURjdWNqcE8xTDR0MTdEVDBWOEkwS3BTN0VWVWszN0U5Zmt0dU1VOEt0TEtMc2VZNXpmeGc5UTIzVTlCVjB0REhGcW1telRZMW0teXdaUGxfZkd2VTR0cl9hckZoaUlzazd5R3dNLXNnRXVPS0FWYVBCV0hBNloteUNTMUotVGZoYmw0V3RUbGtndmQ3T3hGWTJ3?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
-
----
-
-### [Metabolomic signatures link dietary patterns to type 2 diabetes risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2eEptRkYwWWotNE9qS3FfVm1BcE1jOHV5dG03ZXI3bGpBSHQzR2VUeDN1d2R4LUNBSTBsZWY3Zy1fRkw0MGgxVEg1YjYxZ1hVb0E4TGZ1UUlHLWxzaUlB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2eEptRkYwWWotNE9qS3FfVm1BcE1jOHV5dG03ZXI3bGpBSHQzR2VUeDN1d2R4LUNBSTBsZWY3Zy1fRkw0MGgxVEg1YjYxZ1hVb0E4TGZ1UUlHLWxzaUlB?oc=5)
-
----
-
-### [Insights into the Gestational Diabetes Market Emphasize Important Segments and Regional Expansion](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLW9MMWxUdFFkN3k0Z25aRVRvelRtbHJ3NWM3cFdvd2dNdVJVQTR1ZFNQMExLdmtFWVZsYWlhOWx0cUhtR21xWUd0U00zUFNyMzBJZmFKRm9hcnc1cm1OWlZFeHF3dE4ya1d6Yy1PcDdUMW9SZU5XbXk1UTBoVXVMQmw2QldqTXdRNTdncGh3ckExdmN4SkE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLW9MMWxUdFFkN3k0Z25aRVRvelRtbHJ3NWM3cFdvd2dNdVJVQTR1ZFNQMExLdmtFWVZsYWlhOWx0cUhtR21xWUd0U00zUFNyMzBJZmFKRm9hcnc1cm1OWlZFeHF3dE4ya1d6Yy1PcDdUMW9SZU5XbXk1UTBoVXVMQmw2QldqTXdRNTdncGh3ckExdmN4SkE?oc=5)
-
----
-
-### [Gene-centred framework redefines maturity onset diabetes of the young](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEJrX2JzSXpySEp1SG15LXRJZFAzV2VvcWRzSGR2OXltZFBQVzhVZGdxNW9WTnQ3NTlNcmgxNHJvLXk0X0ZVUTE5Y0JURE9WQ3pveUppbmdyU01ZaVJRczBCTFRYV1F2eTk4cHlCenk1LWpUdXg1YVhCSG1GOU51aDdPQmc0THVKcWJlTTVsQTFFUG5wdTZGckhR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEJrX2JzSXpySEp1SG15LXRJZFAzV2VvcWRzSGR2OXltZFBQVzhVZGdxNW9WTnQ3NTlNcmgxNHJvLXk0X0ZVUTE5Y0JURE9WQ3pveUppbmdyU01ZaVJRczBCTFRYV1F2eTk4cHlCenk1LWpUdXg1YVhCSG1GOU51aDdPQmc0THVKcWJlTTVsQTFFUG5wdTZGckhR?oc=5)
-
----
-
-### [Study finds cardiovascular risk factors can emerge decades before heart attacks - India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSk4wTHd1akhqbHlHSWRPOG5pYkY5enJ0MHFNd3BrYVdtWnk5ZklSbmtBTTZ2M3lVVnItaGh2SVNEWWRfbHJ6SC1lYW5RM1UtNkM4NUl1bk90S0diWFk0NlJOSENBOW9XV0pka1FmREVfX1l3Z0hEbUJlSDdScTFPaXJoeDhVTzRtbm51RktoR0lKQlRnLW1YVVpuWGgtdlQwMUtXR2M2R1pRUGxDbTZfMmhlY0U0eTdHdHpNVHVaTXBKQQ?oc=5)
 
 ---
 

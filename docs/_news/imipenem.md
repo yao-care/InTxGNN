@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
 
 ### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+---
+
+### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
 
 ---
 

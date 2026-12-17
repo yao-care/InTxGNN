@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 
 ## Related News (50)
 
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
 ### [Insufficient evidence supporting medicinal cannabis for insomnia - New Zealand Doctor](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzloZGFLLTFsODhDQ3NlQWNsNXloZUYxTnF0VU93b19OMXBManp3d1BjOENaZGhhdWtuRVNreG1weGxQZzVNMVRWU3c2dklPQUI1Y1ZUVHpGdjlsVVpzcUhQUkduc0Y4MDcyYl9iaThvcGFhX3RjUUFSRVlSTHpvZ3VraDA0U3Q0SU5zZFZHTU8wazBpLVBwNzFmMmJOc3Z1SHd0bC00ZF9BOHBOVjlzRDln?oc=5)
 
 2026-12-16 <span class="news-indication-tag">insomnia</span>
@@ -531,16 +541,6 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95c
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xFRVFoOXBIODVJTjNrTVRITzFPcTRvSzhkMTVNTW1ENkRFdDBCNVcxNHFObENBNEVEX1pTTzFGT05IX0Jxc3pIb0I4UnVJSFBWNzdtNVJCeU5ZTl9Lc1pOLTB2c3dRWnZ3b0hxejIwMmdxdExFUlZubWRPdFhOSWg2M1RHYVJhNmpkLXRtZnIxdjhERWlfeTE4bHJ6UQ?oc=5)
-
----
-
-### [Approval of oveporexton as a pathophysiology-specific treatment for narcolepsy type 1](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
 
 ---
 

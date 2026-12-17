@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxytetracycline. 10 predicted indications."
 permalink: /news/oxytetracycline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Oxytetracycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Oxytetracycline?">
-<strong>Oxytetracycline</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Oxytetracycline</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Oxytetracycline with the lat
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
 
 ### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
 

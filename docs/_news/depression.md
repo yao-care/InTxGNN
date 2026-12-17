@@ -3,7 +3,7 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 27 articles, 4 related drugs."
+description: "Health news about sadness (depression). 28 articles, 4 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>28 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+---
 
 ### [Teen Depression Falls, But Treatment Gap Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 30 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 32 articles, 2 related drugs."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+---
 
 ### [IL-23 Inhibitors Tied to Higher Risk for MACEs in Psoriasis](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMW5JdzIwRUJ5RUs2UUtrMXNHS1lFMElJUHZOVmtPbEl1QnJjRWVUdHhPcFhnX3RWT3FWWGF6U1hzLUJpcU5hYnI1ZlVxejhNYXBuOGU1TUZWOGtyQW5KbWxFSE83TUZWeWQ1aGFKRXpZc2gwdzYyenRyaHRMSlAyZjJjVTZmd3l4M1AtZm9ka09CLXF4bWMwRlZ2WEp5Ul8wWUVXZFV2S1JoeVBf?oc=5)
 
@@ -125,6 +133,14 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOWR
 2026-12-12
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkRmNUNhLW9KbVhsLVQ3TDVINmVNeUktTWI2bWRtNUo0a3ZfVjFlRjM2UGFPcDZyS3Z4TDZZNTZYbFQyeklER05fUW0xYkI1aW41dWU3VDJ0LUluemE0d2lWclRtZlg1Y3BnUEgtMjBJTWNRcFhnUkhNRmNxMkUtSDFrRkZwVXJyYUVZckdRV1lLTDN1Y0l5VzdfbXE4RW9mdnBlSGFYSEVlZXZNUVY3cWhOanJaUUl3cWJsSExrRHc?oc=5)
+
+---
+
+### [Skin disease - Causes, Symptoms, Treatment](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFdGbnpHRGRlTjhVaVBTSk9haWx3N0Q5T1Fodmd1d1JLajRXSzRoUUpsYVVLcVdDZHI4dHpsdWxNVlFwRjdPQ0Y2OU9PUVRQaUtRNzRBMl9IR24tSDZndzBwanRLR1gwVVJJQkhYUER4QUNfVl8ybm1NdEdlYUZNRUlaR1Nmdw?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFdGbnpHRGRlTjhVaVBTSk9haWx3N0Q5T1Fodmd1d1JLajRXSzRoUUpsYVVLcVdDZHI4dHpsdWxNVlFwRjdPQ0Y2OU9PUVRQaUtRNzRBMl9IR24tSDZndzBwanRLR1gwVVJJQkhYUER4QUNfVl8ybm1NdEdlYUZNRUlaR1Nmdw?oc=5)
 
 ---
 

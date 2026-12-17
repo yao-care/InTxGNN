@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Pattern of Comorbidities and Their Association With Treatment Outcomes Among Older Adults With Tuberculosis in a District Government Tuberculosis Unit](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjd
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [louisianaradionetwork.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
+
+---
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L4)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
 ---
 

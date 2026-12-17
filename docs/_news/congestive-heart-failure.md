@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 31 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 34 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+2026-12-17
+
+Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
 
 ### [Long-term melatonin use linked to 90% higher heart failure risk: What a neurologist says](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
 
@@ -69,6 +85,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd
 2026-12-16
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

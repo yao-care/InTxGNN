@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Draft NICE Guidance Backs Two AI Tools for Prostate Biopsies](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
+
+---
 
 ### [Bengaluru urologists urge earlier prostate checks for men with family risk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
 

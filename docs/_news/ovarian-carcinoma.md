@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer (ovarian carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer (ovarian carcinoma). 23 articles, 1 related drugs."
+description: "Health news about ovarian cancer (ovarian carcinoma). 24 articles, 1 related drugs."
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # ovarian cancer (ovarian carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer (ovarian carcinoma)?">
-<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+---
 
 ### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
 

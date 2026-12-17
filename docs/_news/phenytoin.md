@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [IISc scientists find potential epilepsy treatment using pomegranate compound - Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
 
@@ -164,16 +164,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPM
 <span class="news-basis">Link: “fits” → original (approved) indication</span>
 
 Source: [Medical Buyer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlbzVId000TW5IbkJtQnBWZXBoUjQ0TjZLY3I1ZVJTOVN3YTBNazhBc2RLd0tOQ3hERkFtSGd2V1JuN2kxME5jb004NTJrVVQ5NjJ0VmZnajRTMm9oai0wZ0JhTzRtczA?oc=5)
-
----
-
-### [Communication between the lungs and brain could help explain how air pollution could trigger epilepsy](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
-
-2026-11-17 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmFvVnF4Z01FU0pLcWEteWRQZE9xOUFpdUtYYVRTNzI4ZjJ4WUVsRjlhQW55YUhWTHJYVEpLMEduWHAxVWJaQjJIdlZfTlpLaDJPSHhFY0I4cjN1N1dVUEhMNTBSa2J1c1YxUU1nYk12Q2YxcWItNzB5Y2JXS3dNa2U0REFwcmhhSFJDMkx6NkNPVEthQ043TW14MVVDLXRWTVZKdkQ4OTUzZ01taGhqd0REWC1kY3JhSXdpYTE5Znd0WlVPcjZNX3JFbWpleGtsX2p4UTNpVmdiNjVPb2xvUm5Zcw?oc=5)
 
 ---
 

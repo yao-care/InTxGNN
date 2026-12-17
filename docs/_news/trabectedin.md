@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Trabectedin News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Simvastatin</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+---
 
 ### [Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
 
@@ -522,16 +532,6 @@ Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFB
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
-
----
-
-### [What Does Cleo Diagnostics' (ASX:COV) US Validation Progress Mean for Its Ovarian Cancer Blood Test?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTlOTEtVTlo5VTBIdEF6eFJtUXJVelZKdWdXNTluU2l2QURjRkpYd1V4a0VoTlJPbUUzSjNTcXVpczBPa1lkSk1LU3JuSFZrSW5rSzQ2c0RtVTJueG1raVdrV0RPdVg0NFpXUjNKT0VGMG90T0NGdFktRGU5eEtqQlJLcGtqa0UwV2FNN0RYckhSX2oxOU9GZnVQQU9vNlI3YlN6THpkRVNVeko0VTMzVFdRSEZULXUxUWh3bUxBWWtlMFJ5MVdtYzRnbmtmZ2NyMHRoMU5YMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTlOTEtVTlo5VTBIdEF6eFJtUXJVelZKdWdXNTluU2l2QURjRkpYd1V4a0VoTlJPbUUzSjNTcXVpczBPa1lkSk1LU3JuSFZrSW5rSzQ2c0RtVTJueG1raVdrV0RPdVg0NFpXUjNKT0VGMG90T0NGdFktRGU5eEtqQlJLcGtqa0UwV2FNN0RYckhSX2oxOU9GZnVQQU9vNlI3YlN6THpkRVNVeko0VTMzVFdRSEZULXUxUWh3bUxBWWtlMFJ5MVdtYzRnbmtmZ2NyMHRoMU5YMA?oc=5)
 
 ---
 

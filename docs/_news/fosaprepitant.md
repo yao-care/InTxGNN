@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">plasmodium falciparum malaria</span>
+
+<span class="news-basis">Link: “plasmodium falciparum malaria” → predicted indication “Plasmodium falciparum malaria” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+---
 
 ### [Retinitis Pigmentosa Treatment Market Projected to Reach](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9LRUEwRDdMWnJxemEtUlc5YmdqakQ1TkswTmQ3Mm0wY3FfcEZPcDFNd2I0U0FvWE8tUWFMX2tiYV9oWWszSTZPMHFkNTc5MnBFcy01QmVveWhzQXBtT2NaSW5lT3VJSUdvVkJuNHk4VExkOFR0WGVzMkxvY1dINFlLWUpvRDlXTXpMQnh6dW5kNHNCcU9r?oc=5)
 

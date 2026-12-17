@@ -64,6 +64,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 
 ---
 
+### [The next frontier in blood cancer research is between hospital visits - Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
+
+---
+
 ### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
@@ -531,16 +541,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cU
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmFkOEFET01qVDh1bjRWX3BRQndlT0lMdWlKOXJ3MV9hTmpQd2tlblpKX1dUTGVyNzNxYjI1QkEzX0tTb21JcVB4ZEFnaGJJVHlobHdZSUw2eHF3ZmNkUW1YcmJaMlBpZkhtYzkwYnZSTXNHYmtCYzZ4djE1TDBfUHBwcUxUdGhjQlhISFhuejM3ZnJqcllfd2RR?oc=5)
-
----
-
-### [A New Treatment Strategy Offers Hope for Children With High-Risk Neuroblastoma – Children’s Cancer Institute](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
 
 ---
 

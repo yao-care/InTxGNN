@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Carboplatin?">
-<strong>Carboplatin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Carboplatin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,117 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 <p><a href="{{ '/drugs/carboplatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (31)
+
+### [AI shows promise in advancing colorectal cancer screening, diagnosis, and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
+
+---
+
+### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening | Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
+
+---
+
+### [Study: Healthy diet helps patients prepare for colorectal cancer surgery | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
+
+---
+
+### [Verastem: Intelligent Development In Colorectal Cancer Could Carve Out A Niche (VSTM) - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
+
+---
+
+### [College of American Pathologists (CAP) Updates 25 Cancer Reporting Protocols, Introducing Major Changes in Breast and Colorectal Cancer Staging](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
+
+---
+
+### [In-vitro Colorectal Cancer Screening Tests Market is Experiencing Rapid Growth and is Projected to Reach $1.82Bn by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
+
+---
+
+### [Myriad Genetics, DoMore Diagnostics Launch Phase III Colon Cancer Trial With Multimodal Dx Strategy](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
+
+---
+
+### [New Blood Test for Detecting Colorectal Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEhEeW8zT0ZPMmN1c3dvR09pckZGbTVmT0ZnbGRrTTFiYlNnQ0YxTjZZbkRoUFhkOHA2S0IwUEY2YUVGdmc2cktnM3pkcFJDbnAwTmpUSlhsZ3FRSFh1VG5NdDVVNkpEYjdsWXRvajZoaF9HdDZrYU1sM2VTTjJZU25FbjVCMlVSZWpUYzhpekRoV1VUdFIyaGxDMEdSOFZyN0ROT3czcDQ5WGVoUFpVbGxGLTM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEhEeW8zT0ZPMmN1c3dvR09pckZGbTVmT0ZnbGRrTTFiYlNnQ0YxTjZZbkRoUFhkOHA2S0IwUEY2YUVGdmc2cktnM3pkcFJDbnAwTmpUSlhsZ3FRSFh1VG5NdDVVNkpEYjdsWXRvajZoaF9HdDZrYU1sM2VTTjJZU25FbjVCMlVSZWpUYzhpekRoV1VUdFIyaGxDMEdSOFZyN0ROT3czcDQ5WGVoUFpVbGxGLTM?oc=5)
+
+---
+
+### [Myriad Genetics and DoMore launch Phase III colon cancer trial](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHBHTm9xREhheld6V0VUM01TbWdHMlg0aGI5Qk5yand0NVZsMWhadVp2UTBFNTJEdTlWSm9tVmhrZGJWTDd2Vnpjb2xORGE5dzVmSndlaFNtVnJocGw2b0JEaTU5dHZTOGJPMlB4VHVUM2VydnRmLVltOFh3RlR6YWVjZVFHY0ItMTNnX1lpZUNhLXVwbXI4SVNhLUdRNExqVW5HLVZyaFQ2TXBidHU2dTB1OXhyYTVHZmtqNWhR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHBHTm9xREhheld6V0VUM01TbWdHMlg0aGI5Qk5yand0NVZsMWhadVp2UTBFNTJEdTlWSm9tVmhrZGJWTDd2Vnpjb2xORGE5dzVmSndlaFNtVnJocGw2b0JEaTU5dHZTOGJPMlB4VHVUM2VydnRmLVltOFh3RlR6YWVjZVFHY0ItMTNnX1lpZUNhLXVwbXI4SVNhLUdRNExqVW5HLVZyaFQ2TXBidHU2dTB1OXhyYTVHZmtqNWhR?oc=5)
+
+---
+
+### [Myriad Genetics and DoMore Diagnostics Launch Global Phase III LIBRA Trial in Colon Cancer](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY0JxYXN2ZFFEOHBPWVI5RzZVWHFESGJIZEFGcXB3VktxemdhajFwZnZjZFJRYU16UzhPRVpjRWlHWlRjSUduZHNVT29sR2pfS3R6X1V0Qi1NemkzeVpNVXhlQ1EzTXVJTlVCdVRyTldGTjdZVkd1dUhJM21rdFljNXNhNFRJWEFnMGxhRHRzdmREM09SYmJRY05qaW9QZS1Na09VWjF3X2RQbXV6MC11UHZRWmFuVVlhY05PODlyVnc1NEg3Q1R0cGFVVzJSZXZMNEVPM2h0cE9JbllJMFJjSXVwVm50YmdFd3dHU1NWZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY0JxYXN2ZFFEOHBPWVI5RzZVWHFESGJIZEFGcXB3VktxemdhajFwZnZjZFJRYU16UzhPRVpjRWlHWlRjSUduZHNVT29sR2pfS3R6X1V0Qi1NemkzeVpNVXhlQ1EzTXVJTlVCdVRyTldGTjdZVkd1dUhJM21rdFljNXNhNFRJWEFnMGxhRHRzdmREM09SYmJRY05qaW9QZS1Na09VWjF3X2RQbXV6MC11UHZRWmFuVVlhY05PODlyVnc1NEg3Q1R0cGFVVzJSZXZMNEVPM2h0cE9JbllJMFJjSXVwVm50YmdFd3dHU1NWZw?oc=5) · [The Manila Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlJXX2xqZ0ZDeHEtMElCNnZCRUQ0bHZWeWcyTjdkbTQ3ZkNkWGdZVUlYNmZqWjM3M1hJRGZuaUt1M1BvZTRwaGtWMXZhN1B5ZVBaRFZPTDAtRjltdUQyeVlIRGI3XzlUTUU5YUZYR1NwSlJKa3NLQzc0UWhIN0Rsd0UwUVNzVWpZNFR1ZkJDdFJETDJsbXdkLUdGUExkZGFjV2dkdC1yc0k2V0dueFo2b2x4UndpRW96N2tUNEprN3FRV0YyUVpCVi04eEJfNEJ5RUJGeFl4anZhNzVoMFB3ZUs2YlZUcUtUSF9XQ041dnBzSGVRNi1n0gH8AUFVX3lxTE5Xa0hYY3UxaHpTWGp4Nm5GRkF4WG9yYXhIdzNURkVGem4tSTd1eVVVOTdLWm0zdE9rZ1I1YnRXVDBTMkd4dm5zbmRiclBYQ18xdlBlYWxUeDV2cmE5aWhUWTFMNlkyZXRDT3FRTXVzQmp1ZW5SWGtFVk5ZSHROWmR2enN0UXo5WjREbXlNNThsZldSZ1ZZQXhKdzdRbkVUWER1OXVQRy03bTF3dGthUExDVHM5TVZkRHN5U3otUlpLTjlrYmNxN2ZFNU01SUt6SFNrclU4THg3MnlaZThxV3ZhMlc4cFl6WkJDSlVOdFlWTEhpeUl0UHNxTGhMMw?oc=5)
+
+---
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
 
 ### [FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcncyaHpmWGZxa1NoQjVOTk9pWmFkUUE0UExUbzFRcGFyM2xCaV90NkNGSEtxWnZhdDBYWnA1eHpIN3EzRVc3a2hTNmplMFhsYkh1d1JiQUJBN0tFc0xkVFdiVHFVX1drQjlHRWV6UzFlaEFWdTFYQ2ZHUGFaTm9UQm81aEo0Qk1tV3lMYzZGeHBHbWtuazRfTlFHNA?oc=5)
 

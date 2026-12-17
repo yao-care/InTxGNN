@@ -3,7 +3,7 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 27 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 28 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Draft NICE Guidance Backs Two AI Tools for Prostate Biopsies](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
+
+---
 
 ### [Bengaluru urologists urge earlier prostate checks for men with family risk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
 

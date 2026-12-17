@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
 
 ### [Long-term melatonin use linked to 90% higher heart failure risk: What a neurologist says](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
 
@@ -108,6 +128,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1ZRZ0NLMk5FUDZyTF9YUjRNNVV1SjlWUzVINUVjRkZEUEVjSjM1Zks5Mm5KZHQ4cUtIOE5Ea3hSNVkzdl9IckJSTDBZc0RVUFlOWnFIcG5JaVNfRW9xNHJvZHhhOXRsTDk2VHIxRkwzbE1XRGE5WTdpZlJPWGlrUWhwZ2FEWFlJSVZTRVNoeF9LNUlleVk4MmtTaTlqVTdxRHltbTdSamoyLUU1Z3BCQ2podXh6ZGtzTWZDcm9ET05hZw?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUx
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
-
----
-
-### [Stem-cell heart patches and injections show promise in treating heart failure](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
-
----
-
-### [Heart failure drugs may also improve heart valve function, imaging study suggests - European Society of Cardiology](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnZ0U3RNd3p1bUh1UlpiWGh1QzRzQjZHQTFSTk9NQjFwWGZLTndjSlNVeDdkay1vWUxhbjFUZ1lxM2JKcktYWHl5RXVLUktzTjBCTC1xVW1kYjJOTmNuZmpXaWVfNEdlT1VqVDF1RFQ5ZnJlM3U3c25FenljNENwWjNudzRFU1BCUXBXUHQwdnBOblRGTEljQm91aDRFcy1uQ3gxYnFkbWJ6cjQyc1JZYnRXWFBWdlI1TnZfaVl2Nm9ESXJONC1WbmFSWDg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [European Society of Cardiology](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnZ0U3RNd3p1bUh1UlpiWGh1QzRzQjZHQTFSTk9NQjFwWGZLTndjSlNVeDdkay1vWUxhbjFUZ1lxM2JKcktYWHl5RXVLUktzTjBCTC1xVW1kYjJOTmNuZmpXaWVfNEdlT1VqVDF1RFQ5ZnJlM3U3c25FenljNENwWjNudzRFU1BCUXBXUHQwdnBOblRGTEljQm91aDRFcy1uQ3gxYnFkbWJ6cjQyc1JZYnRXWFBWdlI1TnZfaVl2Nm9ESXJONC1WbmFSWDg?oc=5)
-
----
-
-### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
 
 ---
 

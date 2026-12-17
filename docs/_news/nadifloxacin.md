@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Nadifloxacin with the latest
 
 ## Related News (38)
 
+### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">plasmodium falciparum malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+---
+
 ### [WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
 
 2026-12-17 <span class="news-indication-tag">malaria</span>
@@ -402,16 +412,6 @@ Source: [News On AIR](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjlBY
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [Express Healthcare](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHIwaFJDb0RsY3doaDBjN0hwNE01RGxOM01fNnJfZk1ocXpCaV9jdXd6cUFSMEFudGViaVNtNVhzLTBwcC1ZdHBFZXlxWXlGT2diVXI3WVRRcldWRUpVLWdJZm01ZTFmVURvbnFZbWcxVjFFeDFic1l1Nlh0ejhVX0hDWXg0MHpNV1BOaEQwUERtTmM1cVdmYjZRRW1wTXQtc283UlVFbWgzWnNDc3RNbg?oc=5)
-
----
-
-### [President Murmu inaugurates Golden Jubilee Celebrations of National Institute of Malaria Research - DD India](https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEh5Z2xtOHh4dE9jQ2xqSHMtTktYTW5BNXZ2eUNOeEplWHRwYnlFUkM4YXJ0Uzg0Ty1CZUtBbzlXSG82dWhBT1N1Ym5iZEtXZmpibG1XaHUtQTdDbXdJa3hXZEY2NjFfNE5majVIOElNTEJqUWZGLWF2c1dxQll3ZGo3VkQyWmlYeHdLYjlsd0pRSFFDY0hfcS1aSUhTYnlGR2JQZjhkd3doMlQ4bElHNm1Qanc5N2FNMFlSNkJkdVhnNkVyYnpN?oc=5)
-
-2026-11-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [DD India](https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEh5Z2xtOHh4dE9jQ2xqSHMtTktYTW5BNXZ2eUNOeEplWHRwYnlFUkM4YXJ0Uzg0Ty1CZUtBbzlXSG82dWhBT1N1Ym5iZEtXZmpibG1XaHUtQTdDbXdJa3hXZEY2NjFfNE5majVIOElNTEJqUWZGLWF2c1dxQll3ZGo3VkQyWmlYeHdLYjlsd0pRSFFDY0hfcS1aSUhTYnlGR2JQZjhkd3doMlQ4bElHNm1Qanc5N2FNMFlSNkJkdVhnNkVyYnpN?oc=5)
 
 ---
 

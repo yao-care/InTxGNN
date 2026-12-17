@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+2026-12-17
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
 ### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
 
 2026-12-16
@@ -45,6 +53,14 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YV
 2026-12-16
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
+
+---
+
+### [Fatty liver disease affects 1 in 3 adults globally, heart disease is its top risk - Deccan Herald](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkZ2NmsyWENUaS1qZExzaXVoOWs2OGV6QXhkdGZnZUxPMFhIRDZZT2trT1hBVHdfVTJzTnRTYTRSYlVtb191Q1FQZVpYSi1RMzNjVEpPaDFPUmppSlRvRXlDOVFuQ0g5eVBRcnhicjQwTDZOTmE5Y25KU1FCZVF0dUh3aEUtR1pUY0xoclNfSnRJYWgxNlR6N0dQaEhLUFUxQWd3LWtGYmo3T1A1bG5MdHVzRUoxeE43dUJUVUVLU3pVV01KT1R5QWFKNm9NdC1F?oc=5)
+
+2026-12-16
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkZ2NmsyWENUaS1qZExzaXVoOWs2OGV6QXhkdGZnZUxPMFhIRDZZT2trT1hBVHdfVTJzTnRTYTRSYlVtb191Q1FQZVpYSi1RMzNjVEpPaDFPUmppSlRvRXlDOVFuQ0g5eVBRcnhicjQwTDZOTmE5Y25KU1FCZVF0dUh3aEUtR1pUY0xoclNfSnRJYWgxNlR6N0dQaEhLUFUxQWd3LWtGYmo3T1A1bG5MdHVzRUoxeE43dUJUVUVLU3pVV01KT1R5QWFKNm9NdC1F?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSk
 2026-12-09
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
-
----
-
-### [Oura joins ARPA-H project using AI for heart disease - MedTech Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5)
-
-2026-12-09
-
-Source: [MedTech Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1kcEhfUzVhU3o3OTlaVnh1X1NEZ2JFRHZTUUMxemZ4VV90VHJ0YjBHRm5oX09aZTdTeUFObXFJdXk5d3MxTTVlZkEyanByWS1vOS1QeF9uWmcwQmhSOEptbnE4T1pIUXd1ZjVfRGU4dXB1WmdvMGlndTVtSjlHZUZUVTRBUzVjN1RrNlJwbWNwTVNOYzBPQ2tZYmdUS1lDWVB1Zw?oc=5)
-
----
-
-### [‘Rewired’ immunity raises heart disease risk even after treatment of hypertension](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
-2026-12-09
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
 
 ---
 
