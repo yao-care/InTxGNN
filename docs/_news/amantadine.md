@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amantadine. 4 predicted indications."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Amantadine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Amantadine?">
-<strong>Amantadine</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
+<strong>Amantadine</strong> currently has <strong>18 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Amantadine with the latest h
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+---
 
 ### [Peter Lovatt: Ten Weeks of Improvised Dance Sharpened Thinking in Parkinson's Patients, and the Effect Outlasted the Classes - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
 

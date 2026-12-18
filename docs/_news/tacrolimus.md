@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>22 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Study Maps 3.7 Million Skin Cells To Uncover Why Eczema And Psoriasis Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHJ3VWo1VVg3N0hPNU1HeEx1TW4wbW13SWVtRWlSYTdSbzZPOTFLQl9NTC1YUHdKeFE1V2tyNTJjaVNBV0N6bkM3U2V4aFZTMmN1T2ZrZGF5MXN0TlFGZnd5Ylg4cjkySFBKbENtaV9VM05yUFpVVEE1bFBfZER3QVgwaTAzSkZ1dGdaMQ?oc=5)
 
@@ -243,16 +243,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVH
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
-
----
-
-### [Novel Therapies Expected Soon for Atopic Dermatitis, HS, CSU](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
-
-2026-11-18 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "sugar (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 9 related drugs."
+description: "Health news about sugar (diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-18
 ---
 
-# diabetes (diabetes mellitus) News
+# sugar (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about sugar (diabetes mellitus)?">
+<strong>sugar (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Cold weather and rising air pollution can affect your heart, lungs and blood sugar; doctors explain health risks and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
+
+2026-12-18
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
+
+---
 
 ### [12 Million People Could Be Living With Type 1 Diabetes By 2049 - Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
 
@@ -427,14 +435,6 @@ Source: [KCRA](https://news.google.com/rss/articles/CBMiigFBVV95cUxObXhDbFpjVGlN
 2026-12-11
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
-
----
-
-### [Blood levels of procalcitonin in patients with pulmonary tuberculosis and type 2 diabetes mellitus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
-
-2026-12-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aVG11WnRjeVhIQWlCemx4UXZoaFpMZEdoT0dNbzhrQkkyTU5QZmJzRjBEcC1TOFVNMzlGM1dBZ3gxcTJZdEY0MUtaMnVXN3ExQXRzdTh4aHlpdWpVZ2N3?oc=5)
 
 ---
 

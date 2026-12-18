@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 11 articles, 7 related drugs."
+description: "Health news about dermatitis. 10 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
+<strong>dermatitis</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [AI-Assisted Atopic Dermatitis Assessment Predicts Disease Relapse](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
 
@@ -121,14 +121,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVH
 2026-11-25
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
-
----
-
-### [Novel Therapies Expected Soon for Atopic Dermatitis, HS, CSU](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
-
-2026-11-18
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW40YlVIZFh6SVBmWUgySXJoalllalJESDdibDVSVzdQTUhNNk5PUmt6eEs2WVlJLUd5Nml5dFdOVHlXR1Q0ZnR1UmduWld0emxkMFJuU3VHeGFsNlhsb0g5eDRxLWU2UDhMbk13MVlmV2h1UTlEV2NzbmlFLTlOUnQwaHVfb3g3OWlnRUVXTW9uWkZPZ1hVM0N6WHk0THFab1hieWRXOW4xcjZE?oc=5)
 
 ---
 

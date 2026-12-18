@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclobenzaprine. 3 predicted indications."
 permalink: /news/cyclobenzaprine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Cyclobenzaprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclobenzaprine?">
-<strong>Cyclobenzaprine</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Cyclobenzaprine</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Cyclobenzaprine with the lat
 <p><a href="{{ '/drugs/cyclobenzaprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Fibromyalgia Pain Improved More With Cyclobenzaprine 5.6 mg - Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Cyclobenzaprine</span> <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “cyclobenzaprine” → the news mentions this drug</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
+
+---
 
 ### [The Neuralgia Treatment Market Is Expected to Grow to $3.38 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
 

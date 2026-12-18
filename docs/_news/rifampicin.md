@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 
 ## Related News (50)
 
+### [Disseminated Tuberculosis With Recurrent Hydrocephalus and Radiologically Suspected Clival Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
+
+---
+
 ### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">uric acid</span>
@@ -531,16 +541,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01Tzkyc
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZWdVRLRmhuNk5BMHdodXBCUWFLSmFLdTBzQmctZENVMWFiZ3VVQzJnemdodEJJYUx2Rmo1VGFuaDVWYk1uVVZwdGZMazMxVXNQaGtObVFzM3ZuczRHRXNmQzRlTWFiYTlEdFd5dy1JOWNfSnVVXzFjRV9DczZ5T1FmX2twejRPTC1hVDh1bzJGN0VOTTVsUmxvbWF0dXo5R1JVVnVYZ3FPRTBFTkljNVU2QS1IanlUMXhXUdIBxgFBVV95cUxPY2JnemVLS0FtWERONElqWVhHdlY4MEprRXBnVTZfSXhKRnNYQnF4TXRjNGNlSEkyTUpaNkFHZWpfYWVCYlZ1VGtCak9FVU5aMUI2bFNBOUdrQmZIVjR6aFdtTDRmaWRybjMyOG9uaHJUemo2Zms0UXpUV2tiNlNCQTFiZkdfMUZIdEdSa0daWVZvdmd3dEt0Ny1FbnJvVVBxaGdoTG9nbVZzNTJPbVpQb29CUlZUQTMyVlRjb0k3SWw2TWFPZUE?oc=5)
-
----
-
-### [New tuberculosis vaccines: preparations and pitfalls - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
 
 ---
 

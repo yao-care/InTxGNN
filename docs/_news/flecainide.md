@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics in Hyderabad - BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
+
+---
+
 ### [AIG launches Specialised Clinics For Heart Rhythm And Blood Thinner Management - Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">atrial fibrillation</span>
@@ -530,16 +540,6 @@ Source: [Mezha](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
 
 ---
 

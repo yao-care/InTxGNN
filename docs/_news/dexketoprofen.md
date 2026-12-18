@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dexketoprofen?">
-<strong>Dexketoprofen</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Dexketoprofen</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgia</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>headache disorder</li>
 <li>migraine with brainstem aura</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5)
+
+---
+
+### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
+
+---
 
 ### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
@@ -94,6 +114,26 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 
 ---
 
+### [New 6th Edition of Treating and Beating Fibromyalgia Focuses on Underlying Causes](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFmbDUzQTR2TkN2enlLMnRXM0JGYnhpYnBkbmxjV1dfMnN6alZSUWc5T1l6cmJMVEpjak0wSW5FMVFKU3ZVZ1V5Nno2aTNsSlRRaFhLdW4yalI2RHpiV3ZCZlluNTg3MGIybjJjMDR2aGFtTmZyMFgtdFRSWHZjRVZmS0JndUxZc1RxVGZteG5XVGRycERyVWJWMUs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFmbDUzQTR2TkN2enlLMnRXM0JGYnhpYnBkbmxjV1dfMnN6alZSUWc5T1l6cmJMVEpjak0wSW5FMVFKU3ZVZ1V5Nno2aTNsSlRRaFhLdW4yalI2RHpiV3ZCZlluNTg3MGIybjJjMDR2aGFtTmZyMFgtdFRSWHZjRVZmS0JndUxZc1RxVGZteG5XVGRycERyVWJWMUs?oc=5)
+
+---
+
+### [Patient with fibromyalgia transported from hospital to home, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2pINUZoNy16eWRkeDh1bkxiMlIxUW52dGVpRjdvUDFoNGxENjZfSkJ6eWtkdVM4anhYTFJyV1RSdDJTSzRHS25taF9CODBaZkVCdnUwdW1YSGtqdzdvTmxVd21OQ3paejFrckwzMThzdUJhdFVaR3Fxa3plUUlwVXd3Q1J5ZnNvREJ0U2pWS21kMl9OVGxkTWlzN3BIaFJkRVRGa09jbDg4RUFicmdTdVV0Uk9sbUJ6Y2dEdEl4Ylp1NmJVeHNTQlB1dlNKdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2pINUZoNy16eWRkeDh1bkxiMlIxUW52dGVpRjdvUDFoNGxENjZfSkJ6eWtkdVM4anhYTFJyV1RSdDJTSzRHS25taF9CODBaZkVCdnUwdW1YSGtqdzdvTmxVd21OQ3paejFrckwzMThzdUJhdFVaR3Fxa3plUUlwVXd3Q1J5ZnNvREJ0U2pWS21kMl9OVGxkTWlzN3BIaFJkRVRGa09jbDg4RUFicmdTdVV0Uk9sbUJ6Y2dEdEl4Ylp1NmJVeHNTQlB1dlNKdw?oc=5)
+
+---
+
 ### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
 
 2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
@@ -134,6 +174,16 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2
 
 ---
 
+### [Fibromyalgia chaos, Piga (FdI): «Majority should backtrack on the stop to the allowance» - L'Unione Sarda](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0d9IBwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0d9IBwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0dw?oc=5)
+
+---
+
 ### [Cheltenham physiotherapy clinic invests in 'cutting edge' radiofrequency technology to treat muscle and joint pain](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
 
 2026-12-16 <span class="news-indication-tag">joint pain</span>
@@ -151,6 +201,26 @@ Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+---
+
+### [Women With Fibromyalgia Show Higher Brain Morphometric Similarity](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGZGZkl6UDhUTDB5dERDWXMxX1EwSk1nUnotTWZMUmJ0dGpVUm9NU2NiTUtGZzlTMjR3WmpmU2dtUDBrVEtmZGt1WWQxaHUxTHRENnd0UE45NlVPNGgyYlNhUG82TTd2c1lzaVJJX3lKNEtXNjZLQmVhLXFsZXZMRU5mYnNDa0piSEt1MEJuQlROMkp3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGZGZkl6UDhUTDB5dERDWXMxX1EwSk1nUnotTWZMUmJ0dGpVUm9NU2NiTUtGZzlTMjR3WmpmU2dtUDBrVEtmZGt1WWQxaHUxTHRENnd0UE45NlVPNGgyYlNhUG82TTd2c1lzaVJJX3lKNEtXNjZLQmVhLXFsZXZMRU5mYnNDa0piSEt1MEJuQlROMkp3?oc=5)
+
+---
+
+### [Fibromyalgia Pain Improved More With Cyclobenzaprine 5.6 mg - Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Cyclobenzaprine</span> <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzJVWGQ0czc3UWJCM3pQajVHSmV6LTNCVFlhYmRTQ3BGTmQ5WlN4akVjMVpfTUpXNTFWalpuREluNGZBY1cxNGt2QUQyd0FFRWJBOENLZ1FqWkJDYklwZkJJTWpra3NaM3cxNno4TzV0bUhsVmxzRWNEZTZZWG9ReG4tTG1CUGkzVV8xOENOUzcta3VlcVJlbUllc1prUFIxR21vdkRWc25HLTlGNVZaUUVkYjNHZUdQZHlpN3hnTEttaDk3ZzItdTlDdThnNjZK?oc=5)
 
 ---
 
@@ -471,26 +541,6 @@ Source: [Cleveland.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjJ
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
----
-
-### [Cochrane review challenges benefits of turmeric supplements for knee osteoarthritis](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
----
-
-### [Feeling Mentally Exhausted Already? Pollution, Poor Sleep And Dehydration Could Be To Blame](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
 
 ---
 

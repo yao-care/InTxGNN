@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+---
+
 ### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [Parkview Health](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmE4c01sSjExQy1uU1I3MmVEOU9IUWd4YmxrSGVTZVE2aHZnWFNySTlvc1FaUG52OWt0VXhmaHdrS2ZNUGNDWkpnRzJOSWNlSXUtcHpINHJ3em5CZzBkcU1EOEpBQ1JfX1lRdHlWbzZaeGFyN25JblpncG5jRldzbmRvMlg1S3JJNEkwelMxSUJXa1pyemRydmI4QUZEZ0hIZC15YTk5c05JUWcya2g3TFlyT3lJS2FEcTFMcUFad3lvLWc?oc=5)
-
----
-
-### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 ---
 

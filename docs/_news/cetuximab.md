@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cetuximab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 </div>
 
 ## Related News (25)
+
+### [Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
+
+---
 
 ### [AI shows promise in advancing colorectal cancer screening, diagnosis, and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
 
@@ -281,16 +291,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dx
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
----
-
-### [Targeting antioxidant defenses could overcome colorectal cancer drug resistance](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
 
 ---
 

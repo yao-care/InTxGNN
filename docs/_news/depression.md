@@ -3,7 +3,7 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 29 articles, 4 related drugs."
+description: "Health news about sadness (depression). 31 articles, 4 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (31)
 
 ### [Over 30% menopausal women report anxiety, depression. Only 8% get help](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
 
 2026-12-18
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+2026-12-18
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
 
 ---
 
@@ -72,6 +80,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3h
 2026-12-15
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
+
+---
+
+### [Michael Roizen, M.D.: Make anti-depression therapy more effective; the measles menace - The Crescent](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
+
+2026-12-14
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
 
 ---
 

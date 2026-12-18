@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carboplatin. 9 predicted indications."
 permalink: /news/carboplatin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Carboplatin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 </div>
 
 ## Related News (31)
+
+### [Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
+
+---
 
 ### [AI shows promise in advancing colorectal cancer screening, diagnosis, and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
 
@@ -340,16 +350,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQO
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
----
-
-### [Targeting antioxidant defenses could overcome colorectal cancer drug resistance](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNVk9CMGJqSWIwV2ZtUDFhUnZQTzFodXpIODRmVFF6NmhaNGtRQWRrVVZGU1BTZnRUY25MOV81VFlNZUJkMVdQdFRoVGlhZ2Z5Y2dzb1J5S0xrUGxEVGVRdXhmUjRJVUtzdnV4RDRPUmkxLWhZSUc4NG9aYnpBcmUwT3RwbnR2RnpMdGFBMzMwRkF0SWloLUZ3UzBQNDUyVlJqLUM2bWxjd0tKUjZ6ekIxYXRaZW5MSEZhREp5NmZ5ZXZEUDUtRnc?oc=5)
 
 ---
 

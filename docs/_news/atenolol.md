@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Cold weather and rising air pollution can affect your heart, lungs and blood sugar; doctors explain health risks and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
+
+---
+
 ### [4 Best Teas for High Blood Pressure That Lower Your Numbers Naturally - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">high blood pressure</span>
@@ -49,13 +59,13 @@ Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2Z
 
 ---
 
-### [Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals - The Kashmir Horizon](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5)
+### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
-2026-12-17 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">eye pressure</span>
 
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
-Source: [The Kashmir Horizon](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybk
 <span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
-
----
-
-### [Cardiac arrest symptoms to know after Don McLean’s death - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
 
 ---
 

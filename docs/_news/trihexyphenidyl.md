@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 
 ## Related News (50)
 
+### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+---
+
 ### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2Rx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [www.thepharmacist.co.uk](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9nVko4MS1Ebjd4SU42bDRNZG80NkNKTDBXcm1uTXhBdVJHWENONDRqTDk2ZEZoSHdTYWtlWDZlSVVEQXJ3SjJ6dVQ2dlVhRVpqcjdXNnBweTlUeEI3Vk05UDNxQS1kX0VFdWk2bGk1MkVuSEQ4ZV80SWZyZ1VKX3hGUm1OeGt6aWRXS0s4RWwyTmNmV0VWT2Rzb3ZsaWN6NlJpYXhWN1U0TEd5WWE1TVhUcTJGd042?oc=5)
-
----
-
-### [Waste product from strawberries may fight Parkinson's disease - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlUX3pNM2FOZk1RZE1mbm9zUWlLQUFZTTRJelQzbmRYTTgzc3VHZDBfUmZCdGR5S1E5TUpRb1ktbHdTbHJVOE5LOVhJOWZHd05ncWJfdVhIQ2JMUEQ4SHhwU0piWTlQTHJldlBYWUxZZ2swS1R3Uk9uei1sbHlsMDNhM3ctYVpIdWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">parkinson's</span>
-
-<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlUX3pNM2FOZk1RZE1mbm9zUWlLQUFZTTRJelQzbmRYTTgzc3VHZDBfUmZCdGR5S1E5TUpRb1ktbHdTbHJVOE5LOVhJOWZHd05ncWJfdVhIQ2JMUEQ4SHhwU0piWTlQTHJldlBYWUxZZ2swS1R3Uk9uei1sbHlsMDNhM3ctYVpIdWc?oc=5)
 
 ---
 

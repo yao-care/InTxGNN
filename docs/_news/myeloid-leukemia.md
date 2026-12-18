@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "leukemia (myeloid leukemia) News"
+title: "blood cancer (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (myeloid leukemia). 28 articles, 18 related drugs."
+description: "Health news about blood cancer (myeloid leukemia). 29 articles, 18 related drugs."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-18
 ---
 
-# leukemia (myeloid leukemia) News
+# blood cancer (myeloid leukemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about leukemia (myeloid leukemia)?">
-<strong>leukemia (myeloid leukemia)</strong> currently has <strong>28 news articles</strong> and 18 related drugs.
+<p class="key-answer" data-question="What news is there about blood cancer (myeloid leukemia)?">
+<strong>blood cancer (myeloid leukemia)</strong> currently has <strong>29 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “leukemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -53,7 +53,15 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+2026-12-18
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+---
 
 ### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
 

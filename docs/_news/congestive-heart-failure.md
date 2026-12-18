@@ -48,6 +48,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [How nanotech brings lab-grade heart failure testing to smartphones - Medical Buyer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDRoSmljUk1IN0NpaTlyQ2NWaFA0VFpaUFhydkRfeVNsZHJ1WEZyMWpFdmhleVlkaGIweDNYVTY0Rk83RW40WmFMWTg5emFhQXQyOFFNdHd1M0wtMDlqZkFpalZqYnpvSHpqaVRXUk9McFVHWG02amduM0gwWU1yeThWZ2ZYYVFqTTctWWhzQkVURkJyR01HenNR?oc=5)
+
+2026-12-17
+
+Source: [Medical Buyer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDRoSmljUk1IN0NpaTlyQ2NWaFA0VFpaUFhydkRfeVNsZHJ1WEZyMWpFdmhleVlkaGIweDNYVTY0Rk83RW40WmFMWTg5emFhQXQyOFFNdHd1M0wtMDlqZkFpalZqYnpvSHpqaVRXUk9McFVHWG02amduM0gwWU1yeThWZ2ZYYVFqTTctWWhzQkVURkJyR01HenNR?oc=5)
+
+---
+
 ### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 2026-12-17
@@ -309,14 +317,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJx
 2026-11-21
 
 Source: [NENow.in](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
----
-
-### [Anemia and Iron Status in Pregnant and Postpartum Women With Acute Heart Failure](https://news.google.com/rss/articles/CBMidkFVX3lxTE01N1MyS1pPS1NWb054RmVSSU5odlZQSEtGYnNlZjNWME1Vd0pXeUM1bGlfZmVTN2FEeTVKZm9Ja0pYNEwyRVRXSlJpR181NDlRU1lQUGlkUDNtZTdybFBFamZSZzdlQ1FzTG9lZUFUaEx6UGJPZXc?oc=5)
-
-2026-11-18
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMidkFVX3lxTE01N1MyS1pPS1NWb054RmVSSU5odlZQSEtGYnNlZjNWME1Vd0pXeUM1bGlfZmVTN2FEeTVKZm9Ja0pYNEwyRVRXSlJpR181NDlRU1lQUGlkUDNtZTdybFBFamZSZzdlQ1FzTG9lZUFUaEx6UGJPZXc?oc=5)
 
 ---
 
