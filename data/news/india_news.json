@@ -1,26 +1,182 @@
 {
   "source": "india_news",
-  "fetched_at": "2026-12-17T22:32:47.988088+00:00",
+  "fetched_at": "2026-12-18T05:57:31.832739+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 74,
+  "health_related_count": 81,
   "news": [
     {
-      "id": "c1149c4bb5b3",
-      "title": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet - Futura, le média qui explore le monde",
-      "published": "2026-12-17T22:08:51+00:00",
-      "summary": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "id": "3dc72e09759d",
+      "title": "Highlights 2026: health and humanity in focus - The Lancet",
+      "published": "2026-12-18T04:15:37+00:00",
+      "summary": "Highlights 2026: health and humanity in focus&nbsp;&nbsp;The LancetGlobal health in 2026: 5 stories that defined the year&nbsp;&nbsp;World Economic ForumTop 5 Infectious Disease Content of 2026&nbsp;&nbsp;The American Journal of Managed CareThe Stories—and the Word—That Defined Public Health in 2026&nbsp;&nbsp;Johns Hopkins Bloomberg School of Public HealthBest of 2026: A Year of Global Health in Photos&nbsp;&nbsp;Think Global Health",
       "sources": [
         {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3aGNUanRTSlNlRmFwZ2NPTXMybFJTWFlVcy0xT1RMQzB4TWVabkE3VmR4VzVBUXpaeVJRWTdKZDBtX2VJSE00LU9BdDh3YklNSWRuMUt6N1lYd0xKWlZvSGl5NFZpeU9WWkdRTEo1ZEozcGpRd2g4MmpCd0JFTHRaY1pMUlhibmVoMGVBWE4ybjRIRVRfUUhzNG9pUTFVaF9RUDlUWnNsVE9mNzU5LUI2eHBLYzdkb3RaZTdnYjZYb1FnMHpUZmE5R3FQMU9qejVET3ZKNGxxSC1XaFM5SlMxeWFSWmZEUl9pa2h0Yk1VY0JXYUU1YWFiYUhaZXhnUmx4R2NO?oc=5"
+          "name": "The Lancet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW1XM3hMNUt1dEJJWTVzdzRCaFQ5Mm02UmJaVThDRlhkMGFRekpacHNfdkduN1JRZGRFTk1ScU5NcnFkZ29XeGsxMDExT01zUzk1RVRFa1ZFTEpDZVRyQnlLcHVhOElSMXlMZ3ZmODU1R2c5RnpwZWxwOXRJSEJfMm1DSFlxbU5uTU1McWxSeWNXalkzNXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8ddbcf17d021",
+      "title": "MAIT cells target liver cancer and tumor-protecting immune cells - News-Medical",
+      "published": "2026-12-18T03:24:00+00:00",
+      "summary": "MAIT cells target liver cancer and tumor-protecting immune cells&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3aa7d25f7b06",
+      "title": "Rituximab-cyclophosphamide combination speeds disease control in severe lupus - News-Medical",
+      "published": "2026-12-18T03:16:00+00:00",
+      "summary": "Rituximab-cyclophosphamide combination speeds disease control in severe lupus&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk5mYXlmR2xHVk5pSG1tQWJ3TXkxak9LZjRlckFaVGlhUGVDdERBelE1NVc4MDdIZktKbEVDQm9KbHVWNS1rU1RTbUtIT215MlVMUzhQRWRMVER1a29udXQ4dUhfM1hzdzJoMkRxNVpIbF9EWnp0anVRM2lvR3lYWllqY3J3UGFuYTNnYUNCcEVrdDZVRWlXTVZzR1pQdmlzWEFsWU9DM2M0YXYtVE9SdmlmUVJSVGRnMElFbklYdmxYUTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "42ba07b9671b",
+      "title": "Bengaluru urologists call for earlier prostate checks for men at higher risk - NYOOOZ",
+      "published": "2026-12-18T02:40:00+00:00",
+      "summary": "Bengaluru urologists call for earlier prostate checks for men at higher risk&nbsp;&nbsp;NYOOOZNew prostate cancer screening guidelines recommend earlier testing for some men&nbsp;&nbsp;Spectrum NewsProstate cancer survivor shares message of awareness as screening guidelines change&nbsp;&nbsp;WAFFProstate cancer cases trend in wrong direction&nbsp;&nbsp;ssnewstelegram.comFikreab Tefera: When to Start and Stop Prostate Cancer Screening Under the 2026 ACS Guideline&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "NYOOOZ",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "10024f023711",
+      "title": "From Presumed Hematoma to Immunoglobulin G4-Related Disease: A Persistent Frontotemporal Scalp Mass With Multistation Lymphadenopathy - Cureus",
+      "published": "2026-12-18T02:30:30+00:00",
+      "summary": "From Presumed Hematoma to Immunoglobulin G4-Related Disease: A Persistent Frontotemporal Scalp Mass With Multistation Lymphadenopathy&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQ2Y0QWExd1d4X29DRlJEZklTTVNkZWJUTWRVdGRqNzEtTl9naG1yRVUwSVRhMVNFdGVwX05UVWhjSm1uV3ZoQmZKWEwzSFRpNkpIci16RUFUWnF0ZnNLVl9DZmJtVUFveG5NOXFVMXFmdldZMThReVQ5amlIU0NJSGdicHFPU3hBWTA2MlRDSXJnRDdnRnF2NDJ6X1pvWXpFMjNIcGc1OThZYUhjbW5HV1dIUU16cl9OODAybC1ZaXlSZ1UyOXZpRDRzUlJpZHFnLVhnWUZXMGwyTEx2ZlhaNm1xLURVUVQ4LU9CTWlxWnlDWTBDMkdrdHFIRWExN3NY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "52033dc87269",
+      "title": "Earth’s ocean glint could help us find habitable exoplanets - The Hindu",
+      "published": "2026-12-18T02:30:00+00:00",
+      "summary": "Earth’s ocean glint could help us find habitable exoplanets&nbsp;&nbsp;The HinduSpectral observations of Earth as a habitable exoplanet analogue&nbsp;&nbsp;NatureDistant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt&nbsp;&nbsp;NASA Science (.gov)Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint&nbsp;&nbsp;Phys.orgNASA Looked at Earth From 10 Million Miles Away as If It Were an Alien Planet and Made an Exciting Discovery&nbsp;&nbsp;ZME Scie",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4bfaf829ab09",
+      "title": "TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group",
+      "published": "2026-12-18T02:24:11+00:00",
+      "summary": "TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies&nbsp;&nbsp;European AIDS Treatment GroupLifeScienceHistory.com Release E-history Spotlight in Support of HIV Awareness Month&nbsp;&nbsp;The National Law ReviewJohn Green on HIV: 40 Million People, 600,000 Preventable Deaths a Year, and a Cure Science Already Has&nbsp;&nbsp;BigGo FinanceWhy This Disease Is So Brutal｜In a Nutshell&nbsp;&nbsp;BigGo Finance",
+      "sources": [
+        {
+          "name": "European AIDS Treatment Group",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ccea1ced90b6",
+      "title": "Upfront Upadacitinib Therapy for Patients With Acute Severe Ulcerative Colitis - DocWireNews",
+      "published": "2026-12-18T02:05:29+00:00",
+      "summary": "Upfront Upadacitinib Therapy for Patients With Acute Severe Ulcerative Colitis&nbsp;&nbsp;DocWireNews",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaC1DMkxCNkxkcXJIOWdZa05XS25vV3FXLXF2YlJnejg2TElFTi1VVXFRQlhNaWtwdEJoWm1YRUl3NG5zYTFyM0tmX1JUWllkMHJvUHBVT0hLd0NmMk5qbk9WRTZDRUxKQ2IxLVZFRFBxcjBrZTlKUFJ1aExUQURoX09UMzBJWlpGUkVpcGJ4bFRzdUwwaFlrLUg0RTlhX05GaG5aVC0zQ29Hak1hY1FMMw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a46444eb3d48",
+      "title": "Can a single blood test pick up signs of 14 different cancers? A Bengaluru firm says its new test can - The South First",
+      "published": "2026-12-18T01:32:09+00:00",
+      "summary": "Can a single blood test pick up signs of 14 different cancers? A Bengaluru firm says its new test can&nbsp;&nbsp;The South First",
+      "sources": [
+        {
+          "name": "The South First",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV3VYNGZ3SldNSklKTGprcXF2UlFKbWwySXNCY1ZPSXZEUWxHVXAzbHdHZ1VaYmdtdHFsRXY0M0lkdk9QakJRVFhnV190VlRONjdqVUFWNVBYbUxXLWtzZXlwQTFQQ0JiUG5mR29QMndFWW1CNmhvaGwzQWFCQ3pUaEVWSFd6RmtzcXdsSDFsSWJEb1F5VUQwbUxKRDVKYnplTnVENl9LZkdRNmtjaFRmT29aZXdLeEpxNW11ejV3cjBEbWxBZG9kdXFXMW92QVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "88fe8ce02c85",
+      "title": "New study shows how cosmic shockwaves could transform space dust into the building blocks of organic chemistry - Research Matters",
+      "published": "2026-12-18T00:30:00+00:00",
+      "summary": "New study shows how cosmic shockwaves could transform space dust into the building blocks of organic chemistry&nbsp;&nbsp;Research Matters",
+      "sources": [
+        {
+          "name": "Research Matters",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWZhWEtEd2E2YnByUks5X0ZBMzFTclJRbVJKclpkYnV5dEpwVDEtajZ4N1VBa3pMTElhSkxMcTg1OEFjamlBOFhmM1R0N0V0VGZqdUwxRW9CZGQ2RGJKQVFJQV9Mc0ZERF9qTUdhU2pIc19EVU4xeXNzeFhva2lJbk9KRXdNZFJtT0I1VkIzWWdicFlTMmNwd0c2QzJDZWM3aWFjMmpiUmZ3SFRSZExxSTJzRTNjcUllRGdrRTRPOU5tc0FKYTJlTk9lbmdwTF9LZGp0Mi1UNG5xZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c4e699e1483a",
+      "title": "Evaluation of type 2 diabetes like subtypes in gestational diabetes - Nature",
+      "published": "2026-12-18T00:04:44+00:00",
+      "summary": "Evaluation of type 2 diabetes like subtypes in gestational diabetes&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLZDVINlNWVWxTRE15aWttOVdEcE5oTEJVUThTLV85dWlfNGc3XzU5aUFydFI5NEpLRlVzMHY3bkdSMW85TFZycmtEenRIdllBNnlnS2w5ZXRJVEtuV3U0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fdb8f72018ac",
+      "title": "Quantitative color image analysis using the red-to-blue ratio in photodynamic diagnosis of bladder cancer - Nature",
+      "published": "2026-12-18T00:04:43+00:00",
+      "summary": "Quantitative color image analysis using the red-to-blue ratio in photodynamic diagnosis of bladder cancer&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15Zmt4Q2JrRFdGd1A5eHRPWU5pNGRLbjdYZ0IwSFJ3MVA5Y21GUFBuT0pOOHNJYTdDN0dCR1BLRVp6RXhFbThheGY0TE1vbzRuMzdxVDBnMjUxOWFJUjg4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "916d74a7ce81",
+      "title": "Gut bacteria may influence fertility long before pregnancy begins - News-Medical",
+      "published": "2026-12-17T23:55:00+00:00",
+      "summary": "Gut bacteria may influence fertility long before pregnancy begins&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOG54MDVIVjkwOFV0em9zdUNMdkNBVzExSGVuZ0hyQnplRVdHTURGNi16Nk9GVmRPTnNLZ2VpLVpMa0J4SXdNai1qYzB6eml5dGVXbW16eUY1UEZyRzUtWkMzSElXb3lBbGpueEt1ak9qV3JOSEQ2eEI5NG42d3BZNVB0cThTWjdKOXNkWWROS21oUEF3bno4ejZnNzhPYV9ZM3NEenJWNGRGQnNOam1OTmw2MA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aed8bf2eede3",
+      "title": "Neural correlates of cognitive alterations and hallucinations in Parkinson’s disease - Nature",
+      "published": "2026-12-17T23:54:15+00:00",
+      "summary": "Neural correlates of cognitive alterations and hallucinations in Parkinson’s disease&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mZFhOemFqUlE5d3RzZldKYmJUZFgzQUdMcHU5LUNYQlRhVFkxQllPODl0aGZWbElsOVVHNmZBQWplbWxXaFc0MEdqTDB6R04yRWV3MkcyMzIzbDFoMzNR?oc=5"
         }
       ]
     },
     {
       "id": "5a35beade3fe",
       "title": "Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease - Cureus",
-      "published": "2026-12-17T21:50:37+00:00",
+      "published": "2026-12-17T23:50:27+00:00",
       "summary": "Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease&nbsp;&nbsp;Cureus",
       "sources": [
         {
@@ -30,26 +186,62 @@
       ]
     },
     {
-      "id": "de84f63d6042",
-      "title": "2027 ADA Standards of Care: Diagnosis and Classification - Medscape",
-      "published": "2026-12-17T21:45:39+00:00",
-      "summary": "2027 ADA Standards of Care: Diagnosis and Classification&nbsp;&nbsp;MedscapeExpanded CGM and Earlier Use of SGLT2 Inhibitors and GLP-1 Agonists- recommends ADA's Standards of Care...&nbsp;&nbsp;Medical DialoguesThe American Diabetes Association Releases the Standards of Care in Diabetes—2027&nbsp;&nbsp;American Diabetes AssociationADA backs broader use of CGMs in new guidelines&nbsp;&nbsp;MedTech Dive2027 Standards of Care, Sections 13-14: Older Adults, Kids&nbsp;&nbsp;Medscape",
+      "id": "d9e9459c5e27",
+      "title": "Clinical value of α-synuclein CSF and skin seed quantification in idiopathic REM sleep behaviour disorder - Nature",
+      "published": "2026-12-17T23:22:31+00:00",
+      "summary": "Clinical value of α-synuclein CSF and skin seed quantification in idiopathic REM sleep behaviour disorder&nbsp;&nbsp;Nature",
       "sources": [
         {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1UckQwLWdpY09rSmN0NC1FSzRtZndqQVNlSURQQ2tQYmZjZDlqVk9hdDd2MlVVbWVIQW9DZk1GWkJETlk2LUUxYW41VVZYSUE0OUxaZExJeVJ0RlhGRWhlb2FCcmhyRGF0RXNPUGFLTjBSTjFURS1nZ2dNQTVQQnFiMXN5LUE4N3BGU2kxcl8zYUhDYlNEcFFmMjR1dw?oc=5"
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVNVBUWHl4YTNJUU82RW56U1NYODNwbUxGMFNSNmp1Q1hjUklpUDlCcEUzamJla1A2Zl9SdUpmcUVFMUF6MG1ONmIwYzE3bFhsUnNmWUJtU0RFYmR4Sno4?oc=5"
         }
       ]
     },
     {
-      "id": "1042ed2a5852",
-      "title": "Recurrent Abdominal Pain in Children: A Practical Review of Assessment, Investigation and Management in the General Paediatric Clinic - Cureus",
-      "published": "2026-12-17T21:35:44+00:00",
-      "summary": "Recurrent Abdominal Pain in Children: A Practical Review of Assessment, Investigation and Management in the General Paediatric Clinic&nbsp;&nbsp;Cureus",
+      "id": "2f14c8ae2bc1",
+      "title": "Vivek Subbiah: Largest Dataset of a RET Inhibitor in RET Fusion-Positive Tumors Beyond Lung and Thyroid Cancer Published - Oncodaily",
+      "published": "2026-12-17T22:53:54+00:00",
+      "summary": "Vivek Subbiah: Largest Dataset of a RET Inhibitor in RET Fusion-Positive Tumors Beyond Lung and Thyroid Cancer Published&nbsp;&nbsp;Oncodaily",
       "sources": [
         {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWGRfbG1CaFhsYjNpNGk4WTBwcEFSZjE4SERzQkZDN0RGeVlUa3FRVjl1clhhNjNianJXMl9BTUFQNzZJdWZULU9WdzRpTXlVclFlckRDcmlTRk9lUzBrRGNDVmxYYWJiaGNIdzRfNFdZTS02RUlOVzNDQUVGNDNEb2wtM0NVMTNUdnBaWm1ycFIyT1RzS3o2UXhZdmhVVko1XzVvVnhWMmljWHhOQnlKSFdXRXpwSTRyeFJPeHlkMmk2Y2FGYm53ZldBR1pTbmxKRGg2Z0pfSVRmQ2E4QnNXOWdVRWM1dnl1Z1M3RGNCeUtZeE5hNmpKcG1NdWZpVTBOMTd0WFVOaVd4dFhnMXU2MThjZ2w4MlhF?oc=5"
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNGFpMExadFJxSDJYaFNGS1NuT2p0UXplc3MwamEySS1kZUJlM294dXNwbUFZRUF1ejVWMjV4N18xUk9QZmZvQk0zVGc5RHViVTRfSTA0ZDZmdS04X1M4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "badb3efa12b4",
+      "title": "Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India - Nature",
+      "published": "2026-12-17T22:49:57+00:00",
+      "summary": "Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0d1608dacf70",
+      "title": "Gene Expression Profile Refines Risk Stratification in High-Risk Cutaneous SCC - DocWireNews",
+      "published": "2026-12-17T22:29:20+00:00",
+      "summary": "Gene Expression Profile Refines Risk Stratification in High-Risk Cutaneous SCC&nbsp;&nbsp;DocWireNews",
+      "sources": [
+        {
+          "name": "DocWireNews",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcU9KWFhCU1hkaDVYRWc2S29qREFzazhaSjJXZmNsZ2JtOXhDZ2NjTld0Ykp3bG1kaFFzcFFWd1pWVGF5OG5lZmROSWtHeEhqWVlfeTdhS0pxbXo0R0k3QXRGcjgxNGFEdzBlbjRyOEp0VUdKa01xWUFlZXNxbmkwVG52ZTdwekdPNWJHd2xpaGxkM2tNLV9FUmM0cjg3ZmNISVktQU9rSlQzaGVPa3JmVA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1149c4bb5b3",
+      "title": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet - Futura, le média qui explore le monde",
+      "published": "2026-12-17T22:08:51+00:00",
+      "summary": "In Mars's northern lowlands, researchers mapped what looks like a continental shelf. It suggests an ocean once covered a third of the planet&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3aGNUanRTSlNlRmFwZ2NPTXMybFJTWFlVcy0xT1RMQzB4TWVabkE3VmR4VzVBUXpaeVJRWTdKZDBtX2VJSE00LU9BdDh3YklNSWRuMUt6N1lYd0xKWlZvSGl5NFZpeU9WWkdRTEo1ZEozcGpRd2g4MmpCd0JFTHRaY1pMUlhibmVoMGVBWE4ybjRIRVRfUUhzNG9pUTFVaF9RUDlUWnNsVE9mNzU5LUI2eHBLYzdkb3RaZTdnYjZYb1FnMHpUZmE5R3FQMU9qejVET3ZKNGxxSC1XaFM5SlMxeWFSWmZEUl9pa2h0Yk1VY0JXYUU1YWFiYUhaZXhnUmx4R2NO?oc=5"
         }
       ]
     },
@@ -66,14 +258,38 @@
       ]
     },
     {
-      "id": "0e37662dfd94",
-      "title": "Burden of snakebite envenoming in northern Benin: A retrospective cross-sectional study in the Tchaourou district - PLOS",
-      "published": "2026-12-17T21:08:01+00:00",
-      "summary": "Burden of snakebite envenoming in northern Benin: A retrospective cross-sectional study in the Tchaourou district&nbsp;&nbsp;PLOS",
+      "id": "8366152202a6",
+      "title": "Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals - The Kashmir Horizon",
+      "published": "2026-12-17T20:46:11+00:00",
+      "summary": "Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals&nbsp;&nbsp;The Kashmir HorizonWinter Medical Emergencies in Jammu & Kashmir&nbsp;&nbsp;Rising KashmirWinter Heart Health: 5 Daily Patterns You Need To Change, According To A Cardiologist&nbsp;&nbsp;NDTVKashmir's cold wave is driving a heart attack surge: What doctors want you to know&nbsp;&nbsp;The Times of India49 heart attacks in 48 hours: Kashmir’s winter chill puts health in focus&nbsp;&nb",
       "sources": [
         {
-          "name": "PLOS",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSk45WTR5Nl84RFVuTlBBRXY5eUZ4bmZqbFh6Sks4a29xYUJrRFdxYVB1MXEzdnBMSDJsc2s5VXNnOW1Xbm1LVGZfcVBxSV9aMFE2eUlQZ3RnZ0RIbjdKUk1KMFFwOTdjUTBESC1odmt3V1MxQmJYUDFXSDVmQ3M?oc=5"
+          "name": "The Kashmir Horizon",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "feda00910933",
+      "title": "Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system - Medical Xpress",
+      "published": "2026-12-17T20:40:08+00:00",
+      "summary": "Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system&nbsp;&nbsp;Medical XpressSee more headlines and perspectives on Google News",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "312ef612b02b",
+      "title": "NASA's Jason Rhodes: Roman Telescope Arrives as Evidence for Changing Dark Energy Grows - BigGo Finance",
+      "published": "2026-12-17T20:08:00+00:00",
+      "summary": "NASA's Jason Rhodes: Roman Telescope Arrives as Evidence for Changing Dark Energy Grows&nbsp;&nbsp;BigGo Finance‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos&nbsp;&nbsp;The GuardianWhat Theologians See in NASA’s New Photos of the Universe&nbsp;&nbsp;The New York TimesNASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough&nbsp;&nbsp;Science DailyNASA's Roman captures oddball stars blinking in Large Magellanic Cloud&nbsp;&nbsp;",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNEVEN2Q0T3dDMExWYkRBUnBScU9aWnVUU0dkcEZjUlFkc09JdVl0RXI1US1yNjE5TXFmYXpHMUxyNjBFZE5RZnhiN3FheGdkUk9uRUk0X3VfeGM?oc=5"
         }
       ]
     },
@@ -102,18 +318,6 @@
       ]
     },
     {
-      "id": "cd18fe9d1d2c",
-      "title": "Improving notification, screening, and integrated guidance for hospital timely sepsis recognition in Niagara (INSIGHTS-Niagara): An institutional ethnographic study protocol | PLOS One - PLOS",
-      "published": "2026-12-17T19:02:38+00:00",
-      "summary": "Improving notification, screening, and integrated guidance for hospital timely sepsis recognition in Niagara (INSIGHTS-Niagara): An institutional ethnographic study protocol | PLOS One&nbsp;&nbsp;PLOS",
-      "sources": [
-        {
-          "name": "PLOS",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qRTdmMl9YT3hqOEp0VTdaWDhJTHZVWUdxVzRnM0dxUGhwVmpKa0ZsS1RDdE5EMzBSUm9RYnhNcnl0S3FqVkdaLTJYdlRuRmFtbS1CczJQTzdoY1o2N2hqS1J6ME5QWXR2d2EwSDBmdHhyMWhLODRIZG90a3NYdw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "7af5148e2bd9",
       "title": "Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One - PLOS",
       "published": "2026-12-17T19:02:38+00:00",
@@ -126,38 +330,26 @@
       ]
     },
     {
-      "id": "e224b45dff2d",
-      "title": "The Heavens Declare the Glory of God: The First Images from the Roman Telescope - FSSPX Actualités",
-      "published": "2026-12-17T18:48:57+00:00",
-      "summary": "The Heavens Declare the Glory of God: The First Images from the Roman Telescope&nbsp;&nbsp;FSSPX Actualités‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos&nbsp;&nbsp;The GuardianWhat Theologians See in NASA’s New Photos of the Universe&nbsp;&nbsp;The New York TimesNASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough&nbsp;&nbsp;Science DailyNASA's Roman captures oddball stars blinking in Large Magellanic Cloud&nbsp;&nbsp;Phys.",
+      "id": "79e79845f459",
+      "title": "Hydrogel-based chemoimmunotherapy approach could jump-start antitumor immunity in glioblastoma - Medical Xpress",
+      "published": "2026-12-17T18:20:09+00:00",
+      "summary": "Hydrogel-based chemoimmunotherapy approach could jump-start antitumor immunity in glioblastoma&nbsp;&nbsp;Medical XpressJumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials&nbsp;&nbsp;Wyss Institute at HarvardInjectable Hydrogel Enables Targeted Chemoimmunotherapy for Glioblastoma&nbsp;&nbsp;Inside Precision MedicineHydrogel therapy for glioblastoma tested in mice — News-Medical&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
-          "name": "FSSPX Actualités",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkVZRlhGYXp6Ny1vNHpvUjN6YjFyaTR3OWdvZjZfSy1ac1RoOUw4YkhtQ2U2aWN0bVJPdlVKOFpjUl9uZGNFLU1wZzI1R2pBMjJzeEpQYVhGTnFoZnQ2T2psQzRnYi1ySjF1T1dHMDVtSzM2N09OcFBzcS1rLWFsZUZjZ0NYQndzVHdqU19ySlY0QUZhN0pyY2pqdmVkYS1nNm5od1lieGE?oc=5"
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQklfTWg1Y2lHWjJYTFR1YmhCSEp6RHpFeWhSQlV6cVdYTDNKTHp2T0JaV205cGZMZnczQzA4TW1FNk9sbVhBbElXOVg0M3FaSF9Ya01PWTZXcDRXbDBGNExMb0RJelJsb0Q2Z2lLci1MTEUyOEVwQ24tcjViWFBwV2ZoalBRMlgzaTlFMVQwZlhrYzJ6SWdoek1XZVA?oc=5"
         }
       ]
     },
     {
-      "id": "550228d36c3b",
-      "title": "Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk - Oncodaily",
-      "published": "2026-12-17T18:44:52+00:00",
-      "summary": "Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk&nbsp;&nbsp;OncodailyObesity may increase the risk of the most common type of stomach cancer&nbsp;&nbsp;Euronews.comNot Just Diabetes Or Heart Disease: Lancet Study Warns Higher BMI May Increase Risk Of Common Stomach Cancer&nbsp;&nbsp;News18Obesity Can Lead To Stomach Cancer, Finds Lancet Study&nbsp;&nbsp;Times NowObesity Linked to Common Form of Stomach Cancer&nbsp;&nbsp;Medscape",
+      "id": "75ca913ce0b4",
+      "title": "Obesity Linked to Common Form of Stomach Cancer - Medscape",
+      "published": "2026-12-17T17:42:22+00:00",
+      "summary": "Obesity Linked to Common Form of Stomach Cancer&nbsp;&nbsp;MedscapeObesity may increase the risk of the most common type of stomach cancer&nbsp;&nbsp;Euronews.comNot Just Diabetes Or Heart Disease: Lancet Study Warns Higher BMI May Increase Risk Of Common Stomach Cancer&nbsp;&nbsp;News18Obesity Can Lead To Stomach Cancer, Finds Lancet Study&nbsp;&nbsp;Times NowAllan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk&nbsp;&nbsp;Oncodaily",
       "sources": [
         {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1715c0ab218f",
-      "title": "Study explores how altitude and temperature influence hearing aid performance - News-Medical",
-      "published": "2026-12-17T17:51:00+00:00",
-      "summary": "Study explores how altitude and temperature influence hearing aid performance&nbsp;&nbsp;News-Medical",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTJ0eXVJa0lXX242ZFk5dmZiZDZQaC1aZmxJTUhrVEw4SVp2WTlwT1FvUnRiZHhiZGpSR2hLY0NzTmUtcng5aW9MSGZiZTJEVWlLU0dCQmNsM3hHR0loQldRR3NWQVJmdEh1Y2FyaTNlOXpxTm4xWkhGWVdUNVplQ1FwYVdyaFRRcjFKV18xNzJHVUtJdkU5ckFMbG1DNHMxVUVjR1ZiSXJ3ZGxiQTJMZlRGZmhlZ0g3ZkVBM0lWX1R0SXc?oc=5"
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5"
         }
       ]
     },
@@ -174,18 +366,6 @@
       ]
     },
     {
-      "id": "27999ea505c9",
-      "title": "Scientists discover brain wave signature marking shifts between mental states - News-Medical",
-      "published": "2026-12-17T17:03:00+00:00",
-      "summary": "Scientists discover brain wave signature marking shifts between mental states&nbsp;&nbsp;News-MedicalBrain Wave Signature Reveals Exact Moment the Brain Switches States&nbsp;&nbsp;Neuroscience NewsThe brain wave that characterizes our shifts in mental states&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFZzZERuZHBhMXMza0JDRnBtV1B5cXJ4cmVpcF9RZHdFaVdVbThiWmhMS1hTRmt1TEpYSDBSSk5jSkZia1dScXhqLWtsdlZYajFDOHVBQUhuVkFmb05DTzRyS1JIWGQ1UUJramZYUm5SVW9OZzFHZlZvN0xHSy0zZVdhSmZhOVpaNUlubDVZa2g5cmQ5ZkkxZzI4bWU3YW0yRERtR0NZQW10eGRSdTdRRTU0WERSZnJKR1d5MFhZQ1laNG8?oc=5"
-        }
-      ]
-    },
-    {
       "id": "64c7ca8d7ca5",
       "title": "Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist",
       "published": "2026-12-17T16:47:57+00:00",
@@ -194,18 +374,6 @@
         {
           "name": "Tech Explorist",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fdb873139d39",
-      "title": "Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report - Cureus",
-      "published": "2026-12-17T16:45:18+00:00",
-      "summary": "Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report&nbsp;&nbsp;Cureus",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5"
         }
       ]
     },
@@ -222,14 +390,14 @@
       ]
     },
     {
-      "id": "9102afbc4d97",
-      "title": "Draft NICE Guidance Backs Two AI Tools for Prostate Biopsies - Medscape",
-      "published": "2026-12-17T15:27:46+00:00",
-      "summary": "Draft NICE Guidance Backs Two AI Tools for Prostate Biopsies&nbsp;&nbsp;MedscapeNICE backs two AIs to guide prostate cancer diagnosis&nbsp;&nbsp;pharmaphorumNHS to use AI to diagnose prostate cancers faster and more accurately&nbsp;&nbsp;The SunTwo new prostate cancer diagnostic tools given draft NICE approval&nbsp;&nbsp;Doctors.net.ukAI to be used to detect prostate cancer&nbsp;&nbsp;The Telegraph",
+      "id": "de5d0f19adf8",
+      "title": "Three more dengue deaths, 539 new hospitalisations in 24hrs - Daily Times Of Bangladesh",
+      "published": "2026-12-17T16:32:38+00:00",
+      "summary": "Three more dengue deaths, 539 new hospitalisations in 24hrs&nbsp;&nbsp;Daily Times Of BangladeshDengue outbreak in Bangladesh claims three more lives, 2026 death toll reaches 550&nbsp;&nbsp;The Rahnuma DailyOne dies of dengue in 24 hours&nbsp;&nbsp;Somoy NewsBangladesh Dengue Deaths Reach 553 This Year as Hospital Admissions Top 191,000&nbsp;&nbsp;Nature World News1.88 lakh hospitalised, 542 dead due to dengue in Bangladesh&nbsp;&nbsp;Inshorts",
       "sources": [
         {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5"
+          "name": "Daily Times Of Bangladesh",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1VZMkgydUlZYnFGb3Rlems0UjBoeThjOGs3cXJ0SWFZX3VHY0lfNzRNVUNvN3g0UVVPYzlQM3Z3QlY0MFRnamtpZDJmMXZxQTRrN0FaZ1BDZkFuQ0hmZnVDZ0xqNWE0TkVZekhab3RVaE1fZXNhWnpycXJ0REgxWTlB?oc=5"
         }
       ]
     },
@@ -258,30 +426,6 @@
       ]
     },
     {
-      "id": "bd620d26d20c",
-      "title": "Anatomical vs. flat mesh for minimally-invasive groin hernia repair - National Institutes of Health (NIH) | (.gov)",
-      "published": "2026-12-17T14:51:58+00:00",
-      "summary": "Anatomical vs. flat mesh for minimally-invasive groin hernia repair&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)",
-      "sources": [
-        {
-          "name": "National Institutes of Health (NIH) | (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdjdWUWpQU3Yzc3lVanNwcjFMM3dBckVlaWN3emUzcW43dmd5cnlwaU5lNHZpRXgweG1TVWdaSm9IY1JMLUtLUXc1NkRxbV9BX0lJZWtWUzZMTVRyOTFkbVhNMVlyR25ZdWVmZ0ZQVklrSENJcll0VUtLNS0zelhCbjNWNkVkRzc4bE5NMC1mU2JVOTF0N2tzbVEydUd4YmNaVm53UDlJa0pGY0FtblA1Z21ScXBwcmZlZ2VkWmZINHpubU1Bb29zVlpqTF9ielVSZm9BSGE3TkNjQUZJRXFzRDBySXk0aTJTaFJDeVhOSnplZ1k5MUJqWk9GaGlvbE9KN3pNTG1od0F4VUFnRk02RVRXTzE5NkNvYnA5ZkdReFk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "36df36b15319",
-      "title": "Child and parental factors in childhood cancer in Australia - Nature",
-      "published": "2026-12-17T14:10:19+00:00",
-      "summary": "Child and parental factors in childhood cancer in Australia&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11c3VyMXYzX1JuVmdCaGpoUkJSaGJKSHRQQkdpSHE0NERyaE9kVjJ4TV9ITXN2M3VHN0JWTC1hT0NldFE0R2JWd29JcTRGdE01RVZmUnRSek55UFotaWg4?oc=5"
-        }
-      ]
-    },
-    {
       "id": "9b764ca0c455",
       "title": "In 2002, an expedition dug a bird-like dinosaur out of the Gobi. Its arms turned out to be strangely short - Futura, le média qui explore le monde",
       "published": "2026-12-17T13:33:25+00:00",
@@ -297,7 +441,7 @@
       "id": "e6e6d47463e3",
       "title": "Nearly 50% of women across age groups in Karnataka are anaemic, ICMR-NIN survey finds, with doctors warni - The Times of India",
       "published": "2026-12-17T12:43:00+00:00",
-      "summary": "Nearly 50% of women across age groups in Karnataka are anaemic, ICMR-NIN survey finds, with doctors warni&nbsp;&nbsp;The Times of IndiaFrom Food Security to Nutritional Security&nbsp;&nbsp;Drishti IASWill 2027 bring better policies for both patients and providers?&nbsp;&nbsp;Express HealthcarePregnancy nutrition: Why Indian women may need more than iron and folic acid, experts say&nbsp;&nbsp;FirstpostMaternal anaemia: Why India’s oldest pregnancy problem persists&nbsp;&nbsp;Counterview",
+      "summary": "Nearly 50% of women across age groups in Karnataka are anaemic, ICMR-NIN survey finds, with doctors warni&nbsp;&nbsp;The Times of IndiaFrom Food Security to Nutritional Security&nbsp;&nbsp;Drishti IASWill 2027 bring better policies for both patients and providers?&nbsp;&nbsp;Express HealthcareSurvey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru&nbsp;&nbsp;NYOOOZMaternal anaemia: Why India’s oldest pregnancy problem persists&nbsp;&nbsp;Counterview",
       "sources": [
         {
           "name": "The Times of India",
@@ -321,7 +465,7 @@
       "id": "2c5cff27c6db",
       "title": "Male infertility may be an early warning sign of other health problems - News-Medical",
       "published": "2026-12-17T12:34:00+00:00",
-      "summary": "Male infertility may be an early warning sign of other health problems&nbsp;&nbsp;News-MedicalMale Infertility Could Be Early Sign To Long-Term Health Risks: Study&nbsp;&nbsp;NDTVInfertile men face up to double the risk of prostate and testicular cancer — study&nbsp;&nbsp;The Times of IsraelMale infertility linked to increased risk of cancer, diabetes and early death, study finds&nbsp;&nbsp;Rural Radio NetworkMale Infertility: Scientists Conclude Fertility Issues Are Associated With Increased Ri",
+      "summary": "Male infertility may be an early warning sign of other health problems&nbsp;&nbsp;News-MedicalMale Infertility Could Be Early Sign To Long-Term Health Risks: Study&nbsp;&nbsp;NDTVInfertile men face up to double the risk of prostate and testicular cancer — study&nbsp;&nbsp;The Times of IsraelMale infertility linked to increased risk of cancer, diabetes and early death, study finds&nbsp;&nbsp;Rural Radio NetworkMale Infertility: Scientists Conclude Fertility Issues Linked To Cancer, Diabetes And H",
       "sources": [
         {
           "name": "News-Medical",
@@ -342,30 +486,6 @@
       ]
     },
     {
-      "id": "60c5dbeace08",
-      "title": "What’s New With Avian Flu - Medscape",
-      "published": "2026-12-17T12:07:42+00:00",
-      "summary": "What’s New With Avian Flu&nbsp;&nbsp;MedscapeWhat to Do if Avian Flu Comes Back?&nbsp;&nbsp;The East Hampton StarWinter Flu And Bird Flu Co-Circulating In US, Canada: Can They Create A New Virus?&nbsp;&nbsp;Health and MeDual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap&nbsp;&nbsp;STATWriter who foresaw COVID's origins says bird flu now worries him more&nbsp;&nbsp;Geo News",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aU3RUX2ZGbmFvSE9GQmUwcGxGc3lObU9ENFk4UXIwam9LOXJTRzNpUnRJLVItRHhLdEZDSjNuSVpqYTFpZlR1T2Y2eVhmaW1kaVh2X0JwenE2WE90aE5aY3lsYTBLQ3BXUnBPckhzVGdZT09TTVpfRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "17670906d293",
-      "title": "Hemophilia A: main test fails to detect many at-risk women - healthcare-in-europe.com",
-      "published": "2026-12-17T12:04:09+00:00",
-      "summary": "Hemophilia A: main test fails to detect many at-risk women&nbsp;&nbsp;healthcare-in-europe.comA normal factor VIII blood test may not rule out bleeding risk in women with hemophilia A genes, UW researchers found&nbsp;&nbsp;Medical DailyStudy reveals hidden bleeding risks in females carrying hemophilia A gene variants&nbsp;&nbsp;News-MedicalFactor VIII Testing Unreliable for Predicting Bleeding Risk in Women With Hemophilia A Variants&nbsp;&nbsp;Clinical Lab ProductsWomen With Hemophilia Genetic ",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMXQxNGRpUXBzM2FLZTlCbHAwM1ZuUkFRYUkzUnQycTFYOF9XZmNidWlSTHNJUDhhMFh6bWZrcUhDTm9aaGZpeUFmMFJybE0yc1Z6NF83MFVYRmtkaUF6WERiQS1pY1d2TEpiNEp4SE8teG9PUlpDVElybjBCMWFEeE1KOXNGeHYyRHRrZnhTeDRCTVNGOTJF?oc=5"
-        }
-      ]
-    },
-    {
       "id": "c6033c219ac4",
       "title": "IL-23 Inhibitors Tied to Higher Risk for MACEs in Psoriasis - Medscape",
       "published": "2026-12-17T12:01:39+00:00",
@@ -378,50 +498,14 @@
       ]
     },
     {
-      "id": "566259742759",
-      "title": "High-Normal Albuminuria Can Predict Kidney Decline in T2D - Medscape",
-      "published": "2026-12-17T12:01:39+00:00",
-      "summary": "High-Normal Albuminuria Can Predict Kidney Decline in T2D&nbsp;&nbsp;MedscapeHigher Albuminuria Within Normal Range Linked to Increased Mortality and CKD Progression: JAMA&nbsp;&nbsp;Medical Dialogues",
+      "id": "fa245bf27355",
+      "title": "Breakthrough in Extreme Cold Paves the Way for Interconnected Quantum Computers - AZoQuantum",
+      "published": "2026-12-17T11:39:00+00:00",
+      "summary": "Breakthrough in Extreme Cold Paves the Way for Interconnected Quantum Computers&nbsp;&nbsp;AZoQuantumChalmers Cuts Heat And Noise To Link Quantum Computers At Extreme Cold&nbsp;&nbsp;Quantum ZeitgeistExtreme cold advance paves the way for interconnected quantum computers&nbsp;&nbsp;Phys.orgRaphael Van Laer, a former Associate Professor at Chalmers University of Technology&nbsp;&nbsp;Cision News",
       "sources": [
         {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDdobzNTLXI5VF9ISFpTY0tZQzUyUTQwd3lHUE9vYXBKTEVQa3kwR0dJckNuMTBZVVA5VC1oRV84N09POTBINktsQW1FQU9GaGhhakpHbjY4dlJXTlBLNmV6TGhMSTZoUGRBa2czMkN3Z2JGS2xjYmJnNUdNUnRNM1RiODgtNTBJU1ZiY3cyYmFnNEw5bVJvVVBLOHZhTkI0dUJvZTZROE9DeUdmRUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a95ff459b809",
-      "title": "Low Levels of a Common Mineral Tied to Clots in Diabetes - Medscape",
-      "published": "2026-12-17T12:01:39+00:00",
-      "summary": "Low Levels of a Common Mineral Tied to Clots in Diabetes&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMElrOElhU2p4UXo2Z3pLODRyb0tWelJuakZXZVFNMjZqZU96Rzk1eVEwNldGUl95UWl1OGM2UlBINHdmUUxqcl9ZU2dMTEpEdGtYZlBtR19MbFgzX0tDeTc0VkN1NGFHZG9fSldkVEFySFlFYnQwSUtpQ1lYZzZJLWJ3RFUzVE1OSGpHYWZ2Zl9fVzVGQVpTSk9vSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eec6abba7385",
-      "title": "High-Protein Diets and Kidney Stone Risk - Medscape",
-      "published": "2026-12-17T11:47:49+00:00",
-      "summary": "High-Protein Diets and Kidney Stone Risk&nbsp;&nbsp;Medscape",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cc57176ed85c",
-      "title": "Astronomers discover most 'chemically pristine' galaxy ever seen | A Durham University researcher led the study | Inshorts - Inshorts",
-      "published": "2026-12-17T11:28:18+00:00",
-      "summary": "Astronomers discover most 'chemically pristine' galaxy ever seen | A Durham University researcher led the study | Inshorts&nbsp;&nbsp;InshortsNearly pristine gas in a galaxy one billion years after the Big Bang&nbsp;&nbsp;NatureAstronomers 'can see how stars form' with galaxy discovery - Durham Uni researchers&nbsp;&nbsp;BBCHow Astronomers Found The Universe's Most Pristine Galaxy&nbsp;&nbsp;Rediff.comAstronomers discover most chemically primitive galaxy so far&nbsp;&nbsp;Mashable",
-      "sources": [
-        {
-          "name": "Inshorts",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlJyV3RWS2lDQVFjWmVhcy1PbVJBUFN1b3JmM3N2bGYxbUdvLTdGdUh5S2dtU1JLcHlZZGdrcldpRG9NVFowMHczaFA2bHJIVlR4ejR1ZGF4bV8wRmxLdTRpUUhBZjRzeWRrTm84dDdrR2l5cjc0UHUyUVYyOVc2NDlLeGY2cUM2STZJNDRycWtRVUQwN1JGUkFBZlhWWXlWTlhMY0VZVHNfcEHSAbABQVVfeXFMT3NlVURaS0ZJQ01LTFpoZnl5Sld4TGdhTFI5THBDcE9zN3k0VUtDek9qamZfUGFRZXlmYWxSUEJyZmdNenQ4UmpaNThnTzJNY0VERm0zQS1UN29aaUhLamt5YmdoSWFwUFE2ZXZVSEpoQXE2V3pNcUJHZDZETTVIMjdVSmlJaXJOVVRvZ1BpYksySEN2ekpNRlJWa0Nmak1GT0JZblF5SDlKT080ZF9ybE0?oc=5"
+          "name": "AZoQuantum",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSWlnUXFwa3N2ZF9lb2dmZlFYUE0tMWFlcFM0WnRydkkzd3NkSWtVMzZUaEtZcko0TmJvOEtJcDVsY0NXRi1JR1lUR3lfUEN6d3VMc2tKTkdZbEVhZ1E?oc=5"
         }
       ]
     },
@@ -429,7 +513,7 @@
       "id": "abd2b97f7c52",
       "title": "BARDA backs Satio’s Ebola assay in $7.9m agreement - Medical Device Network",
       "published": "2026-12-17T11:26:03+00:00",
-      "summary": "BARDA backs Satio’s Ebola assay in $7.9m agreement&nbsp;&nbsp;Medical Device NetworkSatio Secures $8 million from BARDA to Directly Integrate Blood Sampling with Ebola Detection&nbsp;&nbsp;TradingViewSatio secures USD 8M from BARDA&nbsp;&nbsp;Medical BuyerSatio Secures $7.9 Million BARDA Award to Develop Rapid Ebola Diagnostic&nbsp;&nbsp;citybiz",
+      "summary": "BARDA backs Satio’s Ebola assay in $7.9m agreement&nbsp;&nbsp;Medical Device NetworkSatio Secures $8 million from BARDA to Directly Integrate Blood Sampling with Ebola Detection&nbsp;&nbsp;TradingViewBARDA Awards $7.93M to Satio for Ebola Test&nbsp;&nbsp;Briefs FinanceSatio Secures $7.9 Million BARDA Award to Develop Rapid Ebola Diagnostic&nbsp;&nbsp;citybizSatio secures USD 8M from BARDA&nbsp;&nbsp;Medical Buyer",
       "sources": [
         {
           "name": "Medical Device Network",
@@ -462,14 +546,26 @@
       ]
     },
     {
-      "id": "5a38a1396022",
-      "title": "Bengaluru urologists urge earlier prostate checks for men with family risk - NYOOOZ",
-      "published": "2026-12-17T11:10:09+00:00",
-      "summary": "Bengaluru urologists urge earlier prostate checks for men with family risk&nbsp;&nbsp;NYOOOZFikreab Tefera: When to Start and Stop Prostate Cancer Screening Under the 2026 ACS Guideline&nbsp;&nbsp;OncodailyBengaluru Doctors Advocate Early Prostate Cancer Screening Amidst Revised Guidelines&nbsp;&nbsp;The Chenab TimesNew prostate cancer screening guidelines recommend earlier testing for some men&nbsp;&nbsp;Spectrum News 13Prostate cancer cases trend in wrong direction&nbsp;&nbsp;ssnewstelegram.co",
+      "id": "974525e85417",
+      "title": "Spatial gene expression maps in vertebrate limbs display conserved and regenerative species-specific features within connective tissue - Nature",
+      "published": "2026-12-17T10:52:11+00:00",
+      "summary": "Spatial gene expression maps in vertebrate limbs display conserved and regenerative species-specific features within connective tissue&nbsp;&nbsp;NatureMammals Retain Molecular ‘Map’ Linked to Limb Regeneration&nbsp;&nbsp;Sci.NewsMice Still Carry Some of the Limb \"Address\" Genes That Help Axolotls Regrow Limbs&nbsp;&nbsp;Nature World NewsMice Share Some Genes That Axolotls Use to Regenerate Limbs&nbsp;&nbsp;Genetic Engineering and Biotechnology NewsMammals share some molecular instructions with ",
       "sources": [
         {
-          "name": "NYOOOZ",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5"
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oOW5HOGxuSzlwWW50UThXSDFFNzM2NUhYUkNlVGJKS2RHdEVULW96MXZ1NjYtUXdOT1dLenB5WXc5Nm1kaF9kMzZ5WEZWWEFYY3J4bTk0S3djZWR1YlhN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1a25ccaeb790",
+      "title": "Social status may influence immune system's response to infectious diseases: Study - Press Trust of India",
+      "published": "2026-12-17T10:45:53+00:00",
+      "summary": "Social status may influence immune system's response to infectious diseases: Study&nbsp;&nbsp;Press Trust of IndiaSee more headlines and perspectives on Google News",
+      "sources": [
+        {
+          "name": "Press Trust of India",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeElLSFhmaUtWeE5rYlQyOGVleDhkWm9Sb25xUUZCSmxZVWNmUTdDV2pXWkpnc04tSnZZdGU1Z0pPdmhZRm1NWDhTalI3OXlDSk12X0JqaXJsR3pGRHh1ckxJNXhBc3FfODBpYVF5M3REeHpSaEFBeWNEWW81ZG93Ukttd0lXTWFpWTctTUZGd1RPZGZhcENscS1qVk5QSm5oWHdaSW9zYWN0YjAwZHNLWFhrYVJaNldKM08zRXBYaVQtUTc1RWc?oc=5"
         }
       ]
     },
@@ -477,11 +573,23 @@
       "id": "2c58eed9f88c",
       "title": "PJ.2.1 (Perijove): New Covid-19 Variant - Drishti IAS",
       "published": "2026-12-17T10:16:20+00:00",
-      "summary": "PJ.2.1 (Perijove): New Covid-19 Variant&nbsp;&nbsp;Drishti IASNew Covid-19 in South Africa: Health authorities react ova new coronavirus variant PJ.2.1&nbsp;&nbsp;BBCSouth Africa: No severe risk from new COVID variant PJ.2.1 | Tap to know more | Inshorts&nbsp;&nbsp;InshortsPerijove COVID ‘Expected to Peak’ at NYE. How to Stay Protected&nbsp;&nbsp;NewsweekNew Covid-19 Variant: No need to panic if you're vaccinated, says Prof Karim&nbsp;&nbsp;IOL",
+      "summary": "PJ.2.1 (Perijove): New Covid-19 Variant&nbsp;&nbsp;Drishti IASNew Covid-19 in South Africa: Health authorities react ova new coronavirus variant PJ.2.1&nbsp;&nbsp;BBCPerijove COVID ‘Expected to Peak’ at NYE. How to Stay Protected&nbsp;&nbsp;NewsweekNew Covid-19 Variant: No need to panic if you're vaccinated, says Prof Karim&nbsp;&nbsp;IOLNew Covid variant spreads across Europe and US&nbsp;&nbsp;Yahoo News UK",
       "sources": [
         {
           "name": "Drishti IAS",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWk5HT3ZWX203X2duWWJxbGpqaTJRelJ4MDNMYUxrN1pYQ0ZpcmFQdjFfU0JmclJZRWlqUWVycjUtWkEwU0NRMGl6eWJvMDJFcjhaekRkWk9RZGlQYjhHeDk3M0tubzY0Sjk1X290d29tS1JMZVlyZzR1emNZRm9IQmxhR1VCeW8xbHRBZ3FmQldSTDJycHpIWlR5LTJ3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c599ad34c4ea",
+      "title": "Chemically Most Pristine Galaxy Discovered; Know Interesting Details About It - OrissaPOST - Ground News",
+      "published": "2026-12-17T09:23:07+00:00",
+      "summary": "Chemically Most Pristine Galaxy Discovered; Know Interesting Details About It - OrissaPOST&nbsp;&nbsp;Ground NewsNearly pristine gas in a galaxy one billion years after the Big Bang&nbsp;&nbsp;NatureAstronomers 'can see how stars form' with galaxy discovery - Durham Uni researchers&nbsp;&nbsp;BBCSurprise find of pristine galaxy promises insights into first star formation&nbsp;&nbsp;Phys.orgAstronomers find the most pristine galaxy ever observed&nbsp;&nbsp;Popular Science",
+      "sources": [
+        {
+          "name": "Ground News",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbEF3R3lzNFBiUU0xV1AyWlJTbEEyWTFsVFcyb1VxWkJrTGxKX2xYc3N1U2gzc2FzWW82R1dOcE55N0pveHp3WWdZaW9ENzJHSjJ2b2xtYlJoMzYyMjZIejhwLXEtUWFKeEtVWEh2VFMwdXBtSndlb1JxVUVHNXdKUzhzSUVtbFlIZHJsbnhiVXJCTTVtWi04TDBVRHBiY3FvbEdHNmxiRHo4eHNNNGpZaDlTc0hfbVhIajVxY25BS2JtVFAtZGQ4MzhtNkJBTUZTaXhmbEt2ZWZkdlZnNjhuUG1hTDR5TFNhN0xpY1pqMU9GaEhxc0JVd0NaRQ?oc=5"
         }
       ]
     },
@@ -498,14 +606,14 @@
       ]
     },
     {
-      "id": "050cba246985",
-      "title": "Winter Illness in Children: When to Seek Medical Advice - India News Network",
+      "id": "d1d3fb4793c3",
+      "title": "Healthy diet can include some ultra-processed foods, Harvard study suggests - India News Network",
       "published": "2026-12-17T08:10:31+00:00",
-      "summary": "Winter Illness in Children: When to Seek Medical Advice&nbsp;&nbsp;India News NetworkKids & Winter Coughs&nbsp;&nbsp;WLOSWhy Children Fall Sick During Seasonal Changes And When Parents Should Worry&nbsp;&nbsp;NDTV ProfitGuwahati paediatrician flags winter warning signs in children&nbsp;&nbsp;The News Mill",
+      "summary": "Healthy diet can include some ultra-processed foods, Harvard study suggests&nbsp;&nbsp;India News NetworkHealthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: study&nbsp;&nbsp;The HinduA healthy diet can include some ultra-processed foods, research suggests&nbsp;&nbsp;BBCThese everyday ultra-processed foods could actually be good for your health, study suggests&nbsp;&nbsp;The IndependentHarvard Study: Overall Diet Quality More Important Than Ultra-Proce",
       "sources": [
         {
           "name": "India News Network",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0Zoa3FHeHF5Q042YVh5bHNyR1c0Q3FzcUhkWERKOWxuZkF5TWZjYmkzRDVpY1plNUtlUlVsRnFrVTZKM1dILU1LS3ZDUzB0MU40OW9FUm44X1A2OE80d0hvaFEtUm91QU1VaTFyV3Vhd2pUWjdBSDVOLUJVRXNUd3lPUlNFOTI3dmJpX0syTUZRVmt6Mm83Vw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnpWNDFqemxpT1M1VmxOU1VnSkxUbFQwTV95REQzN1FCUGY0NG9PMm9VbnZaSS1aX0tNNmI5RlpSdU9CamtiVVJEZlBneDIyc0prU2U4YzJVRWZ2UVRtclVpNm90dnlEMXlTTFFoQ3hHWE1obkI0UzhMbTRuQnBVaVVndlpnb2VuaTJvN3FZQkhLZGxiZHRCMmtRV0drMmZrQUhsUGZvdTVndHphS09adkxFeDVCQ3hpcGlB?oc=5"
         }
       ]
     },
@@ -525,7 +633,7 @@
       "id": "f1194a938073",
       "title": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads - ET HealthWorld",
       "published": "2026-12-17T06:08:45+00:00",
-      "summary": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads&nbsp;&nbsp;ET HealthWorldPennsylvania Confirms Two More Measles Deaths&nbsp;&nbsp;www.steveharveyfm.comPennsylvania Department Of Health Confirms 2 Unvaccinated Residents Tested Positive For Measles & Died&nbsp;&nbsp;TradingViewTwo more measles-associated deaths confirmed by DOH&nbsp;&nbsp;YahooPennsylvania Announces More Measles-Associated Deaths, Bringing U.S. Total to 20&nbsp;&nbsp;Infectious Disease Special Edition",
+      "summary": "Pennsylvania's measles-related death toll rises to 11 as outbreak spreads&nbsp;&nbsp;ET HealthWorldPennsylvania Department Of Health Confirms 2 Unvaccinated Residents Tested Positive For Measles & Died&nbsp;&nbsp;TradingViewIndiana measles count rises from 78 to 80; two more deaths reported statewide&nbsp;&nbsp;Indiana Gazette OnlinePennsylvania measles deaths reach 11 as US toll rises to 19&nbsp;&nbsp;Sharjah24Pennsylvania Announces More Measles-Associated Deaths, Bringing U.S. Total to 20&nbsp",
       "sources": [
         {
           "name": "ET HealthWorld",
@@ -546,6 +654,18 @@
       ]
     },
     {
+      "id": "959da0c84aeb",
+      "title": "WHO declares Bhutan as malaria-free - Medical Buyer",
+      "published": "2026-12-17T03:10:35+00:00",
+      "summary": "WHO declares Bhutan as malaria-free&nbsp;&nbsp;Medical BuyerBhutan certified malaria-free by WHO&nbsp;&nbsp;World Health Organization (WHO)What went right this week: the good news that matters&nbsp;&nbsp;Positive NewsBhutan Is Malaria-Free: How 60 Years Of Efforts Led To A WHO Milestone&nbsp;&nbsp;NDTVWHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper&nbsp;&nbsp;Magzter",
+      "sources": [
+        {
+          "name": "Medical Buyer",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BemZMRWViV0E1dXE2NHExbkFJaTVIRDdkRnpWVUpURW5tQ2RJbVpza3ZwVnRPZnBvM2Jwb0ZSUFFua2FDVGVKbDZkZXRqb2plRE9iTkJRUkpUcXlJUWV4QVpyOUFkQVJHU3ZxRWt0eXY?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d94cf7aaac97",
       "title": "Air pollution raises lung cancer risk: One in four cases not linked to smoking, say oncologists - Telegraph India",
       "published": "2026-12-17T03:08:54+00:00",
@@ -554,18 +674,6 @@
         {
           "name": "Telegraph India",
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzBQNXJNclFHUGpuRWtDc1d0RW5JUFJibUhNcE13RVQyX3o1TEw2b3c0N19PMjlBTE9OM3lBSlltaFFuRzhURTg2bURzTFhDOWNlV0loeUQ0Tkk1LVIxUVBoM2FNRjlLRlVWc2YyNDdWTThJY2ZXZncxODRGcVFsVTFZV0QxZVk4WW80NjQ4QTg4ajlYdnRlcmVEY2w4RXgtVTQ2RUVFekpjcFBzWWw1Wjd5OE1GZkNCOFZmc2lFTFdiTC1RZ3lrUUt2ZkJZWldJWGJWcnFOMW5jd29kWU1aSDkyZUhvcG9YaWlTWkZYNkluMm_SAfgBQVVfeXFMTjNtck9ydVJENWE3RXM5QVRhU29yWFQxSGdtQ1Bwc3RNRWFIbnZPMFFlM3Jvd21RT3p4TnM5R0hiOUdGbllLNWdzTGpTYjcydVZRb3F3V0NWcDdGYXAzN3VsZl9kTUduZDV0YVBXcGJtNWFwWno5b21xV2JZLVBkeE1VYXlONl9oQjNnYWpqWGJkMENPcE5STlhORjV3YndUblhTS09TclIwdW1XYjExSl9FeHR2LUY0NUxKWFh4ZUVpZldOeEdXNnVhYlUzcmhDVGdtOFhwQTU1QTdkcW5mQ0NYRWFIYmFmbm15UjV0MWJDem84b2dwOHA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "333b4b919317",
-      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper - Magzter",
-      "published": "2026-12-17T02:46:37+00:00",
-      "summary": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper&nbsp;&nbsp;MagzterSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "Magzter",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5"
         }
       ]
     },
@@ -585,35 +693,11 @@
       "id": "85cec929b8cd",
       "title": "Can eating fish lower the risk of depression? New US study has an answer - ThePrint",
       "published": "2026-12-17T02:30:33+00:00",
-      "summary": "Can eating fish lower the risk of depression? New US study has an answer&nbsp;&nbsp;ThePrintNo Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms&nbsp;&nbsp;Optometry AdvisorDepression: Can different types of meat impact risk?&nbsp;&nbsp;Medical News TodayFish, chicken, or beef? One is linked to a 17% lower risk of depression&nbsp;&nbsp;Science DailyEating Fish May Reduce the Risk of Depression by 17%, Scientists Say&nbsp;&nbsp;NCHStats",
+      "summary": "Can eating fish lower the risk of depression? New US study has an answer&nbsp;&nbsp;ThePrintNo Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms&nbsp;&nbsp;Optometry AdvisorDepression: Can different types of meat impact risk?&nbsp;&nbsp;Medical News TodayFish, chicken, or beef? One is linked to a 17% lower risk of depression&nbsp;&nbsp;Science DailyFish Was Most Consistently Linked to Lower Depression Risk in a George Mason Review of 22 Studies&nbsp;&nbsp;M",
       "sources": [
         {
           "name": "ThePrint",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "11d2063f9033",
-      "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet",
-      "published": "2026-12-16T23:40:53+00:00",
-      "summary": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial&nbsp;&nbsp;The LancetPopular anti-flu drug does not improve survival of critically ill patients, study finds&nbsp;&nbsp;The GuardianTamiflu may worsen survival among people who are critically ill with flu&nbsp;&nbsp;New ScientistFlu antiviral fails to improve survival in critically ill patients, finds study&nbsp;&nbsp;The Indian ExpressThe Lancet: Oseltamivir for cri",
-      "sources": [
-        {
-          "name": "The Lancet",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4a672013a5f4",
-      "title": "Stress, smoking, cold triple threats to Kashmir's young hearts, Apollo cardiologist warns - Rising Kashmir",
-      "published": "2026-12-16T23:35:37+00:00",
-      "summary": "Stress, smoking, cold triple threats to Kashmir's young hearts, Apollo cardiologist warns&nbsp;&nbsp;Rising KashmirWinter Heart Health: 5 Daily Patterns You Need To Change, According To A Cardiologist&nbsp;&nbsp;NDTVWinter’s Warning: Stay Alert, Not Alarmed&nbsp;&nbsp;Rising Kashmir49 heart attacks in 48 hours: Kashmir’s winter chill puts health in focus&nbsp;&nbsp;Deccan HeraldKashmir's cold wave is driving a heart attack surge: What doctors want you to know&nbsp;&nbsp;The Times of India",
-      "sources": [
-        {
-          "name": "Rising Kashmir",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcS1PTW0tenp4QmF3M25pblJpRzBFamNIUjM1NFNiWUxoaFhxUXg3Uk1Rck9PNDR6ek4tdkJ3UXV1MGw4TWxsV3Fya1FJN3NpVTF5ODY0aGRzdlNxTFVtUlZHRkV5cDJSMURFZ2ZRb3JCX2VLT1loaFdmQ0JtMkhpNTd3T1pnQTdsd2VETjdOZ0Judm5hVG1mNzhuOFh0SmNDUldrMzhoWS02ckUtQXBOWkRMTFNGbkxWUi1obGxveVlHR1Frd250T2ltNnc?oc=5"
         }
       ]
     },
@@ -642,26 +726,38 @@
       ]
     },
     {
-      "id": "43cb9dcd00ab",
-      "title": "Injectable Hydrogel Enables Targeted Chemoimmunotherapy for Glioblastoma - Inside Precision Medicine",
-      "published": "2026-12-16T20:32:24+00:00",
-      "summary": "Injectable Hydrogel Enables Targeted Chemoimmunotherapy for Glioblastoma&nbsp;&nbsp;Inside Precision MedicineJumpstarting antitumor immunity in glioblastoma with precision-engineered chemoimmunotherapy-delivering biomaterials&nbsp;&nbsp;Wyss Institute at HarvardHydrogel therapy for glioblastoma tested in mice — News-Medical&nbsp;&nbsp;UA.NEWSHydrogel-based chemoimmunotherapy approach could jump-start antitumor immunity in glioblastoma&nbsp;&nbsp;Medical Xpress",
+      "id": "747ae35978eb",
+      "title": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases - Eos",
+      "published": "2026-12-16T17:02:54+00:00",
+      "summary": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases&nbsp;&nbsp;EosSee more headlines and perspectives on Google News",
       "sources": [
         {
-          "name": "Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaExOaDhPWE5jcG5ENFppWklMd2ZxTEd0NGE4d1lvUHdUUkVOOHpDRUEtWl90R1RvZFJJNklmWjY4cnFCRlFJUXB3WHFiUGstcE9hc2NLaWhlTUZUdUxzYUV3WHZza3NIWEhrS2RJN0JCdGppbHBoczdxRU9CYnh6SmVmeWNhUUc3N3VuUmRZN0o2S3h6bXMtOGtWdGtJSFM2ai1ISjVpamt3ZHNfVjRQYU9WV0VzSmt6UVItb2QzRGxsWm5VX2F2UQ?oc=5"
+          "name": "Eos",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWV0RkUyZmQtWk9Fblp4aDlGd0pRNklUYl9lU204dGZjZjlGVmdiU1l4THY0N2h2bTVlRWlHTFF6Z0dWQk1yMVU2OEJ5M3NPZU5Tbk9WbTNrc19lSXJrNmFkc2xKUllBMTI3RzJBTzl3VHNwYVV3Wk5fMTNSdTNzNDlBZV9wdWdxa1dOV0dKaktCeC1wTUdJYVlrS0llcWNzaU9RYlR4WWs?oc=5"
         }
       ]
     },
     {
-      "id": "e65c5ce13b37",
-      "title": "The Stories—and the Word—That Defined Public Health in 2026 - Johns Hopkins Bloomberg School of Public Health",
-      "published": "2026-12-16T16:40:18+00:00",
-      "summary": "The Stories—and the Word—That Defined Public Health in 2026&nbsp;&nbsp;Johns Hopkins Bloomberg School of Public HealthGlobal health in 2026: 5 stories that defined the year&nbsp;&nbsp;World Economic ForumTop 5 Infectious Disease Content of 2026&nbsp;&nbsp;The American Journal of Managed CareThe 2026 Health Economy Debrief&nbsp;&nbsp;Fitt InsiderA look back at the biggest health news of 2026&nbsp;&nbsp;Yahoo",
+      "id": "6b6319bce797",
+      "title": "Strength Training Preserves Muscle During Mounjaro Treatment - 조선일보",
+      "published": "2026-12-16T16:33:42+00:00",
+      "summary": "Strength Training Preserves Muscle During Mounjaro Treatment&nbsp;&nbsp;조선일보GLP-1 Medicines and Muscle Loss: Nutritionist Hena Nafis Emphasises the Role of Protein&nbsp;&nbsp;TheWire.in",
       "sources": [
         {
-          "name": "Johns Hopkins Bloomberg School of Public Health",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1loTHZ4MGtuelhHVjRxRUVCY1FvV200aF9JZXJpSF80VE43Ry1CQlJFdTNaU2w2aEhYbnR3RnpzV3cwcDdYbHZJR3BMTS16aEREbXlLU2RNNl94RTBXNXBpZGlBc3RhdnlPOEV2RjN5UU41U0VPbzBSc213eHNLVw?oc=5"
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmF0Yzl3WHJpd0pzbnhuVWtEY3lrRUVSdTJYWE43Y2tIZklBeld3dzVCMERyU0sxUnpTTFNua3lSTzBraTB2dGg2bXRRdEd2NTNBRjFwS1ZjdUlSUDhNRzNWRGF2eGdlbFkyblBqOTF2dVQwZHhTX25CQzZYa0Q0eEt1MnJuOU5sQU1jdQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d8277a62cce4",
+      "title": "NIH preprint plan prompts researcher concerns over execution - Chemical & Engineering News",
+      "published": "2026-12-16T16:27:42+00:00",
+      "summary": "NIH preprint plan prompts researcher concerns over execution&nbsp;&nbsp;Chemical & Engineering NewsWhen Faster Science Meets Public Understanding&nbsp;&nbsp;The University of UtahNIH Preprint Policy: Accelerating Open Access to Research&nbsp;&nbsp;orfonline.orgNIH plan to mandate preprint publishing ‘could be a tipping point’&nbsp;&nbsp;Times Higher Education",
+      "sources": [
+        {
+          "name": "Chemical & Engineering News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWk9aVlpwc3Izd0RvbTVqSGNaaHFZYk9DMFhqd2lPZkZaTmZFNndJa1RjcFhub3MtTEFDc1UzZXpXem84dE9lXzJXam5zNUxPX083QU1LZmI0dWJ0LTc2ak5FazVrMVFIaUtsX1c4Nmk2UU50UEJ6Y0dyZ1dyTHB2RXZNZHRsbEg1Y3U5djh3QzRjYTFTbHB4LUFVTQ?oc=5"
         }
       ]
     },
@@ -669,7 +765,7 @@
       "id": "2e830e517107",
       "title": "Study Highlighted Gender Differences Among Patients with Low Back Pain - Labroots",
       "published": "2026-12-16T16:11:00+00:00",
-      "summary": "Study Highlighted Gender Differences Among Patients with Low Back Pain&nbsp;&nbsp;Labroots635 million live with back pain, of which 90 million are in India. The number is still rising&nbsp;&nbsp;The Times of India7 everyday habits a physio would never do for her back&nbsp;&nbsp;StylistHow to protect a midlife back — the experts’ 12 golden rules&nbsp;&nbsp;The Times‘Most have a flare-up at Christmas’: More Irish women suffer back pain than global average&nbsp;&nbsp;The Irish Times",
+      "summary": "Study Highlighted Gender Differences Among Patients with Low Back Pain&nbsp;&nbsp;Labroots635 million live with back pain, of which 90 million are in India. The number is still rising&nbsp;&nbsp;The Times of India7 everyday habits a physio would never do for her back&nbsp;&nbsp;Stylist‘Most have a flare-up at Christmas’: More Irish women suffer back pain than global average&nbsp;&nbsp;The Irish TimesBack pain is the world’s leading cause of disability, analysis finds&nbsp;&nbsp;Doctors.net.uk",
       "sources": [
         {
           "name": "Labroots",
@@ -678,10 +774,22 @@
       ]
     },
     {
+      "id": "782fdf347c3e",
+      "title": "Nobel-winning IceCube could detect 100 times more cosmic neutrinos - Interesting Engineering",
+      "published": "2026-12-16T16:05:00+00:00",
+      "summary": "Nobel-winning IceCube could detect 100 times more cosmic neutrinos&nbsp;&nbsp;Interesting EngineeringGiant next-generation 'ghost particle' telescope to be built at South Pole, physicists announce&nbsp;&nbsp;YahooUMD Joins $17M NSF Grant for IceCube Observatory&nbsp;&nbsp;Mirage NewsIceCube-Gen2: New Neutrino Telescope in Antarctica&nbsp;&nbsp;KarloBag.euIceCube Neutrino Research Gets Major NSF Boost&nbsp;&nbsp;University of Delaware",
+      "sources": [
+        {
+          "name": "Interesting Engineering",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZlBHekdGeUtHRWZtcWp6RzBQY1pPODFMaHhfMlFJVHdHTXowOWkyeDBtYWhWUzJ4anpPTGJiSjFibXpkWm1sVDJTRVZlUE5aWFdkdDllMTloLVNwYldvb1lfYy1rc0Q0MDk5UWg5U2lyb0dRQnBKVFQyWXFwNWhpUU5lZW1BcHM?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ec814e95bced",
       "title": "PtPb3Bi Superconductivity Predicted By Electron Affinity - Quantum Zeitgeist",
       "published": "2026-12-16T15:27:42+00:00",
-      "summary": "PtPb3Bi Superconductivity Predicted By Electron Affinity&nbsp;&nbsp;Quantum ZeitgeistElectron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb&nbsp;&nbsp;NatureChemical clue leads custom AI model to new family of superconductors&nbsp;&nbsp;Phys.orgCornell AI model helps scientists discover four new superconductors&nbsp;&nbsp;Fingerlakes1.comAI Predicts New Superconductor PtPb₃Bi: Cornell-Led Team's Forecast Is Off by Just 0.05 K&nbsp;&n",
+      "summary": "PtPb3Bi Superconductivity Predicted By Electron Affinity&nbsp;&nbsp;Quantum ZeitgeistChemical clue leads custom AI model to new family of superconductors&nbsp;&nbsp;Phys.orgElectron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb&nbsp;&nbsp;NatureMachine-learning model finds new superconductor among 185,000 crystal structures&nbsp;&nbsp;Interesting EngineeringCornell AI model helps scientists discover four new superconductors&nbsp;&nbs",
       "sources": [
         {
           "name": "Quantum Zeitgeist",
@@ -698,6 +806,30 @@
         {
           "name": "Deccan Herald",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkZ2NmsyWENUaS1qZExzaXVoOWs2OGV6QXhkdGZnZUxPMFhIRDZZT2trT1hBVHdfVTJzTnRTYTRSYlVtb191Q1FQZVpYSi1RMzNjVEpPaDFPUmppSlRvRXlDOVFuQ0g5eVBRcnhicjQwTDZOTmE5Y25KU1FCZVF0dUh3aEUtR1pUY0xoclNfSnRJYWgxNlR6N0dQaEhLUFUxQWd3LWtGYmo3T1A1bG5MdHVzRUoxeE43dUJUVUVLU3pVV01KT1R5QWFKNm9NdC1F?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "72496e9b8862",
+      "title": "Hubble supernova 2023ONO joins 100-star study of cosmic expansion - MLQ.ai",
+      "published": "2026-12-16T15:04:14+00:00",
+      "summary": "Hubble supernova 2023ONO joins 100-star study of cosmic expansion&nbsp;&nbsp;MLQ.ai",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0NnS0hYR08zY0lEeDM3MC1BWWpuTkIxcFJtU2IwSnpmWU44cVRPcEpOWXNMRzBGSm1uejk0WFdiVGhubFZ2SzRuLW1rS3JBb05PbFRpbUVYdlVVVmRCZG1vZThRZnVlSkhrRlBfZVp4ekdHcTZtbm5CNkRQTnk3RXNTSU5GU3JuYTJ1aEg0eWpURkF1UVhRMzFsZC1FSElEaENfalFkWkxyc1RKUm00SW4yMHY4NVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c1ad534f2ed8",
+      "title": "First-Ever Two-Spacecraft Mission to Mercury to Begin Science Operations in April 2027 - autoevolution",
+      "published": "2026-12-16T15:00:35+00:00",
+      "summary": "First-Ever Two-Spacecraft Mission to Mercury to Begin Science Operations in April 2027&nbsp;&nbsp;autoevolutionBepiColombo will uncover the mysteries of Mercury&nbsp;&nbsp;The EconomistExplained: How is BepiColombo going to study Mercury's cratered history?&nbsp;&nbsp;India TodaySpacecraft reaches major milestone and shares stunning first image on its journey to explore Mercury&nbsp;&nbsp;KQ2'Space weather' a focus for European Mercury mission&nbsp;&nbsp;RTE.ie",
+      "sources": [
+        {
+          "name": "autoevolution",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHVuWUduREc4MV9ZRDRPSjFyX0VYeUtsVjk4cEliNTVrcEdBVmExd3d3LVh6bXZidU1HZWx6bmxsR0NRR3hIU0wyY2V6c2hkTzZKaXZZcXNmSlBkSVdITTVKbTlUcERyNm9KeXdSbFN2N3QyY1N3RTUtUUZUWUhQZlUzVU9YOExmQkpsNEszNjA5bDVWODNtdXc3YWdIaG80bG5NdGtlenNiM0JEUDJYOUIzMTVwdGt6VzhxdEduTUZMNmRyc0JROHQxLWljZw?oc=5"
         }
       ]
     },
@@ -738,18 +870,6 @@
       ]
     },
     {
-      "id": "bd4a0932cc2f",
-      "title": "Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: study - The Hindu",
-      "published": "2026-12-16T13:38:28+00:00",
-      "summary": "Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: study&nbsp;&nbsp;The HinduA healthy diet can include some ultra-processed foods, research suggests&nbsp;&nbsp;BBCThese everyday ultra-processed foods could actually be good for your health, study suggests&nbsp;&nbsp;The IndependentHarvard Study: Overall Diet Quality More Important Than Ultra-Processing for Health Outcomes&nbsp;&nbsp;Food Safety MagazineHealthy Ultraprocessed Veggies? Athletes' Elevat",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlR1Vm5tLU51YUEwQU90RTVDa0V4VmtDYTlzNDlScFFFX0JiYUhwSmJNVTZGMllnRm9GUDRETVd1azRoQ1VNRmFXSlhhXzFqdHpoM2pJVHVwSnRrUDZkZE9ubXhiRHhlM1lIUFhXbHFNSjAxVkEwcGZ2bGpFSE8waWQxalBGM0JWLU5WVHpSU1hVLWlJQWc5SEViSWhXU2pZNV9TRXQ1M19iSDE3cUxRN3dmTFlicmNsTWRod3pIZkJURmJmQXF6YS1reFZubTJpUzhtdGJiekp1Wl95XzlHUDV2UFBaSWZFb3F1WEJUb3hsMmJZ0gH7AUFVX3lxTE1JZEVRaVd0X2hIX3NwUk4yOFVSSVREZWFwV2s0bXJOYVNTTFBjOWpyalIxYlhtSmJpQnRaYmtyTjVpYmZkZDhPNUdZekVkSXNHR2FWWWpOWkJ4bDVjc2ZSc0x2Zld3cS1oLXlvcTZOOU1ON3NBZzdKX09OREJFVHZIMXZlNVV0b254eUNHbGNQZWhHY3RsaFF6cTBXZGZuV0hIa1cxZUxLMndJaXp3STZBVm1HQmlBbzZpdkpFYlNOUWJZbkJ3bDdkenlFNGFBdnJTemVENngwcjRNSENqYTdyOWlqdHBMNnlqeC1uQ1ZGN3dXdGF6X3JPdmdJ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2d53fd242dee",
       "title": "Injectable Gel Offers New Hope for Cartilage Repair Without Surgery - The Indian Practitioner",
       "published": "2026-12-16T12:54:37+00:00",
@@ -762,62 +882,14 @@
       ]
     },
     {
-      "id": "5fbad057da87",
-      "title": "Collision of the Milky Way with another galaxy 11 billion years ago - Universe Space Tech",
-      "published": "2026-12-16T12:33:08+00:00",
-      "summary": "Collision of the Milky Way with another galaxy 11 billion years ago&nbsp;&nbsp;Universe Space TechClearest evidence yet of Milky Way's last 'galactic firework'&nbsp;&nbsp;Phys.orgAncient Milky Way merger may explain a star cluster's strange orbit&nbsp;&nbsp;MashableSpace breakthrough as astronomers discover ghostly galaxy with GIANT stars inside Milky Way&nbsp;&nbsp;GB NewsThe Milky Way's star-forming edge may be closer than we thought&nbsp;&nbsp;New Atlas",
+      "id": "2e7a81fd5226",
+      "title": "Perimenopause weight gain: Nutritionist explains why strength training matters more than more cardio - Daijiworld",
+      "published": "2026-12-16T09:34:47+00:00",
+      "summary": "Perimenopause weight gain: Nutritionist explains why strength training matters more than more cardio&nbsp;&nbsp;DaijiworldTired of Menopause Weight Gain? 4 Ways To Lose Stubborn Pounds After 50&nbsp;&nbsp;Yahoo HealthMenopause can change where your body stores fat, even when your weight stays the same&nbsp;&nbsp;News-MedicalMenopause may change fat distribution without changing weight — News-Medical&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
-          "name": "Universe Space Tech",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWZtTFVXcTBtbUliZ21qa0RxV0FkamhTbUNjblhUcHlFRHlEVWxhSldsVUV0WkdmZFdsWVIzNVBXX0ExYXpLMGlIWHhnSE01QUN6aXZPMDQtazFHNERqNGJ1YUV3Y2JwVVVqMU9XZEM4ZDJOendPOWFpQ1pjbXBjaFgxcEZpcGkzdlJpNk85bHhYdlF4R1dvczNycTNZMzg1aEJiZEI2TjdST1J5M3didkxqVGRSamdHdWx5ekU0T3VpM0lMQVFCa0I4RkhtZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ef6a029539ab",
-      "title": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third - Futura, le média qui explore le monde",
-      "published": "2026-12-16T10:40:15+00:00",
-      "summary": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third&nbsp;&nbsp;Futura, le média qui explore le monde",
-      "sources": [
-        {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHIwT295cXliLUlBdDZKcEVIMUZVeWRvN2NwZU8wbE9iUkh1bjYzaUpXNzE5UWtkZUJPQXh6SVEzV3BvOG5vcFNzemVCNVpDVzZ6N21jeWhNak9BWkxLVkVPUUNkUjRMUVJ2dTNhdlRRc3VwcGdJTm1vOVlHNlBsbWpYODMySm5pcmZfd2U4NElIVlRmS2F6RlhMdzM0c1ppRTZ2Njc0VmZHUnBfOHhadG9xOXBmcmdJSVpoWElRNlRQSlhhbGlRbWI3blFSNFVnenVYeVQyM3RZZmo3VlVUS3FnenZJaHVhLTRr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b20749944bb4",
-      "title": "NIH Preprint Policy: Accelerating Open Access to Research - orfonline.org",
-      "published": "2026-12-16T08:10:17+00:00",
-      "summary": "NIH Preprint Policy: Accelerating Open Access to Research&nbsp;&nbsp;orfonline.orgWhen Faster Science Meets Public Understanding&nbsp;&nbsp;The University of UtahNIH preprint plan prompts researcher concerns over execution&nbsp;&nbsp;Chemical & Engineering NewsNIH plan to mandate preprint publishing ‘could be a tipping point’&nbsp;&nbsp;Times Higher Education",
-      "sources": [
-        {
-          "name": "orfonline.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMlg4STdXeTlPRGw1dk5ibnZyQWFIbHhqSzV1N1hfQlFjMEFSSTFfc25rUDhpTXg3aTFhMXgyTC1NOUhYSE93WXRrWk04WHpHNmlUWUp4Qm4zamZZRHI0Ri1aYmhBeVpJdGx1X3NqN04zaEkyUWNMWHBESUdxdzJVX1NVemgwMURCSGFXZ0Z0TWtpNUt1Y3JhcGhWVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "632748c28f0d",
-      "title": "Gaining Weight Despite No Change In Diet Or Exercise? Celebrity Nutritionist Explains The Hidden Reason - NDTV",
-      "published": "2026-12-16T05:32:05+00:00",
-      "summary": "Gaining Weight Despite No Change In Diet Or Exercise? Celebrity Nutritionist Explains The Hidden Reason&nbsp;&nbsp;NDTVTired of Menopause Weight Gain? 4 Ways To Lose Stubborn Pounds After 50&nbsp;&nbsp;Yahoo HealthPerimenopause weight gain: Nutritionist explains why strength training matters more than more cardio&nbsp;&nbsp;DaijiworldMenopause can change where your body stores fat, even when your weight stays the same&nbsp;&nbsp;News-MedicalMenopause may change fat distribution without changing ",
-      "sources": [
-        {
-          "name": "NDTV",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcUx1UTR4UG1ZMXQ3WnpWY01TMUcxa05HVHY1b1ltUGhKbllnaGRqNXdlTDV1TTQwM0xCM3A1ZmJha0dMQkg1Vk12Ukl5R1BVc3o2YU9JbklSSVBvYXFjeTBkSWZ2Nm5NSmFiel9zaFVyU1VVeUhCT2hubEhucWI1c0NzMDZiX3hHTXRiTjF5WmJnZ2dWX2NFWXVycTVsXzNDWGhzVW5QcFR1UWwxcThsTlJDV0daM2lxWG0tQXRTVFhhTHh3SzRtZmtBZHhVRzQzc3NjV2F1VktvQjRWY0hEQTVueWdRdDJrTGc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f3a3b6efd6af",
-      "title": "Cancer prevention: 9 everyday habits oncologists swear - IndulgExpress",
-      "published": "2026-12-16T02:45:19+00:00",
-      "summary": "Cancer prevention: 9 everyday habits oncologists swear&nbsp;&nbsp;IndulgExpressAmar Rewari Discusses How Everyday Food Choices May Help Reduce Cancer Risk&nbsp;&nbsp;OncodailyOncologist shares 5 easy everyday rules that could help reduce your risk of developing cancer&nbsp;&nbsp;Hindustan Times",
-      "sources": [
-        {
-          "name": "IndulgExpress",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObGpwVlFkWVRHNFlEYlJZRzBRMFVhQVBaT0Y0TWN5Q3I5dGwxel9tZzZBVUo5S2daNzZJUjFNNXF4OUpWcmlEZ2xoTzBuQ0Y3bGI4UllEejM5RnFmbGlaMmk4MjNKUHJKSUt2MS1zemc0aXNfTk5FTm9SOHVjbEFUMXh0NTlsU0lKSkEzUlJwaXhXTmVWbVJfREdJVWVvSkNvRlZfRDV6WXZnMEpYbUtEUnE1ekNXYnpSUGRBcdIBygFBVV95cUxQandCYU52T0xPc1B0Mm8wbWRyUTRTaTdJS3IwM1dFaHFLcVdkY1NOaUpIX193dUh0Q3pMLVdaZnZfVFo5MmRfdjhlMFMwMjFKQTdFRGdvLWJCcEd2eXByUzdRZEpBU2RVT2gybWJsWDQ2WER3WXpfRXhuMVBLTDczamZ5OC1CTnRXZFNzRnBIcm1rcXJDN0VjVzZoY2pUM1BkLVhiSGhuVGdra0d1MURwclRVVkhrVnpRSVh2ZUw1UGtjQ3VUVlE0Rjd3?oc=5"
+          "name": "Daijiworld",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02R1JQN0c0MmkzQ2hGcDhvR1FTUGQyVGhFckliLWFuemlqNTJLdmJJUjdLRHl3bHhSdm15dHp5b1lHdDlQX1oyanF4YWh6dXRHUnI1YzBXT0hUQXh5OFdlZ1N2dmFDVzBpVnc?oc=5"
         }
       ]
     },
@@ -849,7 +921,7 @@
       "id": "87c3c6a4c41e",
       "title": "Winter alert for asthma patients: Symptoms, prevention tips & more - Deccan Herald",
       "published": "2026-12-14T13:48:14+00:00",
-      "summary": "Winter alert for asthma patients: Symptoms, prevention tips & more&nbsp;&nbsp;Deccan HeraldHow cold weather can affect your heart and lungs this winter&nbsp;&nbsp;KBAKHealth officials say winter can be a tough time for respiratory illnesses&nbsp;&nbsp;WVNSWinter weather and holiday decorations can trigger asthma symptoms&nbsp;&nbsp;WBIWDon’t brush off changes with your breathing this winter&nbsp;&nbsp;Express and Star",
+      "summary": "Winter alert for asthma patients: Symptoms, prevention tips & more&nbsp;&nbsp;Deccan HeraldHow cold weather can affect your heart and lungs this winter&nbsp;&nbsp;KBAKHealth officials say winter can be a tough time for respiratory illnesses&nbsp;&nbsp;WVNSWinter smog and breathlessness: How cold air affects your lungs&nbsp;&nbsp;Mid-DayWinter weather and holiday decorations can trigger asthma symptoms&nbsp;&nbsp;WBIW",
       "sources": [
         {
           "name": "Deccan Herald",
@@ -870,6 +942,18 @@
       ]
     },
     {
+      "id": "f48a90aa4ccb",
+      "title": "Amar Rewari Discusses How Everyday Food Choices May Help Reduce Cancer Risk - Oncodaily",
+      "published": "2026-12-12T19:00:52+00:00",
+      "summary": "Amar Rewari Discusses How Everyday Food Choices May Help Reduce Cancer Risk&nbsp;&nbsp;OncodailyCancer prevention: 9 everyday habits oncologists swear&nbsp;&nbsp;IndulgExpressOncologist shares 5 easy everyday rules that could help reduce your risk of developing cancer&nbsp;&nbsp;Hindustan Times",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55Z3pqcFlsVkFyYm5FVXBaY2FLbERoY3MzZ3ZyWlhWSVIyLVFuRXZDaW1fSUViVTdqNzFYUng1M0s4RUlfZ1pvRWtjeUtaRUFhSDc2SHpXY3Y4Z20xQmtqOHJCcEtiX21sYmM5MDU4NWR0djQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d7822e8a1bb7",
       "title": "Climate change is a healthcare challenge: Are we prepared for its human impact? - The Times of India",
       "published": "2026-12-12T15:30:00+00:00",
@@ -882,14 +966,14 @@
       ]
     },
     {
-      "id": "cae02ddb48ed",
-      "title": "How do Earth-observation satellites help scientists study climate change and natural resources? - Britannica",
-      "published": "2026-12-11T01:16:40+00:00",
-      "summary": "How do Earth-observation satellites help scientists study climate change and natural resources?&nbsp;&nbsp;BritannicaThe Science Behind Seeing Earth from Space&nbsp;&nbsp;National Environmental Satellite, Data, and Information Service (.gov)",
+      "id": "ed41d4649a71",
+      "title": "Eosinophilic Esophagitis Affects Over 500,000 in the U.S., Study Finds - India News Network",
+      "published": "2026-12-11T10:35:18+00:00",
+      "summary": "Eosinophilic Esophagitis Affects Over 500,000 in the U.S., Study Finds&nbsp;&nbsp;India News NetworkAs Eosinophilic Esophagitis Diagnoses Surge, Subtle Mealtime Habits Offer Early Clues&nbsp;&nbsp;MedscapeEosinophilic Esophagitis Cases Cross 500,000 In US, No Longer Considered Rare Disease&nbsp;&nbsp;News Mobile",
       "sources": [
         {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWW1kc0xDTnJXMDBfUlByNEVGQURKSEF5QjlaSW5wYnNGOU5jbzdST1MzQlQ5LVBmcWNybHpqLXZiX2haVElyU2h0dDZrTjRjQmhkeVJkMy01dlEzR2VhekJUZ2lqQkJmbEg1OGxDSERFaTJLUmZTYUsxdndGa3d0WHhHSl9nOHdkS2ItY0dLRXJQc0VtX2RqWU5ydk13NjAzX1JSZFdCZmxEUDNacUpkZjdEN05HaElMeG53cjd5Mm9TeEdRMTJabQ?oc=5"
+          "name": "India News Network",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjRXa1dlbF9mdVBvSXlkazVNdGlfSW9BcXJ3TW5ranM5WkxsT3AzSnN6bExrM2xxUWhpT3dvWDJvR1ZBUXJ2NDJkMExPRGEzeHRsLWpKVmhTUFE2ZmJKZ3dSSUFIdG8tSThJaThJWDY1T01NUkFZUEhWZmxJODRNdWtHN25Hb3NNQVlkMlpQSG1FQUtwdmxRNjdRd3FlWUxuV0tyLS1UQQ?oc=5"
         }
       ]
     }

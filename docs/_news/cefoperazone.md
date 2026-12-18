@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefoperazone. 9 predicted indications."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cefoperazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cefoperazone?">
-<strong>Cefoperazone</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Cefoperazone</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cefoperazone with the latest
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
 
 ### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
@@ -113,6 +113,16 @@ Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT
 
 ---
 
+### [Proactively protect children from the risk of meningococcal disease.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
+
+---
+
 ### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
 
 2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
@@ -130,6 +140,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dT
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
+
+---
+
+### [Meningococcal disease: Do not underestimate the risk of contracting this disease at all ages.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
 
 ---
 

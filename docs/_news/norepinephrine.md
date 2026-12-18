@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Norepinephrine News
@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 
 <span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L4)</span>
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxNR21neGFDUk5rdHpXZG1OeUJBMlFOR3RiZHU1dTUyaHhNQTVISGZRY1lsaXZ0WGhFa1RKSDJUVjJiNUdjUFA4TFJYMTZDS0dXODg5eTE3aG9uZ2tLUzdvZlpfNkRzeGRrdUhac1k0VGZBYW0wWTJHOEVyZ3BfUzJGY0p3NHhyUWNJaTMzZzNZR0M1WURPc1h1Q3hNQ1k0Rk52QXo2WnRrdlZxZnlPUHFfeHpwaTRDenVqdVJHUkVJcW9HbXFMVkxoS2I1bmg5THJVSVl0RllKd1BCbUFFd2lrZ1F6Z282RDMyOWUzV0hoYUp2NFNBTUlobHgxdWZLSWdIeDRpU2pKZ3lrYzlrSXZCVWdYUHI0SjFVVmd4THB0OUJWYkVUVmdYdXY1cHktRXc?oc=5)
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
 
 ---
 

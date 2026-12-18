@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Rimonabant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Allan Pereira: Study of 2 Million Adults Examines Obesity and Gastric Cancer Risk](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
+### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
 
 ---
 

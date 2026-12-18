@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Glimepiride News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [Evaluation of type 2 diabetes like subtypes in gestational diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLZDVINlNWVWxTRE15aWttOVdEcE5oTEJVUThTLV85dWlfNGc3XzU5aUFydFI5NEpLRlVzMHY3bkdSMW85TFZycmtEenRIdllBNnlnS2w5ZXRJVEtuV3U0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLZDVINlNWVWxTRE15aWttOVdEcE5oTEJVUThTLV85dWlfNGc3XzU5aUFydFI5NEpLRlVzMHY3bkdSMW85TFZycmtEenRIdllBNnlnS2w5ZXRJVEtuV3U0?oc=5)
+
+---
+
 ### [2027 ADA Standards of Care: Diagnosis and Classification](https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1UckQwLWdpY09rSmN0NC1FSzRtZndqQVNlSURQQ2tQYmZjZDlqVk9hdDd2MlVVbWVIQW9DZk1GWkJETlk2LUUxYW41VVZYSUE0OUxaZExJeVJ0RlhGRWhlb2FCcmhyRGF0RXNPUGFLTjBSTjFURS1nZ2dNQTVQQnFiMXN5LUE4N3BGU2kxcl8zYUhDYlNEcFFmMjR1dw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabetes</span>
@@ -60,6 +70,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1UckQw
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
+### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
 
 ---
 
@@ -280,6 +300,16 @@ Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
+
+---
+
+### [7 Nutrients People With Diabetes Are Most Likely To Be Deficient In—And How To Get Enough](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dk1mTTk2c0
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
-
----
-
-### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
-
----
-
-### [Depression And Diabetes: A Two-Way Health Crisis - Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M2emVRMzVWVmxROFc4U0hxM1JnNjhiVzh0LWdqX25ybUJQNUR1V0FXSVdRYUcxdmlmYzBnWExwN0lvaUpXSEpZSGJES0FSVWE1LW0ybDJmZDlCUjZoVXJ2V0ktR2Fpb2N6Z3FFQllRUUF5WE9hOXBFZXREU3RZS295U3N1ZVUxVUtTVk92YW04cjJDZVZEcnNWVFBwUQ?oc=5)
-
----
-
-### [Eating Too Much Sugar? These 5 Daily Habits Could Put Your Liver At Risk](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmhPUDRINVV5WEtVbWRlNG1OT3pTbHM2S1hYQ0t6WG85a0dfUlZKc1hxeFhqRGxhNmxncml0QWtralZZZjVLQWZ1VDJIZnJMaWhwX09pUEpHQnZjdGFqUTZUekhadEE4cU9mOHhTVG1jdHRHYUFQYTBxRFF0a2lnMWtoZDhDSVdJd3dBUTZhQjNXVGdpajJLTTB5SFJmQ1paZVkxSXpNY1o5X05wZC1tWnpRaVF0SC1SNVRCNzNWSkYyZ01jbXRlODFZZ0Z3VUV4c0MtSm5VRkhYb2lRcmfSAeMBQVVfeXFMTklQRGtvTGE3YnYydThic1BqUktHOEhCVHNQcGdyMkNySjdMUmdpaVZuMm1adEhNUHF2aHJqOEVPa0hJY2JBRnR0M0RGOVo3QlB0NS1KcllmU3U1WDlTS1J6dEU5NW1HbmFxY0lIZEJCYVF0YVc5eEc5OWs0RVlpR1JNX1pmOGRyNVB1ZWtCUHZ4OTBnNkxRY1ZNYjROTGUtSi1vaXl5WU41eEcwV05RZWJFd21KMnZOY3RJQWhEY19SZmw3cU5lVkdTVV9TOC04RVk0WVhOMlh6SXp6MG1lazdVeHc?oc=5)
 
 ---
 

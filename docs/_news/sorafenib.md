@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Sorafenib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li class="indication-matched">female breast carcinoma<span class="indication-tag">📰 breast cancer</span></li>
 <li>renal pelvis carcinoma</li>
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+---
 
 ### [[68Ga/177Lu]Ga/Lu-KK02: a PARP-targeting radiotheranostic pair for imaging and radionuclide therapy of triple-negative breast cancer | npj Breast Cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1WbzM1c2g4NEVTN21Lc2w3a0FKb2hEbDJNNE82dG1ZcVhYYkIzZWI3N1hJNzNRTGlWTDZEN09MbVRUVmtuWlVLaENScERFUUt1Si1ydGV0N3Jv?oc=5)
 
@@ -57,6 +67,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1Wbz
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
+
+---
+
+### [One Patient’s Two Retroperitoneal Tumors Had Different Liposarcoma Subtypes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UEx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
-
----
-
-### [Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
-
----
-
-### [Roche Holding stock: FDA approval expands Wilserdly's breast cancer reach](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1VCdnIwcC1Wa1gwOUI3d2tKVDFCSnlBNk9XRHBTTEx4WFVaZDVpOEs1cFkzcnZESVc4S0FfSjJhRU1XSUtlR2dDcGhZVjRPQzZ5Yk5yNnpNdFFGbUEydE1lWDg4LU1QWnYwVE5DMExhOEVTTUVrVlBUbEdSY0tCa01WSHVBYS0xNm9xRmVWWGlqclByVE8zc21raFlYdlg4UEpqNHRJUkVaY184R05VR0h1QjVWX3lvcVZkaElqUHhwMlQ1SHFGdEhZMDQ4NFpG?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1VCdnIwcC1Wa1gwOUI3d2tKVDFCSnlBNk9XRHBTTEx4WFVaZDVpOEs1cFkzcnZESVc4S0FfSjJhRU1XSUtlR2dDcGhZVjRPQzZ5Yk5yNnpNdFFGbUEydE1lWDg4LU1QWnYwVE5DMExhOEVTTUVrVlBUbEdSY0tCa01WSHVBYS0xNm9xRmVWWGlqclByVE8zc21raFlYdlg4UEpqNHRJUkVaY184R05VR0h1QjVWX3lvcVZkaElqUHhwMlQ1SHFGdEhZMDQ4NFpG?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bicalutamide News
@@ -81,6 +81,16 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlDd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
----
-
-### [Jazz to Present New Zanidatamab Data in HER2-Positive Breast Cancer at SABCS 2026](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE01NGItNm9IaFpyOWVrTWpOYzlWaHRveC1YbUhNOUxOR2VPWk1CU3Vma0s5d3Z5YVR6Wm9LVXEwcUJrN3NubF9Kam5OSXZmSmR2NVdSNVBwWFZ3dDczWE5Kb2Fud2tZS1A2OUJIM2F3?oc=5)
 
 ---
 

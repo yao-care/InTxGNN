@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Epirubicin News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 lung cancer</span></li>
 <li>pulmonary blastoma</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 blood cancer</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 leukemia</span></li>
 <li>upper aerodigestive tract neoplasm</li>
 </ul></li>
 </ul>
@@ -40,6 +40,106 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Lung cancer prevention starts with awareness, early action - Philippine Information Agency](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjV0bGhBQjJVaDZXbk1GTWpjbV9iaFlZVDR4eFZYV0xMZVY5SGZ3VjRZSzJRbUlibkRNYjJFTzYzUU80T21DeEdjTXloTUZJSkRnNF83QmR3U25vbmFLLXVaZjYwaWdOb2gtTjNsd216dENtcGdFTnpGMDhGSkJyS0Z1blZucDYtZ0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Philippine Information Agency](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjV0bGhBQjJVaDZXbk1GTWpjbV9iaFlZVDR4eFZYV0xMZVY5SGZ3VjRZSzJRbUlibkRNYjJFTzYzUU80T21DeEdjTXloTUZJSkRnNF83QmR3U25vbmFLLXVaZjYwaWdOb2gtTjNsd216dENtcGdFTnpGMDhGSkJyS0Z1blZucDYtZ0E?oc=5)
+
+---
+
+### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
+
+### [How Many Sites Are Now Recruiting for Racura Oncology's (ASX:RAC) HARNESS-1 Lung Cancer Trial?](https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2NMNlU5YllPaHBMajJzYl9ZRHVPdEFGSWQ3ZVBtLWUxcVVPSGdsZTJzaGpQU3M4c3JBX3hoZlMyYk42V2dNYmhEbWpCdnRFbzRpZEtycUwxTDVHZU1qU3hRNFpDSU1WekpTeFFwb2VFaUdJMDV3eGYya1NXdjJrWXFoUlhDbVRTYUpnRDZVUngwa0F2V3Fvc2MxU1RRVV94OW42eFk3TW1WckdfemFFUGRKakxieWk5VXdTZ1YzMDhscmFGOWdF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2NMNlU5YllPaHBMajJzYl9ZRHVPdEFGSWQ3ZVBtLWUxcVVPSGdsZTJzaGpQU3M4c3JBX3hoZlMyYk42V2dNYmhEbWpCdnRFbzRpZEtycUwxTDVHZU1qU3hRNFpDSU1WekpTeFFwb2VFaUdJMDV3eGYya1NXdjJrWXFoUlhDbVRTYUpnRDZVUngwa0F2V3Fvc2MxU1RRVV94OW42eFk3TW1WckdfemFFUGRKakxieWk5VXdTZ1YzMDhscmFGOWdF?oc=5)
+
+---
+
+### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
+
+---
+
+### [circNTNG1 Overexpression Slows Lung Cancer Cell Growth in Lab and Mice](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
+
+---
+
+### [Racura Oncology Expands HARNESS-1 Lung Cancer Trial to Four Active Australian Sites](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGFhWEVUeWZaUUxxZHRPSEkxX0hWTGpVdUF4WDJfNk5PaGpkcHJqVF8tMUJFRi1feHhLVGJLMkg0elpwRU1VNXpTaEJMUGJkdDlqbGFvVWNqZEZYRGRqVThwbDBCVThCNnBvcXhqZEF0YzJRWmRyRjZLeTlub3QyOFpTRnY1eWxGV3JITlZaNjJRRTVLWXVzMnBHRTMtS1Y0ZjJ1S2pHTkE0amZ2NWpNa3lhU1YtSnNCdm9lTnNoMXZnMTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGFhWEVUeWZaUUxxZHRPSEkxX0hWTGpVdUF4WDJfNk5PaGpkcHJqVF8tMUJFRi1feHhLVGJLMkg0elpwRU1VNXpTaEJMUGJkdDlqbGFvVWNqZEZYRGRqVThwbDBCVThCNnBvcXhqZEF0YzJRWmRyRjZLeTlub3QyOFpTRnY1eWxGV3JITlZaNjJRRTVLWXVzMnBHRTMtS1Y0ZjJ1S2pHTkE0amZ2NWpNa3lhU1YtSnNCdm9lTnNoMXZnMTQ?oc=5)
+
+---
+
+### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">small cell lung carcinoma</span> <span class="news-indication-tag">non-small cell lung carcinoma</span>
+
+<span class="news-basis">Link: “small cell lung carcinoma” → predicted indication “small cell lung carcinoma” (L5); “non-small cell lung carcinoma” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+---
+
+### [New Study Examines Whether Smoking History Alone Is Enough for Lung Cancer Screening - Lung Cancer Europe](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RXZ5VmJHWnBoa1Q1cDRyVlZpSTFwZnVfT1dVT1NSeU9IM25yYmQxUHBSMTVRT2l2ZjN1ci12OGMtYlA0SGtaMU9jc0pDWU52anZIaVdEYTVEZXVKYVRreDE0c1AxUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RXZ5VmJHWnBoa1Q1cDRyVlZpSTFwZnVfT1dVT1NSeU9IM25yYmQxUHBSMTVRT2l2ZjN1ci12OGMtYlA0SGtaMU9jc0pDWU52anZIaVdEYTVEZXVKYVRreDE0c1AxUQ?oc=5)
+
+---
+
+### [Lauren Kriger Groner: Presenting Lung Cancer Screening Research at the 2026 D&I Conference](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeEpvOGJXaEc1dGYzcm5tNTdCeHpDbi1FU1RRVE5GbWlqZ2pLY1N2WEM2TGcwdTFSS2pvZEVacWhEZURaZnVaZlFna2pMMmxwODVEZXhRemw0NlN1bnJnd3B4Ujh0ZjNqVzZxSkdoRzdCWld6?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeEpvOGJXaEc1dGYzcm5tNTdCeHpDbi1FU1RRVE5GbWlqZ2pLY1N2WEM2TGcwdTFSS2pvZEVacWhEZURaZnVaZlFna2pMMmxwODVEZXhRemw0NlN1bnJnd3B4Ujh0ZjNqVzZxSkdoRzdCWld6?oc=5)
+
+---
+
+### [Smoking Affects Lung Cancer Development, Not Just Occurrence - Yale School of Medicine](https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2xKV29xSHJiemNWeFVLdXo2YlZzaWNaNnF5UjJudEwxN1hXd3BoUTF6N0R1d01HMEhmT2xQSEpXUGRzOFNvMW1LbHdEVjBQWDFxdUt3Mm1sNWQ4Mk5ac3h5LTVpSGk2LWxRWDN2MjZOanNBX3Q1UFZyNC1sMTY1YUVXT2tBZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Yale School of Medicine](https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2xKV29xSHJiemNWeFVLdXo2YlZzaWNaNnF5UjJudEwxN1hXd3BoUTF6N0R1d01HMEhmT2xQSEpXUGRzOFNvMW1LbHdEVjBQWDFxdUt3Mm1sNWQ4Mk5ac3h5LTVpSGk2LWxRWDN2MjZOanNBX3Q1UFZyNC1sMTY1YUVXT2tBZw?oc=5)
+
+---
 
 ### [Air pollution raises lung cancer risk: One in four cases not linked to smoking, say oncologists - Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzBQNXJNclFHUGpuRWtDc1d0RW5JUFJibUhNcE13RVQyX3o1TEw2b3c0N19PMjlBTE9OM3lBSlltaFFuRzhURTg2bURzTFhDOWNlV0loeUQ0Tkk1LVIxUVBoM2FNRjlLRlVWc2YyNDdWTThJY2ZXZncxODRGcVFsVTFZV0QxZVk4WW80NjQ4QTg4ajlYdnRlcmVEY2w4RXgtVTQ2RUVFekpjcFBzWWw1Wjd5OE1GZkNCOFZmc2lFTFdiTC1RZ3lrUUt2ZkJZWldJWGJWcnFOMW5jd29kWU1aSDkyZUhvcG9YaWlTWkZYNkluMm_SAfgBQVVfeXFMTjNtck9ydVJENWE3RXM5QVRhU29yWFQxSGdtQ1Bwc3RNRWFIbnZPMFFlM3Jvd21RT3p4TnM5R0hiOUdGbllLNWdzTGpTYjcydVZRb3F3V0NWcDdGYXAzN3VsZl9kTUduZDV0YVBXcGJtNWFwWno5b21xV2JZLVBkeE1VYXlONl9oQjNnYWpqWGJkMENPcE5STlhORjV3YndUblhTS09TclIwdW1XYjExSl9FeHR2LUY0NUxKWFh4ZUVpZldOeEdXNnVhYlUzcmhDVGdtOFhwQTU1QTdkcW5mQ0NYRWFIYmFmbm15UjV0MWJDem84b2dwOHA?oc=5)
 
@@ -121,6 +221,16 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1N
 
 ---
 
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+---
+
 ### [One Patient Had Yearlong Stability During Combined Lung Cancer Treatment](https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -128,6 +238,16 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1N
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5)
+
+---
+
+### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
 
 ---
 
@@ -418,126 +538,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdnVVV1
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFLSDdtWmtfSHBZZkdLSjBiZVAzNDYzZXVVTmlFM0lIM3lCcEFXakdTTy1QN25lZlVBQnBXUkNuTlRfajJlWV82eXdMd3dneUVUcDktblBpWHY4bV9WNGZZWEVyRTZ3bndxZnFGTGhaQXdNRVVNdDJfUVZpazFEeVpnbnFfWWRKNGUxWTBCdVN0TWdXeU1TMGxXS0VteWpMSzhqOWJHcWRwdw?oc=5)
-
----
-
-### [French Study Details High-Intensity End-of-Life Care in Young Blood Cancer Patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
-
----
-
-### [UWS researchers develop AI tool to help identify blood cancer - Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
-
----
-
-### [Ajay Major: Patient-Reported Outcomes as Clinical Trial Endpoints in Blood Cancer Research](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
-
----
-
-### [Lung cancer is not just a smoker's disease: Why a cough that refuses to go away deserves a proper look, e - The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
-
----
-
-### [Jin Sung recalls wife's mountain accident during his battle with blood cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
-
----
-
-### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5); “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
-
----
-
-### [Decathlon’s Aurelien Paret-Peintre announces ‘malignant’ blood cancer diagnosis - The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
-
----
-
-### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
----
-
-### [Lung cancer’s ‘long middle’ leaves some behind - Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
----
-
-### [‘It’s the UK's biggest cancer killer’: 9 lung cancer symptoms women should always take seriously - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
----
-
-### [Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
----
-
-### [13.3% of lung cancer patients never smoked: 5 notes - Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
 
 ---
 

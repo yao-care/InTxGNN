@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Buserelin News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 
 ## Related News (28)
 
+### [Bengaluru urologists call for earlier prostate checks for men at higher risk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
+
+---
+
 ### [Draft NICE Guidance Backs Two AI Tools for Prostate Biopsies](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
@@ -46,16 +56,6 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
-
----
-
-### [Bengaluru urologists urge earlier prostate checks for men with family risk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
 
 ---
 

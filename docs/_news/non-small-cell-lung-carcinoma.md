@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (non-small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (non-small cell lung carcinoma). 4 articles, 9 related drugs."
+description: "Health news about NSCLC (non-small cell lung carcinoma). 5 articles, 9 related drugs."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # NSCLC (non-small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (non-small cell lung carcinoma)?">
-<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>4 news articles</strong> and 9 related drugs.
+<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>5 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+2026-12-17
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+---
 
 ### [Review Maps Mechanical Signals in NSCLC, but Treatment Sequence Remains Untested](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRWNXMwVi05ZDNVdTZVaUtqWVEtZTlwZkZhWkttOHQ3YXRDSFM1dndMcUdsY0pfNmRBMVFKUXI1a3dkbkNPUjhXVXVjX1FvYXVucEpXOGE4eXRVOW1TOXlITnZmNnZSTU5yei1ITXNvTXVVUlpaODExUnlSUWlqY1JiSlFEcWNmNTd3a1JTbm02bUxZM1k1SmN4SVJYRFdDVkdHclZUZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Vinblastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Vinblastine?">
-<strong>Vinblastine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Vinblastine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <p><a href="{{ '/drugs/vinblastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (46)
+
+### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
+
+### [MAIT cells target liver cancer and tumor-protecting immune cells](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
+
+---
+
+### [The head of oncology at Bach Mai Hospital outlines the groups of people who need liver cancer screening.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
+
+---
+
+### [Liver cancer can develop even without cirrhosis; don't be complacent if you carry the hepatitis B virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
+
+---
+
+### [Histotripsy Liver Cancer Treatment Comes to Central Valley](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
+
+---
+
+### [#SHOWBIZ: Aedy Ashraf's father diagnosed with liver cancer - NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
+
+---
+
+### [Actor Kim Jung-nan's Pet Cat Battles Tumors After Liver Cancer Surgery](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
+
+---
 
 ### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
 
@@ -81,6 +151,26 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1N
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+---
+
+### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
 
 ---
 

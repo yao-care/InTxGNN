@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ropinirole News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [A soldier with a mental disorder and high suicide risk was declared fit for service: the dispute reached the court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWV9BQkU1RmN4c25CT0tpZ2o1TUcwMjZtblpFMWlreFFWWDB0Sm9qTnVyNkJsQnE3dDk1clY5QnFpZjQzMm1obzNVRm5iNkhjbHdPVk9PQjVESlJkSUQzZkszZXdaMXNBaF8tNDUtOGpyRE5WWEZWRnItMG1MU2JuSmQwc3dsb1d1X0JDSmEwdnNXWWRPcncyM0kyeUN4TWJuRGhlTkV5VlBNZGhJdlJXSWRXcEZ6UUFPS28yUXdrSEplMEMwa285SVhReHFTTGI5RWRWMnltSzdaeWZQR0h2clEwZldIMVBaNnJubEVB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWV9BQkU1RmN4c25CT0tpZ2o1TUcwMjZtblpFMWlreFFWWDB0Sm9qTnVyNkJsQnE3dDk1clY5QnFpZjQzMm1obzNVRm5iNkhjbHdPVk9PQjVESlJkSUQzZkszZXdaMXNBaF8tNDUtOGpyRE5WWEZWRnItMG1MU2JuSmQwc3dsb1d1X0JDSmEwdnNXWWRPcncyM0kyeUN4TWJuRGhlTkV5VlBNZGhJdlJXSWRXcEZ6UUFPS28yUXdrSEplMEMwa285SVhReHFTTGI5RWRWMnltSzdaeWZQR0h2clEwZldIMVBaNnJubEVB?oc=5)
+
+---
+
+### [Chinese Medical Journal study explores global and Chinese mental disorder burdens in 2023](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ULU03Mzd0cm5iWWhlOGhVdEdFNTd6ZG1taF9vRlRqQ3FsWFNrcGRTUWVkUUZodmVKVmkyM0NScWY5U2pjTUE4RV85ZXlYMFRGUXVYcUt6QjhCZ2ph?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ULU03Mzd0cm5iWWhlOGhVdEdFNTd6ZG1taF9vRlRqQ3FsWFNrcGRTUWVkUUZodmVKVmkyM0NScWY5U2pjTUE4RV85ZXlYMFRGUXVYcUt6QjhCZ2ph?oc=5)
+
+---
+
 ### [Effects of functional training on motor function in individuals with chronic schizophrenia: a randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
 
 2026-12-17 <span class="news-indication-tag">schizophrenia</span>
@@ -61,6 +81,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
+### [The Military Commissariat Mobilized a Man with a Mental Disorder Who Was Later Declared Incompetent: The Court Did Not Cancel the Draft - Судово-юридична газета](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUXhkM1V5VTc0cXZ0Q0Fmd0gyOExFc05rdkhzMWZ2RHh2YVhmM0t4R0ppTUN6aW4yRTR1aEtncjFQSXVKWGJjN3NqUkxSSzVfbGQ4TWdqcTYtR1k3MlduMllhbTFqUGhDVzVwT3g2a0V6VnVQODdOVGFrNUJpeHFvbGRLNVprbUF4b2xPZHNaOC1OTTdWQ08wbHhsNzhBTmtza0RtNVliSy15T2pKMzYtdG5YWFVnUmRqMGJvUlNmT0JnNjBWNlBtOFVVMTVMdU5lZVhxc2Z4akpjelA2R28yNExLTDdSRHNKM0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUXhkM1V5VTc0cXZ0Q0Fmd0gyOExFc05rdkhzMWZ2RHh2YVhmM0t4R0ppTUN6aW4yRTR1aEtncjFQSXVKWGJjN3NqUkxSSzVfbGQ4TWdqcTYtR1k3MlduMllhbTFqUGhDVzVwT3g2a0V6VnVQODdOVGFrNUJpeHFvbGRLNVprbUF4b2xPZHNaOC1OTTdWQ08wbHhsNzhBTmtza0RtNVliSy15T2pKMzYtdG5YWFVnUmRqMGJvUlNmT0JnNjBWNlBtOFVVMTVMdU5lZVhxc2Z4akpjelA2R28yNExLTDdSRHNKM0E?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQW
 <span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF9BcFU5dURpRDZabEg1RkhIRkxkdHpPeEt6QUl6NFlMUkItQ0RrVGtGRlpWb3ZoY1JjNVpWVTFjbkFGT0VvWUd1ajd1TG5wYUotMXFaX0dpcUpGa1ZHazlrSGRNVVJHM3VpejdTd0g3THo4LWNDS2dvOXNETWJ0Y3RnVjI?oc=5)
-
----
-
-### [Otsuka’s First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
-
----
-
-### [Rosemont Secures FDA Approval for ARAYHU™ Oral Solution to Treat ADHD](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
-
----
-
-### [Researchers Propose Integrative Three-Domain EEG Biomarker Hypothesis for ADHD Assessment](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
 
 ---
 

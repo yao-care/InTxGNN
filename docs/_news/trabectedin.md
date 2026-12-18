@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Trabectedin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+---
+
+### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSzE0YVhmb
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
----
-
-### [Mitochondrial DNA methylation, a prognosis marker in ovarian cancer revealed through transcriptome and single-cell data](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdHZuWFdIRExTMjhwckJHTmxHZWJMNGI1U3BkRkJic2Vtek5KN3ZsN0lqMGNUZ1c0bFVGb3FTeDhQNWRpOXg4QVhlR09UZnU4amRFMXBUeExCRUtQOVo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>20 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (24)
+
+### [US Adult Death Records Listing Melanoma Show Shifts in Death Locations](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+---
+
+### [New treatment at UW Health offers hope for patients with advanced melanoma - WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5) · [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa2pWX0Ffa1NnWXRmTENTSWFNWF9ZYTlQaHVYaVg0NWZSVDFPdW9Oc3k2ZldtTkhhbjlwUEhvNS0wWVNpT0szZk16NjNjQzFHWXpPUUlVeDdwYkpLSEpRZFlYX2lxVzE4UERSN1RtLXFQN0pUS1dwb1JJY0k5aUlkaEhJS25hc1czSkxaZTBDZmp4UWxXY0NXTXhMMk53TjNveUx3N0lJLUg3Z9IBvgFBVV95cUxQVVRsOExpbGNjMnktb3V4Zjk1LWRiMm9XbjZNRXF0ZE4wbnpIeEthUWkwNklZcy1wdnA4QVFOVExHUHhRSTJFTnExdXg1VHhISng3TjFzaUhfbDNmV0t2VW5GNzRMZlFIdHhXYlBQdmlzUG1QMVl5Z21CcW1xOTdvS3gtWEJqVGVfX2pSRmFJWHhWZEp3TlJQajlaS2RHMVBjX3BMVEFmNnhKNHJBbTF4REY2ZUhBWjBXa2d3SHB3?oc=5)
+
+---
+
+### [Plymouth man becomes the world's first patient of new skin cancer treatment | News - Greatest Hits Radio (Devon)](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [Rayo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
+
+---
+
+### [Melanoma in children is rare, but experts are seeing an uptick in diagnosis - Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+2026-12-17 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+---
 
 ### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
 

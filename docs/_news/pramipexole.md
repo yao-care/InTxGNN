@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pramipexole News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 mental disorder</span></li>
 <li>atypical glycine encephalopathy</li>
 </ul></li>
 </ul>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 </div>
 
 ## Related News (50)
+
+### [A soldier with a mental disorder and high suicide risk was declared fit for service: the dispute reached the court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWV9BQkU1RmN4c25CT0tpZ2o1TUcwMjZtblpFMWlreFFWWDB0Sm9qTnVyNkJsQnE3dDk1clY5QnFpZjQzMm1obzNVRm5iNkhjbHdPVk9PQjVESlJkSUQzZkszZXdaMXNBaF8tNDUtOGpyRE5WWEZWRnItMG1MU2JuSmQwc3dsb1d1X0JDSmEwdnNXWWRPcncyM0kyeUN4TWJuRGhlTkV5VlBNZGhJdlJXSWRXcEZ6UUFPS28yUXdrSEplMEMwa285SVhReHFTTGI5RWRWMnltSzdaeWZQR0h2clEwZldIMVBaNnJubEVB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWV9BQkU1RmN4c25CT0tpZ2o1TUcwMjZtblpFMWlreFFWWDB0Sm9qTnVyNkJsQnE3dDk1clY5QnFpZjQzMm1obzNVRm5iNkhjbHdPVk9PQjVESlJkSUQzZkszZXdaMXNBaF8tNDUtOGpyRE5WWEZWRnItMG1MU2JuSmQwc3dsb1d1X0JDSmEwdnNXWWRPcncyM0kyeUN4TWJuRGhlTkV5VlBNZGhJdlJXSWRXcEZ6UUFPS28yUXdrSEplMEMwa285SVhReHFTTGI5RWRWMnltSzdaeWZQR0h2clEwZldIMVBaNnJubEVB?oc=5)
+
+---
+
+### [Chinese Medical Journal study explores global and Chinese mental disorder burdens in 2023](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ULU03Mzd0cm5iWWhlOGhVdEdFNTd6ZG1taF9vRlRqQ3FsWFNrcGRTUWVkUUZodmVKVmkyM0NScWY5U2pjTUE4RV85ZXlYMFRGUXVYcUt6QjhCZ2ph?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ULU03Mzd0cm5iWWhlOGhVdEdFNTd6ZG1taF9vRlRqQ3FsWFNrcGRTUWVkUUZodmVKVmkyM0NScWY5U2pjTUE4RV85ZXlYMFRGUXVYcUt6QjhCZ2ph?oc=5)
+
+---
 
 ### [Effects of functional training on motor function in individuals with chronic schizophrenia: a randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
 
@@ -61,6 +81,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
+### [The Military Commissariat Mobilized a Man with a Mental Disorder Who Was Later Declared Incompetent: The Court Did Not Cancel the Draft - Судово-юридична газета](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUXhkM1V5VTc0cXZ0Q0Fmd0gyOExFc05rdkhzMWZ2RHh2YVhmM0t4R0ppTUN6aW4yRTR1aEtncjFQSXVKWGJjN3NqUkxSSzVfbGQ4TWdqcTYtR1k3MlduMllhbTFqUGhDVzVwT3g2a0V6VnVQODdOVGFrNUJpeHFvbGRLNVprbUF4b2xPZHNaOC1OTTdWQ08wbHhsNzhBTmtza0RtNVliSy15T2pKMzYtdG5YWFVnUmRqMGJvUlNmT0JnNjBWNlBtOFVVMTVMdU5lZVhxc2Z4akpjelA2R28yNExLTDdSRHNKM0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUXhkM1V5VTc0cXZ0Q0Fmd0gyOExFc05rdkhzMWZ2RHh2YVhmM0t4R0ppTUN6aW4yRTR1aEtncjFQSXVKWGJjN3NqUkxSSzVfbGQ4TWdqcTYtR1k3MlduMllhbTFqUGhDVzVwT3g2a0V6VnVQODdOVGFrNUJpeHFvbGRLNVprbUF4b2xPZHNaOC1OTTdWQ08wbHhsNzhBTmtza0RtNVliSy15T2pKMzYtdG5YWFVnUmRqMGJvUlNmT0JnNjBWNlBtOFVVMTVMdU5lZVhxc2Z4akpjelA2R28yNExLTDdSRHNKM0E?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
----
-
-### [Collegium at Piper Sandler conference: adhd gains offset pain erosion By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJMLTNOcEhUc0hEWGlubUMzVGVSWG9yM2dBVkFBNktJUEEwRDdlMUdMTUd6YjVXRml3SGZsdnlhRTl6dGo0N2pBUWwxNVpmWkFDTm9ndUpGMnl0cl8zNlU3TEJSanE5ZGI2eng5d0pUQ0EwdzNrT3Y4NHpfb3hoZEpuc2V3TkZXaTNTZm5qamRob1E4R1Z3aFpOV2gxTHptY0p3ZmlhSnZqZWxzd2E1eEp4S3llWFJ1MWVHR0xhaVhqYW1Hc3VrVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJMLTNOcEhUc0hEWGlubUMzVGVSWG9yM2dBVkFBNktJUEEwRDdlMUdMTUd6YjVXRml3SGZsdnlhRTl6dGo0N2pBUWwxNVpmWkFDTm9ndUpGMnl0cl8zNlU3TEJSanE5ZGI2eng5d0pUQ0EwdzNrT3Y4NHpfb3hoZEpuc2V3TkZXaTNTZm5qamRob1E4R1Z3aFpOV2gxTHptY0p3ZmlhSnZqZWxzd2E1eEp4S3llWFJ1MWVHR0xhaVhqYW1Hc3VrVQ?oc=5)
-
----
-
-### [Approval of oveporexton as a pathophysiology-specific treatment for narcolepsy type 1](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UWdvSXFCM0RuRHBRYmJ6Z3FkbEY2bExBbWVNaGw5TDVjLWlzTVNxcDJ3UHY0Qm5pWDE4TURoN2NKNHVJMldOMGxXcDhvdG1OY3FnM1VqX1ludVNnN29N?oc=5)
-
----
-
-### [Schizophrenia was never just a brain disease](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
 
 ---
 

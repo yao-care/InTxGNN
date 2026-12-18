@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Flecainide News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
+
+### [Stroke after lymphoma diagnosis associated with higher risk of early death - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [NewsMeter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmh
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Haberler.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtrZmRaemdTeURJbktnb1h2eGdrb21oMU0zaXJrYXlQRS1fS1YxR3pRa0JueUV3TUJfNnlRbm1fWldlMk5jYXpRRGNKTVJuQ1h2TDZxaUsxYlVGMml3VGZTR3BrOVpPc1BRbUFPZlhDQTNHNEVRa1JCU3RHOUFSSTNB?oc=5)
-
----
-
-### [Forearm muscle signals enable people with paralysis to control computer cursor - NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
-
-2026-12-09 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # heart disease (cardiovascular) News
@@ -37,6 +37,22 @@ This page brings together the latest health news about “heart disease” and l
 2026-12-17
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
+### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+---
+
+### [Healthy diet can include some ultra-processed foods, Harvard study suggests - India News Network](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnpWNDFqemxpT1M1VmxOU1VnSkxUbFQwTV95REQzN1FCUGY0NG9PMm9VbnZaSS1aX0tNNmI5RlpSdU9CamtiVVJEZlBneDIyc0prU2U4YzJVRWZ2UVRtclVpNm90dnlEMXlTTFFoQ3hHWE1obkI0UzhMbTRuQnBVaVVndlpnb2VuaTJvN3FZQkhLZGxiZHRCMmtRV0drMmZrQUhsUGZvdTVndHphS09adkxFeDVCQ3hpcGlB?oc=5)
+
+2026-12-17
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnpWNDFqemxpT1M1VmxOU1VnSkxUbFQwTV95REQzN1FCUGY0NG9PMm9VbnZaSS1aX0tNNmI5RlpSdU9CamtiVVJEZlBneDIyc0prU2U4YzJVRWZ2UVRtclVpNm90dnlEMXlTTFFoQ3hHWE1obkI0UzhMbTRuQnBVaVVndlpnb2VuaTJvN3FZQkhLZGxiZHRCMmtRV0drMmZrQUhsUGZvdTVndHphS09adkxFeDVCQ3hpcGlB?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [BGNES](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRll
 2026-12-09
 
 Source: [KTVH](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENvNFFaQlpBc2ZYbl9qY01SVkhLMWRXNWE1c1ZENS0wMjUtOUVDLXJWLVVrUmlfN3VfMWZKcHR1UjFWTkZzSWpydldnTkdzNGtkVTFUelZoT3ZGOHhnaXNNTVdoWWVZU3NUWDhFeVgwUThfM200dFlIVTl4ODNiNWVqWG5qdGl6WlhWSFVRSFVtMGVQcEhuNWt4WGpieDVpT1lvZlpBX2w5MC1Dcl9tSg?oc=5) · [WTKR](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE5ZRUVCdjFFQVZBYTNXel90bEV0eGpKS08zS3Jpa0YzWjBmRlZOUlRKM1E5VThUSlZzVGdaMHdhaktyN2RlRlR4RHB4Q1djeUJhdGwtdmE4c2p2eDR1ZUE0OTk4WWFYenBJVnpzcmt3dTdUQzFmSXh2TUxTQ2R1WGZUaTdHRWZfUnY5WWFUZnZHc0VFWGtrVXREVmNUQjFXdUtPOEZ5aG9sWF85TWpHUg?oc=5)
-
----
-
-### [Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
-2026-12-09
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [IL-23 Inhibitors Associated With Increased Cardiovascular Risk in Psoriasis and PsA in French Study - HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
-
-2026-12-09
-
-Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGNtN0xmbGxUZm1wX2M1dWZkMXVibzFlT2FJaGFWbE9WTWJuSDBjcWlmYVN2SGFlRk8xVWw2dmI5NkcxTVNSOHdXOURQU2o5RnhGekhwd085Yk45ZThYOTBiMENUaFk2M0hfeGpzcUx0OEpHYXAyWlpHS3BiR0piMGx5elZhVlpuVTVjTl9VRkd4NWp3bU40TmRneHM4c3A2dXhrb2dQemljS0tvd2g0b3VsYnVUeFVCbTRfMDJ5RS1xWXZpLVVVdFVIUUV5dEU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "liver cancer (liver sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver cancer (liver sarcoma). 8 articles, 4 related drugs."
+description: "Health news about liver cancer (liver sarcoma). 14 articles, 4 related drugs."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # liver cancer (liver sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about liver cancer (liver sarcoma)?">
-<strong>liver cancer (liver sarcoma)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>liver cancer (liver sarcoma)</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,55 @@ This page brings together the latest health news about “liver cancer” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (14)
+
+### [MAIT cells target liver cancer and tumor-protecting immune cells](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
+
+2026-12-18
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
+
+---
+
+### [The head of oncology at Bach Mai Hospital outlines the groups of people who need liver cancer screening.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
+
+---
+
+### [Liver cancer can develop even without cirrhosis; don't be complacent if you carry the hepatitis B virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
+
+---
+
+### [Histotripsy Liver Cancer Treatment Comes to Central Valley](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
+
+2026-12-17
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
+
+---
+
+### [#SHOWBIZ: Aedy Ashraf's father diagnosed with liver cancer - NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
+
+2026-12-17
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
+
+---
+
+### [Actor Kim Jung-nan's Pet Cat Battles Tumors After Liver Cancer Surgery](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
+
+2026-12-17
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
+
+---
 
 ### [The leading cause of liver cancer, doctors point out the warning signs.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
 

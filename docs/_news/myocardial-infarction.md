@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # heart attack (myocardial infarction) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart attack” and li
 </div>
 
 ## Related News (50)
+
+### [Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals - The Kashmir Horizon](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5)
+
+2026-12-17
+
+Source: [The Kashmir Horizon](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5)
+
+---
 
 ### [Stress, smoking, cold triple threats to Kashmir's young hearts, Apollo cardiologist warns - Rising Kashmir](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcS1PTW0tenp4QmF3M25pblJpRzBFamNIUjM1NFNiWUxoaFhxUXg3Uk1Rck9PNDR6ek4tdkJ3UXV1MGw4TWxsV3Fya1FJN3NpVTF5ODY0aGRzdlNxTFVtUlZHRkV5cDJSMURFZ2ZRb3JCX2VLT1loaFdmQ0JtMkhpNTd3T1pnQTdsd2VETjdOZ0Judm5hVG1mNzhuOFh0SmNDUldrMzhoWS02ckUtQXBOWkRMTFNGbkxWUi1obGxveVlHR1Frd250T2ltNnc?oc=5)
 
@@ -421,14 +429,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlH
 2026-12-04
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
----
-
-### [Former Bengal minister Madan Mitra dies at 72 after cardiac arrest - The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1NzdkNqN1V5bXotWnkxamkzcVFfQVkweFNWNnNRRGpsYTBBWG9NRGFBanJ1MjJQSHNRc01KSFREampkdkYwbUdvc3ZXX1Q0NHpkS1R1VU9qZTNZR0VyNHlhV2IwYTlIRTBHdUlybFM2V3B5Q3pkOWtCbDVFNURsSHNJVkYwRVlVNG40QjVKc2NLQXlEaDhpcTBrMlJSR3psTVhNeENPTEptdUlxOHI5WHBjNGxKMXZab3N2aDZ1cHdmMzQ1cmVjaw?oc=5)
-
-2026-12-04
-
-Source: [The Federal](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ1NzdkNqN1V5bXotWnkxamkzcVFfQVkweFNWNnNRRGpsYTBBWG9NRGFBanJ1MjJQSHNRc01KSFREampkdkYwbUdvc3ZXX1Q0NHpkS1R1VU9qZTNZR0VyNHlhV2IwYTlIRTBHdUlybFM2V3B5Q3pkOWtCbDVFNURsSHNJVkYwRVlVNG40QjVKc2NLQXlEaDhpcTBrMlJSR3psTVhNeENPTEptdUlxOHI5WHBjNGxKMXZab3N2aDZ1cHdmMzQ1cmVjaw?oc=5)
 
 ---
 

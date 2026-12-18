@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ruxolitinib. 10 predicted indications."
 permalink: /news/ruxolitinib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-18
 ---
 
 # Ruxolitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ruxolitinib?">
-<strong>Ruxolitinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Ruxolitinib</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Ruxolitinib with the latest 
 <li>benign PEComa</li>
 <li>lymphangiomyoma</li>
 <li>lymphangioleiomyomatosis</li>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>familial rhabdoid tumor</li>
 <li>lung PEComa</li>
 <li>ovarian myxoid liposarcoma</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ruxolitinib with the latest 
 <p><a href="{{ '/drugs/ruxolitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [One Patient’s Two Retroperitoneal Tumors Had Different Liposarcoma Subtypes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
+
+---
 
 ### [From Plant Pathogen to Opportunistic Infection: A Case Report of Rare Subcutaneous Colletotrichum Infection in a Patient Receiving Ruxolitinib](https://news.google.com/rss/articles/CBMijAJBVV95cUxNN2ZjRGpUZDliVHY0UUNIck0xd2gwZXBaSzI3SW5fN1F3bWVMeWpHcVQ2Y2hIeGY0Tk1IY3o0RjJrMjhvX3pMZ3Z5ZHdaeXNXY0hNRGt3dDk0a2tkak5seXNmNjJFWkU0OWxSTUh0NmlUdy1JYTkzdng1QnVtUUs5SmRFTnZEY1o2TDYzcVVXM3BZajFfU3I0VGRIeGp0VzFHOFBndUN1eWdGWEhIbU5zMW95Y2tfLWs5X0pRWVlqd1JSbmRDQkpuY2JIeTJtV2ZYM2d0Y0NCWWxTZWZ3eWljMzdReTBCX1BacFV3bzBWTFB6UzRwdHpGOXlMU2psbHJkTjRXdWQzNjVuaG5x?oc=5)
 

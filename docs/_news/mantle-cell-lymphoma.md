@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 6 articles, 1 related drugs."
+description: "Health news about mantle cell lymphoma. 13 articles, 1 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “mantle cell lymphoma�
 </ul>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Long-Term CAR T, Chemo-Free Options Reshape Mantle Cell Lymphoma Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+2026-12-17
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
+
+### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+2026-12-15
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+---
+
+### [Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+2026-12-15
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+---
+
+### [Miguel Bronchud on Chemotherapy-Free Treatment for Newly Diagnosed Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+---
+
+### [Clémentine Sarkozy, MD, PhD, on High-Risk Mantle Cell Lymphoma: Glofitamab-Based Regimens - The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
+
+2026-12-15
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market Is Projected to Grow Rapidly at an 8.1% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBOMzRRaXB4ME5jRVB5STAwNXZka3VEZ3Q4T2o2WWtOamxKVzdMSTBRQXRNWEpYWG44VkN2bGJvU1RSWjFzRW1Kbi1nZEJ1dmpJOThNOGZzcDI2MkJNOWI4SEphcGV3ZXhNMjU0Y09ndXBocGtXUDZpb1RrRnVoMmRJaC1ObnROWFBGSDNuZ0tJYlg4T1ZMWnpvYUZkMWNKYWpZWklZWHd0QTdvbUNYcUhDS19VY0dhWlhwNGJIbXVPX0VhZ1BsdXNuSG9ReHZjRnZvUHYwcUY?oc=5)
+
+2026-12-15
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBOMzRRaXB4ME5jRVB5STAwNXZka3VEZ3Q4T2o2WWtOamxKVzdMSTBRQXRNWEpYWG44VkN2bGJvU1RSWjFzRW1Kbi1nZEJ1dmpJOThNOGZzcDI2MkJNOWI4SEphcGV3ZXhNMjU0Y09ndXBocGtXUDZpb1RrRnVoMmRJaC1ObnROWFBGSDNuZ0tJYlg4T1ZMWnpvYUZkMWNKYWpZWklZWHd0QTdvbUNYcUhDS19VY0dhWlhwNGJIbXVPX0VhZ1BsdXNuSG9ReHZjRnZvUHYwcUY?oc=5)
+
+---
 
 ### [ASH 2026: Brukinsa plus rituximab challenges chemotherapy in frontline mantle cell lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTRNMnVCVEI0YXFpNERKNTNGYUI1TkhFOHdlSWQxR1o1QURXQlJHU0ZKNFZybU5JeXc3OXVjY3BfUXRxc1VQTTJkUGhGTmVVV3Y1MW9tWVJnbkk1emJ3Q2FLYU9Dam5JV3FzZ0VORURyeE9nWWo0bUQ5cDJCcnNKTGdNR0lfRTRndmk2Qkt5MkZPTnpHM2MybmFVUnd2Y0IzZEZHOG5BZEtKb0Q1Y29HVi0weFNsN3hLamJrbHRrQm1wLVB5bzhneXhQS3pncUVib3BzOEJ1MTRWTmc?oc=5)
 

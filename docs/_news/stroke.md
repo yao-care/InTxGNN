@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # paralysis (stroke) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “paralysis” and lists
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
+
+### [Stroke after lymphoma diagnosis associated with higher risk of early death - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
+
+2026-12-16
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldH
 2026-12-09
 
 Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
----
-
-### [Lebanon: Traffic paralysis and protests by Hezbollah supporters in Beirut and the Bekaa Valley - صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
-
-2026-12-09
-
-Source: [صوت الإمارات](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNvQmxvSmNHdmtSV3p6eW51Qk9YbUVxenBNaDRMLUNOZVl2SzNDUEdFbV92bktyclhFUXM3OFdBRXhsWGd1UWhvZlRlWTV3VHV0ei1aRF8xV3NScDVvTW81WWxrSXJmSTRzRVFkNERScVEzT000eWtfalgxbHhLZWtZYUtQUWtzbXl0SjBsM2ZqTlB4R2hBSkdTSzF2OXhwUWdyQ2xiOUZDNXR6QVYzMlhtemVyR1NNSXRMV0RXaktmMVEzcW9SV1k1Z0VnT3NSTzJ0cmJ4VlhYck5tZTRiOEhZdw?oc=5)
 
 ---
 

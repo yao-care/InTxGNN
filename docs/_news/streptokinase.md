@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Streptokinase News
@@ -46,6 +46,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUlvMHFwdmdVMGdYNG4zLTVKUjA0RjlvZFdNak5iRFZkenc3R3l3alF1b3Bxcjh2ZnRyNFg3SEdPSElZS3lzSkptMjM1ZzRCRFFIRzBHTXVWNjBZNXZfaUJDU0d5TzZxU3g0cUVsWkU?oc=5)
+
+---
+
+### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+---
+
+### [Healthy diet can include some ultra-processed foods, Harvard study suggests - India News Network](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnpWNDFqemxpT1M1VmxOU1VnSkxUbFQwTV95REQzN1FCUGY0NG9PMm9VbnZaSS1aX0tNNmI5RlpSdU9CamtiVVJEZlBneDIyc0prU2U4YzJVRWZ2UVRtclVpNm90dnlEMXlTTFFoQ3hHWE1obkI0UzhMbTRuQnBVaVVndlpnb2VuaTJvN3FZQkhLZGxiZHRCMmtRV0drMmZrQUhsUGZvdTVndHphS09adkxFeDVCQ3hpcGlB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnpWNDFqemxpT1M1VmxOU1VnSkxUbFQwTV95REQzN1FCUGY0NG9PMm9VbnZaSS1aX0tNNmI5RlpSdU9CamtiVVJEZlBneDIyc0prU2U4YzJVRWZ2UVRtclVpNm90dnlEMXlTTFFoQ3hHWE1obkI0UzhMbTRuQnBVaVVndlpnb2VuaTJvN3FZQkhLZGxiZHRCMmtRV0drMmZrQUhsUGZvdTVndHphS09adkxFeDVCQ3hpcGlB?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xb2c0UWFnRF
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
-
----
-
-### [High blood pressure rewires immune system, increasing heart disease risk](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [BGNES](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5) · [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### ['Natural' food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENvNFFaQlpBc2ZYbl9qY01SVkhLMWRXNWE1c1ZENS0wMjUtOUVDLXJWLVVrUmlfN3VfMWZKcHR1UjFWTkZzSWpydldnTkdzNGtkVTFUelZoT3ZGOHhnaXNNTVdoWWVZU3NUWDhFeVgwUThfM200dFlIVTl4ODNiNWVqWG5qdGl6WlhWSFVRSFVtMGVQcEhuNWt4WGpieDVpT1lvZlpBX2w5MC1Dcl9tSg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [KTVH](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbENvNFFaQlpBc2ZYbl9qY01SVkhLMWRXNWE1c1ZENS0wMjUtOUVDLXJWLVVrUmlfN3VfMWZKcHR1UjFWTkZzSWpydldnTkdzNGtkVTFUelZoT3ZGOHhnaXNNTVdoWWVZU3NUWDhFeVgwUThfM200dFlIVTl4ODNiNWVqWG5qdGl6WlhWSFVRSFVtMGVQcEhuNWt4WGpieDVpT1lvZlpBX2w5MC1Dcl9tSg?oc=5) · [WTKR](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE5ZRUVCdjFFQVZBYTNXel90bEV0eGpKS08zS3Jpa0YzWjBmRlZOUlRKM1E5VThUSlZzVGdaMHdhaktyN2RlRlR4RHB4Q1djeUJhdGwtdmE4c2p2eDR1ZUE0OTk4WWFYenBJVnpzcmt3dTdUQzFmSXh2TUxTQ2R1WGZUaTdHRWZfUnY5WWFUZnZHc0VFWGtrVXREVmNUQjFXdUtPOEZ5aG9sWF85TWpHUg?oc=5)
 
 ---
 
