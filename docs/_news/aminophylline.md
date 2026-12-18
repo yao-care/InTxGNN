@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Aminophylline News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <li>ulerythema ophryogenesis</li>
 <li>Prinzmetal angina</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
-<li>sciatic neuropathy</li>
+<li class="indication-matched">sciatic neuropathy<span class="indication-tag">📰 sciatica</span></li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li>kyphoscoliotic heart disease</li>
 </ul></li>
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Taking B vitamins to treat sciatica: Beware of potential side effects.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTZfeUlaOUtGY1I2R3I2VjlDNmV5dW5CYUZCWlVkdF85NS0ySFFRUjZsMXp1WERmYndBdVotNThHcWY5a3lYbndjU2xJWVlSeVJ2SkY3NlNKZFR2SU11TnVDTzEtOHpWWFBCTjl2Nm5mX2E4RXFSTkIyR0l3LTZ5MTJ2NnVGX0g0aTVVV19pY0x4TU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTZfeUlaOUtGY1I2R3I2VjlDNmV5dW5CYUZCWlVkdF85NS0ySFFRUjZsMXp1WERmYndBdVotNThHcWY5a3lYbndjU2xJWVlSeVJ2SkY3NlNKZFR2SU11TnVDTzEtOHpWWFBCTjl2Nm5mX2E4RXFSTkIyR0l3LTZ5MTJ2NnVGX0g0aTVVV19pY0x4TU0?oc=5)
 
 ---
 
@@ -130,16 +140,6 @@ Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
-
----
-
-### [Brain Fog In Delhi Pollution: Why You’re Feeling Mentally Exhausted, Forgetful And Unable To Focus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
-
-2026-11-18 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L4)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
 
 ---
 

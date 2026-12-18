@@ -3,9 +3,9 @@ layout: default
 title: "uveitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uveitis. 6 articles, 4 related drugs."
+description: "Health news about uveitis. 11 articles, 4 related drugs."
 permalink: /news/uveitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # uveitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about uveitis?">
-<strong>uveitis</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<strong>uveitis</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,53 @@ This page brings together the latest health news about “uveitis” and lists t
 </ul>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+---
+
+### [Breakthrough Uveitis Recurrences Persisted During Long-Term Antiviral Prophylaxis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+---
+
+### [Vyome (HIND) Wins New U.S. Uveitis Patent as Stock Trades on Sales Multiple Alone](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+2026-12-17
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+---
 
 ### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
 
 2026-12-16
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+---
+
+### [Study standardizes slit lamp photography for cell imaging in patients with uveitis - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+2026-12-14
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+---
+
+### [Uveitis blodprøveudredning: Hvad en anden opblussen ændrer - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
+
+2026-12-14
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
 
 ---
 

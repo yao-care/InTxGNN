@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 12 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 13 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [What's Going Around in Metro Detroit: Influenza, COVID, colds - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2xYaVg5RklTNUM1bE9mV0k3R0IwX0hYOEZuV016UWNNZG5kTWhxNHg2Z2ZRV0kwT1dPaWpfbW9KYWpYN2pYQ3NRVXhZVDJjaGY2dS1nbEJnUDliRFFNM0ZvRW43VmJwOWF3ejJUSjRHcjhzZDcyWnVSdUhiMm5CTFcwUy0yVmJLTExrcUxqR0R1OHhOa2hyckdMbEljck9kMnNlYzJjWTBHX3FielRBNw?oc=5)
 
@@ -45,6 +45,14 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 2026-12-17
 
 Source: [Northeast Radio SD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWV1Zy1iZ3l6RWRJNnF4NFpyN2UxTTlBS0JyWC1rc0hleEcwQi1EUUlxYjJWZVRyczFxcDRCWmlwV1gxeU41bGcyR2RDUzViWk9TeXRvV21ULWkyX2NSNDNiQkttdktaZEl5NEFPMGVXajNKSVRXOElaRURLN2lubGYxaG9WaE1SOUNJelRPcWRzT0NCQWRlMUdEN2ZndjIwamg0Slh1eUo0MjV1RHN6dVlLT1ViUmdOYklKemRrcUFsVTVmTzRxRXFfa0VGZnotSnpZTw?oc=5)
+
+---
+
+### [Anti-flu drug does not boost survival of critically ill patients - study | The Guardian - newspaper](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbWhHMnVybU1SSWpESktHVVdraWdCNy1WM3BLWU91bEZSZms0b0NfRmJTQUMtTDFMRWhnMlFRekFQa2xISmExYnJPc09Vb1NLd2lpQjRMV2l5ZVBodWgtTnloaTlQQ1FTc19DNVF0QTRlbVRNNFhjbzN6SmdOa2tWZlZwN3l4cWZacHlYUU5MLU90b0tjUmFGTUdBdy10M2lpME95OWE2b3QtZkRzekJqVTBiY0g0WjRiM3g2Mkh1bXVhUQ?oc=5)
+
+2026-12-17
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbWhHMnVybU1SSWpESktHVVdraWdCNy1WM3BLWU91bEZSZms0b0NfRmJTQUMtTDFMRWhnMlFRekFQa2xISmExYnJPc09Vb1NLd2lpQjRMV2l5ZVBodWgtTnloaTlQQ1FTc19DNVF0QTRlbVRNNFhjbzN6SmdOa2tWZlZwN3l4cWZacHlYUU5MLU90b0tjUmFGTUdBdy10M2lpME95OWE2b3QtZkRzekJqVTBiY0g0WjRiM3g2Mkh1bXVhUQ?oc=5)
 
 ---
 

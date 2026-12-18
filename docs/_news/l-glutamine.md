@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Glutamine. 10 predicted indications."
 permalink: /news/l-glutamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # L-Glutamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about L-Glutamine?">
-<strong>L-Glutamine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>L-Glutamine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for L-Glutamine with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>drug-induced osteoporosis</li>
-<li>hemorrhagic disease of newborn</li>
+<li class="indication-matched">hemorrhagic disease of newborn<span class="indication-tag">📰 vitamin K deficiency bleeding</span></li>
 <li class="indication-matched">dermatitis<span class="indication-tag">📰 dermatitis</span></li>
 <li>acrodermatitis chronica atrophicans</li>
 <li>neonatal dermatomyositis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for L-Glutamine with the latest 
 <p><a href="{{ '/drugs/l-glutamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [AI-Assisted Atopic Dermatitis Assessment Predicts Disease Relapse](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for L-Glutamine with the latest 
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQazhzS2JSM3NDLXBSTXB5aXpLQl9TRnpqZU5BbXBDQmc4RnVVeVNCV1lnWnpONXBtR2hhMWpIcnU0anJpNkVOLVItN3VmTHh5OXlXVjZ2TjdWYU5mSjU0d3U3bW1FT3FUa2RDMVpzaW9HLW8xRVRCdlJfcnN2cHI2RjFWMkpkYWtkZ25ZMDJUVHBneTVrZkJfWkR0UHhrMHNqMG1lOGFmSlNobERnamIw?oc=5)
+
+---
+
+### [What is vitamin K deficiency bleeding in newborns? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">vitamin K deficiency bleeding</span>
+
+<span class="news-basis">Link: “vitamin K deficiency bleeding” → predicted indication “hemorrhagic disease of newborn” (L5)</span>
+
+Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
 
 ---
 

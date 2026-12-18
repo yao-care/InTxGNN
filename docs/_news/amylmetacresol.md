@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (14)
+
+### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+---
+
+### [Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
+
+2026-12-18 <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
+
+---
+
+### [Breakthrough Uveitis Recurrences Persisted During Long-Term Antiviral Prophylaxis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+---
+
+### [Vyome (HIND) Wins New U.S. Uveitis Patent as Stock Trades on Sales Multiple Alone](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+---
 
 ### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
 
@@ -61,6 +101,26 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN2
 <span class="news-basis">Link: “irritable bowel” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
+
+---
+
+### [Study standardizes slit lamp photography for cell imaging in patients with uveitis - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+---
+
+### [Uveitis blodprøveudredning: Hvad en anden opblussen ændrer - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
 
 ---
 

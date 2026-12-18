@@ -64,6 +64,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNR
 
 ---
 
+### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
+
+2026-12-16
+
+Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
+
+---
+
 ### [Trajectories of Cardiovascular Risk Factors, Biomarkers Diverge Decades Before Events - The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
 
 2026-12-16
@@ -80,11 +88,27 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 
 ---
 
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+---
+
 ### [European study: planetary-health diet adherence linked to approximately 40% lower stroke risk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
 
 2026-12-15
 
 Source: [Dairynews.today](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
+
+---
+
+### [Improving Intermittent Pneumatic Compression Prescribing in a Stroke Service: An Uncontrolled Before-and-After Quality Improvement Study With Follow-Up](https://news.google.com/rss/articles/CBMisgJBVV95cUxPM0VZWnRUTFdCS290dGV2Y0NjRkktaFFLY1VIODNyNVl1NjhPN1ZsTGJZVU9YbUVqY0RwaFpCNncwZ3lUNlBHSnFvQUw2S1BxcGpTZFZ3VEJEQkVTMk5vVDNiRy1VNUE1ejdRTUxOaXVpOUlybDBSdm5vb3U2QlVoRk1kNkJ3TlZ6a1R3SFpOSy10eU02ZFQtTGI3MUVXNW5yR3BWTzBIaFItZ0E4SkREczN1czNPSGNfZHZQMnF3VE9Rd19KNUE5Z1VERlFnLVN0QlUxMmxIUURSa1hmeEk1S3VXRTNRSllRT1hwZHhrV0pTd1VVcEFwejZsWVJZWkRMelg2MjZnSDRKYWliMnBwRHE5RW5RVkFGN3ZSWWRFd0lhZnUwUjFwS0VyS2VWMVFMZlE?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisgJBVV95cUxPM0VZWnRUTFdCS290dGV2Y0NjRkktaFFLY1VIODNyNVl1NjhPN1ZsTGJZVU9YbUVqY0RwaFpCNncwZ3lUNlBHSnFvQUw2S1BxcGpTZFZ3VEJEQkVTMk5vVDNiRy1VNUE1ejdRTUxOaXVpOUlybDBSdm5vb3U2QlVoRk1kNkJ3TlZ6a1R3SFpOSy10eU02ZFQtTGI3MUVXNW5yR3BWTzBIaFItZ0E4SkREczN1czNPSGNfZHZQMnF3VE9Rd19KNUE5Z1VERlFnLVN0QlUxMmxIUURSa1hmeEk1S3VXRTNRSllRT1hwZHhrV0pTd1VVcEFwejZsWVJZWkRMelg2MjZnSDRKYWliMnBwRHE5RW5RVkFGN3ZSWWRFd0lhZnUwUjFwS0VyS2VWMVFMZlE?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJq
 2026-12-09
 
 Source: [NewsMeter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
-
----
-
-### [Famous singer experienced a nightmare while seeking healing! Suffered facial paralysis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtrZmRaemdTeURJbktnb1h2eGdrb21oMU0zaXJrYXlQRS1fS1YxR3pRa0JueUV3TUJfNnlRbm1fWldlMk5jYXpRRGNKTVJuQ1h2TDZxaUsxYlVGMml3VGZTR3BrOVpPc1BRbUFPZlhDQTNHNEVRa1JCU3RHOUFSSTNB?oc=5)
-
-2026-12-09
-
-Source: [Haberler.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGtrZmRaemdTeURJbktnb1h2eGdrb21oMU0zaXJrYXlQRS1fS1YxR3pRa0JueUV3TUJfNnlRbm1fWldlMk5jYXpRRGNKTVJuQ1h2TDZxaUsxYlVGMml3VGZTR3BrOVpPc1BRbUFPZlhDQTNHNEVRa1JCU3RHOUFSSTNB?oc=5)
-
----
-
-### [Forearm muscle signals enable people with paralysis to control computer cursor - NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
-
-2026-12-09
-
-Source: [NR Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHZGUldHYllIc1d4TGdDNnRsemc5cUw5bjlQclIxT2lzOUtPNGx3RGJ1cV9yeGY2T2twX01qZk0xckJiWDFDV0ZvZkp0UW1Ta1JfNk9BakJkc3MxcDd6aC1POUNjbXR5YnJCU0xZRllUcW41N09lbUx3bmtjSHlfUHZwY0pjb1VBNzR4Ql8yalpZbzdqRG1zZmFLT25OUEw0NE1pdDJoOG5RelJl?oc=5)
-
----
-
-### [Study finds cardiovascular risk factors can emerge decades before heart attacks - Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
-
-2026-12-09
-
-Source: [Connected to India](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXFJR3JBOUROVDRSVlZUMElvVHFuZEVVQ3ZnaWE0UUxjMU1aWEtscm0zTGZMYmZlMW1XbTlLdDFYTkNiMHE3c3V1QlpUSHBXR1Q3X3R0R1BMdWlZVzBDOXlwNVZUMUl4VHNCNmk3UmZwb0dMRGVZWnRlb2h3TmJjc0VZWl9MTXY2bXFIODFBTWU0N3B5M21zNGpFYnRseW1OdUx3bGppU1NucDlLSjlOdlJ0WQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Rifampicin News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <li>conjunctivitis (disease)</li>
 <li>HIV infectious disease</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>acute contagious conjunctivitis</li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+---
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Two Milk-Derived Bacterial Strains Lowered Uric Acid in Worms](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+---
 
 ### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
@@ -121,6 +161,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjFETTZ
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3lkdko4ZDMwdzkyd0pCakJ4aUFtNDgxc3dtQnB4bmdWSFE0ZWM2YjBRZXRPZlB1UWRtX3JJUWpuZXU5eDdLak4yam9zQXRmdW5uR29sX0pUYXpKTmR2OHlpMXRId29sVl96U0ZlWl9wV0RWVzMzc0x3OTM2MGRMZXFnN01TZjNF?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Isolated Tuberculosis of the Soft Palate: A Case Report](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
-
----
-
-### [Funding cuts threaten global progress against HIV and tuberculosis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
-
----
-
-### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
----
-
-### [Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
 
 ---
 

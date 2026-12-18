@@ -3,9 +3,9 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 2 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 4 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # AFib (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [AIG launches Specialised Clinics For Heart Rhythm And Blood Thinner Management - Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
+
+2026-12-17
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
+
+---
+
+### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
+
+2026-12-17
+
+Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
 

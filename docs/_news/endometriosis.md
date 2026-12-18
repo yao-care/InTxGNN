@@ -3,7 +3,7 @@ layout: default
 title: "endometriosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endometriosis. 4 articles, 4 related drugs."
+description: "Health news about endometriosis. 5 articles, 4 related drugs."
 permalink: /news/endometriosis/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about endometriosis?">
-<strong>endometriosis</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
+<strong>endometriosis</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “endometriosis” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system - Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
 
 2026-12-17
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
+
+---
+
+### [Endometriosis Affects 1 In 10 Women - And Its Effects Go Far Beyond The Reproductive System](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
+
+2026-12-17
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
 
 ---
 

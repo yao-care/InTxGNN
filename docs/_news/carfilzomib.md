@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Carfilzomib</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “carfilzomib” → the news mentions this drug; “multiple myeloma” → original (approved) indication</span>
+
+Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
 
 ### [ASH 2026: Financial Toxicity Tied to Novel Immunotherapies in Patients With Lymphoma and Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+---
+
+### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
 
 ---
 

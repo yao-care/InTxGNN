@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Conivaptan. 7 predicted indications."
 permalink: /news/conivaptan/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Conivaptan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Conivaptan?">
-<strong>Conivaptan</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Conivaptan</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Conivaptan with the latest h
 <p><a href="{{ '/drugs/conivaptan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
@@ -158,16 +158,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YU
 <span class="news-basis">Link: “peripheral artery disease” → predicted indication “peripheral arterial disease” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlM1V3VWb3BDdEo1V2tPdWlwRTNWSGJISWkwYVVtSWhDaTdDQ3hzX0tZQmxncVRobE9Uc05NRjdzbXBkWE5KYno1eFJtQ2xHU0N1TkhROHVEOEZUdmo3Qk5HdkRDd1hXT1dMYnR1Y2wzYkd2SWdVWTBmTjhCSWRleGtMa0tlclVTc29iVTZpZXZWdVQ3bjJLb0g4dW1nRE1jS3duRkNRSQ?oc=5)
-
----
-
-### [Brain Fog In Delhi Pollution: Why You’re Feeling Mentally Exhausted, Forgetful And Unable To Focus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
-
-2026-11-18 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
 
 ---
 

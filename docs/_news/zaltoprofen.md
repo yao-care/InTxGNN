@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zaltoprofen. 8 predicted indications."
 permalink: /news/zaltoprofen/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Zaltoprofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Zaltoprofen?">
-<strong>Zaltoprofen</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Zaltoprofen</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Zaltoprofen with the latest 
 <p><a href="{{ '/drugs/zaltoprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 
@@ -69,16 +69,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVW
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUTRWLUp6YUtrd3J0N2k0MmdNeFlNVWdpUlg0U0xuT1NEZzBxci1na1M3NmZ5ZXRQS3hEX0JDNWN1eWl1c2RUY0piVjFPcHZjdWNUY29MOTJCWUJBSDhrOFNadzJJVVJJMnc1Y1JFWmdHRkZod1pwZFl2NWk1SnAyUTcxTFJQbmhXTzNYMmZ5bWpBazdMLW9KeURCbEFfV2MxQ0JhS2JoX2oyWVlkdTktSDRCUjJqOUlKOURlTTRlUEk1QVJIcVRzS0tGRU1mU1FFemF2Vm5heG4xbWFWZUI5bVJkdWdMX3dYRTBV0gHwAUFVX3lxTFByaHpDMkNpenlnZFdrUHdLcVp4RUhWMXB1Z3FJRG5Xa19IRDlhWENkVWtkZDdnS3ZCSVcwdVZpS1JDMUpJaWx4YVhkN1dleTlxQktFUC02dngyUmJSZXVZSGVQbkxvaWc1MmVteWxnQms1TU1iVjdRWmNXVlFXaDRfMGNId21FeEU3cWVKazlVazE4ZjNHYUlnR3NQRWFCeFFEbXFMdTFXZTJBNFdaQlViOXFvX2tjakQxdHp6YnRJbTJFTjdEbkQwaC1Jdm80OE5MdDNNMFBsTHBrVTdGSFhTSWJKMHREZGNERml1YjU3Vw?oc=5)
-
----
-
-### [Brain Fog In Delhi Pollution: Why You’re Feeling Mentally Exhausted, Forgetful And Unable To Focus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
-
-2026-11-18 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUdIakVuMkV5bXVTWndHNTQ5UkRVNEo4dTZqSy1oeFI5dkk0SHVQSGJhQmtBdGl6d05GQzctYlpCNjhVMDFZQ1IyWHJPclh3OUFmZnMtUzhtUGsyR0hETk1XbG9JaF9WQW1zR25XWUduNVZSRl9xcUZqWURVelZZeXpTaXBReGRrcDhHVnRXdWZ4Sy0xWVd2X3REeEZZV01rR09MdkZUVGVVSUpOWmhOX2sybHowSERoYUgzNkJPLVAtbGpfWEZXN2l2MGRETEdkMVFqTVBjU2pCc0g5VVY4TGh0c1llZVM1dklRVUl1dVZ0VzTSAfgBQVVfeXFMT0lnMlduaHRWaGRBN0gtNVdENUkteGFvS1cxVF9uamNCZ2FJdUFaRUUwX3dvVWdodks4SGRBQUJoVDBtOWM5SDRNTTRtb3FsNDUtUlNfN0pqRTQydXQ1WU9NLU41cXdTWHhDOU5LTEpaQm5ZSU9qNVA3akc0NUxIb0lNd3E2U1BFTUhKSXpteVRhTEJzNmxoWldxMXh1dkFYUWpNeDlJV2ZtSWtrMW1zRlIzcm9qS3JWUjFkeW9mNnpWVlVlc2hncnFnbzdUTU1rcHRua1NJNUZCa2cySlJIcGJaczV4U0lMUG1tamU5OVVvR1UzQVg4dU0?oc=5)
 
 ---
 

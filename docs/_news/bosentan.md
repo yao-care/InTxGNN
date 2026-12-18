@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+---
+
 ### [4 Best Teas for High Blood Pressure That Lower Your Numbers Naturally - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">high blood pressure</span>
@@ -49,6 +59,36 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
+
+---
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Two Milk-Derived Bacterial Strains Lowered Uric Acid in Worms](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
----
-
-### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
----
-
-### [LA28's ultimate races: Noah Lyles, Julien Alfred, Gout Gout, Melissa Jefferson-Wooden, Letsile Tebogo and Sha'Carri Richardson set for epic sprint showdowns](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
----
-
-### [High blood pressure, diabetes may signal heart trouble decades before it strikes: Study](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Indiablooms](https://news.google.com/rss/articles/CBMixwFBVV95cUxQcndMMk5CRm4xV1BwWTZjcVpuQlhsTERGdXNMeG5jcGFUREpVdnVnZUFfOEtQeEU5VHhYV1BUejhYVS1vQWpmMlA2UFBTN25JR1NSWjB5bzNKbEZqWnhlX0ZJTXZ1U1BUbklhZ3RxYWVPVGNnaVp0anFxMFdTQmkwYVkwQ09COU4zcWF1UHNlV0pTQnlvUGozbG9haWZjTjNwSFZ4bFdJbmRKSnFNd0h2Sk9oOUhfX3hvUGhvMWIwT20tVkxSazM4?oc=5)
-
----
-
-### [India’s Hypertension Prevention Challenge Must Begin In School Classrooms - ETV Bharat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXpBaWUxaW5XblZJUmItaFJOOGtJdjZ0ZXJ5MGZwcU1GcHpoWDJ1cXhzNm56WTNNenhoOFZ1aEZtS1pKZ2o0eWVSSnlhbHBOLXZlbmhGUFBXZWNLeE44bjlUc1hpbkVTTW9ZTHVYVENMWFMwQjVZVjBVRmVSb3hPaVhHVkZOSXoxNEhmZUhPTzduOVJka3V4N3dmc0Mtek50UTdyaXZPek5TdndSb040YjFVU3BWZTJVZnhPS2JWaDLSAcYBQVVfeXFMTXB6dmZ1eF9Lc1FhLXV3dHNxeXM2Nk1iWFhDZTJMM3dnWUtkbGxxUzU5QThfR2hEbWFiVlFwMnp4NGdjaXB5dUV0c1lHaUNhTWU5bW5mUTl1Z3hlZkNQSGpjdlFxeUVpUDRrTXM0SEhuYk1ybC1qUlBhdmJJMDZCSmw5b2pBa3lqc1MyRGNhNkp3aVZUazhSN29NNEUzUzRFc0xsUlJYazIwZkhVMzN6a1F0ZFlQUTlWWE03bWpKbUU3MVJCeU93?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXpBaWUxaW5XblZJUmItaFJOOGtJdjZ0ZXJ5MGZwcU1GcHpoWDJ1cXhzNm56WTNNenhoOFZ1aEZtS1pKZ2o0eWVSSnlhbHBOLXZlbmhGUFBXZWNLeE44bjlUc1hpbkVTTW9ZTHVYVENMWFMwQjVZVjBVRmVSb3hPaVhHVkZOSXoxNEhmZUhPTzduOVJka3V4N3dmc0Mtek50UTdyaXZPek5TdndSb040YjFVU3BWZTJVZnhPS2JWaDLSAcYBQVVfeXFMTXB6dmZ1eF9Lc1FhLXV3dHNxeXM2Nk1iWFhDZTJMM3dnWUtkbGxxUzU5QThfR2hEbWFiVlFwMnp4NGdjaXB5dUV0c1lHaUNhTWU5bW5mUTl1Z3hlZkNQSGpjdlFxeUVpUDRrTXM0SEhuYk1ybC1qUlBhdmJJMDZCSmw5b2pBa3lqc1MyRGNhNkp3aVZUazhSN29NNEUzUzRFc0xsUlJYazIwZkhVMzN6a1F0ZFlQUTlWWE03bWpKbUU3MVJCeU93?oc=5)
 
 ---
 

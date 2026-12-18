@@ -60,6 +60,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Folic Acid</span> <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
+
+<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
+
+---
+
 ### [New treatment at UW Health offers hope for patients with advanced melanoma - WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">melanoma</span>
@@ -222,7 +232,7 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY
 
 ### [Nearly 50% of women across age groups in Karnataka are anaemic, ICMR-NIN survey finds, with doctors warni - The Times of India](https://news.google.com/rss/articles/CBMijANBVV95cUxNSDZYNk1famd5ZEdJY2JDME5ubHg0MjNZb1l3NjkzcmJuc0h5SjNYSTdiQkdoaWxaWG9LY3dfYWtyLWdIMmlPX3g4d3BndkYzUnJHQzB3TzJoWjFtN1g5RkowVm5pTHJ2OFVwcmdHWkJBNGQwYUlpMGFhN3RVTmUydmN6MWlNT21mTERQTl9LQ21CWTBuY3JEMnpFd3ZlaXlSWFBqLXA0SzJkeXhPM2p6WGhhYlJIWnlQdHRvdG1lYWFUTG9LN3BfbE01MmZPdEhkSnk0STBTTGpvNF9FTVpUYkxDSjJGcHlwcmJfY1ZTUWRQeDcwSlJWS2VuM0VCZ2c2cUlycFBleHhuS2tLY3ZmN05jSDA1SWc3QnFxOHUyZy1pMGJSZnZ1RDRULUhLampTRWxmRFhuUXVyX1dWS1Jrb21DaldGWHNuNzVkNV9aaWd6MXljRVZoaENFMjV4QlVFS0VoM2kyZG9ReWM2cW5feFo0Q1lBaktpT092b0FkN2RuRHpRS09rSGd6RDLSAZIDQVVfeXFMT3lOeFVmRGkzRlRkZXlYTkhzODJpYS1OYmc0VjloR0h3SENYQ05ITnBNMFJTQ0tDYmdYTnEzWTJQVVFoajRwLXJjQzQzR1JQc2xkbW94RVlVVlgyXzJ5NEdMVUNuNDRYWHczSWJpSzRBdWptQXFkN05TMElta2RheDJoVlhNQUpFcjh4Y2NVeW1RMkNVR0s0ZDJ6QnZiQ2VKMVBXVXlKZm9ZT0poRTZTV2ctQXU5QVhhbzN5c1Qwc0FGZEthSUx3X2l3RWF2YTZlRnJOLVplZWpqUHA5Z3o1WF93OHE2QnBjdkp0QV82N3MwRjRQV0xwaF82ZDV4QVpiNmcwM3g5Q2g5UzVGVi1hbDloY1pwWmhfWS1jSVhfRngzNjdyOFpiNlUwbV9zTHZUekxsQmRhVURjS2dybXA0OUZ1MXRZR3pSNERhb0lNVS01dzZiMDVOc3M0TkdTWXZpVlI2TWl2dXlfdGZENWxUZHdsUHNVY0RpVVRZRXZGS1JRSjdlcHgzUTQ1WWx4MjlVM2pR?oc=5)
 
-2026-12-17 <span class="news-indication-tag">anaemia</span> <span class="news-drug-tag">Iron</span>
+2026-12-17 <span class="news-indication-tag">anaemia</span>
 
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
@@ -527,16 +537,6 @@ Source: [FACTLY](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdW
 <span class="news-basis">Link: “anemia” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtFcUphUnNSQWNUMTRya0ZfRloxa3ZOM3lac24wdFU1YThHcndBUDNGdFhlWTJIbTN5ZFdhRnJBMHMtZkhTaGlrbVhXUEtoeGtTNXk3WlZkaVBSRTZTQVB4VEJzTUc4dTJ5YzItcWdqWXVHT2JLbHhRTG56T2pFczFhaktMdi1LUndFY2F2a25hZlRzeVVqcnk3eTI2NXFTdUlOTXF4NFJQeDg?oc=5)
-
----
-
-### [Robotic Proctectomy Comparable to Open in High-Risk Rectal Cancer Subpopulation - General Surgery News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlVXUjFHSkk5OHBVa2o2ZXdyNVc1Mm14cFlQelY3eURyTDZ5RUFkNFFvVXBlVFp3czhwMFFLZUFYNk9kN2o2dnFGSVlQUHZFUXJud1oyUWZNSDB4eVc1aHJHYThOS0dkVjRHS2ZWTnd5b2hFczZOMTl1aXV5dk9aOHd0WE9hSm5CNVFZRHZield5RUtwc1ltWHhlZDF4d01Tem9ZYVZiSDVtTWthODdqQXFEZmNKc1hWS3VyQmNCc01CQnZv?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
-
-<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [General Surgery News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlVXUjFHSkk5OHBVa2o2ZXdyNVc1Mm14cFlQelY3eURyTDZ5RUFkNFFvVXBlVFp3czhwMFFLZUFYNk9kN2o2dnFGSVlQUHZFUXJud1oyUWZNSDB4eVc1aHJHYThOS0dkVjRHS2ZWTnd5b2hFczZOMTl1aXV5dk9aOHd0WE9hSm5CNVFZRHZield5RUtwc1ltWHhlZDF4d01Tem9ZYVZiSDVtTWthODdqQXFEZmNKc1hWS3VyQmNCc01CQnZv?oc=5)
 
 ---
 

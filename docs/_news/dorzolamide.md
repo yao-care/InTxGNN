@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -58,6 +58,16 @@ Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNV
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 ---
 
@@ -278,6 +288,16 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajV3Q
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmdXalRRU3lVRzI1dFlRVFVkV0VvTkFSSnFBc2FIY2dLc0xicUtGZXR1VVdVczU1MUhXcDJ6bHk1ZF9EX2hsNEp2eU5sV09TQTNYNjRMQXhTTnN4aGp1NXdhZVcxazdzYlhfVVU2VWswZTlUc053WC1MZG5nWDBzNmJ6UU9Ddw?oc=5)
+
+---
+
+### [Early PCI Linked to Higher Adverse Event Risk in NSTEMI Patients With Stable Heart Failure: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3Fa
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
----
-
-### [Heart failure drugs may also improve heart valve function, imaging study suggests - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
-
----
-
-### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
-2026-12-06 <span class="news-drug-tag">Cetirizine</span> <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
 
 ---
 

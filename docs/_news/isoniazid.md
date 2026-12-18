@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoniazid. 1 predicted indications."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Isoniazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>22 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Pattern of Comorbidities and Their Association With Treatment Outcomes Among Older Adults With Tuberculosis in a District Government Tuberculosis Unit](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 ---
 

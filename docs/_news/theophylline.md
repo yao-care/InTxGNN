@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Triple Therapy and Biologics in Asthma Care, With Nicole Chase, MD](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGYxNDItcEZfYUtjU280MmRFQVlMVVpORlNxYjlVM1l6U1Q0VUZZQjBUaDcwVmREbFduTWFja1VIS1Z0cndxenlkM1ZVZER3QlJ2RFZEa296MXVZQ0VEcXhkb2xBZ0xfbERITWM5cEdhZHIxYXN5emdYUFpwYkMxSndCM2loVUNI?oc=5)
 
@@ -257,16 +257,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNj
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
-
----
-
-### [Infant Chest Infection Tied to Higher Odds of Wheeze, Asthma](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
-
-2026-11-18 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVqSVhCMjBoUDloZVdONTZuRlNuOWxqUjJSYWNGalhTRkFOd1U4Y3p2Q1M3Vk9Ga3VUR2QyaGhHd1ZxT2htZ09oRnB2RnQwQzdnNUpXQi1UNEtydVMyOU1ZeTNHaklQS0ZGa2NYZUxwdzNsanh0YU9vZWRndTlIZzgtdlIyNjVNbjUtRks2c2tiRVFwV29pUzM1M1hyNmtDYzNvcVN3?oc=5)
 
 ---
 

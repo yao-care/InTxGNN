@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Clopidogrel News
@@ -33,13 +33,53 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>tendinitis</li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
+
+---
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Two Milk-Derived Bacterial Strains Lowered Uric Acid in Worms](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2dscVpVOHdKa052am1qZVlrYTk4R1NRR1FrRWZIUDRqLXB1ODRRWmRZeWlfV1MxbklYbHcyZ2RyNnp3UmhuaHNXMFlLcXFpTTlkcTFNaURXcWloUVJ5eTZmZHpsdjVVVTVrSmUta3pzb3dNaVE2M0NDUXVrZTRZcE50SFFTTU5KNkNaLXoydw?oc=5)
+
+---
 
 ### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
@@ -498,46 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOO
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR0czA0UEREaFhFd0VtQWpMakJJTW5VbnBiUy1BVUVDZVhNaHZMb0RUYzhuNDRVVThUWWI4cDZGLUFOR1lWbVVJYlBFV09TV2czOXN2YXIwRFdGX01oZ0U4SXotMTJhWDYwTmJIXzlWVElTZ3FGYkltQllzR3RVYTRWcVpCcktJVmpOWnFDSi00Tm9TZXNZOVJiSVBxWHhvVnV0UHh0V0MxcDFXbVd4TE1OaHN5THI1c2VlNEh6cHhXWlU?oc=5)
-
----
-
-### [Turmeric supplements have little to no effect on knee pain or function, a major new review has found - The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
-
----
-
-### [Single Injection May Help Protect Cartilage and Slow Osteoarthritis, shows Nature Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
-
----
-
-### [Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 

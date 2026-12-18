@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Didanosine?">
-<strong>Didanosine</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
+<strong>Didanosine</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,17 +35,7 @@ This page combines the AI-predicted indications for Didanosine with the latest h
 <p><a href="{{ '/drugs/didanosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
-
-### [Earth’s ocean glint could help us find habitable exoplanets - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
-
-2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
-
----
+## Related News (50)
 
 ### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
 
@@ -54,6 +44,16 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU1
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
+
+---
+
+### [Earth’s ocean glint could help us find habitable exoplanets - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
 
 ---
 
@@ -124,6 +124,16 @@ Source: [KTTN](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENf
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 ---
 

@@ -51,7 +51,7 @@ Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2Z
 
 ### [Cold wave puts Kashmir hearts under strain: 49 heart attacks reported in 48 hours at Srinagar hospitals - The Kashmir Horizon](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTFZRjNKTHJ0UFBQa3ZBYXc0eHlwRWZ1Z3djZVBtMkNkSXJpTkJaYzdZMThwRVdOdE0xOEV0OFBJZzFjYVJMSmRQR3lXdUJudm1HUU9lSkRCTG9vZEFLNy1kRDlRNkd2U1UwY0o2MU9abFJrZjNFQjZFZ2JfUmdXYUVNcUx1U2J1Uk90RFhkbU1oLVBiMUlXbkJpT256emdqWTEtU2FGeGNtQkx3Vmlua1g1TGE5SW9iczdEcnpNQ3VrTzZkaU52ZFRGSWJxbjY1VFM5S0FodUpTRDlB?oc=5)
 
-2026-12-17 <span class="news-indication-tag">heart attack</span>
+2026-12-17 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
 
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
@@ -239,6 +239,16 @@ Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 
 ---
 
+### [Laval hotel employees praised as heroes after American tourist suffers cardiac arrest - CTV News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFIQU1POFFkWEZLZ0FoM09VR2Y0MGFyWElyNjVteFhXU2JGVl9rRzF2ZzdoZEYzMEVyNFJnaUZfYkM0R0FsOFUzeDdlbF9PV2JtaGVyR05sRDB0T0cxMzJUVUdtTThUVmFLN1R2SVFralJhX3FBbEpYSjNOTUJ5cEo3YnZIREt0d2FIQ2ZlcVRDVHQyWkk2em5nR21UT2xPdklQNGN4NFlyQ24zd0RJQWhRU21xd3VjeDBOS1BHdkE5UThR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFIQU1POFFkWEZLZ0FoM09VR2Y0MGFyWElyNjVteFhXU2JGVl9rRzF2ZzdoZEYzMEVyNFJnaUZfYkM0R0FsOFUzeDdlbF9PV2JtaGVyR05sRDB0T0cxMzJUVUdtTThUVmFLN1R2SVFralJhX3FBbEpYSjNOTUJ5cEo3YnZIREt0d2FIQ2ZlcVRDVHQyWkk2em5nR21UT2xPdklQNGN4NFlyQ24zd0RJQWhRU21xd3VjeDBOS1BHdkE5UThR?oc=5)
+
+---
+
 ### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
 
 2026-12-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
@@ -266,6 +276,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb09kdENLdk8xbkozZkVGVE1WWVMxeG42RUlaT18tdTdCT1NtS1FhOXVneE9zMGtsR21fQnNrSHZzOWtZLVdMVWlCODVxem1ETERrNTlodWtfakNYRVkw?oc=5)
+
+---
+
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVE
 <span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
-
----
-
-### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
-
----
-
-### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
 
 ---
 

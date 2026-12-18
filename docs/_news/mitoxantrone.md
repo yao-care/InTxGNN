@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 
 ## Related News (50)
 
+### [Cross-sectional Study Finds BMI-Linked Metabolites in Young Oral Cancer Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+---
+
 ### [Lung cancer prevention starts with awareness, early action - Philippine Information Agency](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjV0bGhBQjJVaDZXbk1GTWpjbV9iaFlZVDR4eFZYV0xMZVY5SGZ3VjRZSzJRbUlibkRNYjJFTzYzUU80T21DeEdjTXloTUZJSkRnNF83QmR3U25vbmFLLXVaZjYwaWdOb2gtTjNsd216dENtcGdFTnpGMDhGSkJyS0Z1blZucDYtZ0E?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WU
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
----
-
-### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 ---
 

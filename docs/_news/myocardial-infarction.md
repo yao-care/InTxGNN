@@ -88,6 +88,22 @@ Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 
 ---
 
+### [Laval hotel employees praised as heroes after American tourist suffers cardiac arrest - CTV News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFIQU1POFFkWEZLZ0FoM09VR2Y0MGFyWElyNjVteFhXU2JGVl9rRzF2ZzdoZEYzMEVyNFJnaUZfYkM0R0FsOFUzeDdlbF9PV2JtaGVyR05sRDB0T0cxMzJUVUdtTThUVmFLN1R2SVFralJhX3FBbEpYSjNOTUJ5cEo3YnZIREt0d2FIQ2ZlcVRDVHQyWkk2em5nR21UT2xPdklQNGN4NFlyQ24zd0RJQWhRU21xd3VjeDBOS1BHdkE5UThR?oc=5)
+
+2026-12-15
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkFIQU1POFFkWEZLZ0FoM09VR2Y0MGFyWElyNjVteFhXU2JGVl9rRzF2ZzdoZEYzMEVyNFJnaUZfYkM0R0FsOFUzeDdlbF9PV2JtaGVyR05sRDB0T0cxMzJUVUdtTThUVmFLN1R2SVFralJhX3FBbEpYSjNOTUJ5cEo3YnZIREt0d2FIQ2ZlcVRDVHQyWkk2em5nR21UT2xPdklQNGN4NFlyQ24zd0RJQWhRU21xd3VjeDBOS1BHdkE5UThR?oc=5)
+
+---
+
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+---
+
 ### [49 heart attack cases in last 48 hours, winter chill takes health toll in Valley | The Morning Standard - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
 
 2026-12-14
@@ -413,22 +429,6 @@ Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjS
 2026-12-04
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
----
-
-### [Madan Mitra Dies Of Cardiac Arrest: Why Are Heart Check-Ups More Important After 60s?](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlHenZoWjBvRUl5c2ZsSzRuTXBUTnNJS19CZU5XdGxzR3JzOS1NQ2c4Tng5V29KZmxFaktxUUJHUG9WUHVQdHlVOVhmanEwQlpUTkotWjl6YWdwT182WUpsMUYyTTBKTUpadThuT3hUSzBuenM5c0I1T1BZLXV3NmxuekczaF8wbGJRYzJKcFI0cjd3X05aQTFZUHBQYjR6N0l0aFNOQkdESG54VFI3cDdnV1o0Tw?oc=5)
-
-2026-12-04
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSVZ4M2l1VVlHenZoWjBvRUl5c2ZsSzRuTXBUTnNJS19CZU5XdGxzR3JzOS1NQ2c4Tng5V29KZmxFaktxUUJHUG9WUHVQdHlVOVhmanEwQlpUTkotWjl6YWdwT182WUpsMUYyTTBKTUpadThuT3hUSzBuenM5c0I1T1BZLXV3NmxuekczaF8wbGJRYzJKcFI0cjd3X05aQTFZUHBQYjR6N0l0aFNOQkdESG54VFI3cDdnV1o0Tw?oc=5)
-
----
-
-### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
-2026-12-04
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "typhoid (typhoid fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about typhoid (typhoid fever). 6 articles, 3 related drugs."
+description: "Health news about typhoid (typhoid fever). 10 articles, 3 related drugs."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # typhoid (typhoid fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about typhoid (typhoid fever)?">
-<strong>typhoid (typhoid fever)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>typhoid (typhoid fever)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ This page brings together the latest health news about “typhoid” and lists t
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
+
+2026-12-16
+
+Source: [chagua.co.ke](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
+
+---
+
+### [Hundreds receive free typhoid vaccines as Nairobi County’s festive season health drive enters second day - TV47 Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTFqaHpDNTNwUGxzdXpuTjNFVEdRVWFHMGZ5RnJISDl1b19NajJYRzQzc1NQZE9CblVXTWc2cUhnSzZnRHpsdzZOMFh5bEQzbktKYUlVc3dETkhiS2hvOGRIck1DNHlldFZJb3hTaGZEeHZQS2pEcmZnUF92TExHcl91V1piMjdrZUlhXzl6TUtfOTg1RW91V3lJUWwwQ25INTAxNWkxZGNTLWplSTVHTTJSM3NXUTM1akRYeUZoSVVIQWM1M0owdG4yNHU0RmFnMmc?oc=5)
+
+2026-12-15
+
+Source: [TV47 Digital](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTFqaHpDNTNwUGxzdXpuTjNFVEdRVWFHMGZ5RnJISDl1b19NajJYRzQzc1NQZE9CblVXTWc2cUhnSzZnRHpsdzZOMFh5bEQzbktKYUlVc3dETkhiS2hvOGRIck1DNHlldFZJb3hTaGZEeHZQS2pEcmZnUF92TExHcl91V1piMjdrZUlhXzl6TUtfOTg1RW91V3lJUWwwQ25INTAxNWkxZGNTLWplSTVHTTJSM3NXUTM1akRYeUZoSVVIQWM1M0owdG4yNHU0RmFnMmc?oc=5)
+
+---
+
+### [Bio Farma Strengthens Typhoid Prevention in Bali through Food Safety Education](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUhILXkxUm16RzZST0Jwdk5vd0xlWkZRMG1xVWgxV0drWEpQbThKWGpQTGd4Ny0wZ3lJLXA0ZkpoOUljdFF2VUlaMzlDMXF0X2E4VW1zREdNX1NZWmhuY2ZING96ZmZVWm04WVlHNnIxWFZIVUtLc3VHbmV6T3EwSUdCWVRqS0h2Y1MyTTVYM240S2FjT1B4U2FTTEp2LU5DWWpKUUdEV0xCT3JBWDlfdTVwTEdGOWZXN0N5eU92TExqM0RoU3BB?oc=5)
+
+2026-12-15
+
+Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUhILXkxUm16RzZST0Jwdk5vd0xlWkZRMG1xVWgxV0drWEpQbThKWGpQTGd4Ny0wZ3lJLXA0ZkpoOUljdFF2VUlaMzlDMXF0X2E4VW1zREdNX1NZWmhuY2ZING96ZmZVWm04WVlHNnIxWFZIVUtLc3VHbmV6T3EwSUdCWVRqS0h2Y1MyTTVYM240S2FjT1B4U2FTTEp2LU5DWWpKUUdEV0xCT3JBWDlfdTVwTEdGOWZXN0N5eU92TExqM0RoU3BB?oc=5)
+
+---
+
+### [This day in history: 3 children were killed in crash on icy road near Spokane. WSC student died of typhoid fever after mishandling lab germs - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+2026-12-15
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+---
+
+### [Nairobi water rationing: Estates at risk as typhoid and cholera fears grow - People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTA1NjV0ODk4Y3FJblRzaVJWaXhKYm9xM2RORzlSb3NGUkZObG5jTzExdWVrWXh5WWhIZFg3bVRoRUszSnpsTU9tNFVZWVVvY29QUlVEeUJWcE8zZ2JUZHhVcEQ0dnNvaERGbXFDWnVRbXFlU3JwcDBuV2w3UFlwMzJmUmRCeDVSQ2NhTWctNjVpX2R2X2tUU1RDM1BVVnJGRUhwNHVrTjU0Zw?oc=5)
+
+2026-12-12
+
+Source: [People Daily](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTA1NjV0ODk4Y3FJblRzaVJWaXhKYm9xM2RORzlSb3NGUkZObG5jTzExdWVrWXh5WWhIZFg3bVRoRUszSnpsTU9tNFVZWVVvY29QUlVEeUJWcE8zZ2JUZHhVcEQ0dnNvaERGbXFDWnVRbXFlU3JwcDBuV2w3UFlwMzJmUmRCeDVSQ2NhTWctNjVpX2R2X2tUU1RDM1BVVnJGRUhwNHVrTjU0Zw?oc=5)
+
+---
 
 ### [City Hall steps up festive season food safety with free typhoid vaccination for food handlers - TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
 
@@ -71,14 +111,6 @@ Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT05
 2026-11-26
 
 Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
-
----
-
-### [ICMR Flags Widespread Antibiotic Resistance Across India: From E. coli To Typhoid, Which Drugs Are Failing? - Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWnZRSlNpckU5NFhsTWhQZGNhWXFiZXlSV0xvdUIyeDFRX0hzdkE3QjJnZDk3bVZ2NG1vb3RXNmstNHc2ZlJRaTc3R29HaXQ3ZEM0VmFFNC1qNkw5Y0w5U25WR2tRMk1VeDJxSVBaVVkwVVl6d0xuektIOWdPNG1ra0pEQmRydkc2cU4wbFYtX0RhdWFKa1Y5am5hRmZUM0dPUzRBSndBQ28ybEkxcHBudk9Pb0dKUzVYc0NzQVVrS3FncnY2Qks3ZWR5RWlDNE1kRU5NanZiaVFMQUtDRWdTd2VmcklWMmU5eGF2TDJMV0RPWXM?oc=5)
-
-2026-11-18
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWnZRSlNpckU5NFhsTWhQZGNhWXFiZXlSV0xvdUIyeDFRX0hzdkE3QjJnZDk3bVZ2NG1vb3RXNmstNHc2ZlJRaTc3R29HaXQ3ZEM0VmFFNC1qNkw5Y0w5U25WR2tRMk1VeDJxSVBaVVkwVVl6d0xuektIOWdPNG1ra0pEQmRydkc2cU4wbFYtX0RhdWFKa1Y5am5hRmZUM0dPUzRBSndBQ28ybEkxcHBudk9Pb0dKUzVYc0NzQVVrS3FncnY2Qks3ZWR5RWlDNE1kRU5NanZiaVFMQUtDRWdTd2VmcklWMmU5eGF2TDJMV0RPWXM?oc=5)
 
 ---
 

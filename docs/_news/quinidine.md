@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Quinidine?">
-<strong>Quinidine</strong> currently has <strong>49 news articles</strong>, with 1 predicted indications.
+<strong>Quinidine</strong> currently has <strong>50 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Bhutan Certified Malaria-Free by WHO - Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
+
+---
 
 ### [WHO certifies Bhutan malaria-free](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSERzbjRqOV9OelA3MWZ4MHVPZG5mVzd3VEQtbi15cHJ5ZzFLSXdNaVFTbHR2dkxyN054eG9BMk9wN3BVcnVJNXlJcTlpV3M1TWFKNHlwaWc1bnQxSVZoMU1CTkJFc1lnWTZ2eXRSejJlcnhpSG1n?oc=5)
 
@@ -85,6 +95,16 @@ Source: [NaTHNac: travel health pro](https://news.google.com/rss/articles/CBMieE
 
 ---
 
+### [AIG launches Specialised Clinics For Heart Rhythm And Blood Thinner Management - Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
+
+---
+
 ### [Rodent Study Links Malaria Parasite Dose to Anemia Severity](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXFtbUgtRHJYV1FTTU5oRGtTNTlneGVpNDh1Z2VIZTg5Vi1OaHAtMUhDcU1KWEd4djNITlpCUDFUN2xmNlhEUFVkNW9seHRYdE9aNU9Ga0JyVTlCZHZsalNNVlZ0TFdPQUU1SjhWLTVGNFRMYjE3cllTOU5EMWhLdDUyLVBhNkRqYlY0aQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">anemia</span> <span class="news-indication-tag">malaria</span>
@@ -132,6 +152,16 @@ Source: [Africa Check](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVp5
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [The European Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SVjJDWmpvTDgzbUNHd1lvTGlKTVRpaGF0ckpHaUs0N2xtYmhLNjVJLUVXcmFlVUFDYlpfZF9jMTJYZTdmbzBKVnRvcFpETzhkOWFGb3pkdHpCRlFoX19OX2JpVDZmWVVJbDE0T3ctTUR5cmRxZkt0dHhYMEg?oc=5)
+
+---
+
+### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 ---
 
@@ -502,26 +532,6 @@ Source: [Phys.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kdXlWUmNp
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblJIWXhjbFdyQ3UtdHlIZjRjc09uWmFUNE1TczJfaUwyY3B4X1hLZWU0NGJpQ1JTNnVyZnIxUjJ6dVg0U2ZaVnB3Mk54SWZ4ekJqZ2xNSXNnNlpYZm5Pd296S0VaSV84UDAxSzFBSkpIY0k1R3p2S3czWi1VdzZFRC04TGFWdWFEY1BwZk1wODM1dV9kVWZzcVVIYktJamEyeVVyTlctdUNCbGEtd0F4YVdYWjFiYkZBcnU3VGpVYTlqU096TjlWMEpudFRpaXB1QkxhMWdIZWjSAd4BQVVfeXFMTXJsLV9OWmZQc2x2NWJjNjFIM3R0c1lHLTBfWTY3U0IySFkxVEJkSm1Kci1wWnE3SXJ2TldSdTZMc3dGLTlPRUdzc2oxeVpHbnhsMlhkM1RkeWd6UXkxaFNvXzZqWFhDclNxUG40RnNMLVRnbHZEQ21QMnhtTjdDa0IxLVd2S3J0OWtTa2pJZXJ2TkFKQlU3TDlJVm9kY1FUMllCUUFTS09fM2NTSzBFSTFpS3k2RHdlYlNMdzJyRHNiNDJ3aVVWZVJvSDg3OHJLNWRaSmNnLWdjaXdmc1FB?oc=5)
-
----
-
-### [India Cuts Malaria Cases By 80%, But Climate Change Could Reverse The Gains](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemhFTXNWbmE1SHFmWm5sNDdEejVZM1V5Qi1aU19RTTV3OWxTUlEydDZZaVFhSF9vVUwyb3U1NjdTRFVMVEFQUDZ0TG41eVRTTzlWU2lBUExST0dfaFFnbl9lal91RGk4SEtLVHpTZkd6WElvRWlFbWZxTFR6SFQyemwwTWlXMGszU2lKYnZOR1pEdWtqUEQ2T05ZLVRKdElXcjQzMURkXzEyam9zZzZPdmhoQ0FOUV9taUpaV21BeC1MUQ?oc=5)
-
-2026-11-18 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemhFTXNWbmE1SHFmWm5sNDdEejVZM1V5Qi1aU19RTTV3OWxTUlEydDZZaVFhSF9vVUwyb3U1NjdTRFVMVEFQUDZ0TG41eVRTTzlWU2lBUExST0dfaFFnbl9lal91RGk4SEtLVHpTZkd6WElvRWlFbWZxTFR6SFQyemwwTWlXMGszU2lKYnZOR1pEdWtqUEQ2T05ZLVRKdElXcjQzMURkXzEyam9zZzZPdmhoQ0FOUV9taUpaV21BeC1MUQ?oc=5)
-
----
-
-### [President Droupadi Murmu calls for sustained research and public participation to eliminate malaria - News On AIR](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjlBYXh4MkpmUlNPV3R2ci1lV0xOdUpLX2piaXVrOWlIMHJTa1RSMG5NUkR4TUFLMmdZMjlCbnJleDY1ejJwM1RESWFfSC1JQXQxaVdpWmN0eFc2OGRpUElXTlcwSm5VRWcyU2kyR1hVb0Npc1kzQm1aOS1CM2RRQmNIdHdTMjhGMF94SWVrMDVYVk1VMTYxWEI4YmlMWWpmbTJjVmlvb3hYMEpBdVVlUDR6WGh2RUczWlE?oc=5)
-
-2026-11-18 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjlBYXh4MkpmUlNPV3R2ci1lV0xOdUpLX2piaXVrOWlIMHJTa1RSMG5NUkR4TUFLMmdZMjlCbnJleDY1ejJwM1RESWFfSC1JQXQxaVdpWmN0eFc2OGRpUElXTlcwSm5VRWcyU2kyR1hVb0Npc1kzQm1aOS1CM2RRQmNIdHdTMjhGMF94SWVrMDVYVk1VMTYxWEI4YmlMWWpmbTJjVmlvb3hYMEpBdVVlUDR6WGh2RUczWlE?oc=5)
 
 ---
 

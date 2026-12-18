@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 17 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 18 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Cross-sectional Study Finds BMI-Linked Metabolites in Young Oral Cancer Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+---
 
 ### [Toward clinically trustworthy oral lesion classification via distribution-aware imbalance correction and site supervision on smartphone images](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdTJDcGZTZ0dkNzcwcmEwdHhfWmxZemtYMUhWbWdvQy04Vl9kdURNR21LelVheXo3MXBub3p3UFpLeHFYdGZwVFVGNEVTaG9mTFpZSXZYLVpz?oc=5)
 

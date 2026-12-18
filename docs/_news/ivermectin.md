@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>esophageal candidiasis</li>
 <li class="indication-matched">anogenital human papillomavirus infection<span class="indication-tag">📰 genital warts</span></li>
-<li>vulvovaginitis</li>
+<li class="indication-matched">vulvovaginitis<span class="indication-tag">📰 vaginitis</span></li>
 <li>candida glabrata</li>
 <li>congenital candidiasis</li>
 <li>neonatal candidiasis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+---
 
 ### [Growth in the Genital Warts Market Fueled by Evolving Industry Demand](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMXFPRWRQdHZhcDYtQldwUExVanNxWnIzeklnLXlWLS1odHVndFhtZEhEWlBkTjFvc1B2dFk1ZUpTLWM1UGdKbzdMTGVXTjV5MGxTMEtFVTRadXp4Y1hYUkxuSEFJVTllMThxN3JDU1BNbjM5MktWeWdLcGczdmxweTY5eVBHdENJTVpvaE9jUE1WWXV1SE0yb2dXZU0?oc=5)
 

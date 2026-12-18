@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Goserelin?">
-<strong>Goserelin</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Goserelin</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Goserelin with the latest he
 <p><a href="{{ '/drugs/goserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system - Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Goserelin with the latest he
 <span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
+
+---
+
+### [Endometriosis Affects 1 In 10 Women - And Its Effects Go Far Beyond The Reproductive System](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
+
+2026-12-17 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
 
 ---
 

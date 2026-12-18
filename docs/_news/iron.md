@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,15 +37,25 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
 
-### [Nearly 50% of women across age groups in Karnataka are anaemic, ICMR-NIN survey finds, with doctors warni - The Times of India](https://news.google.com/rss/articles/CBMijANBVV95cUxNSDZYNk1famd5ZEdJY2JDME5ubHg0MjNZb1l3NjkzcmJuc0h5SjNYSTdiQkdoaWxaWG9LY3dfYWtyLWdIMmlPX3g4d3BndkYzUnJHQzB3TzJoWjFtN1g5RkowVm5pTHJ2OFVwcmdHWkJBNGQwYUlpMGFhN3RVTmUydmN6MWlNT21mTERQTl9LQ21CWTBuY3JEMnpFd3ZlaXlSWFBqLXA0SzJkeXhPM2p6WGhhYlJIWnlQdHRvdG1lYWFUTG9LN3BfbE01MmZPdEhkSnk0STBTTGpvNF9FTVpUYkxDSjJGcHlwcmJfY1ZTUWRQeDcwSlJWS2VuM0VCZ2c2cUlycFBleHhuS2tLY3ZmN05jSDA1SWc3QnFxOHUyZy1pMGJSZnZ1RDRULUhLampTRWxmRFhuUXVyX1dWS1Jrb21DaldGWHNuNzVkNV9aaWd6MXljRVZoaENFMjV4QlVFS0VoM2kyZG9ReWM2cW5feFo0Q1lBaktpT092b0FkN2RuRHpRS09rSGd6RDLSAZIDQVVfeXFMT3lOeFVmRGkzRlRkZXlYTkhzODJpYS1OYmc0VjloR0h3SENYQ05ITnBNMFJTQ0tDYmdYTnEzWTJQVVFoajRwLXJjQzQzR1JQc2xkbW94RVlVVlgyXzJ5NEdMVUNuNDRYWHczSWJpSzRBdWptQXFkN05TMElta2RheDJoVlhNQUpFcjh4Y2NVeW1RMkNVR0s0ZDJ6QnZiQ2VKMVBXVXlKZm9ZT0poRTZTV2ctQXU5QVhhbzN5c1Qwc0FGZEthSUx3X2l3RWF2YTZlRnJOLVplZWpqUHA5Z3o1WF93OHE2QnBjdkp0QV82N3MwRjRQV0xwaF82ZDV4QVpiNmcwM3g5Q2g5UzVGVi1hbDloY1pwWmhfWS1jSVhfRngzNjdyOFpiNlUwbV9zTHZUekxsQmRhVURjS2dybXA0OUZ1MXRZR3pSNERhb0lNVS01dzZiMDVOc3M0TkdTWXZpVlI2TWl2dXlfdGZENWxUZHdsUHNVY0RpVVRZRXZGS1JRSjdlcHgzUTQ1WWx4MjlVM2pR?oc=5)
+### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
-2026-12-17 <span class="news-indication-tag">anaemia</span> <span class="news-drug-tag">Iron</span>
+2026-12-18 <span class="news-drug-tag">Folic Acid</span> <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
-Source: [The Times of India](https://news.google.com/rss/articles/CBMijANBVV95cUxNSDZYNk1famd5ZEdJY2JDME5ubHg0MjNZb1l3NjkzcmJuc0h5SjNYSTdiQkdoaWxaWG9LY3dfYWtyLWdIMmlPX3g4d3BndkYzUnJHQzB3TzJoWjFtN1g5RkowVm5pTHJ2OFVwcmdHWkJBNGQwYUlpMGFhN3RVTmUydmN6MWlNT21mTERQTl9LQ21CWTBuY3JEMnpFd3ZlaXlSWFBqLXA0SzJkeXhPM2p6WGhhYlJIWnlQdHRvdG1lYWFUTG9LN3BfbE01MmZPdEhkSnk0STBTTGpvNF9FTVpUYkxDSjJGcHlwcmJfY1ZTUWRQeDcwSlJWS2VuM0VCZ2c2cUlycFBleHhuS2tLY3ZmN05jSDA1SWc3QnFxOHUyZy1pMGJSZnZ1RDRULUhLampTRWxmRFhuUXVyX1dWS1Jrb21DaldGWHNuNzVkNV9aaWd6MXljRVZoaENFMjV4QlVFS0VoM2kyZG9ReWM2cW5feFo0Q1lBaktpT092b0FkN2RuRHpRS09rSGd6RDLSAZIDQVVfeXFMT3lOeFVmRGkzRlRkZXlYTkhzODJpYS1OYmc0VjloR0h3SENYQ05ITnBNMFJTQ0tDYmdYTnEzWTJQVVFoajRwLXJjQzQzR1JQc2xkbW94RVlVVlgyXzJ5NEdMVUNuNDRYWHczSWJpSzRBdWptQXFkN05TMElta2RheDJoVlhNQUpFcjh4Y2NVeW1RMkNVR0s0ZDJ6QnZiQ2VKMVBXVXlKZm9ZT0poRTZTV2ctQXU5QVhhbzN5c1Qwc0FGZEthSUx3X2l3RWF2YTZlRnJOLVplZWpqUHA5Z3o1WF93OHE2QnBjdkp0QV82N3MwRjRQV0xwaF82ZDV4QVpiNmcwM3g5Q2g5UzVGVi1hbDloY1pwWmhfWS1jSVhfRngzNjdyOFpiNlUwbV9zTHZUekxsQmRhVURjS2dybXA0OUZ1MXRZR3pSNERhb0lNVS01dzZiMDVOc3M0TkdTWXZpVlI2TWl2dXlfdGZENWxUZHdsUHNVY0RpVVRZRXZGS1JRSjdlcHgzUTQ1WWx4MjlVM2pR?oc=5)
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
+
+---
+
+### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
 
 ---
 
@@ -86,6 +96,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkx
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+---
+
+### [The One Vitamin Deficiency That May Increase Your Risk of Uterine Fibroids - Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
 
 ---
 

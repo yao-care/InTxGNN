@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>33 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>34 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Cross-sectional Study Finds BMI-Linked Metabolites in Young Oral Cancer Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
+
+---
 
 ### [MAIT cells target liver cancer and tumor-protecting immune cells](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
 

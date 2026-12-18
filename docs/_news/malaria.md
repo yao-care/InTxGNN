@@ -3,7 +3,7 @@ layout: default
 title: "malaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about malaria. 47 articles, 4 related drugs."
+description: "Health news about malaria. 46 articles, 4 related drugs."
 permalink: /news/malaria/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about malaria?">
-<strong>malaria</strong> currently has <strong>47 news articles</strong> and 4 related drugs.
+<strong>malaria</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “malaria” and lists t
 </ul>
 </div>
 
-## Related News (47)
+## Related News (46)
+
+### [Bhutan Certified Malaria-Free by WHO - Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
+
+2026-12-18
+
+Source: [Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
+
+---
 
 ### [WHO certifies Bhutan malaria-free](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSERzbjRqOV9OelA3MWZ4MHVPZG5mVzd3VEQtbi15cHJ5ZzFLSXdNaVFTbHR2dkxyN054eG9BMk9wN3BVcnVJNXlJcTlpV3M1TWFKNHlwaWc1bnQxSVZoMU1CTkJFc1lnWTZ2eXRSejJlcnhpSG1n?oc=5)
 
@@ -399,22 +407,6 @@ Source: [Phys.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kdXlWUmNp
 2026-11-18
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblJIWXhjbFdyQ3UtdHlIZjRjc09uWmFUNE1TczJfaUwyY3B4X1hLZWU0NGJpQ1JTNnVyZnIxUjJ6dVg0U2ZaVnB3Mk54SWZ4ekJqZ2xNSXNnNlpYZm5Pd296S0VaSV84UDAxSzFBSkpIY0k1R3p2S3czWi1VdzZFRC04TGFWdWFEY1BwZk1wODM1dV9kVWZzcVVIYktJamEyeVVyTlctdUNCbGEtd0F4YVdYWjFiYkZBcnU3VGpVYTlqU096TjlWMEpudFRpaXB1QkxhMWdIZWjSAd4BQVVfeXFMTXJsLV9OWmZQc2x2NWJjNjFIM3R0c1lHLTBfWTY3U0IySFkxVEJkSm1Kci1wWnE3SXJ2TldSdTZMc3dGLTlPRUdzc2oxeVpHbnhsMlhkM1RkeWd6UXkxaFNvXzZqWFhDclNxUG40RnNMLVRnbHZEQ21QMnhtTjdDa0IxLVd2S3J0OWtTa2pJZXJ2TkFKQlU3TDlJVm9kY1FUMllCUUFTS09fM2NTSzBFSTFpS3k2RHdlYlNMdzJyRHNiNDJ3aVVWZVJvSDg3OHJLNWRaSmNnLWdjaXdmc1FB?oc=5)
-
----
-
-### [India Cuts Malaria Cases By 80%, But Climate Change Could Reverse The Gains](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemhFTXNWbmE1SHFmWm5sNDdEejVZM1V5Qi1aU19RTTV3OWxTUlEydDZZaVFhSF9vVUwyb3U1NjdTRFVMVEFQUDZ0TG41eVRTTzlWU2lBUExST0dfaFFnbl9lal91RGk4SEtLVHpTZkd6WElvRWlFbWZxTFR6SFQyemwwTWlXMGszU2lKYnZOR1pEdWtqUEQ2T05ZLVRKdElXcjQzMURkXzEyam9zZzZPdmhoQ0FOUV9taUpaV21BeC1MUQ?oc=5)
-
-2026-11-18
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemhFTXNWbmE1SHFmWm5sNDdEejVZM1V5Qi1aU19RTTV3OWxTUlEydDZZaVFhSF9vVUwyb3U1NjdTRFVMVEFQUDZ0TG41eVRTTzlWU2lBUExST0dfaFFnbl9lal91RGk4SEtLVHpTZkd6WElvRWlFbWZxTFR6SFQyemwwTWlXMGszU2lKYnZOR1pEdWtqUEQ2T05ZLVRKdElXcjQzMURkXzEyam9zZzZPdmhoQ0FOUV9taUpaV21BeC1MUQ?oc=5)
-
----
-
-### [President Droupadi Murmu calls for sustained research and public participation to eliminate malaria - News On AIR](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjlBYXh4MkpmUlNPV3R2ci1lV0xOdUpLX2piaXVrOWlIMHJTa1RSMG5NUkR4TUFLMmdZMjlCbnJleDY1ejJwM1RESWFfSC1JQXQxaVdpWmN0eFc2OGRpUElXTlcwSm5VRWcyU2kyR1hVb0Npc1kzQm1aOS1CM2RRQmNIdHdTMjhGMF94SWVrMDVYVk1VMTYxWEI4YmlMWWpmbTJjVmlvb3hYMEpBdVVlUDR6WGh2RUczWlE?oc=5)
-
-2026-11-18
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQjlBYXh4MkpmUlNPV3R2ci1lV0xOdUpLX2piaXVrOWlIMHJTa1RSMG5NUkR4TUFLMmdZMjlCbnJleDY1ejJwM1RESWFfSC1JQXQxaVdpWmN0eFc2OGRpUElXTlcwSm5VRWcyU2kyR1hVb0Npc1kzQm1aOS1CM2RRQmNIdHdTMjhGMF94SWVrMDVYVk1VMTYxWEI4YmlMWWpmbTJjVmlvb3hYMEpBdVVlUDR6WGh2RUczWlE?oc=5)
 
 ---
 

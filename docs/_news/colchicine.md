@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colchicine. 2 predicted indications."
 permalink: /news/colchicine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Colchicine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Colchicine?">
-<strong>Colchicine</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Colchicine</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Colchicine with the latest h
 <p><a href="{{ '/drugs/colchicine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Colchicine with the latest h
 <span class="news-basis">Link: “plasmodium falciparum malaria” → predicted indication “Plasmodium falciparum malaria” (L5)</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+---
+
+### [Colchicine for Secondary Prevention of Cardiovascular Events - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMingFBVV95cUxPT1IwTE9pQjROVmg0Z08tbXEzX2w4Z0l5MGF2SkRRcHRZdGU5LVdMLXdqb2ppUjlCcHRtZDNkUEVzX2s5MkVaWi16UWs3Z01vZjNZajIydnZ4dFR4WWdRcGMzWnlmY2RuTjdXb2RHQUNYTGJvX09TdUJzYUxid084a19ZOFZuSXhYcktmQ1lrR0VKdzdMRm9yckE3c2c5UQ?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Colchicine</span> <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “colchicine” → the news mentions this drug</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMingFBVV95cUxPT1IwTE9pQjROVmg0Z08tbXEzX2w4Z0l5MGF2SkRRcHRZdGU5LVdMLXdqb2ppUjlCcHRtZDNkUEVzX2s5MkVaWi16UWs3Z01vZjNZajIydnZ4dFR4WWdRcGMzWnlmY2RuTjdXb2RHQUNYTGJvX09TdUJzYUxid084a19ZOFZuSXhYcktmQ1lrR0VKdzdMRm9yckE3c2c5UQ?oc=5)
 
 ---
 

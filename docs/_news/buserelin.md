@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
+
+### [AI-Assisted Ultrasound Not Non-Inferior to MRI in Detecting Prostate Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
+
+---
 
 ### [Bengaluru urologists call for earlier prostate checks for men at higher risk](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRzJIMGxqM1J1YWI3S2hYVHA5cDJPSWs2MzhVZVAtbG8xdWJPd1N6Q1lYMmotY1I0OG1FeTZRLUttZ3dQczNxVG1XM0JkdmgySENHbmFXRklvdjIxR3JNbmdyQXo4V2c2cUgzaWpvckhHMDVyMHE5U3l5MS03YUlTX2FMdkcxdkYzSUhBOVVkckJ4c29lQUtJX1hhY3M4anB3?oc=5)
 
@@ -296,26 +306,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25nc
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXI4dHZHZ2xxdjUyRlc2MmZQeEtyVUxxd0djNTF2UFRmS2QzVTJTRzQ4MjBEMksxMEM2NVl1cVE2M0psd3RQRFFEb3p1dUpJb1VVRjNBSDVjYzV2UHV2aDNCSDY0N2NMTzI0T3lZU3JsVEU0Uk15d1hFWEd4U2o5anNRcXlfaDZKV0hTMlljLUx4bm1OMzBKYjlfOUJlTGwwVm1yUVh5eTNkQUw2M1pLYXZzUGN4U2R2SWVRYVNGU2wtT0tRX0pmWHc2d9IB0gFBVV95cUxNNUdQSzdHTWZ5akVTRXF6QUtRaGptMTlpOGUtbnpFbUJCNmdlRDRSOUttQWh2dWtGWWpCUXVyN1JOd2tlcXRpRU9FeUlzQlRjTzBnZjI5RWNvdTlrSFRibmhGa3A4ekt0Y3FUX2UxTnZ1aHVKdndvbnpKX3pUUVY2OW5fNEQ3cVVZeThOV1d6MkF6THZOaWkxY29QNXRibEw2aGlRZERoOE9NODBER1EwYmFuRjlodUEtSUVycHJwaTZ1MWVYSjZacHNNeGpnNlFrYVE?oc=5)
-
----
-
-### [New Prostate Cancer Guidelines: Routine Screening Recommended From Age 50 - But Should You Start At 45?](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTURRRWpra3h1WXVjYVY1MUluLU1XZFpJS1ZvR21uUTJRZW5aN0VrcXNnMFdjTzVnbC1lRUg4NUNoWEVBM0NEcG1UZmowN1ZwYlZodUE2eElUT3ItTTZvY2Rwb0p3MHcwZjZLelpkcENaVHdUUkdjeXB2eFU2NUxkX1hNRmgzelUwYTJMcTg1b08xZVZXenJNOVZFOHFmLTNaelZxNUFHY3ltMTZsUDNqaGdoMGFVU1ZFLWpadVhtNHRCU0EtSkpLanFIenI5dVk4NkFHeExSeUt4cHhPN1Z0Wjc2em4?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTURRRWpra3h1WXVjYVY1MUluLU1XZFpJS1ZvR21uUTJRZW5aN0VrcXNnMFdjTzVnbC1lRUg4NUNoWEVBM0NEcG1UZmowN1ZwYlZodUE2eElUT3ItTTZvY2Rwb0p3MHcwZjZLelpkcENaVHdUUkdjeXB2eFU2NUxkX1hNRmgzelUwYTJMcTg1b08xZVZXenJNOVZFOHFmLTNaelZxNUFHY3ltMTZsUDNqaGdoMGFVU1ZFLWpadVhtNHRCU0EtSkpLanFIenI5dVk4NkFHeExSeUt4cHhPN1Z0Wjc2em4?oc=5)
-
----
-
-### [American Cancer Society updates prostate cancer screening guidelines - Oncology Central](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEJrVEFYb1RnLWlqdFpjMVBSTmVUbi1nQkdwd09ZZkwwaGYwTjJsbFNLcFJSXzc5ckJ1azlLdFdzQThXd3hYb2lIX3VMVEZRdURkajQ5dy1BVG9SMUFHVHl4WXN0TWhfWFZWeGFTS2s3d0JuLTJiR3d5TThyTnc0VVJqN3VucjVLM0RsWVBjb1pGTXNsWUZTV2IteG9UOGstR0JzMA?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [Oncology Central](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEJrVEFYb1RnLWlqdFpjMVBSTmVUbi1nQkdwd09ZZkwwaGYwTjJsbFNLcFJSXzc5ckJ1azlLdFdzQThXd3hYb2lIX3VMVEZRdURkajQ5dy1BVG9SMUFHVHl4WXN0TWhfWFZWeGFTS2s3d0JuLTJiR3d5TThyTnc0VVJqN3VucjVLM0RsWVBjb1pGTXNsWUZTV2IteG9UOGstR0JzMA?oc=5)
 
 ---
 

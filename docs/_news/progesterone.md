@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Progesterone. 6 predicted indications."
 permalink: /news/progesterone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Progesterone News
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Progesterone with the latest
 
 ### [FDA Approves First Generic Progesterone Vaginal Gel for Infertility Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQno0MWRPNWlFY0Z5SWZIVXlaWkVyMjJLNHZwQmh6LTI4SU10NkdiNWJWVG9TUlRkX2w1V25zQlFGZXlDSjAyeTItcExtZnBYSUd1SDNMV2tUQnhieHpJdENXMzlZM0xSZGlnbGVXa2plUlNSUURYajR4anZ1NEdPNmdPRUxOVmxtUTM4bDBQZ2FoSjlqa0dobmdodHJoeWwtSHdqSnJpVHFVYXg3aV9WWTUwbDBLUWtaZlQ1d0VvcjRoejNKWElQY3V1TTZKWXVhN0ZzdVB5VdIB3AFBVV95cUxNaEFOUDJha3MwSTRWTVBQN2FBUG1BNXFyUjlWeTFXRmtRaTBfelVsMlV2cmp0cUo4cHBSalVkdGRsMXZHNDZQSjF0cVNDaTdVaEdxdXdJMUlsSlhVZ1pUOUZlYUdRVHNueFlsN1lHeWdkMVVCQUVnOEtOdFFpMWRYR3NITUx4WUtTRTdob1VwaEVUYlBBOUZJX0lobkZwT0pYeElNRVdfQVlZVE4wUG1Nc1FDeVBZMlVFUHBJMHA3TUlJZ2pzdzRrWm5ub1Nsemx4clRNbDdhaF9vSFY0?oc=5)
 
-2026-12-11 <span class="news-drug-tag">Progesterone</span>
+2026-12-12 <span class="news-drug-tag">Progesterone</span>
 
 <span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
 

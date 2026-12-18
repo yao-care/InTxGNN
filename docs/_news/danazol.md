@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Danazol?">
-<strong>Danazol</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Danazol</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,14 @@ This page combines the AI-predicted indications for Danazol with the latest heal
 <li>breast abscess</li>
 <li>lactation disease</li>
 <li>breast adenosis</li>
-<li>vulvovaginitis</li>
+<li class="indication-matched">vulvovaginitis<span class="indication-tag">📰 vaginitis</span></li>
 <li>vulvitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/danazol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
 
 ### [Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system - Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Danazol with the latest heal
 <span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
+
+---
+
+### [Endometriosis Affects 1 In 10 Women - And Its Effects Go Far Beyond The Reproductive System](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
+
+2026-12-17 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BGTXNjbVc4dXNzRHFMS3JjUkt3dng3bE0wQ00yNENka2F4NW05YUJtVFdmbUFLWFpXeUlzQXJqTUtPM3o2alFrbjRGblF4RmZYaEVVM1ctYzJXaHJJT1JuaTB1T1VyaklFRElwMnJqUHJyMVZoME5nX21QQUpBSER0cHp0WTAwUmFpWnBkNnU3RVVLaVRjTlIxUGgzcS1RN0MtbkMxaGFrUV8wOGNHTUlvY2RSVUE2V3hPR2xL?oc=5)
 
 ---
 
@@ -70,6 +80,16 @@ Source: [Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cU
 <span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZHJMbE1Od1M4WkVtOTVUMkZaZUtLMmdhbXRCVFU4VWw3bFE3LTlRcFZQcEVsYmdlRjRKc3NuNTNhUWY3RHotTzBjVldsUXdKOUdKVWV3R3dn?oc=5)
+
+---
+
+### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
 
 ---
 
