@@ -243,6 +243,16 @@ Source: [Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb
 
 ---
 
+### [Lung cancer rising among non-smokers: Docs - The Times of India](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHpVT0tNcnZpZUVYWEFyYkFtQ2ZuOXhoam1kT1VnQ1AyRWVfVENXd2R6Zlg0ajdlbThGRi1MZnRSdWhpeGtkbmtFZEo5MzBJdWk0MW8zRTU2ZHpKVGxRWFJYREdzUFdXTkF1bE5zQTlDNC1SalVpZkJZNHRmZzF2ZDBtMzlRXzdmNktUT2dDUkpKRUJLR25qUGNMWkEzTEVBRmZoRjBfMF9sSGxoeVpsY1dJYnJEWTDSAbwBQVVfeXFMT00zWXFIX2NEel9jdExTWkRhQW9oYzBJN1FJN0cyTXNLMERzbHJaRE1sdmJZZnA0dUVLVkZ1NzBBTlA0VTdWc1dXVi0xSElLQWFUOVo2RllMTXp5QktBUlRaT2ktWmlwbHdZREJCdnNfek9RN25vaUV5RUU5ZTM4RVJYMnZvbTdBbGduMFluVHFLUG5IdHQ4aU5NYXZvb2R0NmpMa0h2a2dLNUxvSzA0YmVFMlZLaDBUVmtIcW4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHpVT0tNcnZpZUVYWEFyYkFtQ2ZuOXhoam1kT1VnQ1AyRWVfVENXd2R6Zlg0ajdlbThGRi1MZnRSdWhpeGtkbmtFZEo5MzBJdWk0MW8zRTU2ZHpKVGxRWFJYREdzUFdXTkF1bE5zQTlDNC1SalVpZkJZNHRmZzF2ZDBtMzlRXzdmNktUT2dDUkpKRUJLR25qUGNMWkEzTEVBRmZoRjBfMF9sSGxoeVpsY1dJYnJEWTDSAbwBQVVfeXFMT00zWXFIX2NEel9jdExTWkRhQW9oYzBJN1FJN0cyTXNLMERzbHJaRE1sdmJZZnA0dUVLVkZ1NzBBTlA0VTdWc1dXVi0xSElLQWFUOVo2RllMTXp5QktBUlRaT2ktWmlwbHdZREJCdnNfek9RN25vaUV5RUU5ZTM4RVJYMnZvbTdBbGduMFluVHFLUG5IdHQ4aU5NYXZvb2R0NmpMa0h2a2dLNUxvSzA0YmVFMlZLaDBUVmtIcW4?oc=5)
+
+---
+
 ### [Lung Cancer in Nonsmokers Makes Up 13% of Diagnoses](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBlMDRpQXNDamhsQmdpclE1WjE2UEwwZll6RnVwWTZtUWRBSHpPTl9uQ2pWbTl4aXV1VGFKaFY2bWJWRlhxbDVVNnc1OXNoa3dnZ1RxTzJrMy1tN1czUmY1MXhCNFBnX0FObkFydGY4WmdnQkp2VzczYXZ2ai1ZS21yUDFiTEpTV0dHRUhxWW55TkdxcE83NTItQQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -530,16 +540,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFLSDdtWmtfS
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
-
----
-
-### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
 
 ---
 

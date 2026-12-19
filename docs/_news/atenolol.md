@@ -39,6 +39,86 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [I thought it was the bangers and mash – it was actually a heart attack](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmVSV1YxT3hIb2Q0Wnk1SjBFZENLaXBMQVZyYzFUQlg5c3dtd2RHZGtJZ3BEcVU5d2dicmZycEpVdWVuNGFENnpNZzdkbkhhRmpyanJxOTEtbG5YV1QxS1BHQjVUMmFtUzBfVW5lSnRheWpDR2xMT3VXM2wwUUhTSTNRX1ZSOHlhc2NaVjNRTXloOWJMRWlQVXR6b0g2MV9abXBoekU5cw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [1News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmVSV1YxT3hIb2Q0Wnk1SjBFZENLaXBMQVZyYzFUQlg5c3dtd2RHZGtJZ3BEcVU5d2dicmZycEpVdWVuNGFENnpNZzdkbkhhRmpyanJxOTEtbG5YV1QxS1BHQjVUMmFtUzBfVW5lSnRheWpDR2xMT3VXM2wwUUhTSTNRX1ZSOHlhc2NaVjNRTXloOWJMRWlQVXR6b0g2MV9abXBoekU5cw?oc=5)
+
+---
+
+### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
+
+---
+
+### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
+
+---
+
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
+
+### [Internet user asks why high blood pressure causes kidney failure; here’s what a nephrologist says - The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+---
+
+### [Besigye develops hypertension, collapses in prison as trial is delayed- PFF - Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+---
+
+### [Tomato Paste May Offer Blood Pressure Benefits, Especially for People With Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+---
+
 ### [Cold weather and rising air pollution can affect your heart, lungs and blood sugar; doctors explain health risks and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
 
 2026-12-18 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
@@ -76,6 +156,16 @@ Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2Z
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
+
+---
+
+### [Former Iron Maiden Singer Recalls Mistaking His Heart Attack for Indigestion](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [VICE](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
 
 ---
 
@@ -446,96 +536,6 @@ Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBO
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Kashmir News Observer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWxPZ2ctR1ctdThtc1FzaTNUZkE5MkVYLUlQYTZWNmg0ckNPdmdvY0JuWm96LVBkbEJQNEhzT05WOURLWC1kUjMyOUM3Yi1neFBiTnNKUkVHTHJPdmJJcjJpZVZMcHlYMVB1X20zdWFwWG52ZTk0bTZ1c29UdjY0Rk9RTjZxZFBoc2FNQlA2N3VEVGYtbFc1SHZGbFVEUDVEVmVad3p3dnJSbWZ6NmV2N2NYU0YtNmR3LTQwSUhoNFZuUWFKSEZjZFpRLWp0SWJG?oc=5)
-
----
-
-### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
-
----
-
-### [Three-Lead Smartwatch ECG Detects Signs of Ischaemia](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1pSYTZsb2Z2SlpfZkdmSDhldnE0aGYtdlZ0VERSb2p4WERONUZwTXZkUXA2enlid0xGc2ZUeEFrUzdEQmdTS1lkdmtBTHNZOGRSV0RSUXRPTmZGZlo2cldVWkd5OVFTbGZmS0kxQlJhRVdLVmM4SHpIUXdfeThIMERjSGtQd1ZCa0t6NGJja1JEY0pmVWwyVGJaWFc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1pSYTZsb2Z2SlpfZkdmSDhldnE0aGYtdlZ0VERSb2p4WERONUZwTXZkUXA2enlid0xGc2ZUeEFrUzdEQmdTS1lkdmtBTHNZOGRSV0RSUXRPTmZGZlo2cldVWkd5OVFTbGZmS0kxQlJhRVdLVmM4SHpIUXdfeThIMERjSGtQd1ZCa0t6NGJja1JEY0pmVWwyVGJaWFc?oc=5)
-
----
-
-### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">myocardial infarction</span>
-
-<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
-
-Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
-
----
-
-### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
----
-
-### [Cardiac arrest symptoms to know after Don McLean’s death - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0ZLLVZ1WHNYMlE2NzBuaFdRLV9qQ3JPeTBZbFdfb3Z1dWUzVVlHVnVzeVNnN1JxSkpySWFUZldYemZmY1A4aUU4QXYyZUU3RGROZ0c5QjFZMlZhWWZqUWFrZzJ4Z1VnZUpVTHpwWXlxOUtFbldXZFVyNkpqTTlOMFpIbE4tWEVpV0k0YVF5MXFxRWVhY3RkMFNFcldOMVc0WVM0Q0JpZU43Z0pXSWpjWWdJNi1kTVhLMkhR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0ZLLVZ1WHNYMlE2NzBuaFdRLV9qQ3JPeTBZbFdfb3Z1dWUzVVlHVnVzeVNnN1JxSkpySWFUZldYemZmY1A4aUU4QXYyZUU3RGROZ0c5QjFZMlZhWWZqUWFrZzJ4Z1VnZUpVTHpwWXlxOUtFbldXZFVyNkpqTTlOMFpIbE4tWEVpV0k0YVF5MXFxRWVhY3RkMFNFcldOMVc0WVM0Q0JpZU43Z0pXSWpjWWdJNi1kTVhLMkhR?oc=5)
-
----
-
-### [Global adoption of a new universal definition of myocardial infarction - The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybkswbWluWWE3dVVFNlNsWjZILXF4aFk3cE52LVNaTTBRb3lCZl9lVlFYX0JnZF9qdlBGdXcwY1NBbFMtZEhVNV9SUFVTR09pSlBTaVlmdFA1NW8tZlM5UkhVcGpCTVhnVDFkR2xFaXFGQm93YUdtNmxoQXo5TFotNWdDQ3VfSVdRR0dnRHQxbnJZSWc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">myocardial infarction</span>
-
-<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybkswbWluWWE3dVVFNlNsWjZILXF4aFk3cE52LVNaTTBRb3lCZl9lVlFYX0JnZF9qdlBGdXcwY1NBbFMtZEhVNV9SUFVTR09pSlBTaVlmdFA1NW8tZlM5UkhVcGpCTVhnVDFkR2xFaXFGQm93YUdtNmxoQXo5TFotNWdDQ3VfSVdRR0dnRHQxbnJZSWc?oc=5)
 
 ---
 

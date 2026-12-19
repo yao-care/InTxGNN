@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Niclosamide. 10 predicted indications."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Niclosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Niclosamide?">
-<strong>Niclosamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Niclosamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Niclosamide with the latest 
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cardiac disease</span>
+
+<span class="news-basis">Link: “cardiac disease” → predicted indication “heart disease” (L4)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
+
+---
 
 ### [Benefit of statins lasts decades for people at risk of heart disease, study finds - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUtOSnFuczRJQmxnMXVqaHlpbVgtQnJ2eVBjVTFobkY2a1ROVDQyb3dJUjRKY3lua0p4cGpPWHVvOTVzYkFuNVZ3Zk1FSTBwRDZteDRBZ1NQTlNLbnQ2d211OTJhQXo4dmxEMTZNUzJDMl9wRWl1dU1VRG1WVjByTHgzald4ZjZtTmU3UVJtcDRKUGIyRDBJQlA3SXl5UTd3S1piZVJlOGN0bzRUWkhFSndjUW12VDV3M1VwTnhqQkNUUER2djhQWjU2YVhSMGUxeFgxNETSAd8BQVVfeXFMTTJIdjZsWVhkaS1ib0xpNTR3MGJ3NnZYaGxQbzFvRUY0ZTdSajdsX1dRQ2NLak5wT0swYkc1T3ZWR3JkUk9JbzZLY2w4ZFk1eFZraHR6RlJMb0t4YWNfbUdscXdoaWRBcU5GLVJMQTUzMjg3blB4b2t0cUtTc1VtblRJaU5PWEhTYXNWaGR1RDNiVGtNWnNZamdWcWZpT0NhVEdPaVNSMVJPb2RhZV9CTXVtZXNvcVBnQVd0YmR0a1Z4c29kS1ZrMWQ4eVJpOVdyZzlRNWRJS1FMVE5WWXhVMA?oc=5)
 

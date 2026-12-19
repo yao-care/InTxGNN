@@ -3,7 +3,7 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 46 articles, 3 related drugs."
+description: "Health news about overweight (obesity). 47 articles, 3 related drugs."
 permalink: /news/obesity/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+2026-12-19
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+---
 
 ### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
 

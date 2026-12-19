@@ -34,13 +34,83 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 <li>transient neonatal thrombocytopenia</li>
-<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
+<li>thrombocytopenia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ripasudil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
+
+---
+
+### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
+
+---
+
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
+
+### [Internet user asks why high blood pressure causes kidney failure; here’s what a nephrologist says - The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbHFfWTdQakV2eFpNeXlVLXc2WXVyLU1wQ3RrSFRRX1hlV3N3MExGNE9lVk9xN0U3S3NZZElHTDlyYTlzdWV3MzkxMFVIOG11WFZsNnV6aXhaUDBnT2RmLXlsRU1tY18zN2NBSkZja3JyaGJRTy04X0w3b25ENmplb3lHam5xTFJEZlBVTTRJQTlpNG16ZWhkM0taMkRrUzhNVm5wbVZrVkRJcTA5cUI5SDNraG8zTTNfRFhGQWJNdU9VZWxaaTRwRkM0eXhKZnpiT0lrMk1penNpaG9KSHhTVkZyUVMzc3hjN0p0MtIB8wFBVV95cUxNMm1VeF9FX2V5TGRBeHFad3NSUmx6R3B4MF9naWRNbDMzZzc5RmJsRVNpcHg4SXVqWmZwOEVrcGI5WUpGRWFvNzc0QTRwemt5cXNzZXppbzc5Nkc2czItMnFTdDBpZUczNjhaTW9mNUFBeWlEMEFqeEZLYXZYb1ZWajYwWHVod2FUTVlycmQ3cjRzQjdENW53TEpWR293aHRFR3E4RWdZOEg3MkhWVXZFVm42N2M4ZkwzcjVtYnY5MVN6cGx4d1hqMkZ1Q0NJdThjYmxtRmlSTEN6c1UtWXdMTVB4djNZM2lYa2p4cnY0Uy1WREU?oc=5)
+
+---
+
+### [Besigye develops hypertension, collapses in prison as trial is delayed- PFF - Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Daily Monitor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTZ6dEtFenpsWlgzSTYybUg5UFBzSDdOMjhEOTZId2d2UXVQYWx3dWlOdFdpZmd0eWlDcV9FLThOaHlhYUtJZUQxYUY2ZlNtU3JMTUp0cEpkSW5fUm5NU1pRd0FBTWZ2SG1BcDQ3QjdrVDZ0RkdJVEExcGtrSXAxenA2Y3ItRkx6NDNjLUxuR1AzaVlSNmY2WE1aSG1sVS0zUUw1NXNSZGx1Z3NEcEhjUksyUllEd21LOV9EekFfRHVrVjJnU1V3WA?oc=5)
+
+---
+
+### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+---
+
+### [Tomato Paste May Offer Blood Pressure Benefits, Especially for People With Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+---
 
 ### [4 Best Teas for High Blood Pressure That Lower Your Numbers Naturally - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
 
@@ -469,76 +539,6 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhMS3NMX0dRWXpzX1poZmxIb09yUm8tZ3hnNjJ4MHJxLWF4UnhXdUlxYkhfWHllX1h0aHdPWWFlbl8yTDVZbkVSU09HN0Q4ZHZVRVdUVU95bzZlVG9QZ2hCLWtxNFhZOWc1WS1EOGF5VGlpNk05M1NROWVoUWw2ekNWNE1fNy1kUnUwNDFSOTI3Z2FuQU1BWFZJWmtRQ0c5djNVYUNOY1dUZw?oc=5)
-
----
-
-### [High blood pressure rewires immune system, increasing heart disease risk](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [BGNES](https://news.google.com/rss/articles/CBMiogFBVV95cUxPelhDTGhVRllyNkJuRHE3WkJ0RlpEVEtOVEsyY1VRTUp5d1dzMDhFNF9DR0MzNEhfcUk3ZGFnTlhob05HV3RzaFVzQjloeV95c1N5X21SUHhhMmsxZUlnNVpzZ2p0RHpVRm04ZTR5MlEzOW9lV05TRGg3b21SQzVITFpfMzY3alJmNzYyd1dlanBabzRyeWlVNFg4MlFMMjFEU0E?oc=5) · [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbHI1NjUzSkl1WkZueHNiNUJYSC1EVUJuR2dodzVBak5qbE5uMkl4VzZBcU5fbFhPXzIzTVUtRmRqekl0UTVQWm1VeDU1NUZrNzdEaC1vbXFvUmRiNkVN?oc=5)
-
----
-
-### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">thrombocytopenia</span>
-
-<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
-
----
-
-### [‘Rewired’ immunity raises heart disease risk even after treatment of hypertension](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DLWxDLVo0NzUtMlZ6Ry1kVmFQRk9aMThES2JTY2VIZ1JhdTRORzQtMGcweGIwY1JxeTZ4aG1nTENnMW04bE8xUHBtYmswRHBpZWpSWmV4dTFVRWVR?oc=5)
-
----
-
-### [Machine-Learning Measurements Outperform Human Graders in Predicting Glaucoma From Eye Images, Study Reports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEt1dmpWNVB0Z19WWnJlYVpFVklOWV9IdjVvT2hqa1JtcTd2ZDd0eUg2UHJnSHNTYlRvU2Jodm16aWJoc2FpVVVlUHlrd1pxaW9mOHZoTFVleUhoZjAzdWo2ajdUSHgzMDdWRTVCdDVoX2t4NExZWlp5V1d6MzY2STVKQ0VVSUN0?oc=5)
-
----
-
-### [Meta-Analysis Links Corneal Diameter and Eye Pressure to Poor Vision in Childhood Glaucoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk8wSkVYZ01hNG5MRHFEQWtEaHBIXzk3YW1MZ09NbkE3cV9rX0IzUE1PVnpGdHRwalpsVzFPelotN2hoSHNUWmhVZDJIRXNHMGp4Q3AwWEpNRl9TanZiNzQ2UTl3cjVGbXBXTmR1YjMxaHlDY0hEM25RNkRxSnZMU1NPTW9BYm5tak5F?oc=5)
-
----
-
-### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
 
 ---
 

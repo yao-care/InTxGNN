@@ -239,6 +239,16 @@ Source: [Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb
 
 ---
 
+### [Lung cancer rising among non-smokers: Docs - The Times of India](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHpVT0tNcnZpZUVYWEFyYkFtQ2ZuOXhoam1kT1VnQ1AyRWVfVENXd2R6Zlg0ajdlbThGRi1MZnRSdWhpeGtkbmtFZEo5MzBJdWk0MW8zRTU2ZHpKVGxRWFJYREdzUFdXTkF1bE5zQTlDNC1SalVpZkJZNHRmZzF2ZDBtMzlRXzdmNktUT2dDUkpKRUJLR25qUGNMWkEzTEVBRmZoRjBfMF9sSGxoeVpsY1dJYnJEWTDSAbwBQVVfeXFMT00zWXFIX2NEel9jdExTWkRhQW9oYzBJN1FJN0cyTXNLMERzbHJaRE1sdmJZZnA0dUVLVkZ1NzBBTlA0VTdWc1dXVi0xSElLQWFUOVo2RllMTXp5QktBUlRaT2ktWmlwbHdZREJCdnNfek9RN25vaUV5RUU5ZTM4RVJYMnZvbTdBbGduMFluVHFLUG5IdHQ4aU5NYXZvb2R0NmpMa0h2a2dLNUxvSzA0YmVFMlZLaDBUVmtIcW4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHpVT0tNcnZpZUVYWEFyYkFtQ2ZuOXhoam1kT1VnQ1AyRWVfVENXd2R6Zlg0ajdlbThGRi1MZnRSdWhpeGtkbmtFZEo5MzBJdWk0MW8zRTU2ZHpKVGxRWFJYREdzUFdXTkF1bE5zQTlDNC1SalVpZkJZNHRmZzF2ZDBtMzlRXzdmNktUT2dDUkpKRUJLR25qUGNMWkEzTEVBRmZoRjBfMF9sSGxoeVpsY1dJYnJEWTDSAbwBQVVfeXFMT00zWXFIX2NEel9jdExTWkRhQW9oYzBJN1FJN0cyTXNLMERzbHJaRE1sdmJZZnA0dUVLVkZ1NzBBTlA0VTdWc1dXVi0xSElLQWFUOVo2RllMTXp5QktBUlRaT2ktWmlwbHdZREJCdnNfek9RN25vaUV5RUU5ZTM4RVJYMnZvbTdBbGduMFluVHFLUG5IdHQ4aU5NYXZvb2R0NmpMa0h2a2dLNUxvSzA0YmVFMlZLaDBUVmtIcW4?oc=5)
+
+---
+
 ### [Lung Cancer in Nonsmokers Makes Up 13% of Diagnoses](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBlMDRpQXNDamhsQmdpclE1WjE2UEwwZll6RnVwWTZtUWRBSHpPTl9uQ2pWbTl4aXV1VGFKaFY2bWJWRlhxbDVVNnc1OXNoa3dnZ1RxTzJrMy1tN1czUmY1MXhCNFBnX0FObkFydGY4WmdnQkp2VzczYXZ2ai1ZS21yUDFiTEpTV0dHRUhxWW55TkdxcE83NTItQQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -526,16 +536,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpm
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
----
-
-### [‘It’s the UK's biggest cancer killer’: 9 lung cancer symptoms women should always take seriously - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXN3SlRfNGNUQU52ZEhSYzZ4Z3RscmpWNUNxSlVDcm4tbHdtUDNITFNtTFhXSWdkOTZjRy11dHlNZXlOWUVwRk9KYUEySEs4d2QyZTBDSk84clg0ZDRRZ2x5M0hhR0V1OXdNQkdIOEEtal9xS2RmX3Z2ZGN5Wkg3RnRZS2otZEpxT1UtV3V0UUVtbllE?oc=5)
 
 ---
 

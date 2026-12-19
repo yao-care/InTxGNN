@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
 
 ### [Liver cancer can develop even without cirrhosis; don't be complacent if you carry the hepatitis B virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkNlSXNiaF
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [TipRanks](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWnJwT3hIc0Y3Z3RCOEE5OENGZ3JzX0g5cVA4VlNneDhxalA3ZU1qNV9feVNwc3NIeTVRamRKXzZOVkVOUTJDT0JFdFktWHFGNnhnWTlyMEwtX3VHRWpMRjZIYWhBaXdYV0tOSUdvOWZVMzNfc1VlUmtLa1JzblYyTnN2QnNROFBDMnpOYllXZDdiZlpraXZmSGFHOFlrQUpkcWRNQVJQVFFmdURGbjZ1MW9lT0xRcnlEdm9ZNGk3dzVrWkY3ZERR?oc=5)
+
+---
+
+### [New data on hepatitis B and C has been released, and the results are mixed](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [QNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa001QkFUbDZHU1JzSzBGTjB0aXU4SXI0aW4zeDNNVEN4a3d2MjdhRkFaX1g5aHl1SlVfbk5VVmd4YXB0d24zbzk1bGx1ZjFiWjd3LXd2S0NySUJGM2F1RFc5ZVktVXlnQmZVRFZaVnE3ZU1nZDZ5YnlfdEJSVkQweUF1b2RtR3drMkhIX2psSjBfanBTbW1NS1k3SQ?oc=5)
 
 ---
 
@@ -146,6 +156,16 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGtIZGk1S2
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [OUTinPerth](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVF3R3Z4QTZNNUJEMXBJNHdhYUp0cVdMUHR0WjJsZGZNYkpCRndpZ0tUWHVmMV9LNXV1aXZCazlId3pfY3FiYW1IOWJ6bWxqc1ZTQmVXeUZuV3hERE9HWjl5cmVnRGp5RW9BRHJ6ZVNaRndIVG5qUGlOVXF6QUJ2eGRRR0dkSlFRMHVhVDY0Qk9KWHZJNjNaU1QzS3E4NXJ5QW9HLW93?oc=5)
+
+---
+
+### [Maharashtra registers 96% rise in hepatitis B cases, second-highest in country after UP | Mumbai news - Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWRaLVo4UTZxcVdRTk9RUmgzb1AyRVpTR3FHX3c0ckxwSDg2WnFDLU5hdlNCQWY2YUZSVDRjbjBPM0NQSm5RRG5zWnJuamVnd2VNajU2TVlSckt0SVJadDYtNDdRUGctQ2N3Wk5pNkExWU04QWIwOGd6VGpLdHN0VUk1VkpPWGE2QzZTVnFJemdoUkFKcWdFM0ttY3ROU3hGVzA5WTJFcjhocjVMTC1Hb2kxbmh4NVlvN1EwalhZWWNwTkc2Sm51VG1DWDNRZ0UxT3J4cDlKV1XSAd4BQVVfeXFMTklWTEJYS1ptYnVHaGowNld5Y3dxc0tVSkJ0LURyUFFzRGIybUF2cWkxVmpuRG5qc0ZKSnNGamx3QVRVcms2VGpMMmtaUkdzMUJqRFVqMC1LeUxBTUYzaVd3cDJSM1Y4T1Zyb0NaVEdHWUowQWlINnN1aFBZc09QMzIzWXQtMXFyVjZYQTFEcHFXMW5adGw1SHVCXzR4ei0zUVpOVERjWGRyTHJJanhmQmU1S3p5UWlWYWNpRU1tTHI2VU9rSDRISllMUlZyT1VCdlFrTnpQMjBwdHlvTXl3?oc=5)
 
 ---
 

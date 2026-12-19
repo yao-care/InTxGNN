@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 6 articles, 3 related drugs."
+description: "Health news about indigestion (dyspepsia). 10 articles, 3 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,39 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Is it normal to experience gas and indigestion so frequently? Top doctors answer this, and more - The Times of India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNak1feHltaTFha3NHTXhJckxJanJsOVNVU3dtLWNvM01sZTM0S043eFlRZ3UtV205QV9SU0xuSmNTZUdaWEFIZTVkZl9YanJmWFdHak9TcHg2S0ZhV2pzS2l0RE9OejJKTFc0Qy12b0dDbjNpVjl1R2o3VzdGdXNGd3dlUGJtandCRlByZUhJbTVpMXlMUFBQNk1kRnB0NGk3b3dEeWM2Z18xTjd1TE9jTlRwcWpWX3RqZlltQnpnX3doQ2NCbmdBUmZEalBRMjRXdWNtUnhxS1lwWDhNVUx2UlY3cDgyWXRyWmxNbm9JLU5qSDZIX19uZ3Z4WmrSAfwBQVVfeXFMTWpNX3h5bWkxYWtzR014SXJMSWpybDlTVVN3bS1jbzNNbGUzNEtON3hZUWd1LVdtOUFfUlNMbkpjU2VHWlhBSGU1ZGZfWGpyZlhXR2pPU3B4NktGYVdqc0tpdERPTnoySkxXNEMtdm9HQ24zaVY5dUdqN1c3RnVzRnd3ZVBibWp3QkZQcmVISW01aTF5TFBQUDZNZEZwdDRpN293RHljNmdfMU43dUxPY05UcHFqVl90amZZbUJ6Z193aENjQm5nQVJmRGpQUTI0V3VjbVJ4cUtZcFg4TVVMdlJWN3A4Mll0clpsTW5vSS1Oakg2SF9fbmd2eFpq?oc=5)
+
+2026-12-18
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNak1feHltaTFha3NHTXhJckxJanJsOVNVU3dtLWNvM01sZTM0S043eFlRZ3UtV205QV9SU0xuSmNTZUdaWEFIZTVkZl9YanJmWFdHak9TcHg2S0ZhV2pzS2l0RE9OejJKTFc0Qy12b0dDbjNpVjl1R2o3VzdGdXNGd3dlUGJtandCRlByZUhJbTVpMXlMUFBQNk1kRnB0NGk3b3dEeWM2Z18xTjd1TE9jTlRwcWpWX3RqZlltQnpnX3doQ2NCbmdBUmZEalBRMjRXdWNtUnhxS1lwWDhNVUx2UlY3cDgyWXRyWmxNbm9JLU5qSDZIX19uZ3Z4WmrSAfwBQVVfeXFMTWpNX3h5bWkxYWtzR014SXJMSWpybDlTVVN3bS1jbzNNbGUzNEtON3hZUWd1LVdtOUFfUlNMbkpjU2VHWlhBSGU1ZGZfWGpyZlhXR2pPU3B4NktGYVdqc0tpdERPTnoySkxXNEMtdm9HQ24zaVY5dUdqN1c3RnVzRnd3ZVBibWp3QkZQcmVISW01aTF5TFBQUDZNZEZwdDRpN293RHljNmdfMU43dUxPY05UcHFqVl90amZZbUJ6Z193aENjQm5nQVJmRGpQUTI0V3VjbVJ4cUtZcFg4TVVMdlJWN3A4Mll0clpsTW5vSS1Oakg2SF9fbmd2eFpq?oc=5)
+
+---
+
+### [Indigestion: Simple Changes to Alcohol, Caffeine and Sleeping Position Can Bring Relief - upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+2026-12-18
+
+Source: [upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+---
+
+### [Former Iron Maiden Singer Recalls Mistaking His Heart Attack for Indigestion](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
+
+2026-12-17
+
+Source: [VICE](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
+
+---
+
+### [Holiday heartburn: When overeating leads to more than indigestion](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY21wWFRhcWI3Q2xfeXVkcjY4OENuSHJ3Sm1vQmF0WkQ2b3R2bE5wS1cxVWd4RGVGWXNoVUNhOVp0WG1hUEZpamh5alNXZGZOQWlRU3VrMDNqd0ZCWFQtSDQzRUlkVWRKbjZrQzJ3M3c5S1lOSXpFMElpNURyMTJDLW9nTFBSbmEyTkN2bmNHMHJ3NVRyY0JVRnJhYzctNkMyR0tnZXgyQmI1UUE?oc=5)
+
+2026-12-17
+
+Source: [KSAT](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY21wWFRhcWI3Q2xfeXVkcjY4OENuSHJ3Sm1vQmF0WkQ2b3R2bE5wS1cxVWd4RGVGWXNoVUNhOVp0WG1hUEZpamh5alNXZGZOQWlRU3VrMDNqd0ZCWFQtSDQzRUlkVWRKbjZrQzJ3M3c5S1lOSXpFMElpNURyMTJDLW9nTFBSbmEyTkN2bmNHMHJ3NVRyY0JVRnJhYzctNkMyR0tnZXgyQmI1UUE?oc=5)
+
+---
 
 ### [Indigestion or a Heart Attack? The Christmas Warning Signs Not to Sit Through - Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
 

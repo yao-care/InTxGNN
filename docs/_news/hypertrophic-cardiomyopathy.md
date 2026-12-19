@@ -3,9 +3,9 @@ layout: default
 title: "hypertrophic cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertrophic cardiomyopathy. 9 articles, 1 related drugs."
+description: "Health news about hypertrophic cardiomyopathy. 11 articles, 1 related drugs."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # hypertrophic cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about hypertrophic cardiomyopathy?">
-<strong>hypertrophic cardiomyopathy</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>hypertrophic cardiomyopathy</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “hypertrophic cardiomyo
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Hypertrophic Cardiomyopathy Program at TGH and USF Health - Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+2026-12-16
+
+Source: [Tampa Bay 28](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2hxNGdKSUtqcVVwTFJYMGc2cHQ5RGZGclZOUjRxQ1BKUTJZNjlRNWVsZlZMalB2QXhTUVpOT3Nvel9DYW9qN09OSmNCQkR1TUdBd3BFUWtsLXVWOWlfRGhZemd3WlYwQllidDlzSDhUakltQTFNT2lZcVdIYzE2OTQxR1ZfTUFlMVFVU2Fkdk5xNW1uNkY1Q2FqUnpzc3M?oc=5)
+
+---
+
+### [Non-Obstructive Hypertrophic Cardiomyopathy Market 2026:](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdGFUOTdBODliVXNjY3dJZGJCazZfWkU5bm96MjRhODNiR1E2V0lnSjBHMi0wV25ZRHFyMVd1LXhzRnFueVl6N1BaUHpQX1dieUxWdUhfamh2OGt5WkVtOXoxM19LYW5qOTFVMURacVo0Q0RiZUp0UkZRYmhiQVo2eW9kTTRULWNrelVkTk8weGdpeFdzbGc?oc=5)
+
+---
 
 ### [Studies Identify Imaging Features to Help Stratify Risk in Hypertrophic Cardiomyopathy - Cleveland Clinic](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSkcyS3JuUTBNRUYyNThvTXcwaEdSbkpmRWllRzc3SU56d1VtOGZpUWNWVlBOVjU0Y1JCSFBkZkZaOE9aTUhHTlNYa0JQQlBoNjlCY0pWa3lZVW1QU0xaallnU3AxYmpoRzF1aXUzMDRqLUVzS1hDall2eU5CeENEMW1oSkR1S1FtbG9Z?oc=5)
 

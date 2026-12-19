@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cardiac disease</span>
+
+<span class="news-basis">Link: “cardiac disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
+
+---
+
 ### [COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzU4cFFobDdJUlhrdDNiTkkxdzZ6b0JZX1hJaTl5d2pVLTlnSG9kNGJMRnZtekRwRzBPV1NwM3pkTmhMMWhVSTZaQ2FSYlN5QlJsVGhRbE9iNXRfQUhuYmZ6VHJJb2MxdDZiZXlabXZXdTZsdXFZMVRodkVOOXNlLW16WUJTSHoyNlFGUw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cardiovascular</span>
@@ -59,13 +69,13 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2
 
 ---
 
-### [Lancet Study Finds 4 in 10 Indians Have Fatty Liver Disease - India News Network](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1BXdXRwQnhhNmxiSkYxT2YxLXliUl9TeGhpR0VVYzEtQzlqa1VQSzZ4M1lYUjNxalpSZE9PV3RRSVgyZFBKR1VNa29WSkN3U2RObFlmbHVUcTBnYkZrc1BpTVNzd3ZvaXNLMi1GbXlIQU92eXhUTWNHS2N1ekRYNV9uaWFRZXZHcGhJNmZiWGUyejRCVUNoVnJnZ2RCUnZncjVF?oc=5)
+### [Nutritionist warns people to cut back on these 4 foods to protect their heart: 'silent killers' - The News International](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbFJCZmNTT0tFcXkzdEJYRGd2OVZzWm1IYWk2a0d2bU53aXEwQkEzQXZwU1hxaG54M21ORDJTNVVXaVBYbjJiS1NTY2EyT2J2cHpwS3FtM1BXQUM5Yk9XSlN6TkhPNThmTzhsYkdKZHpNeksxY1BPb2I4QkFBVnBNRHJIenpuRzNmd0pyZ19ZZmpob3dza1R3Xy1VWmlfUTdDbnlXREt3eDdQbFFRNnFRTGNZS2pNeGtja0pSUGk0bTFPS1dfUmsxMkxwYnF0MEHSAcsBQVVfeXFMTTVUeXplUXVmSTRxb29hUEFsdHpJLURSVmZuUExXZVpOdHo5bVJqTUxJaDVMVVpTZV9IdVhNYVpsMXZUcUR1QThZeWNrWWZhM2o2SkV5Z3F0MzRhUE8xUDlNMnpUa3FDci1waHc3eTNaMlNuQ1ZpR0hGdkdJXzh5R3c3YmduLUk2YzFueWFRQ3lmSnQ0ZDU3MkVDd3pGYnRBamZnd3Ffamwxc0ljM0pmRjNuRVZUdXNuczlHSVBZcW9yMzJSek8wYmp0aU0?oc=5)
 
 2026-12-19 <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
-Source: [India News Network](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1BXdXRwQnhhNmxiSkYxT2YxLXliUl9TeGhpR0VVYzEtQzlqa1VQSzZ4M1lYUjNxalpSZE9PV3RRSVgyZFBKR1VNa29WSkN3U2RObFlmbHVUcTBnYkZrc1BpTVNzd3ZvaXNLMi1GbXlIQU92eXhUTWNHS2N1ekRYNV9uaWFRZXZHcGhJNmZiWGUyejRCVUNoVnJnZ2RCUnZncjVF?oc=5)
+Source: [The News International](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbFJCZmNTT0tFcXkzdEJYRGd2OVZzWm1IYWk2a0d2bU53aXEwQkEzQXZwU1hxaG54M21ORDJTNVVXaVBYbjJiS1NTY2EyT2J2cHpwS3FtM1BXQUM5Yk9XSlN6TkhPNThmTzhsYkdKZHpNeksxY1BPb2I4QkFBVnBNRHJIenpuRzNmd0pyZ19ZZmpob3dza1R3Xy1VWmlfUTdDbnlXREt3eDdQbFFRNnFRTGNZS2pNeGtja0pSUGk0bTFPS1dfUmsxMkxwYnF0MEHSAcsBQVVfeXFMTTVUeXplUXVmSTRxb29hUEFsdHpJLURSVmZuUExXZVpOdHo5bVJqTUxJaDVMVVpTZV9IdVhNYVpsMXZUcUR1QThZeWNrWWZhM2o2SkV5Z3F0MzRhUE8xUDlNMnpUa3FDci1waHc3eTNaMlNuQ1ZpR0hGdkdJXzh5R3c3YmduLUk2YzFueWFRQ3lmSnQ0ZDU3MkVDd3pGYnRBamZnd3Ffamwxc0ljM0pmRjNuRVZUdXNuczlHSVBZcW9yMzJSek8wYmp0aU0?oc=5)
 
 ---
 
@@ -116,16 +126,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYza
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
----
-
-### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
 
 ---
 

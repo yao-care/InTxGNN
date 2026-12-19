@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 
 ## Related News (50)
 
+### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+---
+
+### [Systematic review of Food Insulin Index studies in people with type 2 diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
+
+---
+
 ### [Wearables Reveal Daily Glucose Variation in Type 2 Diabetes](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
 
 2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
+
+---
+
+### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
 
 ---
 
@@ -190,6 +220,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFZla19SZ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [UExpress](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FOXhodWI5c1BPM1UyT1dvU0NITUZoUkZwN3pkdDV0WFRjWTlhSVpxdlVxbUpMQ1pfMk1DZXdfVFR1LWtpbDdieXprUnluWUwzdzZCTTVTRnUzTHdRem5qd0RqZ2RJMVBTUEE?oc=5)
+
+---
+
+### [K-Celeb Lee Se Young Prioritizes Meals Over Dessert as Pre-Meal Sweets Can Affect Blood Sugar and Digestion](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWdldElkN1c3MEd5LUR4STRBN2FpUUtVZzYtUUlobFJPbHdWY1dTR2lwSmc4WmM1eGJFa1c5UmhUMFh4XzZFdWVuYnJ3MUhDOWtvYW9fSmtZVDA3M2NjdnFaUkRtZTN2RHVCb2ExVTE3ZGM1YXJFb196bTFKOFo1NmxhcTVwZ2QxV2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdWdldElkN1c3MEd5LUR4STRBN2FpUUtVZzYtUUlobFJPbHdWY1dTR2lwSmc4WmM1eGJFa1c5UmhUMFh4XzZFdWVuYnJ3MUhDOWtvYW9fSmtZVDA3M2NjdnFaUkRtZTN2RHVCb2ExVTE3ZGM1YXJFb196bTFKOFo1NmxhcTVwZ2QxV2c?oc=5)
 
 ---
 
@@ -453,16 +493,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xZUJrZGFy
 
 ---
 
-### [Lose the fat, build more muscle: Getting the most from GLP-1 medication | The Straits Times - newspaper](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1ZYcUVCN1pXOWc0a3pYQVRQZzJSeEdpVUE2T1Vhak9FN2Y1ZU9aN2pNTVNLc1BIbXRrOXZpVGFmcGM3RGk1YnlZNV8yNDFacDMxWjZjUEtlYl96YTcyRTIzWDUtUlE4djJjSkhJeDVyZUN0d0xIby1yT0lNYVFCZVF6YmxablBsUGo4S0pRU1dXZ3hJUnMybkJSNjZEazM3eG02NWlaZ3lDTjRRNGlROWdQMklSdmRRc3RSQUphSzd1RjEyZ0hn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1ZYcUVCN1pXOWc0a3pYQVRQZzJSeEdpVUE2T1Vhak9FN2Y1ZU9aN2pNTVNLc1BIbXRrOXZpVGFmcGM3RGk1YnlZNV8yNDFacDMxWjZjUEtlYl96YTcyRTIzWDUtUlE4djJjSkhJeDVyZUN0d0xIby1yT0lNYVFCZVF6YmxablBsUGo4S0pRU1dXZ3hJUnMybkJSNjZEazM3eG02NWlaZ3lDTjRRNGlROWdQMklSdmRRc3RSQUphSzd1RjEyZ0hn?oc=5)
-
----
-
 ### [Seongdong-gu Expands Hypertension and Diabetes Medical Expense Support to All Ages, Up to KRW 80,000 a Year](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
 
 2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
@@ -510,36 +540,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0T
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
-
----
-
-### [Diabetes can threaten your eyesight: 10.1 crore Indians are diabetic, 7 warning signs you should not ignore - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNalZ0UjZkTVhlXzJ2SFNkbWtUSVFMMnR3Z0xvSVg2NUN2elVQNzhHYlZUQzJGa3M0VlRzZ0VtY2hPUGRmRmtTYW5BVFRnNnVjRzhGOUpDWHZTNTItd3hKT3luN0hzQWxqMy0tX1hPUHBTWFk5dXI2SUdCT3dwZlYwMmc0MVdobU5QeVhKQnpMQjlTLVZEYTREVUdNLWR5OFN3NUNYNFNER0xzZVdtSWpHV3p4ZEXSAboBQVVfeXFMTm56ZE9MZERCRjZISVg2aTRFV2NyZTROTmdLWERkazVwVERNN2htaGUtNVNZWEdPMnJFZktyS3VSQXdXSE5rZ0dyU1VyTnk0S3RmVklsRlpWbXFYNlMzdFowMGFZSWdqY0ZvZWdaTzVTbjlBZlAyZDl0WlVwQ3ZUYW5zRU9MMlpaZXo3UDNyd2NlNUYzc21FX21RcnJtcFhjNkt5cW9nUWFMZHJ4dURsdEF5TVdMV2QyY2FB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNalZ0UjZkTVhlXzJ2SFNkbWtUSVFMMnR3Z0xvSVg2NUN2elVQNzhHYlZUQzJGa3M0VlRzZ0VtY2hPUGRmRmtTYW5BVFRnNnVjRzhGOUpDWHZTNTItd3hKT3luN0hzQWxqMy0tX1hPUHBTWFk5dXI2SUdCT3dwZlYwMmc0MVdobU5QeVhKQnpMQjlTLVZEYTREVUdNLWR5OFN3NUNYNFNER0xzZVdtSWpHV3p4ZEXSAboBQVVfeXFMTm56ZE9MZERCRjZISVg2aTRFV2NyZTROTmdLWERkazVwVERNN2htaGUtNVNZWEdPMnJFZktyS3VSQXdXSE5rZ0dyU1VyTnk0S3RmVklsRlpWbXFYNlMzdFowMGFZSWdqY0ZvZWdaTzVTbjlBZlAyZDl0WlVwQ3ZUYW5zRU9MMlpaZXo3UDNyd2NlNUYzc21FX21RcnJtcFhjNkt5cW9nUWFMZHJ4dURsdEF5TVdMV2QyY2FB?oc=5)
-
----
-
-### [US FDA approves Lilly’s oral GLP-1 Foundayo for type 2 diabetes](https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjZscHllMWo5M1hHNFZIM05oYVhuWWJxUlhua09fOTRuSGFxQzh3a0NNaDAzd0pxelFVek9hUkZlelJVUzB6YXVSRGZfMEY3R09yVmpBeUJIX3ZIMi1OX014R1ExN1lHZzdqUzJXZV85ZmxPM1RIdkJQb0tSdW9fUQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjZscHllMWo5M1hHNFZIM05oYVhuWWJxUlhua09fOTRuSGFxQzh3a0NNaDAzd0pxelFVek9hUkZlelJVUzB6YXVSRGZfMEY3R09yVmpBeUJIX3ZIMi1OX014R1ExN1lHZzdqUzJXZV85ZmxPM1RIdkJQb0tSdW9fUQ?oc=5)
-
----
-
-### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
 
 ---
 

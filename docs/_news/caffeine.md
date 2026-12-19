@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Indigestion: Simple Changes to Alcohol, Caffeine and Sleeping Position Can Bring Relief - upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Caffeine</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
+
+Source: [upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+---
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 

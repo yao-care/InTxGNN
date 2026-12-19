@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [AI-Assisted Ultrasound Not Non-Inferior to MRI in Detecting Prostate Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
 
@@ -76,6 +76,16 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjhJYlNlRz
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5)
+
+---
+
+### [Bengaluru doctors urge men with family history of prostate cancer to consider PSA test from 45 and every - The Times of India](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcG4xZUJ0NmwwV2NyQ1gwcm1UclJTclNsazBTbjVsNV9OTE50SkZGMzlJaGVFSU5LNTdac0x0Nzc1Z0RZSDZKT0tBV01zNUVyUDdNM0sxamxla2pOU2k5TlpmN2l4RGNNMEtqWDNub0ZQYjdKeFhVNldmZmFqSFdGaDZyNy0zSl9SRmtQVGMzbUM1ZlhpcHZjZWhZbFJiU0o5WXVlVXBqN1hwMlVwUVRCWW9FZ0FWXzJ6MWpyNHI1cjliMlNEelU0R3VodDVQczhpdFZSZGV0cGYwaDZqdmk4SXp5cVVmZ2taaVRaVm1uMnZxdUxwanlVaW5qdWdtLWNUZ1VxWDJqbnFVRjJabm5pcDFWQldkVXIxX0dCVTJzWkFvNWJvTEJReWp5cTQwLW56U2dENjJfWkFFNHgzQmdrX2c2bWJsMDlDS3JnMlZkRE16QTlhNE1Wc3pPRXlmMWR2WVRWT2hTRUpIRmVUQk1IMWwxT0xUYnhtNm55a3pRaGFlLWE4SUxZMzB30gGPA0FVX3lxTE8zbmNPVEM5cFNSOThIS1BLaWxxVjBOV1c1cmI2RV9ueGR0UG8xY3plUzZidTU1T2NMdUVZNlJZNlBYSmtXWkUxVWdEQ3M0Z1ZQSl90OWxCVjlmNjVTYndGaTZCaFlUZ3k4ZTVGT3hkMHZ3T0FUOXpBUlc2ZHJJbGJzWHhIRFVqYldYak02SzFEN28wZmJYcnRGdVRIR25DazNjRHFCMVhkdFBxcUd1dEpmM3U1blBzM3ctNHBsMmRDeVVwUldPaHJsQ0pnME5CbEJjdWcyMTlJOVB3OG4zWkNYWV93eTk5bkh6d1NnTHVKQS1TUDJwSjJCUVhteng4VzkwNVl0dm91SmVEU0dMUWp3alIxbTNGSlNLck12VENxaEhJUmFZdUUtd210SHYxX2kzLThfM1hTUENmckwya1c3dnhpUmVzRFA4RkJjVVVNTFNmV3dES3Yzd2JYcFFQQTdRdkVJcFZ0V1RZSFllV21jREctQ0F0S3FVNFVReWNQNUdFN216NVVadlVZTDhXVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiigNBVV95cUxPcG4xZUJ0NmwwV2NyQ1gwcm1UclJTclNsazBTbjVsNV9OTE50SkZGMzlJaGVFSU5LNTdac0x0Nzc1Z0RZSDZKT0tBV01zNUVyUDdNM0sxamxla2pOU2k5TlpmN2l4RGNNMEtqWDNub0ZQYjdKeFhVNldmZmFqSFdGaDZyNy0zSl9SRmtQVGMzbUM1ZlhpcHZjZWhZbFJiU0o5WXVlVXBqN1hwMlVwUVRCWW9FZ0FWXzJ6MWpyNHI1cjliMlNEelU0R3VodDVQczhpdFZSZGV0cGYwaDZqdmk4SXp5cVVmZ2taaVRaVm1uMnZxdUxwanlVaW5qdWdtLWNUZ1VxWDJqbnFVRjJabm5pcDFWQldkVXIxX0dCVTJzWkFvNWJvTEJReWp5cTQwLW56U2dENjJfWkFFNHgzQmdrX2c2bWJsMDlDS3JnMlZkRE16QTlhNE1Wc3pPRXlmMWR2WVRWT2hTRUpIRmVUQk1IMWwxT0xUYnhtNm55a3pRaGFlLWE4SUxZMzB30gGPA0FVX3lxTE8zbmNPVEM5cFNSOThIS1BLaWxxVjBOV1c1cmI2RV9ueGR0UG8xY3plUzZidTU1T2NMdUVZNlJZNlBYSmtXWkUxVWdEQ3M0Z1ZQSl90OWxCVjlmNjVTYndGaTZCaFlUZ3k4ZTVGT3hkMHZ3T0FUOXpBUlc2ZHJJbGJzWHhIRFVqYldYak02SzFEN28wZmJYcnRGdVRIR25DazNjRHFCMVhkdFBxcUd1dEpmM3U1blBzM3ctNHBsMmRDeVVwUldPaHJsQ0pnME5CbEJjdWcyMTlJOVB3OG4zWkNYWV93eTk5bkh6d1NnTHVKQS1TUDJwSjJCUVhteng4VzkwNVl0dm91SmVEU0dMUWp3alIxbTNGSlNLck12VENxaEhJUmFZdUUtd210SHYxX2kzLThfM1hTUENmckwya1c3dnhpUmVzRFA4RkJjVVVNTFNmV3dES3Yzd2JYcFFQQTdRdkVJcFZ0V1RZSFllV21jREctQ0F0S3FVNFVReWNQNUdFN216NVVadlVZTDhXVQ?oc=5)
 
 ---
 

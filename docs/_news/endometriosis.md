@@ -3,9 +3,9 @@ layout: default
 title: "endometriosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endometriosis. 5 articles, 4 related drugs."
+description: "Health news about endometriosis. 6 articles, 4 related drugs."
 permalink: /news/endometriosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # endometriosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about endometriosis?">
-<strong>endometriosis</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<strong>endometriosis</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “endometriosis” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
 
 ### [Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system - Medical Xpress](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXo1aFpIRllxbE9od0psaXQzVVk4M1JWRkRWdFE4WTZQMXlpRV9WcU0tOXNSaFlEdTZZMW9FZVlWNFN4T3RfQUxubGRONEFrQUx4WGdab3NPaHp6a2hPTW1JMXRmMTVqam5GWUo4X0Z2eE9JNTNhUHNoRmN1ZnU5c3lDRnlNSGdnZHlvRDYwSk5ZVlpjcjlV?oc=5)
 
