@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Trabectedin News
@@ -34,6 +34,36 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 </div>
 
 ## Related News (50)
+
+### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
+
+---
+
+### [Anixa CAR-T patient shows stable disease after 90 days in ovarian cancer trial](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0RHdlhtZ0dCc1VybXNWaTJjczhzWUZpLVVyOWNQcUdUYnFBQ2R3WENEem16dkVIVXc5STZaS3hnZF9IWWxrdkl5ZXZGX0MtWHlnTUtIVWxOa3Y2cGVTQl92eGZtazlnY1l5S3Y3czBXUjFtRlk2aEhheUxPX1NBbHBwbFg5TzZLNnpDdlJFM0FwZGthRGF1c0ExVTVJRElydHBGNllESTNFdlp1WFVmREFncGN6TWJaMklfVFlCbS0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0RHdlhtZ0dCc1VybXNWaTJjczhzWUZpLVVyOWNQcUdUYnFBQ2R3WENEem16dkVIVXc5STZaS3hnZF9IWWxrdkl5ZXZGX0MtWHlnTUtIVWxOa3Y2cGVTQl92eGZtazlnY1l5S3Y3czBXUjFtRlk2aEhheUxPX1NBbHBwbFg5TzZLNnpDdlJFM0FwZGthRGF1c0ExVTVJRElydHBGNllESTNFdlp1WFVmREFncGN6TWJaMklfVFlCbS0?oc=5)
+
+---
+
+### [BeOne’s Ovarian Cancer Study Reaches Completion: What Investors Need to Know](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
+
+---
 
 ### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
 
@@ -502,36 +532,6 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [SussexWorld](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaFZGWmZsbWNDSF9vTXFNYnEyeGxnZW5QOHZlMF84aHJPd2lMcDMxbWUtMGZyZzh5N19iNjU2RnMzSi1BT2Z1Y28wQjZpS1JYTU5sbmlTcHhlT0tLUlRURUd5akxrZXBvSUV1RmNPWTdDamFaNmxEQVE5X2g5U2FEM2V0bVA5Z2hOR3BEdHg2WnRIOC03c0dJSXdpTzhYd2ozSVNYY1JOV3FNMjAwZjc2VjZKOFZmbkhWMW9ZbnRzVEk5OENkU1RSalRFTQ?oc=5)
-
----
-
-### [Expansion of the Epithelial Ovarian Cancer Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFNYYXN1ZDBvTkYyd0pCdkowaVh6S0tRSUlDX29fMTlSa3NldXdEazVYZW5XbGNRNmVfQ25aV2lkcVotem5DOEluM0lxZHY0ZVU0RVhfWWMyMVlKaGNFa3hIRUU5WEtEUnFIQWNZM1I1dzRNeTlZZjM5V3JGalpLMm5tdVUxZkFKU0pIZ0wtSms5NEZFUE5R?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFNYYXN1ZDBvTkYyd0pCdkowaVh6S0tRSUlDX29fMTlSa3NldXdEazVYZW5XbGNRNmVfQ25aV2lkcVotem5DOEluM0lxZHY0ZVU0RVhfWWMyMVlKaGNFa3hIRUU5WEtEUnFIQWNZM1I1dzRNeTlZZjM5V3JGalpLMm5tdVUxZkFKU0pIZ0wtSms5NEZFUE5R?oc=5)
-
----
-
-### [Why CLEO Diagnostics (ASX:COV) is in focus as its ovarian cancer blood test nears US clinical validation](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSzE0YVhmbVJiWGpFUDVOMUFwOWhtbUdOUzd4SWlfMUxfbzhuUmZNeXJqdnUwZ2ZnOEx3MTdGN29sUlkxLVBUU21EaGlsMGsyU3doS3BjWUYtb2hZY0pweHY2cm93cVBrZ1N6YlV0OFh3NDZBMXRiTUxxY2ZHMlVYaGE4eHpTRlJSNDd3bUFQLUFRa04waTVYelViTnZYdk5uVjgtM2ZlVUZxYnljWlh6cG92d1d0LVlDc0IzUmJYV0dvMk53S0ptNkphaWFHQnkzNm42WFkxOA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSzE0YVhmbVJiWGpFUDVOMUFwOWhtbUdOUzd4SWlfMUxfbzhuUmZNeXJqdnUwZ2ZnOEx3MTdGN29sUlkxLVBUU21EaGlsMGsyU3doS3BjWUYtb2hZY0pweHY2cm93cVBrZ1N6YlV0OFh3NDZBMXRiTUxxY2ZHMlVYaGE4eHpTRlJSNDd3bUFQLUFRa04waTVYelViTnZYdk5uVjgtM2ZlVUZxYnljWlh6cG92d1d0LVlDc0IzUmJYV0dvMk53S0ptNkphaWFHQnkzNm42WFkxOA?oc=5)
-
----
-
-### [Night shifts and breast cancer risk: new study finds no link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0J0SmRMTVBjNG13M2NYRjQ3WF9fS0FWa2RhcGUtWnphazQ3TnEtMFYybDZLdWdsMUZkN3dTZjJGNm54YVY4QTJXZ2Q3bjdnQkI1bVBYc1YwLVZZZnVpY1JaRG5fZUJ1MEk2ZmhLX3JxZTBHb0s2RjlNQWxHUm0xOU91RnhCb3lBM1FV?oc=5)
 
 ---
 

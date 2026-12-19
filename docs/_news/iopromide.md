@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Iopromide News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 </div>
 
 ## Related News (50)
+
+### [Scientists regrow knee cartilage offering new osteoarthritis therapy for the elderly | Business Mirror - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
+
+---
+
+### [Study finds decline in daily steps may signal knee osteoarthritis months before clinical diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXBDNzVOVmZTV25MT2J6NDZ2M1Y3VjIzdy0zUGQ4UFZoa0t3OElFQmI3Z1k1NFFfdjUzN2NIMy1kT0RtY2ppOUg3TFJtelYzcDlHYTdfd0s5clNBOV9NVm03c3B6UGphUnUtUVpmODdqU29MSDhjbzRzLTRZU19tdEE0MUp1c3RfTVRVdA?oc=5)
+
+---
+
+### [Review proposes an autophagy-linked cell-death cycle in osteoarthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+---
+
+### [Osteoarthritis Review Maps Complement’s Two-Sided Role in Joint Damage](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+---
 
 ### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxO
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
----
-
-### [LA28's ultimate races: Noah Lyles, Julien Alfred, Gout Gout, Melissa Jefferson-Wooden, Letsile Tebogo and Sha'Carri Richardson set for epic sprint showdowns](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
----
-
-### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
-2026-12-09 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
----
-
-### [Monte Rosa Therapeutics stock backed by H.C. Wainwright on gout trial progress - Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
 
 ---
 

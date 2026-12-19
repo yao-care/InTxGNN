@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hyaluronidase. 10 predicted indications."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Hyaluronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Hyaluronidase?">
-<strong>Hyaluronidase</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Hyaluronidase</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Study Looks at Prevalence of Diabetic Retinopathy Assessment - Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFB0dXFORVBTdFAweVJyMHpqVE4xVEp0bkVyaU9ieVZ1MDJSUTQ4cEw4OExuMTNERmlIT1ZPMk4xOVBXRnY3WUdOSklYZ0pfQUcyRjI5MkNKZkRlU1RUczlwYk9mY2ctXy1TUkZCc19kMnE2ZElNVTJIbUw0Q1FVcEg0elhTRGYyM1FMaFJ6RERBNHBNT0g0Y3JGQl9zOHRsVkhrQWNRZTVhUQ?oc=5)
 
@@ -201,16 +201,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmU
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
-
----
-
-### [Associations between circulating neuregulin 4 and diabetic retinopathy in patients with type 2 diabetes mellitus: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
-
-2026-11-19 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE02RkR0YVdnR1N5SGJVWE1HdDlUWk9Cc0Vqel9MSlpUNzE5Z0JzM1BfOUxjdG13R2c5bnhxTDI2UGI0X252N3J5b09ZRDJBZjhHTTJZY21Ma2NBNDNnYzE0?oc=5)
 
 ---
 

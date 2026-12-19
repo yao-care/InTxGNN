@@ -3,9 +3,9 @@ layout: default
 title: "eye pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye pressure (glaucoma). 26 articles, 4 related drugs."
+description: "Health news about eye pressure (glaucoma). 31 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # eye pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about eye pressure (glaucoma)?">
-<strong>eye pressure (glaucoma)</strong> currently has <strong>26 news articles</strong> and 4 related drugs.
+<strong>eye pressure (glaucoma)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,21 @@ This page brings together the latest health news about “eye pressure” and li
 </ul>
 </div>
 
-## Related News (26)
+## Related News (31)
 
 ### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
 2026-12-17
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
+
+---
+
+### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
+
+2026-12-17
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
 
 ---
 
@@ -66,11 +74,43 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZk
 
 ---
 
+### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+2026-12-16
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+---
+
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+---
+
+### [The Year in Glaucoma: 150 Rapid-fire Tips - Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+2026-12-15
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTN1U2xaR0JacGtna2YtT2ZSOGtqOTBqbjl0Nl9sSVQyZE9DSkk4cFp4b2taWHlwczQ2YTB1RXBxcFVwX3Nnc2hCY183NUhuNGhKTndyUmFqUXRRbXE1anlpWU5nNV9xMHpBVXc0MHcxb3M1elRrT0c3cUQ5VlI2eGdBaHE0MFFq?oc=5)
+
+---
+
+### [Continued Myopic Shift in Adulthood Linked to Higher Glaucoma Risk - Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+2026-12-14
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUM4TDdoSWpPajYtRVFmTlNweUFDOUxmektBX19xY2ZCZ2l5ZEpqcDRxbUNUZHNRUVlHOHlPNXk1Q3M1ZDNwNkN1YW44T2RMbEFHaGRWTmt3QW5rT0hCemVXQ0NVVzRTdThFSkVJXzhUY0dGdzBZZ2JoelpiOGNsOHdRalNpUFhvZm96aURlbERja3FlaGtoWUE1aWlFVllhQWo3X3NTS3B4TUk3Q3FJTWtLYw?oc=5)
+
+---
+
+### [About 5 Extra Grams of Nuts a Day Was Tied to a Reduction in Glaucoma Odds Comparable to 94 Grams More Vegetables in a Study of 5,613 Dutch Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
 
 ---
 

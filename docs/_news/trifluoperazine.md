@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trifluoperazine. 1 predicted indications."
 permalink: /news/trifluoperazine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Trifluoperazine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Trifluoperazine with the lat
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZB
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Schizophrenia was never just a brain disease](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
 
 ---
 

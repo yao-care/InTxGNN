@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sugar (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (diabetes mellitus). 50 articles, 9 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# sugar (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sugar (diabetes mellitus)?">
-<strong>sugar (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,11 +38,27 @@ This page brings together the latest health news about “sugar” and lists the
 
 ## Related News (50)
 
+### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+2026-12-18
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
+
+---
+
 ### [Cold weather and rising air pollution can affect your heart, lungs and blood sugar; doctors explain health risks and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
 
 2026-12-18
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
+
+---
+
+### [Male Infertility Warning: Men face higher risk of cancer, heart disease and early death, study finds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
+
+2026-12-18
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
 
 ---
 
@@ -150,11 +166,11 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBP
 
 ---
 
-### [Male infertility may be an early warning sign of other health problems](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTd2ZnJnRzB3OWdRNFNLd3hOby1OaU9XVFZKbGxJTDNadEdtdzZCYUFaQzNESkI4WDJfckpsWHY1eUNJTGhCZEtNYWJDeGJ1bTEtcTJMOU1KeWUwSlVtdDgxLW9vWkdRRURFTDVncTg1QWxEOExuaG5RVGM1bXRVNGlqWlh6T0VJLW1sVXM1ejhRMXRhZTQwS2NhdlE2NVRTLXF5cTQ2NmZTRUh0U3ItX2Y5azdRQlNlMGc?oc=5)
+### [Severe Diabetic Ketoacidosis Revealing New-Onset Type 1 Diabetes in an 83-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
 
 2026-12-17
 
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTd2ZnJnRzB3OWdRNFNLd3hOby1OaU9XVFZKbGxJTDNadEdtdzZCYUFaQzNESkI4WDJfckpsWHY1eUNJTGhCZEtNYWJDeGJ1bTEtcTJMOU1KeWUwSlVtdDgxLW9vWkdRRURFTDVncTg1QWxEOExuaG5RVGM1bXRVNGlqWlh6T0VJLW1sVXM1ejhRMXRhZTQwS2NhdlE2NVRTLXF5cTQ2NmZTRUh0U3ItX2Y5azdRQlNlMGc?oc=5)
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
 
 ---
 
@@ -342,6 +358,14 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0T
 
 ---
 
+### [Beating the winter blues | Financial Express Delhi - newspaper](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
+
+2026-12-13
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
+
+---
+
 ### [Diabetes can threaten your eyesight: 10.1 crore Indians are diabetic, 7 warning signs you should not ignore - Bhaskar English](https://news.google.com/rss/articles/CBMitAFBVV95cUxNalZ0UjZkTVhlXzJ2SFNkbWtUSVFMMnR3Z0xvSVg2NUN2elVQNzhHYlZUQzJGa3M0VlRzZ0VtY2hPUGRmRmtTYW5BVFRnNnVjRzhGOUpDWHZTNTItd3hKT3luN0hzQWxqMy0tX1hPUHBTWFk5dXI2SUdCT3dwZlYwMmc0MVdobU5QeVhKQnpMQjlTLVZEYTREVUdNLWR5OFN3NUNYNFNER0xzZVdtSWpHV3p4ZEXSAboBQVVfeXFMTm56ZE9MZERCRjZISVg2aTRFV2NyZTROTmdLWERkazVwVERNN2htaGUtNVNZWEdPMnJFZktyS3VSQXdXSE5rZ0dyU1VyTnk0S3RmVklsRlpWbXFYNlMzdFowMGFZSWdqY0ZvZWdaTzVTbjlBZlAyZDl0WlVwQ3ZUYW5zRU9MMlpaZXo3UDNyd2NlNUYzc21FX21RcnJtcFhjNkt5cW9nUWFMZHJ4dURsdEF5TVdMV2QyY2FB?oc=5)
 
 2026-12-12
@@ -411,30 +435,6 @@ Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFI
 2026-12-11
 
 Source: [Diabetes Research & Wellness Foundation](https://news.google.com/rss/articles/CBMiogFBVV95cUxNenN3S1pDY0NJVkk1UWd6V2xpanVoRGc0LUhtMUVmaEZUN08tRnF3cHBHTlRWaUZYck5JRExOWVpVT2JaNE93TXo0RDE0czQ5X05uV3p0b1kwcDNkdG52QmhSLWFYUjNiN2JCZE9HQnRkTFdlanFwNHlBRDljdXFMLU9zdlp6QlJsUURzbm5RM3c2TVpfVG84dGZxZFlCRHdHa3c?oc=5)
-
----
-
-### [More Grace, Less Pressure: Lydia Brian’s 2027 Goals With Type 1 Diabetes - Beyond Type 1](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Qc3c0THJqMHpvMkdfM1NGc2Frc1J1Umtrd3J2cTZJU25wejZBV2RESFVSWWFtLVZpZG91MUNtU3R0QmtGbFFGam43VDhwU2prNFJqVE0xdEh0YkZ0bTh5WDR3?oc=5)
-
-2026-12-11
-
-Source: [Beyond Type 1](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Qc3c0THJqMHpvMkdfM1NGc2Frc1J1Umtrd3J2cTZJU25wejZBV2RESFVSWWFtLVZpZG91MUNtU3R0QmtGbFFGam43VDhwU2prNFJqVE0xdEh0YkZ0bTh5WDR3?oc=5)
-
----
-
-### [San Diego State research finds one minute spent walking up and down stairs can reduce blood sugar spikes](https://news.google.com/rss/articles/CBMiigFBVV95cUxObXhDbFpjVGlNRTJ5Sy10RGhyQy12d2ZGTkdUbU5BZ1JMaWN3YmdtMk5KT2RjTDEtdVkxSU5KbGZVR19VUXZZc0pka1c4akZfdmhTdTJuWV9VbFB6ekhmenQxY29WNFo1ek9obER5dFR1elpzZG1kVl9DeUMxMmhrRTB3a1A1d3lQUWc?oc=5)
-
-2026-12-11
-
-Source: [KCRA](https://news.google.com/rss/articles/CBMiigFBVV95cUxObXhDbFpjVGlNRTJ5Sy10RGhyQy12d2ZGTkdUbU5BZ1JMaWN3YmdtMk5KT2RjTDEtdVkxSU5KbGZVR19VUXZZc0pka1c4akZfdmhTdTJuWV9VbFB6ekhmenQxY29WNFo1ek9obER5dFR1elpzZG1kVl9DeUMxMmhrRTB3a1A1d3lQUWc?oc=5)
-
----
-
-### [Mental Disorders Linked to Worse Outcomes in Diabetes](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
-
-2026-12-11
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
 
 ---
 

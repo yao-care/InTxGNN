@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # heart attack (myocardial infarction) News
@@ -149,6 +149,14 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd0U5WDBtS
 2026-12-13
 
 Source: [Techno-Science](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJFWFhXUWtPWENMVkZpYksxZFRGb1BlMXk1Z0cwSS13LXMtUF9seHY0WjMzcFlkX1YxZm1wQVdwUHRBSGhfaG5zLVMxTUE0bk40cjFray1BYXVNSGZoamZYMGR0eHNRbEFCcGxRRTZUTTFzUUpVdElnOFJBemg3WWYtWlNZYjR6SS1Daw?oc=5)
+
+---
+
+### [Beating the winter blues | Financial Express Delhi - newspaper](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
+
+2026-12-13
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 2026-12-04
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
-
----
-
-### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
-2026-12-04
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
 
 ---
 

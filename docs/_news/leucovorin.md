@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leucovorin. 2 predicted indications."
 permalink: /news/leucovorin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Leucovorin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
@@ -413,16 +413,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjR
 <span class="news-basis">Link: “anemia” → original (approved) indication</span>
 
 Source: [NENow.in](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
----
-
-### [ASH Issues New 2026 Guidelines for Diagnosis of Iron Deficiency - Medical Dialogues](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE1kSG9ERHVZU2pEZGFGNzBpY3FzOGx6bWVqa0VnT2ZEMnVRRW1UNFJYSUp2a0JaQlFTanJiQlJiQ1NyaVlySFRuR21UZlJrUDRyd2kwVWJzWml2eDRQcDFqQ202eFFCUmxUUm9XbUw2TnI1eXNOVlc0NC1MWEhKYzRsQk1tWkF0TGk2QzJSWk9vV2U5UU9xUFc5S01PT0loRk93ODFaVzV2elZVMlExRThiSUc2Qjk1X0HSAb8BQVVfeXFMUF84WUVSOUdlbFNiRi1CZEV2RExqS2ZUSmQwN2lZWjhQZXI3eU9rUDhPZXppbHZZaHJ1UkdGNmk5dmoxY2h5bGh5eUhzdnpMRTc4ZjZnVS13ZlhpTGlBWTU5a3pXeHBGcFdzdTZ4MFV0RFpLWGJZZnlUNmlBbHRjUmVLemIzbUtrUjZ5MXFWTF8xRUc2NlIzNkVkaVFKLXY3SzlIMW1MTUdmaVF3QWY4Wl9zdnVacWd6ZFAzX1NrRXc?oc=5)
-
-2026-11-19 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE1kSG9ERHVZU2pEZGFGNzBpY3FzOGx6bWVqa0VnT2ZEMnVRRW1UNFJYSUp2a0JaQlFTanJiQlJiQ1NyaVlySFRuR21UZlJrUDRyd2kwVWJzWml2eDRQcDFqQ202eFFCUmxUUm9XbUw2TnI1eXNOVlc0NC1MWEhKYzRsQk1tWkF0TGk2QzJSWk9vV2U5UU9xUFc5S01PT0loRk93ODFaVzV2elZVMlExRThiSUc2Qjk1X0HSAb8BQVVfeXFMUF84WUVSOUdlbFNiRi1CZEV2RExqS2ZUSmQwN2lZWjhQZXI3eU9rUDhPZXppbHZZaHJ1UkdGNmk5dmoxY2h5bGh5eUhzdnpMRTc4ZjZnVS13ZlhpTGlBWTU5a3pXeHBGcFdzdTZ4MFV0RFpLWGJZZnlUNmlBbHRjUmVLemIzbUtrUjZ5MXFWTF8xRUc2NlIzNkVkaVFKLXY3SzlIMW1MTUdmaVF3QWY4Wl9zdnVacWd6ZFAzX1NrRXc?oc=5)
 
 ---
 

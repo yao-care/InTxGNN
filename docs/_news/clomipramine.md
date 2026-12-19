@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Clomipramine News
@@ -59,6 +59,16 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0ty
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [The South First](https://news.google.com/rss/articles/CBMiywFBVV95cUxQU
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
 
 Source: [Rediff.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
-
----
-
-### [Dream journaling and anxiety: Psychiatrist explains who benefits, who should skip it and how to begin | Exclusive](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWN0NDNFc0sweEVmZUlCQjRCVmhZQm1BeXJ6NGJXMkc1NjBoM2YyeTJlcVpfd2gxZVRzc2hJY2RCRWhRem9NUjYzSlNiUTZfM01SR01SdnlvNHBCa3JQMy10TkkwbzU0U0JYUHZFZUtsaFZnOVFuWFQyUWNpODZFcG8wYk5UVlFaNnNnYlNXM2kzWTRGd2JGNklST0tNRFV2ZjF2SFVEb3ROQnYzUkVwQkVuN1E0azVyUng5UWVLaTh2b0ZobzdTeG5GaV9vUzk0TmpaeWlCMkZieHdUMDIwSnhxN0NzWUhTLXFfd3U5VE5iRFduVDNXUl9lbVc2TnhjZGNVc2N6WQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [MSN](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWN0NDNFc0sweEVmZUlCQjRCVmhZQm1BeXJ6NGJXMkc1NjBoM2YyeTJlcVpfd2gxZVRzc2hJY2RCRWhRem9NUjYzSlNiUTZfM01SR01SdnlvNHBCa3JQMy10TkkwbzU0U0JYUHZFZUtsaFZnOVFuWFQyUWNpODZFcG8wYk5UVlFaNnNnYlNXM2kzWTRGd2JGNklST0tNRFV2ZjF2SFVEb3ROQnYzUkVwQkVuN1E0azVyUng5UWVLaTh2b0ZobzdTeG5GaV9vUzk0TmpaeWlCMkZieHdUMDIwSnhxN0NzWUhTLXFfd3U5VE5iRFduVDNXUl9lbVc2TnhjZGNVc2N6WQ?oc=5)
 
 ---
 

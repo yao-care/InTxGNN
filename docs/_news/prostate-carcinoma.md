@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about prostate cancer (prostate carcinoma). 27 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “prostate cancer” and
 2026-12-18
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
+
+---
+
+### [Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
 
 ---
 
@@ -237,14 +245,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4
 2026-11-21
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25ncGc4NFJYXzEwOEpjaDFLcHJtU0VURVJJdmtHYjd2LTlwRnBDOGpKa3UxV3FpbFBaTnV1OWNRLTl5aHlwUDd2S0ttVUZ5enByQ29UVlZjU1V6dUh3cGdsSzdYbE1yTlB2MjRPNlN6LVBhYXBIRUcxOC10WUxRNlF2aU0xMlhRZ0Q5U2pVUFU5NlZ3?oc=5)
-
----
-
-### [New US prostate cancer guidelines put PSA testing back in focus: What should Indian men do? - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXI4dHZHZ2xxdjUyRlc2MmZQeEtyVUxxd0djNTF2UFRmS2QzVTJTRzQ4MjBEMksxMEM2NVl1cVE2M0psd3RQRFFEb3p1dUpJb1VVRjNBSDVjYzV2UHV2aDNCSDY0N2NMTzI0T3lZU3JsVEU0Uk15d1hFWEd4U2o5anNRcXlfaDZKV0hTMlljLUx4bm1OMzBKYjlfOUJlTGwwVm1yUVh5eTNkQUw2M1pLYXZzUGN4U2R2SWVRYVNGU2wtT0tRX0pmWHc2d9IB0gFBVV95cUxNNUdQSzdHTWZ5akVTRXF6QUtRaGptMTlpOGUtbnpFbUJCNmdlRDRSOUttQWh2dWtGWWpCUXVyN1JOd2tlcXRpRU9FeUlzQlRjTzBnZjI5RWNvdTlrSFRibmhGa3A4ekt0Y3FUX2UxTnZ1aHVKdndvbnpKX3pUUVY2OW5fNEQ3cVVZeThOV1d6MkF6THZOaWkxY29QNXRibEw2aGlRZERoOE9NODBER1EwYmFuRjlodUEtSUVycHJwaTZ1MWVYSjZacHNNeGpnNlFrYVE?oc=5)
-
-2026-11-19
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXI4dHZHZ2xxdjUyRlc2MmZQeEtyVUxxd0djNTF2UFRmS2QzVTJTRzQ4MjBEMksxMEM2NVl1cVE2M0psd3RQRFFEb3p1dUpJb1VVRjNBSDVjYzV2UHV2aDNCSDY0N2NMTzI0T3lZU3JsVEU0Uk15d1hFWEd4U2o5anNRcXlfaDZKV0hTMlljLUx4bm1OMzBKYjlfOUJlTGwwVm1yUVh5eTNkQUw2M1pLYXZzUGN4U2R2SWVRYVNGU2wtT0tRX0pmWHc2d9IB0gFBVV95cUxNNUdQSzdHTWZ5akVTRXF6QUtRaGptMTlpOGUtbnpFbUJCNmdlRDRSOUttQWh2dWtGWWpCUXVyN1JOd2tlcXRpRU9FeUlzQlRjTzBnZjI5RWNvdTlrSFRibmhGa3A4ekt0Y3FUX2UxTnZ1aHVKdndvbnpKX3pUUVY2OW5fNEQ3cVVZeThOV1d6MkF6THZOaWkxY29QNXRibEw2aGlRZERoOE9NODBER1EwYmFuRjlodUEtSUVycHJwaTZ1MWVYSjZacHNNeGpnNlFrYVE?oc=5)
 
 ---
 

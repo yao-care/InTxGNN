@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # paralysis (stroke) News
@@ -31,6 +31,86 @@ This page brings together the latest health news about “paralysis” and lists
 </div>
 
 ## Related News (50)
+
+### [Acute Ischemic Stroke Adjacent to a Developmental Venous Anomaly](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
+
+2026-12-19
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
+
+---
+
+### [Christmas Shopping Guide For Girls With Decision Paralysis - Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
+
+2026-12-18
+
+Source: [Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
+
+---
+
+### [After Two Years of Paralysis, Dennis Prager Just Gave AmericaFest a Moment to Remember](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGY3OVh3S251QTZwUjhvUlNOZnBoWjc2QTNlakNCYi01S1NTSmhYRW04VlM1OFhGeTlJQ0M1N1NneUV5RXo3YUhzeFI2U2otU0VRcWE3OHI0eXFmOXpJZnhTSm1RczJmM2dvellxdXBIVGNMUy1vQ2hCOEZHUlNvU2dVd3I4bUhzanM2VktiUHVCaFNwQUpNYlNCOVBDdjdfRkpNUHkxQXdrTUdvbkI1ZXlwdGhZY21JNWU5cHliNzJaQmhRVW94M3IyMDFzS3NYbjFUUg?oc=5)
+
+2026-12-18
+
+Source: [Townhall](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGY3OVh3S251QTZwUjhvUlNOZnBoWjc2QTNlakNCYi01S1NTSmhYRW04VlM1OFhGeTlJQ0M1N1NneUV5RXo3YUhzeFI2U2otU0VRcWE3OHI0eXFmOXpJZnhTSm1RczJmM2dvellxdXBIVGNMUy1vQ2hCOEZHUlNvU2dVd3I4bUhzanM2VktiUHVCaFNwQUpNYlNCOVBDdjdfRkpNUHkxQXdrTUdvbkI1ZXlwdGhZY21JNWU5cHliNzJaQmhRVW94M3IyMDFzS3NYbjFUUg?oc=5)
+
+---
+
+### [Opinion | Naftali Bennett only ever offered Israel paralysis](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEVFZ1Y1R2lQdGZNQnp3a3RXalVETVBVYmpFWlpYMGRrajBhd2x1VGQyaW9qYlNmUUhhQjRZRl90dE1sMDhZc2l3YTRhSm5hWHIyeVFram52OENSVUdlN1Z6NGswZFpLc3hmcUZ1TzU1UklBeGhpU0xyMXBiZEcyZGowNmNKakZvV25GV05Db2kwbkhzV3h3NldSLVRRQk1vNU52Uk9naHlzcV9FbDVpRnlXTzlHd2J6cTlBTi05aThBWjlnV3NmTHViVzEwc0RJOGJ1aHpRMF9MMHMzUmNsb0p1ZWtBZl94SHBYMmthYw?oc=5)
+
+2026-12-18
+
+Source: [Haaretz](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEVFZ1Y1R2lQdGZNQnp3a3RXalVETVBVYmpFWlpYMGRrajBhd2x1VGQyaW9qYlNmUUhhQjRZRl90dE1sMDhZc2l3YTRhSm5hWHIyeVFram52OENSVUdlN1Z6NGswZFpLc3hmcUZ1TzU1UklBeGhpU0xyMXBiZEcyZGowNmNKakZvV25GV05Db2kwbkhzV3h3NldSLVRRQk1vNU52Uk9naHlzcV9FbDVpRnlXTzlHd2J6cTlBTi05aThBWjlnV3NmTHViVzEwc0RJOGJ1aHpRMF9MMHMzUmNsb0p1ZWtBZl94SHBYMmthYw?oc=5)
+
+---
+
+### [Columbus Science Pub Presents: Moving Again: Brain-Computer Interfaces and Neurotechnologies After Paralysis - Columbus Underground](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSERMR2t4Z3JNajBnRWU5MFJKaERSYUZPbGxORHhpWUtnNVlFcGJXdVZlSU9DV0huTldNRUVGdkdZNFNXNjFXSG1YaXBwYWJveWFmVHpNem9ncUQwM2U1VHczNUNfdjYzRlFMdE5PTFNzSndxWTNGSElNZTdLaGRsbjZQSDd5ZEJJekhoOV8yUWdqZmh5UWd3cWZ1TXFCX2JEOG96ek03SUoxMUFEcGQyX2tuR0c5YmtDSzljN0JKdEZvTm8wbGdkXzJVaEVwdlp1WjNwR3VCc1hVM1QtNnBJ?oc=5)
+
+2026-12-18
+
+Source: [Columbus Underground](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSERMR2t4Z3JNajBnRWU5MFJKaERSYUZPbGxORHhpWUtnNVlFcGJXdVZlSU9DV0huTldNRUVGdkdZNFNXNjFXSG1YaXBwYWJveWFmVHpNem9ncUQwM2U1VHczNUNfdjYzRlFMdE5PTFNzSndxWTNGSElNZTdLaGRsbjZQSDd5ZEJJekhoOV8yUWdqZmh5UWd3cWZ1TXFCX2JEOG96ek03SUoxMUFEcGQyX2tuR0c5YmtDSzljN0JKdEZvTm8wbGdkXzJVaEVwdlp1WjNwR3VCc1hVM1QtNnBJ?oc=5)
+
+---
+
+### [AI bubble has burst, political paralysis could pressure markets, Peter Grandich says](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTWGt3cF9GdHZ3Z2l5TVdlcTJuSldGeDJ5MXkzMlFwNGY4a05nVXRUOUhEelo3NmVxYVVXSS1kbzZFQ3Z5SHlMcGZaZzRwcVJHZWdfVVQ5VmY?oc=5)
+
+2026-12-18
+
+Source: [www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTWGt3cF9GdHZ3Z2l5TVdlcTJuSldGeDJ5MXkzMlFwNGY4a05nVXRUOUhEelo3NmVxYVVXSS1kbzZFQ3Z5SHlMcGZaZzRwcVJHZWdfVVQ5VmY?oc=5)
+
+---
+
+### [Sleep Paralysis: When the Brain Wakes Up but the Body Stays Asleep](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWUzeHc4LW1rWGJpdVNKV2tSZEpsV3FyQVhZS1h3N2pKWDl6MVg5cnp3VWw3a3M1emxlVkgwM1I5ZmRYTDl2bG9TSTFmQmdpSVktdTRqU2gtRGg5VHhHSUhVeFBFZmF6ZXV4ZkpsMzZCLW5NUjBaMHVVN2tkWFV0TUxNX1g3VzRIeW5YVGxCVTVvOVFqYXNfakk2LUhaQlN4ZXhN?oc=5)
+
+2026-12-18
+
+Source: [JurnalPost](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWUzeHc4LW1rWGJpdVNKV2tSZEpsV3FyQVhZS1h3N2pKWDl6MVg5cnp3VWw3a3M1emxlVkgwM1I5ZmRYTDl2bG9TSTFmQmdpSVktdTRqU2gtRGg5VHhHSUhVeFBFZmF6ZXV4ZkpsMzZCLW5NUjBaMHVVN2tkWFV0TUxNX1g3VzRIeW5YVGxCVTVvOVFqYXNfakk2LUhaQlN4ZXhN?oc=5)
+
+---
+
+### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+---
+
+### [WhatsApp rumour of ‘paralysis cure’ sends patients haring to KEM - Mumbai Mirror](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUJpY1FEVmp6VVB4V2tnNXhWbXJERkRCWkIwN1g2ejR6YmZzWURCYWU0Z1JhNllaNVozbWttZTltVUZvS21CREx0Y0s1WUwtNlNJV0kxbTZzeUNCNVJvbkFsT3NQMFdHLWJTcW9GMUZKU1p6UWtMUEFGZDk3bDVPdkhubU1LVmFxcnVmXzF0OWpONDVYTk9XVEI3bjlzS3o4VjVGN3o5MjhuVzR3RW4xaA?oc=5)
+
+2026-12-17
+
+Source: [Mumbai Mirror](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUJpY1FEVmp6VVB4V2tnNXhWbXJERkRCWkIwN1g2ejR6YmZzWURCYWU0Z1JhNllaNVozbWttZTltVUZvS21CREx0Y0s1WUwtNlNJV0kxbTZzeUNCNVJvbkFsT3NQMFdHLWJTcW9GMUZKU1p6UWtMUEFGZDk3bDVPdkhubU1LVmFxcnVmXzF0OWpONDVYTk9XVEI3bjlzS3o4VjVGN3o5MjhuVzR3RW4xaA?oc=5)
+
+---
+
+### [Streamlined 12/17/2026: TV’s Biggest Trends Are Anime, Sports and Choice Paralysis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXdyR2dUUEg5U0lyVlJ1N0RUZEpmajVleEJHdkU4cjJuVEJzY0lmdDFSSWxjbkdJOE15LWloRHA0ZnI3U3g0NVk2XzdVRm9HNXRMamozM29jcl9GY2F1RExhSTNUU1gyZHZHaV9IMkZRSWpjSHRwdEE4elNlekcweUR2LUhnX0V0OHU4QXdpSWZUMHpZOFpoaEJXbGJyd3Q2WUVDbXRNa3c?oc=5)
+
+2026-12-17
+
+Source: [Cynopsis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXdyR2dUUEg5U0lyVlJ1N0RUZEpmajVleEJHdkU4cjJuVEJzY0lmdDFSSWxjbkdJOE15LWloRHA0ZnI3U3g0NVk2XzdVRm9HNXRMamozM29jcl9GY2F1RExhSTNUU1gyZHZHaV9IMkZRSWpjSHRwdEE4elNlekcweUR2LUhnX0V0OHU4QXdpSWZUMHpZOFpoaEJXbGJyd3Q2WUVDbXRNa3c?oc=5)
+
+---
 
 ### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
@@ -349,86 +429,6 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa
 2026-12-10
 
 Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
-
----
-
-### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
-
-2026-12-10
-
-Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
-
----
-
-### [Man Asked ChatGPT For Tech Support, AI Spotted Signs Of A Mini-Stroke Instead - NDTV Profit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOC1xTjh5NElFejJkNlFpd3g0M3h4ZEQ5RjVjR3NTakl6RHdHcU56Q0FsUXVhZ19UZEVYNWVESnBEWDl4ckpnSjF0QkVTTmUwOGd1UTAyX1diMjBJdzRoM3F1RHZCS0N4aVdhQVhjUXlmR0pEZGdzU3dpT1dPQXJiYjV6a1plaC12Y2h2cFM1ZHBQN0wxcTBVR0hrNkYwRDMtTVZuS1YyUnhzWVY4Mm8yOWdBZ0FjQm1NTEY2WjdfMkc?oc=5)
-
-2026-12-10
-
-Source: [NDTV Profit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOC1xTjh5NElFejJkNlFpd3g0M3h4ZEQ5RjVjR3NTakl6RHdHcU56Q0FsUXVhZ19UZEVYNWVESnBEWDl4ckpnSjF0QkVTTmUwOGd1UTAyX1diMjBJdzRoM3F1RHZCS0N4aVdhQVhjUXlmR0pEZGdzU3dpT1dPQXJiYjV6a1plaC12Y2h2cFM1ZHBQN0wxcTBVR0hrNkYwRDMtTVZuS1YyUnhzWVY4Mm8yOWdBZ0FjQm1NTEY2WjdfMkc?oc=5)
-
----
-
-### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
-2026-12-10
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [A man asked ChatGPT for help with his computer, and the chatbot noticed signs of a stroke](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZuZGhDYm9Vdy0xNVV1N2NNX3FEdml5WVhLY283dDNaN3A1TEtxcFk1aHZhVHJxaHB5U2QwT2hvME1weVZ4V0ttdmRmRzB2WGdqbkpjVVZLaEI0em8tNkVr0gFuQVVfeXFMTk5CREVQcWk4NWJqMWJjd0p1M0Q5clZVN2RfbXloUFNsbXV4LVd5dDNSbGR5cmlzbktpSEV1YzJ3LVg1eGRsZHZyaDFvTTI5NFNhMzJDQ19hejMzOURfLVd2d1ZnaTZwaVhlX1lxd1E?oc=5)
-
-2026-12-10
-
-Source: [Mezha](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZnNhblpzakZuZGhDYm9Vdy0xNVV1N2NNX3FEdml5WVhLY283dDNaN3A1TEtxcFk1aHZhVHJxaHB5U2QwT2hvME1weVZ4V0ttdmRmRzB2WGdqbkpjVVZLaEI0em8tNkVr0gFuQVVfeXFMTk5CREVQcWk4NWJqMWJjd0p1M0Q5clZVN2RfbXloUFNsbXV4LVd5dDNSbGR5cmlzbktpSEV1YzJ3LVg1eGRsZHZyaDFvTTI5NFNhMzJDQ19hejMzOURfLVd2d1ZnaTZwaVhlX1lxd1E?oc=5)
-
----
-
-### [Winter And Heart Health: Why Cold Weather Puts Extra Stress On The Heart And Who Is At Risk : Dr. Deepak Krishnamurthy, Director & Lead Consultant Cardiology, KIMS Hospitals, Mahadevapura, Bengaluru. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
-
-2026-12-10
-
-Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNT0V1OFBydFZ6NkI4aXVDME9LUk50ZlNIMlBGOVRjaDl1Ui1IMTlkNFNhclUwRGpZVkFHaklaUEE3c3IwY2J1azZwdno3eXlYS2tXWmxnNUtqTjFEYy1nQkxLSmxqMlNLeWhOTlJhemZCLTRxTFBzUTIxNW51VF9XSDJ4TnlFdjZRNE9fcUpNWm9tckJRQVJNSHJBU2k3WWNIbkp3Tlp5SGxPbTlvQVpmTEFKdkNSc0U1X3dMZWJGOGR3VVVMa2NDeUZ1N0V5TmdDc0ZrQ0ViM2VaOVdra3BLWGZCcnctSWhOQmpCcTd1Smh5OERLcWJ1RTNSMkgzMVVERTFuamllS2NTeWF1aFlsaENwRXJPYUxxZGdrQWg0eDROYm9PcFhwS2cyUkRiSVN0UzNQRmtTRnB3NEtOZEgtWA?oc=5)
-
----
-
-### [Stroke explained: warning signs, risk factors and prevention (WHO) - Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
-2026-12-10
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [Scripps Research awarded $2.38M from NIAID to develop treatments that reverse botulism paralysis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GdEFzY1NfYUNSdWNXOTVCd21acU9Pb3VLSy1QTGwwU2d5WHNvVm1zRzNzUGZ2M2x4bUZ0dFNCT0RHSV9SRmlLZkxTNVMxQjZYMkRkSDlfNUxPc3Fn?oc=5)
-
-2026-12-09
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GdEFzY1NfYUNSdWNXOTVCd21acU9Pb3VLSy1QTGwwU2d5WHNvVm1zRzNzUGZ2M2x4bUZ0dFNCT0RHSV9SRmlLZkxTNVMxQjZYMkRkSDlfNUxPc3Fn?oc=5)
-
----
-
-### [Advancing a nationwide system of care for stroke, heart attack in Saudi Arabia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
-
-2026-12-09
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NjRTAybDBsMWZmOGdMakRzSkRwOWx1bTFnRzd1WXItYjVTR2xzalhWTV9aclE5cjRqdVVXb0JVVnFxa3VKLTRRSzk2YjhDR0RUaHNHR2xIYm0xWFRXYk5zLUkxa245ak1MWGlxOWNIVnBROGxRb2V6M0RtbHZOMkJIcXJiTnlma2FCXy1hSmd6Y3VLSm1mVGlBUWNlNkZJTTAzMUpaeDNTUVZPVUE?oc=5)
-
----
-
-### [These heart attack and stroke warning signs could appear decades before an emergency, study suggests - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
-
-2026-12-09
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJqejdLM251MnN6WmZyZlNHYmpiYlJOc01ERGljc1NXN3pHalN5azVtc0NMbjNlbl9uOTlRV3BkVkNfeVJtMmZkMThmTnkzcW5nWHctc1NiNmZqSHNBWlNKQmNiSF90UkpMalJjNlViOHZ4SzFOenFUMExBdWpidmVBSzN2b09xbWc2OEJzbUJ6Ql9aY3IycFdxOE5fd0ZPNFdJV3VDckNtNUdt?oc=5)
-
----
-
-### [‘No room for policy paralysis’: Bhatti assures investors of transparent policies, faster clearances](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
-
-2026-12-09
-
-Source: [NewsMeter](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnFQbmhkVktweHhuOG5tUG5IZnpmR3FTbHNjRWJTZ0pFYVd6YzdPbTJBb0QyV1FoMHdHZ0lRZl82SG41ZjlzUTctb3JQR1lMOXprTFBBTGt5WWk1QUp5MC1GdXU1a1ZYMDVEWEQ5UUdBcXhTZHQycm14MExJVEhXcWhrXy1BTjNmZjJyNWRQV3ljMi1oRjl1MzZKdzRjMlp1eTE2T3pnc2VkODJWVlN1QVI3dVVXWUpLNUJsNWZtaER6dHM1OTQ1U1E0T1E?oc=5)
 
 ---
 

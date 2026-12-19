@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # heart disease (cardiovascular) News
@@ -32,6 +32,22 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
+
+---
+
+### [Geographical and sociodemographic differences in the prevalence of cardiovascular disease in pregnancy: A Swedish registry-based study covering 2012–2019 | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTHg4N05STWRpaDVVUkJta3VmYWJtenNyQnVwamU0VmlVUC16NFQ3aVowN1hiLUdLOWdJQW9LM2dlMl9SN2x6S3NRdDZwemtmQTNxN1E1NUZwalFVczVUQ284M0xyTnIwbHhkc0hXZHZGOF9TX05adTNkbFpZdw?oc=5)
+
+2026-12-18
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTHg4N05STWRpaDVVUkJta3VmYWJtenNyQnVwamU0VmlVUC16NFQ3aVowN1hiLUdLOWdJQW9LM2dlMl9SN2x6S3NRdDZwemtmQTNxN1E1NUZwalFVczVUQ284M0xyTnIwbHhkc0hXZHZGOF9TX05adTNkbFpZdw?oc=5)
+
+---
+
 ### [Linagliptin Shows Similar Rates of Recurrent Cardiovascular Events](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYzaG5lNXVIM1FTaXZXendqOHdvMFY1eUpLcV9tQTFiQ2dyY21odWtkMWM1ODI0YzQ1ajVYcEh2UDFqc192YUtiU1paVnUtU2dTZnI0LUIzamRNMG9FSHFDVXJKcE1DMXVaOHNOZUs1cS1TZVcxczJFU21jQU9INmI4bkRKd1I3TWxnWWU2MHh2VXA0UGJRbjBNbUI1REtpQ1VfTDhF?oc=5)
 
 2026-12-18
@@ -40,11 +56,27 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYza
 
 ---
 
+### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
+
+---
+
 ### [Beyond Routine Blood Tests: New Biomarkers Offer Clues to Cancer, Alzheimer’s and Heart Disease - The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
 
 2026-12-18
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
+
+---
+
+### [Male Infertility Warning: Men face higher risk of cancer, heart disease and early death, study finds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
+
+2026-12-18
+
+Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
 
 ---
 
@@ -296,6 +328,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0
 
 ---
 
+### [Nearly 4 in 10 participants in 27-city study found to have fatty liver; Pacific OneHealth marks Gut Health Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
+
+2026-12-14
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
+
+---
+
 ### ['Nearly 4 in 10 participants in 27-city study found to have fatty liver;' Pacific OneHealth marks Gut Health Week - Business Standard](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkxGTThlcmF4dHdibUFTZ2wwbUx3QkdnMFItRGRZZFByNkswYXZoUHV3YWFsaTk2Qm1OOUJ3TkZhS25GcThkYXRaZVA0REl5UW9WWHhiZFZmaHUwQVlIMlNFMTllYVZKRkpvZkxuNG15RFotZE5IVmhWSER2UWFDZWJmNGFvWDl1eFhqYmstSmNLLXZvZ1JWa2R4N1VNeU9pTFpmc2JCcmtqSjhWRmM4QlVUZlBqeUlKaXZNUURlYnFZblNSZnlweFlKRVFBeWhESVpuOVJNYlQ3V0JXdWswR0tMTUl6VjM2Y290ZVF3el9NQkhYZ200X0JTc1V0ZXE4bThycFNIZTByZF9Odi1jUjBoZG9QdHgxZExn0gGgAkFVX3lxTE1VeURBNGxzazMwREhOVkdqVE84U0k4M255OUNtNlFleEl1MlU5RDlMamtqcUFOTzJtT2VXZWhyWU00QWVXcER6QlJKODRUM3prRnROa0tybG54WFRsZ2czTHQ0b1VVV2Q2OHhHRERpN01zQnpBN2J0cDItN0lLVmJWU0piT2pPLVI3SW1keVQtcndGV2t2R282VVJxcGtwSGV3YmtHaW1DdGJzcDJoMktxOXlXclNybmxtZFYzaW1xaXJmZWlPQ2RPbG9PdVpfYWtnNkl1Nmd1Zm9Wb0c2c1MwdUJpd3V4RjJWVWZpa19yb2lWSjJpMHFkczM1THI0MHlJME1uZTJRUmE5dE9BUWhFc21mZm1QbG8xUTkyQ29mRg?oc=5)
 
 2026-12-14
@@ -389,46 +429,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxOb
 2026-12-10
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
-
----
-
-### [CardioDiabAI for explainable and calibrated multi-task prediction of heart disease and diabetes from heterogeneous clinical data](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dk1mTTk2c0FlTG1zaUQ0cWUtbFN5X0VRV04zWUNKbXgxb21NMXNod0l6RUFSUk5sbzl5MEpHTWw2Qkw3QVJOcXhJRVNRcVFrNUVVdllDMUNGRF9VUE1J?oc=5)
-
-2026-12-10
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dk1mTTk2c0FlTG1zaUQ0cWUtbFN5X0VRV04zWUNKbXgxb21NMXNod0l6RUFSUk5sbzl5MEpHTWw2Qkw3QVJOcXhJRVNRcVFrNUVVdllDMUNGRF9VUE1J?oc=5)
-
----
-
-### [Vanquish Vices To Prevent Heart Disease And Stroke - Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
-2026-12-10
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVNa3RURU1jaUp6eDAyTWg4S1JWemtBelg4QVdQS2pqam1CT0F4RHZkV3VJSEtkejY2ZkJaTFlsaHJvM1BBSTVUMVJuR0NJdm80dDBDUjFTOHVXR28yWnVnY2tqaGVENEU2UjVMejlIS0JqSVJlNFBJWXVuM3JQWmRGLVZ5dw?oc=5)
-
----
-
-### [New Guidelines Call for Much Earlier Screening for Heart Disease Risk - Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
-
-2026-12-10
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LbFZtZE40UW9YYXFPMThLYlNIbmRWazZpT1pvSm9VSWlJLTdvbXFKVTl4MHZBbG02Ni1fUmxJLW90T3lHMHp4cTF5SlZldTZOY3VBX2J4MVlNOW04VW42N0h4Qm5xNWpZOUtfa25wckx3dEFQbEVXZ0kwYw?oc=5)
-
----
-
-### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
-
-2026-12-10
-
-Source: [Reader's Digest](https://news.google.com/rss/articles/CBMibkFVX3lxTFBDLWxTNGJaWGlZV3pCa05LcDhWTk11dTlBZXQ5eG5WSHo4T1p4U2g5Ymd3RlNvNGNndmZzRGZXZWk0YWVkVDIxcUNPaVMzZHE3aEJSc0N3T0cxV2dNRUY0em1RbXZXMWpwN1BtWHZn?oc=5)
-
----
-
-### [These 5 Warning Signs Could Predict a Heart Attack or Stroke Up to 30 Years in Advance, According to a New Study - Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
-
-2026-12-10
-
-Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kVkF0czVTUEY1N0hfb0tNNndDWkZsenZVanNwbXVabUhodkcwTEpySTdVSmYtZDYtdTRNYk4tQzdwOHJnOHN5M0ZxS08wU0VyUUZuWHNmOFdfREgzdTlyaC0wVm1xVVIzcl9JOWNRUmhZLThJTHNZdkpB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about AIDS (HIV infection). 50 articles, 11 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # AIDS (HIV infection) News
@@ -102,6 +102,14 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQU9Kd
 2026-12-16
 
 Source: [KTTN](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENfcGlFeTk5UjI3bElCbUdZRjNJNW9ZMS1Dd1FxbUVES0g0WFJjVmlZdmxZMHpvMGJpODU4TlVDZ1pzWFdGM1E1eENKQUg1TGsyX3NqWk5CR2txbVdXcUNQM0hRdzNlcjZUM1p5bEdFWHFvZndfek94a1E0eUxxY1NBaUdFRHpZYU0?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
 ---
 
@@ -430,14 +438,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2pp
 2026-12-01
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
-
----
-
-### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
-2026-11-28
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
 
 ---
 

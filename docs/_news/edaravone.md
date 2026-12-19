@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">paralysis</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+---
 
 ### [Oral Edaravone may dramatically Improve Functional Recovery After a stroke, phase 3 trial - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ29KakZMRW04ODE5TGdkV2o4aHFFTmdIZTktSzJPQjE4cnpHVUk4cDB1ZG9QcVYwbk93MzE5X3h0eTJRa3RIbEdtTUxlM1dnWWo1enJ5ZEhhcW56ZVlFQlRRUGE0RWpEVWdsRnNmMzBqTUhsNDAxQjJYWGpyQmxSV2RXTS14dnRtZXZXRkVXTU9VSWpod1FZcW1lMHgyQlpRMUExM2RSRVBCRHFxbUxaYVFJOE0yRkJ0VnQ4ZmFhazdMM3FFeXJVcFdLQUl5MWU4cFd0Nk55azZHUWRWNUJ1STktbVprUdIB6wFBVV95cUxOTHdTVHR2MzZWOWU0T043Y3ZoNVFXVXZsZ0p1Q3dPNy1RWEI0OFZpbVI5bzJpbnlHaC1SYUg1bTBJNjJEOEYxaDI3cklsZTI2dnhFSWZDU1YwZlVYYW5PQXdzdzdJUEtFNUNPT0RPVExXNllydWRuelowVjRrblZXNFVlSklnRkc0R2xSZlpFTTA3LTVuY0dGdUI5cEZGbjFFNUFfMGRERWtDbjItN29Mc1EzeDdYZjNBV1JMbVZhcHhIMUV6RW9OeW8wM2JsN1hYTnN2X2FDWWpSbTNKSHVpZkpyS2t2RXg0MEtj?oc=5)
 
