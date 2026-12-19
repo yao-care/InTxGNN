@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Reboxetine?">
-<strong>Reboxetine</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Reboxetine</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <p><a href="{{ '/drugs/reboxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Polypharmacy in Cardiovascular Patients Linked to Depression](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+---
+
+### [Federated graph transformer and clinical language modeling for multimodal depression analysis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNb0lzUGxfcDZBNjVzREV4TzdieTdESXRqYktXdTd6UGcycVIzN2d3S20tdDZwdVotUjRNTEtsaWM1RWttOXBxbHlTV0drWUZqbFNuN0FpeldlWnZEVklj?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNb0lzUGxfcDZBNjVzREV4TzdieTdESXRqYktXdTd6UGcycVIzN2d3S20tdDZwdVotUjRNTEtsaWM1RWttOXBxbHlTV0drWUZqbFNuN0FpeldlWnZEVklj?oc=5)
 
 ---
 

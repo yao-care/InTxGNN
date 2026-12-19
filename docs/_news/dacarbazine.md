@@ -385,6 +385,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0Yl
 
 ---
 
+### [City of Hope Vaccine Boosts CAR T Cells in Lymphoma Patients, Study Finds - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
+
+---
+
 ### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
 
 2026-12-13 <span class="news-indication-tag">mycosis fungoides</span>
@@ -522,16 +532,6 @@ Source: [inkl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBE
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “Hodgkin's lymphoma” → original (approved) indication</span>
 
 Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
-
----
-
-### [FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma - Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
 
 ---
 

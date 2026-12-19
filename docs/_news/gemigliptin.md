@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Gemigliptin with the latest 
 
 ## Related News (50)
 
+### [Wearables Reveal Daily Glucose Variation in Type 2 Diabetes](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
+
+---
+
 ### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -78,6 +88,16 @@ Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1U
 
 ---
 
+### [Obesity is more than a weight concern: Doctors explain how excess body fat may influence upper and lower stomach cancer risk | Health - Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxPdkdYWm81U3BtR28zU3B3ZllQQXVVTUxRNzBud3k2Tm1uQVFCSC1XaHhQcWh0d2tUUzV1eVdVRGdRTWVXb1Bfd0k0UlRNMVJWWVUxRTZnU1FIeGlGQUduZU05RnN4Q1pWRmhIeHZXY1pmZHgtck9UNURRVElsRG1UR2Uxbk8teWt5NjJ1OEpTM3NLdERQclRJSlBlRnl2X2VES3RXeTJsNFI3U0tfR2gyVy1aVGJfbDBmZldDNWI5MVJjSFVQeW9uWlc1aWx3YUNaSkotcWxmbW5tdzQ4aldYZnJPVVhOanFnc0I4V05kMWtzbkxJYzRwT0pZM0xBbEtOdEdLVDRZWlVoRGZPNGZEQ2lWTk1XT3RVWkMyNtIBogJBVV95cUxQMFEtWjZVVzdkVlhzSW82WlByTXNzRU5hMGEzb1Y4cnlGSFdaMFFIZ0JqXzdIN2pBN2UzRXZOWDRRNXh3YXRkRkhTdElGaU1tOUotVjNlVlVLVXM3N1NXOGVyTUh4Zm5qVVlKTzJTVHBwYWJEWm1TODk3VGZ5UjM4NzdnVmdEX1JTbExDd0VHd2htVVVOVWg1SzBMS1JWemFMS2p3VFpXenZ5TmtEVE5hWDVNUlMwc0hzUnlBSFFZOG0xSkctQ0JTNXdrLWo0OEo2aGJ1S0lmM3ZlOFFKUloyZ1NRT3d3bHVrQTJ2RUY1RG1hXzdzeGdWTG5Sa09oODlUbkJWY1N1dnd2alFkRjBVeVkyYUZKekJ3MWx0NW9yMzB1Zw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxPdkdYWm81U3BtR28zU3B3ZllQQXVVTUxRNzBud3k2Tm1uQVFCSC1XaHhQcWh0d2tUUzV1eVdVRGdRTWVXb1Bfd0k0UlRNMVJWWVUxRTZnU1FIeGlGQUduZU05RnN4Q1pWRmhIeHZXY1pmZHgtck9UNURRVElsRG1UR2Uxbk8teWt5NjJ1OEpTM3NLdERQclRJSlBlRnl2X2VES3RXeTJsNFI3U0tfR2gyVy1aVGJfbDBmZldDNWI5MVJjSFVQeW9uWlc1aWx3YUNaSkotcWxmbW5tdzQ4aldYZnJPVVhOanFnc0I4V05kMWtzbkxJYzRwT0pZM0xBbEtOdEdLVDRZWlVoRGZPNGZEQ2lWTk1XT3RVWkMyNtIBogJBVV95cUxQMFEtWjZVVzdkVlhzSW82WlByTXNzRU5hMGEzb1Y4cnlGSFdaMFFIZ0JqXzdIN2pBN2UzRXZOWDRRNXh3YXRkRkhTdElGaU1tOUotVjNlVlVLVXM3N1NXOGVyTUh4Zm5qVVlKTzJTVHBwYWJEWm1TODk3VGZ5UjM4NzdnVmdEX1JTbExDd0VHd2htVVVOVWg1SzBMS1JWemFMS2p3VFpXenZ5TmtEVE5hWDVNUlMwc0hzUnlBSFFZOG0xSkctQ0JTNXdrLWo0OEo2aGJ1S0lmM3ZlOFFKUloyZ1NRT3d3bHVrQTJ2RUY1RG1hXzdzeGdWTG5Sa09oODlUbkJWY1N1dnd2alFkRjBVeVkyYUZKekJ3MWx0NW9yMzB1Zw?oc=5)
+
+---
+
 ### [12 Million People Could Be Living With Type 1 Diabetes By 2049 - Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
@@ -95,6 +115,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZ
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0VucHRTekdSX0VHNER5dm5Uc0NBNEY1cFhKVDhOVDBvcXBCVmlfN1BOa3h2YzBfSVdFejJCOEM5TUNHMmJrWHk2T1lZVG5YNnlJeFpObnlTNWJNejB1QzVlOEZVQ0NCbHhCOEI5T2xNcmJMRUxzQk1GYlI0a24yWklDZlNSSkR5ZWl3?oc=5)
+
+---
+
+### [Higher Inflammation-to-Albumin Ratio Linked to One-Year Mortality in CAD and Diabetes](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWc4T0dKUXltUnRZU3hjS1ZDclNrb0I1YndSclVLZWZtdGZYc09nQ0xPendadWZaM3hGOHpWaGZqaGdIb0RMaDdvMll5UHc4THRVaTVib3pEVUdjaFlzMkE2TTQzbnZLZ1NaSWdxZ3lJVzV3SGhOZnVhNkN2OHpZZjZHVHVEeF9SaDhnRzEtSTZjZkM4MEN5d2hBYW0xUVpzV1A2MzZld0pNY1lRQjdJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdWc4T0dKUXltUnRZU3hjS1ZDclNrb0I1YndSclVLZWZtdGZYc09nQ0xPendadWZaM3hGOHpWaGZqaGdIb0RMaDdvMll5UHc4THRVaTVib3pEVUdjaFlzMkE2TTQzbnZLZ1NaSWdxZ3lJVzV3SGhOZnVhNkN2OHpZZjZHVHVEeF9SaDhnRzEtSTZjZkM4MEN5d2hBYW0xUVpzV1A2MzZld0pNY1lRQjdJ?oc=5)
 
 ---
 
@@ -248,6 +278,16 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxP
 
 ---
 
+### [Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+---
+
 ### [Obesity linked to the most common form of stomach cancer for the first time - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2FtWGN0OEJ1ZENxMVZrcFpIRkVLMTNhdkI1U2FpdHA5MXB3MXcxbkZDeWZTVC1LVHNqYWphOF9NN0ZIdlhIeWZLXzlmUmFlU2lpVjk4Q25iUkl4SWxVWUhnVTNMY004TnJPek14S1ZhOFB0TmJMeXUtSmV5WThxSzZyTkwtS28?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -378,6 +418,16 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSzJTaU
 
 ---
 
+### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+---
+
 ### [Diabetes control: Secret sugar gate in muscle](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFR0dWJEdHRPWDJGUHlCT2FDWDBjd1lSOVdqTkttR2REenFJeDhnbkl6TTRzNl9ZeU83SEZKSE9zQThFUUlUbVU5YnZjeVhCZ0R3LWpCVVRXdjlTMUM1WjQzRmVCY0RDY1VsbnozRmZleVJfbHI4Mk9UaHJjMndpZHJiaHlwdE9fTlAxMEt1M0Rqajh1UGxNME93M1dRZWZpNGtzdTlkaWVac0xXZmp2UFVqQ19tQdIBvAFBVV95cUxORnRCV2ZjZzJfamJ3VTBWdGN2SXhWd2RaVGYwbG5hTjZKMmw5R1lWWkJUdHdhRFhsbUEzUEVxSDhMZF9sQjNtNWR1bGgwRHllYVUtcG5lRGc1RnlBRl9MZ3RvU2xTWWg3Y2ZPa1Z3dWtwMnFlUENzVVp4eHpRc2tMemE1Tm5HM1dZRE5fcldXbWI0SlFWd1VvR3lwQkE0bmEzY3FXOTJETUhRZDM2ZlhYanB0N1dmZ3d1MkczSw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
@@ -450,7 +500,7 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0T
 
 ### [Beating the winter blues | Financial Express Delhi - newspaper](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
 
-2026-12-13 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">heart attack</span>
+2026-12-13 <span class="news-indication-tag">sugar</span>
 
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
@@ -485,56 +535,6 @@ Source: [AllSci](https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjZscHllMW
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
----
-
-### [Walking daily may not be enough to control blood sugar, endocrinologist shares what else people with diabetes need to do | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxNbi1WZ2tSTGRUeU9tb0o3RmI4QWE2eFQxdW9Qcko1TjN4WTYwQUFjdlNkRGtOQXpkMGtwZ1Z4WEc0MXJXWWVEbzFZaGRMWlBoUEhjMjE4WUdIbVZJTHRPMmR6WVo0U3NqMDZsNmV2c18ycGRDTGxQeURQaHJUMlRyN1lMNUJUYl9GbzhKczdKNVFVMU1ibmlfYnRMN3FVNko5bTU1YWJfcDJqTjl3NkI2ejFKblp1WTM3MnZTQ3VqVC1pUFRCSVlFRHdFZHU2SVo1V19tQ3oteDRRUjNoU1VTVll1aE9qVEFhWlhfb1NnUXBSUVNHaXllRExaTDhmcUp5c2p0RnI2ZlF4MGhPd2xtbnhqVlJCa1nSAZwCQVVfeXFMTnNiTi01aWZIdFd3T2l3T0RNT0dsSlBpbUY0VU5HWHM1VldlV1UydmlGb3JpRjBEQ3hhM0lHalBNRzctcUpTNVAzTjRkUE16dGllWEtPWmQyRGtVejBTRzlhalN4TF9ITUlHNHVvUUlFM0hnMHFxZ0NKOUQyVHFYa2Y2QmtScEswalVtb3lKaklWUHBqSlhEYTc0TGJlakJrTlFEQWRHVV9JZHd2T2F1U0NnbmZfMWF2ZlNFeE5WR3VKN05nTFd5MHNsd2szWndwNGo2akRaell2TkdmS25CWHU2OEFEY3luNUR0bVU5NllXZ0dZOWdtX0ZUcldKUzlwNFp2enR2VzN0UmpCT1NUZXI4aVpEVXdKMmo3WEE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxNbi1WZ2tSTGRUeU9tb0o3RmI4QWE2eFQxdW9Qcko1TjN4WTYwQUFjdlNkRGtOQXpkMGtwZ1Z4WEc0MXJXWWVEbzFZaGRMWlBoUEhjMjE4WUdIbVZJTHRPMmR6WVo0U3NqMDZsNmV2c18ycGRDTGxQeURQaHJUMlRyN1lMNUJUYl9GbzhKczdKNVFVMU1ibmlfYnRMN3FVNko5bTU1YWJfcDJqTjl3NkI2ejFKblp1WTM3MnZTQ3VqVC1pUFRCSVlFRHdFZHU2SVo1V19tQ3oteDRRUjNoU1VTVll1aE9qVEFhWlhfb1NnUXBSUVNHaXllRExaTDhmcUp5c2p0RnI2ZlF4MGhPd2xtbnhqVlJCa1nSAZwCQVVfeXFMTnNiTi01aWZIdFd3T2l3T0RNT0dsSlBpbUY0VU5HWHM1VldlV1UydmlGb3JpRjBEQ3hhM0lHalBNRzctcUpTNVAzTjRkUE16dGllWEtPWmQyRGtVejBTRzlhalN4TF9ITUlHNHVvUUlFM0hnMHFxZ0NKOUQyVHFYa2Y2QmtScEswalVtb3lKaklWUHBqSlhEYTc0TGJlakJrTlFEQWRHVV9JZHd2T2F1U0NnbmZfMWF2ZlNFeE5WR3VKN05nTFd5MHNsd2szWndwNGo2akRaell2TkdmS25CWHU2OEFEY3luNUR0bVU5NllXZ0dZOWdtX0ZUcldKUzlwNFp2enR2VzN0UmpCT1NUZXI4aVpEVXdKMmo3WEE?oc=5)
-
----
-
-### [Winter heart attack risk: Why cold weather can raise blood pressure, increase the heart's workload and put people with diabetes, high cholesterol or existing heart disease at greater risk, and what precautions can help protect your heart during the colder month - The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Biopsy Confirms Liver Glycogen Disease in Teen With Type 1 Diabetes](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnZNN3JndVNkeHdUUnBSLXlyVkRHcEw0MXZlb1dZM3hNT0hTT01sdTBlZGdfeVVzb2lReElzak40YzB0eEdIY2hsZkRBRkJCSGhxNWtsOW1nRHFwVWJsQUNTckhTT0JZd0EyNVBoLXo3WEduSUVRd1R0Ny0zSVF1S1RiNlAweEJZVXotcHB2N1JGeDNKSVNF?oc=5)
-
-2026-12-12 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnZNN3JndVNkeHdUUnBSLXlyVkRHcEw0MXZlb1dZM3hNT0hTT01sdTBlZGdfeVVzb2lReElzak40YzB0eEdIY2hsZkRBRkJCSGhxNWtsOW1nRHFwVWJsQUNTckhTT0JZd0EyNVBoLXo3WEduSUVRd1R0Ny0zSVF1S1RiNlAweEJZVXotcHB2N1JGeDNKSVNF?oc=5)
-
----
-
-### [Orforglipron Picks Up Approval for Type 2 Diabetes - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdmRWUUJ4ZnVRNndkVmZEalJ5T0Z0S001UTJhTWVCaTEwMDN2QW1KVXVnN1hKTDAxOUNqSDhVTnhvQmJBT2FWMzRvZ3VudDQzVU8wSklMMHVMTE5iU0VoU2lad1ZEeUZvd1E?oc=5)
-
----
-
-### [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
 
 ---
 

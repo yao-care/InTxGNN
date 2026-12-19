@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Hydroxyurea News
@@ -39,6 +39,96 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 </div>
 
 ## Related News (50)
+
+### [Colorectal cancer deaths among younger adults represent a much larger share of lost earnings, ACS analysis finds - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
+
+---
+
+### [Eight-Gene Signature Links Colorectal Cancer Survival to Immune Profiles](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+
+---
+
+### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+---
+
+### [Three children all diagnosed with colorectal cancer; doctors point out a common habit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
+
+---
+
+### [Three Mitochondrial Gene Subtypes Track Colorectal Cancer Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
+
+---
+
+### [Considerable financial burden seen for colorectal cancer deaths in people under 50 - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFV1UUFWSzl6dldiSi1qUW00cHd4eGw1QVpFYUhMUVR3Zy1KU3EtTnVsUW5jNl8zTzFMNlhUTjVfbTBJMlhoOFZZc1AyR3I3dUpfdnBONXhPaFRET1dwcTRiZ1dVNEstLWU0MHpyUXpVLUxydVNkQzlVcWV3U3RfcUhyS0Vxai1iRUJYazZtTDZCQWVfZ3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFV1UUFWSzl6dldiSi1qUW00cHd4eGw1QVpFYUhMUVR3Zy1KU3EtTnVsUW5jNl8zTzFMNlhUTjVfbTBJMlhoOFZZc1AyR3I3dUpfdnBONXhPaFRET1dwcTRiZ1dVNEstLWU0MHpyUXpVLUxydVNkQzlVcWV3U3RfcUhyS0Vxai1iRUJYazZtTDZCQWVfZ3c?oc=5)
+
+---
+
+### [Colorectal cancer: When to call a doctor and how to reduce your risk - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
+
+---
+
+### [Oncologists Reveal How Regular Exercise Can Lower Your Colon Cancer Risk - Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
+
+---
+
+### [Cancer vaccines trigger immune responses but face clinical challenges - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+
+---
 
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
@@ -447,96 +537,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHVnTFNN
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
-
----
-
-### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
-
----
-
-### [Coroner Links Brittany Murphy Death to Pneumonia and Anemia](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
-
-2026-12-15 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
-
----
-
-### [Hospital launches preservation unit to assist those suffering from rectal cancer - The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBpeFZZYXJtak5qYjVGZHVmUHhMdlFMTTJlekdOdWc2bWx2aVJOMUUyNUU4aEhTRHAwQkpqMVhpbHNUc3B0bEREbzB1YXlYNUVjeU5UVVlNR1BrZl9Qa2xvWDVhdk1BamxyWGFSSVRhN0V5ZDJJOUpnYjNvajhSVm53UmtTLU54YXhoYzJfVE9lUlZIUGlkWVVRWHBBZW1nSzlmLTZSbU1KNnNzTWJHOVV5NTdtQjN4bDgzd2x0V2ZocUlneVdXOUJ3QXpVX2VmSjRuUEJHcERSdlhqYmfSAeQBQVVfeXFMUHlYQy1TTHdTUW5hNXpiMm1DMWtnaUpRS2RZZEVic05XWWlhdUZ1QTlqSjVqTjBiNWJRbHNZc0MxZ1NFMGtfMVdNamZGOHhESURMS1NpM2dDOV9lLU5uaVJuakNHVGZDS1RmMGhnbmtqTWppQk5Nc29GSVAzUHRKRVBXUEYxbXVJX3VGYzMzY2MxTjJwRm0zY0tSaGJzMTMwVDRORFBPellBSVNZNThZLU5GWjZBZmRKUEUzazkyRUJ3OFdGVW1YbWtLdG5WckE2cjhVczZCRHJRaEZMU2xQUWM4MDA4?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
-
-<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBpeFZZYXJtak5qYjVGZHVmUHhMdlFMTTJlekdOdWc2bWx2aVJOMUUyNUU4aEhTRHAwQkpqMVhpbHNUc3B0bEREbzB1YXlYNUVjeU5UVVlNR1BrZl9Qa2xvWDVhdk1BamxyWGFSSVRhN0V5ZDJJOUpnYjNvajhSVm53UmtTLU54YXhoYzJfVE9lUlZIUGlkWVVRWHBBZW1nSzlmLTZSbU1KNnNzTWJHOVV5NTdtQjN4bDgzd2x0V2ZocUlneVdXOUJ3QXpVX2VmSjRuUEJHcERSdlhqYmfSAeQBQVVfeXFMUHlYQy1TTHdTUW5hNXpiMm1DMWtnaUpRS2RZZEVic05XWWlhdUZ1QTlqSjVqTjBiNWJRbHNZc0MxZ1NFMGtfMVdNamZGOHhESURMS1NpM2dDOV9lLU5uaVJuakNHVGZDS1RmMGhnbmtqTWppQk5Nc29GSVAzUHRKRVBXUEYxbXVJX3VGYzMzY2MxTjJwRm0zY0tSaGJzMTMwVDRORFBPellBSVNZNThZLU5GWjZBZmRKUEUzazkyRUJ3OFdGVW1YbWtLdG5WckE2cjhVczZCRHJRaEZMU2xQUWM4MDA4?oc=5)
-
----
-
-### [Apollo Proton Cancer Centre Launches Rectum Preservation Unit To Help Patients With Rectal cancer Keep The Rectum And Avoid A Permanent Stoma. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMihAJBVV95cUxOaXhfb2NiMGNMam9EU1NMajZNNktudlVyblg5eXltU01KaDYteXUxalh6dmVveFpQZnEzZ25XeGJCQXhSbzVNOExGeElmczZ3eDVFWXlPM3VRbFYzTXgxdFVJdGZydzQzakhGQTZHMHR3WGswSHQ2YmZPcTZyYzc3TVY5NmVsNUg4Z2FSM2lmN3JrWkZFUE5jOHNuOWd5dWgtNG1QWktrS1JyZTM1ZGcxUWMxNktCU21wcm93aGlaTmY5Zlh0MENtR2VFVi1YZmh0ZEFlOFp3VEkxVXBJbVNFQnZRUFkxa3JiTGlCZjQ2OEpZVEIwaDdUWXAwV1l3a0s2Yjh6YQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
-
-<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMihAJBVV95cUxOaXhfb2NiMGNMam9EU1NMajZNNktudlVyblg5eXltU01KaDYteXUxalh6dmVveFpQZnEzZ25XeGJCQXhSbzVNOExGeElmczZ3eDVFWXlPM3VRbFYzTXgxdFVJdGZydzQzakhGQTZHMHR3WGswSHQ2YmZPcTZyYzc3TVY5NmVsNUg4Z2FSM2lmN3JrWkZFUE5jOHNuOWd5dWgtNG1QWktrS1JyZTM1ZGcxUWMxNktCU21wcm93aGlaTmY5Zlh0MENtR2VFVi1YZmh0ZEFlOFp3VEkxVXBJbVNFQnZRUFkxa3JiTGlCZjQ2OEpZVEIwaDdUWXAwV1l3a0s2Yjh6YQ?oc=5)
-
----
-
-### [Pregnancy fatigue may be linked to low iron even without anemia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1MwV0NOVEZfN0dwaFVITHAwS3Q0bEgtam5TTkFoaW1wWWVEaVpRaUZfdEk1VG4xX3dlNldNVUxCXy1Qc1dUdDJ3T2ZYS3h5bEU5dzBqTUdxMnZUTkhjZTk0eE5ESnQtUU9CUkJCdW5fV19Zd3NvajllamxOR0ZhTFlMM0lBUkRxMGRLVUIxWWZWR05RX2JWbzBn?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1MwV0NOVEZfN0dwaFVITHAwS3Q0bEgtam5TTkFoaW1wWWVEaVpRaUZfdEk1VG4xX3dlNldNVUxCXy1Qc1dUdDJ3T2ZYS3h5bEU5dzBqTUdxMnZUTkhjZTk0eE5ESnQtUU9CUkJCdW5fV19Zd3NvajllamxOR0ZhTFlMM0lBUkRxMGRLVUIxWWZWR05RX2JWbzBn?oc=5)
-
----
-
-### [Felipe Couñago: Which TNT Strategy Is More Effective in Rectal Cancer?](https://news.google.com/rss/articles/CBMic0FVX3lxTE5QMDZJZm96RmtzbFdJelA1S2RBVnJ2Z21tckNyRUNNVzU4Yk1zNkdaTWl3X0t6b0NrS3NIOFR1VmtVMGZVWGdqM1A5bGdlVExEcS1rdm5oeHlxd0Q4ZExjd082NFpmOHMyNmZ1WE9PUTZhSFk?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
-
-<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5QMDZJZm96RmtzbFdJelA1S2RBVnJ2Z21tckNyRUNNVzU4Yk1zNkdaTWl3X0t6b0NrS3NIOFR1VmtVMGZVWGdqM1A5bGdlVExEcS1rdm5oeHlxd0Q4ZExjd082NFpmOHMyNmZ1WE9PUTZhSFk?oc=5)
-
----
-
-### [42,000 Children Screened for Iron Deficiency Anaemia Risk This Year Danone Mark World Iron Deficiency Day](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGxRcnlMRTVONnF6NlJTTzNJbWFnMG85V253dkRsMmhObzJ5QkRvZlZSQUtNNFl0V3JvLThIeVh5TURqUVdyQkRWZDFGSjVTLWpVR090R0Q0WE9pdUxaeHBWY1FETWVxN21DMVZ3U2FURnRreGlUZ1NkQnRiT3NwSVNNaVBhZHYzeHRERnhrdUwwVVR2MmN6Tl9iVjZoVGZCbWZHM09OWmg5eW5JSktaS18wN1I2UQ?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGxRcnlMRTVONnF6NlJTTzNJbWFnMG85V253dkRsMmhObzJ5QkRvZlZSQUtNNFl0V3JvLThIeVh5TURqUVdyQkRWZDFGSjVTLWpVR090R0Q0WE9pdUxaeHBWY1FETWVxN21DMVZ3U2FURnRreGlUZ1NkQnRiT3NwSVNNaVBhZHYzeHRERnhrdUwwVVR2MmN6Tl9iVjZoVGZCbWZHM09OWmg5eW5JSktaS18wN1I2UQ?oc=5)
-
----
-
-### [The dangers of downplaying new health survey’s findings about anaemia among Indian women](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt5ZUswVnh2WlVaUjMxUGc5MENYMjl4dlYySURyTDRxWUZoaGZxbnNVeUZxVUNMaEo2b0JRUkVhcUJFVGpiOGh3UEc1QTkxZG9kVXhkOGFxYkNYcEVkaTZIWFJ5MDM4bFQtdXhmWmZNbS1CVHVQSFZMUV9FUlhFRndVcTFwb09Ybjk3TWM2MC1kWnZpbks2SUlod1Rtem9WQ1BFT2RCazF5TXBhSGpkMWNsYUsyc1ltclRn0gHDAUFVX3lxTE5mcERwN3pWN2lTRlFWNnk0QXJwbHlZZHI0VURSWGRZQzZKb1lOWEE3d2duRnB4YU9Jb2lyQjhxLUpUTkRGVzBqaEpyQWVJbnlYa0tNQVlRRU93SW1uTXdEbUdxeDdsa2gzeTJwbkFRWVo5Zjl0YlNHaTdMQUNRSVVkWGw4TVBxVkd1bG1uYThJUmFYd0tteWoybDhFZGZ4aWdncENSR3p3cnlIUE16NkREVjRXcXlhT0h1MlZnQ1RvQ1Zoaw?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [Scroll.in](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDdXRkt5ZUswVnh2WlVaUjMxUGc5MENYMjl4dlYySURyTDRxWUZoaGZxbnNVeUZxVUNMaEo2b0JRUkVhcUJFVGpiOGh3UEc1QTkxZG9kVXhkOGFxYkNYcEVkaTZIWFJ5MDM4bFQtdXhmWmZNbS1CVHVQSFZMUV9FUlhFRndVcTFwb09Ybjk3TWM2MC1kWnZpbks2SUlod1Rtem9WQ1BFT2RCazF5TXBhSGpkMWNsYUsyc1ltclRn0gHDAUFVX3lxTE5mcERwN3pWN2lTRlFWNnk0QXJwbHlZZHI0VURSWGRZQzZKb1lOWEE3d2duRnB4YU9Jb2lyQjhxLUpUTkRGVzBqaEpyQWVJbnlYa0tNQVlRRU93SW1uTXdEbUdxeDdsa2gzeTJwbkFRWVo5Zjl0YlNHaTdMQUNRSVVkWGw4TVBxVkd1bG1uYThJUmFYd0tteWoybDhFZGZ4aWdncENSR3p3cnlIUE16NkREVjRXcXlhT0h1MlZnQ1RvQ1Zoaw?oc=5)
-
----
-
-### [Nearly 56% of India’s Women of Reproductive Age Are Anaemic – SAMPADA Survey](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [FACTLY](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdWlIVkRKOEI5TW1rZDBYc1lpLUdtMGZ5UW5pYlNzR2szSFU4RXdjT21DRGpXcGZiLV9jRmZxdkExVHdfNF9uV0dGX2RXNktLRzVQYzN0cm5VdHRGbnU1Z1FnNEdqNnlOOTJyRWNLajlaQ21lUlZZUFl2YXh3?oc=5)
 
 ---
 

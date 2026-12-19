@@ -131,6 +131,16 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9O
 
 ---
 
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
+
 ### [Long-term melatonin use linked to 90% higher heart failure risk: What a neurologist says](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart failure</span>
@@ -528,16 +538,6 @@ Source: [MassDevice](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm9USn
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95cUxQVDJyZzgyLUItUmZUbE91LVl6ZlZFYm5uckllWlhIZEJTUU1EaENWdkF2N3ZncUpHOVNpelhLamJOTlpNdElMYkFIVFZ0NzlqQ1BTQ2FTSVQ0VzI0NGNVb2RfMHNtSTFRSkRLODZNQjVmZTZ0LUJEajZMbGNXaWI1YmdVelNsejNhUmZuZnVwd0E3LWdiSjduck5td2o5WWNfYUZseThocktLRE9jM0d2eDNDbmpfX21idG95WGVwLWJmelFnU3ZrMjdyYmZPS3NUTERkSktrUWpUMUtXVHlxaXNJeW1fTHByRW9sRUNYbDJZVEc5RFdKMWk5ZEY3d1FkQVo4T0pKUVVHUQ?oc=5)
-
----
-
-### [AristaCare at Parkside in Linden Earns American Heart Association Heart Failure Certification, Marks Milestone With Ribbon Cutting](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX3A4XzdXd3poTlhrVGdrOEExRXRSMDF0QS1oWHEyN1FkNjN3Q0ZYc1lDazFHdG9aajFOSE5fX1JoLUhWbDNsaFp5M01wNENvajlTYjhVLWwwQ2IzOGk5d3g0eGotcHNWeU1VVFM2S2FPQy1TYnhzR3I0SVZSaXpEYUFzaG9XaUpEX2l3VWxHMmJXdDVUWXpQQTRsTnhmVWhRMFVTekE1VWJFVkRONmlWNXZqQ3M2TUt1aTFhMGRMMko1MXJYNzJGQ29oZFJWU0FiMUVhMTdKbW9nb0dEN25MNTUxZ0lOWFlqOHdlUmIwY0lOZ205NUprUFJwS0N4MzJYd0hzY0szRkhodlFNaC1YNFJKZndsX1llUDFwNmVLeFNNRHREODQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [TAPinto](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX3A4XzdXd3poTlhrVGdrOEExRXRSMDF0QS1oWHEyN1FkNjN3Q0ZYc1lDazFHdG9aajFOSE5fX1JoLUhWbDNsaFp5M01wNENvajlTYjhVLWwwQ2IzOGk5d3g0eGotcHNWeU1VVFM2S2FPQy1TYnhzR3I0SVZSaXpEYUFzaG9XaUpEX2l3VWxHMmJXdDVUWXpQQTRsTnhmVWhRMFVTekE1VWJFVkRONmlWNXZqQ3M2TUt1aTFhMGRMMko1MXJYNzJGQ29oZFJWU0FiMUVhMTdKbW9nb0dEN25MNTUxZ0lOWFlqOHdlUmIwY0lOZ205NUprUFJwS0N4MzJYd0hzY0szRkhodlFNaC1YNFJKZndsX1llUDFwNmVLeFNNRHREODQ?oc=5)
 
 ---
 

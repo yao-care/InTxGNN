@@ -153,7 +153,7 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
 
-2026-12-18 <span class="news-indication-tag">parkinson disease</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
 
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
@@ -361,6 +361,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dGl4UzJfdT
 
 ---
 
+### [Lung Cancer in Nonsmokers Makes Up 13% of Diagnoses](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBlMDRpQXNDamhsQmdpclE1WjE2UEwwZll6RnVwWTZtUWRBSHpPTl9uQ2pWbTl4aXV1VGFKaFY2bWJWRlhxbDVVNnc1OXNoa3dnZ1RxTzJrMy1tN1czUmY1MXhCNFBnX0FObkFydGY4WmdnQkp2VzczYXZ2ai1ZS21yUDFiTEpTV0dHRUhxWW55TkdxcE83NTItQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnBlMDRpQXNDamhsQmdpclE1WjE2UEwwZll6RnVwWTZtUWRBSHpPTl9uQ2pWbTl4aXV1VGFKaFY2bWJWRlhxbDVVNnc1OXNoa3dnZ1RxTzJrMy1tN1czUmY1MXhCNFBnX0FObkFydGY4WmdnQkp2VzczYXZ2ai1ZS21yUDFiTEpTV0dHRUhxWW55TkdxcE83NTItQQ?oc=5)
+
+---
+
 ### [More Than 1 in 8 Diagnosed With Lung Cancer Never Smoked - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2RGSjVQWFBzeUdfZVdBWDI3elpIczl5dVU0alFGVG5kR1hMMUZIeDlDdFJwR3RwSUtKRG53Z0QxOGV3V2FDNVNVSHc4cVFGMWVqQjVvQ19KYzZaLVVrYm41Mk5jNXBEeGI2WHpkcXkyNnNJelJEakFBV0VWclp0bGlQbl80eHc0TjRkNHNscUFCQkRHbUdla05fclUwdW9rRlVBLWtR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNV
 <span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVVxdVBYVUxIZWNUSTRNbE0xMzZmb2RuNHk1MXFydTlGa2NVMlZYUUxhZjlOMU1yb2ktZGE5M1h5Qy1HWHdpX25GdEJrRDU1ODRTdTNSZE1YUzA5MDlJRm5EMjBtU1czYVRlRkRrTmNyVWN5anNGTXVHY2c4bXZ4UFlmZEJ5b2dHTGUtdzZKLW1rSnhPY2hZ?oc=5)
-
----
-
-### [Moroccan Hospital Cohort Shows Rising Lung Cancer Caseload, Persistent Late Diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWJnMldVSm9sdTFERFFTMEExXzZMWFN4bGpCcHA2c011Z2x0OEFKQVpXWGxkX3JzV3BwRGlEcWxWelowZ3pyZDg1SmRJU2pyc1RtZm05MjdzNFIxU1VrYVpTX3pDYXNLX3hKeG94eVJHVHZGLWxxS1dfN1VNTGxvS3R6OFhZR0JmeTNDMnRacFpJU0QtUzg5REZrMlFjdFZocGhLeDlLa0hJLTl6a0E?oc=5)
 
 ---
 

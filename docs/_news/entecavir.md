@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Entecavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Entecavir?">
-<strong>Entecavir</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Entecavir</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
+
+---
 
 ### [10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears - South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
 

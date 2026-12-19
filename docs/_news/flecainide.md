@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
+
 ### [Acute Ischemic Stroke Adjacent to a Developmental Venous Anomaly](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFNzbWJFWUdRRE5vUTRJaVFLelNfZmhHRVBldXBCTWl1VXdLTjAzNHNXdlVJTmRCb2FfOHQwRk53Z09USzg5UnM2aHZ6QXJoS05lVnNhWXlmSXFxOTJGX2wwS01PNDltd1BOV293RVVWVEhrVnJJSFkydmFDZHdfUVF2Qm16NjVaeU5PUTRIcDM5bDZJeGkzMjN0NDNybmZPOF93SHV3?oc=5)
 
 2026-12-19 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
-
----
-
-### [Jumbled words, confusing messages: How ChatGPT alerted a 60-year-old to a possible mini-stroke - The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUmJxLWtTVmdudjN0MEtQTjR0WlJGSHlfbGNzVHoyUEREOEU5S0QtWXB4Sy1PMTF4ZjV1ZnU1Y0g0RktBR3V4WHJqR1VSM1hfZU5fQ2E4NHV3dmwtY1daenZZOEpDZF96V1FCMHo1dFAtSlJxNzZ3X1ViSE14ZVhQN3FlNmN5TC1WMmxOdmVRSWdOSVlXRlYwSkZ5dU5nUFVfQW1tS2NhSVhldXBCQ0NKc2RxSEQ2ZnRVR0F2Ni1SOHRFN0FQY0wyYXdueVdnZE93SHBteUhaQ2YzcXPSAeABQVVfeXFMTng3dGMzWXpLWHdGQkxyaDlsaF9yb2tZaUp6cWJ2TjVRbDg4YXJmRW9wVm5NV3A4Z0wyaEpyXzVRTlE3LXFNbWRnNllHLWRRaW9EZFRKMmw5NTBZUWtoZGMwaXhUWE04akt4V0QxVjl6UnZyd0JleVRwQkFEcDhqMjNTRmpWNlQyX0ZmLXF4a1VPbnVzZjJac0VEVkc4X3AxWFU1NVhIakpISS05dFpXdEw1LWJkX0wtLTNUYUZ4OHpja1NaZG81UE1PLXVHX21KYjBsUWNvSHBlYVhMazFnTEs?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUmJxLWtTVmdudjN0MEtQTjR0WlJGSHlfbGNzVHoyUEREOEU5S0QtWXB4Sy1PMTF4ZjV1ZnU1Y0g0RktBR3V4WHJqR1VSM1hfZU5fQ2E4NHV3dmwtY1daenZZOEpDZF96V1FCMHo1dFAtSlJxNzZ3X1ViSE14ZVhQN3FlNmN5TC1WMmxOdmVRSWdOSVlXRlYwSkZ5dU5nUFVfQW1tS2NhSVhldXBCQ0NKc2RxSEQ2ZnRVR0F2Ni1SOHRFN0FQY0wyYXdueVdnZE93SHBteUhaQ2YzcXPSAeABQVVfeXFMTng3dGMzWXpLWHdGQkxyaDlsaF9yb2tZaUp6cWJ2TjVRbDg4YXJmRW9wVm5NV3A4Z0wyaEpyXzVRTlE3LXFNbWRnNllHLWRRaW9EZFRKMmw5NTBZUWtoZGMwaXhUWE04akt4V0QxVjl6UnZyd0JleVRwQkFEcDhqMjNTRmpWNlQyX0ZmLXF4a1VPbnVzZjJac0VEVkc4X3AxWFU1NVhIakpISS05dFpXdEw1LWJkX0wtLTNUYUZ4OHpja1NaZG81UE1PLXVHX21KYjBsUWNvSHBlYVhMazFnTEs?oc=5)
 
 ---
 

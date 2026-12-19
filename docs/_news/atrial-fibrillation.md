@@ -3,9 +3,9 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 5 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 6 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # AFib (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+2026-12-19
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
 
 ### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics in Hyderabad - BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
 

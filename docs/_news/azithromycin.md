@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
 
 ### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
+
+---
+
+### [RSV Can Lead to Bronchiolitis in Young Children, Pneumonia in Older Adults](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+---
+
+### [When Do You Need a Z-Pak? What to Know About Azithromycin - Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Azithromycin</span>
+
+<span class="news-basis">Link: “azithromycin” → the news mentions this drug</span>
+
+Source: [Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
 
 ---
 

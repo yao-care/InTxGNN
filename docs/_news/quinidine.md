@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Quinidine News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+2026-12-19 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
 
 ### [World malaria report 2026 - The Naked Scientists](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3lrRTdTS2t2MHpYNHozeUhKTS1lR001a2loZ2RZakFzSWwtY0h0UmFiZWlyQldrbFhjUmFXd0QyaC1OLXVPYzFESHhTeThoWnY1NFJhOG0zeGRwemUyRHVxX242TFZXUFpkdUxPZExoVTIzTzlMT0s5SUtWYjVVR1hiOHVNcWs?oc=5)
 
@@ -522,16 +532,6 @@ Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/r
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
----
-
-### [Gene variant helps malaria mosquito adapt to high temperatures, study finds - Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
-
-2026-11-28 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
 
 ---
 

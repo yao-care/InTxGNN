@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 9 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 10 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
 
@@ -86,6 +86,14 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSWZyQ
 2026-12-16
 
 Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMigAJBVV95cUxOaEpNQjEyM1Y1WHAyWElaMnR4RlZ2VmJtVnlaLWtzOS1ZQWlPQ0U2d2pHdkpSaUVnVUk5bFRENEFJQlFRT1VhUTNyN1NlUWxEd1d0QklhWDVlVi1Sc2pGMFRUQWljcjJFMGZkWFpUVzMxZDFHZFJ3SlNXdnFfOXVDYnpISWxxMHdPNkdUQXJwNGVZb25kc2lTbzd3ZHlwakdmUnZqcXZDTXRXQWxkdlRnTkFVcVBQUExYenVHODItYjZvampzVkFIbWRhckNPRFJYS0p4dk8wZERneTR2TGU0VGJuYUEtaUZzV1YtWEJoUmxyWkFNNm1XMEhNUEVzY0Jo?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
 
 ---
 

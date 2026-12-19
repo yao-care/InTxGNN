@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Many of the Cheekz Burgers employees are happy about the restaurant\'s relocation to Sandusky\'s western edge. This would include (from left) Lexi Jordan, Erica Hosko, Alexia Hunter, Jaden Mira-Bick and Ashley Fugitt. - Sandusky Register](https://news.google.com/rss/articles/CBMibEFVX3lxTE85aDdNVmJNTGY3Tl9lM25yeUdNRlB2RkVyX2RkQnR5R1p3aTNxWnF6Nm5VOGJXeWZrUmlyNC1XY3RkYjA5RnRhSUNrYnNraWVxZEp2VHBWX3pDZFk5TXgyamJIeXpxaUt5YWNhbw?oc=5)
 
@@ -118,6 +118,16 @@ Source: [ESPN](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZF9QT0EwT0ZG
 <span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRG42ZDkyTjlBYUowc3U4ODRrQ1E3SzZQd3hOc1dGUFd3UEctUDg0akd1X052OEQ4RnNiM2JTeGx6ZTkzUndfeUZUOFZfWFVFdDloNmlDZV9wUlZLOEN6azg1V09SYmxFdUE?oc=5)
+
+---
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 
