@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimozide. 10 predicted indications."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Pimozide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 
 ## Related News (50)
 
+### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → original (approved) indication</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+---
+
 ### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -61,6 +71,16 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0ty
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
+### [I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → original (approved) indication</span>
+
+Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Earth.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVJZeFR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXlZZ21ZOWFsOFdlckVueDJyODQwS01ZVldFUU44Zk1CSkg5UnlvRGU0N3NfaXBwMGZoM1ExTjd6NGdHQ21aV3ktRy1FejhmbmxhZTgyNS1qcm9iTWpmX1RWbUtwUdIBXEFVX3lxTFB2RE5mUGg2T0RjOVgxa1JnQjF0QW1hZ25xem9MclU1c1AzS25OeWxRakRVbkFPd1JqcUN2dnBNZzUxN3MteGZzb01pWGV3ajhLb3F4NXpqcDZfY0pm?oc=5)
-
----
-
-### [3 Unnoticed Ways Girls May ‘Mask’ ADHD In School - HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wRTR0LUNRNTJQdmVxLVVmMHZad2lEVDg3UThwcGl0SGFrdE5YaVFLbkQxUXBqTXBMN2hRMWhMNTFQOV8wX0VQM1RyRnRtWkl3NVJnOVNSZm1JbzZ3dGpaTTNCMlpPVjBvSFJORmhoVzdpSzdTclV5UEt4QlpTYzlJdklzSkdiUGVtN3lFUFRmN24yRFZsWVVEbWxPSnlqM25fUHlzbmVhTGdSUDR6N3U2QQ?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use: Experts - Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
 
 ---
 

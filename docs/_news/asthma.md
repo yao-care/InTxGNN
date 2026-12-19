@@ -3,9 +3,9 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 19 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 21 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # wheezing (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
+
+2026-12-19
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
+
+---
+
+### [From persistent coughs to recurring colds: Doctors explain why winter brings more respiratory infections and when you should worry | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNmxKUGUtRGkzUm0zMW5rYzNxZjhOT3FLMmd6WWNReDAxdTlyTnhzdC1pV1VKSFBydnh5RHVyNTlYNU9NQTlDUVJfa1Jia0dwSk81OGYzbUxBb3RLckl6OWRiTWRhR3p4a091SWpZZW9Rak5TeFE0T0RsM2dFeWJ4TFlYbHoxWDZtdHhMMi1yckhoUDlBQVpqMWkyZ1ZXSXg1aEZ2X2lGSmE5QXIzZmRuVjB5T3N2a3Rha2NmSWdvc1BETFVBUFZJMGtSazBoQWtVTkdRVHJ3RzZMNnRiQk5vVWlFS1lBU0ZjemxtTVVRSjR3UFhOeENqXzYydk5jUlpjYkVSX3JXQktESGtwTGNiVEwwLXAtQmNGbVpNZFpTWTF1NWR30gGqAkFVX3lxTE1sUGxUX0NFaGIxNHZleHphYlMzZ240QVphTUZ1RElDalFuM2swLTF5ajVldWVWalV4NUNqQXQtSUlDVm85NHpWU0VKNmVpRUQ4UU1tdWF1bHFidWFFWFgxdlhyQUZTczFQX05uMmRoUW5HcFpGLWdPams2Z0RjSnB4Ykk1ZDE2VVVpT09UbnRMZ2RIeTFHVFRhc0gyU3lvOTBNMzhLTnFKdGlmSHRDUV9SZ0Izbm11a05icGFZVGxBQWxZSTFxUjV5a3loTjJMMnBWc05salQtZ2xTREcyLU5EZ25QemN2a2xtOUV3elZ1NTR4dFY3bzJwc1VsMnpxOGl5ajNfLWtOc0lvcHFpQ1pmbUhXWDluLWpaZVdrZ0FESHpzS0NvWkFFZmc?oc=5)
+
+2026-12-19
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNmxKUGUtRGkzUm0zMW5rYzNxZjhOT3FLMmd6WWNReDAxdTlyTnhzdC1pV1VKSFBydnh5RHVyNTlYNU9NQTlDUVJfa1Jia0dwSk81OGYzbUxBb3RLckl6OWRiTWRhR3p4a091SWpZZW9Rak5TeFE0T0RsM2dFeWJ4TFlYbHoxWDZtdHhMMi1yckhoUDlBQVpqMWkyZ1ZXSXg1aEZ2X2lGSmE5QXIzZmRuVjB5T3N2a3Rha2NmSWdvc1BETFVBUFZJMGtSazBoQWtVTkdRVHJ3RzZMNnRiQk5vVWlFS1lBU0ZjemxtTVVRSjR3UFhOeENqXzYydk5jUlpjYkVSX3JXQktESGtwTGNiVEwwLXAtQmNGbVpNZFpTWTF1NWR30gGqAkFVX3lxTE1sUGxUX0NFaGIxNHZleHphYlMzZ240QVphTUZ1RElDalFuM2swLTF5ajVldWVWalV4NUNqQXQtSUlDVm85NHpWU0VKNmVpRUQ4UU1tdWF1bHFidWFFWFgxdlhyQUZTczFQX05uMmRoUW5HcFpGLWdPams2Z0RjSnB4Ykk1ZDE2VVVpT09UbnRMZ2RIeTFHVFRhc0gyU3lvOTBNMzhLTnFKdGlmSHRDUV9SZ0Izbm11a05icGFZVGxBQWxZSTFxUjV5a3loTjJMMnBWc05salQtZ2xTREcyLU5EZ25QemN2a2xtOUV3elZ1NTR4dFY3bzJwc1VsMnpxOGl5ajNfLWtOc0lvcHFpQ1pmbUhXWDluLWpaZVdrZ0FESHpzS0NvWkFFZmc?oc=5)
+
+---
 
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 

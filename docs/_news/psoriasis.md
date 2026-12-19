@@ -3,7 +3,7 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 32 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 31 articles, 2 related drugs."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
 
@@ -277,14 +277,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 2026-11-26
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTJYVGNKNHJlekcxNE1kckJ2eVZUbnE5TFpSWWJYR09CSmNISnBHMmRVVENnbkVhSlhieVZBVnhkdF9yUnRCNGxKVTJmSW4yMHNTNjhsT2tJcUVXZjMwSk9OSHkwYkRxR25Zazk0TUJaVHB1NDM1eHh4Z1dFZmlVdkhiX253VVpqdWRiVTlPblVSdlBFMlhGa1RidFF3Q3NZRm5WTlViU1I?oc=5)
-
----
-
-### [Biologics Show No Added Cancer Risk in Psoriasis](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEFULUJVSzczdzNpWlNCbDJ2SE5ndGdmSDg4TUVJNkl6cjN1dG5ZWHRBWWpUTHFxYzR5bHJzR0pfZWtjcDlRZDdoZHIzR0RzcXVlS2pva1hlWllYMHJySk10TTQzbW1Xa1FaQXVPWU1ZTHhzYnN4S3BCYjRCNXIyaF9HZ2dSX3ZjbUFlSXB2Q1FTTDMtSW1kQ3N6OA?oc=5)
-
-2026-11-19
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEFULUJVSzczdzNpWlNCbDJ2SE5ndGdmSDg4TUVJNkl6cjN1dG5ZWHRBWWpUTHFxYzR5bHJzR0pfZWtjcDlRZDdoZHIzR0RzcXVlS2pva1hlWllYMHJySk10TTQzbW1Xa1FaQXVPWU1ZTHhzYnN4S3BCYjRCNXIyaF9HZ2dSX3ZjbUFlSXB2Q1FTTDMtSW1kQ3N6OA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Disopyramide. 10 predicted indications."
 permalink: /news/disopyramide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Disopyramide News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Disopyramide with the latest
 
 ## Related News (50)
 
+### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+---
+
 ### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ADHD</span>
@@ -61,6 +71,16 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0ty
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
+### [I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
-
----
-
-### [Pre-recruitment ADHD not linked to recognized service-related PTSD in IDF conscripts](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDRvWlBjTDljdEdtWjZNZGUtdmwzcU50RlV2TmpTSDUxdExDSUFORzBnckNHT3NmbXR5V2pRS1RhdU12bzFSaWdieU45N25ONkU5Qk9Udmp5WHJJN2p6TDZwY2FKUnpRZm9zWnROY2xoSXRBOVpkeUtXTlA4QnVSOGYzLS1FcnR0VmJITC1hTWhrYnR1RVlhVlV2NDFfUVFQOEJ2TTluT05CNmk5NlE?oc=5)
-
----
-
-### [Live Webinar December 3: The Invisible Connections Between ADHD, Autism, and Chronic Pain Syndromes](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNHlMeklFZ0Fpd29zQWU4Z3Q4ZjZjdzYwWWtQNXFOeWRzS29XNDRIM2IwRzZNVXRBVEVQZFoxMnJFY2JndTFVRmVnWWd5Z0J3elp0eFpNRm5Jb1hnREs2NUxCV3VkYkYteGpEWUxn?oc=5)
 
 ---
 

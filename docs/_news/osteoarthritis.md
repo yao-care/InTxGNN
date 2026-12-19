@@ -3,7 +3,7 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 26 articles, 16 related drugs."
+description: "Health news about osteoarthritis. 25 articles, 16 related drugs."
 permalink: /news/osteoarthritis/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>26 news articles</strong> and 16 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>25 news articles</strong> and 16 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,7 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Scientists regrow knee cartilage offering new osteoarthritis therapy for the elderly | Business Mirror - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
 
@@ -251,14 +251,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2l
 2026-11-29
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
-
----
-
-### [Cochrane review challenges benefits of turmeric supplements for knee osteoarthritis](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
-
-2026-11-19
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiywFBVV95cUxQME1MTXpRZnNNLWR1Ul9WeWZ2SDdoMFFnVzViNkEwQjE3eUUxVUQ1R21wX0tpWVZHV0plRllmZFhRRmh3N3kyODRTeHIzNHhmNWJzdy10b1JpQ1VITGJuUlRkZi1ZOGkwTTNmNnRHbVM2U3p6M2Y2Vm9CMlRMdDQtcnFZVlNFZU1wQjY2aGYxcWJtVGpYZ01CSWlYb1gzbGd0blMzc3BDbTlaOFV3d1hEajlmclZsYmNnTlROUDJMSWJaMUlWNTItbGROOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halometasone. 10 predicted indications."
 permalink: /news/halometasone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Halometasone News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Halometasone with the latest
 <li>polyp of external auditory canal</li>
 <li>polyp of frontal sinus</li>
 <li>polyp of ureter</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li>fibroepithelial polyp</li>
 <li>polyp of vulva</li>
 <li>neoplastic polyp</li>
 </ul></li>
@@ -84,6 +84,26 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpj
 
 ---
 
+### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+---
+
+### [VB80 Fell Within Physician Tolerance in 65% of Lymphoma Cases](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHBCOW9Jam4yRG1KenBlX1Ewd3FiM3U2NzJpczNfRm8ydWFNRTMwb2RJbGNUUmx0LWJESkFJTjlsR0l3TTlsU2RWUTVEeXRaTVZydkU5a3htbkhfWjJkNUs4ZzU3OVhPWWQ2OF9MbkdEZUtGaFc4S1pBMXNzbTlSQVZjY3NqSnRTRHpsTEJ3?oc=5)
+
+---
+
 ### [ASH 2026 | 30-month results from the phase III EPCORE FL-1 trial of epcoritamab + R2 in R/R FL - Lymphoma Hub](https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkpUdk4xYUVtNUY4OThxS1Z3WTBoVEZoNV8zclJhc0lzQ0dZM0VFODV1Z0hwYVhiYmxCVE1zM0ZHTUJMUlFla3o1QTlNSXUyaDRlSWRCNmpjeU1LUmMzWTdqMFhIclNzRENSQ21XeU1yVUE2cGNsRmhVNlpYOFk4a2trUmZMbWFXQ0pXYWZLdERmaHhDSC03TjMtek1xQ0JUM3J2aUgtNGV6VEppS2t3Q1VOVjdaQXhPYVVqbHpacEZlTXQ5NDFMaE5ITUR3QQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">lymphoma</span>
@@ -101,6 +121,16 @@ Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkpU
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+---
+
+### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080c
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkR6Y0ZFc0U3dHdrNG9LY2t1LW1XX0dEcjQ3VFFUb0piRHBlVmIwd21lR2Y3VzAzSW11a3dlNHZFLXd3YmQtYzJlS2haN3JkdWNDS29zNWdMa3JrUGFXY2tpZWRxTURqQ2ZvLVkySE9INVdyYnJKbEEzWUxYUGtESDc1aWNuaVl1NjdXb19YSU5HbmRQWmE3akNLYVhJc1VpZ2lTY1pJM3BLRXlSOHBsUjVOVl90cnFvcmJJZHVpeFhGSVHSAcMBQVVfeXFMTTZEemNGRXNFN3R3azRvS2NrdS1tV19HRHI0N1RRVG9KYkRwZVZiMHdtZUdmN1cwM0ltdWt3ZTR2RS13d2JkLWMyZUtoWjdyZHVjQ0tvczVnTGtya1BhV2NraWVkcU1EakNmby1ZMkhPSDVXcmJySmxBM1lMWFBrREg3NWljbmlZdTY3V29fWElOR25kUFphN2pDS2FYSXNVaWdpU2NaSTNwS0V5UjhwbFI1TlZfdHJxb3JiSWR1aXhYRklR?oc=5)
-
----
-
-### [FDA Grants Accelerated Approval to Tirabrutinib for Primary CNS Lymphoma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeG9kRHBYdFB4Z05UQ3VMWkNBMnBBb3J5RFhqV09mWG9VYVQxb0VvQXIwQ29ZOTlMZTdYMzZuLTY1UEZJUUJhMHJnN2xIdDJ1NEVzTUViWHdtVjI3R21uVWhaOTVCLUpEaS0tNVVTQkxHck5LcDJtYk1tZGViNzdTenNtSFplZ1NESW0tV2w5aVpCNWJqODdXbE01RUdlMkVMeWJTbWhDUTYzS1k?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
+
+2026-12-19 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
+
+---
+
+### [From persistent coughs to recurring colds: Doctors explain why winter brings more respiratory infections and when you should worry | Health - Hindustan Times](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNmxKUGUtRGkzUm0zMW5rYzNxZjhOT3FLMmd6WWNReDAxdTlyTnhzdC1pV1VKSFBydnh5RHVyNTlYNU9NQTlDUVJfa1Jia0dwSk81OGYzbUxBb3RLckl6OWRiTWRhR3p4a091SWpZZW9Rak5TeFE0T0RsM2dFeWJ4TFlYbHoxWDZtdHhMMi1yckhoUDlBQVpqMWkyZ1ZXSXg1aEZ2X2lGSmE5QXIzZmRuVjB5T3N2a3Rha2NmSWdvc1BETFVBUFZJMGtSazBoQWtVTkdRVHJ3RzZMNnRiQk5vVWlFS1lBU0ZjemxtTVVRSjR3UFhOeENqXzYydk5jUlpjYkVSX3JXQktESGtwTGNiVEwwLXAtQmNGbVpNZFpTWTF1NWR30gGqAkFVX3lxTE1sUGxUX0NFaGIxNHZleHphYlMzZ240QVphTUZ1RElDalFuM2swLTF5ajVldWVWalV4NUNqQXQtSUlDVm85NHpWU0VKNmVpRUQ4UU1tdWF1bHFidWFFWFgxdlhyQUZTczFQX05uMmRoUW5HcFpGLWdPams2Z0RjSnB4Ykk1ZDE2VVVpT09UbnRMZ2RIeTFHVFRhc0gyU3lvOTBNMzhLTnFKdGlmSHRDUV9SZ0Izbm11a05icGFZVGxBQWxZSTFxUjV5a3loTjJMMnBWc05salQtZ2xTREcyLU5EZ25QemN2a2xtOUV3elZ1NTR4dFY3bzJwc1VsMnpxOGl5ajNfLWtOc0lvcHFpQ1pmbUhXWDluLWpaZVdrZ0FESHpzS0NvWkFFZmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNmxKUGUtRGkzUm0zMW5rYzNxZjhOT3FLMmd6WWNReDAxdTlyTnhzdC1pV1VKSFBydnh5RHVyNTlYNU9NQTlDUVJfa1Jia0dwSk81OGYzbUxBb3RLckl6OWRiTWRhR3p4a091SWpZZW9Rak5TeFE0T0RsM2dFeWJ4TFlYbHoxWDZtdHhMMi1yckhoUDlBQVpqMWkyZ1ZXSXg1aEZ2X2lGSmE5QXIzZmRuVjB5T3N2a3Rha2NmSWdvc1BETFVBUFZJMGtSazBoQWtVTkdRVHJ3RzZMNnRiQk5vVWlFS1lBU0ZjemxtTVVRSjR3UFhOeENqXzYydk5jUlpjYkVSX3JXQktESGtwTGNiVEwwLXAtQmNGbVpNZFpTWTF1NWR30gGqAkFVX3lxTE1sUGxUX0NFaGIxNHZleHphYlMzZ240QVphTUZ1RElDalFuM2swLTF5ajVldWVWalV4NUNqQXQtSUlDVm85NHpWU0VKNmVpRUQ4UU1tdWF1bHFidWFFWFgxdlhyQUZTczFQX05uMmRoUW5HcFpGLWdPams2Z0RjSnB4Ykk1ZDE2VVVpT09UbnRMZ2RIeTFHVFRhc0gyU3lvOTBNMzhLTnFKdGlmSHRDUV9SZ0Izbm11a05icGFZVGxBQWxZSTFxUjV5a3loTjJMMnBWc05salQtZ2xTREcyLU5EZ25QemN2a2xtOUV3elZ1NTR4dFY3bzJwc1VsMnpxOGl5ajNfLWtOc0lvcHFpQ1pmbUhXWDluLWpaZVdrZ0FESHpzS0NvWkFFZmc?oc=5)
+
+---
 
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
@@ -267,16 +287,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V
 <span class="news-basis">Link: “wheezing” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
-
----
-
-### [WHO warns against antibiotic use for cold and flu | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">sore throat</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [Inshorts](https://news.google.com/rss/articles/CBMilwFBVV95cUxORG15dHJCMWNITzY4bnRqWEFBR1RVQ042LVdyTXVUTGJhUmdfYmdlc3pyR0VmaEFIQVYtazlyNlZOOFhwT2dUcDlRWEpTakVydTZ1VGF1UzBWSkxCMWdkY1RqSngySVZxTEZvUU5jM2ViMDZPUFY0RnhIaUFNX3FKQTlTUGxORUpDNWRieDEybkxxejVQOHdr0gGcAUFVX3lxTE14QjQ5WnNxRGlfVG9WS01RMnR2eXdkM0Rialh5dEdPZVlZOGhiRWFDdGxUV1pCTmJmSng5RTdHSUo3UUFLdlQ5STJlQzFhcGo1dnNpZHcwTXVzeVppU2d0V1U5RWxOVGEwMGtfVUZLVVdFeW5WUGtoY0FhazgwSTlGM1FIc19pX1I3YjZaSzgzbldQR3VjMWRvV3BFeA?oc=5)
 
 ---
 

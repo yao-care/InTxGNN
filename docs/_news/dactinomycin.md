@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>39 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [CEL-SCI study shows Multikine boosts 5-year survival to 73.4% in oral cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
 
@@ -135,6 +135,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdh
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmZFUFQ4d2tUWTlRWkFLbWFyQ2hmY2lkUkZEQzFHWmJMdDA4R1ZWdXl1dGdkQVlvYVFqVkJBUy1fMTVubzh3ZE9LaHo5bzVubjFIZnhEOTVJOXF3U29zYTZRNGJwS3FWSWEzcHZsSUUxTHdiRHNDSWdYVGNMelZfNmc3WkNoRUwwT1g0TjJ4aTNnVlpoTzdzVHJVbEk?oc=5)
+
+---
+
+### [Serum Biomarkers Were Associated With Disability Severity in Cross-Sectional RRMS Study](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZaQTU0WXVreV9PdFNkdnAyMWZfeGJURk9sdXVtN1JPOHN6clhLWV9zLWpGQkoxZTlYNWJuczJ4OXlCeWM0NTA1M29hMDdVdFhDaksxd1ZfY1R2UEdqNzRROWJHWjNFMm03MmhXODFkM01ROFY0RFEwdTlTalhwbHROb3ktam56UjFMRHNra3JfZ2g5RjA2TC1pWFhEbUhyR0RvMkxiNjhyWWV1anQxTWxB?oc=5)
 
 ---
 

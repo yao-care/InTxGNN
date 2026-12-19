@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>27 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [AI-Assisted Ultrasound Not Non-Inferior to MRI in Detecting Prostate Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
 
@@ -86,6 +86,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJ
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrbWhxbWd2bG1GdEZLeUl3YlNNYzBFSS02Q0RFUEI4anlWYnN2ZWlDVnQ0RXdQaVBkeGg4aUFzdV9jQ0JoNzlsTjV5eHY1SWxwcUhrZUg3Y21Kd3VLaW83MVR0MTJPRm5CNE1DbmFyNzRERDl5UlJlT25ZckdpTkZWTjBfM0x3OF9ma3MtcXdhSGczSThoWVFBSTJYVE40WEx4a2hJ?oc=5)
+
+---
+
+### [Fikreab Tefera: When to Start and Stop Prostate Cancer Screening Under the 2026 ACS Guideline](https://news.google.com/rss/articles/CBMidkFVX3lxTFBweVBVeDZFT2otajk0SEhjVXFUc2dRZlo2MEFfbzBZNy1PMlFtYXdXVGxNUVdRakRDSmNpS0Q4dktDRzY0UDJLWWdPa183UjZZekhwSVRDTGhrZVdlUDFlVWlVQ2pUeFlFRmFMNkVHM3lGb2JyX3c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBweVBVeDZFT2otajk0SEhjVXFUc2dRZlo2MEFfbzBZNy1PMlFtYXdXVGxNUVdRakRDSmNpS0Q4dktDRzY0UDJLWWdPa183UjZZekhwSVRDTGhrZVdlUDFlVWlVQ2pUeFlFRmFMNkVHM3lGb2JyX3c?oc=5)
 
 ---
 

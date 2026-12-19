@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (non-small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (non-small cell lung carcinoma). 5 articles, 9 related drugs."
+description: "Health news about NSCLC (non-small cell lung carcinoma). 13 articles, 9 related drugs."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # NSCLC (non-small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (non-small cell lung carcinoma)?">
-<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>5 news articles</strong> and 9 related drugs.
+<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>13 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,71 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (5)
+## Related News (13)
+
+### [Michael Burns: Phase 1 Results For Telisotuzumab Adizutecan in NSCLC](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZakRIZHNDN1U5bEJSeVA3QU54RHhwMXRjU3Fnc1M0M0ZBdmtDYTFsWGUyRElfa296VjhmbW5IMEVKUXl3TXhZWTluUWNmZXE3dDc3QWtSV1BoQnUyX2xZREpQWG1VRUdSa3E4TkY5d0dpblZOR2U3dmVR?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZakRIZHNDN1U5bEJSeVA3QU54RHhwMXRjU3Fnc1M0M0ZBdmtDYTFsWGUyRElfa296VjhmbW5IMEVKUXl3TXhZWTluUWNmZXE3dDc3QWtSV1BoQnUyX2xZREpQWG1VRUdSa3E4TkY5d0dpblZOR2U3dmVR?oc=5)
+
+---
+
+### [HER2-Mutant NSCLC: Oral TKI Access and Financial Barriers](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
+
+2026-12-19
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
+
+---
+
+### [Dr Qin on Safety/Durability for Zidesamtinib & Taletrectinib in ROS1+ NSCLC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0xBYTlRLVJJTTFhV3ZkaDhDaTF3UEJaTTgwZFp1SDJyaExKUEh1aG5VaEt0TWR5V3NvaHlNN2FveDRwQld2aGx2M2tFclBJT2FyRzRaZncwTmctSXNlblN5ckZWOVk1c1FkSWJ4bEdqcmIwR2FVdUJYelRDTVJXZEtrNGQ2eVc0cXB0R0JfakZDaVFXZUVEaFMzTVBOcEU3M0h3?oc=5)
+
+2026-12-19
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0xBYTlRLVJJTTFhV3ZkaDhDaTF3UEJaTTgwZFp1SDJyaExKUEh1aG5VaEt0TWR5V3NvaHlNN2FveDRwQld2aGx2M2tFclBJT2FyRzRaZncwTmctSXNlblN5ckZWOVk1c1FkSWJ4bEdqcmIwR2FVdUJYelRDTVJXZEtrNGQ2eVc0cXB0R0JfakZDaVFXZUVEaFMzTVBOcEU3M0h3?oc=5)
+
+---
+
+### [Second-Line Immunotherapy Linked to Longer Survival in Driver-Negative NSCLC](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEZKU1dzQXlxdjVha3lpUU1uMWpnZzh2VlR0UWVRRnUyWGxOdjhjRGxiZjYzUm50alpzMXFyRUc0cVZmaUEtN0JNMDhOTXNHUHI3cVFTRVNNTk5fYm5qTW1oRDZGcUQ2NEZLN1pMN1lYQU1SZjBCcGozR2dIRExGYzR5V2MtZkc4ckxSZEFKa0luX0ZuY25PWnVkcnA2RW8zQUQw?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEZKU1dzQXlxdjVha3lpUU1uMWpnZzh2VlR0UWVRRnUyWGxOdjhjRGxiZjYzUm50alpzMXFyRUc0cVZmaUEtN0JNMDhOTXNHUHI3cVFTRVNNTk5fYm5qTW1oRDZGcUQ2NEZLN1pMN1lYQU1SZjBCcGozR2dIRExGYzR5V2MtZkc4ckxSZEFKa0luX0ZuY25PWnVkcnA2RW8zQUQw?oc=5)
+
+---
+
+### [Dr Reuss on Iza-Bren’s Mechanism and PANKU-Lung01 Data in EGFR+ NSCLC](https://news.google.com/rss/articles/CBMingFBVV95cUxPUVo2LUQ0Uy1sMTNTbnozRlJyaWxPUnVmbV9jR3FSTjJPRDhJdnlEdm1VNG9LNTIteDItV2lJbTMzY2NnX0Jkelh3Tk1URHJ6UVVUdlFJV1lpaG95VzM4WW5UX003VXFHd3YxSHNjS3hwYUtoXy1UV3E3TzRjaVZtaVFrRDNCeFA5RTVDVTd5dGhsRWNJSWRoUlJSS0NqQQ?oc=5)
+
+2026-12-19
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxPUVo2LUQ0Uy1sMTNTbnozRlJyaWxPUnVmbV9jR3FSTjJPRDhJdnlEdm1VNG9LNTIteDItV2lJbTMzY2NnX0Jkelh3Tk1URHJ6UVVUdlFJV1lpaG95VzM4WW5UX003VXFHd3YxSHNjS3hwYUtoXy1UV3E3TzRjaVZtaVFrRDNCeFA5RTVDVTd5dGhsRWNJSWRoUlJSS0NqQQ?oc=5)
+
+---
+
+### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+---
+
+### [Telisotuzumab Adizutecan Active in Pretreated Nonsquamous NSCLC - Targeted Onc](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmdVUXQ5a3BUdGc2YzZTZUdlQkFTSWJjNTVBYTA4UC1tWndKcDJVNHFWMm41eGtyLUtKOFZ6MjhhQ2pYVGJaQ0FxeUtyR2R0QnBjREFvZEpTMUMyeUUwcW1lVktsaTU0Q3Z1djlIYkVWZnZpdTdHR29xZGVpQlJ3M2NjSng5OXF6T0kyREVVaWxpaWsxMkE1YXh5Zw?oc=5)
+
+2026-12-18
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmdVUXQ5a3BUdGc2YzZTZUdlQkFTSWJjNTVBYTA4UC1tWndKcDJVNHFWMm41eGtyLUtKOFZ6MjhhQ2pYVGJaQ0FxeUtyR2R0QnBjREFvZEpTMUMyeUUwcW1lVktsaTU0Q3Z1djlIYkVWZnZpdTdHR29xZGVpQlJ3M2NjSng5OXF6T0kyREVVaWxpaWsxMkE1YXh5Zw?oc=5)
+
+---
+
+### [Advanced NSCLC Care Time Varies by Up to 25 Days Across Institutions - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb292amJyNTU2dC1yT3ZnWW9zaFpxWVk4b29YRHJGZjNOQVdtV0tpLWJxLVNDclItSzdOemMtZGl4bk9fRkJSNS1TTGVQYXUxU0lmT2p1RFBwdTlUa3hwdjZ2bzgwaFFrYTRScFNqa3pTNnhTMkRHYlZlNTc5bS1yS0hOY1ItcVBxa2h1anQwMnBXRWxCTEx3WnhR?oc=5)
+
+2026-12-18
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb292amJyNTU2dC1yT3ZnWW9zaFpxWVk4b29YRHJGZjNOQVdtV0tpLWJxLVNDclItSzdOemMtZGl4bk9fRkJSNS1TTGVQYXUxU0lmT2p1RFBwdTlUa3hwdjZ2bzgwaFFrYTRScFNqa3pTNnhTMkRHYlZlNTc5bS1yS0hOY1ItcVBxa2h1anQwMnBXRWxCTEx3WnhR?oc=5)
+
+---
 
 ### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
 

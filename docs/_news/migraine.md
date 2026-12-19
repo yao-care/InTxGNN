@@ -3,9 +3,9 @@ layout: default
 title: "severe headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe headache (migraine). 12 articles, 1 related drugs."
+description: "Health news about severe headache (migraine). 13 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # severe headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about severe headache (migraine)?">
-<strong>severe headache (migraine)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>severe headache (migraine)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “severe headache” and
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+---
 
 ### [WAT Medical Explores Targeted Neuromodulation in Migraine Management at the American Headache Society (AHS) 2026 Scottsdale Headache Symposium - PR Newswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGNUM010SUp1MTdMQWFRSFFOUjR6eEFJQU56Wk5ZdjZrMHNBdjFZRno4MkFOclF0QS1feUdGS0toWV9iZmhTN2RlNklpOU9zMDNMb2kxRGNvUjBDdUJub2QwNGNjQWYtUGxnTTN4M2FwajB0dFhYd2lWZVpBM01zRW1hVHdPaWxjdUJqdm92Z3RKU1FSQlZTSVQ2MXhMUjFsUjhXMzQ4M0FRcm9abUR2SVNWR3JqOGxIdm1VVU1EMVFKbUtwb2J3S2I2Mm5jR0hqb0FxZXRFZ0hiNXJqVER4eU9EX2tQdmhGSjJuZTdyWkNfc2xoNHNUQkxTS3JONlFQTnhqUTNZd2ZvQkcyMVdGZzNTNkprTklMWmhmS2pKVE5FUQ?oc=5)
 

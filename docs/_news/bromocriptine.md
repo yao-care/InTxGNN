@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Bromocriptine News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 
 ### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
+2026-12-18 <span class="news-indication-tag">parkinson disease</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
 
 <span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
 

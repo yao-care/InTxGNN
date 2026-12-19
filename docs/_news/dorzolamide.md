@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Dorzolamide News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
+
+---
 
 ### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
 
@@ -528,16 +538,6 @@ Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [TAPinto](https://news.google.com/rss/articles/CBMirAJBVV95cUxPbDJDUHJJX3A4XzdXd3poTlhrVGdrOEExRXRSMDF0QS1oWHEyN1FkNjN3Q0ZYc1lDazFHdG9aajFOSE5fX1JoLUhWbDNsaFp5M01wNENvajlTYjhVLWwwQ2IzOGk5d3g0eGotcHNWeU1VVFM2S2FPQy1TYnhzR3I0SVZSaXpEYUFzaG9XaUpEX2l3VWxHMmJXdDVUWXpQQTRsTnhmVWhRMFVTekE1VWJFVkRONmlWNXZqQ3M2TUt1aTFhMGRMMko1MXJYNzJGQ29oZFJWU0FiMUVhMTdKbW9nb0dEN25MNTUxZ0lOWFlqOHdlUmIwY0lOZ205NUprUFJwS0N4MzJYd0hzY0szRkhodlFNaC1YNFJKZndsX1llUDFwNmVLeFNNRHREODQ?oc=5)
-
----
-
-### [This cardiac implant delivers microcurrents to fight heart failure - Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk94dk5maUtXdk9TcThsV1h0dXoxRkpTZkxSQ2xCcl9jY3dMbHl6ZkFuM2RoaDNmZzJJNWJ3N2ZDb3RuakxnY0d2VVM4YUoyWkFuS3RPVk5sOU5jSVo0cjRzejd5endrdHFlUllIcXFkenJ3bXRTQ1R5cUhwUDdRX0xCdUZINldoeU4yVFp6Q1V0Mk5VZ0tZNmhQYjByM25ydjJ5YzQ0ODB0em8yWHY5SzdDdWVBQVU?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Medical Design & Outsourcing](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQk94dk5maUtXdk9TcThsV1h0dXoxRkpTZkxSQ2xCcl9jY3dMbHl6ZkFuM2RoaDNmZzJJNWJ3N2ZDb3RuakxnY0d2VVM4YUoyWkFuS3RPVk5sOU5jSVo0cjRzejd5endrdHFlUllIcXFkenJ3bXRTQ1R5cUhwUDdRX0xCdUZINldoeU4yVFp6Q1V0Mk5VZ0tZNmhQYjByM25ydjJ5YzQ0ODB0em8yWHY5SzdDdWVBQVU?oc=5)
 
 ---
 

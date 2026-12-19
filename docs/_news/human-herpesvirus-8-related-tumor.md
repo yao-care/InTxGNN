@@ -3,9 +3,9 @@ layout: default
 title: "Kaposi sarcoma (human herpesvirus 8-related tumor) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 1 articles, 2 related drugs."
+description: "Health news about Kaposi sarcoma (human herpesvirus 8-related tumor). 2 articles, 2 related drugs."
 permalink: /news/human-herpesvirus-8-related-tumor/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Kaposi sarcoma (human herpesvirus 8-related tumor) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Kaposi sarcoma (human herpesvirus 8-related tumor)?">
-<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>Kaposi sarcoma (human herpesvirus 8-related tumor)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “Kaposi sarcoma” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+---
 
 ### [HIV-Associated Kaposi Sarcoma With Suspected Immune Reconstitution Inflammatory Syndrome and Supracondylar Amputation: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc2NqUmNDUGFyVDZESWMtZTJ5NUdSY240X2pRWnVEUDVBUThxaFFkNTVOeGZ5T3RRc05TeHhObE9jb2xRMENEWENzWW9nRkpheE9fajdrVzlKUmNOZFJyeUJxd3ZVR3laWDNYRnc4M3hJVEdKQnJmZ0EtRm1WZzBwX1FEVEwtVGloNXpHalJxSndTU2JjemJZTF84M2hMM1c1djltSXcycHV2LXNOZ01PdDRrOWxqelIxSUNkblZCTWFyTUNJS2VISjFLaV9FNGVtak1TVUhJcDg2RHgwMjBhaFVQRXJ1U1R0WmxFM1AtcmdNTElycXhoOG9EaXBiT2s?oc=5)
 

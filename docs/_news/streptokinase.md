@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 <li>Prinzmetal angina</li>
 <li>hemoglobinopathy</li>
 <li>peripheral vascular disease</li>
-<li class="indication-matched">peripheral arterial disease<span class="indication-tag">📰 peripheral arterial disease</span></li>
+<li>peripheral arterial disease</li>
 <li>partial deletion of the short arm of chromosome 16</li>
 </ul></li>
 </ul>
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 </div>
 
 ## Related News (50)
+
+### [Anaesthetic Management of Caesarean Delivery in a Patient With Severe Mitral Stenosis After Previous Mitral Valve Repair for Rheumatic Heart Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+---
+
+### [Lancet Study Finds 4 in 10 Indians Have Fatty Liver Disease - India News Network](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1BXdXRwQnhhNmxiSkYxT2YxLXliUl9TeGhpR0VVYzEtQzlqa1VQSzZ4M1lYUjNxalpSZE9PV3RRSVgyZFBKR1VNa29WSkN3U2RObFlmbHVUcTBnYkZrc1BpTVNzd3ZvaXNLMi1GbXlIQU92eXhUTWNHS2N1ekRYNV9uaWFRZXZHcGhJNmZiWGUyejRCVUNoVnJnZ2RCUnZncjVF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1BXdXRwQnhhNmxiSkYxT2YxLXliUl9TeGhpR0VVYzEtQzlqa1VQSzZ4M1lYUjNxalpSZE9PV3RRSVgyZFBKR1VNa29WSkN3U2RObFlmbHVUcTBnYkZrc1BpTVNzd3ZvaXNLMi1GbXlIQU92eXhUTWNHS2N1ekRYNV9uaWFRZXZHcGhJNmZiWGUyejRCVUNoVnJnZ2RCUnZncjVF?oc=5)
+
+---
+
+### [Polypharmacy in Cardiovascular Patients Linked to Depression](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+---
 
 ### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
 
@@ -66,6 +96,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTHg4N05STWRp
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYzaG5lNXVIM1FTaXZXendqOHdvMFY1eUpLcV9tQTFiQ2dyY21odWtkMWM1ODI0YzQ1ajVYcEh2UDFqc192YUtiU1paVnUtU2dTZnI0LUIzamRNMG9FSHFDVXJKcE1DMXVaOHNOZUs1cS1TZVcxczJFU21jQU9INmI4bkRKd1I3TWxnWWU2MHh2VXA0UGJRbjBNbUI1REtpQ1VfTDhF?oc=5)
+
+---
+
+### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
 
 ---
 
@@ -116,16 +156,6 @@ Source: [Inshorts](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdl9MaDdl
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUhpZWFoeFg0QmtrdHpVZEM1cWFFQTVTU0g1NmZEbGlDOEQ1alI4Z0NmWFk3VTQyWlhERUwwaXBzdHphclJSM0xLSmVWV19NMWNOVkc3Qk51Qjc0SkxMVEtnWHVad1Zhb3RESUdVcHVJUlZ3QU1JeVUtUnRnQUcxSUk4QWhIeWNwaEQzVGFodmZjSzFPandKV05qNnFhLUI4NWtJSWxQS25hb2M?oc=5)
-
----
-
-### [Lancet Study Flags India's Dietary Gaps: Too Little Fruit, Whole Grains And Too Much Salt](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNElIdjNrNWIycXZYU3AwNWhSUnBGR0luSU9aaUNuWV8tNlA4YW5sRktxRmxnVXpQUEl4S1QtUWVUT0dHZmhhb2EyRFpMZFN2bTlsUW5QN0dPSGlCV0x2bVFudFBSR1YwbHVKNHZiOEgycmM2TjYyUW9tRmpxWV9yU1dMRnAyRU5SZ1VTbkVWRkZyOFA3VjFab1NxSDBkQ1B3Um96bHRVb1QxdV9NSXdFRTdTNEN2djdPdllmN3dnSFFkeFVPYmxaSGoxMXhsVFlpSGNZSlluR1dndlFHVmN6LW5rbklZSzkwXy1fUnJUUdIB9AFBVV95cUxNOE90ZkxEOEplUXoxbHdPVldHVUtfUWFJdjAxWUJPMS1FVzV1QUpnb3p3VzRWa1JPOWJxU1J6aEUzM2FpcnFKLWhPT3p3aHpnTzJwVVU3dE41X3hrdmdpeHBnLTEzbG5NaWtmclliMW1HX0FaanlQbUpSUnpsQ1RiSlJ3R3RnaGVsUkhkaWctZmhsRUNlUlEzQTRuUFlYV3VFbm9WQmp1V2o3Y2IyUFprU0RmU3laSHh3VTQ4MzBScUw3d284ZWpzM29STXZJN0UyUmwxczBQamthY0FPSjR4WU1xbTRxOEhzTW80YjMwZ01RLXFQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNElIdjNrNWIycXZYU3AwNWhSUnBGR0luSU9aaUNuWV8tNlA4YW5sRktxRmxnVXpQUEl4S1QtUWVUT0dHZmhhb2EyRFpMZFN2bTlsUW5QN0dPSGlCV0x2bVFudFBSR1YwbHVKNHZiOEgycmM2TjYyUW9tRmpxWV9yU1dMRnAyRU5SZ1VTbkVWRkZyOFA3VjFab1NxSDBkQ1B3Um96bHRVb1QxdV9NSXdFRTdTNEN2djdPdllmN3dnSFFkeFVPYmxaSGoxMXhsVFlpSGNZSlluR1dndlFHVmN6LW5rbklZSzkwXy1fUnJUUdIB9AFBVV95cUxNOE90ZkxEOEplUXoxbHdPVldHVUtfUWFJdjAxWUJPMS1FVzV1QUpnb3p3VzRWa1JPOWJxU1J6aEUzM2FpcnFKLWhPT3p3aHpnTzJwVVU3dE41X3hrdmdpeHBnLTEzbG5NaWtmclliMW1HX0FaanlQbUpSUnpsQ1RiSlJ3R3RnaGVsUkhkaWctZmhsRUNlUlEzQTRuUFlYV3VFbm9WQmp1V2o3Y2IyUFprU0RmU3laSHh3VTQ4MzBScUw3d284ZWpzM29STXZJN0UyUmwxczBQamthY0FPSjR4WU1xbTRxOEhzTW80YjMwZ01RLXFQ?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cU
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWVGdV9sbzBqaWJVOWtoNjNjWEZjSUJTUHFWcnN5ZmtieHctMEJRZDVpcENiOFU0UkJzaEotTm5YU0V5TnhRZ0RMcEZDeHdiYTVaWEJaX2hFOWZtZkRsTW9GYXpaSHpPcU5wWkU2ck9HQzNZSUYxN0pLTXc4SnBlaGZNTm9HVUhFeTJ1ZUFYZlAtNEdtaVhzUmVRSHpiSzVHRlc1NGMtLTZNUWE3LVE5cjUtNWJFVWhhdS02SDFOWm9rUQ?oc=5)
-
----
-
-### [Peripheral Artery Disease Care at UVA Health: Expanding Access Through the Cath Lab - UVA Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">peripheral artery disease</span>
-
-<span class="news-basis">Link: “peripheral artery disease” → predicted indication “peripheral arterial disease” (L2)</span>
-
-Source: [UVA Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzBmQk9iWjBJa1hsdDdITk1PVjR0aGM0MFgzeXJ6Vm5WaWd1YTE1Vm1JUTF5YUFlNzJlUHlFX2tIYnJuYWZwUUhENjJMU2Z3Z2FpVmRoNGtOa2VZUWh5UGhuc19qWlktYjg2anpMaTRHTFBac0lrZDUzRkloU3hnZWMybw?oc=5)
-
----
-
-### [When Leg Pain Signals More Than Fatigue: Manipal Hospitals Treats Peripheral Arterial Disease Through Minimally Invasive Atherectomy](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcWJiSXN4QU9LTW9iUUNzTUhSZDlseTlzYmlGb1ptYWNPR2huWWFCNFlwZXFjakpDRmFWekwwak43cDZYaERYbEJkUlRFZjgzaUhscVdDLUZzRXRsbUVWcVlSWGZOMHNhR183dDduZi1fZmIyRmRwSXdJVlo1Zk5qbDVxX21UZHVaell3c1Q3ZFlQTGV5ZjBVdlVjZlU5Qlc2eDZhWHh4MDk0TTM3VXRYNTM5U3dWLVF3UEdrX2N0allSbjRUeURpdHE1VjEzTWdXSUtZcFVwTlRXRHdnRTNiSTh1Wm0ybW9qZ0gwWnRwc0Y?oc=5)
-
-2026-12-11 <span class="news-indication-tag">peripheral arterial disease</span>
-
-<span class="news-basis">Link: “peripheral arterial disease” → predicted indication “peripheral arterial disease” (L2)</span>
-
-Source: [Newspatrolling.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcWJiSXN4QU9LTW9iUUNzTUhSZDlseTlzYmlGb1ptYWNPR2huWWFCNFlwZXFjakpDRmFWekwwak43cDZYaERYbEJkUlRFZjgzaUhscVdDLUZzRXRsbUVWcVlSWGZOMHNhR183dDduZi1fZmIyRmRwSXdJVlo1Zk5qbDVxX21UZHVaell3c1Q3ZFlQTGV5ZjBVdlVjZlU5Qlc2eDZhWHh4MDk0TTM3VXRYNTM5U3dWLVF3UEdrX2N0allSbjRUeURpdHE1VjEzTWdXSUtZcFVwTlRXRHdnRTNiSTh1Wm0ybW9qZ0gwWnRwc0Y?oc=5)
-
----
-
-### [Cardiac Arrest/Heart Disease - Don McLean - Experts Available | Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHlTelVTWS1ndG15Z2o5Tm5fTEJJOTZRT3podENyZ2FNTzk4amV4N05yS0k0enh0MVBnSXdTNkdIbTdmR3oxd1g5RkRMLUpBbTR2SEhlb25rU3ZHTnNNbF9vQUxwVjkwVFI3VTVNcEtGWEhQNE1tenc3SWhjaFBFdEFBdFRGVmRvLUR0aEhlamZaZG9J0gGUAUFVX3lxTE1IeVN6VVNZLWd0bXlnajlObl9MQkk5NlFPemh0Q3JnYU1POThqZXg3TnJLSTR6eHQxUGdJd1M2R0htN2ZHejF3WDlGREwtSkFtNHZISGVvbmtTdkdOc01sX29BTHBWOTBUUjdVNU1wS0ZYSFA0TW16dzdJaGNoUEV0QUF0VEZWZG8tRHRoSGVqZlpkb0k?oc=5)
 
 ---
 
