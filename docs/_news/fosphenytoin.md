@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5)
 
@@ -138,6 +138,16 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cU
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
+
+### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
 
 ---
 

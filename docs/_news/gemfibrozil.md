@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemfibrozil. 9 predicted indications."
 permalink: /news/gemfibrozil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Gemfibrozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Gemfibrozil?">
-<strong>Gemfibrozil</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Gemfibrozil</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,14 @@ This page combines the AI-predicted indications for Gemfibrozil with the latest 
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>methemoglobinemia, alpha type</li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobin reductase deficiency</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (45)
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
@@ -50,6 +50,46 @@ This page combines the AI-predicted indications for Gemfibrozil with the latest 
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+---
+
+### [A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
+
+---
+
+### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
+
+---
+
+### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+---
+
+### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
 
 ---
 
@@ -160,6 +200,16 @@ Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
+
+---
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
 
 ---
 

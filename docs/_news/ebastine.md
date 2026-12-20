@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ebastine. 2 predicted indications."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ebastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
 
 ### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 

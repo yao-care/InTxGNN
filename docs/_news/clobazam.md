@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLV
 
 ---
 
+### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">restless legs</span>
+
+<span class="news-basis">Link: “restless legs” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
+
+---
+
 ### [Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
 
 2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
@@ -74,13 +84,13 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV
 
 ---
 
-### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
 
 <span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
 
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5) · [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5)
+Source: [The Missoulian](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3h2TUY0Q0NrUFhycVhLdV9POThTNmJsVHNGam81S2VNVE81ZnU2SnFYSnhqWF84RjRLMjZzaXFUdWg2VWN3Vm5sbTYzbnhQSmZERjgtM3cxVUFobURjTFhvaV94eFowaHNSTDdoWC13TkdTVS1SOFhOc3k2RFozMFVidEdIQnRPR21kV1dNUUJaRWV4SUNOMFRBWnlpYldWT29UOHR3?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTdPSkZDaTF6eTVZazkyQjAzUzVycktJTHdoUV9VNXhJbUxsekM0QTVrdlAxUGNPeWp4QkRWYzFydEV0VHczNDlDYzdlVjVrczV2QTFrMUdmN290R1JnNG5La3NHY1BlWkF6eDNQQkNCelUzQzVvaVM2NmdHZVQyOGtBN1NEOXdJeXpTcmpCYUx5WUhpX0pjTFBmMS10RVdDYlBYeG1wV3daSDdTUHlnZHFSMy13RDRVcmh1U0pHaE1VMW9udzkwRzhkREZ1OVhZZE5OSmwwdnlPQVBhQzJsNg?oc=5)
 
 ---
 

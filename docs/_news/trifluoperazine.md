@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trifluoperazine. 1 predicted indications."
 permalink: /news/trifluoperazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Trifluoperazine News
@@ -34,6 +34,96 @@ This page combines the AI-predicted indications for Trifluoperazine with the lat
 </div>
 
 ## Related News (50)
+
+### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
+
+---
+
+### [Two Species Showed Exploratory MetS Severity Links in Stable Schizophrenia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
+
+---
+
+### [Male with schizophrenia reported at Groton market, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWxxbktLQlRnTmIzN1Fjdmg2NU1hOFc4NG02LVdRQ1VUMnlyQTlFckgtcmctVDJWMGdSZkVycndIS3N2bGloVUNxSFBEcU5jeVZrcmstb0VxTkZ1enlJUWVqeXlJSE9aeGw0MU05MzJQMHk1djRIMmZKeW8xaEJhSC1xSzJ1NXVmaDRWSUhfWEJWQm9jVkNPRTNIbWlEaGZWVmtwOEZUZ01pZFUySlc5TEhQMG5RSXcxNWNGcy1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWxxbktLQlRnTmIzN1Fjdmg2NU1hOFc4NG02LVdRQ1VUMnlyQTlFckgtcmctVDJWMGdSZkVycndIS3N2bGloVUNxSFBEcU5jeVZrcmstb0VxTkZ1enlJUWVqeXlJSE9aeGw0MU05MzJQMHk1djRIMmZKeW8xaEJhSC1xSzJ1NXVmaDRWSUhfWEJWQm9jVkNPRTNIbWlEaGZWVmtwOEZUZ01pZFUySlc5TEhQMG5RSXcxNWNGcy1R?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbGRURmpXQ0pVS0NhNWVQaDdmU01ETEItdFVrcm85cWVMc0hhYmlxdTdidVJMcVljd3gySU5hZENzSEZqV3d5T3ZsV0hubmQzVGhjR1NKc2pwVFdJYTdFcUszQWswdl94dk9Wb3pJcEI5Z3NJRTA2V1AtdmpHSEZqYmdCa0VaeXNEZmJ2ZGJhTER3ci1kaGFERlRlZEEzdkVtQ1hPZTUzblUzVWJYcHYwdGo1WG5CLXhKUENJd0hqSGQ4d2s?oc=5)
+
+---
+
+### [Welfare check for man with schizophrenia at Capitol Park, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2pHLUpON2ZzazIyVTFZaUNZVzJENDVqWVJlc1lLdVR1aGJhWmN3Y3lNN3RhYlVaOXNLOUdRdjJ3NGptTmhHLTBNVmVKZ2JxSVUtdHFpamdDWEtYd2cxS0MyTl8ya1dyZWxjSXdZV1lNLURHV1hPUklwSjljSXZEaGM2X3RCVXFhMTJlVVBaUzJwUUpEWVBCV1NkT1RlNERYUEdmMjRIdWNHcENleHl4UHdNdUdlS3FscUVXaEUtM0I4VVdnUHNF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2pHLUpON2ZzazIyVTFZaUNZVzJENDVqWVJlc1lLdVR1aGJhWmN3Y3lNN3RhYlVaOXNLOUdRdjJ3NGptTmhHLTBNVmVKZ2JxSVUtdHFpamdDWEtYd2cxS0MyTl8ya1dyZWxjSXdZV1lNLURHV1hPUklwSjljSXZEaGM2X3RCVXFhMTJlVVBaUzJwUUpEWVBCV1NkT1RlNERYUEdmMjRIdWNHcENleHl4UHdNdUdlS3FscUVXaEUtM0I4VVdnUHNF?oc=5)
+
+---
+
+### [Overview of the Schizophrenia Drugs Market: Key Industry Trends and Future Prospects](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDRtbGVGcDBnZ04taVp6eDlXbTBBeXpLSVZud21OaVphaG9Scm1SMG1uamwtYUl3bkd5VjBOb1ZhMWVQd1RhbFVySk11Wm52TUFNQkdqMTl3b1M2NjRpVmNTT283Yk52U2ZIUGdqZ1BCcGg5aDgyNFN1UURObHBVWlhsbE9BdHVPd3BRZ2g1ZzhHSjhKQ0F2Q3NtcWp4YW8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDRtbGVGcDBnZ04taVp6eDlXbTBBeXpLSVZud21OaVphaG9Scm1SMG1uamwtYUl3bkd5VjBOb1ZhMWVQd1RhbFVySk11Wm52TUFNQkdqMTl3b1M2NjRpVmNTT283Yk52U2ZIUGdqZ1BCcGg5aDgyNFN1UURObHBVWlhsbE9BdHVPd3BRZ2g1ZzhHSjhKQ0F2Q3NtcWp4YW8?oc=5)
+
+---
+
+### ['Don't send me to prison': 31-year-old woman with schizophrenia begs UK court for mercy after accidentall - The Times of India](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcmVXd0haM1ZYZW1sX0NUNktYTjBZQjFOWGUtZ1lPMzhFa0lEVVZTV1VSNk5CUENqd0NJYVl5c28tcloxWFRiaGxrU2otVTkyQkNlNzRUa0Z1SV9uREl2bndiVFBCQy1TZEI3akY2dUhnQ1JhU3p6SjZlS1YtNDk3LUhsY1NFZTluWHdLMHBfRnN3THJ5TU1pdVR5S1R6UUZfcktTemF5TnNOOC0wNGlyUjJqOW9xVXpVSFJ1cy1ySjhyZ3JaQmtTTjZHaHRBSmdlUGZRR2JKd2FsQk54d2dzT2ZYRU5RczJRbDBUTllqeUkwNXEzZzRrRVJvcmU4ZkpqQjktbGdiSjlqN3VSSGFGTHRWMWdoS1lwamZaOGxDMUlJY09PclVEYzI0VGpBN2NDdG1wTFZERGxDdHBIdkJRN05UaVdmUkswRE9yTEl6VHh5ZjYwYl9faEdyWVNRUdIB4wJBVV95cUxNYnBHVHpiTWViRnIxWE5KTHIwTWE0OW9CUWZ6R0JaM182TEtPUkdEanZ1QjZJZk14dEJITGJSLThTRUMwYkFzRUduMm1aYWFuSC0wMkNGRnQ4dVVLX0dQWTNJR3AxY2kwc250UUdPUVFiQkZmcmhxellMVkQwUlhDUExGcXplMEVsSE5CR0dEVXlYUUwxdDVxcEdBbHc3YkcxemFFMXJQZGJvNlg3cXBTdjltRk1PQWF0Umd3ZGppSTdoeFVQbHFzZnpoQVluRGhKTjJHcU5vVzFWV1JJLXpxNEVTbmFGbFdDcWFBQlNEbHQ0a2xReklENFZJVWt5eTdWdlpQajRfY0JaYXJwYzBOQ0h1RERmYVVaUGpVQVVnRUI5UVEyMktOaE8wQ1JvdkJKSXVuWW1OTmNOdHJJM3pOS0lqdkRzSFNkNWl1akhUZmtweFRTLVc3NkNBVTZLdlgxNFJV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcmVXd0haM1ZYZW1sX0NUNktYTjBZQjFOWGUtZ1lPMzhFa0lEVVZTV1VSNk5CUENqd0NJYVl5c28tcloxWFRiaGxrU2otVTkyQkNlNzRUa0Z1SV9uREl2bndiVFBCQy1TZEI3akY2dUhnQ1JhU3p6SjZlS1YtNDk3LUhsY1NFZTluWHdLMHBfRnN3THJ5TU1pdVR5S1R6UUZfcktTemF5TnNOOC0wNGlyUjJqOW9xVXpVSFJ1cy1ySjhyZ3JaQmtTTjZHaHRBSmdlUGZRR2JKd2FsQk54d2dzT2ZYRU5RczJRbDBUTllqeUkwNXEzZzRrRVJvcmU4ZkpqQjktbGdiSjlqN3VSSGFGTHRWMWdoS1lwamZaOGxDMUlJY09PclVEYzI0VGpBN2NDdG1wTFZERGxDdHBIdkJRN05UaVdmUkswRE9yTEl6VHh5ZjYwYl9faEdyWVNRUdIB4wJBVV95cUxNYnBHVHpiTWViRnIxWE5KTHIwTWE0OW9CUWZ6R0JaM182TEtPUkdEanZ1QjZJZk14dEJITGJSLThTRUMwYkFzRUduMm1aYWFuSC0wMkNGRnQ4dVVLX0dQWTNJR3AxY2kwc250UUdPUVFiQkZmcmhxellMVkQwUlhDUExGcXplMEVsSE5CR0dEVXlYUUwxdDVxcEdBbHc3YkcxemFFMXJQZGJvNlg3cXBTdjltRk1PQWF0Umd3ZGppSTdoeFVQbHFzZnpoQVluRGhKTjJHcU5vVzFWV1JJLXpxNEVTbmFGbFdDcWFBQlNEbHQ0a2xReklENFZJVWt5eTdWdlpQajRfY0JaYXJwYzBOQ0h1RERmYVVaUGpVQVVnRUI5UVEyMktOaE8wQ1JvdkJKSXVuWW1OTmNOdHJJM3pOS0lqdkRzSFNkNWl1akhUZmtweFRTLVc3NkNBVTZLdlgxNFJV?oc=5)
+
+---
+
+### [A Woman with Schizophrenia Took Out an Online Loan: The Court Declared the Contract Invalid but Obliged to Return 4000 Hryvnias - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQV29BTGtUZ29IbjBuWFVXRkhGS3JqOWpqaGU1OHlUYmJyUExXcW44RS1WZkZ1MjNYamZUU05GWS1vaHQ0ZWxsR3JDeUY2bWF0VExQcXlxYkFMUXpXd2VaVHc3LUtSaEFSanFic2NsYmwxdHAxNlRlLWhoUUYxZTl0Y1JSSzJQeUVacGVVeXpCMEdBeWt3Q0NEaU44NmktWFlZUk1TYlFTLUJyQzlYb2Jxb0dtSzV3ck9ueE0yRVJNQjRlZDdHZEFGU2JCSUFaem45X1RnQzlZbC15ZFVqWEJqTk15X19tWVhyNzMzbFpYcDM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQV29BTGtUZ29IbjBuWFVXRkhGS3JqOWpqaGU1OHlUYmJyUExXcW44RS1WZkZ1MjNYamZUU05GWS1vaHQ0ZWxsR3JDeUY2bWF0VExQcXlxYkFMUXpXd2VaVHc3LUtSaEFSanFic2NsYmwxdHAxNlRlLWhoUUYxZTl0Y1JSSzJQeUVacGVVeXpCMEdBeWt3Q0NEaU44NmktWFlZUk1TYlFTLUJyQzlYb2Jxb0dtSzV3ck9ueE0yRVJNQjRlZDdHZEFGU2JCSUFaem45X1RnQzlZbC15ZFVqWEJqTk15X19tWVhyNzMzbFpYcDM?oc=5)
+
+---
+
+### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+---
+
+### [Can What You Eat Boost Your Mood? How Fish And Meat Impacts Mental Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+---
 
 ### [Over 30% menopausal women report anxiety, depression. Only 8% get help](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
 
@@ -152,6 +242,16 @@ Source: [WFLA](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlRDWTl2cnd2
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Sunday World](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWZrLTFyMEMtODQzVG1fSFRWS2RyZDZST1hZeE53eHpmUmtJQjVobWpDRG5MSGdxTEtQSExoSnpmSnlOOHk0ZFNiQ1A3WHo4c3E0d1dHNXRVQXZ6MkcyOF90ZUhYM3dZSnRTNDNzLVRnVXZXVEhJSldhdWpBcDd6MmZyTzZYcFBBRGJkcmNMR3dza0hlRTk3ZjdwT1NxeXJydmNxcFV4c05VZWJLU2VNcXlBZFdEaXlTSnRlclNMZTJCekZyLXJBU2NibG8tV2xMV1VoSXl0NWVSeDdaYnZSTXNuelN4Y2pPWmhxbllPcWJXQQ?oc=5)
+
+---
+
+### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
 
 ---
 
@@ -432,106 +532,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
-
----
-
-### [Forecast Report on the Generalized Anxiety Disorder Market Including Segment Analysis and Strategic Industry Insights - EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
-
----
-
-### [6 Calming Self-Care Activities for People With Anxiety Disorders - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZY0c1dEhON2YwTmtkNXhmbHExMHAxLXYtQmliMXVoUmJ2Mkp6TjhlQW9Mc0xTWDdISzB2MTF2R202V25MZXI5b0pMWVZ1ZUpxYnlXc2l0eWg2WUFnVUVLaV9PYm5OVDUzeGl6RkNHUTMxUmMwYWZnUUU1VHhHbWtSenRhYzlrQ2l5a2ROVnJaak1LTUFsOVlodUI1aC1CQ1g5VVp4blNkMGNhRjREWHBn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZY0c1dEhON2YwTmtkNXhmbHExMHAxLXYtQmliMXVoUmJ2Mkp6TjhlQW9Mc0xTWDdISzB2MTF2R202V25MZXI5b0pMWVZ1ZUpxYnlXc2l0eWg2WUFnVUVLaV9PYm5OVDUzeGl6RkNHUTMxUmMwYWZnUUU1VHhHbWtSenRhYzlrQ2l5a2ROVnJaak1LTUFsOVlodUI1aC1CQ1g5VVp4blNkMGNhRjREWHBn?oc=5)
-
----
-
-### [The “Invisible Anxiety” Fueling Remote Employees’ Communication - Harvard Business Review](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhYWWowZGhObnJxMWMtREl1SXNWaXNHTmJUWnJyVGVCQmRfWGFYd1JHaEp5OURTMElhYjc1MGppeG0yaVc5NXZvNS0xdkJRc00yUk05R01BU0NCZm1CWG1GSTNrM0kwOHBLZjNJTGFGS3FFLU9FSjY2V19HYzJHWFdCNGJZdDZiT204Vw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Harvard Business Review](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhYWWowZGhObnJxMWMtREl1SXNWaXNHTmJUWnJyVGVCQmRfWGFYd1JHaEp5OURTMElhYjc1MGppeG0yaVc5NXZvNS0xdkJRc00yUk05R01BU0NCZm1CWG1GSTNrM0kwOHBLZjNJTGFGS3FFLU9FSjY2V19HYzJHWFdCNGJZdDZiT204Vw?oc=5)
-
----
-
-### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">nervousness</span>
-
-<span class="news-basis">Link: “nervousness” → original (approved) indication</span>
-
-Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sadness</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Is uncertainty on the rise or are we getting bad at tolerating it? - Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
-
----
-
-### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
----
-
-### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
----
-
-### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
 
 ---
 

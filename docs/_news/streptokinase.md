@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Streptokinase News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 </div>
 
 ## Related News (50)
+
+### [3 Everyday Foods That May Be Quietly Raising Your Heart Disease Risk, According to Dietitians](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5)
+
+---
 
 ### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
 
@@ -146,16 +156,6 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBV
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
-
----
-
-### [Not all ultra-processed foods are unhealthy: Study | To read the study in detail | Inshorts](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdl9MaDdlZTR0MEY5ajQ1WFVkaTBnODRfeFJTWkNxX0dBSmQwR1JuMjZERTFpN0pCb0FDRVZidFhGU3lvbnBTa1lRVHdOeVRiaWNrMmhnODFPMHdKWWRwMDVkV1ZNdGVNYXNEemFpOUJmUmVDZXFQVDlTdU5YaEljclZWdko5OV80LUNhU0libldGSExrVVAwRtIBngFBVV95cUxNS2tTMng4eVlFeWhmVl9wZy1aSkIxQVVRRUowZVVaZHg1NkpRUzlyQ1g2blgyaXFFNXQwdEZ6dGVqYjZ5MjVUOThYa2ZVT0JKQ0c5ckw0RUg4NWg5MzJ0cFBVUUloZVI0a28wU1NKVnBjU09vOG9qMEh5M2xFbHhiT0hhYnJUTG5CWHpJZC1VeVJSTXpGNURRRWY4bUVjQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Inshorts](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdl9MaDdlZTR0MEY5ajQ1WFVkaTBnODRfeFJTWkNxX0dBSmQwR1JuMjZERTFpN0pCb0FDRVZidFhGU3lvbnBTa1lRVHdOeVRiaWNrMmhnODFPMHdKWWRwMDVkV1ZNdGVNYXNEemFpOUJmUmVDZXFQVDlTdU5YaEljclZWdko5OV80LUNhU0libldGSExrVVAwRtIBngFBVV95cUxNS2tTMng4eVlFeWhmVl9wZy1aSkIxQVVRRUowZVVaZHg1NkpRUzlyQ1g2blgyaXFFNXQwdEZ6dGVqYjZ5MjVUOThYa2ZVT0JKQ0c5ckw0RUg4NWg5MzJ0cFBVUUloZVI0a28wU1NKVnBjU09vOG9qMEh5M2xFbHhiT0hhYnJUTG5CWHpJZC1VeVJSTXpGNURRRWY4bUVjQQ?oc=5)
 
 ---
 

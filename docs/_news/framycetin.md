@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Framycetin. 7 predicted indications."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Framycetin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Framycetin?">
-<strong>Framycetin</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Framycetin</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li>congenital prothrombin deficiency</li>
 <li>Ureaplasma urethritis</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+---
 
 ### [The Gonorrhea Therapeutics Market Industry Outlook Improves Driven by Increasing Global Demand - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUkdnUFF4ZzlNZWpncUk2d2dMdXNnczRZUy00WV9LMWxaZ0ZaUDhXTFZ4NHUxLVE4aTZORWZkMmdZc1VVQWdoRGl1QnlLOTJObHBjVm82UHR1R1kzbHBlaFVxbU8tWDM0WUxqZG9sdmJNdmlKemxFNkROUDYySTNLa1BYZmx6SU01dVl6NmR6UU5UbldoNjdZY0ZYWUNVSVZOeG9BUzBNazlDaG9aSE93cXZpdXF2OTRHUDF0T3lJWUVZZzBQbkVlZXF2Z0ZFVlUySWc?oc=5)
 

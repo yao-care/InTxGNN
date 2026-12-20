@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 5 articles, 3 related drugs."
+description: "Health news about respiratory failure. 7 articles, 3 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>respiratory failure</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+2026-12-19
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+---
+
+### [Albon says ‘no big issues’ during first day in Singapore as he returns to cockpit after recovery from respiratory failure - Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+2026-12-18
+
+Source: [Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+---
 
 ### [Richard's Recovery From Respiratory Failure and Traumatic Brain Injury - Kindred Hospitals](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQS1RZlp4bXp0UFQxOUFzM3NLQlNBUGlWdG1pV0JNUFp1MTRLejhKeWpmX1hrMS1OcE45Q0Y0UzdENTRHeEE1NlRxdUM3ZkJIb0UzaHdnRzRnZ1R3NmltYlNmRHBfY3hTZzlac0h5TTJTSXFrNGhMcFBoYjJYZzJ6M2tkUXVJdU5lRnlpclFNdHVrZ25FTDVtRktGUHNxUmVSdVAwa3dFM19kdEht?oc=5)
 

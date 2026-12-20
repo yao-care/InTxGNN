@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Estramustine. 8 predicted indications."
 permalink: /news/estramustine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Estramustine News
@@ -69,6 +69,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1Wbz
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
+
+---
+
+### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTmQ5UEx
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5)
-
----
-
-### [Environmental conditions could contribute to breast cancer risk: Annamalai - The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR3luaUYxZW5TMm5iUVcxUW1jemJRRmlFTC1LSkg1V0tYdWREMVMxd2ZCOWVDMU5BV1FhVlJ0d1JVTUtjZExjcXF3bXdZOWVCUjZZR1lDRndoTU5PczVsd2xielE5LVVYZHl6aF8zeEdxZXdaZ1NTb2tpQzdNdjNoTG1oUnFod25OdzkyTjZ0YXVtVTBSR1lwYUxvRmszR0JSTENWN21ORVhBaG40Z0tHYlZXU001ZXc5TER0Y3FTUmVDVXJNeTB4WnZPLVoxVi1lak0wdU80SF8tbW_SAeIBQVVfeXFMTlNtUmRqd2NYMG9qaW9xRVZxZWtnTm12TGh6OVNObW9Yc1M1bmxzRG5JUEFYX0hmdlRLLVEtUGs4bDA5NDJmTVRUVXNuYXJBYmhyaDNhd0haUW5rWGdRTFBTd1lsTVpRUFJyS3JrckdrMExlQzZBWXpyUnNNWnR2VHFQWTNreU9oWW94bEJTcFlXMzdpNGZqbE5aUDJQa0ZJVERGa1haXzJMMG5NejlzclBFZ3JfaHBWOFpTOUl2MkpOODZfTWJIMFBka1VJS1BxYWdoaHVyQl9IcGVRNW9GRDJYQQ?oc=5)
 
 ---
 

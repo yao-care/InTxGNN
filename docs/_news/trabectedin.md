@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Trabectedin News
@@ -122,6 +122,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42dGppSE1Wbz
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVjRSbmxJOXZGZzY0SGpySVBYRVNfaFdZQ01ONnR2NWphOTNrQkpFT0x0REhmZDFHWTdSVHF4M1UxYzdvWS1lUGFBR3ZvcWZSX3hUT0d0N01fRlh3UHN1Mm1aaTRjOW1YM3NCekNGRFA1OTMzZktNcm9NWmpTQ0pKV0JIbm90SEJreDBVTnpHY094aHdlZjFqb2JHclk5NTlBMmF6NjRfWEp6LTBuOVplcjhVdGdjNmU2QVVuT1d5VdIBxAFBVV95cUxOc3c4R2xackh2OEFQZjQyanpJOTBMUTNpUUJQRktPNWhyeVdFZ2tzdXJsYzlyUVExcERLMEU0dWdad3NGV3M5bWRaTy1ndkxuY3pGaVpiT0FxMnFmLTZ6dkNsQzJvci1PRkZYVTA1Yk5GRWZ1blhBS0xwbUdMazdKZHFjMUtCRFd5T25zT0pvdnhNZkw1M3JZUnpSREVSWkJFLTlfR3hWOW9aUkc0RzU5OVR3Tl8wTUlfZ29zNkV2UDR2NmdI?oc=5)
+
+---
+
+### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFdfR
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE93VmJFU2VlOGVfeWxteFVEY2pablJrOVVoeTNVNUZiRHhjU294X2ZRa29NVWJNZGdIMXppbjhTZDlIcXdaTnh0cTNpSmpiQlUzeWcw?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBENEJXZWN1M1VQVllDSk5HWUVyUkF5eVEwR3lrUEZXdmdiSUl0WGNFTXl1YTRqT1pOTm1OT2s1MEpoZjNJRXdaaHluOUxFbVBWaTRsY3J1LTdZVXU4Y3RpMUs2dW1PT21GNHB1NUx1RzNIVVJBYk9mOXVMMDNqcUk?oc=5)
-
----
-
-### [Horsham woman’s dog walk revealed something was wrong before ovarian cancer diagnosis](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaFZGWmZsbWNDSF9vTXFNYnEyeGxnZW5QOHZlMF84aHJPd2lMcDMxbWUtMGZyZzh5N19iNjU2RnMzSi1BT2Z1Y28wQjZpS1JYTU5sbmlTcHhlT0tLUlRURUd5akxrZXBvSUV1RmNPWTdDamFaNmxEQVE5X2g5U2FEM2V0bVA5Z2hOR3BEdHg2WnRIOC03c0dJSXdpTzhYd2ozSVNYY1JOV3FNMjAwZjc2VjZKOFZmbkhWMW9ZbnRzVEk5OENkU1RSalRFTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [SussexWorld](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaFZGWmZsbWNDSF9vTXFNYnEyeGxnZW5QOHZlMF84aHJPd2lMcDMxbWUtMGZyZzh5N19iNjU2RnMzSi1BT2Z1Y28wQjZpS1JYTU5sbmlTcHhlT0tLUlRURUd5akxrZXBvSUV1RmNPWTdDamFaNmxEQVE5X2g5U2FEM2V0bVA5Z2hOR3BEdHg2WnRIOC03c0dJSXdpTzhYd2ozSVNYY1JOV3FNMjAwZjc2VjZKOFZmbkhWMW9ZbnRzVEk5OENkU1RSalRFTQ?oc=5)
 
 ---
 

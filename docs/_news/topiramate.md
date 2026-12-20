@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topiramate. 1 predicted indications."
 permalink: /news/topiramate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Topiramate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Topiramate?">
-<strong>Topiramate</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Topiramate</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Topiramate with the latest h
 <p><a href="{{ '/drugs/topiramate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Topiramate with the latest h
 <span class="news-basis">Link: “topiramate” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+---
+
+### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
 
 ---
 

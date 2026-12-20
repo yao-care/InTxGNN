@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+---
 
 ### [IISc scientists find potential epilepsy treatment using pomegranate compound - Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Metformin News
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
 
-2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-20 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
@@ -469,6 +469,16 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6Vz
 
 ---
 
+### [Neurosurgeon explains how excess sugar harms brain & body | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzBhSFYyZGdNRkgyai13NWJvWkNyOVpZWmZ0dVlRUWNWeldncER3akNweWJ6Zk1RcVN3TjdGLS1LWGZTcXI0emZVX1F3U05fem85OTFGQ3h1WElSSUg1UXVsNXJyN0Q1RlVKZU9hLXRCMDBDQ2RBYjJ3NlR2cF9waTdfc3FkczM5RXRudXVLTkx0a094QTlWU0tTZzEyZDZhR3fSAacBQVVfeXFMTWxOZ1IwSUU4QkxKSU94ZWdBYmZzSlhsUkxqdk5pUmkzUXhJSUZQUVB6UndGMTdtVkZsdThsamlYOUZOaTBkWklxelV3b0hTaGVveExNbC1WNEQ4aF9yaXowME9TOUs1a2F4MmtVTFBzWWp0a2NDNEp1ejNBRW1ZVXpuUGFnMV9NcWZMNjlPOWVubkZpemxvbVVua083SU5IeV9pZHJVVkU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzBhSFYyZGdNRkgyai13NWJvWkNyOVpZWmZ0dVlRUWNWeldncER3akNweWJ6Zk1RcVN3TjdGLS1LWGZTcXI0emZVX1F3U05fem85OTFGQ3h1WElSSUg1UXVsNXJyN0Q1RlVKZU9hLXRCMDBDQ2RBYjJ3NlR2cF9waTdfc3FkczM5RXRudXVLTkx0a094QTlWU0tTZzEyZDZhR3fSAacBQVVfeXFMTWxOZ1IwSUU4QkxKSU94ZWdBYmZzSlhsUkxqdk5pUmkzUXhJSUZQUVB6UndGMTdtVkZsdThsamlYOUZOaTBkWklxelV3b0hTaGVveExNbC1WNEQ4aF9yaXowME9TOUs1a2F4MmtVTFBzWWp0a2NDNEp1ejNBRW1ZVXpuUGFnMV9NcWZMNjlPOWVubkZpemxvbVVua083SU5IeV9pZHJVVkU?oc=5)
+
+---
+
 ### [Diabetes control: Secret sugar gate in muscle](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFR0dWJEdHRPWDJGUHlCT2FDWDBjd1lSOVdqTkttR2REenFJeDhnbkl6TTRzNl9ZeU83SEZKSE9zQThFUUlUbVU5YnZjeVhCZ0R3LWpCVVRXdjlTMUM1WjQzRmVCY0RDY1VsbnozRmZleVJfbHI4Mk9UaHJjMndpZHJiaHlwdE9fTlAxMEt1M0Rqajh1UGxNME93M1dRZWZpNGtzdTlkaWVac0xXZmp2UFVqQ19tQdIBvAFBVV95cUxORnRCV2ZjZzJfamJ3VTBWdGN2SXhWd2RaVGYwbG5hTjZKMmw5R1lWWkJUdHdhRFhsbUEzUEVxSDhMZF9sQjNtNWR1bGgwRHllYVUtcG5lRGc1RnlBRl9MZ3RvU2xTWWg3Y2ZPa1Z3dWtwMnFlUENzVVp4eHpRc2tMemE1Tm5HM1dZRE5fcldXbWI0SlFWd1VvR3lwQkE0bmEzY3FXOTJETUhRZDM2ZlhYanB0N1dmZ3d1MkczSw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
@@ -526,16 +536,6 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacD
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEY0TlBkdUtjSU9BZEZKeHhhdE9NY3RRTnJYa2NtQUV1OXdfTl9zQ1BRR040QXV4U252c2JBNEhqTGR0QUdCVjVFVHYxR1FIdHBQRmlIN2JnNDdnazFRZE1ZU05DTlZhd2JzYW1oTTBVZlE2czJyMC1EM0xRZFJDWEtzd1d3RjNQVzlzWm56ZF80MUZEcEZ0cVkwZUF2TjJ4N3NlQmFXNEZhT09JTXNTd2ozb9IBuAFBVV95cUxQSnQ5dllSRnFJbnhualRLaWg2a2xrYjYxMmh4NF9JeTJ3SFZuOVhtUzBTN0plRmVmc1NPUGNpcGxDVThFV0tYMndIZGJGV0tSaGVQMi1lZW5vOXZ2MVpkWWZkTlZtQ21vNXd5SDNZdGlfaWkyalkyTE9pSTFlRlgyQzhJaGlmSGc4RG5WMzN5aVQ2b1FBY2ZqUXlweXNXdy02U19uMEZjTXZYaVhjazJ2cFpCYlRkekdh?oc=5)
-
----
-
-### [Beating the winter blues | Financial Express Delhi - newspaper](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
-
-2026-12-13 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDlEMTZvNXVYSjB0dkdsSWNqeEJPckVxV29kM0JPWVRKdHRtUkl1VzRDNmp2M25xaDRLYmxqblpoQjdCUW8wTzRhWmRnS3Z4d0hfckdNSEFRQzBhbzhEVUliTFc0SndIekcxbTJ3ZUh6RDRTa1lXc1EyZEwtbVdURW9QVmZPUm9iUjRlbDFWUG9WeUV6?oc=5)
 
 ---
 

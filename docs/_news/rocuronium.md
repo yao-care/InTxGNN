@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rocuronium. 9 predicted indications."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Rocuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Rocuronium?">
-<strong>Rocuronium</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Rocuronium</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Rocuronium with the latest h
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [64-year-old woman with sciatica back pain at Fifth Street, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTS1qSWJZdHMzVDlUY1JsdDkyOWx4WnFXcEhjckxpTG1mT3l1c0RZVWRzVEJqQTE1bHFuUk82NXl0RHhmTFRZMFRCRk5EQXFISEYtUV9NRVNfMVBhenNxTjc3dDVuNDRfV1RTOXhhOXl1ZkJrZ1FNVUxvNndyU1A0bWt4a21GSjM3RWpHblJQeFI0SFM1RGx1U0ZqSEdFWFZnd1Y1ekM3c1FhVzhVdU1ITGI0M1o?oc=5)
+
+---
 
 ### [Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
 

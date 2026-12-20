@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dorzolamide News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+---
+
 ### [The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
 
 2026-12-19 <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart failure</span>
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
+
+---
+
+### [Albon says ‘no big issues’ during first day in Singapore as he returns to cockpit after recovery from respiratory failure - Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [University of Wollongong – UOW](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUMtN2tiN1FCb0lQSDlBY1FPZUpSbUNDQVVUZTJQM2lZSWY0aFVYaTBJejFvRE00N3hsRzEtSnh3T3dQTlUyMk9kUWNBOFR3RVZOalJ3UG0zNkJZdTE3MF9hQ0pybExmX3pIQndQamxwVWxqcUk5SFBLUnpIcS1GOUl2X0tzMEtxN1JrMWlkaTNVUHlyOXJwMTdnbUU3ZzNqY0YwUGE0cTF5SV9WSng4MFVjcFdiQmtBM040Q2ZYUQ?oc=5)
-
----
-
-### [Oura selected for ARPA-H project developing agentic AI tech for heart failure](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm9USnVMOTQyRU9ZVjd6NGJDWFRFa3VTdTBpcjhLcVFIbkRiX0lZa2FWaFRXZ1VWQVdnV2JieElqUlhRNF9BbW5kaVpINXpIV0JtVXcxNFRkTmFNRVZpVXpOZlBVR3U5elVTY3I5V2Vld0swMVJOX1RGWS1PN0xVRDlzWUZucmt1aWgtOF9haUpGUGd2RFd1azFPcHY4YURjdVpSaGdXWUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [MassDevice](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm9USnVMOTQyRU9ZVjd6NGJDWFRFa3VTdTBpcjhLcVFIbkRiX0lZa2FWaFRXZ1VWQVdnV2JieElqUlhRNF9BbW5kaVpINXpIV0JtVXcxNFRkTmFNRVZpVXpOZlBVR3U5elVTY3I5V2Vld0swMVJOX1RGWS1PN0xVRDlzWUZucmt1aWgtOF9haUpGUGd2RFd1azFPcHY4YURjdVpSaGdXWUQ?oc=5)
-
----
-
-### [Oura Ring to Support ARPA-H Research Into AI-Enabled Heart Failure Care - HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95cUxQVDJyZzgyLUItUmZUbE91LVl6ZlZFYm5uckllWlhIZEJTUU1EaENWdkF2N3ZncUpHOVNpelhLamJOTlpNdElMYkFIVFZ0NzlqQ1BTQ2FTSVQ0VzI0NGNVb2RfMHNtSTFRSkRLODZNQjVmZTZ0LUJEajZMbGNXaWI1YmdVelNsejNhUmZuZnVwd0E3LWdiSjduck5td2o5WWNfYUZseThocktLRE9jM0d2eDNDbmpfX21idG95WGVwLWJmelFnU3ZrMjdyYmZPS3NUTERkSktrUWpUMUtXVHlxaXNJeW1fTHByRW9sRUNYbDJZVEc5RFdKMWk5ZEY3d1FkQVo4T0pKUVVHUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMiigJBVV95cUxQVDJyZzgyLUItUmZUbE91LVl6ZlZFYm5uckllWlhIZEJTUU1EaENWdkF2N3ZncUpHOVNpelhLamJOTlpNdElMYkFIVFZ0NzlqQ1BTQ2FTSVQ0VzI0NGNVb2RfMHNtSTFRSkRLODZNQjVmZTZ0LUJEajZMbGNXaWI1YmdVelNsejNhUmZuZnVwd0E3LWdiSjduck5td2o5WWNfYUZseThocktLRE9jM0d2eDNDbmpfX21idG95WGVwLWJmelFnU3ZrMjdyYmZPS3NUTERkSktrUWpUMUtXVHlxaXNJeW1fTHByRW9sRUNYbDJZVEc5RFdKMWk5ZEY3d1FkQVo4T0pKUVVHUQ?oc=5)
 
 ---
 

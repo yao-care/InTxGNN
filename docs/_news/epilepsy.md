@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 11 articles, 5 related drugs."
+description: "Health news about seizures (epilepsy). 12 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+2026-12-13
+
+Source: [Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
+
+---
 
 ### [IISc scientists find potential epilepsy treatment using pomegranate compound - Deccan Herald](https://news.google.com/rss/articles/CBMivgFBVV95cUxORmozRFRrekgyUFVKS25jN3NrakhyNzdnWGVKM3lJS0RZWTh0eXB1THE4ZldhWTlwTmtmbFhwbi1wcDk2ZkVwUjJzb2U2VXVpTXhTRmp0N1ZwZEhNb01veFhtelY1Q1E0SmVnU3JnT3pJai14VDJqcjVaa2RQNmRDZTBXS29ZMXFSMGxKM2hXaUVVNmhsVTZVM3BFM1dBOWUzWXpNeDlMUmpxcmZ5Tkd5cFJna2tJd3ltVmNvTmZn?oc=5)
 

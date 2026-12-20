@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Preeclampsia Drugs Market: Prominent Companies in](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
+
+---
 
 ### [Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
 

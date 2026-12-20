@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Fludarabine News
@@ -134,6 +134,16 @@ Source: [Oldham Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDFy
 
 ---
 
+### [Obesity linked to most common form of stomach cancer: study](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ25qZ2xXMGpoZjBhVi1kZWtUYTVLSm5BVHlPNVNoYUhkTUtSMEVsRmp5V1YxMDhSS3ljN3FIZDFFV0V5VnZQUjZ3ZXlyNmx2UE5QMHZpcEhnNGZzZ3dSTHRBZERHTmpmSUJ0NlRBYUhUcWpMV1YwVlJOVzdCN0ltdUVNZGc3UE5VajNOZE5NUHJXakVKbUZULVFuckpFV1FNbUxBclc1M3lvOHNjOUd0RTNGRQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ25qZ2xXMGpoZjBhVi1kZWtUYTVLSm5BVHlPNVNoYUhkTUtSMEVsRmp5V1YxMDhSS3ljN3FIZDFFV0V5VnZQUjZ3ZXlyNmx2UE5QMHZpcEhnNGZzZ3dSTHRBZERHTmpmSUJ0NlRBYUhUcWpMV1YwVlJOVzdCN0ltdUVNZGc3UE5VajNOZE5NUHJXakVKbUZULVFuckpFV1FNbUxBclc1M3lvOHNjOUd0RTNGRQ?oc=5)
+
+---
+
 ### [Three Mitochondrial Gene Subtypes Track Colorectal Cancer Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -141,6 +151,16 @@ Source: [Oldham Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDFy
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
+
+---
+
+### [Cervical cancer tests see few takers - Bangalore Mirror](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVERYMG5MSlRnNEwxanp5ZThnMFdrQjV0OUd3UUlXMFhCUFFJYXNhcFBwTGxlWElKSnFGeTBQNkN2TW9HWnFEQk9uUU9YWW9IVXFoREF1ZGZfU0FpWE1ScGR2WnlFMFFiRmtreTgySFV4dlNRMkgzaGpGS0k5X2djcllvNVNGX0ZlN05DMzRuYmFBb1VkU3dZUlNUVWYzWFN2Mk03eVREdHpkbE9PSTJyVGpENk13UmdBalHSAb8BQVVfeXFMUDlDam5mWm9ORFZtaExwdDZqdHRUQjZITnNOZkdBV0FHeFFKdm5RSGJzVmJpVl96Z2JfQ1QyWExtSFJyemFwaTM2emk5dlVVSExsVFliYmtrREh6cUxMOUdPRng4OGNmM1I3dVZHZXdqd1haYzc4TURMZThhYXhCckYzZmhJYjk0STN3dVR2dTFBVHZXa3RQZlctYWlKYkdFUGdudEZZb0p4Tnk3Z2FFMF8teFlqWHhYaHV4a0lUYmM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Bangalore Mirror](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVERYMG5MSlRnNEwxanp5ZThnMFdrQjV0OUd3UUlXMFhCUFFJYXNhcFBwTGxlWElKSnFGeTBQNkN2TW9HWnFEQk9uUU9YWW9IVXFoREF1ZGZfU0FpWE1ScGR2WnlFMFFiRmtreTgySFV4dlNRMkgzaGpGS0k5X2djcllvNVNGX0ZlN05DMzRuYmFBb1VkU3dZUlNUVWYzWFN2Mk03eVREdHpkbE9PSTJyVGpENk13UmdBalHSAb8BQVVfeXFMUDlDam5mWm9ORFZtaExwdDZqdHRUQjZITnNOZkdBV0FHeFFKdm5RSGJzVmJpVl96Z2JfQ1QyWExtSFJyemFwaTM2emk5dlVVSExsVFliYmtrREh6cUxMOUdPRng4OGNmM1I3dVZHZXdqd1haYzc4TURMZThhYXhCckYzZmhJYjk0STN3dVR2dTFBVHZXa3RQZlctYWlKYkdFUGdudEZZb0p4Tnk3Z2FFMF8teFlqWHhYaHV4a0lUYmM?oc=5)
 
 ---
 
@@ -261,6 +281,16 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNld
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [PHL17.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxON2F2d2FFSFFmYXFuRGVZM2VzZk51czM1NHZvUVBJUVV0RmFSYl9HS0gwQU9TZW9vN2FvVUNvd25SSWstYnl2WHp6Um9iV1g4V1RsVUFmcHFnOF9vVWxwQXlsTGo3V1g0R3gxUFZvZUJrV0JFbFF4dzh3bEduWFF4TnVaamRNMUE1SnlSZWxFQVA?oc=5)
+
+---
+
+### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV9
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
-
----
-
-### [IISc AI Oral Cancer Screening Tool Crosses 80,000 People - eHealth Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DSDFWZGQxeTVqYzRMZ2pHek5sSHJVUHRqaV91bGVSYWIzeDdJTFk3M1gtQkFqUy1aWjR3cEg4ZS1uVFBRd2hLWHFvcmVLcS1xQ2Q4U0Vwdl9fYkU5RXphSjFvdUdKNS1SdFFtbDFuSEdrTTVWdW1rdHVZMmVpUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [eHealth Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DSDFWZGQxeTVqYzRMZ2pHek5sSHJVUHRqaV91bGVSYWIzeDdJTFk3M1gtQkFqUy1aWjR3cEg4ZS1uVFBRd2hLWHFvcmVLcS1xQ2Q4U0Vwdl9fYkU5RXphSjFvdUdKNS1SdFFtbDFuSEdrTTVWdW1rdHVZMmVpUQ?oc=5)
-
----
-
-### [Radiotherapy Showed No Significant Survival Association in 89 Oral Cancer Cases](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRYR3VlSlF3WmstRkNvU1BqRm41eTRTOFJyemh1bnNLdzNWdnVHclFyZUlUSFJ6ZGo3RXFxdUNWekJlUmlaT2JNdVlRakU1Rmlub0ZuUzV2QjdpVnNVcjhPVGdOZzhkbTZKcHNiWTc3Nk15U2V3MTVuWmlqSjZsam5hSHNuZngxRDZvemF2cGFFMlVQNWVmVEh6RjZrTnZGWGpvcUc5VQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRYR3VlSlF3WmstRkNvU1BqRm41eTRTOFJyemh1bnNLdzNWdnVHclFyZUlUSFJ6ZGo3RXFxdUNWekJlUmlaT2JNdVlRakU1Rmlub0ZuUzV2QjdpVnNVcjhPVGdOZzhkbTZKcHNiWTc3Nk15U2V3MTVuWmlqSjZsam5hSHNuZngxRDZvemF2cGFFMlVQNWVmVEh6RjZrTnZGWGpvcUc5VQ?oc=5)
-
----
-
-### [Cross-sectional Study Finds BMI-Linked Metabolites in Young Oral Cancer Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXAyV0NfMTMxcF9zNmFHN2hMQ1dlM3phTzdTTlFQdkZxZEdEcmtLZm51NHlzU3VETTlzdkVGN0o4SWtWdlB1THNxVnJ2ZF9XNHhyUzlrVS15Nnc5OXpVVHROdno5RTdFVXRiYTBUUmd2Q2RSVlUzaTNTbnhmLWRWX0YwOUJhS0VmUDU2dzBweWFRYXZpTGhiTWNNZWJzSjVObDdhNWpyaGE?oc=5)
 
 ---
 

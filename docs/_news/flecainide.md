@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
+
+---
 
 ### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
 
@@ -283,6 +293,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMisgJBVV95cUxPM0VZWnRUTF
 
 ---
 
+### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+---
+
 ### [People who followed the Planetary Health Diet most closely had a 40% lower stroke risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWt0azgxWWxoajY3YkZTTE1ySXdwVzRHb2RIdU5yLVNKSTVQMUk0SG1LNGxORUJ2eUhReGgwNVg0QUxpSHVGTVl5R3FOT3A5S0pIWkhVYi0zZ1hmdjNyaHNtRUhiTXhSQmpVZXkzSGhJWVN4QzVSOTNuYlBseEptMEVVNU4tS2ZfaE5zTWZza3RxclJYRlF3dHhxZ0FoeHlBSnVQNkx1eV9zNXlNbk9zdWV0cDYzNDJ6bDhEdmRQU1FmeGprNVhaNVFkR2NWVzdP?oc=5)
 
 2026-12-14 <span class="news-indication-tag">stroke</span>
@@ -520,26 +540,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUx
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMizgNBVV95cUxPUmlwMVZqX0Z4bEdtbVpRQjlQNTJxRzd2cmtDdjNYSFQ2a2RXTDN4R0w0MDBvUVFhQUlGcUgtWTd5TUltcUltdFJTc3c0d3MyWnd2NEs2aXhSUWh4TVVCUFFWODR1QkpzWkNZUFF6dTRLTXYzeVB5UVdlQ1MxcW91bHdzX1VXOHl2c0NrWGxweWhUU1dyRzNWOGxEUVlPcHh1QzVWQ1ctSXRpUWxlQ1otaURKSkQzb2h0ZlA4T0ZSRXIxcmNrU3pJUEt0Y2dYck5SNlY0WEhIMjM2YlNGbUZHcjgzYTc1Vk9ONEhsdkZpWnZJSUFKM3VCTng1Q2xadmZOQmdSRUdQUU92ZklaellJZ0VqSlowREhMZFJpSDh1TnA3S25teF9JbzV1MmpEcnBfZ0ZaNWRGYUFjdkphYi1BYzZaRWFEb3Z6MjhVaTdqZ2VaT3l0eVhvYUc0UjNZU1YxeUtGOVRldEhqdGU5MW5fQmtMRWhHZFFzOGVaZzRnN2NqNUFscHMzVDlxbnE0dkxsdW5FRERFWjU2d3NSY3VCWm1GMDAySkNhLTY1TkdIY1RnYi1leFU0MGk4eHpleHM2N0hfVEoyRGdYZVVwdmfSAdYDQVVfeXFMTkxhNWlQT1NoaEpxNTJtb2xldG5uNG0xMEVPU3dISjBzREdPcTNLNjNveG9RbXpvNVV5bGxPUUVjcUJGdl9temI3dGlSQmtJZlp2NzJQS2JEMnBmQTJVWFV3UUd6eElUZUVucGdvdGZtS0pnanNPN09WZktDdVpyYUlYVlhESDM0ZmpwaEJWdmlwMHN0RFZCOXFiOEk1cFRUbWl6bE9WNnVvd3I4ODJDSTlWZlNJLWxZMHJjVnc2angtT29DWlJ5bzlFT1c5aUprTGp3dm9NWWRyRlY1M2JuMWdHNksweVJ6cWdlTjN3dWVwYUwzZUluRGQ3eVZuUmhfZmdtQnFzSkl4ZVNaNkE1Vl9ncnNPRFN6ZXM1a0VPRldJTlMzc2JvSGRHSUVfaDBnR0pjZWtwWmcyS1BJVGUzS0hEaG9JcF9Yb1B6aXdWVXM2cFhyNF9fLU5YZ205YnBWZERjd296NS1NSEd5Qm1jR3lENTVCMDZrMmhuZkpKUmU1VXNEaS0xZzJ1OV93UnRkWWlTc21icGdjbC1BM3ZiaXA2bGlkT1U5bjBGMk91MHMxNjZkSEFTeDJJeDMzcnZVOG5PdFg0ZDRabEpvdlRNUzd1dlp3LXc?oc=5)
-
----
-
-### [Safety and Cost Hurdles Shape Early Asundexian Adoption in Stroke](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZNNVFnSmJfSENpUkUtN0F5MVFZT1hackpxempaUzlfZHV6c2lpak9ocnEtWGNOb2d1aDlqcHhxcXY5aVdrR2U1OC1QR1NYNWl1NEZXRDRIS0x2eDZGNnBhSHo5WEt6bDllN0lMeGNSWFRvN2h4N3JTS3prU2Rad3RMOGIyaDNwZV83djJNeWFLRDFha3BVMQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZNNVFnSmJfSENpUkUtN0F5MVFZT1hackpxempaUzlfZHV6c2lpak9ocnEtWGNOb2d1aDlqcHhxcXY5aVdrR2U1OC1QR1NYNWl1NEZXRDRIS0x2eDZGNnBhSHo5WEt6bDllN0lMeGNSWFRvN2h4N3JTS3prU2Rad3RMOGIyaDNwZV83djJNeWFLRDFha3BVMQ?oc=5)
-
----
-
-### [ChatGPT Alerts 60-Year-Old Man to Neurological Risk - Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Brief IA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzIwbHI3ckQ4MkZEWlgxVXYzOXk1SkRwbmRneDRiNTk0LVMtVldzYzdhNlRpYTFDdWRYMk5RUjlVa1pNa0w2SzZLbGRjWWNHVHVEXzFpWm9maDdMQ1c3RUJNMzRLbzRnQ0daa1g4Nk9pemRZYk8wTnpnemdqSXpWeEZwRjlJa1lrb0VHdmdHUjNSV05BZUNzZ053?oc=5)
 
 ---
 

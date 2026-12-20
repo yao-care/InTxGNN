@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (clear cell renal carcinoma). 8 articles, 2 related drugs."
+description: "Health news about kidney cancer (clear cell renal carcinoma). 10 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # kidney cancer (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (clear cell renal carcinoma)?">
-<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [CCL8 Methylation Is Linked to Prognosis and Immune Signals in Kidney Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+---
+
+### [In cell studies, NOL3 linked to renal cancer growth and T-cell suppression](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+---
 
 ### [Proteomics Maps Patient-Specific Drug Hypotheses in Two Kidney Cancer Subtypes](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
 

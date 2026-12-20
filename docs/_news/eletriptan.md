@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eletriptan. 3 predicted indications."
 permalink: /news/eletriptan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Eletriptan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Eletriptan?">
-<strong>Eletriptan</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Eletriptan</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Eletriptan with the latest h
 <p><a href="{{ '/drugs/eletriptan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [64-year-old woman with sciatica back pain at Fifth Street, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTS1qSWJZdHMzVDlUY1JsdDkyOWx4WnFXcEhjckxpTG1mT3l1c0RZVWRzVEJqQTE1bHFuUk82NXl0RHhmTFRZMFRCRk5EQXFISEYtUV9NRVNfMVBhenNxTjc3dDVuNDRfV1RTOXhhOXl1ZkJrZ1FNVUxvNndyU1A0bWt4a21GSjM3RWpHblJQeFI0SFM1RGx1U0ZqSEdFWFZnd1Y1ekM3c1FhVzhVdU1ITGI0M1o?oc=5)
+
+---
 
 ### [Taking B vitamins to treat sciatica: Beware of potential side effects.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTZfeUlaOUtGY1I2R3I2VjlDNmV5dW5CYUZCWlVkdF85NS0ySFFRUjZsMXp1WERmYndBdVotNThHcWY5a3lYbndjU2xJWVlSeVJ2SkY3NlNKZFR2SU11TnVDTzEtOHpWWFBCTjl2Nm5mX2E4RXFSTkIyR0l3LTZ5MTJ2NnVGX0g0aTVVV19pY0x4TU0?oc=5)
 
