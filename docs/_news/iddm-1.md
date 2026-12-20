@@ -3,9 +3,9 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 6 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 14 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (6)
+## Related News (14)
+
+### [12 Million People Could Be Living With Type 1 Diabetes By 2049 - Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
+
+2026-12-18
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
+
+---
+
+### [Kriya doses first patient in type 1 diabetes gene therapy study - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0VucHRTekdSX0VHNER5dm5Uc0NBNEY1cFhKVDhOVDBvcXBCVmlfN1BOa3h2YzBfSVdFejJCOEM5TUNHMmJrWHk2T1lZVG5YNnlJeFpObnlTNWJNejB1QzVlOEZVQ0NCbHhCOEI5T2xNcmJMRUxzQk1GYlI0a24yWklDZlNSSkR5ZWl3?oc=5)
+
+2026-12-18
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0VucHRTekdSX0VHNER5dm5Uc0NBNEY1cFhKVDhOVDBvcXBCVmlfN1BOa3h2YzBfSVdFejJCOEM5TUNHMmJrWHk2T1lZVG5YNnlJeFpObnlTNWJNejB1QzVlOEZVQ0NCbHhCOEI5T2xNcmJMRUxzQk1GYlI0a24yWklDZlNSSkR5ZWl3?oc=5)
+
+---
+
+### [ASK THE DOCTORS: Research ongoing for Type 1 diabetes treatments - Rockdale Citizen](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWVNJd05hQVprN05wM2JvamhoMXRXeFVNUDVsaXBnMTlxdldudGU4a3BBQXZzWlhRNERET3Nqa1VMNE15T0hJMlAxYVZjejRXNmktTGtNZHJJRVV3MzJnbUZpazFZeW5TTlZPbEx2WVNlN1FwNXFKa0R6Zm43YmswMDU4SzJMMGQ4NDA0dnRvZ1lUZFhoVGpGV0ltcUozYnJieHVMQS1jazZaVm1nbDN0Sk9MZU1kaW5DZ2dTMUtyT2ZyWkVZOWdVb1BuZFREZXpnVVUzc2l1c3QwYlFyWW9LMF9qcXVZUQ?oc=5)
+
+2026-12-18
+
+Source: [Rockdale Citizen](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWVNJd05hQVprN05wM2JvamhoMXRXeFVNUDVsaXBnMTlxdldudGU4a3BBQXZzWlhRNERET3Nqa1VMNE15T0hJMlAxYVZjejRXNmktTGtNZHJJRVV3MzJnbUZpazFZeW5TTlZPbEx2WVNlN1FwNXFKa0R6Zm43YmswMDU4SzJMMGQ4NDA0dnRvZ1lUZFhoVGpGV0ltcUozYnJieHVMQS1jazZaVm1nbDN0Sk9MZU1kaW5DZ2dTMUtyT2ZyWkVZOWdVb1BuZFREZXpnVVUzc2l1c3QwYlFyWW9LMF9qcXVZUQ?oc=5)
+
+---
+
+### [What Is 'Dead-In-Bed' Syndrome? The Rare Type 1 Diabetes Risk That Can Strike During Sleep](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdl9xal93V3JUbXJrOFRmQjV1blRkZGkzNUItb09Lb0JYREk0Z043UnZ1YjF5Nk96Ynk4YktZZmd3VU9TX1BwV09IXzJFSEgxVVgzRGo2eEEteTVnY2p1dE9BT2xiVGlwY1Ffa01BX29fMEQ0elBZN2xydjMzTXVQMkYwZ0VIcUp2UlNSSHJYN0x4TWx0SHBZWXYxV3ctYTB6dkpRRDJYWnhFWTYzSUt1Z1JlNElIU2lGMC1GcXMwVExPMGRybkJ4TVdpRnJTT2FWbjdzVHFJYmg3UkQxWU5oMkZiVzFHTDFNUTcxZDRkVdIB9AFBVV95cUxNTGlzNF9tX2dIbGI2clMzQXloc3MxSVdGbkFLVUNHblBHaTNldm5xWTZvSmhiUmVFTDB6OHFudldJdGFIYmVVUlBHbFlKREM0Vk9mdFg0Q19UaWkwcldBdTBMdlZ1TEh0b2pzOUJRc09VVzZ4ZTU5Q3lJaWpOMUdBbHJFR0dDU1VtSFZXRmVRU3VnOUM2YXpvQ01razE1NDJLeTA5NVRYdFlTU2ZVQnZPVHp3SG9SdEdmTmdka3N1NEFvLXRyaDNmWExvOUIxclRQcWRIZEdLZUNMOGhFdGwyZUhuQ28zRGk0S1B2WkI2bDU1dEZm?oc=5)
+
+2026-12-18
+
+Source: [News18](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdl9xal93V3JUbXJrOFRmQjV1blRkZGkzNUItb09Lb0JYREk0Z043UnZ1YjF5Nk96Ynk4YktZZmd3VU9TX1BwV09IXzJFSEgxVVgzRGo2eEEteTVnY2p1dE9BT2xiVGlwY1Ffa01BX29fMEQ0elBZN2xydjMzTXVQMkYwZ0VIcUp2UlNSSHJYN0x4TWx0SHBZWXYxV3ctYTB6dkpRRDJYWnhFWTYzSUt1Z1JlNElIU2lGMC1GcXMwVExPMGRybkJ4TVdpRnJTT2FWbjdzVHFJYmg3UkQxWU5oMkZiVzFHTDFNUTcxZDRkVdIB9AFBVV95cUxNTGlzNF9tX2dIbGI2clMzQXloc3MxSVdGbkFLVUNHblBHaTNldm5xWTZvSmhiUmVFTDB6OHFudldJdGFIYmVVUlBHbFlKREM0Vk9mdFg0Q19UaWkwcldBdTBMdlZ1TEh0b2pzOUJRc09VVzZ4ZTU5Q3lJaWpOMUdBbHJFR0dDU1VtSFZXRmVRU3VnOUM2YXpvQ01razE1NDJLeTA5NVRYdFlTU2ZVQnZPVHp3SG9SdEdmTmdka3N1NEFvLXRyaDNmWExvOUIxclRQcWRIZEdLZUNMOGhFdGwyZUhuQ28zRGk0S1B2WkI2bDU1dEZm?oc=5)
+
+---
+
+### [SAB Biotherapeutics Completes SAFEGUARD Enrollment for SAB-142 Type 1 Diabetes Study - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTNmRVFsQ19xdTRjekxTdVFEQW1KcWVGOUtkY0J3aFV2RWV4YzUwZDNDUzlsWFJzc2lveEl3dDZaRFI1Tm5SWU9nX3gyOWdzRXlEbHJUdENVaExPWTRieXcwdl9UbmJKbmtQNlhVdnl1M3FxZTNmSlBqUlNBZkZQMnU0bVNBcm1HTHE0THEzdEQtOGp6UlVCV2ZTcXpBU3hhd0FqVXE5NVlHenA4a0o3Qm9GUlVhTzFnWjBWa0tya2tTY0JGNWFr?oc=5)
+
+2026-12-18
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTNmRVFsQ19xdTRjekxTdVFEQW1KcWVGOUtkY0J3aFV2RWV4YzUwZDNDUzlsWFJzc2lveEl3dDZaRFI1Tm5SWU9nX3gyOWdzRXlEbHJUdENVaExPWTRieXcwdl9UbmJKbmtQNlhVdnl1M3FxZTNmSlBqUlNBZkZQMnU0bVNBcm1HTHE0THEzdEQtOGp6UlVCV2ZTcXpBU3hhd0FqVXE5NVlHenA4a0o3Qm9GUlVhTzFnWjBWa0tya2tTY0JGNWFr?oc=5)
+
+---
+
+### [When Will SAB BIO (NASDAQ:SABS) Report Topline Results From the SAFEGUARD Type 1 Diabetes Study?](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFZla19SZEZGeEp6S2xFQ0lCdG1qcHdzY1VzWE1PRkl2THMxWGd3ZFljWWYza2RQWnlYcWc3bDc3WENBNzF6MktmazFHd0dwOFE1R2dGQ00zRUs1NlROaDBCM2J5UkUxTTdKT3ZRcFdOV2FsQ3ZGZ1g2RWUwNU1JTUtUWG1DYjZPV2xYMVJ2dXBROWEzaWtsTDA4WFRjYXc3UUFpWGE3TEZWX0hiVUgyblRyZldLalB0Z1N1NjNEeU81Vy00TEZJOVRCQQ?oc=5)
+
+2026-12-18
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFZla19SZEZGeEp6S2xFQ0lCdG1qcHdzY1VzWE1PRkl2THMxWGd3ZFljWWYza2RQWnlYcWc3bDc3WENBNzF6MktmazFHd0dwOFE1R2dGQ00zRUs1NlROaDBCM2J5UkUxTTdKT3ZRcFdOV2FsQ3ZGZ1g2RWUwNU1JTUtUWG1DYjZPV2xYMVJ2dXBROWEzaWtsTDA4WFRjYXc3UUFpWGE3TEZWX0hiVUgyblRyZldLalB0Z1N1NjNEeU81Vy00TEZJOVRCQQ?oc=5)
+
+---
+
+### [Research Ongoing for Type 1 Diabetes Treatments](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FOXhodWI5c1BPM1UyT1dvU0NITUZoUkZwN3pkdDV0WFRjWTlhSVpxdlVxbUpMQ1pfMk1DZXdfVFR1LWtpbDdieXprUnluWUwzdzZCTTVTRnUzTHdRem5qd0RqZ2RJMVBTUEE?oc=5)
+
+2026-12-18
+
+Source: [UExpress](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FOXhodWI5c1BPM1UyT1dvU0NITUZoUkZwN3pkdDV0WFRjWTlhSVpxdlVxbUpMQ1pfMk1DZXdfVFR1LWtpbDdieXprUnluWUwzdzZCTTVTRnUzTHdRem5qd0RqZ2RJMVBTUEE?oc=5)
+
+---
+
+### [Severe Diabetic Ketoacidosis Revealing New-Onset Type 1 Diabetes in an 83-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+---
 
 ### [Biopsy Confirms Liver Glycogen Disease in Teen With Type 1 Diabetes](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnZNN3JndVNkeHdUUnBSLXlyVkRHcEw0MXZlb1dZM3hNT0hTT01sdTBlZGdfeVVzb2lReElzak40YzB0eEdIY2hsZkRBRkJCSGhxNWtsOW1nRHFwVWJsQUNTckhTT0JZd0EyNVBoLXo3WEduSUVRd1R0Ny0zSVF1S1RiNlAweEJZVXotcHB2N1JGeDNKSVNF?oc=5)
 

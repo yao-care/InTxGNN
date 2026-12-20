@@ -3,9 +3,9 @@ layout: default
 title: "sinusitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sinusitis. 3 articles, 2 related drugs."
+description: "Health news about sinusitis. 5 articles, 2 related drugs."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # sinusitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about sinusitis?">
-<strong>sinusitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>sinusitis</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “sinusitis” and lists
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+2026-12-19
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+---
+
+### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+2026-12-15
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+---
 
 ### [NPY/Y1R Blockade Reduced Inflammation in a Mouse Sinusitis Model](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdtOGtfdndFLVMyb21CRlhyT0llc1Fpc29meTV2b1BRNlRuMEdsUTZTNThxTk90SnN6ZjhDMFowdnRoSHBCWXVnNGQzTE9IUXZGT283NmNiTTZ0SUJCbkhFUlhHaUtIWUZjakcybzM5akplWXBpUUtWWk1lbF9uMFliRlpuRnlkVi0yakQ3T25aZ0k?oc=5)
 

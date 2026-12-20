@@ -3,9 +3,9 @@ layout: default
 title: "heart valve disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart valve disease. 3 articles, 2 related drugs."
+description: "Health news about heart valve disease. 4 articles, 2 related drugs."
 permalink: /news/heart-valve-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # heart valve disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart valve disease?">
-<strong>heart valve disease</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>heart valve disease</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart valve disease”
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Breathlessness And Fatigue In Older Adults May Signal Heart Valve Disease, Warns Cardiologist - ETV Bharat](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdhdmM2bFUydUJxcXVINHZxdzM1ZVlubW90NmQ0enN6NUtGUmY2UlJnYmpTaGxGdlZINC1jbmdxQ1hpZm5qTjB0QldFTXJranlSWVdDMkluT2dncFpldUNISWNqQ1pPa0RnR3VqM1pqSWV5cW1NdmJ3MVhJMDlKekpINkM5UdIBiwFBVV95cUxQMDktcXdkeHRVN2xVbkEwUHdfMk5oZ0QtOHN2SzZyTXpDRzZvMmZIdVVhWVd4cGpEMkNRbndQTkFHSnBJb0lBNUhXbHlQNFNqajVNYi1tQXAxMmR4cWwxUTdfc3haQjhPQzZTV09OR3BLM3liaWhnVjd4QVVPdDVLenp5elBuTzExOWV3?oc=5)
+
+2026-12-12
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdhdmM2bFUydUJxcXVINHZxdzM1ZVlubW90NmQ0enN6NUtGUmY2UlJnYmpTaGxGdlZINC1jbmdxQ1hpZm5qTjB0QldFTXJranlSWVdDMkluT2dncFpldUNISWNqQ1pPa0RnR3VqM1pqSWV5cW1NdmJ3MVhJMDlKekpINkM5UdIBiwFBVV95cUxQMDktcXdkeHRVN2xVbkEwUHdfMk5oZ0QtOHN2SzZyTXpDRzZvMmZIdVVhWVd4cGpEMkNRbndQTkFHSnBJb0lBNUhXbHlQNFNqajVNYi1tQXAxMmR4cWwxUTdfc3haQjhPQzZTV09OR3BLM3liaWhnVjd4QVVPdDVLenp5elBuTzExOWV3?oc=5)
+
+---
 
 ### [Health experts in Chennai discuss age-related heart valve disease - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE5kYzBfenZMeWVudVFHS1pNaEhSbVZoWjdTVWdOZVpqNEozSVY3Y3cydk56eEhJT3ZWcmhUNEp4NVptem14T2xIT1dqRk5scW45RDJid3otdW85RkJwRkV3eUJidHRZUmxQdzM0ekxiOS00X2htTVpwU0t5V3Itak05c2FHN2NESVFNUS1RdWxFNTg3MUgxaURpQ3pfYmdGNzM0UFVTV283Mzg?oc=5)
 

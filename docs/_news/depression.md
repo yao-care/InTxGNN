@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 24 articles, 4 related drugs."
+description: "Health news about sadness (depression). 37 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>24 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>37 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,111 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (24)
+## Related News (37)
+
+### [Multimodal depression detection from audio, visual, and textual cues and a comparison of adaptive gating with naive concatenation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNVdBa08tN0VwdHRLNDI4a25JLUlhVzhUaWZ4RWppaTRqcXdvU2VwLXFTOWdfX3RNMDFfYy1hV0lfb0t0Y2hDWG1NUktlTjBkeHh6YWl6V2s2eGUwbUFR?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNVdBa08tN0VwdHRLNDI4a25JLUlhVzhUaWZ4RWppaTRqcXdvU2VwLXFTOWdfX3RNMDFfYy1hV0lfb0t0Y2hDWG1NUktlTjBkeHh6YWl6V2s2eGUwbUFR?oc=5)
+
+---
+
+### [Polypharmacy in Cardiovascular Patients Linked to Depression](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+2026-12-19
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+---
+
+### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+2026-12-18
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+---
+
+### [Federated graph transformer and clinical language modeling for multimodal depression analysis](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNb0lzUGxfcDZBNjVzREV4TzdieTdESXRqYktXdTd6UGcycVIzN2d3S20tdDZwdVotUjRNTEtsaWM1RWttOXBxbHlTV0drWUZqbFNuN0FpeldlWnZEVklj?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNb0lzUGxfcDZBNjVzREV4TzdieTdESXRqYktXdTd6UGcycVIzN2d3S20tdDZwdVotUjRNTEtsaWM1RWttOXBxbHlTV0drWUZqbFNuN0FpeldlWnZEVklj?oc=5)
+
+---
+
+### [Can What You Eat Boost Your Mood? How Fish And Meat Impacts Mental Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+2026-12-18
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+---
+
+### [Over 30% menopausal women report anxiety, depression. Only 8% get help](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+2026-12-18
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+2026-12-18
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+2026-12-18
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+---
+
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+---
+
+### [Teen Depression Falls, But Treatment Gap Persists](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+2026-12-16
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXBBZEFXZ3RGR09XVk5wNEFwR0VORTZfX0tiM25YX0l4RnpQelVER1haUFNhX2RiNWZKU0lXc0IyMnU0ZUR4Z0NLbkNIMVVWODhfbVNJOEhKellHZXVQSS1oSUlFSnp3Z256cV91enYzdGdOVFpMcC1YNmZDVzg5aXRXVTk1d3hwWkprdGVjRC1tZVY1Y3p4TFJB?oc=5)
+
+---
+
+### [Fish, chicken, or beef? One is linked to a 17% lower risk of depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+2026-12-16
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+---
+
+### [Ketamine Is A Confusingly Effective 'Miracle Drug' For Depression, Neuroscientist Explains Its Curious Biochemistry](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
+
+2026-12-15
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
+
+---
+
+### [Michael Roizen, M.D.: Make anti-depression therapy more effective; the measles menace - The Crescent](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
+
+2026-12-14
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
+
+---
 
 ### [Mental Disorders Linked to Worse Outcomes in Diabetes](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXZLV2ozYkc0LU13SXJ4bWxwcEpfLV9iVmVDZ3hBODNOYmF0OFVORDM0dEdqS0x2YXdOT1pLNVFLNGczd1FtMFBRMkVGQnNUallKcUYzc2xoaDZXSU9FZHBiYWtRQlphN1Fkcy1WMTEzYzdwNkh1TGZIdksydUhHWElEMW1HSU9ib2hiejJ4UjdxaFZoaU0zc3Y3akI?oc=5)
 

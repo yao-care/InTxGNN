@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydrocortisone. 9 predicted indications."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-16
 ---
 
 # Hydrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocortisone?">
-<strong>Hydrocortisone</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Hydrocortisone</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,35 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
 
-### [Alopecia Areata White Hair Growth Occurs Without Follicular Cycling](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWVhc0FpODd1eVpYMEExX1VsTkp1blV5T0NiX2dXM05KSlVwVmxaV0h5UzBKU1I3YmJOV2VYR25pcXZGUzY0WVZwMGdDRGF4MmdFU3dRbTI3cmNnQzN6R0pubjJod1k5c0FSUjhRcmVpTlphVk8tdnhMQkE0T0RmVW1QTU9ULXNFb2N0RWJDTlp0LW83endXeGZzX0liWGZtbnREdElZdE9mOWc5akt5cUJ3?oc=5)
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
 
-2026-11-16 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+2026-12-16 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
 
 <span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
 
-Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWVhc0FpODd1eVpYMEExX1VsTkp1blV5T0NiX2dXM05KSlVwVmxaV0h5UzBKU1I3YmJOV2VYR25pcXZGUzY0WVZwMGdDRGF4MmdFU3dRbTI3cmNnQzN6R0pubjJod1k5c0FSUjhRcmVpTlphVk8tdnhMQkE0T0RmVW1QTU9ULXNFb2N0RWJDTlp0LW83endXeGZzX0liWGZtbnREdElZdE9mOWc5akt5cUJ3?oc=5)
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
+
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
 
 ---
 

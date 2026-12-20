@@ -3,9 +3,9 @@ layout: default
 title: "early menopause (primary ovarian failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about early menopause (primary ovarian failure). 2 articles, 2 related drugs."
+description: "Health news about early menopause (primary ovarian failure). 3 articles, 2 related drugs."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # early menopause (primary ovarian failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about early menopause (primary ovarian failure)?">
-<strong>early menopause (primary ovarian failure)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>early menopause (primary ovarian failure)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “early menopause” and
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Postmenopausal brain may be different than we think, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMickFVX3lxTFBHVmlaQVNCSGhPaG5tRzhSVFhDbG54SEg2S1dVazV4RlBfS1VsRGgxb25FV1Ewajc3NFgySGM1OUVHTmxrVDMyTG1xN2JzMGVlSHptbkIwdmlwYi02ZjVoNm5DMHA1dzdhb2IybThUOGUxZw?oc=5)
+
+2026-12-18
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMickFVX3lxTFBHVmlaQVNCSGhPaG5tRzhSVFhDbG54SEg2S1dVazV4RlBfS1VsRGgxb25FV1Ewajc3NFgySGM1OUVHTmxrVDMyTG1xN2JzMGVlSHptbkIwdmlwYi02ZjVoNm5DMHA1dzdhb2IybThUOGUxZw?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

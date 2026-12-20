@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Chlordiazepoxide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Chlordiazepoxide?">
-<strong>Chlordiazepoxide</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Chlordiazepoxide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,137 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+---
+
+### [Can What You Eat Boost Your Mood? How Fish And Meat Impacts Mental Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+---
+
+### [Over 30% menopausal women report anxiety, depression. Only 8% get help](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+---
+
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+---
+
+### [Insufficient evidence supporting medicinal cannabis for insomnia - New Zealand Doctor](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzloZGFLLTFsODhDQ3NlQWNsNXloZUYxTnF0VU93b19OMXBManp3d1BjOENaZGhhdWtuRVNreG1weGxQZzVNMVRWU3c2dklPQUI1Y1ZUVHpGdjlsVVpzcUhQUkduc0Y4MDcyYl9iaThvcGFhX3RjUUFSRVlSTHpvZ3VraDA0U3Q0SU5zZFZHTU8wazBpLVBwNzFmMmJOc3Z1SHd0bC00ZF9BOHBOVjlzRDln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzloZGFLLTFsODhDQ3NlQWNsNXloZUYxTnF0VU93b19OMXBManp3d1BjOENaZGhhdWtuRVNreG1weGxQZzVNMVRWU3c2dklPQUI1Y1ZUVHpGdjlsVVpzcUhQUkduc0Y4MDcyYl9iaThvcGFhX3RjUUFSRVlSTHpvZ3VraDA0U3Q0SU5zZFZHTU8wazBpLVBwNzFmMmJOc3Z1SHd0bC00ZF9BOHBOVjlzRDln?oc=5)
+
+---
+
+### [Sheffield insomnia treatment firm targeting £2.5m seed round - will support move into commercial sales - Insider Media Ltd](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUV5WElyQ21oLUkwOUlLemFOOHBkR0hPYVFIb3VEQk1vdG5CMlNmd0RjcTNxa2VqNXFvcUwwNlNBeS1QeUVfdG8tRXB6X1QzTFBJTVVsNEo1bTRBVkhjbGpBV2VqclFueXFPcTVfeFJGV1hNZER0b2tQamxmQlc3b25HeC1uMER1bnMxdFdPMzVVTXNaU0ROaWdHWEk1SmxHdm5reXlUZGh3MURacEdpWkRwRXdPX193Z0NNSVhJczZjM3pMZXJ4RWU1MkRHVGlzTmQ1NnFDVDZwVEk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Insider Media Ltd](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUV5WElyQ21oLUkwOUlLemFOOHBkR0hPYVFIb3VEQk1vdG5CMlNmd0RjcTNxa2VqNXFvcUwwNlNBeS1QeUVfdG8tRXB6X1QzTFBJTVVsNEo1bTRBVkhjbGpBV2VqclFueXFPcTVfeFJGV1hNZER0b2tQamxmQlc3b25HeC1uMER1bnMxdFdPMzVVTXNaU0ROaWdHWEk1SmxHdm5reXlUZGh3MURacEdpWkRwRXdPX193Z0NNSVhJczZjM3pMZXJ4RWU1MkRHVGlzTmQ1NnFDVDZwVEk?oc=5)
+
+---
+
+### [Insomnia Therapeutics Market Drivers: Rising Stress Levels](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdU51RXJHakJwRmlYWjFCdXF6aHdVbkhXTHRsQ0VNRXp6Z2Jqbjk1VWloQ0ZpLUVYWnRhdFJlV1hvcTNNUGZwNWREY2g1TTVXbXhPdzBMOVktWVUxUDBRNk5LMlpmazJmNncxcWEyZWRvSlFqNFI1VDExVGtDY25fYlJPS0N0Y29LaHVmaUdGN2ZtdEs1bGFFUA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdU51RXJHakJwRmlYWjFCdXF6aHdVbkhXTHRsQ0VNRXp6Z2Jqbjk1VWloQ0ZpLUVYWnRhdFJlV1hvcTNNUGZwNWREY2g1TTVXbXhPdzBMOVktWVUxUDBRNk5LMlpmazJmNncxcWEyZWRvSlFqNFI1VDExVGtDY25fYlJPS0N0Y29LaHVmaUdGN2ZtdEs1bGFFUA?oc=5)
+
+---
+
+### [The Insomnia Market Is Expected to Grow Steadily at a 6.3% CAGR Until 2030 - The National Law Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPaGZvQ1Y0UDltNnYxUWQ3eDYySTlSenpSczJKc2VYakpXZGNlTkF1cTgxTEoxOTltNmgydHV1QktMT09lNHB3V2RubWJ4NU5CanRlME44T3pIMTdvaVdSRVhnRUVhM1J3cXRRTC0xTTA5V3NKWnBjYUJUVTdVZG1fY2tnNGk0SWJJYW43R0hWeHp6MWwtLUN4Q2N4UmVpZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPaGZvQ1Y0UDltNnYxUWQ3eDYySTlSenpSczJKc2VYakpXZGNlTkF1cTgxTEoxOTltNmgydHV1QktMT09lNHB3V2RubWJ4NU5CanRlME44T3pIMTdvaVdSRVhnRUVhM1J3cXRRTC0xTTA5V3NKWnBjYUJUVTdVZG1fY2tnNGk0SWJJYW43R0hWeHp6MWwtLUN4Q2N4UmVpZw?oc=5)
+
+---
+
+### [#SHOWBIZ: Why Gillian Chung sniffs apples and oranges before bed to beat insomnia - NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklmZ1NLQllGQ2Rfb2pGa1B4a1B3ZzNmZGxaUDR2QXBKLUx3bGd3VGtEaGZDTFB1cXNQb1pMYkl1dkhYMzJ0RG0wWEVNaC0yWmdrYWV6RzFkMFZjS3R3WENnWkNlYU1jZDdCU1NqN3NpT2loVjZ3UmptQlFHN1A1YVhDZWJnMTItc2Y2cDhOQU42ekZ5TmYyRHRSdnJtc0JBbEIwM0FrRnVDVVdXRVFZOVRvTmZmaE3SAbwBQVVfeXFMTjNjMGNjNmM0eWJxbUJJR3dNS1ZPMGl1ak5HUlhoTVBULURLOVZtQzhlbVBDMEFBQmNkZzdacEc3aHpaN3o0SHMySkV5N1BGX0lYTnVIdmZEanpRTkdvZjVNWHR4N0VHX1ZDaFZPZWVnRlZFVzF1aVIweWhQVXNmNzZJSnhFZmNWcThlaG51VllwUGxGZTNweGhuS2tiTldIT0tzZXlxelM1M1N5azBOTzBlaG9jY3FTZWJfaHI?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklmZ1NLQllGQ2Rfb2pGa1B4a1B3ZzNmZGxaUDR2QXBKLUx3bGd3VGtEaGZDTFB1cXNQb1pMYkl1dkhYMzJ0RG0wWEVNaC0yWmdrYWV6RzFkMFZjS3R3WENnWkNlYU1jZDdCU1NqN3NpT2loVjZ3UmptQlFHN1A1YVhDZWJnMTItc2Y2cDhOQU42ekZ5TmYyRHRSdnJtc0JBbEIwM0FrRnVDVVdXRVFZOVRvTmZmaE3SAbwBQVVfeXFMTjNjMGNjNmM0eWJxbUJJR3dNS1ZPMGl1ak5HUlhoTVBULURLOVZtQzhlbVBDMEFBQmNkZzdacEc3aHpaN3o0SHMySkV5N1BGX0lYTnVIdmZEanpRTkdvZjVNWHR4N0VHX1ZDaFZPZWVnRlZFVzF1aVIweWhQVXNmNzZJSnhFZmNWcThlaG51VllwUGxGZTNweGhuS2tiTldIT0tzZXlxelM1M1N5azBOTzBlaG9jY3FTZWJfaHI?oc=5)
+
+---
+
+### [Suffering from prolonged insomnia, the woman repeatedly experienced sleepwalking episodes.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dwZ3BmcXhoam81ZU5ORFZYT0E0c0FPRjVld0lkNXhoT2ZROVpwV1lDUHJWSXplVkhsTjNJTGtyM2I1bWJkaTB4UEgxUXplUi0zVGhZZE5aZFNpZGluTXBwbW1tZUd2SUsxWGktR0ZfNURnZUJuQ3pvZXFsOEpidzY5ckVqcVU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dwZ3BmcXhoam81ZU5ORFZYT0E0c0FPRjVld0lkNXhoT2ZROVpwV1lDUHJWSXplVkhsTjNJTGtyM2I1bWJkaTB4UEgxUXplUi0zVGhZZE5aZFNpZGluTXBwbW1tZUd2SUsxWGktR0ZfNURnZUJuQ3pvZXFsOEpidzY5ckVqcVU?oc=5)
+
+---
+
+### [I zapped my vagus nerve every day for a month to fight anxiety. Here's what happened - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE9HRU93cEtYYkJPOWpTRk1CNDhKZ1ZOZC1STlVpMDRpQVRsQjZVakdEbEdHMjBiVXM3ODVGdFR1bm5MZEktUHZXWE8wMHE0a2NTWHdXWUNNV08wUDJzSG11S0tyYngzU0YtTVhtTw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE9HRU93cEtYYkJPOWpTRk1CNDhKZ1ZOZC1STlVpMDRpQVRsQjZVakdEbEdHMjBiVXM3ODVGdFR1bm5MZEktUHZXWE8wMHE0a2NTWHdXWUNNV08wUDJzSG11S0tyYngzU0YtTVhtTw?oc=5)
+
+---
 
 ### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3BXbTR2enpZaHFDSjFlc1EwRWxQYU5kNXpkbVVVaW9qXy1SeU94U3ctUnNaUm5OS0hTb0VtX3QycU1hQjdmWHQ2Wjd0aUxBVUpCaExkNzdHMjF3dDBQOG1uVlpLbXBzckdXT2YyQ1ZlSklyU2pLclVoUkdnQ2hkenlzM2d6QjRWRUx6OVcxR1VVYW9KQ2MwOEg1TDZVbE5tQXZ0WFp3dVZVbFZld1JqS2Z30gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
@@ -411,76 +541,6 @@ Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pB
 <span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Is uncertainty on the rise or are we getting bad at tolerating it? - Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
-
----
-
-### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
----
-
-### [1 in 3 US Young Adults Use Chatbots for Mental Health Help](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
----
-
-### [Anita Shelgikar, M.D., on sleep apnea, insomnia and menopause in women - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xFRVFoOXBIODVJTjNrTVRITzFPcTRvSzhkMTVNTW1ENkRFdDBCNVcxNHFObENBNEVEX1pTTzFGT05IX0Jxc3pIb0I4UnVJSFBWNzdtNVJCeU5ZTl9Lc1pOLTB2c3dRWnZ3b0hxejIwMmdxdExFUlZubWRPdFhOSWg2M1RHYVJhNmpkLXRtZnIxdjhERWlfeTE4bHJ6UQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xFRVFoOXBIODVJTjNrTVRITzFPcTRvSzhkMTVNTW1ENkRFdDBCNVcxNHFObENBNEVEX1pTTzFGT05IX0Jxc3pIb0I4UnVJSFBWNzdtNVJCeU5ZTl9Lc1pOLTB2c3dRWnZ3b0hxejIwMmdxdExFUlZubWRPdFhOSWg2M1RHYVJhNmpkLXRtZnIxdjhERWlfeTE4bHJ6UQ?oc=5)
-
----
-
-### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Delimitation will harm the country: Chinta Mohan - The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">chinta</span>
-
-<span class="news-basis">Link: “chinta” → original (approved) indication</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
 
 ---
 

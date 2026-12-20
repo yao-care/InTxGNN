@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <li>punctate epithelial keratoconjunctivitis</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 MGUS</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>septicemic plague</li>
 <li>congenital hematological disorder</li>
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (25)
+
+### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+---
+
+### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
+
+---
+
+### [RSV Can Lead to Bronchiolitis in Young Children, Pneumonia in Older Adults](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+---
+
+### [When Do You Need a Z-Pak? What to Know About Azithromycin - Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Azithromycin</span>
+
+<span class="news-basis">Link: “azithromycin” → the news mentions this drug</span>
+
+Source: [Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+---
+
+### [Coroner Links Brittany Murphy Death to Pneumonia and Anemia](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+---
+
+### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
+
+---
 
 ### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
 
@@ -91,6 +151,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMEJvYzQ3Z0
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQm5LX1gzZUxZZGhhVEI4T1hPWkM3R1dwdmdBSEg2c1haaW9EVXNhVG9jRGFYREg0RUlHMGl1RkVDZ2hCQW0tWnhOWl9OOHBKVlgwel9hYnFQM1pBMW5zV3g4ZTNKRl9jNlo0?oc=5)
+
+---
+
+### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 
 ---
 
@@ -221,26 +291,6 @@ Source: [Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYm
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
-
----
-
-### [Pneumonia warning signs: Doctors explain early warning symptoms that can be mistaken for a common cold or seasonal flu | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">seasonal flu</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
----
-
-### [Pneumonia is no mere ‘severe cold.’ It is the 2nd-leading cause of death among older Koreans. - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
-
-2026-11-16 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
 
 ---
 

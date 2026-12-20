@@ -1,16 +1,119 @@
 ---
-layout: id_redirect
-permalink: /news/donepezil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Donepezil News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Donepezil. 8 predicted indications."
+permalink: /news/donepezil/
+last_modified_at: 2026-12-18
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/donepezil/">
-<meta http-equiv="refresh" content="0; url=/drugs/donepezil/">
-<script>location="/drugs/donepezil/"</script>
-<a href="/drugs/donepezil/">/drugs/donepezil/</a>
-</html>
+
+# Donepezil News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Donepezil?">
+<strong>Donepezil</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Donepezil with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (8)</strong>:<ul>
+<li class="indication-matched">psychogenic movement disorders<span class="indication-tag">📰 functional neurological disorder</span></li>
+<li>chronic tic disorder</li>
+<li>primary orthostatic tremor</li>
+<li>benign shuddering attacks</li>
+<li>extrapyramidal and movement disease</li>
+<li>tremor-nystagmus-duodenal ulcer syndrome</li>
+<li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
+<li>lingual-facial-buccal dyskinesia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+---
+
+### [Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
+
+---
+
+### [Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzBva1NNVm90Z1NxZTI3M29nOFVmVGtlb3VPSnhvOTZzcmVaVDh0N3R6Tnh4VVJQVFNEX29XQlRka0NJeTNubmJxaWM2ZVFuVmUxR09JMnpNMkotb05uMVN2TjhpT2xibjQ0dmg2YUwzMk5qWkYwTmwzSEdYdmVjYXdEQ1NjMnloeWhDbEtuWTJHdDNCcFRNX3FNNXVEOXRKMmhEUXk1RkpwVHhsRjc2QjVrLUl6WGJKcVFhSjJLeXpkQWZ0LXJKVjJweVNvZmZ6UHp0ag?oc=5)
+
+2026-12-12 <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzBva1NNVm90Z1NxZTI3M29nOFVmVGtlb3VPSnhvOTZzcmVaVDh0N3R6Tnh4VVJQVFNEX29XQlRka0NJeTNubmJxaWM2ZVFuVmUxR09JMnpNMkotb05uMVN2TjhpT2xibjQ0dmg2YUwzMk5qWkYwTmwzSEdYdmVjYXdEQ1NjMnloeWhDbEtuWTJHdDNCcFRNX3FNNXVEOXRKMmhEUXk1RkpwVHhsRjc2QjVrLUl6WGJKcVFhSjJLeXpkQWZ0LXJKVjJweVNvZmZ6UHp0ag?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

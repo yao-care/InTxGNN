@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # Cefazolin News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <li>infectious otitis media</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>middle ear disease</li>
-<li>chronic otitis media</li>
+<li class="indication-matched">chronic otitis media<span class="indication-tag">📰 chronic otitis media</span></li>
 <li>suppurative otitis media</li>
 <li>otosalpingitis</li>
 <li>non-suppurative otitis media</li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 </div>
 
 ## Related News (3)
+
+### [Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chronic otitis media</span>
+
+<span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+---
 
 ### [Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
 
@@ -59,16 +69,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRj
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
-
----
-
-### [Cefazolin Reduces Kidney Injury in Bloodstream Infections](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1gtcWtBY3AzZVRGS2lUUFNySGVoZ0FJOEIyRUpRQlpXWXY3ZzRFRFJtUHo4ZFVwRzNrd1Rld1E0R2xoTlhSNDQtbmJvN1c5bjZqNWpsWkFtalgxaWNJTzlCZWpzVV9VdUNVM0V4amRkNTFWU2F0RGxfVzBiNTBaVFdHY3pjSm9RVkR5ajNhVDJOTFFlQUVfM0dCcjFzVXl2Zk9kZEhkdGNOSVBIY3RkY3lacFNxYXotYkhtU2xYbmI?oc=5)
-
-2026-11-17 <span class="news-drug-tag">Cefazolin</span>
-
-<span class="news-basis">Link: “cefazolin” → the news mentions this drug</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1gtcWtBY3AzZVRGS2lUUFNySGVoZ0FJOEIyRUpRQlpXWXY3ZzRFRFJtUHo4ZFVwRzNrd1Rld1E0R2xoTlhSNDQtbmJvN1c5bjZqNWpsWkFtalgxaWNJTzlCZWpzVV9VdUNVM0V4amRkNTFWU2F0RGxfVzBiNTBaVFdHY3pjSm9RVkR5ajNhVDJOTFFlQUVfM0dCcjFzVXl2Zk9kZEhkdGNOSVBIY3RkY3lacFNxYXotYkhtU2xYbmI?oc=5)
 
 ---
 

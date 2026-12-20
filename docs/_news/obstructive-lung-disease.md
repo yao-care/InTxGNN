@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 8 articles, 2 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 10 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # chronic obstructive pulmonary disease (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
+
+---
+
+### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+---
 
 ### [Declining Smoking Prevalence Among Patients With Chronic Obstructive Pulmonary Disease (COPD) During the COVID-19 Pandemic: A Nationwide Analysis of State-Level Disparities and Temporal Trends, 2019-2021](https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZnVmaXdfbU9TZTVEci15QjI1Tlg1c0FQTFlyVVNSU0d1bUdlNFRsM1VrNnUwQjAxd3g0Mm90VmpURlBMNUlnYk9KQnYzUVJJTHNvdFdGbUUteF9hal9mQW9WaVc4ekZxLUY1OVJnR0VxejBaWGRKai1lQXZVZFNwV0J6TDhKSTR4WGhsX1ozeXJ1Z2VwX0ZMWDdVQjF3U2J6b1VySTRtRmFZRmdEX2VuSlpDbU9QQ2trbk9ZWUx5RnItM2dOQm9tOTRwemptNE5fb1BwTzlvcEpEdTRCb0c2X2lEQS00Mm0wY0pXNjZURWVlXzdXbDk5R2taeGFjVmtfb2NuOVY5SFUtSEJ6OEdZNTl4cEFBWkhHT1c0SFVDeVVOWndkUHNxRDk0QmhLbWhmUHNid01sZXZ1NnVVeWl2VEhZMzhZNnNNZTNPUTNsQ2RmZ1ltOTFHaV9n?oc=5)
 

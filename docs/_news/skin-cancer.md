@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 14 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 23 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,79 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (23)
+
+### [US Adult Death Records Listing Melanoma Show Shifts in Death Locations](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
+
+---
+
+### [New treatment at UW Health offers hope for patients with advanced melanoma - WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5)
+
+2026-12-18
+
+Source: [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5) · [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa2pWX0Ffa1NnWXRmTENTSWFNWF9ZYTlQaHVYaVg0NWZSVDFPdW9Oc3k2ZldtTkhhbjlwUEhvNS0wWVNpT0szZk16NjNjQzFHWXpPUUlVeDdwYkpLSEpRZFlYX2lxVzE4UERSN1RtLXFQN0pUS1dwb1JJY0k5aUlkaEhJS25hc1czSkxaZTBDZmp4UWxXY0NXTXhMMk53TjNveUx3N0lJLUg3Z9IBvgFBVV95cUxQVVRsOExpbGNjMnktb3V4Zjk1LWRiMm9XbjZNRXF0ZE4wbnpIeEthUWkwNklZcy1wdnA4QVFOVExHUHhRSTJFTnExdXg1VHhISng3TjFzaUhfbDNmV0t2VW5GNzRMZlFIdHhXYlBQdmlzUG1QMVl5Z21CcW1xOTdvS3gtWEJqVGVfX2pSRmFJWHhWZEp3TlJQajlaS2RHMVBjX3BMVEFmNnhKNHJBbTF4REY2ZUhBWjBXa2d3SHB3?oc=5)
+
+---
+
+### [Plymouth man becomes the world's first patient of new skin cancer treatment | News - Greatest Hits Radio (Devon)](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
+
+2026-12-18
+
+Source: [Rayo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
+
+---
+
+### [Melanoma in children is rare, but experts are seeing an uptick in diagnosis - Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+2026-12-17
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
+
+---
+
+### [New British cancer jab offers hope of a cure as final trial of vaccine that 'destroys melanoma' launched - The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
+
+2026-12-15
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWN2VThNWVJ4OFFRbS02X2kyRDF4OHBXNldPMExWbFREd3FPRXhnLUdzWUJ2R2lhaFZvVmN6cFJGRlMtdk56ZzZZTEczcmRtWTQ5X3B3YWZoTzk3STc4RlYtNUxHS2ZPT0ZGU1BRcEJnTmkzWUxFbGFvRDNnSThBMWtMd2d3dw?oc=5)
+
+---
+
+### [Lytix’s ruxotemitide-Keytruda combo induces 59% pathological complete response rate in melanoma](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lrbUV0bHN5bW9uejN1cG5yX0E4QXdobWdqcTlJZDg1blNaWkJfUElTaDFKUTNwbU5NdXUyOXFnTDE3TUl1cExFS2NteTFHUFc4bTA2MHVVVDAtY3I3czN1eTAzdVBGNnFzY0JKSUNoUEFmRmxVeEgzQkxfY3BhZW9pTnFWSkYzeVU0a0tCMGdLbm80Um91QVdHRlhKMTZfWTQzb0VGQ0hXZll0RTRrU1kwM3B1cWZ4NDRjaTBFd2h0ZDIwdDBjY2VTSnAzXzdD?oc=5)
+
+2026-12-15
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lrbUV0bHN5bW9uejN1cG5yX0E4QXdobWdqcTlJZDg1blNaWkJfUElTaDFKUTNwbU5NdXUyOXFnTDE3TUl1cExFS2NteTFHUFc4bTA2MHVVVDAtY3I3czN1eTAzdVBGNnFzY0JKSUNoUEFmRmxVeEgzQkxfY3BhZW9pTnFWSkYzeVU0a0tCMGdLbm80Um91QVdHRlhKMTZfWTQzb0VGQ0hXZll0RTRrU1kwM3B1cWZ4NDRjaTBFd2h0ZDIwdDBjY2VTSnAzXzdD?oc=5)
+
+---
+
+### [Melanoma Drugs Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN Presswire](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnE5YU8tc3VxZEpmRE5YWFg4cVpRajJOeElSZ0dmb3d4R2xsM3BXR2NTUURZUGlmU1ZwMjZSRHZoa3hVbExaQ05mbkV2b1gzTW1xQnlCTWVtSnBlbUpCNlNVaDBGZGFGUGdCNHNtRFZVcFg1ZXJlUU1hamhVY3hyN3ZMY3pNUnpvNnVQRjhCazBLZG90SjE3bnMwMm1ic1JmR2NsVFlsRGliX01UdFFaMld0dFdEaExvaVFNRmFuNXN5MUdPQk4yaFRqVGFCbGtpaUxRcXpJOWZOUHJG?oc=5)
+
+2026-12-15
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZnE5YU8tc3VxZEpmRE5YWFg4cVpRajJOeElSZ0dmb3d4R2xsM3BXR2NTUURZUGlmU1ZwMjZSRHZoa3hVbExaQ05mbkV2b1gzTW1xQnlCTWVtSnBlbUpCNlNVaDBGZGFGUGdCNHNtRFZVcFg1ZXJlUU1hamhVY3hyN3ZMY3pNUnpvNnVQRjhCazBLZG90SjE3bnMwMm1ic1JmR2NsVFlsRGliX01UdFFaMld0dFdEaExvaVFNRmFuNXN5MUdPQk4yaFRqVGFCbGtpaUxRcXpJOWZOUHJG?oc=5)
+
+---
+
+### [According to the Latest Research by The Business Research Company, the Global Melanoma Therapeutics Market - EIN News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHVnTFNNd2dmMkJtRXBkLU5qRVAzd2lieFgwVlFINDJuVlk2Y3NiNGxveW9LNUFkZDFWLVZtM3BNNjJFWUx4dks5bEFMbWJHczlMYXo4Zk9PLXFmTVdxRnkxRldheG9XbXlaNDdYMGlDOW5OUzdIOExncXljZ2tRME5MclhZVm91Yi0yUnF1LUVSVGhaWnVpLTFsYk1QeE9LU3c4c0lWR0JPcFEzZXY5bFp6NTg1cHBLRmp4b3hRNFRjSjJEMUIzbEQ4WGtrSUo1SDhnV2RGX0ItRVdoQURCTw?oc=5)
+
+2026-12-15
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHVnTFNNd2dmMkJtRXBkLU5qRVAzd2lieFgwVlFINDJuVlk2Y3NiNGxveW9LNUFkZDFWLVZtM3BNNjJFWUx4dks5bEFMbWJHczlMYXo4Zk9PLXFmTVdxRnkxRldheG9XbXlaNDdYMGlDOW5OUzdIOExncXljZ2tRME5MclhZVm91Yi0yUnF1LUVSVGhaWnVpLTFsYk1QeE9LU3c4c0lWR0JPcFEzZXY5bFp6NTg1cHBLRmp4b3hRNFRjSjJEMUIzbEQ4WGtrSUo1SDhnV2RGX0ItRVdoQURCTw?oc=5)
+
+---
+
+### [Kiama named “melanoma hotspot” – this new app wants to change that - The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+2026-12-15
+
+Source: [The Bugle app](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlhOb3JvYU5OY0ladVdENTVNLWk1NHdDNVp5ekU1enZuY25HUC1ueHpiMXBUYUJPNmNTS21WT1pmSDJWSG9Sd2d4clB1ekZ3Q1RWcW40NnVaVWxVOVZ5ekRCR1gyZ1RvZHA1cmF3QTIwMjhlR3YwN3FvaDN5SXlENGZRcmRhM0w1NkdiaS1QMW9GUnNNbm1aRGtFcVE1QVhaUGlGUzhlWktxVzhEb0dac3ZnMWZ5Ry00c3BYYWRJZlVudnc?oc=5)
+
+---
 
 ### [Intismeran plus pembrolizumab lowers melanoma recurrence in phase 3 trial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
 
@@ -46,6 +118,14 @@ Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQ
 2026-12-11
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHUyTmtvSnRpcWdpXzhoclBwRVByX1p6NU53ZWp4clFZck4wTThtdDBPQldmVFdqZ2ZhV181Q0cxOXIzSjZvcFNKTkF1WEFxY05hTTM2a19fSXNxR2VlWUQ3RDZPRHNFdUlhQWdVWkVUYmFsVl9rV1cxb1FYZ0gyd20zbFZseXJ5TmhwSlJMTWdnNWFya21NSk9B?oc=5)
+
+---
+
+### [MRI Radiomics Predicted Survival Risk in a Small Melanoma Brain Metastasis Group](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGVmRk5vYVFFZVgxTWVycGc2NzFKQUFQMlZSWlJEWXlOa3YzMU9mTGJNTEZaQTdGSlhfQzRuQ0JUaWNRNnhiTmVaT3Z5NDAwTVkwczlHN3VQc1JwWXJpejc5dllWYS1heU1wUURKNG9TZHpyUlJ4YlBWRlVwM1IxX0lpVDlScmQ0V3A3M3B2YkxCMnpieURUMklmTkJNaG84b2htS2ViZWw?oc=5)
 
 ---
 
@@ -134,14 +214,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 2026-11-20
 
 Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
-
----
-
-### [A cancer vaccine made for one patient? What Hyderabad's RNA Foundry is building - India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
-
-2026-11-16
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlNS18wVFlLbEF1elNhdEZ4N0ZrdlNlT2pKRTNXWHNDYUNOVG9yYm02NGtLdEhDSDBEVEUzWjFCckpQbFBkQ21XLWQ5REJtZG1iaHJWMTdFRHEzNnJxc01jM3dTT2JEeDdndURkRWZhVjlldFp0a2hQZ1pxLVd2c0pHNmxHSGJQcXFzREpnaGtFZ01ibGRxVTJOQi1tM3ZqWVB30gGoAUFVX3lxTFBMUHNSdDZMM2pLdjBCWWZKYmZyYUVqQnp6QWlaMGVpSUlmQlBBN25HTzhrcE5NYy1IbE5ESnVuei0xMXdueTVfUktobmJ4UjRhd0NCVm91QmtJNGpjcFgxUWZtQ3VRTEJWaUhQMXBjZS1GeWUydkU5c1E5R0x0RFd6RjJtbzFrWW9YdlJ4dFh1MEFULTR0dVRJRkhMSDBxLTJUSEg0YzliXw?oc=5)
 
 ---
 

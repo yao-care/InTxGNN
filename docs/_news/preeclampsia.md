@@ -3,9 +3,9 @@ layout: default
 title: "preeclampsia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about preeclampsia. 3 articles, 1 related drugs."
+description: "Health news about preeclampsia. 5 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # preeclampsia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about preeclampsia?">
-<strong>preeclampsia</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>preeclampsia</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “preeclampsia” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Preeclampsia Drugs Market: Prominent Companies in](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1JrZWo0RlBBek9DOWdDYXJQZlR5OVlkTTBaXzhKb3owVlZ0Y1IwMjRieUgxUFNrd3hjNUJMUDcwSGJHeGhEbmlqd0N4ZHp1MGp0MEVJcG1kSzhmTnVfWXJ1S0RYUHp0aVpiY3N0NEFnaW80V0I3T1hfaEZsMnpOM2IyUFVGU2tyaw?oc=5)
+
+---
+
+### [An ELABELA-based model for predicting preeclampsia in early gestation: a prospective cohort study in a Southwest Chinese population](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+2026-12-11
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsMENia0NnbzAyZ3p4OFNkT0ZDc2ZiNHBTMHZpM2IyQno2MXZvTjNDNHhsZERGUm5CRDVnMnMtRkVVSW1OQjJXbU4xTXJ3YmJ1SDJVeWtxSHNSbU90c2pz?oc=5)
+
+---
 
 ### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 

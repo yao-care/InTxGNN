@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (19)
+
+### [Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
+
+---
+
+### [Health officials warn of possible hepatitis A exposure at Winnipeg's Candace House](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis A</span>
+
+<span class="news-basis">Link: “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+---
+
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
+### [New York reports first decline in chronic hepatitis B cases in five years - De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hepatitis b</span> <span class="news-indication-tag">chronic hepatitis B</span>
+
+<span class="news-basis">Link: “chronic hepatitis B” → predicted indication “chronic hepatitis B virus infection” (L5)</span>
+
+Source: [De Último Minuto](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZExIcmRrVUluWFpXdmZ2TUdzMUh2ckwwTHptWTVXa193cXR2c0RSSUE0S05vOFk2YmIycWZtMHpvWkhRcFNQOGxnOGN0VWl5TkU2WmhHNEZtZlRFczdBa1dpRVJUSHBnMzVZaDhQcW5fVFZzenpJblhRTHhFMzFMbEJNNnNNMWhWSlN1ZkVBVFpjbEY5OVBHVC0tSWVFc1dMb1dLeXlsdV9fQ3dWei10MFljY3d3azkydV9wRHFtWTVZdWRWX19QRDZR?oc=5)
+
+---
+
+### [Abbott Launches Next Generation Hepatitis C Test](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhBMTdnTks5Z3dSNkcyS1pNa05ROTZqUUxCWkVYeVo5RTk2NVo4bEV1elViVTVNTlM1alVDRGV1anZHcUlLVFdIV21QeW9wYzF2akl3NmZNNFhUWG9qXzZ5UFpqM2prNFMtNWd3Mm9NVkpTNFNXd3lFaG5EaHZIY04wcTFucHJNMVR6Q0R5Q1lKMDJmQTJFemtwekM1dkdhaUc4eHpaX08?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhBMTdnTks5Z3dSNkcyS1pNa05ROTZqUUxCWkVYeVo5RTk2NVo4bEV1elViVTVNTlM1alVDRGV1anZHcUlLVFdIV21QeW9wYzF2akl3NmZNNFhUWG9qXzZ5UFpqM2prNFMtNWd3Mm9NVkpTNFNXd3lFaG5EaHZIY04wcTFucHJNMVR6Q0R5Q1lKMDJmQTJFemtwekM1dkdhaUc4eHpaX08?oc=5)
+
+---
+
+### [Monkey fever detected in Shivamogga; caution urged in villages bordering forests](https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2gwLVZ0Y29rdUNHTXR6V3BkNU1sX1lOM3hqQ2NlRHN5Y3BENDFVcjBxWGVKMXRhSjBKTjVubGZwZGpGdHJYSldkMERyeFp4M3F1ZXo0SjlwSGRyQWxtRkJKak9JNGVsX2pMOWhrb2U3Q2NFdXk5SVhNdFhVdElaXzFhUkdSalNrLVZfcFU5Y3htcHZnWE1HNkJXOXJjbzdZV2xmY3F1SEFYLWRLcUR3NU95eklSenYtOGhlVklsZFRra3Jn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Udayavani](https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2gwLVZ0Y29rdUNHTXR6V3BkNU1sX1lOM3hqQ2NlRHN5Y3BENDFVcjBxWGVKMXRhSjBKTjVubGZwZGpGdHJYSldkMERyeFp4M3F1ZXo0SjlwSGRyQWxtRkJKak9JNGVsX2pMOWhrb2U3Q2NFdXk5SVhNdFhVdElaXzFhUkdSalNrLVZfcFU5Y3htcHZnWE1HNkJXOXJjbzdZV2xmY3F1SEFYLWRLcUR3NU95eklSenYtOGhlVklsZFRra3Jn?oc=5)
+
+---
+
+### [10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears - South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">hepatitis E</span>
+
+<span class="news-basis">Link: “hepatitis E” → predicted indication “hepatitis E virus infection” (L5)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOW1PemF5M0lkQkZHS084N0d5clFWa192V1dEeGVDN2x4OFJvSU1OSzdfdzk0QnlfcHNkWG9NZnc4X0JGV1ZmcDBGRTI4Y1FWZl85N09zcHNzRGhpOXl1MXdLUHZSaW9DYXplVU1tNnFpMG05SUI5RWlRTzdhd3dTeTdGSnFSeExUSWRTYURScV90ZzNpQk9TaVNWNFJYNERCRV9neHJaT0VhSDJsTlQySGxteElZSUZjdkp6S3ZOdENELXRiQmtNcmFodGtOOFNLOGpyak5nbkhuem_SAdsBQVVfeXFMTzNld1hkWjhpejhfYU81RWZJU3ZfaThvMkR2ZUpWUTM5NERFNUFlTDQtY0k0eWtRUnNNcGhWVXRaeFRjc0FDOExSVm5PaDFCNHdLRndiakdRMjJ3OGJFdVRSZi05TnZyX2lyM0NIVHBuLTVaMUMzZHlIRHNTaTVMY284em43dkZJR1dXWnN4OGFEQnBpejRtMHFXMlc5VHhzXzVWaGVleW1FdDlTNDRtMlIwX1c5d1hrVWk3eEpvRXVTVWFkMUFHMjdVVG1wRFY4X3NxZVRYMDRRM2tr?oc=5)
+
+---
 
 ### [Abbott launches next-generation Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies](https://news.google.com/rss/articles/CBMijwJBVV95cUxPYnJNVHRkR2ctUEJpR1F2VWpnQzVwUDZnZzQ3WWRJZHB1WjFkNUx5Q3gwQ282eFFGbHZxY0YxZ1FremptWk9ZRnhqbFZUWUwzam14aXBsTlV5bmdpWXZkQmxvR3pQOWVpYlFGbEdnNFFub2NUVmdKMzBhbUV4Wl9DSjd6RmN6RjRfUEYxd2dVUmNUeHN5REJ0a3RfTE4zRU1Zem5tM2ZjN1d3cllveElvMEJPXzUtNlVqVjU3aHRERG9xRDN0VWJobGg4NVp0RUNZY0o2Y3VfZzg4eGwtY2RqVzZfNGdRTTM0azl3bkNSd3EtYTkteXZ2U0NmUzZfUHo5VTRyeWc5dzZHTzhJRV9z?oc=5)
 
@@ -59,6 +139,26 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMijwJBVV95cUxPYnJNVHRkR
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUC0wS2VoRm1NNXN3ODdNeF9IUzUtOGp5aVZ4Z25DNTNpeDh2TzhrYnVwYVp0TnRtd1FFVGVlTm5rZF9mVVVNS2hhRFR6LUpKdmxRR1Y3NmVYNjlYbnUyN0ZycGdJdDRkb09qOW1qV1BYMU9QUEQ2Q3FRTk9na25HV3dMV1VHSHBBQ0ZXLWtCV1VGb2EtenAtZ044QW8zRFJnOWcyLTdpdHNZVWt4bnQxQ1EtOFkzUGxwMTN3bFMzdWhJc0UxbzV1bnVkeVp2Y1U5TERNX2NKRDlQajdTeDRuRTB1Z05nNG5XX1N0SE1QVHBndUhqSmRLcDhGcDMtZm5xZWlIVGdR?oc=5)
+
+---
+
+### [Woman tests positive for 'monkey fever', shifted to Manipal Hospital - Deccan Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVlMM185dmdpRnNZejg4MC1OV3I4SEMwbnl1Z1FMM0c0c0RNT1BnM0REV21WWWx6RlcxeEFBeWdiNHRqSHFPeXpiUHRjYTNQS2lscHFwNkhCeXpqLUxmZzJra3JnU1M0SjhoMlpsQllvcU5ZTDU1REFiSTVKVHRBLWtHc0pIdXFmZTZ4Um9ONEsxTXdzMlB1OV9ZQ1V4RWJ3ZlQ2Z09mckRIMVBZV0lsbzhCOHQzY3JzSGc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVlMM185dmdpRnNZejg4MC1OV3I4SEMwbnl1Z1FMM0c0c0RNT1BnM0REV21WWWx6RlcxeEFBeWdiNHRqSHFPeXpiUHRjYTNQS2lscHFwNkhCeXpqLUxmZzJra3JnU1M0SjhoMlpsQllvcU5ZTDU1REFiSTVKVHRBLWtHc0pIdXFmZTZ4Um9ONEsxTXdzMlB1OV9ZQ1V4RWJ3ZlQ2Z09mckRIMVBZV0lsbzhCOHQzY3JzSGc?oc=5)
+
+---
+
+### [First Kyasanur Forest disease case of the year detected in Shivamogga - GK Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUndDX1plYUhqOFlIcHNLNlpsc1BuczFpTnNQYUtqNDA5SVQtRGwtaWtmVHE4SV91Ri1SdnhRcGNaVXRVN21veGZpRGNwNU1lRU5ZMkp4eWY3NElEZ2REWEFzMFEtaVlYaDZDXzlZTzBvTHl2UzRjT0ZRYlptSldkZERSN1BwTzBrdUR1RUZuemxyM2psVTJKMw?oc=5)
 
 ---
 

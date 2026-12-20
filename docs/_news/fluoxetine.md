@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,74 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <li>schizoid personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>manic bipolar affective disorder</li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
+
+---
+
+### [Can What You Eat Boost Your Mood? How Fish And Meat Impacts Mental Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE84cl83aFFKc3VSOFMxYXYzNWZpaHUySUJReG9OVHNVa2d6RmRhbHVYLUhoV2JHS0F5bjlfM2lTaGZRSVlScHczaDZ0dW1WUVZJd1dOTDF3SE0xVDFPNWFHNHVfS21CQnp2U3JRcDBoeXFtb0U4S2liZHZSbl92ZmU3bW9TcWlqY2s2NVcyQjdjYmNWSGxqaDB2dEgxNE0xNlJIVXVGWDg4OHpVZ2ZodnVwS0lPMmFKNXJPMFJrYXk?oc=5)
+
+---
+
+### [Over 30% menopausal women report anxiety, depression. Only 8% get help](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnp2dUhSM0Q3OFRfOTZlYkEzbVJ2VXZTeEtsbTVCLVZOekFTeHlEc0VKZmIzcmhyRkxjWVYyRlJFZ3RaVG9wVy1ldC0ySHlMb3pKaEh3T0M5bDIyQWJTanU0azBGQkpPRTlCVDRsTkhLY1pocktCSnltU2RjUmlHUWVCVmRXSXdWQzBXNG9qdkgxNUxMNWpBclh0WFB0RFnSAaQBQVVfeXFMTWJMRUNHb2d0SGFpdklLNV9VbTJpNWdlbHN4OEFrNEEzZkk5bTFqR01vWFV2NVdzb0lad2xjLTdPMGRSc3JxMGU3bV83OUJDTDg4Zk9BbFlnTVlmdEViWk9FZDAyakpnbG00QU90QXE1bUFxNlpLSkdKVy1WdHBCT0xWRy1RbTVJd0MzdXRNYVNVQ3FQSndONWNGbWJYZjVHcm5ub2Y?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeThjU0FmNzUyU1JUeWhBOV9oNUNpNzExMlM3M05raEVZbjRrN3RBOWt3ODRkc21Xdi11VDlEYjFoVTI0RnJGXzRsckVwaEFEOHUtUjVkd04xcW1Nd2YzTHNkSURlb2lkYUl2SGsxRDNCamZuRHlCYjA3YlJaaG1mdXRER2c4WkM0MVVKVVEzVzBGWU54OC10T0lPZF9wZzdaV1J6OEJsQjdLUGJXSXVoZGdmajBXczlvQmRsWGxBU25HU3JsZTQ2Ng?oc=5)
+
+---
+
+### [No Definitive Relationship Found Between Meat, Fish Intake and Depression, Anxiety Symptoms - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWJrVDZhSnJlRmNMZDI0Y2l6Q2Fpb3Z0SHk3WmZzSjJobWhvdjNmdzFxZURwaDd5bGNtWTg0SXFfY0VaLTRpVWt6cy1LVlgxZHFsYzZoNDZxcVB2cGN3WFpadWlfbnJ3NnFiSkhYVUZKRTg4OWoxeFlSMXFvMnZPc1ppZEw0NGRIODZoRXdfLUkxZGliTFBjN1pycFdQSXFEa2MwYkoxc3JzbjROUG5EUHZmaFBTZzVKQnNIV2VyQ2gwbVBHV1pBMmlqNEh2Y2Y3SXc?oc=5)
+
+---
+
+### [Can eating fish lower the risk of depression? New US study has an answer](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTRjZEo0eEtIMHQxUUNWRTRCS0pRUW9PNTNISl9mek5qaGlubjkzMkRXLWkwZXZJbFlMdUtwdEhzMWFINmFMdmNNejE5TUJNOTQtRzNNYXRCREg5X2pKU1Y5M2ZKVEQtMzNXSWdRdWI0VFV0LW1rcW8zV0FCQ3k4SEVn0gGHAUFVX3lxTFBvM0d1UXRNdV9tenNZOGt4TkFRaU55UEVBRVFzWktyN1ZBRlBpTkhfQlRUSUhfQmE0eG9HcUZYc21GTXNIOEp6U1MyYXdQTktXdWxKQW9rR1NxZGtMZXU4UzhrT0RqSVAzUXV4WTV1dHpZWXJ0b2NlSEd6WUFnY0xNQnFSZHBDSQ?oc=5)
+
+---
 
 ### [A phobia toward common sense - The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
 
@@ -49,6 +109,16 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [The Spectator Australia](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZG5pSGtuU080SHhRaVJzY2NFS0c0Z3AweEtUcFc4RDZyNktUUnlaZVYwMm5NWVg1UFFmd0tIcEhjR25IbFJWZzVWRXRSSmN0ckVLZXEzSTIwVGdqeHZRc0xfaGJJYTdoYnRUNENrbFNHZ3oz?oc=5)
+
+---
+
+### [I zapped my vagus nerve every day for a month to fight anxiety. Here's what happened - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE9HRU93cEtYYkJPOWpTRk1CNDhKZ1ZOZC1STlVpMDRpQVRsQjZVakdEbEdHMjBiVXM3ODVGdFR1bm5MZEktUHZXWE8wMHE0a2NTWHdXWUNNV08wUDJzSG11S0tyYngzU0YtTVhtTw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMibEFVX3lxTE9HRU93cEtYYkJPOWpTRk1CNDhKZ1ZOZC1STlVpMDRpQVRsQjZVakdEbEdHMjBiVXM3ODVGdFR1bm5MZEktUHZXWE8wMHE0a2NTWHdXWUNNV08wUDJzSG11S0tyYngzU0YtTVhtTw?oc=5)
 
 ---
 
@@ -469,46 +539,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQ
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZBcEV4SXgzMy1ERVB3LUVMZGY0b0FBM0gxQ0l0eFNVYk45VjhqNmhhOFZlM3I2MHFHeHRXQXJ1c1pYN2o5anNtVnJMVVlLcENub1V5ZThPNk1kM0FUaG0wa01yQVVQb3RNaUp6MVk4dnREZWdFVGx3eXMtclVxNENoNFhFaXRiUUQxSEF2aWY3Y1V0WXNBMVdoTkxyRUJrdGJSaw?oc=5)
-
----
-
-### [What Are YOU Afraid Of? The Guys Reveal Their Phobias - 98 Rock Baltimore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">phobias</span>
-
-<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [98 Rock Baltimore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5)
-
----
-
-### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Horror Books that Target Common Phobias - The Lineup](https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQThaQmVsMUZuNHk1UGZ4MmpYd213c3ltQjdiN1FOMExlNTJnXy14bWF6cTlhcGpXNW9sS2Q0bWVMUW5UbVJ4Nm5QQVktb0dIRmlSQjI5Y2x4YkF6TmNULW5UWFpEV05odjZmYWF6ejY?oc=5)
-
-2026-11-30 <span class="news-indication-tag">phobias</span>
-
-<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Lineup](https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQThaQmVsMUZuNHk1UGZ4MmpYd213c3ltQjdiN1FOMExlNTJnXy14bWF6cTlhcGpXNW9sS2Q0bWVMUW5UbVJ4Nm5QQVktb0dIRmlSQjI5Y2x4YkF6TmNULW5UWFpEV05odjZmYWF6ejY?oc=5)
-
----
-
-### [Delimitation will harm the country: Chinta Mohan - The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">chinta</span>
-
-<span class="news-basis">Link: “chinta” → original (approved) indication</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
 
 ---
 

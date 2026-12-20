@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 19 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 36 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,135 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (36)
+
+### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+2026-12-18
+
+Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
+
+---
+
+### [ASH 2026: Financial Toxicity Tied to Novel Immunotherapies in Patients With Lymphoma and Multiple Myeloma - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9odzF3TGxmUzF6MGhUMEY2bUdzbDF1dnpXak1tam1lNjUzNGFmdlhPd1dGOWpxZ0J6N29aUVRZLUdFMzQwQW5vZFFiMzNxbWpqZFJyRlNQN210ZVJxOERFRG5JWXBvaDQ5cWNXYmpKaFhOUVZMUjFZODYxRENpMU9GNTRkWlFfMXBQYzRuUEo2RDQ2MFVJVHJaNXZRVXV1Smc3MTNqM195UWpHWVUwTUlCSFc2NnJ5TXI5cXpmeXhSSXYxLU55MktOdUROeXlmQnBUTlM0N1pYdWs?oc=5)
+
+---
+
+### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+2026-12-16
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+---
+
+### [ASH: Pfizer oncology chief lays out Elrexfio’s path to challenge J&J’s multiple myeloma dominance - Fierce Pharma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkpnZUNxVGVpQy1jOEVPS2N5VHRyME1MNkhpbnFiakpVN2w1dGI0aFRQQlFXaERKaE1EU3AtMktsTzJ2aDEtUFJjR19ndnQwRzA1cGVydE9qQzZ2RWNvRUV3ZUY2ZV9EOXE3cjVERDNLcUhpeGxuZzhidF96Q2QzM1lZcW1iTFhyUnhINXZZbG00Y0M0LWRYT2ZTV0tXNWRvcFFBclR5aXpTNEt5VFpFOEwxRWxqaEFyV1h3anBvUWI1Zw?oc=5)
+
+2026-12-15
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkpnZUNxVGVpQy1jOEVPS2N5VHRyME1MNkhpbnFiakpVN2w1dGI0aFRQQlFXaERKaE1EU3AtMktsTzJ2aDEtUFJjR19ndnQwRzA1cGVydE9qQzZ2RWNvRUV3ZUY2ZV9EOXE3cjVERDNLcUhpeGxuZzhidF96Q2QzM1lZcW1iTFhyUnhINXZZbG00Y0M0LWRYT2ZTV0tXNWRvcFFBclR5aXpTNEt5VFpFOEwxRWxqaEFyV1h3anBvUWI1Zw?oc=5)
+
+---
+
+### [New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial - University of Miami](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHE5d2l2VkF5RWRGZk9QSS10eG5WOEhqeGNjd1dyX0FFOVVZN3p0QWRnMFl3ZmxHRjFwMUN2eUZYd3RjbE83bFZWZlNocEFXTGFOZXBQS2xWejljRC1vdXZuMnRIUmk1VzYyZGQ1cV9tQkl0YldSLVR0VUhOLWtiTWQxNWlEWVdTM0JRLVV3cGZERDB0RzJv?oc=5)
+
+2026-12-15
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHE5d2l2VkF5RWRGZk9QSS10eG5WOEhqeGNjd1dyX0FFOVVZN3p0QWRnMFl3ZmxHRjFwMUN2eUZYd3RjbE83bFZWZlNocEFXTGFOZXBQS2xWejljRC1vdXZuMnRIUmk1VzYyZGQ1cV9tQkl0YldSLVR0VUhOLWtiTWQxNWlEWVdTM0JRLVV3cGZERDB0RzJv?oc=5)
+
+---
+
+### [Immunotherapy significantly improves progression-free survival in multiple myeloma - Medical Xpress](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEZNUEN1RVRyNWwtb1c2Yy1kODd6R0lmX0lKWkVOcWNNT1JsZ0wzZjZGdHU1UUQ0ek5BSGVwVlRWclMzTWNfTUpMalZzWF92MUJmdkFQdk1xSUVPU28zUmJFXzVpOUpwU1dMbTlqM2cyU0tHNUQ3VUNYeDA4WUhEbXR3dVNTOS1QUzdPdV9aWDk4V0VOV1l5ekNB?oc=5)
+
+2026-12-15
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEZNUEN1RVRyNWwtb1c2Yy1kODd6R0lmX0lKWkVOcWNNT1JsZ0wzZjZGdHU1UUQ0ek5BSGVwVlRWclMzTWNfTUpMalZzWF92MUJmdkFQdk1xSUVPU28zUmJFXzVpOUpwU1dMbTlqM2cyU0tHNUQ3VUNYeDA4WUhEbXR3dVNTOS1QUzdPdV9aWDk4V0VOV1l5ekNB?oc=5)
+
+---
+
+### [Multiple Myeloma PFS Favors Elranatamab Over Triplet - Clinical Oncology News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQREI2cDl4dEdic1dHM3pwcEkzUDh6Nzc5dktQb2U2RDRURHFwTWcwTVNBeGlmbUoxUlF4NjdYWFVXYXBlSFNWY2tFeXhkRUtFbzlIcTJMUUd0TVVNTmtSanpmWFlWZGJJME8yX2haU0tHekMyMjRfdlQ1QjljYm5vekJMZW5pYUtpLUVLb2FQMGRjSGhJc3FBQU4tUFJSc0pncTNkRUVtSjZlUDNRRnlWbzFjbzBXeGJhazNNeElua3BsRGM1dHhtbUxn?oc=5)
+
+2026-12-15
+
+Source: [Clinical Oncology News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQREI2cDl4dEdic1dHM3pwcEkzUDh6Nzc5dktQb2U2RDRURHFwTWcwTVNBeGlmbUoxUlF4NjdYWFVXYXBlSFNWY2tFeXhkRUtFbzlIcTJMUUd0TVVNTmtSanpmWFlWZGJJME8yX2haU0tHekMyMjRfdlQ1QjljYm5vekJMZW5pYUtpLUVLb2FQMGRjSGhJc3FBQU4tUFJSc0pncTNkRUVtSjZlUDNRRnlWbzFjbzBXeGJhazNNeElua3BsRGM1dHhtbUxn?oc=5)
+
+---
+
+### [Selecting and Managing Bispecific Antibodies in Multiple Myeloma](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMWpqSWpBYzRrdENydzRVN0VjbVRoMDJyTzhiMDJWUjBmT1ZWTkVSeHRuaHhXVmZlMFRkcjlSZS1JUXNRcmZKMEJ4T3YteU1ya1lrYU10aDdDc3ZlbmRqRWVIcEZUTkJJMEZEb0hsU3Z5Zy1hWFF3TURiMkpCUVVvZ240V3A2YzNoUmRIZXFydHdYNzdaZHpESHZJQTBsbDNZ?oc=5)
+
+2026-12-15
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMWpqSWpBYzRrdENydzRVN0VjbVRoMDJyTzhiMDJWUjBmT1ZWTkVSeHRuaHhXVmZlMFRkcjlSZS1JUXNRcmZKMEJ4T3YteU1ya1lrYU10aDdDc3ZlbmRqRWVIcEZUTkJJMEZEb0hsU3Z5Zy1hWFF3TURiMkpCUVVvZ240V3A2YzNoUmRIZXFydHdYNzdaZHpESHZJQTBsbDNZ?oc=5)
+
+---
+
+### [Practical Management of Bispecific Antibody Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVNueHhvWDlnSTgxN24yYzl2YXNtSXFuWG8tVDAyd1FJRS1jUnoyWFMwa3FKc0dBaXVVR2ZyMUt4NlBLMmI1ODZsazBQd0h1Qm9UNUhwa0otX2tUODlXLW4wbGxGNWUxWHZKNURQMFRYYkc4NWNrSjF1YVhwcHkzak5GbUdLVFZxTV9wZjN6SDZiMlprOW9jcEcyd2dkRVpuLXpSa0IyTzRXQQ?oc=5)
+
+2026-12-15
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVNueHhvWDlnSTgxN24yYzl2YXNtSXFuWG8tVDAyd1FJRS1jUnoyWFMwa3FKc0dBaXVVR2ZyMUt4NlBLMmI1ODZsazBQd0h1Qm9UNUhwa0otX2tUODlXLW4wbGxGNWUxWHZKNURQMFRYYkc4NWNrSjF1YVhwcHkzak5GbUdLVFZxTV9wZjN6SDZiMlprOW9jcEcyd2dkRVpuLXpSa0IyTzRXQQ?oc=5)
+
+---
+
+### [Daratumumab Improves Survival in Smoldering Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUprRGZkV3ZMa2NBQThMNm1Qc3JrYjhHN0hNZV9sc0MzZWlERURySVBsbHgzbkt1OFkwTkZlSXpvcVhKRW8xM0dXcnZVdHVJSWJhc0NVWEJHb2U3OFNhLTM1cmYtQ05qalFhSWU1UTlvdXlSNjV6WkRaY2pJVzc5R0JwX0c2YjYwMlRRdkFGRVB0SnNJWmYtSXJ4S1lKR1BhaEVSVmJxZDFTa3JzTEE?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUprRGZkV3ZMa2NBQThMNm1Qc3JrYjhHN0hNZV9sc0MzZWlERURySVBsbHgzbkt1OFkwTkZlSXpvcVhKRW8xM0dXcnZVdHVJSWJhc0NVWEJHb2U3OFNhLTM1cmYtQ05qalFhSWU1UTlvdXlSNjV6WkRaY2pJVzc5R0JwX0c2YjYwMlRRdkFGRVB0SnNJWmYtSXJ4S1lKR1BhaEVSVmJxZDFTa3JzTEE?oc=5)
+
+---
+
+### [Teclistamab Combinations Boost PFS in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGZ0bjk1eXFfZk5TZ19ybFVfX0FMODg4WjRFS3ZESWljd2ZlSkJjNTVKN2ZXblJLQ1ZHbDd5Nkp1bE9XTURiSFRRLU5ySk9XQUNLY0xiLXF1YzVnVlBhbXBZeTZmQVVLN1V2b3V2aW95MHczd1FuRTl0aU5XbVlZY1E3cm9pSTk3M1A1djFQY2FoOUNkUGh4MzlZYjhQMjRlU0pTMFcydlQ4M2c?oc=5)
+
+2026-12-15
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGZ0bjk1eXFfZk5TZ19ybFVfX0FMODg4WjRFS3ZESWljd2ZlSkJjNTVKN2ZXblJLQ1ZHbDd5Nkp1bE9XTURiSFRRLU5ySk9XQUNLY0xiLXF1YzVnVlBhbXBZeTZmQVVLN1V2b3V2aW95MHczd1FuRTl0aU5XbVlZY1E3cm9pSTk3M1A1djFQY2FoOUNkUGh4MzlZYjhQMjRlU0pTMFcydlQ4M2c?oc=5)
+
+---
+
+### [Newly Diagnosed Multiple Myeloma Etentamig and Daratumumab in Frail, Transplant-Ineligible Patients - The ASCO Post](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc1I0VjdSRFotZkF2TjRSSUcxc0U1cHdVNURoUktwQmdVeVhDczdndkxUbnJfN0ZzTXpvVlNJWG9pV2ZJZmJQVTh3bkNXOWhWYUhJaWktLVdWYi1pWWZMc3ZKd0ZhMUthaVpaTWFRMjh5YU82ODBMcHVnWXVoMUJES3FZbF9yclBwanFZaHBWWFliSlZIZ3QwbmlaMS1keFM1ZXFxU3hLUEdHVXNQSlB3eVh0eWdMYzB0QU5jcDFKVmVKV3Bzck4xUTFvNFpERE41WTlqNDF2elJIVHY3ZXhuVG9Qclh2WWMtaEFfRGdHTQ?oc=5)
+
+2026-12-15
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc1I0VjdSRFotZkF2TjRSSUcxc0U1cHdVNURoUktwQmdVeVhDczdndkxUbnJfN0ZzTXpvVlNJWG9pV2ZJZmJQVTh3bkNXOWhWYUhJaWktLVdWYi1pWWZMc3ZKd0ZhMUthaVpaTWFRMjh5YU82ODBMcHVnWXVoMUJES3FZbF9yclBwanFZaHBWWFliSlZIZ3QwbmlaMS1keFM1ZXFxU3hLUEdHVXNQSlB3eVh0eWdMYzB0QU5jcDFKVmVKV3Bzck4xUTFvNFpERE41WTlqNDF2elJIVHY3ZXhuVG9Qclh2WWMtaEFfRGdHTQ?oc=5)
+
+---
+
+### [ASH 2026: Moderna brings its mRNA platform to heavily pretreated multiple myeloma - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEVSMXo5TTBad1Y0SDRKcHNVOUxIeEJUczgtUHZRbG44RkpGRXBRcFFtcUZOWHdER1h5Zlg4QVNfVHZDNlBIOXJnSzNEMDNlajQwNC1NVi1FZWwzTWUwTnZRSjRzN0s2Q3dSVXFqT2RwMm9jLURTb3hJZHg4VnVkcHppZm11SzQyODZoQ2FPZW9ka0tVSDA3YXFsUjdwdG9iRk5aSzB2cnh6R0U3VlNzODduOHZfQ3FmWERJd1d6N2lyOHFyTXNkOWhZWU9vMmRDSS15ZTFn?oc=5)
+
+2026-12-15
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEVSMXo5TTBad1Y0SDRKcHNVOUxIeEJUczgtUHZRbG44RkpGRXBRcFFtcUZOWHdER1h5Zlg4QVNfVHZDNlBIOXJnSzNEMDNlajQwNC1NVi1FZWwzTWUwTnZRSjRzN0s2Q3dSVXFqT2RwMm9jLURTb3hJZHg4VnVkcHppZm11SzQyODZoQ2FPZW9ka0tVSDA3YXFsUjdwdG9iRk5aSzB2cnh6R0U3VlNzODduOHZfQ3FmWERJd1d6N2lyOHFyTXNkOWhZWU9vMmRDSS15ZTFn?oc=5)
+
+---
+
+### [Miguel Bronchud: Anitocabtagene Autoleucel in Patients With Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
+
+2026-12-14
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
+
+---
+
+### [Spontaneous Tumor Lysis Syndrome in Relapsed Multiple Myeloma: A Rare and Unexpected Complication](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXhLZ0dqeFp6ZU5fbVducTNfdkFMWmJzelZ4dUQ0UVZ4WjFPVmtBNkJzR0JkOE52eEdiZFJ4UlJWMVlSUkJnZEh2NGJjdzIxdEVBWFZSR21sN0NoRnpLbnNqVmtGbEt3VjVSbTVQXzFnQzdnWXNBX1lBZTVCbWRBUE5Xa2FKbDNZVzlmWDVRR3dPWFd4dTI1WXo0RExLYnI4VUM5M1FBTEdLYnpOM1ktSDN4Nk5KZlZqZlZIMTFTalBwXzdvd3FtWWpnT2QtTnU0ZVJpOUVEeFQ3WmFtMmF5TVBDR0pRZDdWQmc?oc=5)
+
+---
 
 ### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
 
@@ -101,6 +229,14 @@ Source: [Morningstar](https://news.google.com/rss/articles/CBMiigJBVV95cUxNMGVWc
 2026-12-10
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
+
+---
+
+### [International Myeloma Foundation (IMF) Poster Abstract on Myelo® and IMF-Supported Oral and Poster Abstracts to be Presented at the 2026 ASH 68th Annual Meeting and Exposition - PR Newswire](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcTN3ZUdJQlM3a2hJVVl3a0o5dFZmWjFSSTFxdzY2Y3ptZWM5NWhUSTZwNE1EX09vMWpWeGRhOGYwLWw4QlZLT0tCaWFvbVE4M3ZNWEZwTTNFMzZacEVTbUlUTEJQNmsyaERURENmaXVkS3JGU3U2LTJyUEhZa1VSdkxDR1plV21vS2FWZzhFZlV5MHVONm1HcTBPVzFEZzl2ZGt2NkFiZmdtOUt4RXhwcFphSVp2NGtvSFNIOURXZ25UT0NlRXJkOVBnVnZRWVhTbVgyMHNTYXIzQUFKLXJpMnRCY24xY2tpaThLRHpKMDRKSnV5QWNyRS1tcmRaRU1NMkdQc04wY0YzaUpOYUZuVFRXa3I0Z2VxSUVQRmg3UXBMeEVicDBrdHRoSk5LcXJpbW5IS2ZMNlpUdzZtcmo3eVF2Z1FETHRSWWF6Mg?oc=5)
+
+2026-12-10
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcTN3ZUdJQlM3a2hJVVl3a0o5dFZmWjFSSTFxdzY2Y3ptZWM5NWhUSTZwNE1EX09vMWpWeGRhOGYwLWw4QlZLT0tCaWFvbVE4M3ZNWEZwTTNFMzZacEVTbUlUTEJQNmsyaERURENmaXVkS3JGU3U2LTJyUEhZa1VSdkxDR1plV21vS2FWZzhFZlV5MHVONm1HcTBPVzFEZzl2ZGt2NkFiZmdtOUt4RXhwcFphSVp2NGtvSFNIOURXZ25UT0NlRXJkOVBnVnZRWVhTbVgyMHNTYXIzQUFKLXJpMnRCY24xY2tpaThLRHpKMDRKSnV5QWNyRS1tcmRaRU1NMkdQc04wY0YzaUpOYUZuVFRXa3I0Z2VxSUVQRmg3UXBMeEVicDBrdHRoSk5LcXJpbW5IS2ZMNlpUdzZtcmo3eVF2Z1FETHRSWWF6Mg?oc=5)
 
 ---
 

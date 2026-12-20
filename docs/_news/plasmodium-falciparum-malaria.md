@@ -3,9 +3,9 @@ layout: default
 title: "falciparum malaria (plasmodium falciparum malaria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about falciparum malaria (plasmodium falciparum malaria). 1 articles, 2 related drugs."
+description: "Health news about falciparum malaria (plasmodium falciparum malaria). 2 articles, 2 related drugs."
 permalink: /news/plasmodium-falciparum-malaria/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # falciparum malaria (plasmodium falciparum malaria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about falciparum malaria (plasmodium falciparum malaria)?">
-<strong>falciparum malaria (plasmodium falciparum malaria)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>falciparum malaria (plasmodium falciparum malaria)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “falciparum malaria” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+2026-12-17
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 

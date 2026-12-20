@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <li>infectious otitis media</li>
 <li>middle ear disease</li>
 <li>otosalpingitis</li>
-<li>chronic otitis media</li>
+<li class="indication-matched">chronic otitis media<span class="indication-tag">📰 chronic otitis media</span></li>
 <li>suppurative otitis media</li>
 <li>non-suppurative otitis media</li>
 <li>middle ear cholesterol granuloma</li>
@@ -42,15 +42,105 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (29)
 
-### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
+### [FDA tightens donor screening rules to curb tuberculosis & sepsis risks in donated human tissues - Indian Pharma Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVDZFbUJndnpkYng4UXhmWW5XY2ctSDFPdzlVcGJOTlBrVjV3Vk1mQTl4ZGhLdDdSTkw3S2h0TXJ5RnFjSFJpUFItTjV3VWJaRFlDUlRMN3VCZk5scHJXUDlzWHFkbEYyNmVlM0lBaTVwVkNaWlR6VFdPaVNCY2VnOFBBbm1vQVpCSGljN1BzenB0OXo5Q0lzN0szMzNjSV8xWkNUVXhieGFFWWFybm03eFZTSWx2UmhXSndmWFg1OVR4UzlKM1hjbWdpQjVnbGVvOENMX2k0QnhTMFXSAeIBQVVfeXFMUFdVSlFrc1NhQnI4bjRzc2s4NWdWdGxCOVowcWNxcGxhSG5ZTVZBRE5Ddjk5dWMxajlaQVZFcnl2a0h4eU1tMW5ISzdmZHdtME5QaUt0YWtiWkd0bTJzNE1hSFU0VG5meGZHOUlDbUp3QUkyaDJYMkRPbF8taGFGU29NWEZiQnpxNnRjOHgtZjRXWkF1cE81VXFBOVAyaGRWSlpqckdmaDBoTjRqdUI0UzQ0SXJqOVo2N29aYmU4YzdOdlA5dG1wMHRHT29pemcwYmNkV3AwbU1DS2JJSS1lZmlYUQ?oc=5)
 
-2026-12-12 <span class="news-indication-tag">tuberculosis</span>
+2026-12-19 <span class="news-indication-tag">tuberculosis</span>
 
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
-Source: [News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVDZFbUJndnpkYng4UXhmWW5XY2ctSDFPdzlVcGJOTlBrVjV3Vk1mQTl4ZGhLdDdSTkw3S2h0TXJ5RnFjSFJpUFItTjV3VWJaRFlDUlRMN3VCZk5scHJXUDlzWHFkbEYyNmVlM0lBaTVwVkNaWlR6VFdPaVNCY2VnOFBBbm1vQVpCSGljN1BzenB0OXo5Q0lzN0szMzNjSV8xWkNUVXhieGFFWWFybm03eFZTSWx2UmhXSndmWFg1OVR4UzlKM1hjbWdpQjVnbGVvOENMX2k0QnhTMFXSAeIBQVVfeXFMUFdVSlFrc1NhQnI4bjRzc2s4NWdWdGxCOVowcWNxcGxhSG5ZTVZBRE5Ddjk5dWMxajlaQVZFcnl2a0h4eU1tMW5ISzdmZHdtME5QaUt0YWtiWkd0bTJzNE1hSFU0VG5meGZHOUlDbUp3QUkyaDJYMkRPbF8taGFGU29NWEZiQnpxNnRjOHgtZjRXWkF1cE81VXFBOVAyaGRWSlpqckdmaDBoTjRqdUI0UzQ0SXJqOVo2N29aYmU4YzdOdlA5dG1wMHRHT29pemcwYmNkV3AwbU1DS2JJSS1lZmlYUQ?oc=5)
+
+---
+
+### [FDA Finalizes TB and Sepsis Donor Screening Guidelines - Voice of Healthcare](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDRYaVdpMzlxT2N0b0hiYWo4a3g0MmpWOWF1WVhwMUdDc0FQNjAzekJrZjZPWXRianBTTGxXNXlwNEEzd0VEVjNoX1VjMGV2eHBxTkxlUnN4dkNVQmk3RlJHTzgwMHA3M1dCQWtqdDJKTDZaM0s3ckVnSWk1aERQLUJDcjZVX0trYm55cFZ6TUxJWm5ScF9yVWpKMA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDRYaVdpMzlxT2N0b0hiYWo4a3g0MmpWOWF1WVhwMUdDc0FQNjAzekJrZjZPWXRianBTTGxXNXlwNEEzd0VEVjNoX1VjMGV2eHBxTkxlUnN4dkNVQmk3RlJHTzgwMHA3M1dCQWtqdDJKTDZaM0s3ckVnSWk1aERQLUJDcjZVX0trYm55cFZ6TUxJWm5ScF9yVWpKMA?oc=5)
+
+---
+
+### [Disseminated Tuberculosis With Recurrent Hydrocephalus and Radiologically Suspected Clival Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
+
+---
+
+### [Inside URI's tick lab lyme disease](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUFiZ2V2NmhiSkswNmF4cUtob1htZ29iVm9MR1JxME1FQmFiWjdrLXBsV3Mwa2luMVR1cWt2aFY2bWczM2NGQ0FzWGV4MU9MYnR0UG9Qem9sTUR0Z3ZlUGdKZ21SVkFGU19BNlFuWC13NHp0QU01cHc3OXdKT250Q1NiZ0htdGZ5Mkd2Tkl2WTdLY2xySHRsTHoxV1gxUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [spectrumnewsnecn.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUFiZ2V2NmhiSkswNmF4cUtob1htZ29iVm9MR1JxME1FQmFiWjdrLXBsV3Mwa2luMVR1cWt2aFY2bWczM2NGQ0FzWGV4MU9MYnR0UG9Qem9sTUR0Z3ZlUGdKZ21SVkFGU19BNlFuWC13NHp0QU01cHc3OXdKT250Q1NiZ0htdGZ5Mkd2Tkl2WTdLY2xySHRsTHoxV1gxUQ?oc=5)
+
+---
+
+### [New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say - The Trek](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [The Trek](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5)
+
+---
+
+### [Lyme Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRi1rQWE4S3pORDFMbGJqOGZXZUR5Q0J4b2JjSFJabm9Nd0ZLMzR3VlNDMWZ0QkNLeFdFZmdyemlReTdzOEFEVENYRm13VnZxLTVDZUJGX21TVWZ4dXg1ZHA2ajFIc19kRGNnejlpWTQ3Wk82czFHb0V2WWs3eFJYODVXSWlXYnQyTkxzSktYcmNJOXhZeEFZ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRi1rQWE4S3pORDFMbGJqOGZXZUR5Q0J4b2JjSFJabm9Nd0ZLMzR3VlNDMWZ0QkNLeFdFZmdyemlReTdzOEFEVENYRm13VnZxLTVDZUJGX21TVWZ4dXg1ZHA2ajFIc19kRGNnejlpWTQ3Wk82czFHb0V2WWs3eFJYODVXSWlXYnQyTkxzSktYcmNJOXhZeEFZ?oc=5)
+
+---
+
+### [Lyme Disease Vaccine Market: Promising Phase 2 Results Showcase](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnV0a2EtS0k4U3JFR0NZLTQtNGlSLVl2SE5wZndVaEJldjBUVFlXLWJnaFdTakVoaE9PMURjd0puNWs0TkpWa2tzc2h2ekc1UXBqRWR1Mjc5Z1U1Nl91U1NuVnhCR3BwY0dONGJvSFN2QXRCYzlxMm5xOEhad3NkcDJtYWFmRU1CNUV6bFNtNDAtemxsTXd5bEpROXlwM3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnV0a2EtS0k4U3JFR0NZLTQtNGlSLVl2SE5wZndVaEJldjBUVFlXLWJnaFdTakVoaE9PMURjd0puNWs0TkpWa2tzc2h2ekc1UXBqRWR1Mjc5Z1U1Nl91U1NuVnhCR3BwY0dONGJvSFN2QXRCYzlxMm5xOEhad3NkcDJtYWFmRU1CNUV6bFNtNDAtemxsTXd5bEpROXlwM3c?oc=5)
+
+---
+
+### [Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chronic otitis media</span>
+
+<span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+---
+
+### [Pattern of Comorbidities and Their Association With Treatment Outcomes Among Older Adults With Tuberculosis in a District Government Tuberculosis Unit](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOVWlaUFo3cG1maVR5aGdMNmhkbjJjZGxTTXBPVHVvM1I2SDljX3BTQy1oZm9Ga1FWU3NPd2dkZU4zZ2xVLVZ5N0tjdUdWa1llUTBzVS1jT0JPT0Y1TjlacEtOa0tXV1JhRkRoRmxESFhWVWpXdXZjNXZUMmFJQ3hkSzhvbWxfQnRXVnhGQkdUMWdJMU4tdFNpRm9ueEUzMGloMEhNTzB3VkJFM294U2lrY05XWmRLTGthMHotczloQ3hkbkRmc29aVUIwU2NmSmZncjNOME4ydG1vdWkwc19GSThYdjFXRnM0Y1MweGQ4SzJpQTAteXFEM3BVRnNFSlRnUHlGczJ4aVRtYzd1WDNSOFJTbWs4Vy1W?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 ---
 
@@ -111,6 +201,26 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE45
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25sNmhITXFHeTFJVk5tdU1sV2twY0xaaEJTcUUxa1N1TUZrbGRkMk1IWjZlMDF1VU9IWlBDeWcxX1ZGTnFOMTZ3QTZWWUVuZko2RzQ0NHRqLW52bFVMUWFnd0ZxSHhfOUM0?oc=5)
+
+---
+
+### [Recurrent bowel perforations after HIV therapy raise tuberculosis IRIS diagnostic puzzle](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+---
+
+### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
 
 ---
 
@@ -221,16 +331,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdG
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU9KSGlxYW4ybmZtWUliLTVzUDlCaV82eXlXSDlaY2hOOVN5Vml3bmVfUlZhakhMMDl0MzAxNGZTamRYTTV3YWtkY2w3b1M2VXJ6Z2RUcHh5ZHpqTjdrTVdiRGJMNXJFVzFSd2tUaVJoSUJabnRBNHlJWExzQzhEc0xNN1l4ZDlNOXhWcDFrd0pUWjdsem8zRmZma2t2TzdCTzNSeC01bWptTXBNQzZ6Sk5JbndhTzdNbjNQSnBheThLOGlqUzgwZ3gtSEo3c0FtWDd1VFFlMGxSWHBVU3I?oc=5)
-
----
-
-### [Severe Disseminated Tuberculosis in Late Pregnancy During Infliximab Therapy for Crohn’s Disease Complicated by a Paradoxical Inflammatory Reaction](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
-
-2026-11-16 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikwJBVV95cUxNYVdDSk9TX1BRdUJiVmNPOGVqdzZuR2dZWGl5RWROa3VraGFBOVgwNUU1d2ZEdHVrVkdPZGJLMFcyYnl2ZUl3QjBDVGVnSFVTVGtXWHdwb1pDN0h5cldCdlNINUgxU29VME1WNTJUc2VEMmMyU0Z4UWJJWWRPYnFldEh0WExLR1paamYyRVFQZVF4UUV2ODlXRWFSTEF0RnhtZVFoZzF6QmtWeGJSSWtGTHBSY2dxTnVDNUxyYkt3cVBSUFJuajAzRHBMZHMzQ2NrajAwWmpVaXJfLXpOcXhISEt2OHQwU2dua19zc1lHVlVGeDI2UThrT1RlYUVNQXRwelRKV0xDVF9mMnpDTnd4ZF9KWQ?oc=5)
 
 ---
 

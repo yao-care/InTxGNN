@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <li>congenital analbuminemia</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 MGUS</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>congenital hematological disorder</li>
 <li>hematopoietic and lymphoid system neoplasm</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
+
+---
 
 ### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
 
@@ -60,6 +70,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwR
 <span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
+
+### [Veterans With Agent Orange-Linked MGUS Not at Greater Risk for Subsequent Cancers - U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [U.S. Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd0dLanBPQ096a0ZaOVFiTHJCOE1kejVBeThRZWpHNEJLT1h5N0ZvSGNtZmNXMkk1V0poZUV5c3Yya0kybURHMkRPX0Utb0FkSmlDLVZ3eVZZaFpwOURQWWJ6eTdNMmkwMmFNMnNxY2MzOE5YU0N0cFJ0bnA2d2kwQ0E0X3p6ZVpqOXJTczJEQmJ0ZGFPMmp1WjJ3TUppTk1pS2FXNUNpbTBuSHFLUnFIaVEzUVJqVkNRTXA5RVMtcUJ0SVdKZUo2cFI3RzZFQTd2cWZyekN6aw?oc=5)
 
 ---
 

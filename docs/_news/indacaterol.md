@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li>headache disorder</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>paratenonitis</li>
 <li>calcific tendinitis</li>
 <li>hypertrichosis (disease)</li>
@@ -42,7 +42,127 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (19)
+
+### [Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
+
+---
+
+### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+---
+
+### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+---
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+---
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
+
+### [Asthma Drugs Market: Introduction of Indacaterol Plus Mometasone Drives Product Innovation as a Major Industry Trend](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Indacaterol</span> <span class="news-drug-tag">Mometasone</span> <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “indacaterol” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW5Mb2o4T0dacFBjVVBzWFFYRFI3MHNxOUJKc1J2T295cjdGSDJNX1ZiQmZuQjlldzJTWllfRXJoR0lFYlhJMXNWSWZHSFZTekV4RjVKT0tjU0xUUWQzMV9MQUpIaUhoQjBGTkVkSVQzbGRVVnNuRHkzdGRIaWJsX0dHT3hXR215djVraVVKblZvUQ?oc=5)
+
+---
+
+### [When Strength Suddenly Slips Away: Larisa’s Journey to a Myositis Diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Argenx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+---
+
+### [Peter Frampton Charity Auction Offers Signed Eventide Rose Pedal to Support Myositis Research - Q105 | Listen Live](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEZ1UWd4X2pEVzFnMXdJLWtRc09fcFl3NF9EeWhVbF9BQ1g3akdUT2wyR2RxWmJBUk9YaGNqZ3prb1owd1NkVkxmczh1X3NFbkkxaEJTeWMxZDM5N0hRMzBGNTMwZnd5MldMMUJXeVIzTHBiaE5Rc1E2TzJaR1ptU0YydGE4cHBKVUFyd2ttR1g5akpxN2FIdmN1ejNvcWtrTUZvQkt5TUsyOW54MFhEaEx0VHdSNXBRNTBUcmZwWkdnUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Q105 | Listen Live](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEZ1UWd4X2pEVzFnMXdJLWtRc09fcFl3NF9EeWhVbF9BQ1g3akdUT2wyR2RxWmJBUk9YaGNqZ3prb1owd1NkVkxmczh1X3NFbkkxaEJTeWMxZDM5N0hRMzBGNTMwZnd5MldMMUJXeVIzTHBiaE5Rc1E2TzJaR1ptU0YydGE4cHBKVUFyd2ttR1g5akpxN2FIdmN1ejNvcWtrTUZvQkt5TUsyOW54MFhEaEx0VHdSNXBRNTBUcmZwWkdnUQ?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [IndyStar](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
+
+---
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries - EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
 
@@ -51,6 +171,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
+
+---
+
+### [Peter Frampton Auctions Signed Eventide Rose Bundle to Benefit Myositis Research - Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hZcXpHaTJ6dHEtYXhpOS1qM1RYUDNRWjg3TUJmc2lVWDNiSU54aWJtaEtac0RnS1NfZU41bXZUVUxVaE04eU95eGRxcGVBX3Yta3AzRFhEREtWRF9WcVl2cUUzaERDUkNEbXhJSkFSbmFfQmNBaml3VWVLRW1UZ0V2Z3JKTXVHOHhMY0M2VTBVRjRwTmNfenEwZVZUREItR2FELW56X1d6ZGdVWHhITHlJQ3N3dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hZcXpHaTJ6dHEtYXhpOS1qM1RYUDNRWjg3TUJmc2lVWDNiSU54aWJtaEtac0RnS1NfZU41bXZUVUxVaE04eU95eGRxcGVBX3Yta3AzRFhEREtWRF9WcVl2cUUzaERDUkNEbXhJSkFSbmFfQmNBaml3VWVLRW1UZ0V2Z3JKTXVHOHhMY0M2VTBVRjRwTmNfenEwZVZUREItR2FELW56X1d6ZGdVWHhITHlJQ3N3dw?oc=5)
 
 ---
 

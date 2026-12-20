@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pemetrexed. 3 predicted indications."
 permalink: /news/pemetrexed/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-15
 ---
 
 # Pemetrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pemetrexed?">
-<strong>Pemetrexed</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Pemetrexed</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Pemetrexed with the latest h
 <p><a href="{{ '/drugs/pemetrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pemetrexed Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82LUNfMno0aXY5TVZSTWw4Nmk0ckd3bWhrSUhlWDZTZjZiaEU3NzJyaW9iWVJfNVU0TW5HMlpZdl9VUzhUc2NjTFQ4MFZnME1pcHFmaHI5UlAyTnM?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pemetrexed</span>
+
+<span class="news-basis">Link: “pemetrexed” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82LUNfMno0aXY5TVZSTWw4Nmk0ckd3bWhrSUhlWDZTZjZiaEU3NzJyaW9iWVJfNVU0TW5HMlpZdl9VUzhUc2NjTFQ4MFZnME1pcHFmaHI5UlAyTnM?oc=5)
+
+---
 
 ### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
 
 ### [Drug abuse, gambling: Neuropsychiatric doctors seek early intervention among students - Vanguard News](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUFRaTF5bUF6TVlUQ2NqSzloQklyelBSSW16UThsTlZqNTNfTUx3M3JkSGhGUV8xMDQzME1Fa2tHT1hCczBCODhWN3RIU1hCZGVTTGtnaDVQdWdIR1FmaEUtVW1COGhzd0ZMc2ZQeS1PakRSa1hVbi1lMnZsRTVQOEZKQ2NTcmttLXRmRVV6cjI1cEdsUW5ycVFCLWZOVVA3YmNxUDhxZ0NJQ0VySlVVMVlRRmx5UXpyS3VRYtIBwgFBVV95cUxPaWF2QzFZbjU2ODBOSEZHWUNrQ25BaVd3Sl9qRnlMWVBWSFFoU05pblJTUV9NX0FNdjV6WmNyLVVMcS1vbXI0ZnpxalgzNnBvb2FDVHdPYTk2LThWS0FaNHM0RWJfQ0hlclNqMGE2VC1GMS1rTzZCWlRRS19rNURha3BoREppSzhKVUY4MVhVbTc5SGZqNDliUFRQOEJkV0w4VWlyd1JibVQyRXBSMldubTRDeW5BZUw4XzAxU0Juc2ppUQ?oc=5)
 
@@ -87,6 +97,16 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMimgFBVV9
 <span class="news-basis">Link: “drug abuse” → original (approved) indication</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX012NTlYbzJ3VlNwMkc2VFNTMmR4ZXFuaWgwU3k4QzJVZXdoeUxUckh1Q3dfd0U4bHAzT056TUNHc2hiUS1SMEExY3FRdlBwdHY1N0JZQmJGX3BsWDZpNXIxeTZfMkpSeFprd3JjUFlXZTNKckJLYk1BYWdJdmNqYUZpUGkwWm5pdFpuUXhkZk9HTU5RTHVXRWF2bjDSAZwBQVVfeXFMTV9NdjU5WG8yd1ZTcDJHNlRTUzJkeGVxbmloMFN5OEMyVWV3aHlMVHJIdUN3X3dFOGxwM09Oek1DR3NoYlEtUjBBMWNxUXZQcHR2NTdCWUJiRl9wbFg2aTVyMXk2XzJKUnhaa3dyY1BZV2UzSnJCS2JNQWFnSXZjamFGaVBpMFpuaXRablF4ZGZPR01OUUx1V0Vhdm4w?oc=5)
+
+---
+
+### [Genetic testing reveals rare brain disorder linked to porphyria - Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUtEWDduZmJZdFZKVkxLeXp1MDZ6UFZEZmZVZlRta0pILXRyX1JJdkp6Y0RGTFkxbFF5bjZkcjlIcThoSTFXT09QVWFYMGVJM3dKcy0wMzhqSU90bmNtVUJnZFIxdHJwbm5SNXdQS3pIZ1ZOZWJEV05UN0NBVjNPOXUxeFZoNWd5T3pXV1F0eVh5b1BMemVJ?oc=5)
 
 ---
 

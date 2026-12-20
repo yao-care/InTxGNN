@@ -3,9 +3,9 @@ layout: default
 title: "parkinson disease (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson disease (Parkinson disease). 9 articles, 8 related drugs."
+description: "Health news about parkinson disease (Parkinson disease). 15 articles, 8 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # parkinson disease (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson disease (Parkinson disease)?">
-<strong>parkinson disease (Parkinson disease)</strong> currently has <strong>9 news articles</strong> and 8 related drugs.
+<strong>parkinson disease (Parkinson disease)</strong> currently has <strong>15 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,13 +37,53 @@ This page brings together the latest health news about “parkinson disease” a
 </ul>
 </div>
 
-## Related News (9)
+## Related News (15)
+
+### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+2026-12-18
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
+
+---
+
+### [Peter Lovatt: Ten Weeks of Improvised Dance Sharpened Thinking in Parkinson's Patients, and the Effect Outlasted the Classes - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+2026-12-16
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNTB6VVNXWjlQdTRCZDJwSkRqOXRVZFZGR1FnVWYzWHVSQVRsUWdPOW1faXNZejhwSVVlTGlxV01IYzdSS3dVTFBsM0F2SUttQmxNaGtwSm1HOUU?oc=5)
+
+---
+
+### [STN-DBS more effective in Parkinson’s resting tremor than postural - Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+2026-12-15
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRPSTBodndaYkRYSkJWbzEzUF9pbXRnYVpMaHoyNE83WVNubXl4b1FGc0tZVGVEbDBVMnI0cm9zdTRWby01OGp4c2J1Q2IxdnU3clFiWV9EWVlTNi15My1mdDdlN3prYXRGVWRKX3ViU1pMUF9BRTR0d0dTYTFCWGFpMkRqWFE4SUtqQlVjcDFva2FCVUN1T3pjdw?oc=5)
+
+---
+
+### [Parkinson's disease: New study finds toxic protein build-up outside the brain - CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2FUaXh3bXJUVk9VNW94RTVobWtIbmdxZVlXT2M3eFZ4RlZRX0pmaUxSaEk0aHI3VE5mUnNDSkw3aVFVUldpV2FESTZmZV83Z3pzcWJyTEdvelQ1eVVFN1gxdjVhaGN3Rzl3ZjBUQkFvYTZmYWFkRHJSVlZhQkNCTTg2aUE2YVFNTksxaTZlZURCcmlwLTZpbUF5U2tmaUVWQkdfb1BtSDhrbmlBaVVHN3NQSzRKNEtveHJCQUFkVF9BYjBfU3BBcmprU0d4OFhi0gHWAUFVX3lxTFBkVWpqckNOaWJTNG5jR2ZFWW1CcWRHczhVcnhjNzdxZVVQZWtLQm16LTJvTlh4ZkZZVnhjLUxiYUVlXzQ4b2VxMnM3ZHBtNnF4S0dNWUIyUG1wblBUZmw5YVpUQ29UbDIzdS1KM1FjS2VZT0VmZkp5LXhRZjV5S1dRN291RDVsZUhwSXZBUTVDcm5wdWJzR0JrSTMybTQ3dkdSbTQ0a1NJVzNMYjRvVXZWdkZPcG1zM3NRVnVzSHdROTdrUmlxRUphY1ROR2xWWTBlWkxNTWc?oc=5)
+
+2026-12-13
+
+Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2FUaXh3bXJUVk9VNW94RTVobWtIbmdxZVlXT2M3eFZ4RlZRX0pmaUxSaEk0aHI3VE5mUnNDSkw3aVFVUldpV2FESTZmZV83Z3pzcWJyTEdvelQ1eVVFN1gxdjVhaGN3Rzl3ZjBUQkFvYTZmYWFkRHJSVlZhQkNCTTg2aUE2YVFNTksxaTZlZURCcmlwLTZpbUF5U2tmaUVWQkdfb1BtSDhrbmlBaVVHN3NQSzRKNEtveHJCQUFkVF9BYjBfU3BBcmprU0d4OFhi0gHWAUFVX3lxTFBkVWpqckNOaWJTNG5jR2ZFWW1CcWRHczhVcnhjNzdxZVVQZWtLQm16LTJvTlh4ZkZZVnhjLUxiYUVlXzQ4b2VxMnM3ZHBtNnF4S0dNWUIyUG1wblBUZmw5YVpUQ29UbDIzdS1KM1FjS2VZT0VmZkp5LXhRZjV5S1dRN291RDVsZUhwSXZBUTVDcm5wdWJzR0JrSTMybTQ3dkdSbTQ0a1NJVzNMYjRvVXZWdkZPcG1zM3NRVnVzSHdROTdrUmlxRUphY1ROR2xWWTBlWkxNTWc?oc=5)
+
+---
 
 ### [New study reveals hidden cause of Parkinson's, offers hope for future treatments - The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
 
 2026-12-13
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEVWODMwWnN3X1dDVXZxRWRIczdfTVNrRTM5ZGhsR0RtdVdVY0NqRDhqSGdrNEpwV0lJeU9BdzNjclMxRUg2cURUVGNNeWNuVDNONWFEWjdxNzRRUENvQ1c5Ukp2VVRJWXRySUsxNDVlWVBST0RVcmcwdFJZR2Y5OXBaUXhUMDNaSk9wWEhaaGlsQ3ZoUnlTdWVVVWJLLWlTR2pMc3NsREZTZ1l6NGNWTEhVUEtUQzhiLU96QUdMQjUzQ0U5YkNGYWdCZ3hORFJVN2tqMm1vX01DTjQyM2ZReEhR0gHnAUFVX3lxTE1UaldxeXJMXzZvOHFHUzhYS0xBaUowYVJVVG9nQ0l2c0ZKal9oVjVQWG9zc2tJMzRXRHFoT3pHOXVaaUltaWhiWU5JelBQRTZiR2FDM1k1LTlvZ3V5TXZGc1gtdWFzNDJyaWZzU2t2RjFHeDdHVjVYQ2pTS1dzY2ZLMW5McU8wM3llRkxJRW1kdVRIVG5EZkx0OTlYZGtvd1lvSzdXTWF4THhGaEdsQVAwblYwUXR0eDY3ZF9NWUxhYldNNnFGM1hqR1VvMnlKLVRWSFRveXJLWWtyX0pRaFVzRDhEd3QwRQ?oc=5)
+
+---
+
+### [New Drug Targets Found for Cognitive Decline in Parkinson’s Disease](https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFRET1dkVUE2V1R4NDY4M1NGTVVXQ29IVjBmODBFMElVTy1heDY2QndnTGU1MmozemV2SW1aTmppVGZYYnBZUUlmSDhRRXVDZnhSNnlDQXlLaF82TGw5RTFoT0dWVGZwalQ2bWZjQUJ5TzZDYkFjN1M4LTJGTEdyZlByUEx2WGN2dzkzRGFkT0U3V3NCYUp4MWdOZVM2UktWRXUzMVVzLV9VcFJfM3c?oc=5)
+
+2026-12-13
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFRET1dkVUE2V1R4NDY4M1NGTVVXQ29IVjBmODBFMElVTy1heDY2QndnTGU1MmozemV2SW1aTmppVGZYYnBZUUlmSDhRRXVDZnhSNnlDQXlLaF82TGw5RTFoT0dWVGZwalQ2bWZjQUJ5TzZDYkFjN1M4LTJGTEdyZlByUEx2WGN2dzkzRGFkT0U3V3NCYUp4MWdOZVM2UktWRXUzMVVzLV9VcFJfM3c?oc=5)
 
 ---
 
@@ -60,6 +100,14 @@ Source: [The Week](https://news.google.com/rss/articles/CBMiugFBVV95cUxOelpLSTdG
 2026-12-12
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
+
+---
+
+### [Carly Simon, 'You're So Vain' singer, opens up about Parkinson's diagnosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+2026-12-10
+
+Source: [KMBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
 
 ---
 

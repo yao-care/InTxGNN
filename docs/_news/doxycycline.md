@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
+
+---
+
+### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxORXk2V1k4dmpkb29sLXlReU11bzJNS09FTXh6UUt4dUJfLWJQaTdSdVRMeENfTnA2VTA1XzhYMThkUk1pSHVuTDI0Q2RVb3hvdlQ3NDFRN01wSzVWZ0p0Rm5idm43MFBZWWsybEVJcGdyRUNxam1PSVlyNE5LS1dJQS1oQ2FmbzM4bS1TbEFlc09QUjF1d0dfOS1Ia2hBeW9fdFN3NzktU3VrUXBFQTdtZk0taWZZZGdSNEtZbjY3T05qNTZuTl9LSjI1RzdpUTJGa1RfbE9ZVVF5NmMyTzNLZXRtX2dQYlNwLWlncUJXRllHQXZGUDFsZWtjSFdoZG1uY2JJMzFUTTQ1Mi1hTmc?oc=5)
+
+---
+
+### [RSV Can Lead to Bronchiolitis in Young Children, Pneumonia in Older Adults](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+---
+
+### [Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPOHNLLUpyc2dhcDZobnFXcGFfRWxXY1BVZzZWZktMTS1xdElTOUNhbWUzQ1hQaFNhT1lGanpSamlkaHZzNnhhS1pDaUdxbmhuREIzVUpHal9MRU5WeVpRSXpsSkk1V2dyNFV1Rk1BYWV1cmdQbXl3TUh1LU8zS1IyYnY5eFlvel9QajBJV193NWZLZ1hmdi1YOS1lVmQyQVpRc1hudmRkRlVYeEtta0hXYzRBRkJmc2w1dHdjaVVBUnJ0eFhMalRuSWRtNnV1T0pOU1liVElHV1ZhcERnVDlua0VpUHlWTlZBUnRaVnJOc3Q3S1dXcTUycEJFNjBJMzR0UlRLaA?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Doxycycline</span>
+
+<span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPOHNLLUpyc2dhcDZobnFXcGFfRWxXY1BVZzZWZktMTS1xdElTOUNhbWUzQ1hQaFNhT1lGanpSamlkaHZzNnhhS1pDaUdxbmhuREIzVUpHal9MRU5WeVpRSXpsSkk1V2dyNFV1Rk1BYWV1cmdQbXl3TUh1LU8zS1IyYnY5eFlvel9QajBJV193NWZLZ1hmdi1YOS1lVmQyQVpRc1hudmRkRlVYeEtta0hXYzRBRkJmc2w1dHdjaVVBUnJ0eFhMalRuSWRtNnV1T0pOU1liVElHV1ZhcERnVDlua0VpUHlWTlZBUnRaVnJOc3Q3S1dXcTUycEJFNjBJMzR0UlRLaA?oc=5)
+
+---
+
+### [Coroner Links Brittany Murphy Death to Pneumonia and Anemia](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUHhHTmw4THFHaUVBekRMZS1RN1pvQlFXMW5oLVdkVGw2R1lHN0VaN0o4MjRwMkVVMkRUOEcwYkpjU000NUJvTVI2VFp4a1g0ejdjMHpYZnBJdlNEbHJwbVlYdUVBSFVWYnlzRC13?oc=5)
+
+---
 
 ### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
 
@@ -291,26 +341,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
-
----
-
-### [Pneumonia warning signs: Doctors explain early warning symptoms that can be mistaken for a common cold or seasonal flu | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
-2026-11-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">seasonal flu</span> <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMVFFOTRBcVZTWWJSR0JRamlTQzRDeFliVVU3UnRYOU9NSzd3NzF5QmRBYldJY185NHRkcUtuSUJEMl82ZFhmcnJhR2ZBdjJVeFRNckV3bjdwVW1tckE5M3l3OE4zeGdlenFaVUJ6MG9HVlVpWHlGUWtBLWdZWTdwX0NpLUlDSXZXVzNfWlNzdkFpSm1ZYUE0cFBZUGxDWlVUSU93a3hPREg4VEtCemlqUUlmSzZxV0g3MW03UjVucXpSeENMam5iMzZLZm0zQkh6UG9ES0ZuT1FkZUh4YldjaXlRN2JOVWlNbEpQd1dQREFWM2RNNzd6RmlyU19TYVhhMjgwTnVEQ0djVWpkZjF2eFR0aUrSAZoCQVVfeXFMTjNya2M3OGlaWUZiSVRtc3hhMHhwRnRveTkxdnlFSkFSalBUalgyUl8yd3laRzNnWktaeGRKU042SW1SQnc5ZzlJSFNVV0NVUzBoaGlEVnF4WFNscmZISDM5MlZmRGdRNXFBVkRRaHBkUlVSWnJvQTB4dmlGMjdna2tacmdyX1l5WXpQeUFFdmZQd0Ffb0xGZjh3anlnNDdLdTV2eTNkR19Ec2hwaGltdWxHQ210ZEswTW9kZDhOeU9zeWJ2b05yV19fTHIxb3FVc1psb2xYTXM5UVhVMmVJYTBPbXBqS2pybW1LdzVOTWZBT0FuT0tpZzIwTmRHWFdWSnBaSHEtQi1IQmk1a0RtSU9CM2NuNXR6amRR?oc=5)
-
----
-
-### [Pneumonia is no mere ‘severe cold.’ It is the 2nd-leading cause of death among older Koreans. - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
-
-2026-11-16 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFB1SXNxaldIQm85ZmhIMXhOS2RvZlhlRDNuZGJ0TF80LUxhWVA1RFhIbmVUX0tzNjhqT2VGbk8xT0p0ZGdJNENKVGZVcFZIQVdiVllZR05kN1ZvMGhvUG9SbmJfVHl3RnYxRDdMTjd30gFyQVVfeXFMTmJvdE1lVS10aXU5U3lJWmtYNmcwaTlzbEFvXzNJM3pmLUdnc2p6ci1zNEJRNnMxMkV6Z2VXamZRXzZHSHRvLTRseks0bmdoUlVfUnJuRW9PMG1HcmdTeENnWW0wNVNFU3JvRzh1VEtnT0xn?oc=5)
 
 ---
 

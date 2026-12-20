@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li>dermatitis, atopic</li>
 <li>polyp of vocal cord</li>
 <li>polyp of middle ear</li>
-<li class="indication-matched">epulis<span class="indication-tag">📰 epulis</span></li>
+<li>epulis</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
 <li>uterine polyp</li>
 <li>polyp of frontal sinus</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
 
@@ -91,16 +91,6 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUx
 <span class="news-basis">Link: “budesonide” → the news mentions this drug</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
-
----
-
-### [Surgical Management of a Large Congenital Granular Cell Epulis Arising From the Anterior Maxillary Alveolar Ridge in a Newborn: A Case Report](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcXRnSXQ0T3REVzJ2eEItc0lWZjIzUHhJdG9pWm5fZjBNYzVPMzF3R3REdnlZTWp6SXJzZW1CVDNXczRwR01tbWx5eUI4NFlIYjNORG1GMm1kQUNMYmI4SklvN2g4a2NiRVJoQnh6ZjlGNjd0ajBtZkZlOTJ4R0NSTGdzTlVvdkVSb2cxVHQ2WW9yc3pVbmMtMXJJV1BGVUo0R0JoOWlzbXdRWTlCdGVJa2hsd24zNnNFSTBnYXJZRWxpdWNBc1JFY1BQbE11aERkUXlXRC1fTGlXNk9LOG1acjVIYVBXcllEcmlyTkUyNmFNYUdoY2x2cm54ZHFxbWQ2SGFfY2RzY1VabUU?oc=5)
-
-2026-11-16 <span class="news-indication-tag">epulis</span>
-
-<span class="news-basis">Link: “epulis” → predicted indication “epulis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcXRnSXQ0T3REVzJ2eEItc0lWZjIzUHhJdG9pWm5fZjBNYzVPMzF3R3REdnlZTWp6SXJzZW1CVDNXczRwR01tbWx5eUI4NFlIYjNORG1GMm1kQUNMYmI4SklvN2g4a2NiRVJoQnh6ZjlGNjd0ajBtZkZlOTJ4R0NSTGdzTlVvdkVSb2cxVHQ2WW9yc3pVbmMtMXJJV1BGVUo0R0JoOWlzbXdRWTlCdGVJa2hsd24zNnNFSTBnYXJZRWxpdWNBc1JFY1BQbE11aERkUXlXRC1fTGlXNk9LOG1acjVIYVBXcllEcmlyTkUyNmFNYUdoY2x2cm54ZHFxbWQ2SGFfY2RzY1VabUU?oc=5)
 
 ---
 

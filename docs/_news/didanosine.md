@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Didanosine. 3 predicted indications."
 permalink: /news/didanosine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Didanosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Didanosine?">
-<strong>Didanosine</strong> currently has <strong>40 news articles</strong>, with 3 predicted indications.
+<strong>Didanosine</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,127 @@ This page combines the AI-predicted indications for Didanosine with the latest h
 <p><a href="{{ '/drugs/didanosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (50)
+
+### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
+
+---
+
+### [Earth’s ocean glint could help us find habitable exoplanets - The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkZYZU16RWR5WGVqbUwwdWItdk5LV3lTRENWZ2JIb0M1S0VvZzRJQ0k3UlhTSzNGVFdxNE1TVTJaVzdZQnQyWHBNeXdHeWFXeHRVY3ZKN0JmUThGa0w1RlBuZTFvcW5vUFRKNmdMX3J5bEY5MjNHa1VGWnpQNWF1T3ZPQkhjQS1walNGREFqMGhfY01HbmxuOWRRNlBHRUNrWHFZcW96ZzBZY3A3d1hpbTRB0gG4AUFVX3lxTFBpdHJLX0Jub0ZtU3lFVlM1cVBsSTZYSHNJem1UeTlOeER2OUZoRnJqem9HUnRqSkRpdmJIRExvZ2t1azNCYUJXQjlYTlBUYldwOW4zcVN4b0N1aDVRbFRyQklHWWxYcENvMS02d0xCanpjR2hpSXdmaG83Q3VTOThCR3hjYnlVbjdTVGdhUVY1NHdjR2l1QlowelBrLTM1ZTRlUDVYaDM4YnN1OEZDOU5VSzNaM2tkV20?oc=5)
+
+---
+
+### [The Global OTC Sleep Aids Medication Market Is Projected to Grow at a 7.8% CAGR Throughout the Forecast Period - EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTlJoWEpzbXJWTUdTZHBNVmlwaDljREZ0NTRtazhReWVCWlpXM1VsQmFGU0JPUXJyMWVzSU1nLW9pUElXS1VQVXEtMzJGOTg4clo1bXVmRlhxNmpGbm1nVEp5RFVYWWRjS0VkRURyQUlGaDhxdzRrcnpEeF9YMmJkZy1oSnVjb1pMYlhvQkFhM1M4N1I5YXVrRlYzWjdBaDVBQ3FpVXpEMTg0UDN3VFdOSjUxQWhFQW83ZnpKSnhFLUlfMVIwbDAtR0FPYlZEQ2gzUEgtc2Vsd3RnLU9XdVFxdXdBSzMwZw?oc=5)
+
+---
+
+### [Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt - NASA Science (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2ZZUjlHNkdMakNGRVBhT0NSTTFoNzA0OHQ1aElJTHNBU3dSRXR0N29pLU14SGRBSURQTlVleGpER0FTMjFmWjNTWlpzaWtwb1ZNU0wybk93UThiUjU5ZUdvY2lraDdkYWRLQjlSYkdEb3l2c09NUFhzall3RXFJVmE5UXh2eVR5d09SaFYxVndLdC1TMnUzRUZYNUVlWURKU2daNXA5eWNYOS01MzU3RXEyYzRDdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [NASA Science (.gov)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2ZZUjlHNkdMakNGRVBhT0NSTTFoNzA0OHQ1aElJTHNBU3dSRXR0N29pLU14SGRBSURQTlVleGpER0FTMjFmWjNTWlpzaWtwb1ZNU0wybk93UThiUjU5ZUdvY2lraDdkYWRLQjlSYkdEb3l2c09NUFhzall3RXFJVmE5UXh2eVR5d09SaFYxVndLdC1TMnUzRUZYNUVlWURKU2daNXA5eWNYOS01MzU3RXEyYzRDdw?oc=5)
+
+---
+
+### [Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFB5czg5amlNZXVBMlJJT2ZLQmplVllvOUhzVVJ4b1lac3hDcjd0MGUwOEpyemRMcnc5STlyMWMtbEY2cHlvMHRwRVFtRUxmZEpCYnlMdzBQT3ZIakxrZnc3NjlXUjdxSXpKLVViY0FTNkx6M3dGZlE?oc=5)
+
+---
+
+### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">Kaposi sarcoma</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+---
+
+### [Cearvol to Unveil Next-Generation OTC Hearing Aids at CES 2027 - The Hearing Review](https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3lNYjZoVFhGNm5HTjJxNTFUZEs1TGl1NVQ3LTFQektvZ3pSb1JLcXFBM0hZWHpiRmk2ZzA4aFRLbm1SUmc3RDBEbWdfQjA3OUc1WEc1eHdaTWlTWlQ2N05FOUt2YlQ5dF9RaF9NeWwtWGVIOGk3TThsODJ2dk0yNVNzWG16UTBfM0dSM2ZBNURCU3FGcjdJMHUwMVJIdDZIcVg1Q2RxVFZ2T1hwRm56X2M1bzR6U2pOVUFNZU1Kcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hearing Review](https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3lNYjZoVFhGNm5HTjJxNTFUZEs1TGl1NVQ3LTFQektvZ3pSb1JLcXFBM0hZWHpiRmk2ZzA4aFRLbm1SUmc3RDBEbWdfQjA3OUc1WEc1eHdaTWlTWlQ2N05FOUt2YlQ5dF9RaF9NeWwtWGVIOGk3TThsODJ2dk0yNVNzWG16UTBfM0dSM2ZBNURCU3FGcjdJMHUwMVJIdDZIcVg1Q2RxVFZ2T1hwRm56X2M1bzR6U2pOVUFNZU1Kcw?oc=5)
+
+---
+
+### [GAD Aids Guernsey's Long-Term Financial Planning - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQU9KdFFxRFlsRVFjRGtCSTNSVlE1U1l2WFl1QWJrMzQ3a200QXROV1lxNExzZ1ZXUzV4d2dHeE1BQzlsSHNGQUkwLWNucTJPV2hrWE10cUcxdTJtNHpQa1hIYkN1dHRheFI0S2RLTFVTRnFxVUVVUEp2eEsyR013cG9qRFVudm9OSTFz?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQU9KdFFxRFlsRVFjRGtCSTNSVlE1U1l2WFl1QWJrMzQ3a200QXROV1lxNExzZ1ZXUzV4d2dHeE1BQzlsSHNGQUkwLWNucTJPV2hrWE10cUcxdTJtNHpQa1hIYkN1dHRheFI0S2RLTFVTRnFxVUVVUEp2eEsyR013cG9qRFVudm9OSTFz?oc=5)
+
+---
+
+### [Community foundation aids three Northwest Missouri youth projects](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENfcGlFeTk5UjI3bElCbUdZRjNJNW9ZMS1Dd1FxbUVES0g0WFJjVmlZdmxZMHpvMGJpODU4TlVDZ1pzWFdGM1E1eENKQUg1TGsyX3NqWk5CR2txbVdXcUNQM0hRdzNlcjZUM1p5bEdFWHFvZndfek94a1E0eUxxY1NBaUdFRHpZYU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [KTTN](https://news.google.com/rss/articles/CBMikAFBVV95cUxNakV6VUFadENfcGlFeTk5UjI3bElCbUdZRjNJNW9ZMS1Dd1FxbUVES0g0WFJjVmlZdmxZMHpvMGJpODU4TlVDZ1pzWFdGM1E1eENKQUg1TGsyX3NqWk5CR2txbVdXcUNQM0hRdzNlcjZUM1p5bEdFWHFvZndfek94a1E0eUxxY1NBaUdFRHpZYU0?oc=5)
+
+---
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+---
+
+### [2027 Triumph Tiger 900 unveiled with 108bhp and radar-based rider aids - evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
+
+---
+
+### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
 
 ### [Health Wrap Episode 63 explores lenacapavir, how it works and its availability in India - The Hindu](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUUJwSGlXSWJPN3hxYUNNTGNaand0TTI4YVRwaGJtSHFtN0hpaUtUZGFMVkVEN3l6Vm5MZkxHMWwwN3pTS3lLRmItMnBLa2cxWXlueVpDX0UtV2lReXgwQkV6UThyaFBMTTJTNkNqbGF5a1pTbDU5TjlXTEwtWVRXZlJadTllZkxWRGJ0R1Bwb0dfV1Nva29lNkxFM3J5VWNtN1hrR3lGUDNPYXc0Uk5JLXRWR0Y0aUo4RHh3VEJHZVVvNkMzVW5JcVZFUzhUN3VkdU1rMnh1a1AzT281dXBLatIB5wFBVV95cUxQUnRzYUcyX2drRTVBazFpcHU5NURfbFcwWlNDdE5iSE5iVlptSkpHNmZxbW0zSjNqcURKZHJDLW9tRlFyZENHS2JldjdjNl8zUE1FbTZrT0FtdnR3N0pQQ1FJb2RFR1Q3bnFYYlV5WnczcFp5YnRRcWY3WjdJZlJmTlRRcE1HNFRmdWlrclpDRkg3LVM5aUJ4NEh5MXpQRlU4R1lVTE9zQkRmeHVuRzIzdElvSWR3eWI4VGo0MG1pNHpIUmxXN0hHYzNZV3ZuZm5xOVUzN2RqT1ZaZ0YyZmR2X3dldVRqVVE?oc=5)
 
@@ -414,26 +534,6 @@ Source: [American Council on Science and Health](https://news.google.com/rss/art
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
----
-
-### [AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure - The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
-
----
-
-### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
-2026-11-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
 
 ---
 

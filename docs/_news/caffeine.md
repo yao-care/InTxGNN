@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,44 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>glossodynia</li>
 <li>coccygodynia</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>vein disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Indigestion: Simple Changes to Alcohol, Caffeine and Sleeping Position Can Bring Relief - upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Caffeine</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
+
+Source: [upday News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGJ6dWNINlhXelpBRl8xMHFlMk8tYW1iWGhlcEswWkRtZkRNaGczTTU5TExYNXRQOVFTYVBKdzFDRGw2LW0zenFOSVNQT25QSkx1eG9mSklWdUJLaVRGeTY1alN1OE83eDRLRnlMcTZaQ0Y5UE9vaG5BQkVmd0RHXzRrSmhSTmNOZ1Fna1lrc1U5cWNQcGUwc0k1X1J0aWVnOXV2SDVnNnE5Qk5Gc0tjaWpHLVpnSktHa1E?oc=5)
+
+---
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
+
+### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
 
 ### [The Neuralgia Treatment Market Is Expected to Grow to $3.38 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
 
@@ -109,16 +139,6 @@ Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxONnBUTTRK
 <span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMibEFVX3lxTE42d2tXejZBd2Zsa19qc3h1S0s0UHVfMTRjM2Z4d04xNExINV9yZWdyX3BpSmw1WUs1YXlQaC0zUVA3MFVQTVBqVE9LTXFJenlud1JJeEwxZFp6NUl6X1NTbnE0X1kyTXZfQUt0WA?oc=5)
-
----
-
-### [Scientists trace how cells respond to alcohol, nicotine, and caffeine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEk3ZVktbTZtcVNoT211OHVGX1psSlJVWDJBaEltVEFJdVk3MEpwQ2lOX1NPc2Q4UXBYZXltanZLZlhTRVZUWmljS3B1RXlFUzZmTS16NWVYLWF1Y2pqLTlRdWhRV0YzQWlneDhTY1dCN2V4b3JEa21uWnV2aGdJMml4bFF1NVk4RFFsUVlpMHZMOXFFTEZTMHA0eXk5SWJPSDBOZGMzaG5sQnpxVW5hQndWQ2JfZw?oc=5)
-
-2026-11-18 <span class="news-drug-tag">Caffeine</span>
-
-<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEk3ZVktbTZtcVNoT211OHVGX1psSlJVWDJBaEltVEFJdVk3MEpwQ2lOX1NPc2Q4UXBYZXltanZLZlhTRVZUWmljS3B1RXlFUzZmTS16NWVYLWF1Y2pqLTlRdWhRV0YzQWlneDhTY1dCN2V4b3JEa21uWnV2aGdJMml4bFF1NVk4RFFsUVlpMHZMOXFFTEZTMHA0eXk5SWJPSDBOZGMzaG5sQnpxVW5hQndWQ2JfZw?oc=5)
 
 ---
 

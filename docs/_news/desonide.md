@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <li>polyp of vulva</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
 <li>neoplastic polyp</li>
-<li class="indication-matched">epulis<span class="indication-tag">📰 epulis</span></li>
+<li>epulis</li>
 <li>uterine polyp</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
@@ -61,16 +61,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
-
----
-
-### [Surgical Management of a Large Congenital Granular Cell Epulis Arising From the Anterior Maxillary Alveolar Ridge in a Newborn: A Case Report](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcXRnSXQ0T3REVzJ2eEItc0lWZjIzUHhJdG9pWm5fZjBNYzVPMzF3R3REdnlZTWp6SXJzZW1CVDNXczRwR01tbWx5eUI4NFlIYjNORG1GMm1kQUNMYmI4SklvN2g4a2NiRVJoQnh6ZjlGNjd0ajBtZkZlOTJ4R0NSTGdzTlVvdkVSb2cxVHQ2WW9yc3pVbmMtMXJJV1BGVUo0R0JoOWlzbXdRWTlCdGVJa2hsd24zNnNFSTBnYXJZRWxpdWNBc1JFY1BQbE11aERkUXlXRC1fTGlXNk9LOG1acjVIYVBXcllEcmlyTkUyNmFNYUdoY2x2cm54ZHFxbWQ2SGFfY2RzY1VabUU?oc=5)
-
-2026-11-16 <span class="news-indication-tag">epulis</span>
-
-<span class="news-basis">Link: “epulis” → predicted indication “epulis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcXRnSXQ0T3REVzJ2eEItc0lWZjIzUHhJdG9pWm5fZjBNYzVPMzF3R3REdnlZTWp6SXJzZW1CVDNXczRwR01tbWx5eUI4NFlIYjNORG1GMm1kQUNMYmI4SklvN2g4a2NiRVJoQnh6ZjlGNjd0ajBtZkZlOTJ4R0NSTGdzTlVvdkVSb2cxVHQ2WW9yc3pVbmMtMXJJV1BGVUo0R0JoOWlzbXdRWTlCdGVJa2hsd24zNnNFSTBnYXJZRWxpdWNBc1JFY1BQbE11aERkUXlXRC1fTGlXNk9LOG1acjVIYVBXcllEcmlyTkUyNmFNYUdoY2x2cm54ZHFxbWQ2SGFfY2RzY1VabUU?oc=5)
 
 ---
 

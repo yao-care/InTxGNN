@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Triamcinolone. 8 predicted indications."
 permalink: /news/triamcinolone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Triamcinolone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Triamcinolone?">
-<strong>Triamcinolone</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Triamcinolone</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Triamcinolone with the lates
 <p><a href="{{ '/drugs/triamcinolone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Adrenal Insufficiency: Prednisolone Switch Tied to Benefits](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2RISEhmcUpnNDg0dnl1RHpOaFQ2eU1fNVdWX3hQQ3I5ZmpCdkMyT01qem5adTVVWjBGZTR3WWxvSVF0VFRhWVAyNzRKdXVUT01qRFN1RXNzNWxLTnN2M2ZSRlNhdG44eGR2VmhlNk9HRDhkVU83aFVFUk5aZ3hzeFphVE8xQjlJMkgzUnlFTWF3QVpYdXBPd2RtU1hIMzVGdnBfWE5lZDhBTUU?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2RISEhmcUpnNDg0dnl1RHpOaFQ2eU1fNVdWX3hQQ3I5ZmpCdkMyT01qem5adTVVWjBGZTR3WWxvSVF0VFRhWVAyNzRKdXVUT01qRFN1RXNzNWxLTnN2M2ZSRlNhdG44eGR2VmhlNk9HRDhkVU83aFVFUk5aZ3hzeFphVE8xQjlJMkgzUnlFTWF3QVpYdXBPd2RtU1hIMzVGdnBfWE5lZDhBTUU?oc=5)
+
+---
 
 ### [Safety of Triamcinolone Acetonide Injectable Suspension for Suprachoro | OPTH - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2duMUNEc3YxY2VLejVvUmVRY2ZwdF9EMnk0R2JkUnI5QWdacUgtWG9LeUdkRWtFdjd5dkZ3WVFfNzlPR2JwTGtRYTdpU1hRa29pOEEyaGtlUDQ1VEJBVEFDT1JDRlh5TjNqLTkwUnpCZURRZU40R3hvRm8yVF9jVG8xVTRCMGhQbHNCQzBQRXRRcldEWlRqeDBCV1J5cEF1eEIwZklhQWx0Yld0Y3BqZnF5TW9qQmtMMkFmdXNPY1p1N3pzUDV2MDZzR1M?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Triamcinolone with the lates
 <span class="news-basis">Link: “triamcinolone” → the news mentions this drug</span>
 
 Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2duMUNEc3YxY2VLejVvUmVRY2ZwdF9EMnk0R2JkUnI5QWdacUgtWG9LeUdkRWtFdjd5dkZ3WVFfNzlPR2JwTGtRYTdpU1hRa29pOEEyaGtlUDQ1VEJBVEFDT1JDRlh5TjNqLTkwUnpCZURRZU40R3hvRm8yVF9jVG8xVTRCMGhQbHNCQzBQRXRRcldEWlRqeDBCV1J5cEF1eEIwZklhQWx0Yld0Y3BqZnF5TW9qQmtMMkFmdXNPY1p1N3pzUDV2MDZzR1M?oc=5)
+
+---
+
+### [Recognizing Adrenal Insufficiency After a Steroid Taper](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
+
+2026-12-09 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
 
 ---
 

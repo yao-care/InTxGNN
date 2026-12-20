@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <li class="indication-matched">heart valve disease<span class="indication-tag">📰 heart valve disease</span></li>
 <li>heart conduction disease</li>
 <li>congenital anomaly of ventricular septum</li>
-<li>heart neoplasm</li>
+<li class="indication-matched">heart neoplasm<span class="indication-tag">📰 heart tumour</span></li>
 <li>pericardium disease</li>
 <li>myocardial rupture</li>
 <li>cardiac anomalies-heterotaxy syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Rare heart tumour removed from 61-year-old woman - The Hindu](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3dDazJFemZQUXEzQXBHSENKcXRTa0o3N1ladzNDNkx0eDN5M3J1Z1doeTJoLTBmNnUyLVJ0Z1JJR1k4QVRBVXU0RnBtWi1SdzA2bzNJNmpGdWctOVBncmJlZ3d2aThqVm5FWU16ME83RlBSdzgxWDI1S1BmODlRRU5ZQnc3TDlocFlzTjBLcGp4YzA2QUFUNjFyTUJUclBFZ2hiM19LSk9WYWtXVTZZQVVyWdIBugFBVV95cUxNTmlOT0ZlRU9qNnA3OEhlRU15cDJCSGdLcmFJRGRxYU9ld3oxNlA0RnB2SThVcmZvNGFRMDVMVFQ0LTNFUF9Ibm9XN1VMR1RuRUYzc2tEU2wxTzBzTERxd0lVaXRyZ0hTbHYwV1F6OEhtc1JaYXlzLUlKaHpDSzlDSFNJVVFwSmVxMjNJLWFEOHpIbmFYUkZhU2RpU1FWUTkxSjRKenpsZVdZdElkWmxsMHZtOUx5U1QwTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">heart tumour</span>
+
+<span class="news-basis">Link: “heart tumour” → predicted indication “heart neoplasm” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3dDazJFemZQUXEzQXBHSENKcXRTa0o3N1ladzNDNkx0eDN5M3J1Z1doeTJoLTBmNnUyLVJ0Z1JJR1k4QVRBVXU0RnBtWi1SdzA2bzNJNmpGdWctOVBncmJlZ3d2aThqVm5FWU16ME83RlBSdzgxWDI1S1BmODlRRU5ZQnc3TDlocFlzTjBLcGp4YzA2QUFUNjFyTUJUclBFZ2hiM19LSk9WYWtXVTZZQVVyWdIBugFBVV95cUxNTmlOT0ZlRU9qNnA3OEhlRU15cDJCSGdLcmFJRGRxYU9ld3oxNlA0RnB2SThVcmZvNGFRMDVMVFQ0LTNFUF9Ibm9XN1VMR1RuRUYzc2tEU2wxTzBzTERxd0lVaXRyZ0hTbHYwV1F6OEhtc1JaYXlzLUlKaHpDSzlDSFNJVVFwSmVxMjNJLWFEOHpIbmFYUkZhU2RpU1FWUTkxSjRKenpsZVdZdElkWmxsMHZtOUx5U1QwTHc?oc=5)
+
+---
+
+### [Breathlessness And Fatigue In Older Adults May Signal Heart Valve Disease, Warns Cardiologist - ETV Bharat](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdhdmM2bFUydUJxcXVINHZxdzM1ZVlubW90NmQ0enN6NUtGUmY2UlJnYmpTaGxGdlZINC1jbmdxQ1hpZm5qTjB0QldFTXJranlSWVdDMkluT2dncFpldUNISWNqQ1pPa0RnR3VqM1pqSWV5cW1NdmJ3MVhJMDlKekpINkM5UdIBiwFBVV95cUxQMDktcXdkeHRVN2xVbkEwUHdfMk5oZ0QtOHN2SzZyTXpDRzZvMmZIdVVhWVd4cGpEMkNRbndQTkFHSnBJb0lBNUhXbHlQNFNqajVNYi1tQXAxMmR4cWwxUTdfc3haQjhPQzZTV09OR3BLM3liaWhnVjd4QVVPdDVLenp5elBuTzExOWV3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart valve disease</span>
+
+<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdhdmM2bFUydUJxcXVINHZxdzM1ZVlubW90NmQ0enN6NUtGUmY2UlJnYmpTaGxGdlZINC1jbmdxQ1hpZm5qTjB0QldFTXJranlSWVdDMkluT2dncFpldUNISWNqQ1pPa0RnR3VqM1pqSWV5cW1NdmJ3MVhJMDlKekpINkM5UdIBiwFBVV95cUxQMDktcXdkeHRVN2xVbkEwUHdfMk5oZ0QtOHN2SzZyTXpDRzZvMmZIdVVhWVd4cGpEMkNRbndQTkFHSnBJb0lBNUhXbHlQNFNqajVNYi1tQXAxMmR4cWwxUTdfc3haQjhPQzZTV09OR3BLM3liaWhnVjd4QVVPdDVLenp5elBuTzExOWV3?oc=5)
+
+---
 
 ### [Health experts in Chennai discuss age-related heart valve disease - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE5kYzBfenZMeWVudVFHS1pNaEhSbVZoWjdTVWdOZVpqNEozSVY3Y3cydk56eEhJT3ZWcmhUNEp4NVptem14T2xIT1dqRk5scW45RDJid3otdW85RkJwRkV3eUJidHRZUmxQdzM0ekxiOS00X2htTVpwU0t5V3Itak05c2FHN2NESVFNUS1RdWxFNTg3MUgxaURpQ3pfYmdGNzM0UFVTV283Mzg?oc=5)
 

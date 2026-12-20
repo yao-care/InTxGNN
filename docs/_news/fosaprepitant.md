@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (12)
+
+### [CSF Chloride Linked to Outcomes in Cryptococcal Meningitis Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+---
+
+### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">plasmodium falciparum malaria</span>
+
+<span class="news-basis">Link: “plasmodium falciparum malaria” → predicted indication “Plasmodium falciparum malaria” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
+
+---
+
+### [Retinitis Pigmentosa Treatment Market Projected to Reach](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9LRUEwRDdMWnJxemEtUlc5YmdqakQ1TkswTmQ3Mm0wY3FfcEZPcDFNd2I0U0FvWE8tUWFMX2tiYV9oWWszSTZPMHFkNTc5MnBFcy01QmVveWhzQXBtT2NaSW5lT3VJSUdvVkJuNHk4VExkOFR0WGVzMkxvY1dINFlLWUpvRDlXTXpMQnh6dW5kNHNCcU9r?oc=5)
+
+2026-12-17 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZU9LRUEwRDdMWnJxemEtUlc5YmdqakQ1TkswTmQ3Mm0wY3FfcEZPcDFNd2I0U0FvWE8tUWFMX2tiYV9oWWszSTZPMHFkNTc5MnBFcy01QmVveWhzQXBtT2NaSW5lT3VJSUdvVkJuNHk4VExkOFR0WGVzMkxvY1dINFlLWUpvRDlXTXpMQnh6dW5kNHNCcU9r?oc=5)
+
+---
+
+### [Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+---
+
+### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+---
+
+### [Thinner retina predicts faster vision loss in retinitis pigmentosa | Eye Care Network - Modern Retina - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVh0MlVVM3h0RE5wRkxJNGxWNGhWR2xyUHZqZFQ5ZjdBUFAzb01ZZ1FuZzdSbzRqVzhLVkt3aUdIY3c3djBtUERfOGtoRVJOdGRleG5FYjRIdmdxZnFVbDRJY2ZIOG9GNE9mMXAzejhxVjZ0dXpwNk8wQnl3SGF1aUEzQXdIbXRyZlU2ZTRjbmZZdF9lSzJkbHZwUWR5Uk01cnBGMXNEUU5MQQ?oc=5)
+
+---
+
+### [In Retinitis Pigmentosa, Thinner Baseline Retinas Experience More Rapid Acuity Loss - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmp1STVaMVYzTFFBdnc2SnJnMEdQcWM4T1pqeDVON2lMUFZzc20tdGZtR3h5STNRZ09PLUoydkIxNFE3cmc1dDZNYkgyb0lpUzR0Vkd2ak1GRndrbGVSSERrWjd6UmJ4ZDY2SFZHcmg2b1QyZTFSUTh4a2QzVU1kcjQ5NFdubVdtN21aUUkwY3dJRjI3NnlRR1FOUE4zSlBlb1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmp1STVaMVYzTFFBdnc2SnJnMEdQcWM4T1pqeDVON2lMUFZzc20tdGZtR3h5STNRZ09PLUoydkIxNFE3cmc1dDZNYkgyb0lpUzR0Vkd2ak1GRndrbGVSSERrWjd6UmJ4ZDY2SFZHcmg2b1QyZTFSUTh4a2QzVU1kcjQ5NFdubVdtN21aUUkwY3dJRjI3NnlRR1FOUE4zSlBlb1E?oc=5)
+
+---
+
+### [Retinitis pigmentosa](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
@@ -51,6 +131,16 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <span class="news-basis">Link: “falciparum malaria” → predicted indication “Plasmodium falciparum malaria” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+---
+
+### [Nanoscope Therapeutics Announces Publication of the Largest Longitudinal Natural History Study of Retinitis Pigmentosa - Business Wire](https://news.google.com/rss/articles/CBMihgJBVV95cUxQdVRMQllPb2QzWUQxQ0cxMjdFZWkyM2JlenpyZjVHR043VExXY3VHM0l2STVpaHF4b1AxRUZOa3FhVGRQM2YxbHVyRjJEN2JBVncxaVgtMkRlN2JlLXlRYjZFeUJWZFI5MWgwYUVZbmdzZlhjMWpOSlBTR2VfcUZEU2VMb2tnU29keXQ3anJkeDVSNkRzWnNiUDRPaS1SbmNOWVZSWll5dkxJTVpzcjFtaGFmQnpnYXlUbmU1ZHZwYnlWRHVxT3ZadHI4dFZoMDBmZnF4OENFdGk5S0g2UmpsdzNldGxncUNtcC11d29CODlFbjBDbTZjOUp2Nkw1Zzl5bllLajBn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">retinitis</span>
+
+<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMihgJBVV95cUxQdVRMQllPb2QzWUQxQ0cxMjdFZWkyM2JlenpyZjVHR043VExXY3VHM0l2STVpaHF4b1AxRUZOa3FhVGRQM2YxbHVyRjJEN2JBVncxaVgtMkRlN2JlLXlRYjZFeUJWZFI5MWgwYUVZbmdzZlhjMWpOSlBTR2VfcUZEU2VMb2tnU29keXQ3anJkeDVSNkRzWnNiUDRPaS1SbmNOWVZSWll5dkxJTVpzcjFtaGFmQnpnYXlUbmU1ZHZwYnlWRHVxT3ZadHI4dFZoMDBmZnF4OENFdGk5S0g2UmpsdzNldGxncUNtcC11d29CODlFbjBDbTZjOUp2Nkw1Zzl5bllLajBn?oc=5)
 
 ---
 
@@ -71,16 +161,6 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cU
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [retinitis pigmentosa](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">retinitis</span>
-
-<span class="news-basis">Link: “retinitis” → predicted indication “retinitis” (L5)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWGpDNTJyMVRnSFFiajdaTFdCY1ZvMkJ1SWNrbHUzRk5NQmVidHJnQmlRUU5BN2FEdDItc0lYamplLXg4amJGNFpGUmMzX0VtZ3Y0MEVnYjI4R1VFbGdRSHFUVkhjUQ?oc=5)
 
 ---
 

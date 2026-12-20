@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Bacterium-Made Silver Composite Inhibits Hepatitis A Effects in Cell Tests](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjY0NFEzREI5OGNUdk42UUtpeHp4VF9sZEFpMzV2cUtNREQ5ODNkV3hxVVNza0IwWS05Nld1SmhMODN2TmplYlZaZ1pVMXZEZ1lmS2xkdWdJUF9zM1lIMERhdndOTWg1Ql90NGc1MzZ0bTZlUm9DX0lpNkpickVFUkxZcDFyNFdMYWZITVBob1BxeTZYNmpNbDFtNUl5VHF4?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Silver</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjY0NFEzREI5OGNUdk42UUtpeHp4VF9sZEFpMzV2cUtNREQ5ODNkV3hxVVNza0IwWS05Nld1SmhMODN2TmplYlZaZ1pVMXZEZ1lmS2xkdWdJUF9zM1lIMERhdndOTWg1Ql90NGc1MzZ0bTZlUm9DX0lpNkpickVFUkxZcDFyNFdMYWZITVBob1BxeTZYNmpNbDFtNUl5VHF4?oc=5)
+
+---
+
+### [Stephen Silver loses conviction appeal for murder of Garda Colm Horkan](https://news.google.com/rss/articles/CBMirgFBVV95cUxPel9BUEhWaVUtQVJmbU5rYUM3dWhKS3ltZWdJRUcwd29ObHBFUjVHMDZPUFhWYjFZNnROSExvV0MwbHVtb2dBcTRKLVAxNHN0OHdLQ2xFT0Jhb0FNRW5PWlVObEhrRzV0aHZfZl9WQ3ZDalh0UnBRYjREb043b2xLNGhWWkx4UXl6TWlucFNHOFlETDN0LUVSU29ISmFNb3MwSENRWlR1V2g2WWNKOUE?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Silver</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [Shannonside](https://news.google.com/rss/articles/CBMirgFBVV95cUxPel9BUEhWaVUtQVJmbU5rYUM3dWhKS3ltZWdJRUcwd29ObHBFUjVHMDZPUFhWYjFZNnROSExvV0MwbHVtb2dBcTRKLVAxNHN0OHdLQ2xFT0Jhb0FNRW5PWlVObEhrRzV0aHZfZl9WQ3ZDalh0UnBRYjREb043b2xLNGhWWkx4UXl6TWlucFNHOFlETDN0LUVSU29ISmFNb3MwSENRWlR1V2g2WWNKOUE?oc=5)
+
+---
 
 ### [Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records](https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5)
 

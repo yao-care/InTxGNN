@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primaquine. 7 predicted indications."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Primaquine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 
 ## Related News (3)
 
+### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">toxoplasmosis</span>
+
+<span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+---
+
 ### [Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">toxoplasmosis</span>
@@ -58,16 +68,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdT
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [Restricted Diffusion in Cerebral Toxoplasmosis Mimicking Primary Central Nervous System Lymphoma in Newly Diagnosed Advanced HIV: A Case Report](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
-
-2026-11-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">toxoplasmosis</span>
-
-<span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxQV0RYanFWYUhkRFhRb3RwQS1zbzQ0OVQ5Y1ZOV25JTFhfY1hTZExEOVFQdGxaNmJaaFB1UnhHbkFEVE9PeWh0Q1dSci1qZy1KbjJfRkVYTXZmLVhSMkVZUy1id3RTWVZKM1c3cU9pTk9YLVp6THdYamlUV01LdmRnVFJjdnBjLWZFdUpqV0RpZHlxQWVrby1NUmdNekpDS1l0RmpfMmg4UUFfa2RqUDgzWS1BUHJRZkNUdWtzOUlaNTgwU3h5VXR5Rl92VUFIVHA1ZTdwdjlJQ3Y2VzBpUFhma2JueWlyU1Vrbk5zOWlIRW1Ka1ByQnRjRkxwdFl5M1U4X1RqR1ItVi1VZEdCT3c?oc=5)
 
 ---
 

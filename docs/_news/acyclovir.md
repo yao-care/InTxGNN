@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,167 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (31)
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
+
+### [Dutch Authorities Ban Potato Cultivation on Five Plots for at Least 20 Years After Potato Wart Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+---
+
+### [Appeal Filed In LTD Termination Case Involving Long COVID Diagnosis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Mealey's](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNHFzMk9tTzh5UGl1Nnl2N0d1OG9PNTl3eWYta05YSk9kbHFLcWc4QlpDbmU5Z3pTaUhpSm1sLXFSRXVlcURtWEF2NjVzMWNKSFh3eHpObnpIbVdz0gFiQVVfeXFMTnZ3TnVzbDNVVWdJZjZUV1ppRlo5dVpQajRILUYxSnQzQ2xyZVJtRTlFRzJQYlUxbU9iSUtuU2FaNTctUk5aejZsOWVoVjRzNFh6YzhnNWozQWJQLTJUNVJlTlE?oc=5)
+
+---
+
+### [More than 70 wart-resistant potato lines headed for Canadian grower trials in 2027 - Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+---
+
+### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+---
+
+### [Latest Appeal In LTD Case Of Engineer With Long COVID Focuses On Fees](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE1FbVZFX19FZWpJQTJTd18wc1k2OFczWE9ET0hkeW5KVEE2WTBPaktSQnM2WlBSSkZTWHUySHVNX2VwQXYyUkdjbGNRSG5zdUswS1RnZWxsNlVRd0pDYTJscURxNkVMZ2Z6eDBxVTVDWW85RnRGQXZWMGtEYXU5MkhpZlgySnJxcEJ4VkxkalFqX0trZ1B1ZWZZN2tneDU0d1lNTEJnYVNPS3NsZnR3bkhqc2RRSHE1b0psdHdaeXRiN3QzZ0dNSUxTVkJUb29oam1zbjZja9IBYkFVX3lxTE94ME14bnBrYlFHLTZ5aUVyR3NsLXJQQ2xBOGhnM0RhTUdCa3EwRFJTd2pfNkdOQm50R2drdEpsNU1WelVsNGdrVEs4MGJrQWtRNWF0WFNRajY0dHZncjBzVWln?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Mealey's](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE1FbVZFX19FZWpJQTJTd18wc1k2OFczWE9ET0hkeW5KVEE2WTBPaktSQnM2WlBSSkZTWHUySHVNX2VwQXYyUkdjbGNRSG5zdUswS1RnZWxsNlVRd0pDYTJscURxNkVMZ2Z6eDBxVTVDWW85RnRGQXZWMGtEYXU5MkhpZlgySnJxcEJ4VkxkalFqX0trZ1B1ZWZZN2tneDU0d1lNTEJnYVNPS3NsZnR3bkhqc2RRSHE1b0psdHdaeXRiN3QzZ0dNSUxTVkJUb29oam1zbjZja9IBYkFVX3lxTE94ME14bnBrYlFHLTZ5aUVyR3NsLXJQQ2xBOGhnM0RhTUdCa3EwRFJTd2pfNkdOQm50R2drdEpsNU1WelVsNGdrVEs4MGJrQWtRNWF0WFNRajY0dHZncjBzVWln?oc=5)
+
+---
+
+### [Keep a keen eye on ‘wart-like’ growths](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+---
+
+### [Clinic Study Finds No Significant Long COVID Differences by Social Deprivation](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGhLNzJHaVNzQ19rdzMzUmhGLTlfdWhMUGhfbS13TVAzdlN3YTRoMlZCYjVhdFdqakZOLU45NGdoQnhjM0pzNmdnNkhTeHA5NVpPRllQV1AzcklLci1nZ1pPbDNHOC1fUW5JNVRvUjd5SC04eGpuUlU0N2JwWnhiV19LWWZneE5udzM2djM4cHRDTzE2VmtSMm5iYTBaZnUzVkc2dkd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGhLNzJHaVNzQ19rdzMzUmhGLTlfdWhMUGhfbS13TVAzdlN3YTRoMlZCYjVhdFdqakZOLU45NGdoQnhjM0pzNmdnNkhTeHA5NVpPRllQV1AzcklLci1nZ1pPbDNHOC1fUW5JNVRvUjd5SC04eGpuUlU0N2JwWnhiV19LWWZneE5udzM2djM4cHRDTzE2VmtSMm5iYTBaZnUzVkc2dkd3?oc=5)
+
+---
+
+### ["Accept Him for His Warts or Lose Him!": Defending Dan Campbell's 4th-Down Aggression!](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+---
+
+### [Novo Nordisk Wins WHO Nod for Semaglutide as Pipeline Push Widens to Long Covid, Haemophilia and Sic - AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSWZyQlJrdFVLSUpPWER4LUlFbEFpVDRZREtNZzBlMWtrWklrRXEzOVJ0eHg1OENFbTc0S09jd1F3Q0d4MzZQT3Z6VElnZkZjUHJXUnZ6YTZlS1pWRmR5OGYxSHhKY3p6ckEtZjV3akdockk3ZWIybEY1VEhiN1A5blJ5aTV3X09ES3NFbi02MEhwRmswOUVrd0dEVFFFaEZ5THVxNnJEVHh5M0FvSXFkM0RQU1dyN2UwbkxoV2w4d2diNjdsVS1SU3pkanFrUVRfbEl4TGQ3S3VmNGFqSkhrelpuSlJOalJsamtEWUZGR1laWmVEV2MxVmdOYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSWZyQlJrdFVLSUpPWER4LUlFbEFpVDRZREtNZzBlMWtrWklrRXEzOVJ0eHg1OENFbTc0S09jd1F3Q0d4MzZQT3Z6VElnZkZjUHJXUnZ6YTZlS1pWRmR5OGYxSHhKY3p6ckEtZjV3akdockk3ZWIybEY1VEhiN1A5blJ5aTV3X09ES3NFbi02MEhwRmswOUVrd0dEVFFFaEZ5THVxNnJEVHh5M0FvSXFkM0RQU1dyN2UwbkxoV2w4d2diNjdsVS1SU3pkanFrUVRfbEl4TGQ3S3VmNGFqSkhrelpuSlJOalJsamtEWUZGR1laWmVEV2MxVmdOYw?oc=5)
+
+---
+
+### [Potato industry developing new wart-resistant varieties to safeguard against disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5) · [CBC](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWkVfUE92WGZiQ1h6MkNjWUVsZDRiaFVBN3FtMks0TDN0LUNDZ3FPUHV2cDNzYWtsM1d2UXJuU3lkUEczV2djd1FncTFuS2c3M0tZdlpueWRnZw?oc=5)
+
+---
+
+### [Novo Nordisk Adds Long Covid Study to Semaglutide's Expanding Brief as HSBC Trims Its Enthusiasm to - AD HOC NEWS](https://news.google.com/rss/articles/CBMigAJBVV95cUxOaEpNQjEyM1Y1WHAyWElaMnR4RlZ2VmJtVnlaLWtzOS1ZQWlPQ0U2d2pHdkpSaUVnVUk5bFRENEFJQlFRT1VhUTNyN1NlUWxEd1d0QklhWDVlVi1Sc2pGMFRUQWljcjJFMGZkWFpUVzMxZDFHZFJ3SlNXdnFfOXVDYnpISWxxMHdPNkdUQXJwNGVZb25kc2lTbzd3ZHlwakdmUnZqcXZDTXRXQWxkdlRnTkFVcVBQUExYenVHODItYjZvampzVkFIbWRhckNPRFJYS0p4dk8wZERneTR2TGU0VGJuYUEtaUZzV1YtWEJoUmxyWkFNNm1XMEhNUEVzY0Jo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMigAJBVV95cUxOaEpNQjEyM1Y1WHAyWElaMnR4RlZ2VmJtVnlaLWtzOS1ZQWlPQ0U2d2pHdkpSaUVnVUk5bFRENEFJQlFRT1VhUTNyN1NlUWxEd1d0QklhWDVlVi1Sc2pGMFRUQWljcjJFMGZkWFpUVzMxZDFHZFJ3SlNXdnFfOXVDYnpISWxxMHdPNkdUQXJwNGVZb25kc2lTbzd3ZHlwakdmUnZqcXZDTXRXQWxkdlRnTkFVcVBQUExYenVHODItYjZvampzVkFIbWRhckNPRFJYS0p4dk8wZERneTR2TGU0VGJuYUEtaUZzV1YtWEJoUmxyWkFNNm1XMEhNUEVzY0Jo?oc=5)
+
+---
+
+### [Dutch fields see growing ban in wake of wart disease - Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+---
+
+### [Convert 10 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [Ravens' 'warts' came to light in Jesse Minter's first year - Yahoo Sports](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUVXWW50MUlhRlVQTjRoUkxTMXUzM0VFeFRwQ2ZCbnV1QUZUSkxqUkhxZGFKbHVSck1NZ19hVmt3T0JGZElfa2ZPVEMtSDFQVVZRSTl6X1VSV2pMX3RaRl94RDhROFAyZU0zRnEyTjlNeEhMSFdxajRfLUR5Z1k5QVZCaHhhWkVDdkdfVjVfNlRXMl9TWHYzZ1RpSm1PRXBYOFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUVXWW50MUlhRlVQTjRoUkxTMXUzM0VFeFRwQ2ZCbnV1QUZUSkxqUkhxZGFKbHVSck1NZ19hVmt3T0JGZElfa2ZPVEMtSDFQVVZRSTl6X1VSV2pMX3RaRl94RDhROFAyZU0zRnEyTjlNeEhMSFdxajRfLUR5Z1k5QVZCaHhhWkVDdkdfVjVfNlRXMl9TWHYzZ1RpSm1PRXBYOFE?oc=5)
+
+---
 
 ### [Small Case Series Links Sinecatechins Regimens With Wart Clearance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
 
@@ -71,6 +231,16 @@ Source: [Farms.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNsQVA
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUhaY05fc0didmRSMUowVmppVV9rZXZBQ1F6M0wxYzBSeVBjSmYzeHhjV1NORzE0aU90ZWhkSjRlcFpQYU94R0tKLVN3Mk5fRUpiX2x4bGZHV01FVEZDb1lOUEVZNTYxX3F6ZUdaOGx2cWE5SExZRGRxdXd5WE5aX2ZSU2dxN1VYeTRMbURrT1k2aVZIWWt3VFhfU0o?oc=5)
+
+---
+
+### [Available Evidence Supports Biological Heterogeneity of Long COVID](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0ZpSmpMQ01UY082YzJmX3Nab2RESldoUjZwWXlPTHdJeGdCZldUSV9lTm83NElMOTNKaGhkYVZ0bEgyQ05yeFdkSFBZQWN2NUZCVHN0MUMzdnJzaTRXUGpqdWlmczRnUDdJWktLSk55cmJfNmlpSHpXRFVhS1JFQmlrR3pPTWR5QXBybXg4eEZMbm5nMFNNN1FyZHhoVVJs?oc=5)
 
 ---
 

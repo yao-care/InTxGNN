@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <li>renal pelvis carcinoma</li>
 <li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 kidney cancer</span></li>
 <li>childhood kidney cell carcinoma</li>
-<li>renal carcinoma</li>
+<li class="indication-matched">renal carcinoma<span class="indication-tag">📰 renal carcinoma</span></li>
 <li>angiolipoma</li>
 <li>familial spontaneous pneumothorax</li>
 </ul></li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (10)
+
+### [CCL8 Methylation Is Linked to Prognosis and Immune Signals in Kidney Cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHRyLVUtWllCcnd0NEtMaGxQSkxSQWxSN3BLakE5N0RoTkRoSDhZWTRJRkxoSnlKck1XTVotQ2c4azBnd2dUOU52MFJfdFAxOFJfSnpDRXhDUWpFMEFFRl9XMjRnZFBEdkQxS0VyTmd5NFFqWFphVzJZZW5WbVBpZXRMV1VrUEkxUVJObGJjS1g3bTZTZTBpWWxUVnpacFAzMnc?oc=5)
+
+---
+
+### [In cell studies, NOL3 linked to renal cancer growth and T-cell suppression](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">renal cancer</span>
+
+<span class="news-basis">Link: “renal cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUhFTGhaZWs4aEZzSFd6emtNcG8ySXhGVXU3SUt2dld6anBYVGkwX3BMWDllMEtfQ1FYajVWNE9JRW9NQkh6a3F5Y0FxSzhJMWN0eFlSYzZnN1NIMm95RTlwanE4M1RLRVJpUks1aXdJZU9zbUdwV1RpeG1MblIzLU00VTFSWmMwaHljNHYwNEJ6OVpUZ0Z2QXY5T3RXazg?oc=5)
+
+---
+
+### [Proteomics Maps Patient-Specific Drug Hypotheses in Two Kidney Cancer Subtypes](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+---
+
+### [Kidney cancer screening: AI shows potential for earlier detection - Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
+
+---
+
+### [ASX 200 Telix Resubmits its US Kidney Cancer Imaging Application (ASX:TLX) - Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYy1tQ0t3VjR1aXZ0YUtqTWE1ZDBLQzN5UUh4MzhISFZaQ1BGa1ZHcWNDYlhhRk16enNMRjIwVEFyZ3ZZMDYtRkNGOEFyNUgwcmJGblRtMDZNbnV2Ymh3Zk5VSDlCUl9DVllpTmJSVEV0T0tsVkNxOW5tMXhzd1NrMklzalRTcWFHamVQenN2cHNiR05DUzBtV2VaMF9SS3dSOUxGWHJNYXdjREdZYmVLVngzOVUyVFRC?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYy1tQ0t3VjR1aXZ0YUtqTWE1ZDBLQzN5UUh4MzhISFZaQ1BGa1ZHcWNDYlhhRk16enNMRjIwVEFyZ3ZZMDYtRkNGOEFyNUgwcmJGblRtMDZNbnV2Ymh3Zk5VSDlCUl9DVllpTmJSVEV0T0tsVkNxOW5tMXhzd1NrMklzalRTcWFHamVQenN2cHNiR05DUzBtV2VaMF9SS3dSOUxGWHJNYXdjREdZYmVLVngzOVUyVFRC?oc=5)
+
+---
+
+### [Telix Resubmits BLA For Zircaix In Detection Of Clear Cell Renal Carcinoma; FDA Decision In '27](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">clear cell renal carcinoma</span> <span class="news-indication-tag">renal carcinoma</span>
+
+<span class="news-basis">Link: “clear cell renal carcinoma” → predicted indication “clear cell renal carcinoma” (L5); “renal carcinoma” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+---
+
+### [Review Maps Treatment Evidence for Metastatic FH-Deficient Kidney Cancer](https://news.google.com/rss/articles/CBMingFBVV95cUxNMzFaUmUyblFkeU5OUjZQU19kUUd3NUZvclFaZG5rZ254QzFuQkRXOF9kVHRibkI2QXVnblp2LVU1dTlrVzlrbkZnNGZ2Y3hmX3pJRlpRSEhscTl6Yk9CRlk2cFIwVjlfX3owNXNMV0FVRE9jVUlZcW5raldYQXp0dE5uN3ZnSmhPdzdMVDJMejBKaTV3aUJzWWZhbzQ3dw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNMzFaUmUyblFkeU5OUjZQU19kUUd3NUZvclFaZG5rZ254QzFuQkRXOF9kVHRibkI2QXVnblp2LVU1dTlrVzlrbkZnNGZ2Y3hmX3pJRlpRSEhscTl6Yk9CRlk2cFIwVjlfX3owNXNMV0FVRE9jVUlZcW5raldYQXp0dE5uN3ZnSmhPdzdMVDJMejBKaTV3aUJzWWZhbzQ3dw?oc=5)
+
+---
+
+### [Imdatifan showed durable tumor responses in pretreated kidney cancer—but its kidney cancer trials have been terminated - Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUUybUFha3JEYlRLVWJzZTF1dXhoUWdZSGtWM1JKNlVOckhDdXpocURlRDFwTHRkNDJRVkZDdE81Y0F5czkyOHVVem1aT3o3cTNHUVNVOHYtMkZ3b19nbzRMaDNYZ2haeG80czg5QnRiSm1mZWNFUWI2cFptZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUUybUFha3JEYlRLVWJzZTF1dXhoUWdZSGtWM1JKNlVOckhDdXpocURlRDFwTHRkNDJRVkZDdE81Y0F5czkyOHVVem1aT3o3cTNHUVNVOHYtMkZ3b19nbzRMaDNYZ2haeG80czg5QnRiSm1mZWNFUWI2cFptZw?oc=5)
+
+---
 
 ### [First-in-human results of NKT2152 monotherapy, an oral HIF-2α inhibitor, in advanced clear cell renal cell carcinoma: an open-label, multicenter, phase 1/2 study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c1NOaHA3WjA0NjJqcm1XSTV3RG1yLXdRRXZOdll3dkdfa1pSeWJUcFRWNFBDN0JYX3hRRHQ2cWVJVHZfekNiT0UzeW91c2ktOGRmYl9Ka0plM1k5LUZj?oc=5)
 
