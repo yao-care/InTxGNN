@@ -63,6 +63,16 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
+
+---
+
 ### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -130,6 +140,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVBzc1ZiSjJ3dVh1a2NNbno5Q0MwVGpmWWx1MnJzcGlwQmhQcG9DY1ZQRHFvUUV1a2xHbE5yTUhONV8yTksxOERsTTEweDdvUENJQlhRMzgzLUlEdVBhU2FqekhrUXdyUzZsRk9JRENaeGNQbHVqRXRYams0RmZCVnJ0QmZfX29faWFwNVBOV0g4SnM5cXRCRGlR?oc=5)
+
+---
+
+### [Proactive prevention and control of the risk of meningococcal disease spread.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
 
 ---
 
@@ -273,6 +293,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VT
 
 ---
 
+### [Meningococcal disease: Early risk recognition and proactive prevention.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF9wc1F6aDV1Z0Jvd2twcWpFMmhMaDR3UTVoNlRNRUNOb05UTExOaTdQTHUxRmhNOV8zdHp3MU1rVlZMSk5KbnZfZU51V0M2MWVtcVR4MjduRE1BckRKZ2E2TXJtc3FXc0NnblNTM2Q4OG12QW9Ibmx1a0lmV1U4XzBDRUNyTmJYVFlYX3Zfdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF9wc1F6aDV1Z0Jvd2twcWpFMmhMaDR3UTVoNlRNRUNOb05UTExOaTdQTHUxRmhNOV8zdHp3MU1rVlZMSk5KbnZfZU51V0M2MWVtcVR4MjduRE1BckRKZ2E2TXJtc3FXc0NnblNTM2Q4OG12QW9Ibmx1a0lmV1U4XzBDRUNyTmJYVFlYX3Zfdw?oc=5)
+
+---
+
 ### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
 
 2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
@@ -280,6 +310,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VT
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
+
+---
+
+### [Take proactive measures to prevent and protect children from meningococcal disease.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1T
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
-
----
-
-### [Gout Therapeutics Market Revenue Expected to Surpass $5.6 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
----
-
-### [Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study - Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Traders Union](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5)
-
----
-
-### [Monte Rosa Therapeutics Announces First Patients Enrolled In Gemini-1, A Phase 2 Study Of Mrt-8102 In Patients With Gout](https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5) · [The Manila Times](https://news.google.com/rss/articles/CBMingJBVV95cUxNVTZETXRBckp1LTBPR0lGOEt2RzJENWs4X19wWUFsR21kY09RejBSTXUyQnVyYkxQVHR1dDg3UW5TRW85djBZdG1WUWNhSFFoY2x0WVVGeFBBNTdibHc2V3Q5cUdUT2pzcmdMTHJwNGdLWVMzLVcyRkswSldnWWRYRHpVX0d0S0pUeF9rTlJpcmx3Mk55SVBsUXR2cE40M29oYjVNcmJ1NE1iSDBWN0hFZkhHRnVCNHBXWGZlYnJpbTFKYmZLWmhtNWdoX3FXZ3dXalJJM0N0MXBCaGxfdi1XVDU0RGR4VDFlbTVPV2lfNHM3NjBlWGJTRkJQcWtFejNBcVB3TWc3VXIxYWRZYVVzQk5oOHRuQmFLdkp5VXl30gGjAkFVX3lxTE1vVW5OWGVVbkZyM3BnMFpkUk5QUE92N0EwZ0xBX29na3dEamNSRlNBYnQyTkVxWWJjNGZjOXVJNm5ScV9hWFlLMDZPRDlmclFRZllmUUxXaEh1MTl5YjB4Z3ZKbFRLaVBCSnIwZW9DM1dvQmtMeTVmM255cWpjQ0dqdjh4Ry1NWk11RkFoVEItWTE3eEtQSU5hUFNrZ3FXUXZWQ2doQjF0cGxEZE96eWlVUldBX0tmMDRxZ3hRdndBcDJIMjA3NGpKcjFQbEhuNkFIUmlpa21HbjQ4OTh3T1NHaGxaMXBielQ1ZDhxODNiU0xteXp4ODZHT2szS1Q3cXlNeTdENUdtQTJiUEltUmxBY2puV3g3T18tb2UzMVNyMUFMYw?oc=5)
 
 ---
 

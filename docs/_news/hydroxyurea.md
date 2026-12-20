@@ -40,6 +40,56 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
+
+---
+
+### [Silvia Martín Lluesma։ Reduced IL-2 Intensity and Outcomes in Tumor-Infiltrating Lymphocyte Therapy for Metastatic Melanoma](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+---
+
+### [Francisca Kartono on NCCN Recognition of Merlin CP-GEP in Cutaneous Melanoma Guidelines - SkylineDx BV](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+---
+
+### [Four signs a mole could be melanoma – and when to see a doctor - NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5) · [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [In mice, melanoma cells borrowed mitochondrial DNA from healthy cells and became faster-growing and more invasive - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+---
+
 ### [ctDNA, Oral Therapies and Cost in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -47,6 +97,26 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
+
+---
+
+### [Stretchy, See-Through Patch Could Fight Skin Cancer With Just Sunlight and Copper](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication; “melanoma” → original (approved) indication</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
 
 ---
 
@@ -170,6 +240,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTW
 
 ---
 
+### [Olubukola Ayodele: Stage 4 Is Not a Prognosis – Rethinking Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5FY01HZUhyMTlQLWJ1bk1wWVJCai1zTk84SWNFd3U4YnphVm5pdTFKZGtiaGk3U2FkbkI2RllYUHY1b1FDYWxTZ2hLd2R1OFlFeTIwOUlaekFWbFJob1RRNE95N3NfZDJfQXZTeld0cm93b181Qnc?oc=5)
+
+---
+
 ### [Three children all diagnosed with colorectal cancer; doctors point out a common habit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -230,16 +310,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 
 ---
 
-### [Cancer vaccines trigger immune responses but face clinical challenges - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
-
----
-
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
 2026-12-18 <span class="news-drug-tag">Folic Acid</span> <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
@@ -247,6 +317,26 @@ Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
 Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
+
+---
+
+### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
+
+---
+
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 ---
 
@@ -447,96 +537,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY
 <span class="news-basis">Link: “anaemia” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMijANBVV95cUxNSDZYNk1famd5ZEdJY2JDME5ubHg0MjNZb1l3NjkzcmJuc0h5SjNYSTdiQkdoaWxaWG9LY3dfYWtyLWdIMmlPX3g4d3BndkYzUnJHQzB3TzJoWjFtN1g5RkowVm5pTHJ2OFVwcmdHWkJBNGQwYUlpMGFhN3RVTmUydmN6MWlNT21mTERQTl9LQ21CWTBuY3JEMnpFd3ZlaXlSWFBqLXA0SzJkeXhPM2p6WGhhYlJIWnlQdHRvdG1lYWFUTG9LN3BfbE01MmZPdEhkSnk0STBTTGpvNF9FTVpUYkxDSjJGcHlwcmJfY1ZTUWRQeDcwSlJWS2VuM0VCZ2c2cUlycFBleHhuS2tLY3ZmN05jSDA1SWc3QnFxOHUyZy1pMGJSZnZ1RDRULUhLampTRWxmRFhuUXVyX1dWS1Jrb21DaldGWHNuNzVkNV9aaWd6MXljRVZoaENFMjV4QlVFS0VoM2kyZG9ReWM2cW5feFo0Q1lBaktpT092b0FkN2RuRHpRS09rSGd6RDLSAZIDQVVfeXFMT3lOeFVmRGkzRlRkZXlYTkhzODJpYS1OYmc0VjloR0h3SENYQ05ITnBNMFJTQ0tDYmdYTnEzWTJQVVFoajRwLXJjQzQzR1JQc2xkbW94RVlVVlgyXzJ5NEdMVUNuNDRYWHczSWJpSzRBdWptQXFkN05TMElta2RheDJoVlhNQUpFcjh4Y2NVeW1RMkNVR0s0ZDJ6QnZiQ2VKMVBXVXlKZm9ZT0poRTZTV2ctQXU5QVhhbzN5c1Qwc0FGZEthSUx3X2l3RWF2YTZlRnJOLVplZWpqUHA5Z3o1WF93OHE2QnBjdkp0QV82N3MwRjRQV0xwaF82ZDV4QVpiNmcwM3g5Q2g5UzVGVi1hbDloY1pwWmhfWS1jSVhfRngzNjdyOFpiNlUwbV9zTHZUekxsQmRhVURjS2dybXA0OUZ1MXRZR3pSNERhb0lNVS01dzZiMDVOc3M0TkdTWXZpVlI2TWl2dXlfdGZENWxUZHdsUHNVY0RpVVRZRXZGS1JRSjdlcHgzUTQ1WWx4MjlVM2pR?oc=5)
-
----
-
-### [Rodent Study Links Malaria Parasite Dose to Anemia Severity](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXFtbUgtRHJYV1FTTU5oRGtTNTlneGVpNDh1Z2VIZTg5Vi1OaHAtMUhDcU1KWEd4djNITlpCUDFUN2xmNlhEUFVkNW9seHRYdE9aNU9Ga0JyVTlCZHZsalNNVlZ0TFdPQUU1SjhWLTVGNFRMYjE3cllTOU5EMWhLdDUyLVBhNkRqYlY0aQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">anemia</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXFtbUgtRHJYV1FTTU5oRGtTNTlneGVpNDh1Z2VIZTg5Vi1OaHAtMUhDcU1KWEd4djNITlpCUDFUN2xmNlhEUFVkNW9seHRYdE9aNU9Ga0JyVTlCZHZsalNNVlZ0TFdPQUU1SjhWLTVGNFRMYjE3cllTOU5EMWhLdDUyLVBhNkRqYlY0aQ?oc=5)
-
----
-
-### [Man with extremely low blood pressure at care home, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
-
-2026-12-17 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
-
----
-
-### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
-
----
-
-### [Longer Fasting Linked to Low Blood Pressure in Surgical Children in Uganda](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
-
----
-
-### [Persistent Winter Fatigue: Could It Be Anaemia, Thyroid Dysfunction Or A Respiratory Problem?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1U0UzJIZGl0NEFhWE5fMS1hVU9xMDI4czdtUXdCS3VvOFN3YldaWDBKTnBiQXliSV9teFNXN1pIR0I3ZmVkV1RCbVFoZjdvR2l5RDc0bVQtRS1zRnlON05YbE83MS1CaUdJX0lFR1FaUEZpSDFNUHRleUI5TkEycjFKMjZnYkVUVndfRDZUU0dkZ1pGSFdGZUdIUnp4b3VtODdfdEp5dlBzUTFlNmRQbWJESFpOVV9FdkNrNE1yT1NGY09HemVWVnd3SkhEX3NaTEJvUV9lTEdtQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1U0UzJIZGl0NEFhWE5fMS1hVU9xMDI4czdtUXdCS3VvOFN3YldaWDBKTnBiQXliSV9teFNXN1pIR0I3ZmVkV1RCbVFoZjdvR2l5RDc0bVQtRS1zRnlON05YbE83MS1CaUdJX0lFR1FaUEZpSDFNUHRleUI5TkEycjFKMjZnYkVUVndfRDZUU0dkZ1pGSFdGZUdIUnp4b3VtODdfdEp5dlBzUTFlNmRQbWJESFpOVV9FdkNrNE1yT1NGY09HemVWVnd3SkhEX3NaTEJvUV9lTEdtQQ?oc=5)
-
----
-
-### [Clinicopathological Profile and Fetomaternal Outcomes of Severe Anemia in Third-Trimester Pregnancy: An Observational Study](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXB6cEtzcDI4bnZhakNzdG54dmlkQUc0R19nYU8wWFpEbS1wT2VyWHNQNktuX29Yd2tOWk1XOHhhOHFXTVZ2VUxqa2NhcVo3RHZoZy1xNEx3dnhjcngxeTlqUTdDU2c4R3dpY0ZpNHBfb2R0cHkzLUx6LU9qWkFTYmJnTnk2ektVODI3aGFpYm5Sd2RFZDc3TUFMRGFVdHJ4aHl2bkJnN1pmX3VOX3liVndVcjNIVFBPeXB3SlJpS3pMWHNqNVlVWnljMmJrUnZWZlJGQjhsUFJzbFBfeWs4UFg5UGdiT0pqNHA2dmxRTi1UV0U?oc=5)
-
----
-
-### [Who Can Skip Breast Cancer Radiotherapy? MRI May Help](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGtQcGJwOHlUZGEyTnMtS25lc0ZhalQ4YXcxWEVNX2JTSGlkZWgxME5kUVVuSGRyNGpoUVNCS1pmU0VvVUs4WXZKMlhubnMyQ2hlbVBpVS1OeTBnZlRWdWxXNGZLaXdyS2N4VnBkS3B4T3ZLMEkyNWZBLTZCMzZjS2ZvRHRFWEVyMk9xUWNPMFV5MmRYZy1WQjE1S3hjRU94WUtRYw?oc=5)
-
----
-
-### [Iron Deficiency and Inflammation Linked to Anaemia in Tanzanian Children](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWxBak8xZHZjT1VrZ2M3Zmd3aDIyY2JDMUllWWxRNzZSSWNRV0xMNkdBRkJJY0E1Ml9DS1ZXSWRmbFVDSTM4QzNLYzhOMHNSMTZjcmlfZUNuQXRKOHhBcnEtRzJfcERwMVpnbE5YOGFTMmczMTF0bmd3ajdqNWRxXzIzc1BhcHllV2pqT1pHSGVhSHhUa04zR2o2WE42Zw?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWxBak8xZHZjT1VrZ2M3Zmd3aDIyY2JDMUllWWxRNzZSSWNRV0xMNkdBRkJJY0E1Ml9DS1ZXSWRmbFVDSTM4QzNLYzhOMHNSMTZjcmlfZUNuQXRKOHhBcnEtRzJfcERwMVpnbE5YOGFTMmczMTF0bmd3ajdqNWRxXzIzc1BhcHllV2pqT1pHSGVhSHhUa04zR2o2WE42Zw?oc=5)
-
----
-
-### [Nearly 56 Percent of Indian Women of Reproductive Age Have Anaemia: ICMR SAMPADA Survey - Medical Dialogues](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYno1UEJEcFA0U2pCN3FXWF8xa3FocjEzU3pNVkxRRnRPSXJuX1FSSWFEZW1QMlA5N3VrUzJaTGtqQlNOa1d0MUQzRDdBTWppZzZJU0xFeTYxVDhWUlVOZ2U2X1lraE9BbXNwQ2kzZkZnRURmemhtakh6MmQwZHpjVjhSakhyUjFIc2k0XzlYb0plRmpWdlpRWHZrangzUTBHOW9SV19Od2FZaURXeG05SkQ4QUNSLWNrVzFDcjFCc2MwNmJ2TjFTaVhLTGNnYWsyOGFRbGZiaTJ6TWU0Tm0tSzFBTTRENUMtSnZzQtIB8gFBVV95cUxNNGx0M1NLc05Rb3NSaDhsajZYejE1RzZ1ZC1yamJ5UFhHV2ctRXhUaGpHeGpYUVpNQUdFNHJ3a3FkLTk1cUQxaGdlY0R1SVhKM0JpZURsUzFPZlduQ2hkNDBBZWQtRjJyUFlNRkpTMzQwZGpZUk1QTWM2ZFF2Q0Y1MkNiR1FINWZXallEZFp5R292eC1fNGxHVmtoUXhldGFKWmdyQjlqczFpRWxxc2FWZFJETmhiejZOd3NqODlrMkh1cWlVSEppNFhQejBOSkVfbi1VYWtWdjZvdGNucVlPdDkyZWtpOUpWS1NqcWZ3SDV1UQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “anaemia” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYno1UEJEcFA0U2pCN3FXWF8xa3FocjEzU3pNVkxRRnRPSXJuX1FSSWFEZW1QMlA5N3VrUzJaTGtqQlNOa1d0MUQzRDdBTWppZzZJU0xFeTYxVDhWUlVOZ2U2X1lraE9BbXNwQ2kzZkZnRURmemhtakh6MmQwZHpjVjhSakhyUjFIc2k0XzlYb0plRmpWdlpRWHZrangzUTBHOW9SV19Od2FZaURXeG05SkQ4QUNSLWNrVzFDcjFCc2MwNmJ2TjFTaVhLTGNnYWsyOGFRbGZiaTJ6TWU0Tm0tSzFBTTRENUMtSnZzQtIB8gFBVV95cUxNNGx0M1NLc05Rb3NSaDhsajZYejE1RzZ1ZC1yamJ5UFhHV2ctRXhUaGpHeGpYUVpNQUdFNHJ3a3FkLTk1cUQxaGdlY0R1SVhKM0JpZURsUzFPZlduQ2hkNDBBZWQtRjJyUFlNRkpTMzQwZGpZUk1QTWM2ZFF2Q0Y1MkNiR1FINWZXallEZFp5R292eC1fNGxHVmtoUXhldGFKWmdyQjlqczFpRWxxc2FWZFJETmhiejZOd3NqODlrMkh1cWlVSEppNFhQejBOSkVfbi1VYWtWdjZvdGNucVlPdDkyZWtpOUpWS1NqcWZ3SDV1UQ?oc=5)
 
 ---
 

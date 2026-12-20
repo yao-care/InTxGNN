@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -77,6 +77,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaX
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2xid1h6S3oyOU9ZY1gtT1VzRGVkbURQODJYZzdLSDZoaVdvdVUwa01VSG1FOU5MOFFxdlU0di10NG9xVW5NaVhiNnNRWC1ETm9kQVJRcGhDQnNISHJNSDFmNjE4RHhEeE5yQkgxN0RMZzA1RnhQVzhNQTdQb0xFNS1WS05NOEVlQU1HSjJNN2RkdUlfNG1GVnNjOA?oc=5)
+
+---
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEdWejdNcUNSUFhNRVp5ZDBNNXVCSE02Zlh1N1JYbzdrZTUwY05XVmNGOXZVVFB5N09ERFRWd0ZXSzFzc21qRzRNdkpBVlViNmNVc1FiWVF0cTA5R2pPVF92dWJWU2dmam5BcVF0NG9kcXJ1YlA5SjVXNlZFUGNxelFqeUh4SXNRaVYxQ0VkXzJPX1B5UVVkWWpobUF5ZmVJVHozM2lCUmlWdnRSYVZvaWs5Y3lURU9DWEs1NUdRLTFJTVlfTkh1MUk5MWZmblFsdDQzeDdWY2xjaFdlY0VCUUNxbkVsclNxYld5OGw4bGJUU3ltM1VNUkNXS3Q?oc=5)
-
----
-
-### [An electric comb could help reverse baldness. It has outperformed minoxidil in mice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
-2026-12-04 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
 
 ---
 

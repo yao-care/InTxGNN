@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 lung cancer</span></li>
 <li>pulmonary blastoma</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 blood cancer</span></li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+---
 
 ### [Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
 
@@ -528,16 +538,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwR
 <span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRWNXMwVi05ZDNVdTZVaUtqWVEtZTlwZkZhWkttOHQ3YXRDSFM1dndMcUdsY0pfNmRBMVFKUXI1a3dkbkNPUjhXVXVjX1FvYXVucEpXOGE4eXRVOW1TOXlITnZmNnZSTU5yei1ITXNvTXVVUlpaODExUnlSUWlqY1JiSlFEcWNmNTd3a1JTbm02bUxZM1k1SmN4SVJYRFdDVkdHclZUZw?oc=5)
-
----
-
-### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5); “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
 
 ---
 

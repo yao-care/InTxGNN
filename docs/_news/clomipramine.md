@@ -52,6 +52,16 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJ
 
 ---
 
+### [Independent review into mental health conditions, ADHD and autism: executive summary](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYjVxMXVSYklFb3NBeU1GdDBWSkNwZ1E1cVBqbFcxV21FSGlLbDNfanVQWHZLTkxIbFE0ZWRtNkdKZWw4bEtEYmFONi12eGdFdXJsaEJkN1RpUnVrcDJLbTVRODhFWkRUSHh5alJHUmVyVzhTSHJxa09mTU9VTEJ6N2pnUXRjU0IyZ2xkX2lYVUM2MFFCRnBidmRHVXFXTU8xbHJPdkhuQTE5bHY3cDhBNGZxOXhKNnVkZ3N5Zmpqc3pzdjl1bTNPU2xIZmR2cTh4ZUtaeS1zRW9ONE1HNGpfTzJ4anVXc05hRXJ0MWtmcjhDUWZHbVZrb0FIeURPVU1oVG1iRVZKRjh5aExtMktEZ2V0SmFleXpNVy1ZZDBVV3A5bXFqUlRJVDFEUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYjVxMXVSYklFb3NBeU1GdDBWSkNwZ1E1cVBqbFcxV21FSGlLbDNfanVQWHZLTkxIbFE0ZWRtNkdKZWw4bEtEYmFONi12eGdFdXJsaEJkN1RpUnVrcDJLbTVRODhFWkRUSHh5alJHUmVyVzhTSHJxa09mTU9VTEJ6N2pnUXRjU0IyZ2xkX2lYVUM2MFFCRnBidmRHVXFXTU8xbHJPdkhuQTE5bHY3cDhBNGZxOXhKNnVkZ3N5Zmpqc3pzdjl1bTNPU2xIZmR2cTh4ZUtaeS1zRW9ONE1HNGpfTzJ4anVXc05hRXJ0MWtmcjhDUWZHbVZrb0FIeURPVU1oVG1iRVZKRjh5aExtMktEZ2V0SmFleXpNVy1ZZDBVV3A5bXFqUlRJVDFEUQ?oc=5)
+
+---
+
 ### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -529,16 +539,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
-
----
-
-### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 

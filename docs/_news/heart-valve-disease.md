@@ -3,9 +3,9 @@ layout: default
 title: "heart valve disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart valve disease. 4 articles, 2 related drugs."
+description: "Health news about heart valve disease. 5 articles, 2 related drugs."
 permalink: /news/heart-valve-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # heart valve disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart valve disease?">
-<strong>heart valve disease</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>heart valve disease</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart valve disease”
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Hackensack Meridian Jersey Shore University Medical Center Now Providing Game-Changing Treatment for the Most Common Heart Valve Disease - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+2026-12-17
+
+Source: [Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+---
 
 ### [Breathlessness And Fatigue In Older Adults May Signal Heart Valve Disease, Warns Cardiologist - ETV Bharat](https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdhdmM2bFUydUJxcXVINHZxdzM1ZVlubW90NmQ0enN6NUtGUmY2UlJnYmpTaGxGdlZINC1jbmdxQ1hpZm5qTjB0QldFTXJranlSWVdDMkluT2dncFpldUNISWNqQ1pPa0RnR3VqM1pqSWV5cW1NdmJ3MVhJMDlKekpINkM5UdIBiwFBVV95cUxQMDktcXdkeHRVN2xVbkEwUHdfMk5oZ0QtOHN2SzZyTXpDRzZvMmZIdVVhWVd4cGpEMkNRbndQTkFHSnBJb0lBNUhXbHlQNFNqajVNYi1tQXAxMmR4cWwxUTdfc3haQjhPQzZTV09OR3BLM3liaWhnVjd4QVVPdDVLenp5elBuTzExOWV3?oc=5)
 

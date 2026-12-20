@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Codeine?">
-<strong>Codeine</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
+<strong>Codeine</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Codeine with the latest heal
 <p><a href="{{ '/drugs/codeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 
@@ -114,16 +114,6 @@ Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
-
----
-
-### [Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed mother - The Lancet](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGNkdFdlR01BUVJJUzNOQ2RsRjlIdUNYcTZPajRMODNra3ZUVXA0YWRqVTlCTDN3MUd4MjgxUUtxbGtaWFJDcXAwNjZoZkZWOFZaSHRhc2s0VDVSVDZUYW02OHJmN3FRaTJQVERPMENLMkRCRXhWZTNkQldGNmphY3VBVnJnVkNTR1BKdlU1ZXpGWS14YkQ0ZkE2RXpiMUVDaWF1MkVWeTFMaW5kRnRoLUNiZFlBWHlqcFcyWFRGZFB3TFZlQ3JDSjA4akxCbzJXelNF?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Codeine</span> <span class="news-drug-tag">Morphine</span>
-
-<span class="news-basis">Link: “codeine” → the news mentions this drug</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGNkdFdlR01BUVJJUzNOQ2RsRjlIdUNYcTZPajRMODNra3ZUVXA0YWRqVTlCTDN3MUd4MjgxUUtxbGtaWFJDcXAwNjZoZkZWOFZaSHRhc2s0VDVSVDZUYW02OHJmN3FRaTJQVERPMENLMkRCRXhWZTNkQldGNmphY3VBVnJnVkNTR1BKdlU1ZXpGWS14YkQ0ZkE2RXpiMUVDaWF1MkVWeTFMaW5kRnRoLUNiZFlBWHlqcFcyWFRGZFB3TFZlQ3JDSjA4akxCbzJXelNF?oc=5)
 
 ---
 

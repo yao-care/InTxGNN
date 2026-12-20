@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclobenzaprine. 3 predicted indications."
 permalink: /news/cyclobenzaprine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Cyclobenzaprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclobenzaprine?">
-<strong>Cyclobenzaprine</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Cyclobenzaprine</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Cyclobenzaprine with the lat
 <p><a href="{{ '/drugs/cyclobenzaprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+---
 
 ### [When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "cardiac disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiac disease (heart disease). 5 articles, 8 related drugs."
+description: "Health news about cardiac disease (heart disease). 6 articles, 8 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # cardiac disease (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about cardiac disease (heart disease)?">
-<strong>cardiac disease (heart disease)</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
+<strong>cardiac disease (heart disease)</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “cardiac disease” and
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [5 Years Of Statins Reduce Cardiovascular Death Risk By 16% After 30 Years: Longest-Ever JAMA Trial Follow-Up - Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWxkUE14TEktbFdHUmg1akRDR2RCQWJVdFBYeS01dTduQnBVTzdBeGl5dm9rTmdaXzE5bHZzcnYxMjhKdWd3RkpNaHVVYVlrTkZQOW4yMnR3aVR6elppYVNqcG5wdDUtaHE3OEhFekQtU0RHbDE5ZmpOMHYtREh6dGRyTTlHNzl4Tl9YdzJ0UURxeWVJWVdjX09Sczg1WXJJZ0hqdXBIQ1ZjRFRQd29MYzFYaVN2NzRSNXIybk1vZW5zTEg1US1LSEFPLWVxUi00QjYwM3o3dDNROTNLRFRFMEF0WjNzRFd6cG53R3kxdlhCbDBhUk9V?oc=5)
+
+2026-12-20
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWxkUE14TEktbFdHUmg1akRDR2RCQWJVdFBYeS01dTduQnBVTzdBeGl5dm9rTmdaXzE5bHZzcnYxMjhKdWd3RkpNaHVVYVlrTkZQOW4yMnR3aVR6elppYVNqcG5wdDUtaHE3OEhFekQtU0RHbDE5ZmpOMHYtREh6dGRyTTlHNzl4Tl9YdzJ0UURxeWVJWVdjX09Sczg1WXJJZ0hqdXBIQ1ZjRFRQd29MYzFYaVN2NzRSNXIybk1vZW5zTEg1US1LSEFPLWVxUi00QjYwM3o3dDNROTNLRFRFMEF0WjNzRFd6cG53R3kxdlhCbDBhUk9V?oc=5)
+
+---
 
 ### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
 

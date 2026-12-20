@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Quetiapine?">
-<strong>Quetiapine</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Quetiapine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Quetiapine with the latest h
 <p><a href="{{ '/drugs/quetiapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
 
@@ -91,6 +91,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
+
+---
+
+### [Person with mental disorder causing disturbance at apartment, Rosedale MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
 
 ---
 

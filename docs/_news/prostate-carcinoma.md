@@ -3,7 +3,7 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 31 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 32 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
 
 2026-12-20
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+---
+
+### [New Guidelines Recommend Regular PSA Screening for Men from Age 50](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+2026-12-20
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
 
 ---
 

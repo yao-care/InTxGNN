@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 
 ## Related News (50)
 
+### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+---
+
 ### [Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFal
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
-
----
-
-### [Achyut Saroj: cfDNA Methylation Advances Early Detection of Liver Cancer](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
 
 ---
 

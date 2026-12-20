@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Minoxidil News
@@ -111,6 +111,16 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxO
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaWFiNHd0cDQyUTJzYzdnX3VCMW1xS2dCZVpBczBoNlpIeFhrOXd5NktNY0NJaUIzbG41cUFoVzFFeEJpbEZ1LU5TZmEzd01yVGdzbGxualVaMkdVQnM1T1B0QnNsODNya2xqWWlhV3lOU0xJRHNVVlZ2ZEszTGs2Y3lsRTUydU9iV3VZamk3QkZObWZsWGpoQm9yZWNleWRIZGluNENQVWYwTzVQZ3dPLVB5Y2FPV3ZXbnhqWGFVUHJ2S0phR19HbnNzdlpXYWxOREhCMFNlVU1tajB6ZldQWGVhcGfSAeoBQVVfeXFMTTlWbThrR3hGZ1c0ZUtUZGp6THRVTFpvMDRRc1drUnF2bFFSWGl6amptUEpJNWhhZHgzMGFRV3ZGNl9Ta2ZMUmRvWk8yMXhvMWxKRzU0cDM4bEdqVTdrandneHluWU52Vk1JLVFJZjBOWTZ4WkVOWnE0TGhJLVBQSDk3ckpxNHJ4ZGZtcFp0anBUY0l6M0szZHBYWHVtWUU5a1hOWTE0RHVQbjlFSHBHVEJSSjBaQjRlckx2emZsbmVDRmVyQ3JhWFRWTThjWVV1VHM2MmJhZHB6akNNZ3FOLXF5U3lvZ21LSHJR?oc=5)
+
+---
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Mashable](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlr
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
----
-
-### [Mobilized at 56 years old, later diagnosed with hypertension and heart defect: veteran with disability group II appealed to court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
 
 ---
 

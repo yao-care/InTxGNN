@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Rocuronium?">
-<strong>Rocuronium</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Rocuronium</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Rocuronium with the latest h
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
 
 ### [64-year-old woman with sciatica back pain at Fifth Street, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5)
 

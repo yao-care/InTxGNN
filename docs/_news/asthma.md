@@ -3,7 +3,7 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 22 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 23 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Early-Life Allergen Exposure May Not Increase Childhood Asthma](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
+
+2026-12-20
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
+
+---
 
 ### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
 

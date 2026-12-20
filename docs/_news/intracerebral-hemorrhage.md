@@ -3,7 +3,7 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 16 articles, 3 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 15 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Theater community and beyond continue support for KC artist after brain bleed](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzdnMXlmcm1xMkZtX2pMSkpIc0tuRVNLYnpmMDlMcEhQNVJJSWxaUEhrS1FJb0p6QXg1LUJ5dWNYSWRTMDVQUS1ITHVtNmt6dTZ3RTBLNWpIcDVWM2h2S3ZHSFVmQm03SG1pcUFNSjBoczVCODFkQjZITFN3MC1hanpUQzFNMHRjUEpkQUwzd1FCM2l3OFFWVHI2TVpOV296ekZpMkV30gG6AUFVX3lxTE54amsxNGhFQU5SNnlFajJjZFlWdDJ2TXltWlFqQVlDYnlOcW1zMDFadHg2dS1PdXlzbGhjb3g4ZDRCZGRtVkNBdFpXeUhLWEtjLVAxaHNyb2lneXFzc2FrRGJLWUV2U1pWdjQ2YkpBdGF3b19HbFRuVWFua2hhOFhPQ1pUY21FTllieU1YTXpxX2hUYndjNkpMLV93amk3VW1XZk1xcTc5RzhMSWRqbVkxeFNIWGppajZqdw?oc=5)
 
@@ -167,14 +167,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQe
 2026-12-07
 
 Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENOS19LQkt4TEtRR1JjWXVTeXEtWjVaOGlzcl9Nemp4TDl4Q09mdE9tOHVJSHNBcGtVWEpMemxpYTM0TDB1dWR3TmdQZlFTNUpMS1lUd05ZRHllUW1yWTZWbzEycjF4aXphdUdUWXFtSy1LSXFNcXVOY1kxaHRQMWplVG95Tm0tNkwyLWY3cWc0YmsyZ09pcXpGY3JaUzZM?oc=5)
-
----
-
-### [Risk Factors and Clinical Impact of Spontaneous Intracerebral Hemorrhage in the Kurdistan Region of Iraq](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnRlbHN6T0l1VHRtbEltQ28yTzVPWVoxRjhTNWNtNVZDZ0VHa0U0d3lEV0Z2UzBoOUtDbkpwaWpyWF82MDlLNEs5a1NadG1oOVZzMjJ6LWNSMzFWNWgxd213LUVTY1ZFX2JRZE40X0d2S193dkdaLUJxU1M4MDAwN1pKUDllV3I5YlNmekZrTTlDTzVsS3hKMER2U01wWE9xV1RheXJ0YlhoUlY2cGFUUGV6OV9qbTdXTS1OQThBRUFHUHBYVm5NZFN2TGh6TjhhRnE1UzNQVlhBbnM?oc=5)
-
-2026-11-20
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnRlbHN6T0l1VHRtbEltQ28yTzVPWVoxRjhTNWNtNVZDZ0VHa0U0d3lEV0Z2UzBoOUtDbkpwaWpyWF82MDlLNEs5a1NadG1oOVZzMjJ6LWNSMzFWNWgxd213LUVTY1ZFX2JRZE40X0d2S193dkdaLUJxU1M4MDAwN1pKUDllV3I5YlNmekZrTTlDTzVsS3hKMER2U01wWE9xV1RheXJ0YlhoUlY2cGFUUGV6OV9qbTdXTS1OQThBRUFHUHBYVm5NZFN2TGh6TjhhRnE1UzNQVlhBbnM?oc=5)
 
 ---
 

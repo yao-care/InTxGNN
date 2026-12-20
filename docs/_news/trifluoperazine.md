@@ -75,6 +75,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR
 
 ---
 
+### [Person with mental disorder causing disturbance at apartment, Rosedale MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
+
+---
+
 ### [Male with schizophrenia reported at Groton market, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWxxbktLQlRnTmIzN1Fjdmg2NU1hOFc4NG02LVdRQ1VUMnlyQTlFckgtcmctVDJWMGdSZkVycndIS3N2bGloVUNxSFBEcU5jeVZrcmstb0VxTkZ1enlJUWVqeXlJSE9aeGw0MU05MzJQMHk1djRIMmZKeW8xaEJhSC1xSzJ1NXVmaDRWSUhfWEJWQm9jVkNPRTNIbWlEaGZWVmtwOEZUZ01pZFUySlc5TEhQMG5RSXcxNWNGcy1R?oc=5)
 
 2026-12-19 <span class="news-indication-tag">schizophrenia</span>
@@ -522,16 +532,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0ZhaGxPbG52bzMxYi14UVFGd1ZWNU16dUZhYXY0Q0YyYjFHb2JqcDh6MG5RMk5SaURFdEFuNmIwdlJ6enRtZkxCbDY5WEdPM2FVd3kyMFYwc05oMjFZeEF3Wkt4d0xlMGJSRHctOU95R0M2SmFnTUpOcmVLTEh3X0JHYUZJdXBOV2tpZTV5VUlscWxZMDN2NnQzTzNiZlJMYmw5MU55Y9IBrAFBVV95cUxQMmZLS2YtVlVtM3dweW5sTXotVnlfX1Q4QnlvZ1VEVEVmaURpa0dTRXNDMjdSdHl5bWM0cUNPbi1URndoamc5RmYtanpzNUpacHNLZndnbUxLeklpaGc3UGZvMEFVV0Z1LWhoeEdjNFp3elRHZ25Pak5kRHAwMnRYR3duMldIVHlObGs2bVhOVWo2ZDFQSjdtcWQ0RHJFbzhyMTFtbFZ2ak5HWldG?oc=5)
-
----
-
-### [Tips on managing stress and anxiety during the holiday season - NBC4 Washington](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFh5b3lpRlBqZmtkcFRMVFJ0LWJyTElNVWNNN0llOTFJNkpNS19JQWpWX2xleGxmQUtYSWdkV2dNaFpsZUMxWmVtNHhXN0VraHZnRjdGMVVLeC1FVEU0Vkp1SU1RM0tYUUZlcklUSUZscFhXMV9McVMyaWx4cUx1UVpySUVsaF9LMGVVSU1nS1g4SFhYODZNX3V0V044TkZUeU9WOGdzblJ1M1lkWlk3N1BvS3RlLXgy0gHAAUFVX3lxTE9kNkItdGNnYlNLOENTTmtiVGM2SW4yeldnYWVmWFRjbGlJQ0lLUWZsaGkwZkVNVHc3ckdlVTAwcXBNMHJGQlowUU9za1lyNGd0cXdUYVUzWm40MlVPVENRR3hGOW1aWmcyT1ljeWdWTjdfRm9hN29OdE5CU3NpYmVzODcxSE1HblpzQ2taQ0NMYXJKTDJYdlJwR191cjR5THc1NTlxd2hhNGpfWHFvMEd1dGlzbldqaDE5SjdHdk92Rw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFh5b3lpRlBqZmtkcFRMVFJ0LWJyTElNVWNNN0llOTFJNkpNS19JQWpWX2xleGxmQUtYSWdkV2dNaFpsZUMxWmVtNHhXN0VraHZnRjdGMVVLeC1FVEU0Vkp1SU1RM0tYUUZlcklUSUZscFhXMV9McVMyaWx4cUx1UVpySUVsaF9LMGVVSU1nS1g4SFhYODZNX3V0V044TkZUeU9WOGdzblJ1M1lkWlk3N1BvS3RlLXgy0gHAAUFVX3lxTE9kNkItdGNnYlNLOENTTmtiVGM2SW4yeldnYWVmWFRjbGlJQ0lLUWZsaGkwZkVNVHc3ckdlVTAwcXBNMHJGQlowUU9za1lyNGd0cXdUYVUzWm40MlVPVENRR3hGOW1aWmcyT1ljeWdWTjdfRm9hN29OdE5CU3NpYmVzODcxSE1HblpzQ2taQ0NMYXJKTDJYdlJwR191cjR5THc1NTlxd2hhNGpfWHFvMEd1dGlzbldqaDE5SjdHdk92Rw?oc=5)
 
 ---
 

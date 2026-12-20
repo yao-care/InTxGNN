@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ledipasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ledipasvir?">
-<strong>Ledipasvir</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Ledipasvir</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Monkey fever cases rise to 10 in Shivamogga - The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+---
+
+### [Two more monkey fever cases reported in Shivamogga, total rises to 10 - Vartha Bharati](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Vartha Bharati](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5)
+
+---
 
 ### [Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
 

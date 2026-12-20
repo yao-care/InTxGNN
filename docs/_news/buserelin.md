@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+---
+
+### [New Guidelines Recommend Regular PSA Screening for Men from Age 50](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
 
 ---
 

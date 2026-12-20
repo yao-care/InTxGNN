@@ -3,9 +3,9 @@ layout: default
 title: "Hodgkin lymphoma (hodgkins lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 3 articles, 7 related drugs."
+description: "Health news about Hodgkin lymphoma (hodgkins lymphoma). 4 articles, 7 related drugs."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Hodgkin lymphoma (hodgkins lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Hodgkin lymphoma (hodgkins lymphoma)?">
-<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<strong>Hodgkin lymphoma (hodgkins lymphoma)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “Hodgkin lymphoma” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+---
 
 ### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 

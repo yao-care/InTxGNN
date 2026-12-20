@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 
 ## Related News (18)
 
+### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
+
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Tourette's</span>
@@ -211,16 +221,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed mother - The Lancet](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGNkdFdlR01BUVJJUzNOQ2RsRjlIdUNYcTZPajRMODNra3ZUVXA0YWRqVTlCTDN3MUd4MjgxUUtxbGtaWFJDcXAwNjZoZkZWOFZaSHRhc2s0VDVSVDZUYW02OHJmN3FRaTJQVERPMENLMkRCRXhWZTNkQldGNmphY3VBVnJnVkNTR1BKdlU1ZXpGWS14YkQ0ZkE2RXpiMUVDaWF1MkVWeTFMaW5kRnRoLUNiZFlBWHlqcFcyWFRGZFB3TFZlQ3JDSjA4akxCbzJXelNF?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Codeine</span> <span class="news-drug-tag">Morphine</span>
-
-<span class="news-basis">Link: “morphine” → the news mentions this drug</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGNkdFdlR01BUVJJUzNOQ2RsRjlIdUNYcTZPajRMODNra3ZUVXA0YWRqVTlCTDN3MUd4MjgxUUtxbGtaWFJDcXAwNjZoZkZWOFZaSHRhc2s0VDVSVDZUYW02OHJmN3FRaTJQVERPMENLMkRCRXhWZTNkQldGNmphY3VBVnJnVkNTR1BKdlU1ZXpGWS14YkQ0ZkE2RXpiMUVDaWF1MkVWeTFMaW5kRnRoLUNiZFlBWHlqcFcyWFRGZFB3TFZlQ3JDSjA4akxCbzJXelNF?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 37 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 39 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>37 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>39 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [ADA moves metformin to third-line therapy in new diabetes guidelines](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmJUcURnNnY3QnMxbjJqWl82MldaTTZEX3lWYTZfT2F6SUVVeFRtWk9SOEYtRDJsZVZocHVuNm4xb2NqZUswSlU3OUFpR1R0QzM1V2tRUnQtZFh5UlZMTDd2TXpPMmtJcjBxRVc4RjFyWUo2Ul80WTJIVjZFNWVjeW1DWlMweEtFVm1ZSlFHT1BLYzFUSzBwbHdxLUlJS25ZZ0ViZVRPaElCY0VCZGt3bWVnVnhfLWR3Ui1XbW9FM0ZoeFk5QTBfYktfWURsYkozOE5LUdIB2wFBVV95cUxPekR0M3kwTTdRZ3RId04wdzBSa2U0LTlHTlduN3p4U0Vna2FtXzhMZnROTkYyUHZZQ0c4Q1VhR2xDa3ZtUTZFVmRPeGtwZXZGWWZHMC1RYUVRYVhyMXBIX3NUel9PQlpSbGNwaExVN0VzSDBfT0dfRDR0ODNKZm5qV0dYRkxkallKeWg1WDBPQUVNY3EyYzdTWUJ6a3pTWUtoZE9Sa29rTUtmQ0l0VzY1UmdJa0ZtU1BObzB5Y0NUYjJ3em5XbzhXRmo2VEhlMGUtb2dYY1A5ck9GTXc?oc=5)
+
+2026-12-20
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmJUcURnNnY3QnMxbjJqWl82MldaTTZEX3lWYTZfT2F6SUVVeFRtWk9SOEYtRDJsZVZocHVuNm4xb2NqZUswSlU3OUFpR1R0QzM1V2tRUnQtZFh5UlZMTDd2TXpPMmtJcjBxRVc4RjFyWUo2Ul80WTJIVjZFNWVjeW1DWlMweEtFVm1ZSlFHT1BLYzFUSzBwbHdxLUlJS25ZZ0ViZVRPaElCY0VCZGt3bWVnVnhfLWR3Ui1XbW9FM0ZoeFk5QTBfYktfWURsYkozOE5LUdIB2wFBVV95cUxPekR0M3kwTTdRZ3RId04wdzBSa2U0LTlHTlduN3p4U0Vna2FtXzhMZnROTkYyUHZZQ0c4Q1VhR2xDa3ZtUTZFVmRPeGtwZXZGWWZHMC1RYUVRYVhyMXBIX3NUel9PQlpSbGNwaExVN0VzSDBfT0dfRDR0ODNKZm5qV0dYRkxkallKeWg1WDBPQUVNY3EyYzdTWUJ6a3pTWUtoZE9Sa29rTUtmQ0l0VzY1UmdJa0ZtU1BObzB5Y0NUYjJ3em5XbzhXRmo2VEhlMGUtb2dYY1A5ck9GTXc?oc=5)
+
+---
 
 ### [Systematic review of Food Insulin Index studies in people with type 2 diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
 
@@ -59,6 +67,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFU
 2026-12-18
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+---
+
+### [Persistently Elevated Glucose Linked to Worse Cognitive Performance - The Cardiology Advisor](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG41QWtoRXNTUTVHLWlQYTNDT1BmMC1RS3NjbS1vUlYtcWo3VUlCY09KYmxER2dpVWc3Sl9SdU9rdEtfeUs4UFJKOVZBbl9GcmUtU1VxWl9KRTlxM3ptM2JLX3lCTWh4UU9xeWV3RFhSNzd1UjVGVldKd1kwbjF5dGkwc294SFdQV3VydzFXLWZ3aDNPSDNGTy02V1pIQmJLd0RpaHFmRHF2RGJ6WXQ4?oc=5)
+
+2026-12-18
+
+Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG41QWtoRXNTUTVHLWlQYTNDT1BmMC1RS3NjbS1vUlYtcWo3VUlCY09KYmxER2dpVWc3Sl9SdU9rdEtfeUs4UFJKOVZBbl9GcmUtU1VxWl9KRTlxM3ptM2JLX3lCTWh4UU9xeWV3RFhSNzd1UjVGVldKd1kwbjF5dGkwc294SFdQV3VydzFXLWZ3aDNPSDNGTy02V1pIQmJLd0RpaHFmRHF2RGJ6WXQ4?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,14 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Theater community and beyond continue support for KC artist after brain bleed](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzdnMXlmcm1xMkZtX2pMSkpIc0tuRVNLYnpmMDlMcEhQNVJJSWxaUEhrS1FJb0p6QXg1LUJ5dWNYSWRTMDVQUS1ITHVtNmt6dTZ3RTBLNWpIcDVWM2h2S3ZHSFVmQm03SG1pcUFNSjBoczVCODFkQjZITFN3MC1hanpUQzFNMHRjUEpkQUwzd1FCM2l3OFFWVHI2TVpOV296ekZpMkV30gG6AUFVX3lxTE54amsxNGhFQU5SNnlFajJjZFlWdDJ2TXltWlFqQVlDYnlOcW1zMDFadHg2dS1PdXlzbGhjb3g4ZDRCZGRtVkNBdFpXeUhLWEtjLVAxaHNyb2lneXFzc2FrRGJLWUV2U1pWdjQ2YkpBdGF3b19HbFRuVWFua2hhOFhPQ1pUY21FTllieU1YTXpxX2hUYndjNkpMLV93amk3VW1XZk1xcTc5RzhMSWRqbVkxeFNIWGppajZqdw?oc=5)
 
@@ -216,16 +216,6 @@ Source: [Greenock Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cU
 <span class="news-basis">Link: “cerebral artery occlusion” → predicted indication “cerebral artery occlusion” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
-
----
-
-### [Risk Factors and Clinical Impact of Spontaneous Intracerebral Hemorrhage in the Kurdistan Region of Iraq](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnRlbHN6T0l1VHRtbEltQ28yTzVPWVoxRjhTNWNtNVZDZ0VHa0U0d3lEV0Z2UzBoOUtDbkpwaWpyWF82MDlLNEs5a1NadG1oOVZzMjJ6LWNSMzFWNWgxd213LUVTY1ZFX2JRZE40X0d2S193dkdaLUJxU1M4MDAwN1pKUDllV3I5YlNmekZrTTlDTzVsS3hKMER2U01wWE9xV1RheXJ0YlhoUlY2cGFUUGV6OV9qbTdXTS1OQThBRUFHUHBYVm5NZFN2TGh6TjhhRnE1UzNQVlhBbnM?oc=5)
-
-2026-11-20 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnRlbHN6T0l1VHRtbEltQ28yTzVPWVoxRjhTNWNtNVZDZ0VHa0U0d3lEV0Z2UzBoOUtDbkpwaWpyWF82MDlLNEs5a1NadG1oOVZzMjJ6LWNSMzFWNWgxd213LUVTY1ZFX2JRZE40X0d2S193dkdaLUJxU1M4MDAwN1pKUDllV3I5YlNmekZrTTlDTzVsS3hKMER2U01wWE9xV1RheXJ0YlhoUlY2cGFUUGV6OV9qbTdXTS1OQThBRUFHUHBYVm5NZFN2TGh6TjhhRnE1UzNQVlhBbnM?oc=5)
 
 ---
 

@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
+
+---
+
 ### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">stroke</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [The Maritime Executive](https://news.google.com/rss/articles/CBMisgFBVV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnJYR291RzFTWF9haTJUY3hRUVFpb0JqRG9QT1EzNjZmWEdLUlJyLVZiVDJ3NHdiYjNhekZERGFkdUs2OHJtRUt1MDJUTFlvdm9aV3dGV3JRbTJyb0lyTWtMWmhub1d2MG5FcGJXNkU1VnlXVEFwSVA5VXQ5T1JiVG9yb3NoVkxDX2pJX1hseS1ldXhkVHBlanpfYjVydWJSczgyb0wxV2czYk5BOVgwQWNLaFl0Uzk4eVJHZjlOV2M?oc=5)
-
----
-
-### ['Die Hard' actor and martial artist Al Leong dies at 74 due to complications after a stroke - The Times of India](https://news.google.com/rss/articles/CBMilwJBVV95cUxPTHktRy1YRTktUXhKU0ItZmVNM2ZaUFc5RFNKTm5lY3pVaUhvazNHOFBaWFlUTzJXXzhvR2UwMms0RjBySWZMcUk1ZWRMLXZxcmN2bFlyaUtZa0RtX3p6cG1jN1RJOGluN3ZIdHRGNnN0NnBDempJOWZrQ0RzX3kzNW16THhGZldXUWNFMUN4LS12cXNra1VqX05pUF9sSXVYSnJlN01IaGFlS0JncmxULUFmZUxDVWFEZWFoa1N4ZDFBSC11aE9KNVBIMHhHNGZRTm4xbXMxNTN2emVkV1lONWhlNzZTb1F0VWdNbk1BTjlSUEwzdDY0SlB6RHRSZ2RMaC1BREl5WnNJUjJKM01Sbkd4MENZZlU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMilwJBVV95cUxPTHktRy1YRTktUXhKU0ItZmVNM2ZaUFc5RFNKTm5lY3pVaUhvazNHOFBaWFlUTzJXXzhvR2UwMms0RjBySWZMcUk1ZWRMLXZxcmN2bFlyaUtZa0RtX3p6cG1jN1RJOGluN3ZIdHRGNnN0NnBDempJOWZrQ0RzX3kzNW16THhGZldXUWNFMUN4LS12cXNra1VqX05pUF9sSXVYSnJlN01IaGFlS0JncmxULUFmZUxDVWFEZWFoa1N4ZDFBSC11aE9KNVBIMHhHNGZRTm4xbXMxNTN2emVkV1lONWhlNzZTb1F0VWdNbk1BTjlSUEwzdDY0SlB6RHRSZ2RMaC1BREl5WnNJUjJKM01Sbkd4MENZZlU?oc=5)
-
----
-
-### [AI can speed up stroke diagnosis, reduce treatment delays: Experts - Press Trust of India](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDlheE5xZlEweXhDS0hlR1FWb2JhRGV0bWwyLTQxbUlTeEtQbUNZOVllX3ZUNDhZcEZHcnBYN1JnUFZTSHluNWVUa0Vwdllsblo0Wi0ybEZuTnVFZUJjQVAtOW9QZlVYS2lWTTlDZ0l4dFlWYklPVzc0aFVqd1ZOVTZHbEVPZkJvcGV1X1I4ODlONGZFaUQ4RGlxS0xMYWJ3azMtVWJyQ2lhU1gxc29rRA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Press Trust of India](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDlheE5xZlEweXhDS0hlR1FWb2JhRGV0bWwyLTQxbUlTeEtQbUNZOVllX3ZUNDhZcEZHcnBYN1JnUFZTSHluNWVUa0Vwdllsblo0Wi0ybEZuTnVFZUJjQVAtOW9QZlVYS2lWTTlDZ0l4dFlWYklPVzc0aFVqd1ZOVTZHbEVPZkJvcGV1X1I4ODlONGZFaUQ4RGlxS0xMYWJ3azMtVWJyQ2lhU1gxc29rRA?oc=5)
 
 ---
 

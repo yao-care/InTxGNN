@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 14 articles, 1 related drugs."
+description: "Health news about mantle cell lymphoma. 16 articles, 1 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
+
+---
+
+### [Top 5 Mantle Cell Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Qb2czc0RuNVgxczAzVURLSVlwNXRXTFA1LURsTFRZbjRkUWFxRVFuTUoyeWxSQjI1eXFnREpnTmhnemFvTXdRclh2cGRES0p6cmR5bTNLbENkOThvVEs3S3k3bGJ3NVBoNl9qU3NjVnNvRjhTWnQw?oc=5)
+
+2026-12-20
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Qb2czc0RuNVgxczAzVURLSVlwNXRXTFA1LURsTFRZbjRkUWFxRVFuTUoyeWxSQjI1eXFnREpnTmhnemFvTXdRclh2cGRES0p6cmR5bTNLbENkOThvVEs3S3k3bGJ3NVBoNl9qU3NjVnNvRjhTWnQw?oc=5)
+
+---
 
 ### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 

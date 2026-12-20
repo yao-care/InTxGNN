@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Scientists Engineer Tobacco Plants to Produce Key Chemotherapy Drug Paclitaxel - The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
 
@@ -133,16 +133,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZE1PNm5jdl
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxQY005RENtWmhrTURWX3lBWTRDRTIydGVuTWFMc1BuYy1kelo4d19QQ3BhazRfUHRkQm5BdGs4REhBNFZDVUVsWDQwUkUtQlFzYkZCZ1dGX3g1aFhydG5DdEgxcHdOOVpkUmVQYUdCNHlyTFktcnpoR2pOOC0zQlVmSnlMT1NyLXZCRmFuQ01xc2dSNHp2Mzk4Ui1pejNuUWhMZ2tjXw?oc=5)
-
----
-
-### [Revolution Medicines Highlights Strong 12-Month Overall Survival Rate for Lead Cancer Drug Regimen](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdnZvRW55S2t6elVkdUJ2OGhuXzYyMjRULTBmYndlNWREV3pfcGtoQy1VcHoxUDN2UjU2QjRtckl3Z0V3Z0pLb1dYRXJMZ2ZFeTdDdGlEYTBIS2JjME5NbnRHY1NaUDNNME5UdkhoX1Z6aGE3bm5wSEFwUFpQajJtSVZ2cmcwLTk3UGwwU201dXExZUNMUzE3a1pHcldCVVVhbWlzb2pHWmhtVTVJVUhBdG9ydUYwWEFtQVRJTkF1RE4tbU1rRVl3TlZwdjlXa3NWS0FZLVdLS0l0bmw4OHdvWFhQZ3RiaVBVOUJLT05B?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Gemcitabine</span> <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdnZvRW55S2t6elVkdUJ2OGhuXzYyMjRULTBmYndlNWREV3pfcGtoQy1VcHoxUDN2UjU2QjRtckl3Z0V3Z0pLb1dYRXJMZ2ZFeTdDdGlEYTBIS2JjME5NbnRHY1NaUDNNME5UdkhoX1Z6aGE3bm5wSEFwUFpQajJtSVZ2cmcwLTk3UGwwU201dXExZUNMUzE3a1pHcldCVVVhbWlzb2pHWmhtVTVJVUhBdG9ydUYwWEFtQVRJTkF1RE4tbU1rRVl3TlZwdjlXa3NWS0FZLVdLS0l0bmw4OHdvWFhQZ3RiaVBVOUJLT05B?oc=5)
 
 ---
 

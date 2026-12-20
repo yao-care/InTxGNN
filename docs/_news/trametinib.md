@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>24 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (29)
+
+### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
+
+---
+
+### [Silvia Martín Lluesma։ Reduced IL-2 Intensity and Outcomes in Tumor-Infiltrating Lymphocyte Therapy for Metastatic Melanoma](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+---
+
+### [Francisca Kartono on NCCN Recognition of Merlin CP-GEP in Cutaneous Melanoma Guidelines - SkylineDx BV](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQ2ZlM1Z2VWZ0RU5ucGlXSzFZZDM0dmc4UmpXUTlDTHp5S0hSbWdTVi0xdmZ5NnJSc293UjFNU0xtRlFCOE9IUWlmWHRQODB2TWo4QnNQYjhteEs5NnBtZU9KUTNFMkRwNDdsNWVSbU5IOGM?oc=5)
+
+---
+
+### [Four signs a mole could be melanoma – and when to see a doctor - NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTk2VkNJOTNHaDcyVFctVUhGNTJUaHJWclVhWEF5N1Z2X2xKLWNlVFh3VWs3eEc4UDJiZHlZLXRhTThSZzNEaWwxTUVyVjN5aW5vSExMMU1rbmkwYWJzT2dVamlTSjRHN2R0Sy0wVnhoa0F2eWhUcDBEVHpmNm13MzgyY3JYaW12VVZ2NlgyNURsakpkTTI3ZmI1akYyeXVodW1uN2JYWnEyd3dZR0tCbzktMXk5LXA0OUlJVzJybEFjQjZFQzlEQ3Fn?oc=5) · [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [In mice, melanoma cells borrowed mitochondrial DNA from healthy cells and became faster-growing and more invasive - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXh4TGpUT0R6RWdpam5EVU1TSmZHY0cwMGxoUU12aGF2X2pQdkVlUDB3eklDTlVKRGE0ZEhqak1FVVlNYlQ4UlNEZWlhTjBLTmxDbVlpUy1iVllyNnhzQ016SG0tRHVsUjR3eXh5WG9GWmo5bGRmZllkeklicUcybjFRcWQ2Zw?oc=5)
+
+---
+
+### [Stretchy, See-Through Patch Could Fight Skin Cancer With Just Sunlight and Copper](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication; “melanoma” → original (approved) indication</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
 
 ### [US Adult Death Records Listing Melanoma Show Shifts in Death Locations](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
 
@@ -252,26 +322,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOV
 <span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGNWOXM1bUhLU1JFSldFelNTcUlqUi1YZHRIaVd1SHBueHM1NUZsdlhpSl9KVHJhMkxfWmtuOXVRNThvOWszVE5vY2F5OXN6Sm85Q0Z1LU9ZQlg3dEZxWlN5NU1Oa05FdFRLUGRYUXdaY1ZlMHY3OEJHdmNySkhaeXF6OFNNdmFHTFRXaGptbE9Gel9kRnJfQlFWWFJmZHV2eGdyX1hUdHUwaTBNWjdXcmp30gG_AUFVX3lxTE5QckZqeWJHcWswb29NcGFaeXg5Q2pJZUtkM0xQaHZ2d2ZnZUFlWXplSFgtYTlTa0MySXB1ck5KZGpoMFpjODZ3VE1oenl2WU1ZaVE3MGZKZjRXekF1d0duR0pMRGFsd1RuRDd0RGxDZFpCbUN1UmxraTR1Z3MxQ010aFpxVjBrWWszUHo4UE5aZWE2MW1DZHlJcHdBeW1fUk56UjdveGtrQjBKN1Zndk9fVkE3U0N0blkwTzlldl9r?oc=5)
-
----
-
-### [Q&A: Where Skin Cancer Prevention Falls Short, With Leigh Ann Pansch, NP - Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVpSNXdEYThTdmpXQTBWUkdDbENYczFQZlI5ZFctUWVBdS1qQmlQMkQyM19qTnNuQzBfR3B4djJ1enY4aExUM1lZRkEtdWF0YzZUSHpBNGJCU3hOOV9ITm1TWjJMUVRhNFB6NTE2bnZJb0VUZ0tBREc3TzBoVTF4SmFUUnpxRmM2eUFGYmZOSUJaemJWSkFSWm5fdHctbVhtRmthTA?oc=5)
-
-2026-11-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdVpSNXdEYThTdmpXQTBWUkdDbENYczFQZlI5ZFctUWVBdS1qQmlQMkQyM19qTnNuQzBfR3B4djJ1enY4aExUM1lZRkEtdWF0YzZUSHpBNGJCU3hOOV9ITm1TWjJMUVRhNFB6NTE2bnZJb0VUZ0tBREc3TzBoVTF4SmFUUnpxRmM2eUFGYmZOSUJaemJWSkFSWm5fdHctbVhtRmthTA?oc=5)
-
----
-
-### [Can Intismeran Autogene Plus Pembrolizumab Improve Melanoma Outcomes? - Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmVyOG5IWTdMZzFQbkd2X0ZYR1lSVG5IdTY0RkpxaFd4NUdNZ0hzeFZldUJ1c2FOS3pINUkzOGYyRC15NTMyOXg0bGJnUXJTS0paZ3E3Ym1rQk1HcEpUUV9jNEsxS2JuUlQwZklVNktrekN6bUVTUzBXSkw0eS1ncjRzdnNIc2lfT3MtLWVqLTFlNXpJTHByVnlETnBhaWVodkhr?oc=5)
 
 ---
 

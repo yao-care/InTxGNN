@@ -40,6 +40,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxak
 
 ---
 
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
 ### [Mumbai: Family alleges police mistreatment left 70-year-old man with brain stroke](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ Source: [Futurism](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4
 2026-12-12
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16LXlXQlBiWHpBSGd2NDBtUkZpWnlVT2p4YXE3ajJWZFZNNDZNQUpMbVZXN2tGSUpfLU1zbi10YXFCSW1pNzd0c1AtYXpRSEF0TGVyS2xTU3V1eVU?oc=5)
-
----
-
-### [Belgian Prime Minister resigns, adding to risk of EU budget paralysis, Ukraine support in 2027 - The Kyiv Independent](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmtRV2RwUlB0QV9Ja1o1Nl90bE5DQXZUdnRXZWhTWGJwZkVUWUhXV0xBdi1MQkszLW9OZW5NazE0QnlrX25aTFJtNF91RVBPeXlOWFNjY1c1c1hJSzhuQTFwRTNyYUhpaHNzRlAxR2UxdVdZU2ktRFJ2MUdNc3hqaFJ1SVJuTGxocmw3bEp4OGlyUWJ3M09JNVVIVE5MR3VhZW9GZGRKOHk1aTFCakJ1eE00dU53LTh5NVI1LTJB?oc=5)
-
-2026-12-12
-
-Source: [The Kyiv Independent](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmtRV2RwUlB0QV9Ja1o1Nl90bE5DQXZUdnRXZWhTWGJwZkVUWUhXV0xBdi1MQkszLW9OZW5NazE0QnlrX25aTFJtNF91RVBPeXlOWFNjY1c1c1hJSzhuQTFwRTNyYUhpaHNzRlAxR2UxdVdZU2ktRFJ2MUdNc3hqaFJ1SVJuTGxocmw3bEp4OGlyUWJ3M09JNVVIVE5MR3VhZW9GZGRKOHk1aTFCakJ1eE00dU53LTh5NVI1LTJB?oc=5)
 
 ---
 

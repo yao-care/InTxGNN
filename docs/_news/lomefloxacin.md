@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Hackensack Meridian Jersey Shore University Medical Center Now Providing Game-Changing Treatment for the Most Common Heart Valve Disease - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart valve disease</span>
+
+<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
+
+Source: [Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
+
+---
 
 ### [Heart Block Considered the Likeliest Cause of Recurrent Fainting](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHQ3NnlRbjlKdW9YbGJycFVQaXg3Rm9sbWEzS0oyRnBzTW8tQjQwVGZCMzR0dFFfYzBVZzc2YU9wSVZhUXFGb2QyeVhGU1d1bW9fRFZYVUVrRTR6WTV3eEgzX2s1MW9iQU5SeDdzVnJOc0VoS3NzZ19BbmpfMHZjbU5DazNZc3k4bklwRVBQZ2UxV0E?oc=5)
 

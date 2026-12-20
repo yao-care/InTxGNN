@@ -35,6 +35,66 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+---
+
+### [Review Finds No Significant Difference Between Malaria Strategies in Pregnancy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJBbS1ZbTd6emlkOGdsUVVpclhFZzcyUU5WeU9TOE92M3duUHpiMFQxdUhKVmljN0Y0UDJmd1JSeW83M3UtSG4waXB5MEZKSlBjaVFlM19ZekFOVjdMOFpES1BBWnZWN3JxSDNGZGpKTHNGV1NyVmxUcFFDMFNyRXZqSkN0akc1ZmpmS29BSnp1eGhzVkNHa25uQWdoaDFfWXZKWU1B?oc=5)
+
+2026-12-20 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJBbS1ZbTd6emlkOGdsUVVpclhFZzcyUU5WeU9TOE92M3duUHpiMFQxdUhKVmljN0Y0UDJmd1JSeW83M3UtSG4waXB5MEZKSlBjaVFlM19ZekFOVjdMOFpES1BBWnZWN3JxSDNGZGpKTHNGV1NyVmxUcFFDMFNyRXZqSkN0akc1ZmpmS29BSnp1eGhzVkNHa25uQWdoaDFfWXZKWU1B?oc=5)
+
+---
+
+### [AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
+
+---
+
+### [Post 3 cerebral malaria deaths in 3 weeks, East Singhbhum cracks down on quacks - The Times of India](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcjdqVmdQYk1KbkxibTBoRmRjVVZSc1gydWlsRmZ5anNDc0ZVQVgtd3ZMVmdiSGhiSVB1emlCbzJXTUFNMUxIM3diVUdmZzh1bnlkRzQ0ai14OXUxamNhY3JCV1dWZGFMUWtBelVlNnROTlJwbjRRdTUyX19vSTl1SzU5STV1d0gySWwtWVhXMlBXNmJlWkRkbzZjVkNqVl84cGZpTjhwS0w1cjBKSXBiUG1vY2FfNWZVLU1ZbVpENEI1SkxGZjNQRHdKX1pQMmpodl8xTFFhcWd0Uk1QSUo1VFdjempfRVnSAewBQVVfeXFMTXRSaFVZeklQMDlZSEtjZ0hqU3FSQmJWMHNLVTYzSnlaQzFDcGhWRnlGUGt3UUZDNmVTYlhaRThyM2h4bDJaaTZtRnhjYVhXZ2lEaVlsdHJDYVQ0dW5lR2ZtUWZvZ0xrbW1RRmU4NWtoekFHZFJ4TnRQanVxc3YtVjExRnhybXl5OTBrT0dqOG9valhBcUQxeWg5Ry1maUUwTVQ5Y2t0U3FmQ0p4ZnZGTlNLVXE3MGxXYmthY0dKbFdTRUt3cUU3Y0dyY1FGV3FITmg5TWJxd1RfNlVIRHZmQlVNRHdLMXFPb1NST2k?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcjdqVmdQYk1KbkxibTBoRmRjVVZSc1gydWlsRmZ5anNDc0ZVQVgtd3ZMVmdiSGhiSVB1emlCbzJXTUFNMUxIM3diVUdmZzh1bnlkRzQ0ai14OXUxamNhY3JCV1dWZGFMUWtBelVlNnROTlJwbjRRdTUyX19vSTl1SzU5STV1d0gySWwtWVhXMlBXNmJlWkRkbzZjVkNqVl84cGZpTjhwS0w1cjBKSXBiUG1vY2FfNWZVLU1ZbVpENEI1SkxGZjNQRHdKX1pQMmpodl8xTFFhcWd0Uk1QSUo1VFdjempfRVnSAewBQVVfeXFMTXRSaFVZeklQMDlZSEtjZ0hqU3FSQmJWMHNLVTYzSnlaQzFDcGhWRnlGUGt3UUZDNmVTYlhaRThyM2h4bDJaaTZtRnhjYVhXZ2lEaVlsdHJDYVQ0dW5lR2ZtUWZvZ0xrbW1RRmU4NWtoekFHZFJ4TnRQanVxc3YtVjExRnhybXl5OTBrT0dqOG9valhBcUQxeWg5Ry1maUUwTVQ5Y2t0U3FmQ0p4ZnZGTlNLVXE3MGxXYmthY0dKbFdTRUt3cUU3Y0dyY1FGV3FITmg5TWJxd1RfNlVIRHZmQlVNRHdLMXFPb1NST2k?oc=5)
+
+---
+
+### [Malaria Drugs Drop from ₦3,000 To ₦581 As Government Expands Healthcare Access - - TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+---
+
+### [Zimbabwe’s Malaria Deaths Rose More Than Sixfold: Can Faster Emergency Care Close The Rural Healthcare Gap?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Devdiscourse](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+---
+
 ### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
 
 2026-12-19 <span class="news-indication-tag">atrial fibrillation</span>
@@ -42,6 +102,46 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
+
+### [Malaria cases on the rise in Raja County, says Commissioner - Eye Radio](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUklybGN0T0lSeTF4NXhQQ09pNkpIeDY4SXhkMXU0RDU3azdfdC1xNTNOdUM1OVBaRjFUdWlKTUpYN1NnSDVCUUtZNHVXVlpPU0tvZnVWdXJUYzVHbDBkdnRISG5HU3BMdElfanFVUlZ3WGVsLVVhWVlIYkh1SFlaUlFLRXUzSUnSAYwBQVVfeXFMT21CUGl5b0R5M1pSNDZ4dTAzZ0ZpSW1pQm15Y0p6SkZPVWZLd1hqdVFGd0FqZThrYTZQUHowejZfazgzU2hHT2lKdzlNUjJ2Zm5QT21sZjEtZTF2aXM5OTJqM2Z1MTNHczFYaEhuZ05qSUxqYVZNdjE4MnNIWnE5YkVUeGszbk5XeERqTWk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Eye Radio](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUklybGN0T0lSeTF4NXhQQ09pNkpIeDY4SXhkMXU0RDU3azdfdC1xNTNOdUM1OVBaRjFUdWlKTUpYN1NnSDVCUUtZNHVXVlpPU0tvZnVWdXJUYzVHbDBkdnRISG5HU3BMdElfanFVUlZ3WGVsLVVhWVlIYkh1SFlaUlFLRXUzSUnSAYwBQVVfeXFMT21CUGl5b0R5M1pSNDZ4dTAzZ0ZpSW1pQm15Y0p6SkZPVWZLd1hqdVFGd0FqZThrYTZQUHowejZfazgzU2hHT2lKdzlNUjJ2Zm5QT21sZjEtZTF2aXM5OTJqM2Z1MTNHczFYaEhuZ05qSUxqYVZNdjE4MnNIWnE5YkVUeGszbk5XeERqTWk?oc=5)
+
+---
+
+### [US$500k boost in malaria response](https://news.google.com/rss/articles/CBMickFVX3lxTFB4MkdSU2JDZU1pcTdDRE53ZFZtSkI0YnFiamlOYUJyUXFjRmJzZjBNbWw5OEVCYkt4aU9mX0xWVVRaVTZOSmZ2NS1kWlBRYjhZTTlGRUVNdkJ2OWpIMUtSQms0TzVHLUU3VjUxWURsOTJFZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMickFVX3lxTFB4MkdSU2JDZU1pcTdDRE53ZFZtSkI0YnFiamlOYUJyUXFjRmJzZjBNbWw5OEVCYkt4aU9mX0xWVVRaVTZOSmZ2NS1kWlBRYjhZTTlGRUVNdkJ2OWpIMUtSQms0TzVHLUU3VjUxWURsOTJFZw?oc=5)
+
+---
+
+### [How did Leslie Leiserowitz’s crystal research contribute to malaria drug research?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDkzcTNoTGpxclFOVF9oeDVZQXJDWHdtbFN3WDhXSENPdHhXYXBSMWgzbmI2YlJ5ckFzQVNaeWhQd2V2ZWRQWmFEOWl4R2FnakdtdFhpeGh1Y0R5ckZlV2tCUzNqYWVCNmpoa0QyanhkTEprd3JwTEFMdUYtbVJnOXRzOEd5QnRXUmpDZjRmNHhoTWlrWEItb1RrT21sWHVTOWl2c0dCXzJ4blNkS2FLeHV0bGQ5SVRY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDkzcTNoTGpxclFOVF9oeDVZQXJDWHdtbFN3WDhXSENPdHhXYXBSMWgzbmI2YlJ5ckFzQVNaeWhQd2V2ZWRQWmFEOWl4R2FnakdtdFhpeGh1Y0R5ckZlV2tCUzNqYWVCNmpoa0QyanhkTEprd3JwTEFMdUYtbVJnOXRzOEd5QnRXUmpDZjRmNHhoTWlrWEItb1RrT21sWHVTOWl2c0dCXzJ4blNkS2FLeHV0bGQ5SVRY?oc=5)
+
+---
+
+### [How has Meir Lahav’s research on crystal growth been applied to ice formation and malaria research?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOenM3MmtuV2IwQmEzelhTMVJoc3JlcDdJT2tKVW5ZWlFnbkdPZ1g3WDg2dG9vOEdqN28xT3B5a0hnaFRISFBCMmd4VFFHOFh1OUhfTmg3ZWt1c0RIaUVpVmd5TllkVXFPVEhPd0ZsRzVxWWRnTXJ1YlhqRG8zMUpiU0hDc08wVDlrZ2xSNEtvOC1nbTJsWmVCZHAtWkJubE9wMkV0cWRoUlBIT1ZhZFZjQjNLN0o0TXVUaUs1TXcyZDlrU0Myb2xNalVMNjdLbUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMizwFBVV95cUxOenM3MmtuV2IwQmEzelhTMVJoc3JlcDdJT2tKVW5ZWlFnbkdPZ1g3WDg2dG9vOEdqN28xT3B5a0hnaFRISFBCMmd4VFFHOFh1OUhfTmg3ZWt1c0RIaUVpVmd5TllkVXFPVEhPd0ZsRzVxWWRnTXJ1YlhqRG8zMUpiU0hDc08wVDlrZ2xSNEtvOC1nbTJsWmVCZHAtWkJubE9wMkV0cWRoUlBIT1ZhZFZjQjNLN0o0TXVUaUs1TXcyZDlrU0Myb2xNalVMNjdLbUE?oc=5)
 
 ---
 
@@ -232,16 +332,6 @@ Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTTR4RXhIY0RrVW5jbTRnS2daUmJQcEJLaHRzTWptOTBwdDFOV1l0UlN0eFNrU3Vpd0RhS3VpS2c0RWlhSkZsQlVCb0c4cVAyeDBZcy00Z3gzcFNQdE96aVViLXdLUmZJY0hEaXNXblZHVXQ3R1NJMWZGMGtVT0JyMzkxWF9IR3pjZm9JNzBtaTRmcDRtVlAtV3REcFR4Yi1ZYXRCX016NmRYczlxQU42ckxKSmRNUXFGMml6THcyZzJ4LW5WNTk1YVlSVQ?oc=5)
-
----
-
-### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
 
 ---
 
@@ -442,96 +532,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [DNE Africa](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wLTRzZHdkR2xTb3ppMDA3NFpVc21kWlBlUldSLXRkb2JNdEFWVWdPNXhZY2NzTkhmV1ZMYjZQanRLWkRDdmMzc29yWGFMR0dPUFYya1VEY2lIT3ZqbXB2Qm9sTUJOTTQ?oc=5)
-
----
-
-### [Malaria vaccine roll-out: independent review finds strong uptake of new vaccine across Africa - Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Gavi, the Vaccine Alliance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnZzaURJOTdYOFAxNWw1Q2YxcXROSWV6blkzZ1RGbXN5bjV5QlF0S3NTdU9kUFFnYmJ5aWhDV29MVVZseW9XU2Q3bkNYVEZWaWNQcHBxN1IxdXpFeU5PanQ1QW9ITTZKcko1dURteEdDTm9URVN0Zk94ZnZERzJnMktzalRLZnVhdDlYWUpQZVpZMk4wNDdNempxQ1VDaXJia05vWllVdw?oc=5)
-
----
-
-### [For 74,000 years, malaria shaped where early humans could live in Africa. A study in Science Advances mapped how their settlements shifted around it - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMilwJBVV95cUxNUW1LMmIyXzhzMmpMeE9QYUoxNGV3c1dTQThrOXA4aEpWSDdUbm5Ma1FrOXNISHBXU1RpdmN4SGY1MEEwdlJ5bFJDa1RTTkhBeWM2NFBJRk5UZWlJdmJDWjUwc3p2cWhMejlIVXBPTEV6S2F2SW9VR1hpa3J2OGZCTDkxZURkbkZkZ1ZpRjFvaThVQXdaUVBsQWNid01aVUYyckNGVUUzb25wckJkcTQ0Wnd0OFVqSDU2OVRLU1VPbTFfOFJOb3dIVHQ2LVhfWWUzMDdYMnkzbGRkYl9oVVBWS1BmcGs3RGtGeTAwc2JGQnhZNjhaSnRwazd4cXlXc2VtVWxLT2h6bUpIWlpwT2dybmNsNUZyeVU?oc=5)
-
----
-
-### [Malaria After Africa Travel Sends 3 Vietnamese Men to Hanoi Hospital After Local Care Fails - Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE5lUkZyZnRoRU5DYTNEc3A4dUI0bnI1UHROWUpLaG9vNGcyNUdDaWNua0thVlQwUHlDUUt4VV90RWM1SjlfS2lNZl9LeEJHSm1XLUxpWUpwX3FVUnBtb0paVzFnTDE4a0FPa1dlZ21ZRlpjNkt4SndyOUlEcUFBeTFxMU40aXpqQVJRM3hKOUFsT2FHWk1rUDdJMEZHQ0lBVlBnbWkxWUVBbUlKYzR4T29ieEJIamIydldtUDBWM0pOV05McjM3NlI1YnZPRHRqQzFKNm43UTQ?oc=5)
-
----
-
-### [Climate change can reshape malaria risks across the Asia Pacific](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
-
----
-
-### [Three people contracted malaria after returning from Africa, one case becoming severe.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
-
----
-
-### [Three people returning from Tanzania contracted malaria, one case of which had progressed to a malignant form.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
-
----
-
-### [Malaria prevention drug can clear common sexually transmitted infections in 28 days - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzAwQ0dLdEhLbVVnOUJVNk1qN2ZwR3pWQlo5d0lPQ0FkYnZ1R0JOYWNaVldtWjhOYm5pQTFJUURoZkRENkNxZlRXQ2N1czRlS0RFU2szRGZLaC1ycXRJQ1VUbEpuRWRBQmJwRDNmNHcxTEdPbW1UemVtUGdpcnM0enN0di1CWFJFTkhucg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzAwQ0dLdEhLbVVnOUJVNk1qN2ZwR3pWQlo5d0lPQ0FkYnZ1R0JOYWNaVldtWjhOYm5pQTFJUURoZkRENkNxZlRXQ2N1czRlS0RFU2szRGZLaC1ycXRJQ1VUbEpuRWRBQmJwRDNmNHcxTEdPbW1UemVtUGdpcnM0enN0di1CWFJFTkhucg?oc=5)
-
----
-
-### [Ending malaria: Major scientific advances help reduce deaths but implementation is uneven](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
-
-2026-11-30 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Scroll.in](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
-
----
-
-### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
 
 ---
 
