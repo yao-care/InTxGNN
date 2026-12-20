@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ceritinib News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → original (approved) indication; “lung cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+---
 
 ### [Bruno Hochhegger: Only 1 in 6 Older Lung Cancer Patients Completes Recommended CT Follow-Up](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbThLOXVycXB2MHctcTR2czlBcFJRUFk4OU5IdFlBNl81N0NsSnJVMjQwSjJqMXNhZHpLRFA1eGJJdEpIbm1rWWFIaWhBbkZoTW52RFE4SlZDbGxnd2lMNEp4LTZfN0xNZTBVYklIVE0?oc=5)
 
@@ -140,6 +150,16 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmdV
 <span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb292amJyNTU2dC1yT3ZnWW9zaFpxWVk4b29YRHJGZjNOQVdtV0tpLWJxLVNDclItSzdOemMtZGl4bk9fRkJSNS1TTGVQYXUxU0lmT2p1RFBwdTlUa3hwdjZ2bzgwaFFrYTRScFNqa3pTNnhTMkRHYlZlNTc5bS1yS0hOY1ItcVBxa2h1anQwMnBXRWxCTEx3WnhR?oc=5)
+
+---
+
+### [Smoking history shapes which mutations drive lung cancer growth](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzlJRE9rS2VocTNjOHBid01jeTB3bmFnVUJ4RjlLWDR0d3NaYVNiNDc2OUVPV0cwS1J2LVFfaXR5VVJPSWR5bFozeUczaU92cjZMa0pncHI2OFpBTnVER3Y4aHYtdWRLbXdCOWJYTFJRc0lEeXlXa1diQTlXczg4N0pzTlhPTjM4d2RwaEFDV3Z5SzNxLWxYNlh4UWxqZ2xWYzdrVFBjczM4X1ZPVG1GUA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzlJRE9rS2VocTNjOHBid01jeTB3bmFnVUJ4RjlLWDR0d3NaYVNiNDc2OUVPV0cwS1J2LVFfaXR5VVJPSWR5bFozeUczaU92cjZMa0pncHI2OFpBTnVER3Y4aHYtdWRLbXdCOWJYTFJRc0lEeXlXa1diQTlXczg4N0pzTlhPTjM4d2RwaEFDV3Z5SzNxLWxYNlh4UWxqZ2xWYzdrVFBjczM4X1ZPVG1GUA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFLSDdtWmtfS
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPRHlUZ19jTmszVG9DM1ZFMEkwQjMwdTlYWFQ0ZmpjZUxSUzFlLXo5NnpaUFZEUnd1X0NJTkt5VGt5MUpMWmVGdWY3VGpDLXdPT0NOLUpiTHdUUUczR1JOd1F1Ukd5YmxCeDhxNkpnMWM0LWVfbTk0S2JrUFJNY1V6RWZYejFKQ2puYV9LbDVzbkVjT3N5dTFBLWZPY2YybFl6WkN6TTBfc0EyLVRRNzlYMzlZMkdxU2pULV93MDlNUk5vUjcxSHljdjNXV2V5eEs1SzhoUDV1UENmOS1vRFQ4X2VXRmFja1BJVG83cXJORUxzM19UVDVVRlUyOENmNnRZUlg5ZkkyRlpBazMwX1d3STNXNWtsc1dfLWFLWERLc3dYSXoxWXgwX0lOeEZYZzBDbV92aFFvZEVrT0FI0gHCAkFVX3lxTE10WVNuX29KWGd3ajZZeWwtcUx0TVhqLUJCcFF5ZHpPeDZ0VHUxMHd4TkZ4dkNpdkJoZU5BSGNmVWVOaXlLRW5KTlRLd2ZXUGwyTlZTdDJMV2pXZjVUZTlFMV9yUXVEYTRRY3hQMzhUbWNFdGlrN2JIaWtCWVJGcVZ5UTFMWkVQXzVWc0tyb05SWFJTWm4wRUVkZFlvNFFxRUphMWZ4TEx1dVlNUVg4dmVpOXRQT0FPMVNyN1dseEZ6elFoU2pmNmpOZk51MGVrYWxSQm9YbWhRQUU2bjVYTWI3cmtpYUN6TFRJZzhYb0gyUDNmNExCUnBPSkxjNmlLbE4wT3NJWUtndUNaNTFwU3dpeEtTUnRSMnhQTHhvSnpLcXFMbTh0Rm9YQmZfVDNsT1g0YlFodmNTZzVPS3NBMWY2Q0E?oc=5)
-
----
-
-### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
-
----
-
-### [Lung cancer’s ‘long middle’ leaves some behind - Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Medical Republic](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5rTnh0eVZGamZ3cXFwMU9Fam5xbmZjcWhBVW1jNzl5bnB4SnJtQW9Wb2p1Wm1zR2tnbnJ1dUdfMmVJWFA0SUFZQThoekNtOHRDUmxZeDFDdWdkc2luS3NtVEo4RlE4TTdCRlpwOEZFYmUtRWpackVKMkFnT3dwODVJY1p6dnJxeUd4MUVB?oc=5)
 
 ---
 

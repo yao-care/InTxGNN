@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Doxapram?">
-<strong>Doxapram</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Doxapram</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Doxapram with the latest hea
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>angiodysplasia of stomach</li>
-<li>blue toe syndrome</li>
+<li class="indication-matched">blue toe syndrome<span class="indication-tag">📰 blue toe syndrome</span></li>
 <li>hemangioendothelioma</li>
 <li>atheroembolism of kidney</li>
 <li>neurogenic thoracic outlet syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxapram with the latest hea
 <p><a href="{{ '/drugs/doxapram/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINE
 <span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
 
 Source: [Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+---
+
+### [Blue Toe Syndrome in a Patient With Syphilis](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blue toe syndrome</span>
+
+<span class="news-basis">Link: “blue toe syndrome” → predicted indication “blue toe syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0cxcWpsa21jVXFod2JSZWZJRW95cUJmSnBYMHowd0F4ZW91N3dZR2ZvSXFsZTV3dlhWclJER0ZKN1hmbFlYRHNXOTRfVDhjSmhjd1VLQXZQUEFZSlREa1VvYVN0VnFKUlpsNWFUU0l1T3NWbTRRd1F5Tm5Uams2RGZtemN3RUxnQk1VNUhJdmRWS0pFcWJNNURHYkdzMW40UEExRQ?oc=5)
 
 ---
 

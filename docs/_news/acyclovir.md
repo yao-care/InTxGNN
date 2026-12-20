@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
 <li>sequela of COVID-19</li>
-<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
+<li>vulvovaginal candidiasis</li>
 <li>papular urticaria</li>
 <li>disease of orbital region</li>
 <li>epidemic keratoconjunctivitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
 
@@ -341,16 +341,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3V
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
-
----
-
-### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
-
-2026-11-20 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
-
-<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
 ---
 

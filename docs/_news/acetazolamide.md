@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (31)
 
 ### [Top 5 Most Read Cardiomyopathy Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUlOS1BJNVRpbHZDQW9hWlItTjM1dlByTjlWcTByQThtR0ZsUHAzeEFSOWlOQzlsU1hGaTRLSk82M1Z2VzVrOFM0VUdjeHhqcm9DeEZVTVhWSnBzM1RTWmxIQTdxQmtUdkFKTlJHZVU1ckRyNUplTUFGOGI?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1h2SFpaYm
 
 ---
 
+### [65-year-old male transported for bowel obstruction and kidney injury, Waxhaw NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzdiXzVISmk1ekludEpkODlWdGdhM3pKck8wbE1SNmVOczhQU0Rpa3R0WnRFMG5sb3dBcHhLN1RENmRMR29jNXpZS01uVFN6b1VvQjJCcUZxOGZIZDN1Z1FkeUVwa2s5RW56a3pvZ2JJYW43MDBOb2U0ZUhwSDVNRzlybzBfeW5pOXNCdklfcGhnMmctV3ZqOUVmT3EyalVacmM1dkRXZlNfM2FXcWZraUNENDhCUDd1dEVyVjBlWktOTmJ1WDRIRFVvM0hyMHQ3anFwUTBJYXY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzdiXzVISmk1ekludEpkODlWdGdhM3pKck8wbE1SNmVOczhQU0Rpa3R0WnRFMG5sb3dBcHhLN1RENmRMR29jNXpZS01uVFN6b1VvQjJCcUZxOGZIZDN1Z1FkeUVwa2s5RW56a3pvZ2JJYW43MDBOb2U0ZUhwSDVNRzlybzBfeW5pOXNCdklfcGhnMmctV3ZqOUVmT3EyalVacmM1dkRXZlNfM2FXcWZraUNENDhCUDd1dEVyVjBlWktOTmJ1WDRIRFVvM0hyMHQ3anFwUTBJYXY?oc=5)
+
+---
+
 ### [Tenaya Seeks Partners for Cardiomyopathy Gene Therapy Programs as it Shifts Focus to Small-Molecule Development](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1YwREFTTVpfdHR6NlVyRi02ODdUeURGcXFFdS1RS3h6LWVmMlFLTXE0R1VONXZYWE5wNktMZThoVm82SzRKTVhUSDlxQ1Jkd0RnbWhtanl5SkJaUmZHbkt0ZFUxaWg3Y2R4bjBua1hOZ1gtOEVfeHd6VUlIbkpGcDVyWGIwbm1MTlhodVNvWk5rYXB2SHZEcEJjazlnQ0VpWWg0YzdvcGRnMUY1dmdTZw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cardiomyopathy</span>
@@ -74,6 +84,26 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1Y
 
 ---
 
+### [Woman with abdominal pain suspected bowel obstruction en route, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+---
+
+### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+---
+
 ### [Genetic Study Maps Opposing and Shared Cardiomyopathy Risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cardiomyopathy</span>
@@ -81,6 +111,16 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3RXc1Y
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFZ4NkZhclJNZjl0azlZbDdsX09SV1ZUVjVBalpzZUxoNVlkTGtyN0V4cGJmNWh4WjY4X0tWUk9LNEFlQ2dVcVRfYThsZ3d2X202RXNxSXBDWGRuaVZBMnQydmZDNlFrNWlKRVFkX3ZRNEtBdHo1aGdhMGJnZlFPNWU0V19DNDBuZkFMZg?oc=5)
+
+---
+
+### [Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
 
 ---
 

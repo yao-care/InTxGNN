@@ -79,6 +79,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2
 
 ---
 
+### [The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
+
+---
+
 ### [Nutritionist warns people to cut back on these 4 foods to protect their heart: 'silent killers' - The News International](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbFJCZmNTT0tFcXkzdEJYRGd2OVZzWm1IYWk2a0d2bU53aXEwQkEzQXZwU1hxaG54M21ORDJTNVVXaVBYbjJiS1NTY2EyT2J2cHpwS3FtM1BXQUM5Yk9XSlN6TkhPNThmTzhsYkdKZHpNeksxY1BPb2I4QkFBVnBNRHJIenpuRzNmd0pyZ19ZZmpob3dza1R3Xy1VWmlfUTdDbnlXREt3eDdQbFFRNnFRTGNZS2pNeGtja0pSUGk0bTFPS1dfUmsxMkxwYnF0MEHSAcsBQVVfeXFMTTVUeXplUXVmSTRxb29hUEFsdHpJLURSVmZuUExXZVpOdHo5bVJqTUxJaDVMVVpTZV9IdVhNYVpsMXZUcUR1QThZeWNrWWZhM2o2SkV5Z3F0MzRhUE8xUDlNMnpUa3FDci1waHc3eTNaMlNuQ1ZpR0hGdkdJXzh5R3c3YmduLUk2YzFueWFRQ3lmSnQ0ZDU3MkVDd3pGYnRBamZnd3Ffamwxc0ljM0pmRjNuRVZUdXNuczlHSVBZcW9yMzJSek8wYmp0aU0?oc=5)
 
 2026-12-19 <span class="news-indication-tag">heart disease</span>
@@ -526,16 +536,6 @@ Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJ
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Techno-Science](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJFWFhXUWtPWENMVkZpYksxZFRGb1BlMXk1Z0cwSS13LXMtUF9seHY0WjMzcFlkX1YxZm1wQVdwUHRBSGhfaG5zLVMxTUE0bk40cjFray1BYXVNSGZoamZYMGR0eHNRbEFCcGxRRTZUTTFzUUpVdElnOFJBemg3WWYtWlNZYjR6SS1Daw?oc=5)
-
----
-
-### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">high cholesterol</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
 
 ---
 

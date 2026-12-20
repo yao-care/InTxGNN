@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voglibose. 9 predicted indications."
 permalink: /news/voglibose/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Voglibose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Voglibose?">
-<strong>Voglibose</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Voglibose</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Voglibose with the latest he
 <p><a href="{{ '/drugs/voglibose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [India's diabetes burden: Could once-weekly insulin make treatment easier? - The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+---
 
 ### [12 Million People Could Be Living With Type 1 Diabetes By 2049 - Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Watermen asked to report storm-lost crab pots - Shore Daily News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGo3Q2o4Qms4LWU0VThrQlhSZlVXeUVMM3JCd1dkMGxvNnhrazV0SkNBczhGSHZmWERRN0dYdG9wcTB5TUh3Z0kxNDdMdmE5WkdZTDEzeldJdXhXMWkwUDJYRGVHTE8xLTYxcGpvOUVDTnphVmYwX1pIclVoaFFKUE9qMXdOeklqbWdJ?oc=5)
 
@@ -151,6 +151,16 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3Jpcz
 <span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NEoyZXVQNXZuLWVCazg3NmhWTjdvXzlGemhWU0ZyZnVoZXEzNllvRXlJWEpoTWcyaTZDdTBhUzJGYklLVHUwZ19CUTdJNUt3VGduM0RjZ2VONGFlWFAw?oc=5)
+
+---
+
+### [Tyrosine-containing fungal HscA orthologues contribute to host membrane damage](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Tyrosine</span>
+
+<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
 
 ---
 

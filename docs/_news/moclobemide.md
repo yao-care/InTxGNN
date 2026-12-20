@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 
 ## Related News (50)
 
+### [Taking magnesium for better sleep and less anxiety? Science says you shouldn't](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5)
+
+---
+
 ### [5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUluQ1E4RXIwRXkzS2tLMll2ZVNiODgwRkZZUFdyUzdvbXVMWDZIRHJSa2FEQUVUc3dJN0gxWUlkanByTVVEVWYzb0hLbHVycFZmbkV3aGtpMDA4UU5XUUs1dzh3a2NxVU90SnJ6c3NCUlMyYm84YVBta0NVTUxGeXY5clJRaEhjMnNsUUp1WTJDbjZ1bXNFT1VrbTItSkloRWpVQUs2SE5BVkZHZ1ZBMjBn?oc=5)
 
 2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -523,16 +533,6 @@ Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Is uncertainty on the rise or are we getting bad at tolerating it? - Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTV0a1k2LXNMQUwzQjlwd0p1NTBrenV1QzVFaVFXUjhwYVB6Mm1uT2VFYWdWeXc1OUVCX1J0cS1WMGVhZWw1dUt6R1o2OTNGMXZmY0tkUDBTclU4R2g1RkZIRUNvSGxpZGNLMVV1dTRLSGZCN1Z5c2gySVoyTkFBQ3ZiQ1hWVUtDUlJDTDktSkJQaGYyNUhFREg2Yk5MYUo4Y1NwRFZVTzZqb05kRWtSdFFrS240dk4tc19KWHI1bEM1bnA5?oc=5)
 
 ---
 

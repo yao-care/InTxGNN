@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
 
 ### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
+
+---
+
+### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
 
 ---
 
@@ -166,6 +176,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnNPVnBmTUxhe
 <span class="news-basis">Link: “natalizumab” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
+
+---
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5)
 
 ---
 

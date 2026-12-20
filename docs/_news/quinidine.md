@@ -245,6 +245,16 @@ Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLS
 
 ---
 
+### [Bhutan certified malaria-free by WHO - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
+
+---
+
 ### [Malaria Successes Show Signs of Stalling](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZfTEs0ams3Wl9BVzhGOXdmY2RWU3gwQ3FGN2ozU2h2R0l0NHFDV0tHbmYwTU5pazJSR2ZpMkFpTkx4SUliR2Z6RzJNOVBmeTZTRVJ1TDE4bXQzQjZjVEExbldCMTFWVDFMMlYxUEdMQWpoOWtlSkVobjR2WnlFVklIMzEwLWFmeXhGTm0?oc=5)
 
 2026-12-15 <span class="news-indication-tag">malaria</span>
@@ -522,16 +532,6 @@ Source: [Scroll.in](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzR
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
----
-
-### [Five-year trends in Malaria prevalence, Plasmodium species distribution, demographic patterns, and seasonal variation at Yejube health center, Baso Liben district, East Gojjam zone, Ethiopia, 2020-2024: Implications for Malaria elimination - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5)
 
 ---
 

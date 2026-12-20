@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "NSCLC (non-small cell lung carcinoma) News"
+title: "lung cancer (non-small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (non-small cell lung carcinoma). 13 articles, 9 related drugs."
+description: "Health news about lung cancer (non-small cell lung carcinoma). 14 articles, 9 related drugs."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# NSCLC (non-small cell lung carcinoma) News
+# lung cancer (non-small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about NSCLC (non-small cell lung carcinoma)?">
-<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>13 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about lung cancer (non-small cell lung carcinoma)?">
+<strong>lung cancer (non-small cell lung carcinoma)</strong> currently has <strong>14 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “NSCLC” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+2026-12-20
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+---
 
 ### [Michael Burns: Phase 1 Results For Telisotuzumab Adizutecan in NSCLC](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZakRIZHNDN1U5bEJSeVA3QU54RHhwMXRjU3Fnc1M0M0ZBdmtDYTFsWGUyRElfa296VjhmbW5IMEVKUXl3TXhZWTluUWNmZXE3dDc3QWtSV1BoQnUyX2xZREpQWG1VRUdSa3E4TkY5d0dpblZOR2U3dmVR?oc=5)
 

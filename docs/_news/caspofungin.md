@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caspofungin. 1 predicted indications."
 permalink: /news/caspofungin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Caspofungin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Caspofungin?">
-<strong>Caspofungin</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Caspofungin</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Caspofungin with the latest 
 <p><a href="{{ '/drugs/caspofungin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Candida auris Persisted as Greek Hospital Candidemia Shifted Beyond ICUs](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">candidemia</span>
+
+<span class="news-basis">Link: “candidemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+---
+
+### [Small PICU Study Links Low Lymphocyte Percentages to Candidemia Deaths](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">candidemia</span>
+
+<span class="news-basis">Link: “candidemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+---
 
 ### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
 
@@ -82,16 +102,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “invasive candidiasis” → original (approved) indication; “candidiasis” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
----
-
-### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
-
-2026-11-20 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
-
-<span class="news-basis">Link: “candidiasis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
 ---
 

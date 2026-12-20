@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>48 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>49 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+---
+
+### [Stomach cancer risk linked to obesity? What new research reveals](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
 
 ---
 

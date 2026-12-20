@@ -3,9 +3,9 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 14 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 15 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [India's diabetes burden: Could once-weekly insulin make treatment easier? - The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+2026-12-18
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+---
 
 ### [12 Million People Could Be Living With Type 1 Diabetes By 2049 - Yahoo Health](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmlZZXNUNDU1bThCNGxKWjFHQnp5aUJTU3kwbnAyR3ZSbkNCWUpWaGQzdHVwLWZCZFJwVGZDSjVCc1hsY1I4dHVvLVF2RHRBQnN0WHp3VXM2cy1ZN2FlOXBadFFwaVVIeEs5UVNESDk2UUV3Q3dGUkhSekxhdUFNRHB6U2wtZzVHVEdmTzNQM1g5UE16Qm0tNlNXajRDMFlUWFptUDlGSmdhRHR6REVXQXI5TDBoSUNyWEtEcGh2Nmo2eHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">gum disease</span>
+
+<span class="news-basis">Link: “gum disease” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5)
 
 ---
 

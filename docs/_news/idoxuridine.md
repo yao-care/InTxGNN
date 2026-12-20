@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idoxuridine. 10 predicted indications."
 permalink: /news/idoxuridine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Idoxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Idoxuridine?">
-<strong>Idoxuridine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Idoxuridine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
+<li>vulvovaginal candidiasis</li>
 <li>vaginitis (disease)</li>
 <li>trichomonal vulvovaginitis</li>
 <li>vulvitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <p><a href="{{ '/drugs/idoxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
 
@@ -71,16 +71,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXVvcENq
 <span class="news-basis">Link: “bacterial vaginosis” → predicted indication “bacterial vaginosis” (L5)</span>
 
 Source: [MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
-
----
-
-### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
-
-2026-11-20 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
-
-<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
 ---
 

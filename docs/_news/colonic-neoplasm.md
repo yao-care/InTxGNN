@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colorectal cancer (colonic neoplasm) News"
+title: "bowel cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colorectal cancer (colonic neoplasm). 32 articles, 8 related drugs."
+description: "Health news about bowel cancer (colonic neoplasm). 35 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# colorectal cancer (colonic neoplasm) News
+# bowel cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colorectal cancer (colonic neoplasm)?">
-<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>32 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about bowel cancer (colonic neoplasm)?">
+<strong>bowel cancer (colonic neoplasm)</strong> currently has <strong>35 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colorectal cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bowel cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “colorectal cancer” a
 </ul>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Bowel cancer leaves patient bedridden as family struggles financially [WATCH] - NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+2026-12-20
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+---
 
 ### [Colorectal cancer deaths among younger adults represent a much larger share of lost earnings, ACS analysis finds - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
 
@@ -59,6 +67,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzV
 2026-12-19
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+
+---
+
+### [Two or three children diagnosed with colorectal cancer; doctor points out common habits.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
+
+2026-12-19
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
 
 ---
 
@@ -99,6 +115,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdF
 2026-12-18
 
 Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
+
+---
+
+### [I dismissed my bloating... it turned out to be stage four bowel cancer - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
+
+2026-12-18
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
 
 ---
 

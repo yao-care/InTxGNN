@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
 
@@ -77,6 +77,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck9UTWdKak92bTdzeHlra2NtQ3pqVHlfalJXdnhnaU1CYnEwZUVwdTkxdlE5bkJlT3gtVmpZcFNac1pYalp4Um5VVFZyMV92YkZmUlgxTkFZUklXX0hpUVZWLU8zSV8wNjRUbFZNdmJJcGZ6QURFVjRnM1pFSWZ5cHlEVFRFb19KYmhieEhmLW9mdExzQloxYU13eWx5WDlaS2FMOWlpOFZ4b3czYi1lSFdJM2k5a1hSODI4?oc=5)
+
+---
+
+### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
 
 ---
 

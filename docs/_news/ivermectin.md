@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
+<li>vulvovaginal candidiasis</li>
 <li>esophageal candidiasis</li>
 <li class="indication-matched">anogenital human papillomavirus infection<span class="indication-tag">📰 genital warts</span></li>
 <li class="indication-matched">vulvovaginitis<span class="indication-tag">📰 vaginitis</span></li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Candida auris Persisted as Greek Hospital Candidemia Shifted Beyond ICUs](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">candidemia</span>
+
+<span class="news-basis">Link: “candidemia” → predicted indication “candidiasis, invasive” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+---
+
+### [Small PICU Study Links Low Lymphocyte Percentages to Candidemia Deaths](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">candidemia</span>
+
+<span class="news-basis">Link: “candidemia” → predicted indication “candidiasis, invasive” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+---
 
 ### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
 
@@ -70,16 +90,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxnMX
 <span class="news-basis">Link: “invasive candidiasis” → predicted indication “candidiasis, invasive” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
----
-
-### [Antifungal Susceptibility Pattern of Candida Species Causing Vulvovaginal Candidiasis: A Single-Center Study](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
-
-2026-11-20 <span class="news-indication-tag">vulvovaginal candidiasis</span> <span class="news-indication-tag">candidiasis</span>
-
-<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZE5FbkNJRk5pWC1jQWxYU1NmSlNlOU42X0pYaU5wSk1tVTdYMDdOZWM2Unl5QTZVdTRGVFRpQnhkQTA4OFpTcmtVWkF4cVNTTV93Vm1YeHpLSXh3RF9ZTkdPWHJMWnItTENiZTZlNHduSkdteGd6RHViTWVnbU54ajZyUG5KRkY3MlFHTmFmNVZkYkd1RlFEYkJFRlJidkhPQm1QdHNPaldmYUtfcEotbkp6X3VyZVB5bE5ndkphUExUTTEzMGx4Vm9TYkZPWU9HaWpwOXczek9TWlZXa3c4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,17 +42,7 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
-
-### [Postmenopausal brain may be different than we think, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMickFVX3lxTFBHVmlaQVNCSGhPaG5tRzhSVFhDbG54SEg2S1dVazV4RlBfS1VsRGgxb25FV1Ewajc3NFgySGM1OUVHTmxrVDMyTG1xN2JzMGVlSHptbkIwdmlwYi02ZjVoNm5DMHA1dzdhb2IybThUOGUxZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">early menopause</span>
-
-<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMickFVX3lxTFBHVmlaQVNCSGhPaG5tRzhSVFhDbG54SEg2S1dVazV4RlBfS1VsRGgxb25FV1Ewajc3NFgySGM1OUVHTmxrVDMyTG1xN2JzMGVlSHptbkIwdmlwYi02ZjVoNm5DMHA1dzdhb2IybThUOGUxZw?oc=5)
-
----
+## Related News (2)
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

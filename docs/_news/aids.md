@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 49 articles, 12 related drugs."
+description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>49 news articles</strong> and 12 related drugs.
+<strong>aids</strong> currently has <strong>50 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
 
@@ -126,6 +126,14 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 2026-12-16
 
 Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
+
+---
+
+### [History and Hope: HIV in America](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZE5wdXhIUTNQbjVzdDRyZ0laWWRiZ2R3b0l4MGpOZ1U5Qlk1YWFzODZoWjNDYjJaUm1OV0lJZlh3d1hUckhUOF9sb09hQWVydGdmT2p5bEtJMkJBWF9sSFBlQUxCNVdxa0puc0xsOVJVZm8?oc=5)
+
+2026-12-15
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZE5wdXhIUTNQbjVzdDRyZ0laWWRiZ2R3b0l4MGpOZ1U5Qlk1YWFzODZoWjNDYjJaUm1OV0lJZlh3d1hUckhUOF9sb09hQWVydGdmT2p5bEtJMkJBWF9sSFBlQUxCNVdxa0puc0xsOVJVZm8?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "wheezing (asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 21 articles, 2 related drugs."
+description: "Health news about wheezing (asthma). 22 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # wheezing (asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>wheezing (asthma)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-18
 
 Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck9UTWdKak92bTdzeHlra2NtQ3pqVHlfalJXdnhnaU1CYnEwZUVwdTkxdlE5bkJlT3gtVmpZcFNac1pYalp4Um5VVFZyMV92YkZmUlgxTkFZUklXX0hpUVZWLU8zSV8wNjRUbFZNdmJJcGZ6QURFVjRnM1pFSWZ5cHlEVFRFb19KYmhieEhmLW9mdExzQloxYU13eWx5WDlaS2FMOWlpOFZ4b3czYi1lSFdJM2k5a1hSODI4?oc=5)
+
+---
+
+### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
+
+2026-12-18
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
 
 ---
 

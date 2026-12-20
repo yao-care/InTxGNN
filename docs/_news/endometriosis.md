@@ -3,9 +3,9 @@ layout: default
 title: "endometriosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endometriosis. 6 articles, 4 related drugs."
+description: "Health news about endometriosis. 7 articles, 4 related drugs."
 permalink: /news/endometriosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # endometriosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about endometriosis?">
-<strong>endometriosis</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<strong>endometriosis</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “endometriosis” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
@@ -63,6 +63,14 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0thRWlCS1BG
 2026-12-16
 
 Source: [Nonstop Local News](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZVlrdVlTYkdYeElUSkdPLWxJR0h1cW54bVFVTVZmcHVxVGVSRUhmRVNDUmJKcnhwZ3JaM3F3THNvVE9hS0tIQllqQUU3b0lzTnQ2WE9NSVI3bWdJbkhFSzhpQWFGdXE4ZVFtUGRhTzdjNUR3bHNRU3V5Y0pxT0EyTURRcmdKdml0Zm9jbkJSajNnTC04cjJ6am5OWDd3YktENzBISGl1czFzTTREMGtEd0FTSEFGUEpvVTNNM1hMdlI3Y1FGb3dyVzJMX3FfNDFmMUEtVmZBN3FVLUpVRk1iYUY2bTZVSTlDOXduUE1KS29uWGNQV0VSVVRtTzBSZWtibF8zVEgyczVsa2FvVzJkS3hVWQ?oc=5)
+
+---
+
+### [Endometriosis affects 1 in 10 women – and its effects go far beyond the reproductive system - The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3hVNVZfSlBvQXhDMzU2OXZYSF9ZMHlpMWtZUml3YzFNYmlRQzhZWDZPamczYUZucm5XZXN3S2ZPTHZXU3J0UTVkMmFWTElrT0FhYTQzaEJ6ZlhaRVZfZ1pkLV9IczZaYmtDTnNPUmo3NjlOdHc4NTZoMkJvQTZoS3dfdDRmQWpUUGFLQV9jNlJOcGhUeExOQW5oeUkzTkRyZFNXd0lhTVM1VnFMd3ZhT241TDh5cGZYSWpJNGptRGtCZw?oc=5)
+
+2026-12-16
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY3hVNVZfSlBvQXhDMzU2OXZYSF9ZMHlpMWtZUml3YzFNYmlRQzhZWDZPamczYUZucm5XZXN3S2ZPTHZXU3J0UTVkMmFWTElrT0FhYTQzaEJ6ZlhaRVZfZ1pkLV9IczZaYmtDTnNPUmo3NjlOdHc4NTZoMkJvQTZoS3dfdDRmQWpUUGFLQV9jNlJOcGhUeExOQW5oeUkzTkRyZFNXd0lhTVM1VnFMd3ZhT241TDh5cGZYSWpJNGptRGtCZw?oc=5)
 
 ---
 
