@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (27)
+
+### [Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
+
+---
+
+### [Nkunku double fires Leipzig past Dortmund in Bundesliga - Nagaland Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUtfLWlhd3dnaGVuY0t1ZGREWWk3SzVhTHNKVTVTOFhFZXhCVXVrX3Q5aFZVYmMweHB4ZlQ0X0p2NXJSVHVOc2RpTHl0SEszT1RGTGpISkJRN2x2N3F0VldKaXNtN0R4a0w5ZXVWaWRmUVNSdDNPR2xBN1JPbGFhVENNVHFMOW9C?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [Nagaland Post](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUtfLWlhd3dnaGVuY0t1ZGREWWk3SzVhTHNKVTVTOFhFZXhCVXVrX3Q5aFZVYmMweHB4ZlQ0X0p2NXJSVHVOc2RpTHl0SEszT1RGTGpISkJRN2x2N3F0VldKaXNtN0R4a0w5ZXVWaWRmUVNSdDNPR2xBN1JPbGFhVENNVHFMOW9C?oc=5)
+
+---
+
+### [Two Vessels Struck by Unknown Projectiles in Strait of Hormuz, Fires Reported](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHRRWGlnSm1JYndrYkg2RlgtMXhuLUZWYlh3VkpaVlJKemtGN2FvWWtHSXV4SGxLdWppc1JScUdjb1lneFZDNnhPOHBnbUdxWkpycHhR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [Kurdistan24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNHRRWGlnSm1JYndrYkg2RlgtMXhuLUZWYlh3VkpaVlJKemtGN2FvWWtHSXV4SGxLdWppc1JScUdjb1lneFZDNnhPOHBnbUdxWkpycHhR?oc=5)
+
+---
+
+### [France police arrests over 660 people and fires tear gas to control protests - News On AIR](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTVWVXZSekpHWThuaGEwVElLZjFrT0ZlYVdVQjBpR2xyTjVwbU1kMVRLVDhucTVEdDktTmhWY0hVaFJjWkQtM05FUnNoaFh0MS1qQ3RMc1FFMXBsR3l5Q25pRHk3UmJGVkdseV9wLW9jS245SkpoZjdpTVY0WmZ0N0VicVlMektNUUZBRXMwUXdnRWV5eHpjTjhXMnI5TEZFVWVmcg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTVWVXZSekpHWThuaGEwVElLZjFrT0ZlYVdVQjBpR2xyTjVwbU1kMVRLVDhucTVEdDktTmhWY0hVaFJjWkQtM05FUnNoaFh0MS1qQ3RMc1FFMXBsR3l5Q25pRHk3UmJGVkdseV9wLW9jS245SkpoZjdpTVY0WmZ0N0VicVlMektNUUZBRXMwUXdnRWV5eHpjTjhXMnI5TEZFVWVmcg?oc=5)
+
+---
+
+### [Ipswich Town fires head coach Gary O’Neil after loss against Brighton](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUxycm1HWWNYYndzbWUwMnAwb2dUbkNyOFB5QkRVME9yZG80aUo4cUdCS2NlV3JPaVM5WF80N21JdEVOd19SMHZTZ0J6YkU2SlFuRzF2akVmV05lbk11anlYamJ2UnVlRGN3bzNKR2pEY0dvWEE3M3drT3NHRDREUE9vN1RJd3BLdlpQVUJVOXJyeGZDTVhYYUtZb2ZiWXV0Q3QtUUs5YUZxcE9uSG5IN3lFWWd6MzBPRjFYMzVFZ2hUSDY2c2hteS1OMDdOVUJzczF6T0x3QUNibzFOWUFwTUItYknSAesBQVVfeXFMUEdlRjE0OTlYTkNLdGhleFV0c3p5NjNlVFhRNVV0Z2cwTzNHaGREamhyRnBnWmtvQ2VVSXhpcnRKd3pOR3pSd1JUZTMxeW1SVjAtVktxR2Uxa2V4UENoaHlDVmJOLVJkcG1GQUV0NzFaYW5uRkwyZnhfNVEybWdTbWhoZDk2dDdMODQtQjhmZ01hTGxnN0FmRndwSkswU01vRjBzbjdkMjhmazJzb2ZYTEpDRHNSQXRoeWZTVlpBNDZqLXh6SzF0aUxYLUJ3MnFzOWFINVFDdGJyOVVReGFTeVRVMGlTRXo0dHhVaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [Sportstar](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOUxycm1HWWNYYndzbWUwMnAwb2dUbkNyOFB5QkRVME9yZG80aUo4cUdCS2NlV3JPaVM5WF80N21JdEVOd19SMHZTZ0J6YkU2SlFuRzF2akVmV05lbk11anlYamJ2UnVlRGN3bzNKR2pEY0dvWEE3M3drT3NHRDREUE9vN1RJd3BLdlpQVUJVOXJyeGZDTVhYYUtZb2ZiWXV0Q3QtUUs5YUZxcE9uSG5IN3lFWWd6MzBPRjFYMzVFZ2hUSDY2c2hteS1OMDdOVUJzczF6T0x3QUNibzFOWUFwTUItYknSAesBQVVfeXFMUEdlRjE0OTlYTkNLdGhleFV0c3p5NjNlVFhRNVV0Z2cwTzNHaGREamhyRnBnWmtvQ2VVSXhpcnRKd3pOR3pSd1JUZTMxeW1SVjAtVktxR2Uxa2V4UENoaHlDVmJOLVJkcG1GQUV0NzFaYW5uRkwyZnhfNVEybWdTbWhoZDk2dDdMODQtQjhmZ01hTGxnN0FmRndwSkswU01vRjBzbjdkMjhmazJzb2ZYTEpDRHNSQXRoeWZTVlpBNDZqLXh6SzF0aUxYLUJ3MnFzOWFINVFDdGJyOVVReGFTeVRVMGlTRXo0dHhVaw?oc=5)
+
+---
+
+### [Fires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [i24NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5)
+
+---
+
+### [Three fires reported in Jhapa within two days](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TeXFZYnI3X0h5dFNQLXMwVWZoTTg2bWtWbllhVzVCZWhuUGx2YTFObGI5bnNfdTNmMmlGczFPUVQ1S1hZN25NQTQ5eVpocHRhcE1oakNtM0k?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [Khabarhub](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TeXFZYnI3X0h5dFNQLXMwVWZoTTg2bWtWbllhVzVCZWhuUGx2YTFObGI5bnNfdTNmMmlGczFPUVQ1S1hZN25NQTQ5eVpocHRhcE1oakNtM0k?oc=5)
+
+---
+
+### [NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - AP News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [AP News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5)
+
+---
+
+### [New York hospital fires doctor for unauthorised drug trials on 46 pregnant patients - The Times of India](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM3pwV0w5bFcwems3TW9NQm5hS05YcUtzUjRHZV9vY0FCVW9VdnB5TTV0Qy1kU1FVRldfQ3Bvb2d3ekdhcFo2dkoyUk90SUJqMXR0N0EtdlczUEtHRUJPWlZKR0t2bDEwNnhraDJzQ29EVTR6Q0NlLUVQN0Uyc3pLby10clcwc2x3STA2aEhYODY4dmNuT0hwUTN3X0QxZk1mYV9tTDktWFl1ZE9MdnowLUJVaWJXeWh6MVc4X2FzT09BcnE3UG5wUWtYZWFBUVZCWjNCYUhaOUlvRFcxbk4tOS1UbldFMlJSMlHSAe8BQVVfeXFMTnd5VktDc29ZMUtRVDhiZlQxUG1SZDdUSmpncFNzN3VjcFRZcDNBSDROOWNvcTFSUXB1WXZ1UU1yU1ZjWndHbnMtM0NDS1U2eFdESDkxTWFwRWhqdHVYMkVLVm5idVFkRmIzZkFObEdUMTFVT3dNX3FuaThJSnZkbmxyUVNHRHVXMGQtRTZSOUstUTRMM3A4ZlpHUzlXV3ZxU1pNUl9xc1BPbW05bHVVT3hNZnExWlRLa2Q0SHB2VzkyeHdOUlpGQW5OVUZrMUdhTUpWUDU4cXBnUlZ0UUVTMXljMGgzd2RfUUxudTNNYk0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM3pwV0w5bFcwems3TW9NQm5hS05YcUtzUjRHZV9vY0FCVW9VdnB5TTV0Qy1kU1FVRldfQ3Bvb2d3ekdhcFo2dkoyUk90SUJqMXR0N0EtdlczUEtHRUJPWlZKR0t2bDEwNnhraDJzQ29EVTR6Q0NlLUVQN0Uyc3pLby10clcwc2x3STA2aEhYODY4dmNuT0hwUTN3X0QxZk1mYV9tTDktWFl1ZE9MdnowLUJVaWJXeWh6MVc4X2FzT09BcnE3UG5wUWtYZWFBUVZCWjNCYUhaOUlvRFcxbk4tOS1UbldFMlJSMlHSAe8BQVVfeXFMTnd5VktDc29ZMUtRVDhiZlQxUG1SZDdUSmpncFNzN3VjcFRZcDNBSDROOWNvcTFSUXB1WXZ1UU1yU1ZjWndHbnMtM0NDS1U2eFdESDkxTWFwRWhqdHVYMkVLVm5idVFkRmIzZkFObEdUMTFVT3dNX3FuaThJSnZkbmxyUVNHRHVXMGQtRTZSOUstUTRMM3A4ZlpHUzlXV3ZxU1pNUl9xc1BPbW05bHVVT3hNZnExWlRLa2Q0SHB2VzkyeHdOUlpGQW5OVUZrMUdhTUpWUDU4cXBnUlZ0UUVTMXljMGgzd2RfUUxudTNNYk0?oc=5)
+
+---
+
+### [Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO - The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5)
+
+---
 
 ### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
 

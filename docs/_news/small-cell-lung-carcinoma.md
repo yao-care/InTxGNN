@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "small cell lung cancer (small cell lung carcinoma) News"
+title: "lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 50 articles, 10 related drugs."
+description: "Health news about lung cancer (small cell lung carcinoma). 50 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# small cell lung cancer (small cell lung carcinoma) News
+# lung cancer (small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about lung cancer (small cell lung carcinoma)?">
+<strong>lung cancer (small cell lung carcinoma)</strong> currently has <strong>50 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “small cell lung cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -48,11 +48,51 @@ This page brings together the latest health news about “small cell lung cancer
 
 ## Related News (50)
 
+### [Racura Oncology Expands HARNESS-1 Lung Cancer Trial Across Australia - BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
+
+2026-12-20
+
+Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
+
+---
+
+### [Molecular Profiling Reveals Tumour Heterogeneity in Lung Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
+
+2026-12-20
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
+
+---
+
+### [Karan Sood: Defining MET-Positive Disease in EGFR-Mutated Lung Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
+
+---
+
+### [Aakash Desai: Temab-A Phase 1 Study Reports Efficacy and Safety Outcomes in Lung Cancer](https://news.google.com/rss/articles/CBMibkFVX3lxTE53WlAtWmFNdE81c1VsQW9yMjZTSGUxTUlqeTRkblBHZkpJNkdmSU5tUHdYWjJfNVFJVWw3U0Y4dkhHMFotWG5UdmxGS2l5akllM2lNZ1JLYmxrWkplOUJablhGM1V0STVwOVhwOXd3?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE53WlAtWmFNdE81c1VsQW9yMjZTSGUxTUlqeTRkblBHZkpJNkdmSU5tUHdYWjJfNVFJVWw3U0Y4dkhHMFotWG5UdmxGS2l5akllM2lNZ1JLYmxrWkplOUJablhGM1V0STVwOVhwOXd3?oc=5)
+
+---
+
 ### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
 
 2026-12-20
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+---
+
+### [Review Finds No Significant Differences for Bevacizumab Biosimilars in Lung Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
+
+2026-12-19
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
 
 ---
 
@@ -405,46 +445,6 @@ Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdX
 2026-12-03
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRHlHRlBhMENfZ3h5RlpNeTVNN0kyMUFST2dQaVY3UmhlZGJPbzA4WEREaEdfdTRUSGFJd3VCSEFWU0lON3VreFZ5bUE1dnA4dlBZaW9vbEFTbzkzUlAw?oc=5)
-
----
-
-### [13.3% of lung cancer patients never smoked: 5 notes - Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
-2026-12-02
-
-Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZm1CQjVSbDZhYmgzVm1GNDRiT2JzMjNiT2txYk5VMzVLQzJ4alQyeDNxUm9IdkpmUkFsV0ROWDI1V0o4ZldWRGpyQUQ0Z0tIN09aQlVRV2tIMDAzWEM1TXZtUU1pVnJKbk9JSWhDX0JTQVktS1ZEQ1h3TzhZZnNlT253dHpsRXEzYU9CUF9wMkRxd0taY2c?oc=5)
-
----
-
-### [Demographics, Environmental Exposures, and Smoking Status Among Individuals With Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
-2026-12-01
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
----
-
-### [Mayo Clinic cancer center receives $35M - Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
-
-2026-11-30
-
-Source: [Becker's Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0pKMUNGWHAwelJRNEczNnhhWWN5TG1xOGtuWkxmaV8xTXJnZG1KeHB3QWNRMHpudkhISjV0ejFNc19hR3pzb3FvZUtndTM0QWZjc1VmV3hrYW5XQ2xieGdfM3dVTjBVV3lBOGpSRlVJS3ZKMm5mN3ZsTU5vdUpIbU5KRWw5QQ?oc=5)
-
----
-
-### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
-
----
-
-### [Unseen Carcinogens: Biomass Smoke and Domestic Air Hazards as Non-Tobacco Cancer Drivers - Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
-
-2026-11-28
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVnVVUXVlaW9LRkRvT2lHcGVFSXBwbXhjaldWNllZRTFSTklVUXNMQ3lJNGpTbmI2WGZrV3IwQ2gyLWtHd0JRN25qQkgtR0JGMUU0Wm9BbHBxY0E2SGQ2Rlp5Z2ZjM29DdEdxdWxDNjRrUmpVQjl2blYzSml1bkRCWXR3WGd1M3RHS3RSdzhNNUtwdmgwMEUzb0w5dm9Xb1RtVGlYbmxwYkQwaEZWWmVsYURDZ3l2eVppb1dFMUY0dFp4REtVM3ZKdGFQVjRaVWFJdWZFNXNnQUp5T2NuSnJ2ZVRiOA?oc=5)
 
 ---
 

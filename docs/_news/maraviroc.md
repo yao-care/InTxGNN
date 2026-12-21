@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Maraviroc News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <li>pediatric systemic lupus erythematosus</li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
 <li class="indication-matched">primary cutaneous B-cell lymphoma<span class="indication-tag">📰 lymphoma</span></li>
-<li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
+<li>candidiasis</li>
 <li>complement component 4a deficiency</li>
 <li>cytomegalovirus infection</li>
 <li>HER2 positive breast carcinoma</li>
@@ -404,6 +404,16 @@ Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 
 ---
 
+### [Roche Reports Lunsumio Combo Trial Results in Lymphoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
+
+---
+
 ### [ASH 2026: Brukinsa plus rituximab challenges chemotherapy in frontline mantle cell lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTRNMnVCVEI0YXFpNERKNTNGYUI1TkhFOHdlSWQxR1o1QURXQlJHU0ZKNFZybU5JeXc3OXVjY3BfUXRxc1VQTTJkUGhGTmVVV3Y1MW9tWVJnbkk1emJ3Q2FLYU9Dam5JV3FzZ0VORURyeE9nWWo0bUQ5cDJCcnNKTGdNR0lfRTRndmk2Qkt5MkZPTnpHM2MybmFVUnd2Y0IzZEZHOG5BZEtKb0Q1Y29HVi0weFNsN3hLamJrbHRrQm1wLVB5bzhneXhQS3pncUVib3BzOEJ1MTRWTmc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZT
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
-
----
-
-### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">thrush</span>
-
-<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
-
-Source: [Mereja](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
 
 ---
 

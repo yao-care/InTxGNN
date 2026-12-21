@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ovarian cancer (ovarian carcinoma). 26 articles, 1 related drugs."
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ovarian cancer (ovarian carcinoma) News
@@ -85,6 +85,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQm1FYlhqZH
 2026-12-16
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jT1VmX3BCUUsyenVhZjJrcjV2bk9JTXFEeHFQa21Pc05IbWNsTGxtSm9EM3Z3TFJnWUZHNFZIOWFZN0c4LWFiUVNONTZxVzFLdXVJb3VkQWpuSzdPX2F3?oc=5)
+
+---
+
+### [Nearly half of ovarian cancer cases are diagnosed in ER, missing critical treatment window, study finds - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
+
+2026-12-16
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
 
 ---
 
@@ -229,14 +237,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTlOTEtVT
 2026-12-01
 
 Source: [Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
-
----
-
-### [Nearly half of ovarian cancer cases are diagnosed in ER, missing critical treatment window, study finds - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
-
-2026-11-29
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
 
 ---
 

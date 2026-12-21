@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Vilazodone News
@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 
 ### [Taking magnesium for better sleep and less anxiety? Science says you shouldn't](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5)
 
-2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 

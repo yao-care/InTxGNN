@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # aids News
@@ -48,6 +48,22 @@ This page brings together the latest health news about “aids” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+---
+
+### [Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life - The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+2026-12-20
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+---
 
 ### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
 
@@ -430,22 +446,6 @@ Source: [American Council on Science and Health](https://news.google.com/rss/art
 2026-12-01
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
----
-
-### [AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure - The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
-
-2026-12-01
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcUdrVGdDclZDNEpXOGxNU1NiNnF2d2ljMk5ZYzJfZ1JBZHZhdk93MFNCbFIxNGZlSUN6S0RVTVZmdmJOM29mSl95MHJLbGMyN3pjOEtpaDNrY0k1M1ZfZEdialg0TTBkMTFxWVVGY2hIcFVlVmlYa0kxbUFvakZrYlZkcnAwMW90V1NSLXczVnlzZ1ZsR2U3ajlVcTVGTmJtUDFOdWJleFRUY281a2Z6em1KcDhfTGRSR1BLT25vOGRnZmR2ZHZxNlRJcndPa2Qw0gHXAUFVX3lxTE9jMWNNeU4yX1p3YTh6QWRncEFHUWhQNG16SDBiY1YwWnEzN2lGRlZpUzEyZ2hsV19HUXdjOFdaX2dUVS1NVHJLQVA3a2R0empZX1Z3dzBXTVByc0dNVF9mZ0ZXOEVSN3dKcTNFVFdMcHYzTWZGRVQwb0dJQVN2SE1XY052Mk5BUVNwYXNpQ3dlNTVLSWkzTTRzYlBkaWlpQzF2QnZaUllzeWRCOE55ZmFDRVJxWFIyZnVuSnBaU21vYzF5U2t2TVNWQnMzb1M0Q1kyX3dqVlow?oc=5)
-
----
-
-### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
-2026-11-28
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
 
 ---
 

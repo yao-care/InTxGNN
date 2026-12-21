@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "lung cancer (non-small cell lung carcinoma) News"
+title: "NSCLC (non-small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer (non-small cell lung carcinoma). 14 articles, 9 related drugs."
+description: "Health news about NSCLC (non-small cell lung carcinoma). 16 articles, 9 related drugs."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# lung cancer (non-small cell lung carcinoma) News
+# NSCLC (non-small cell lung carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about lung cancer (non-small cell lung carcinoma)?">
-<strong>lung cancer (non-small cell lung carcinoma)</strong> currently has <strong>14 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about NSCLC (non-small cell lung carcinoma)?">
+<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>16 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “lung cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “NSCLC” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -45,13 +45,29 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [OSUCCC – James Research Identifies Genetic Deficiency Linked to Better Immunotherapy Response in NSCLC](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
+
+2026-12-20
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
+
+---
 
 ### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
 
 2026-12-20
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+---
+
+### [ASCEND-4 Confirms a Significant Overall Survival Benefit With First-Line Ceritinib in ALK-Positive NSCLC](https://news.google.com/rss/articles/CBMiV0FVX3lxTE45UHlOcHBDMEpPOHZMOVZVam5pRVEtbXdZMFBOcV9ZdlFOZ0hBdndaMUtDVXNHTkNkSGVzLTBNTTlOVVZDemh4Vk5kOXZMbTFKMmVQbFBOVQ?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE45UHlOcHBDMEpPOHZMOVZVam5pRVEtbXdZMFBOcV9ZdlFOZ0hBdndaMUtDVXNHTkNkSGVzLTBNTTlOVVZDemh4Vk5kOXZMbTFKMmVQbFBOVQ?oc=5)
 
 ---
 

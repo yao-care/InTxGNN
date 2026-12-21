@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
 
@@ -136,6 +136,26 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrb
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBweVBVeDZFT2otajk0SEhjVXFUc2dRZlo2MEFfbzBZNy1PMlFtYXdXVGxNUVdRakRDSmNpS0Q4dktDRzY0UDJLWWdPa183UjZZekhwSVRDTGhrZVdlUDFlVWlVQ2pUeFlFRmFMNkVHM3lGb2JyX3c?oc=5)
+
+---
+
+### [Review Finds HPV–Prostate Cancer Link Remains Unproven](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDR3bHhhNUdGQ0R1cmkzdlFOekdidFUwVnYtVG0yckF2YnRqMzNEbUVueXVDRTF1SDloeEhIR0xadXpROUVlMUg3QjdBSGtQdmZGSVpvSzc0bk8yTzRlVWE3b2NudVA3aGxpeXhEYmFMTnRDUnNEbTZsREhZUElSRGVOYVd2UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDR3bHhhNUdGQ0R1cmkzdlFOekdidFUwVnYtVG0yckF2YnRqMzNEbUVueXVDRTF1SDloeEhIR0xadXpROUVlMUg3QjdBSGtQdmZGSVpvSzc0bk8yTzRlVWE3b2NudVA3aGxpeXhEYmFMTnRDUnNEbTZsREhZUElSRGVOYVd2UQ?oc=5)
+
+---
+
+### [What breast cancer in the family means for men and prostate cancer screening - K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGhWaUlrM3JVRHREUjRkckhqeGJBNl9qUl9JeHFHc1dYR3ZTS1REa1NkQkRuOVM5dTlXXzI0SmNkNDZMX293TUs4RjIyTVR2ZGxGLW9Vc0l3eHNZYW5BU2ljOC1wTDk3aUlLU3RzbjVwMWpsRFB0QnRzTmpaUlpCb091SjJKUlFqbnQ4SVJDTnJlWmV2R3FrT0ZUTGdaaVYtMDlIQjROY2I3aGNuTklXS3NiMGdzM203eTJtckNqYXZyclE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGhWaUlrM3JVRHREUjRkckhqeGJBNl9qUl9JeHFHc1dYR3ZTS1REa1NkQkRuOVM5dTlXXzI0SmNkNDZMX293TUs4RjIyTVR2ZGxGLW9Vc0l3eHNZYW5BU2ljOC1wTDk3aUlLU3RzbjVwMWpsRFB0QnRzTmpaUlpCb091SjJKUlFqbnQ4SVJDTnJlWmV2R3FrT0ZUTGdaaVYtMDlIQjROY2I3aGNuTklXS3NiMGdzM203eTJtckNqYXZyclE?oc=5)
 
 ---
 

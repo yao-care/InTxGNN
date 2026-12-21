@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dorzolamide News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+---
+
+### [Belly fat may explain why ultraprocessed foods are linked to heart disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
+
+---
 
 ### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOU
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
-
----
-
-### [AI Liver Score From Routine Heart Scans Linked to Future Heart Failure Risk](https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2ZnQ0JaaEV6azJOWWJJYzJ1Q0ozZFc3elI2bXZUMWI3TWtrdU44TDRWbjlPTi16REY4UTBIMmhEVnV1ZUt3UkJETm1rZXp5MTVGcmlTUWhrWlgxazlhMkoxNUxkemZGRm5tNHVja0tBSmpRVFZjN3FuMnJja1RwYXRkTjdjdm1FQTlmemxkOXY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2ZnQ0JaaEV6azJOWWJJYzJ1Q0ozZFc3elI2bXZUMWI3TWtrdU44TDRWbjlPTi16REY4UTBIMmhEVnV1ZUt3UkJETm1rZXp5MTVGcmlTUWhrWlgxazlhMkoxNUxkemZGRm5tNHVja0tBSmpRVFZjN3FuMnJja1RwYXRkTjdjdm1FQTlmemxkOXY?oc=5)
-
----
-
-### [AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds - MedCity News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2SmVzQUhqQ2h2bHRrRlRiSzJwMWNhNkg5aDBhd29yTTk5UTlVb0RMMUJWQmljNHVFT09jV1cwU1hUU25zWWhwdk0zZEFFd0d3NEVKWWJmOGNzWi1iRWhHWXdidmxQTjZkdk5BeHEtaF85Q3lBSjVuMDlNNG5zTTZTd3l6MkVfOGw5ZjlWQzA0c04xZEx2ZU5nTTdNS2JncnVHS3FPazBLZmt4MHpNd19kd3dtX1RqLXlzZF80RHVCb1h2S2NHMERn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [MedCity News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2SmVzQUhqQ2h2bHRrRlRiSzJwMWNhNkg5aDBhd29yTTk5UTlVb0RMMUJWQmljNHVFT09jV1cwU1hUU25zWWhwdk0zZEFFd0d3NEVKWWJmOGNzWi1iRWhHWXdidmxQTjZkdk5BeHEtaF85Q3lBSjVuMDlNNG5zTTZTd3l6MkVfOGw5ZjlWQzA0c04xZEx2ZU5nTTdNS2JncnVHS3FPazBLZmt4MHpNd19kd3dtX1RqLXlzZF80RHVCb1h2S2NHMERn?oc=5)
 
 ---
 

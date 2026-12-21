@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bevacizumab. 10 predicted indications."
 permalink: /news/bevacizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # Bevacizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bevacizumab?">
-<strong>Bevacizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Bevacizumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bevacizumab with the latest 
 <p><a href="{{ '/drugs/bevacizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Review Finds No Significant Differences for Bevacizumab Biosimilars in Lung Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Bevacizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “bevacizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
+
+---
 
 ### [Ovarian Tumor Chip Models Angiogenesis and Responds to LPA, Bevacizumab](https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlFXbmR4SWZQczFjVlpBSFpyX29vR0NZRlV2WjdobFUtR3A0cmZZLXRYLWN1V0dJbklteHVzaG5TT2EzS2xKdVE1MG84Q0paa1JGbXNjSHhacldnMXFVR2UzcFY4NHZmNFVWbGExamQxSlVDN3JETWRwRnBTU2t3LVBzbi1FZlhpMDg5UTEzS21wZjhuaDlndnk2OA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Clobetasone News
@@ -404,6 +404,16 @@ Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 
 ---
 
+### [Roche Reports Lunsumio Combo Trial Results in Lymphoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
+
+---
+
 ### [Adrenal Insufficiency: Prednisolone Switch Tied to Benefits](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2RISEhmcUpnNDg0dnl1RHpOaFQ2eU1fNVdWX3hQQ3I5ZmpCdkMyT01qem5adTVVWjBGZTR3WWxvSVF0VFRhWVAyNzRKdXVUT01qRFN1RXNzNWxLTnN2M2ZSRlNhdG44eGR2VmhlNk9HRDhkVU83aFVFUk5aZ3hzeFphVE8xQjlJMkgzUnlFTWF3QVpYdXBPd2RtU1hIMzVGdnBfWE5lZDhBTUU?oc=5)
 
 2026-12-15 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">adrenal insufficiency</span>
@@ -531,16 +541,6 @@ Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHND
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
-
----
-
-### [Gastric Lymphoma Found During Follow-Up of Localized AL Amyloidosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
 
 ---
 

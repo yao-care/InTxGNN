@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
 
@@ -312,16 +312,6 @@ Source: [The Portugal News](https://news.google.com/rss/articles/CBMiywFBVV95cUx
 <span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOVYtbWhRUGZwUEtkQWZHNmhIMTNpY0VhRDZDNjFRU2tWUmxEZmNyd3QyMXJjRGFJdlNxeG5JS2FrVHBRYUVCMThpTzQ4UERfakdGNTVYUWxN?oc=5)
-
----
-
-### [The sun doesn't know it's winter: Why sunscreen is essential year-round - Deccan Herald](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGNWOXM1bUhLU1JFSldFelNTcUlqUi1YZHRIaVd1SHBueHM1NUZsdlhpSl9KVHJhMkxfWmtuOXVRNThvOWszVE5vY2F5OXN6Sm85Q0Z1LU9ZQlg3dEZxWlN5NU1Oa05FdFRLUGRYUXdaY1ZlMHY3OEJHdmNySkhaeXF6OFNNdmFHTFRXaGptbE9Gel9kRnJfQlFWWFJmZHV2eGdyX1hUdHUwaTBNWjdXcmp30gG_AUFVX3lxTE5QckZqeWJHcWswb29NcGFaeXg5Q2pJZUtkM0xQaHZ2d2ZnZUFlWXplSFgtYTlTa0MySXB1ck5KZGpoMFpjODZ3VE1oenl2WU1ZaVE3MGZKZjRXekF1d0duR0pMRGFsd1RuRDd0RGxDZFpCbUN1UmxraTR1Z3MxQ010aFpxVjBrWWszUHo4UE5aZWE2MW1DZHlJcHdBeW1fUk56UjdveGtrQjBKN1Zndk9fVkE3U0N0blkwTzlldl9r?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Deccan Herald](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGNWOXM1bUhLU1JFSldFelNTcUlqUi1YZHRIaVd1SHBueHM1NUZsdlhpSl9KVHJhMkxfWmtuOXVRNThvOWszVE5vY2F5OXN6Sm85Q0Z1LU9ZQlg3dEZxWlN5NU1Oa05FdFRLUGRYUXdaY1ZlMHY3OEJHdmNySkhaeXF6OFNNdmFHTFRXaGptbE9Gel9kRnJfQlFWWFJmZHV2eGdyX1hUdHUwaTBNWjdXcmp30gG_AUFVX3lxTE5QckZqeWJHcWswb29NcGFaeXg5Q2pJZUtkM0xQaHZ2d2ZnZUFlWXplSFgtYTlTa0MySXB1ck5KZGpoMFpjODZ3VE1oenl2WU1ZaVE3MGZKZjRXekF1d0duR0pMRGFsd1RuRDd0RGxDZFpCbUN1UmxraTR1Z3MxQ010aFpxVjBrWWszUHo4UE5aZWE2MW1DZHlJcHdBeW1fUk56UjdveGtrQjBKN1Zndk9fVkE3U0N0blkwTzlldl9r?oc=5)
 
 ---
 

@@ -1,19 +1,127 @@
 {
   "source": "india_news",
-  "fetched_at": "2026-12-20T21:57:26.882502+00:00",
-  "total_fetched": 140,
-  "unique_count": 140,
-  "health_related_count": 70,
+  "fetched_at": "2026-12-21T06:27:11.745531+00:00",
+  "total_fetched": 137,
+  "unique_count": 137,
+  "health_related_count": 68,
   "news": [
     {
-      "id": "40624e3b5de5",
-      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
-      "published": "2026-12-20T17:51:04+00:00",
-      "summary": "Middle East respiratory syndrome (MERS) - China&nbsp;&nbsp;World Health Organization (WHO)China confirms 3 new cases of MERS virus | Symptoms are fever, cough, shortness of breath | Inshorts&nbsp;&nbsp;InshortsNew deadly virus warning as 1-in-3 kill rate leaves one dead and two hospitalised&nbsp;&nbsp;Daily StarWHO DON: Middle East respiratory syndrome (MERS) - China&nbsp;&nbsp;Avian Flu DiaryReuters Health News Summary&nbsp;&nbsp;Devdiscourse",
+      "id": "403752e85717",
+      "title": "A Community-Based Cross-Sectional Study Evaluating the Magnitude of Stress Among Urban School-Going Adolescents in Central India - Cureus",
+      "published": "2026-12-21T06:11:42+00:00",
+      "summary": "A Community-Based Cross-Sectional Study Evaluating the Magnitude of Stress Among Urban School-Going Adolescents in Central India&nbsp;&nbsp;Cureus",
       "sources": [
         {
-          "name": "World Health Organization (WHO)",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiLXRMaGh5OFVFWlRkR3BzVjZkZzI1OS1tOV9ReXlyVmZKNjJ5NkM3aTdoVU4xaW1vWFZUV2RfaU00T1FoVm9XbHl2Ty16TklRWlRPazl3V242aGNtNjZjVHJzZnktVkV0OGNqaG5kZl9WZDA5WkJNYk9n?oc=5"
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeDB2SnVGUk5yVG1pc1JHZVh4Rk9VTkZuT3FhNGxPdlZZQ0E0TjJIQU91OG1jNS1mRTFub2FpbDN2ejE5UUZ3YzhRbkU3S0tjSUxIcjI2eWQ0T1dvZ0pISjkyVWswVVVMRzdfQkFmOFd0ZGJCcllHT0dzN19heDhaYXJCNk43VzczM1dOLTdNNFlHNTdNOV8welI5YTN6UjhZd21hMWlKNFhGRmNLel96S1lvY2hTOGVnRFRxal9WZFZLQThWSklEQ2YtTEZTUTBBSERvVGpwZDJ4X21sV0RXN0tfVnpYZ00yd0Qyazh1NDZoWXluSmZwQ2J5bjBUalIwbktFOWlELWZzUHpFS21peG9mN28?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4fc50a8cc5f7",
+      "title": "China tells WHO of first MERS cases since 2015, including death - The Hindu",
+      "published": "2026-12-21T05:44:38+00:00",
+      "summary": "China tells WHO of first MERS cases since 2015, including death&nbsp;&nbsp;The HinduChina confirms first MERS cases since 2015, with one death&nbsp;&nbsp;CNNMiddle East Respiratory Syndrome returns to China after 11 years: 3 infected, 1 dead&nbsp;&nbsp;FirstpostWHO DON: Middle East respiratory syndrome (MERS) - China&nbsp;&nbsp;Avian Flu DiaryChina Reports 3 MERS Cases, 1 Death After 11 Years: What Is This Virus?&nbsp;&nbsp;NDTV",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2liaUk3RnNxT2RGUVVXSUFKU0lsbGpDZW90MTZYRUU3amszemgyVmJJQ1dydlZJT3dDaTRzbU5jRmpWSE80dGVYSVM2WWpVZUx2NHo3S2lMdVVmUjkwU0ZxMGplU2VBUEQ4VHVMMk9tWDZaWEdDbkZ0RzJ1ZFJpS2V0TTQ5OXNIRDlaMlI4b3I4ckZyTW5VUThZLXJtZ1FyV2pGNG9EaHVxWkVTXzk5YUhVLWVpM1JPWm1LWHlXM3hqZXo5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "80d21f28a218",
+      "title": "New Troponin Assay May Rule Out NSTEMI With Risk Scores - Medscape",
+      "published": "2026-12-21T05:43:15+00:00",
+      "summary": "New Troponin Assay May Rule Out NSTEMI With Risk Scores&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2doUGdoZHczVVpxbUdhZDM3cUlOTlBjdkpMMENXWEJjN2hyQ1BENFVRQV9EaUlsZXYzZHFyZDBqTDh2VTFJdXRXLWs5TEtOeHJwcXlSVTJncERVZElOcmxKV2pma0lqSmIwS3NhbDFJVmJWbW0tRVh4TkpUVWpnZ3dJdGJmNFRmZ1lmbWFabzZpMXVSdjdXSDFZTDMycjhJQkVMRVUxcHp6dw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "60e2c71fc10b",
+      "title": "Brainless but Coordinated: How Bacterial Flagella Synchronize - Asia Research News |",
+      "published": "2026-12-21T03:04:18+00:00",
+      "summary": "Brainless but Coordinated: How Bacterial Flagella Synchronize&nbsp;&nbsp;Asia Research News |",
+      "sources": [
+        {
+          "name": "Asia Research News |",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmtzNHh3d09kc1NKMU1STndXazdUbHJsZmFEbGlMa1FWV2xpVDNsR0xFWTBQNzhwVVlrOHhLUlRqY2M2aGpZM25FcGZMT19OQWZjSHdnTkdXTjljSndHMXBzZ3BHRE5zT3A1ZlV4ZUx4WkJhbWpfcWlwX0lIaEJkY0d0SmJQejZpZ0FSWFNvWXpoWnVOTWhXRVVSbWJtUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c5300f08d403",
+      "title": "'This Is Rare': How COVID-19 Lockdowns Accidentally Wiped Out A Flu Strain - NDTV",
+      "published": "2026-12-21T02:48:41+00:00",
+      "summary": "'This Is Rare': How COVID-19 Lockdowns Accidentally Wiped Out A Flu Strain&nbsp;&nbsp;NDTVCOVID-19 lockdown didn't contain the virus, but wiped out another from the world&nbsp;&nbsp;WION2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct&nbsp;&nbsp;New York PostCOVID-19 restrictions may have wiped out a major flu strain that once infected millions, study finds&nbsp;&nbsp;Hiru News",
+      "sources": [
+        {
+          "name": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUpHNHdxWDBUaTIwTVJONDhTSklQeEUxRnJsN2I4R1hTMkZzc1gtODdzMHlhb0NEOW5RQTh2UVJETjVLOEt4RWEycFI5dDVpc18weDNvMDNzT2d6cktJOTh6ZFpMV0M0RDF3ZGtsaHhKWE14bEdsQVExZGFtSGVUU1NLZExPVDFoYW9vM2ZsUkNaQW02dnJDNndMdUs5QmdUbmQ5VEpialJWWDlHbEHSAbYBQVVfeXFMUEU5OWZUUXh6NXRBRzhnbzRBMTNSMy1aSmdsLU44REFMWGI0dVl5UUJoaVY0ZmJHZlM1SG52TDZqYTRMTFVORXV6R2YxeGhBSWlyUXBsLWRXT1pENUpDalRxRmFhRHhqR01OQXJTdzFOZVhmbGNUMFZWRXItX1FlMFVJeUxLZHdiSmJrQXJMUWp5TmNQTjJ4YTl1bURCVVA5anRhZ1pORGUtZ3NZOFJVS3dBS2Y3Znc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c40910fe74ef",
+      "title": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors - Nature",
+      "published": "2026-12-21T02:43:19+00:00",
+      "summary": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNFk0cGhNMWl0QXlKbURNUGxEQmdmNUxaTUtpeWhwNE9hVVUzN3N1NFFwV0hJSkFYa3pYeFEwRzM2cXhKZFBRX2NDMzFMVHFUMnV2WG5PVGVFNWxrSDlB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "936c908211e2",
+      "title": "Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir - Cureus",
+      "published": "2026-12-21T00:16:13+00:00",
+      "summary": "Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "47676341c1c4",
+      "title": "Belly fat may explain why ultraprocessed foods are linked to heart disease - News-Medical",
+      "published": "2026-12-20T23:32:00+00:00",
+      "summary": "Belly fat may explain why ultraprocessed foods are linked to heart disease&nbsp;&nbsp;News-MedicalEating more ultra-processed food linked to eight major health risks, study of 8.8 million people finds&nbsp;&nbsp;News18Abdominal fat may explain link between ultra-processed food and CVD — News-Medical&nbsp;&nbsp;UA.NEWSEating more ultra-processed foods linked to higher heart failure risk, study finds&nbsp;&nbsp;Tech ExploristUltraprocessed Foods Linked To More Than Double the Risk of a Common Type",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c125b3d60a58",
+      "title": "Vineet Datta: Can a Single Blood Test Catch Many Cancers Before Symptoms Appear - Oncodaily",
+      "published": "2026-12-20T22:43:50+00:00",
+      "summary": "Vineet Datta: Can a Single Blood Test Catch Many Cancers Before Symptoms Appear&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15QS1aQ0pub1ByU081a2J4VzdFMVR1VHhDMS1GZmRSOEtzS0VrU3luRGV1enRtZG5HNHV0alBWMDFqdHdsR2lkaFhDNlpiY192MlB2OEpHbjF1ekp1c0lqQnFMdGdEcWUyT0ZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e47b0f8a9cb7",
+      "title": "Ancient Mountain Range Rivaled the Himalaya, With a Plateau as High as Tibet - StudyFinds",
+      "published": "2026-12-20T19:06:52+00:00",
+      "summary": "Ancient Mountain Range Rivaled the Himalaya, With a Plateau as High as Tibet&nbsp;&nbsp;StudyFindsSee more headlines and perspectives on Google News",
+      "sources": [
+        {
+          "name": "StudyFinds",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdG1jb2JNZUNaUENWdC1KdXVsWFpRX0RxdXpQS1I0QnBfVnR6dFE5S3NjNmR5eHBIRms2QzlFODVjZXB1UmpIVVVjT1U1VmhzV3BocWVZT25wb1JBRWNVQWl3UUFwUWpnOTJiVWZyRE5OaTJrWjI0Qy1jQUV2LVZKTEl3aw?oc=5"
         }
       ]
     },
@@ -21,7 +129,7 @@
       "id": "029383a76d1d",
       "title": "Jerry Testing Permalinks - Fisher Center for Alzheimer's Research Foundation",
       "published": "2026-12-20T17:35:21+00:00",
-      "summary": "Jerry Testing Permalinks&nbsp;&nbsp;Fisher Center for Alzheimer's Research FoundationMontreal study finds link between ultrafine air pollution and higher dementia death risk&nbsp;&nbsp;CityNews MontrealStudy of over 61,000 Indians finds links between air pollution and poorer brain performance in older adults; memory and thinking skills appear to age two years faster&nbsp;&nbsp;The Times of IndiaHow Air Pollution May Spur the Onset of Alzheimer’s Disease&nbsp;&nbsp;Fisher Center for Alzheimer's R",
+      "summary": "Jerry Testing Permalinks&nbsp;&nbsp;Fisher Center for Alzheimer's Research FoundationCan Air Pollution Increase Your Risk Of Dementia?&nbsp;&nbsp;Times NowAir pollution linked to a 22% higher risk of dying from dementia&nbsp;&nbsp;Medical XpressA study from McGill University links ultrafine particulate air pollution to a 22% increased risk of death from dementia&nbsp;&nbsp;arabcanadanews.caStudy of over 61,000 Indians finds links between air pollution and poorer brain performance in older adults",
       "sources": [
         {
           "name": "Fisher Center for Alzheimer's Research Foundation",
@@ -42,34 +150,10 @@
       ]
     },
     {
-      "id": "e47b0f8a9cb7",
-      "title": "Ancient Mountain Range Rivaled the Himalaya, With a Plateau as High as Tibet - StudyFinds",
-      "published": "2026-12-20T16:30:11+00:00",
-      "summary": "Ancient Mountain Range Rivaled the Himalaya, With a Plateau as High as Tibet&nbsp;&nbsp;StudyFindsSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "StudyFinds",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdG1jb2JNZUNaUENWdC1KdXVsWFpRX0RxdXpQS1I0QnBfVnR6dFE5S3NjNmR5eHBIRms2QzlFODVjZXB1UmpIVVVjT1U1VmhzV3BocWVZT25wb1JBRWNVQWl3UUFwUWpnOTJiVWZyRE5OaTJrWjI0Qy1jQUV2LVZKTEl3aw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "417cc9a9735a",
-      "title": "NASA’s Roman Captures 10 Million Stars in a Stunning Portrait of Our Galactic Neighbor - SciTechDaily",
-      "published": "2026-12-20T16:08:51+00:00",
-      "summary": "NASA’s Roman Captures 10 Million Stars in a Stunning Portrait of Our Galactic Neighbor&nbsp;&nbsp;SciTechDailyFirst images from Roman telescope foretell bright future&nbsp;&nbsp;Phys.orgThe world is not enough&nbsp;&nbsp;The Times of IndiaNASA's Roman Space Telescope prepares to study cosmic expansion&nbsp;&nbsp;NewsBytesRoman Telescope’s Image of the Orion Nebula: A Deep Dive&nbsp;&nbsp;DIY Photography",
-      "sources": [
-        {
-          "name": "SciTechDaily",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUhJcld0WWwwVk5CSVo0VEI5MmJFcEt5cm95WHdNbWpRY3g5bTI4Ym1qUk8wUXV2VFdmY1Q4blVtbnFXbVdIbFhWWVZ3ekJwc0xKM3RPR2RMdWxTQUswaGltMDR2S3RURFBFX1dqOE42NENIQWoxeUFUQkw2d3ZOcGdadjVEc0poOG9rMmRLOFFtY1lyU09vQ0FSaW5rREJYdk0yY2p4ZElPSUJJMFdsSQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "9664cc1a2cb1",
       "title": "ADA moves metformin to third-line therapy in new diabetes guidelines - BusinessLine",
       "published": "2026-12-20T16:05:38+00:00",
-      "summary": "ADA moves metformin to third-line therapy in new diabetes guidelines&nbsp;&nbsp;BusinessLineThe American Diabetes Association Releases the Standards of Care in Diabetes—2027&nbsp;&nbsp;American Diabetes AssociationMetformin No Longer First Choice? What ADA's 2027 Guidelines Say About GLP-1 Drugs For Type 2 Diabetes&nbsp;&nbsp;Health and MeDiabetes guidelines for 2027: Look at fatty liver, heart and kidney health too&nbsp;&nbsp;The Indian Express2027 Standards of Care, Sections 13-14: Older Adult",
+      "summary": "ADA moves metformin to third-line therapy in new diabetes guidelines&nbsp;&nbsp;BusinessLineThe American Diabetes Association Releases the Standards of Care in Diabetes—2027&nbsp;&nbsp;American Diabetes AssociationDiabetes guidelines for 2027: Look at fatty liver, heart and kidney health too&nbsp;&nbsp;The Indian ExpressExpanded CGM and Earlier Use of SGLT2 Inhibitors and GLP-1 Agonists- recommends ADA's Standards of Care...&nbsp;&nbsp;Medical DialoguesMetformin No Longer First Choice? What ADA'",
       "sources": [
         {
           "name": "BusinessLine",
@@ -78,14 +162,26 @@
       ]
     },
     {
-      "id": "0a248d961852",
-      "title": "Early-Life Allergen Exposure May Not Increase Childhood Asthma - EMJ",
-      "published": "2026-12-20T15:03:25+00:00",
-      "summary": "Early-Life Allergen Exposure May Not Increase Childhood Asthma&nbsp;&nbsp;EMJ",
+      "id": "1c54d804b094",
+      "title": "Peru Dengue Death Toll Hits 193 As El Nino Fuels Outbreak - Mena FN",
+      "published": "2026-12-20T15:35:35+00:00",
+      "summary": "Peru Dengue Death Toll Hits 193 As El Nino Fuels Outbreak&nbsp;&nbsp;Mena FN‘Worst dengue season in history’: El Niño fuels health emergency in Peru&nbsp;&nbsp;The GuardianDengue surges in Peru and Ecuador amid El Niño-driven heat and floods&nbsp;&nbsp;MongabayPeru Dengue&nbsp;&nbsp;Bluefield Daily TelegraphIn Some Regions, El Niño Is Dramatically Driving Up Dengue Cases&nbsp;&nbsp;Eos",
       "sources": [
         {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5"
+          "name": "Mena FN",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmd5QTZlaXZ4SlRfT3dsUy1LVVJWTXdfem9yaXpTWmRqTEd0ZFFhRFByOXFtYWRUWWFrYmhENUJ1bHhTMFdmZHRQVWVzbUFxd1d5RmtjTUVyWUhRalVMZFptQnN6LWtseE5JajZmblBPeWI2U1dHZ1RLVFMxMDFldGVjZzQ2RmdMbGQxeW9jdl8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b1b7b8ca1382",
+      "title": "Therapeutic Cancer Vaccines Gain Further Validation as Universal Approach Emerges as a New Breakthrough - 富途牛牛",
+      "published": "2026-12-20T14:00:29+00:00",
+      "summary": "Therapeutic Cancer Vaccines Gain Further Validation as Universal Approach Emerges as a New Breakthrough&nbsp;&nbsp;富途牛牛Why Pancreatic Cancer Vaccine Trials Rarely Improve Survival&nbsp;&nbsp;EMJExploring the Past, Present and Future of Cancer Vaccines With Paolo A. Ascierto - CCIT-DK&nbsp;&nbsp;OncodailyColorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency&nbsp;&nbsp;Inside Precision MedicinePersonalized cancer vaccines and KRAS drugs: where the clinical breakthroughs stand&nbsp;&",
+      "sources": [
+        {
+          "name": "富途牛牛",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWhjMmF1ZzlPSXJPdFM5aGVSNGV3MUwyUFg1c3VDT1FDdGcwX2JzaDFNa3J5d25NQ1Q5d0I3bHZ1TF9hOGM3NW1wdDZHVExRZnRRLWs5QUJYekp3UkR4V01YeG9TVHV5dlp2WV9Pb08tUU1uZTRkbFliUzZMc0tzS3dtZjhLVlo2UlUwdlJIUzVsaDNmTGtBYVdBcTJKdzM5R0VFYXVNWlMtV3p0MFIzdzQ0T3hCUUNmQmtLUUZPM0o3dw?oc=5"
         }
       ]
     },
@@ -102,62 +198,14 @@
       ]
     },
     {
-      "id": "4aa9d1313987",
-      "title": "5 Years Of Statins Reduce Cardiovascular Death Risk By 16% After 30 Years: Longest-Ever JAMA Trial Follow-Up - Health and Me",
-      "published": "2026-12-20T13:00:00+00:00",
-      "summary": "5 Years Of Statins Reduce Cardiovascular Death Risk By 16% After 30 Years: Longest-Ever JAMA Trial Follow-Up&nbsp;&nbsp;Health and MePreventive dose of statins means lower deaths and hospitalisation from cardiac disease: study&nbsp;&nbsp;The HinduBenefits of statins can last decades for men with raised cholesterol, study finds&nbsp;&nbsp;The Pharmacist",
-      "sources": [
-        {
-          "name": "Health and Me",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWxkUE14TEktbFdHUmg1akRDR2RCQWJVdFBYeS01dTduQnBVTzdBeGl5dm9rTmdaXzE5bHZzcnYxMjhKdWd3RkpNaHVVYVlrTkZQOW4yMnR3aVR6elppYVNqcG5wdDUtaHE3OEhFekQtU0RHbDE5ZmpOMHYtREh6dGRyTTlHNzl4Tl9YdzJ0UURxeWVJWVdjX09Sczg1WXJJZ0hqdXBIQ1ZjRFRQd29MYzFYaVN2NzRSNXIybk1vZW5zTEg1US1LSEFPLWVxUi00QjYwM3o3dDNROTNLRFRFMEF0WjNzRFd6cG53R3kxdlhCbDBhUk9V?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cc50f72ae679",
-      "title": "Why Is Back Pain More Common in Women? ‘Ergonomic Motherhood’ May Be One Clue - Women's Health",
-      "published": "2026-12-20T12:00:00+00:00",
-      "summary": "Why Is Back Pain More Common in Women? ‘Ergonomic Motherhood’ May Be One Clue&nbsp;&nbsp;Women's HealthSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "Women's Health",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jSGF3QU44WDhuVy1hZlhPRzVSUnFyQWZWTWhtRnppbC1XZWFZVXFoQmowa2F3YXNNMnJmY2pJNjdlV3RjbUFMbkVmX0NNM0JkRGdFcUFTVFJPWXV5MW02S2FORHRnUy1WdFRGTFE0RmQ5eTg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "2ee16fb2b4d4",
       "title": "New Year, new Covid-19 variant | Manila Bulletin - newspaper - Magzter",
       "published": "2026-12-20T11:06:48+00:00",
-      "summary": "New Year, new Covid-19 variant | Manila Bulletin - newspaper&nbsp;&nbsp;MagzterNew COVID-19 Variant ‘Perijove’ (PJ.2.1): Symptoms and Risks&nbsp;&nbsp;HealthlineNew Covid-19 in South Africa: Health authorities react ova new coronavirus variant PJ.2.1&nbsp;&nbsp;BBCPerijove is the fastest-growing COVID variant. Is it in Louisiana?&nbsp;&nbsp;Shreveport TimesThe new Covid strain, Perijove, explained by a GP&nbsp;&nbsp;Stylist",
+      "summary": "New Year, new Covid-19 variant | Manila Bulletin - newspaper&nbsp;&nbsp;MagzterNew COVID-19 Variant ‘Perijove’ (PJ.2.1): Symptoms and Risks&nbsp;&nbsp;HealthlinePerijove is the fastest-growing COVID variant. Is it in Louisiana?&nbsp;&nbsp;Shreveport TimesNew Covid-19 subvariant poses low risk&nbsp;&nbsp;NST OnlinePerijove Covid 19 symptoms: What to watch for this winter&nbsp;&nbsp;Geo News",
       "sources": [
         {
           "name": "Magzter",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblc1YjRnZXhEUFNtaXR0SjJHNVB3ZmZhdFhUbWdiaEFNVEdoNXg2X2R6YTVjeWlQeGNJcEtXYUlWQWpIR3JoZGVQRTNKYXlSWUR3RDQzSXZmSXVkTzhrSFlJUlJLakdfS1JXYmVSTVY3a05Na3NtY0JwVG9HRDIwVTBsR1RIS1VKaGlNQWhWdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "97e65b7c40e9",
-      "title": "Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened - ScienceAlert",
-      "published": "2026-12-20T11:00:30+00:00",
-      "summary": "Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened&nbsp;&nbsp;ScienceAlertTexas A&amp;M and Rice University researchers fire aluminium projectiles at nearly eight times the speed of sound at a diamond composite; parts transform into graphite, helping absorb and redistribute the impact force&nbsp;&nbsp;The Times of IndiaMach 8.45 impact turns diamond into graphite in microseconds, study finds&nbsp;&nbsp;MLQ.aiDiamonds aren’t forever at eight time",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc1NaTzRuT1gyZVFhOHVGWGFNOWh4U3Q1cU5sS0UyME9yVzFmVnRpYjlGY3lDZlBQekVLN0dyeklTSkVfTGk0S3FuSVYySW94cFMtODcxeUg2NmhNaVRqcG5wZVNHd013anhkcnNJaGJlVE5TNFNMRmhZeGxJdkFZUDdrWjRGRUEyYkpRTUx2OHNWSWo1NXNCUFd0US0yNnUxaWduaGtYYkpMSXNzOWlqVDIxZU9zUTA2MnJVdzltYmFTeHljVjdJ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "592a73cdf322",
-      "title": "The Year’s Top Science Stories: Physicists Highlight Strides and Surprises in 2026 - TheWire.in",
-      "published": "2026-12-20T10:41:04+00:00",
-      "summary": "The Year’s Top Science Stories: Physicists Highlight Strides and Surprises in 2026&nbsp;&nbsp;TheWire.in2026’s Biggest Breakthroughs in Physics&nbsp;&nbsp;Quanta MagazineThe best quotes Scientific American heard all year in 2026&nbsp;&nbsp;Scientific American7 landmark medical breakthroughs and FDA approvals that defined 2026&nbsp;&nbsp;Interesting EngineeringCancer Pills, Weight-Loss Drugs To AI Breakthroughs: 7 Science Developments That Made Headlines In 2026&nbsp;&nbsp;News18",
-      "sources": [
-        {
-          "name": "TheWire.in",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmNwNTRCS0ZpU0tXVEl5eHVoMTlCd0dKZDVYdU5xSEt5eGIyNUEwQUhKZzM3U2pVeVVsOU41anNpS29keF9LckYzY0V2WFdPTk1iaUdkVTJPRnU1TndLaS1fRnhXRC0wa1c0cFMxVzVFVnhLVGcyMUhWVDNKd0hVcThJMGs1dXZwcXNJWDdHUzlLbXBacTJtRldwRE85SnBLTkQtc1U4Uk90S3pDUjBtNV96TThtYnUt0gG-AUFVX3lxTE9oM0J0a0x5MGhrYkdpYnVTekYtNXQ1SWRaZ0RkZnNwNElMTEp5b3U0cU41anlXVDB4RHFHLWc2VWltNEZmUjIxTDBSLVZWMlpaVzNaWFNXZlROUFBrMlY5SS04eEtJZW1aMDVKN3lIaVZwTFBWX1hyclZzZlNMX19oeThtRmlYZFlQa002MEpXTDgydFlIcm9MMU9POGZzOUQ2U3J2ZmRKb3JOSUFiV0xtV1p4aDYxSkVhYlVlMWc?oc=5"
         }
       ]
     },
@@ -186,10 +234,22 @@
       ]
     },
     {
+      "id": "b5d0defd2872",
+      "title": "Taking magnesium for better sleep and less anxiety? Science says you shouldn't - Firstpost",
+      "published": "2026-12-20T10:21:13+00:00",
+      "summary": "Taking magnesium for better sleep and less anxiety? Science says you shouldn't&nbsp;&nbsp;Firstpost5 Surprising Health Benefits of Magnesium Glycinate You Should Know Before Trying It&nbsp;&nbsp;OnlymyhealthDoctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’&nbsp;&nbsp;New York PostMagnesium supplements promise better sleep and less anxiety, but the evidence doesn’t match the hype&nbsp;&nbsp;The Oakland PressImpact of magnesium on sleep&nbsp;&nbsp;Advertise",
+      "sources": [
+        {
+          "name": "Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "220c369f3929",
       "title": "Wood that Glows in the dark? Scientists use bioluminescent fungus to create living material - Moneycontrol.com",
       "published": "2026-12-20T10:14:25+00:00",
-      "summary": "Wood that Glows in the dark? Scientists use bioluminescent fungus to create living material&nbsp;&nbsp;Moneycontrol.comLab-grown foxfire gives wood a glow that can last for years&nbsp;&nbsp;Phys.orgFungus-infused wood glows in the dark&nbsp;&nbsp;New ScientistChemistry in pictures: This wood glows with help from fungi&nbsp;&nbsp;Chemical & Engineering NewsWood that glows in dark created | Researchers also made necklace out of the wood | Inshorts&nbsp;&nbsp;Inshorts",
+      "summary": "Wood that Glows in the dark? Scientists use bioluminescent fungus to create living material&nbsp;&nbsp;Moneycontrol.comLab-grown foxfire gives wood a glow that can last for years&nbsp;&nbsp;Phys.orgBiohybrid Wood Version Of Aristotle's 'Cold Fire' Glows In The Dark&nbsp;&nbsp;Science 2.0Swiss Researchers Turn Wood Into a Living Lamp With Fungal Foxfire Glow&nbsp;&nbsp;BigGo FinanceThe fungus lighting up this wooden necklace is also eating it&nbsp;&nbsp;Digg",
       "sources": [
         {
           "name": "Moneycontrol.com",
@@ -206,18 +266,6 @@
         {
           "name": "EMJ",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWF3NkVsczJpRzk1NkJVOFpBVGFVWXRvcjJ6b0lldlp5U1YwYzNtck0wTllzUWt2OXNkZ3ZuTGZNLVFsaDBvR0V2TGVNdWg1NmZreFZQb0o2WDNnNlF0Y090N3Y1clQzNDdjSC0xeDFhRGNULUhKVEctQ2VRZGstQklfUWx4MGhYb243OHljX3JVOENkem56T0RKQlM1WVhDMUVsdHlNMHZvM1dLZzBj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "36ffbcb8ecdb",
-      "title": "Operational recommendations for defining and studying drug-tolerant persister cells in cancer - Nature",
-      "published": "2026-12-20T09:40:45+00:00",
-      "summary": "Operational recommendations for defining and studying drug-tolerant persister cells in cancer&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VYTU3T01fSXBNQWFYWnQ4dDd5RVlHU290OFNoa2c5eWcwTXFjUnI1aU5NTFRHa0QxSWdWWV9mNXdEMTJZYmZwTVUxZ2ZXSTRqdjRNR1ZJNVoxNGExRXRj?oc=5"
         }
       ]
     },
@@ -282,10 +330,22 @@
       ]
     },
     {
+      "id": "02224cf157bf",
+      "title": "Ovarian cancer: FAPI PET outperforms CT - healthcare-in-europe.com",
+      "published": "2026-12-20T07:05:07+00:00",
+      "summary": "Ovarian cancer: FAPI PET outperforms CT&nbsp;&nbsp;healthcare-in-europe.com",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RcnVlaUppZ3ZubnFYY2JWNDRleDBKUXZILXNrOUNkTVJIR2piS2d0RndrN1BYX3Jta0RjS1pMdG9SdzdBeGROZGRZelRYcWtxbGxlRHdWSlJXYkxYblNxQmItamtoMDgxS3NlRmlsM21iOElvcm14NA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "346268f92879",
       "title": "COVID Wastewater Levels Reach 'Very High' In 23 US States Ahead Of Christmas: Latest CDC Data - Health and Me",
       "published": "2026-12-20T07:00:00+00:00",
-      "summary": "COVID Wastewater Levels Reach 'Very High' In 23 US States Ahead Of Christmas: Latest CDC Data&nbsp;&nbsp;Health and MeCOVID-19 spreads across US ahead of Christmas as 22 states report ‘very high’ wastewater activity&nbsp;&nbsp;Hindustan TimesCOVID-19 cases climb as holidays approach across the US&nbsp;&nbsp;NewsBytesNew COVID Map Shows States With ‘Very High’ Levels As Perijove Spreads&nbsp;&nbsp;NewsweekCDC Reports Very High COVID Levels in 23 States&nbsp;&nbsp;cwibc.co.id",
+      "summary": "COVID Wastewater Levels Reach 'Very High' In 23 US States Ahead Of Christmas: Latest CDC Data&nbsp;&nbsp;Health and MeCOVID-19 spreads across US ahead of Christmas as 22 states report ‘very high’ wastewater activity&nbsp;&nbsp;Hindustan TimesCOVID-19 cases climb as holidays approach across the US&nbsp;&nbsp;NewsBytesCDC Reports Very High COVID Levels in 23 States&nbsp;&nbsp;cwibc.co.idFeeling sick? Here's what viruses are going around in Florida&nbsp;&nbsp;Pensacola News Journal",
       "sources": [
         {
           "name": "Health and Me",
@@ -294,14 +354,14 @@
       ]
     },
     {
-      "id": "8e2cb527d752",
-      "title": "California faces severe flu season as hospitalizations and deaths rise - NewsBytes",
-      "published": "2026-12-20T05:28:55+00:00",
-      "summary": "California faces severe flu season as hospitalizations and deaths rise&nbsp;&nbsp;NewsBytesCalifornia flu outbreak: 485 dead, nearly 18,000 hospitalised as infections surge&nbsp;&nbsp;Hindustan TimesCounty health officials urge precautions as flu season hits early and hard&nbsp;&nbsp;KPBSCalifornia Records 485 Flu Deaths This Season Ahead of Christmas Travel&nbsp;&nbsp;Inside the MagicFlu surges early in San Diego as new COVID variant gains ground&nbsp;&nbsp;FOX 5 San Diego & KUSI News",
+      "id": "864e135b0674",
+      "title": "California flu outbreak: 485 dead, nearly 18,000 hospitalised as infections surge | Hindustan Times - Hindustan Times",
+      "published": "2026-12-20T05:14:59+00:00",
+      "summary": "California flu outbreak: 485 dead, nearly 18,000 hospitalised as infections surge | Hindustan Times&nbsp;&nbsp;Hindustan TimesCounty health officials urge precautions as flu season hits early and hard&nbsp;&nbsp;KPBSCalifornia Records 485 Flu Deaths This Season Ahead of Christmas Travel&nbsp;&nbsp;Inside the MagicFlu surges early in San Diego as new COVID variant gains ground&nbsp;&nbsp;FOX 5 San Diego & KUSI NewsSan Diego sees its earliest holiday flu surge in years&nbsp;&nbsp;10News.com",
       "sources": [
         {
-          "name": "NewsBytes",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmMtUFp1MXRSRU9iVzZaVFNwTzNxU180YkJpQnVENnItbTdra2hPRllpRC1nVW8xMXV3dThfQWYyUDhGa1pPQVRFRGtNS0tGVzZSLTBtVUFwLWhyS0tYOTlIVm5kMkpjeEhuSVI0a0dWdDYwc0RPeFFOY2hDc2hJMWNyNTZXLW5lY3ppUC05U1pWM1VESElxRjNXVjVLYnpMd2R3REJ0bVFkYzBqM0ptM1JSN2dOQQ?oc=5"
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZG9UNTFoRVNaUjRORDVyX2RRSFl3NEdudEQwTVdYNFdPUFFIVUloZ2tIZThyM0kxa0duSk9TMmU3UG1YMmVLSHM1Vk8xRU15OVBYMm94ejQ4cDVLelhOdnZWWGFHbS1GMXdQT0pNc0RNdDFYcGg0TlVsdDNpMTV2LTRTbWVCbmgzUjRLLS05SjJiZUtIaTdWRTdSS3FRQ0Y0RlhWMFE1OEN4bzAtN052RElaY3RSYk50ZTdvV1NrZnNyYkhDQjhQRjNWNkxIRThySlB0UG45dDlZQURqUDJORC1tQkRaczVuVzRETdIB8gFBVV95cUxQTjg3OHc0amw2Q3ZBdlZKMno0M0p4dUVFdjhzdGZkbGhxWGxRNXIzcXdzYUM5bjZjZ1lPb3pveXhEVVBpeEE1eWJHSkRycm5TRHBzVmo3LTh0N3c4NENVTExOUUh4Q244bWpZTzhmN1c2eXFnQ1JSeDhHVlBCc09UREdMYTEyWGpIVk5lUjVNYUNfNnlwekVWeUx3MmdlS3lDeVpIUmQzek9Zd0t5eW1oRm1Bd1l5R2hRakpFWENNVUhJSzc3SkF0V2wtNXFMQjBZejFyS09jNmZOX3NLSk5iSUdkMF9oa1daellFTHZlTDhmUQ?oc=5"
         }
       ]
     },
@@ -345,35 +405,11 @@
       "id": "7690208af17d",
       "title": "Recyclable plastic from air: what the study found - NeoTeo",
       "published": "2026-12-19T22:15:35+00:00",
-      "summary": "Recyclable plastic from air: what the study found&nbsp;&nbsp;NeoTeoScientists turn CO₂ from thin air into plastic—and it stiffens on impact&nbsp;&nbsp;Phys.orgChemists turn carbon dioxide from the air into recyclable plastic&nbsp;&nbsp;Ars TechnicaScientists in Japan Have Figured Out How to Turn CO₂ From the Air Into Recyclable Plastic&nbsp;&nbsp;ZME ScienceCO2 From the Atmosphere Transforms into Sustainable Plastic&nbsp;&nbsp;Tomorrow's World Today",
+      "summary": "Recyclable plastic from air: what the study found&nbsp;&nbsp;NeoTeoChemists turn carbon dioxide from the air into recyclable plastic&nbsp;&nbsp;Ars TechnicaScientists turn CO₂ from thin air into plastic—and it stiffens on impact&nbsp;&nbsp;Phys.orgScientists in Japan Have Figured Out How to Turn CO₂ From the Air Into Recyclable Plastic&nbsp;&nbsp;ZME ScienceCO2 From the Atmosphere Transforms into Sustainable Plastic&nbsp;&nbsp;Tomorrow's World Today",
       "sources": [
         {
           "name": "NeoTeo",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmhVS2Frai1UYlVhOHBmbmhoYzVNZ1l1UVZtdzUwWFdNTzQ0ZElaUXFRb0ViZjZ6ZzhQR0FIbDkzMGdVb3FMTXFMSzhNYnZYaXpORVFORHktNmxJb2ZQdVZSTG45WUFBeURZV2tWQnJ0bVZjVUIzOFFZeG5NTmVReF9wcUZ6Z04xN3c0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e5dacc0a7477",
-      "title": "Partial cross-protection among co-circulating immunotypes can reduce stochastic extinction risk - Nature",
-      "published": "2026-12-19T20:02:27+00:00",
-      "summary": "Partial cross-protection among co-circulating immunotypes can reduce stochastic extinction risk&nbsp;&nbsp;Nature",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsYS1SR3RhSlRjMXNWSm9WTzhMNXJTRVI4aEI5U0pMSkp1SWUyRVA5VU1ZRVNiTUNoMXBweVpVQk5EOGJoZzBQWmdSRjVXZFhva2RuZ28tSjNkLXpwZkY0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "902ca8647110",
-      "title": "Cervical Cancer and Socioeconomic Inequality: Why Early Detection Must Reach Every Woman - Kashmir Convener",
-      "published": "2026-12-19T18:33:53+00:00",
-      "summary": "Cervical Cancer and Socioeconomic Inequality: Why Early Detection Must Reach Every Woman&nbsp;&nbsp;Kashmir ConvenerStep by step: Celebrating progress in women’s cervical cancer prevention&nbsp;&nbsp;RocheKnow the preventive measures and risks for cervical cancer&nbsp;&nbsp;UCLA HealthEven after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.&nbsp;&nbsp;Vietnam.vnCervical Cancer: Why HPV Vaccination, Early Screening And Timely Treatment Matter For Every Wo",
-      "sources": [
-        {
-          "name": "Kashmir Convener",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNk8welNrOVdyMEQ3d2FSamtmdnpQYnItNjNkQjYyMElTdU5Kbk1kMHRLb2ljU0lxM1lfaDVDYzU3QW9JNmtkTVh1dUstaFBPUmhobmRTTXBtU1Utcm1LdUVLNkdjUTFEX0ppTHlDczAtVUdHc253UkNaSURqRS1ZczRYaUs4aXkzTF9JMVB3NEhrTWFVWTc2SmdOcGRlcXY4NVZ2QkZ3NWFCOE5aZmJzQ3dzVHB6Nzg?oc=5"
         }
       ]
     },
@@ -390,14 +426,38 @@
       ]
     },
     {
+      "id": "185cf91a3e9c",
+      "title": "The US recorded 9,210 measles cases and 22 deaths in 2026 — The Hill - UA.NEWS",
+      "published": "2026-12-19T16:46:29+00:00",
+      "summary": "The US recorded 9,210 measles cases and 22 deaths in 2026 — The Hill&nbsp;&nbsp;UA.NEWSU.S. Measles Cases Are Surging&nbsp;&nbsp;The New York TimesData shows what's driving this national health crisis&nbsp;&nbsp;USA TodayUnited States Loses Measles Elimination Status Due to Declining Vaccination Rates&nbsp;&nbsp;GeneOnlineMeasles Resurgence Exposes Gaps in Public Health Data Systems&nbsp;&nbsp;Contagion Live",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWdHM3VBLVFsV3NjLUN0LTJ5NHQ4Zk04SENOSzV3NzhBSHNvVVBiMWdPUDRZQTdBMjJUUDVmcHp6NkRCeWRUOFZjOUdpeFhKeFZ2MmdZZUpuWDJGZ2I3bFR0X2pjTUxXREJyakltNDgyVU1md01YV2lNSnRRSEZ6STNtUnNOZDlDVmRoQ0xPY3dGZ0FfUFpDbHpKeW1DUUdxczhOeDhEdEdmUQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "e7b98f59cdb3",
       "title": "The perils of an imbalanced diet and its many pitfalls for Indians | Hindustan Times - newspaper - Magzter",
       "published": "2026-12-19T16:34:18+00:00",
-      "summary": "The perils of an imbalanced diet and its many pitfalls for Indians | Hindustan Times - newspaper&nbsp;&nbsp;MagzterThe perils of an imbalanced diet and its many pitfalls for Indians&nbsp;&nbsp;Hindustan TimesOnly 1% of Adults Eat Enough Fruit to Avoid Chronic Diseases&nbsp;&nbsp;GizmodoIndia's changing diet is taking a toll on health&nbsp;&nbsp;food.economictimes.indiatimes.comThere's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals&nbsp;&nbsp;ScienceAlert",
+      "summary": "The perils of an imbalanced diet and its many pitfalls for Indians | Hindustan Times - newspaper&nbsp;&nbsp;MagzterSkipping one everyday food could raise your disease risk, major study warns&nbsp;&nbsp;Fox NewsThe perils of an imbalanced diet and its many pitfalls for Indians&nbsp;&nbsp;Hindustan TimesNearly All Adults Need To Eat More of This Everyday Food, a Major Global Study Says&nbsp;&nbsp;Health.comBritons drink 80pc more sugary drinks than in 1990&nbsp;&nbsp;The Telegraph",
       "sources": [
         {
           "name": "Magzter",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWsxQ1RLcHJ0TFdPbTBOVzBDa1VzZmpGVFk0MTI2Mm1sSXNSSGUxMlctZFJwTmktUzFvNFc2NDZOMlVSX3NzVUU3TnJvTnRld2UtSGF5MlpIQllpT3lIblg4M2RiZlFnQUpraFp5SjhlRUpldURDa0dxcHBzVm5QU3RlbFRKMWZCLUZ1a1lVTDczeDBDVmhvMXl6b2VSSDAtenJIcHdpWV9xYnZTR3pjWGItUXBKVHN6ZkdvWE5PRFZpdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "01add16f9380",
+      "title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu",
+      "published": "2026-12-19T16:27:17+00:00",
+      "summary": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study&nbsp;&nbsp;The Hindu5 Years Of Statins Reduce Cardiovascular Death Risk By 16% After 30 Years: Longest-Ever JAMA Trial Follow-Up&nbsp;&nbsp;Health and MeBenefits of statins can last decades for men with raised cholesterol, study finds&nbsp;&nbsp;The Pharmacist",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5"
         }
       ]
     },
@@ -417,7 +477,7 @@
       "id": "d583d755967d",
       "title": "FDA tightens donor screening rules to curb tuberculosis & sepsis risks in donated human tissues - Indian Pharma Post",
       "published": "2026-12-19T13:18:45+00:00",
-      "summary": "FDA tightens donor screening rules to curb tuberculosis & sepsis risks in donated human tissues&nbsp;&nbsp;Indian Pharma PostFDA finalizes guidances on TB and sepsis risks in donated tissue&nbsp;&nbsp;Corvallis Gazette-TimesFDA Finalizes New Tuberculosis and Sepsis Screening Protocols for Tissue Donors&nbsp;&nbsp;GeneOnlineAfter two deadly bone-graft TB outbreaks, the FDA is urging tissue banks to tighten donor screening for tuberculosis and sepsis&nbsp;&nbsp;Medical DailyFDA Finalizes TB and Se",
+      "summary": "FDA tightens donor screening rules to curb tuberculosis & sepsis risks in donated human tissues&nbsp;&nbsp;Indian Pharma PostFDA finalizes guidances on TB and sepsis risks in donated tissue&nbsp;&nbsp;Corvallis Gazette-TimesFDA Finalizes New Tuberculosis and Sepsis Screening Protocols for Tissue Donors&nbsp;&nbsp;geneonline.comAfter two deadly bone-graft TB outbreaks, the FDA is urging tissue banks to tighten donor screening for tuberculosis and sepsis&nbsp;&nbsp;Medical DailyFDA Finalizes TB an",
       "sources": [
         {
           "name": "Indian Pharma Post",
@@ -429,7 +489,7 @@
       "id": "c7faf1146adb",
       "title": "Chinese researchers set new superconductivity temperature record near 0 degrees Celsius - CGTN",
       "published": "2026-12-19T13:16:19+00:00",
-      "summary": "Chinese researchers set new superconductivity temperature record near 0 degrees Celsius&nbsp;&nbsp;CGTNEvidence for superconductivity above 270 K in pressurized ternary La–Sc–H&nbsp;&nbsp;NatureA newly discovered material superconducts at a record-breaking 0°C&nbsp;&nbsp;The EconomistA new superconductor works near zero degrees Celsius&nbsp;&nbsp;Science NewsA Break in the Ice: Superconductivity Near Zero Degrees Celsius&nbsp;&nbsp;American Physical Society",
+      "summary": "Chinese researchers set new superconductivity temperature record near 0 degrees Celsius&nbsp;&nbsp;CGTNEvidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H&nbsp;&nbsp;NatureA newly discovered material superconducts at a record-breaking 0°C&nbsp;&nbsp;The EconomistA new superconductor works near zero degrees Celsius&nbsp;&nbsp;Science NewsScientists break scientific record that stood for 7 years – discovery could change the future of energy&nbsp;&nbsp;Українські Наці",
       "sources": [
         {
           "name": "CGTN",
@@ -462,18 +522,6 @@
       ]
     },
     {
-      "id": "179094bf7bfe",
-      "title": "Google.org launches research fund for AI-generated scientific hypotheses - TechGig",
-      "published": "2026-12-19T11:25:53+00:00",
-      "summary": "Google.org launches research fund for AI-generated scientific hypotheses&nbsp;&nbsp;TechGigSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "TechGig",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYThTalQtWkFQaTd0am1YcnpmbE5zN2hadUZNNDJRcWwzcW9CTWxsbmhwaDgwWGtRUW1xZGc0ZjJNZ3JwWTlDREdyUFdQQ3EzNE5RZENWeUUzS2YxODhEQWZFN0tPTzZhaVN3Y1BKaDhKM1QwaXMtaGROd082dENJUjVtR0V6ZmFoZWFkSDV4S1RURUdha2s4UjFjbjVZdU9Ca0ljR2pkMW41TThyM01J0gG0AUFVX3lxTFAteUpyQmhLRkdKbHU2Ym8zY3doNVl6VWs5VUNPNndlWENRQVBwM2ZuVDRRMTctdFNZeXdsWXNiNkNubWVIZFdVNkNEbTdsMjU3TklhbVNrLWNyU1cxYm03QklDeWFtdGk1TXIzRXVOX0RTSXNFOTY4cEpEcV80RTMySDNfUERDQXRzcUEtNUdPaHZhei05T19EN0xYNVM0WDlVcHZtelBrb2wwcDBkdXFpNThtaA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ec2f77230ea4",
       "title": "Multimodal depression detection from audio, visual, and textual cues and a comparison of adaptive gating with naive concatenation - Nature",
       "published": "2026-12-19T10:32:50+00:00",
@@ -486,6 +534,18 @@
       ]
     },
     {
+      "id": "1e0baf33ebc0",
+      "title": "What to Know About a Newly Approved Blood Test that Screens for Cancer - WSJ",
+      "published": "2026-12-19T10:30:00+00:00",
+      "summary": "What to Know About a Newly Approved Blood Test that Screens for Cancer&nbsp;&nbsp;WSJKnowledge Nugget | Galleri: How does one blood test detect multiple cancers, and what could it mean for India?&nbsp;&nbsp;The Indian ExpressF.D.A. Approves Blood Test to Detect Multiple Cancers&nbsp;&nbsp;The New York TimesThe Global Story | Why the US is betting on a controversial cancer test&nbsp;&nbsp;BBCGRAIL (GRAL) Wins FDA Approval, Is The Stock Still Cheap?&nbsp;&nbsp;Simply Wall St",
+      "sources": [
+        {
+          "name": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3Q3S19Jd0xTb2s4NzczMmtjZUZVZDFfSkh5aWhjRDR0S04wUUxEbWJ1SlZGejZIdHFFdjBwdGVBQWFMeEtkMkJESDVSUUFOUkItWXEwenR3eW1JTXA3cVVHbmhNbFRkd1JEMTRfMlZiRHA2ejJrcnhvaFQ2TlRaNUpwVVdGMUpac2gyc2VQbXZpRGc2d1FQaXVpVkJOaDFKWlg2M2JKdW9MMlVFeWR2YnduNENqaGxF?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b32c8d321de6",
       "title": "The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India",
       "published": "2026-12-19T10:30:00+00:00",
@@ -494,18 +554,6 @@
         {
           "name": "The Times of India",
           "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "b202951eead7",
-      "title": "Infant Airway Development May Predict Early Allergy Risk - EMJ",
-      "published": "2026-12-19T10:02:36+00:00",
-      "summary": "Infant Airway Development May Predict Early Allergy Risk&nbsp;&nbsp;EMJAirway Epithelial Development in Infancy May Predict Future Asthma and Allergy Risk: JAMA&nbsp;&nbsp;Medical DialoguesResearchers identify differences in airway development among infants&nbsp;&nbsp;samaa tvNasal swabs reveal early signs of asthma, allergies&nbsp;&nbsp;UW Medicine | NewsroomAsthma, Allergy Risk Might Be Detectable Within The First Weeks Of Life&nbsp;&nbsp;U.S. News & World Report",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5"
         }
       ]
     },
@@ -534,18 +582,6 @@
       ]
     },
     {
-      "id": "4a231836d82a",
-      "title": "US CDC begins work on strategy to eliminate measles amid rising cases - India News Network",
-      "published": "2026-12-19T08:26:13+00:00",
-      "summary": "US CDC begins work on strategy to eliminate measles amid rising cases&nbsp;&nbsp;India News NetworkU.S. Measles Cases Are Surging&nbsp;&nbsp;The New York TimesData shows what's driving this national health crisis&nbsp;&nbsp;USA TodayUnited States Loses Measles Elimination Status Due to Declining Vaccination Rates&nbsp;&nbsp;GeneOnlineThis Is the Measles Crisis That RFK Jr. Won’t Take Seriously&nbsp;&nbsp;The Bulwark",
-      "sources": [
-        {
-          "name": "India News Network",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFlzSnJFMkRNVVN3YU55dTR6MXRlSU02YTlPTFRPaW9lZzc4X0dUc1plaUJaNkNDRGJ5Qi14c2d0WjJVUjhjenBESFlwaFlnUTBnek9UTjNPdHhoYUlWVE55ejBnRDNwYzNhVTY1dG16ZUp0RnNGOF84MFpKYlVEQ2k5WlN6VW5OS2MyNzlLbk9PUHdNYmtvdUg2QnYycnlsQlBROTM4UmpLeXZ1?oc=5"
-        }
-      ]
-    },
-    {
       "id": "656e219858a5",
       "title": "Could Tardigrades survive on Mars for 1,000 Years? New study reveals their limits - Tech Explorist",
       "published": "2026-12-19T08:18:37+00:00",
@@ -570,18 +606,6 @@
       ]
     },
     {
-      "id": "7e9849f7e9b4",
-      "title": "Astronomers may have found the ‘Heart of a Lost Galaxy’ inside the Milky Way: What is Omega Centauri? - Education Times",
-      "published": "2026-12-19T07:50:00+00:00",
-      "summary": "Astronomers may have found the ‘Heart of a Lost Galaxy’ inside the Milky Way: What is Omega Centauri?&nbsp;&nbsp;Education TimesAncient Milky Way merger may explain a star cluster's strange orbit&nbsp;&nbsp;MashableHere’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way&nbsp;&nbsp;Universe TodayMilky Way collision sparked massive starburst 11 billion years ago&nbsp;&nbsp;EarthSkyThe last great cosmic firework of the Milky Way&nbsp;&nbsp;UB - Universitat de Barcelona",
-      "sources": [
-        {
-          "name": "Education Times",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMklNY1FYbHZhM3hKeFZHNk9OeDJhbkRhejJPQW8zVHQ4OWZPcGx5TTFlVmw2aFJZSW5tTTRwNFk1RlBWa2gyZy1lV0x1MWVxWF9nX0RQcnBHUUQ1TmxXWWtqODR5Q3lRVW94Q0g2Q0JIM08yT01scjNSS0U0VlY3QjdlNXBsNndOUVRUb2ZNdXJjTFJRc2ZjbVJXenVvX3pJa1FmanVVZlNXeXQ4a0JYQU1NQzBfcE5YRHF3em42YjF1ZFJXSFExQmRkdkQtZWtUNDBVQ25KYnhYRHlZNXNQbVdWc3dUMjNITnhQcFowVDRIZTFMc3fSAfsBQVVfeXFMUHFWU0hJczUxRFFBSjBIZDh4cHdqM3QyZzltUWdmUXJtVmJ5SXRuT2NZeDN4UEVvQ2l4VnB3RE9QZnV0WjAzZENabzBxbnpBT0VGMHdOQzNmNDBRcG5fanBRb3lVWUZyM3B1OHJDOWd2RW9GY3k0NERaN1IzUFF5YXFJWGRWZHhHekZLZlJCSlZTLWpnSE8ycDZ5OG9XcmRiVWluOElPS2RsZUtmOXhlLUdVczl1bEFhU3VMWEEwMTQ4cU5HMUJLdVZ5bHRjX1NtQzZETDQ0TENwYXdoN1ZLbzl6ZTdCZGxfSEhVOVVnVTJDNktNZGoxMVpmWnM?oc=5"
-        }
-      ]
-    },
-    {
       "id": "20cec684941a",
       "title": "Pill shows promise for radiation exposure treatment - healthcare-in-europe.com",
       "published": "2026-12-19T07:02:08+00:00",
@@ -594,26 +618,14 @@
       ]
     },
     {
-      "id": "eae0d04c83cf",
-      "title": "Coconut Oil Skin Care Does Not Prevent Late-Onset Sepsis in Extremely Preterm Infants: JAMA - Medical Dialogues",
-      "published": "2026-12-19T03:15:08+00:00",
-      "summary": "Coconut Oil Skin Care Does Not Prevent Late-Onset Sepsis in Extremely Preterm Infants: JAMA&nbsp;&nbsp;Medical DialoguesCoconut oil doesn't reduce risk of sepsis in extremely preterm babies&nbsp;&nbsp;The University of Western Australia",
+      "id": "fff91a785c19",
+      "title": "Cervical cancer tests see few takers - Bangalore Mirror",
+      "published": "2026-12-19T00:30:00+00:00",
+      "summary": "Cervical cancer tests see few takers&nbsp;&nbsp;Bangalore MirrorKnow the preventive measures and risks for cervical cancer&nbsp;&nbsp;UCLA HealthCervical Cancer and Socioeconomic Inequality: Why Early Detection Must Reach Every Woman&nbsp;&nbsp;Kashmir ConvenerEven after receiving all the HPV vaccines, regular cervical cancer screenings are still necessary.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMEd0VjNPNncwQzZCemZRd1FvSGhXZmxKTVpkS1ViaUVxYURaWDNjYjcwcjBDaHU2OXpDSjZXNzBNR1REODM4T3pKeXpPZ21ROFF6d3RuOXBFLV9PVlAtREduQjRyWlNyNHQtNFpJOFlQQWFSYTdLaXh0R3R4cjJVc1dTZFJJdV9TYk1waVpsWU9sdU1mY2JoTU85cmx6UVBFU2daWl9yb1dXSjRXUWI5UXYyeVlxWXlGUUVuNEtGcmNPeEpGVGdObDBxS3VaMGNnUFlsekhVM2M1a2ktdUZmYVlkcEhfb3hF0gHuAUFVX3lxTE9WcUpDOHZlUjBIeVd3cnFFeW1VbWxoQ1FabS1aQk03RFVpT1pKU2lfeEpobXFmR1lEbW03ajE0N09MZFpDekVNb0w3YUd4UFkxTEFmZjRfSVo3YmdMZGg5dXFSRms3MkEwUm0wZTJHRG5OWXZBV21WNTFFZWZTdjBmNDUzSGxhVUVKc2Z4MGg5RWpxX3hsSUdZNklwTjFDdW9oNkRfZXBOMG5LbkZZdFpGRXNGX25kZnBjYWJqN1RXSjFpYjlNbVI4NDVhZEdqcUhkLXhaLTdvUDJXaXdJSEFGcFVWWU40by1MR3pBdVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e789d4faa355",
-      "title": "From persistent coughs to recurring colds: Doctors explain why winter brings more respiratory infections and when you should worry | Health - Hindustan Times",
-      "published": "2026-12-19T01:32:05+00:00",
-      "summary": "From persistent coughs to recurring colds: Doctors explain why winter brings more respiratory infections and when you should worry | Health&nbsp;&nbsp;Hindustan TimesHealth officials say winter can be a tough time for respiratory illnesses&nbsp;&nbsp;WVNS10 Tips for Winter Allergy and Asthma Management&nbsp;&nbsp;Respiratory TherapyBusiness Spotlight: Breathe easier this winter with help from Alta Vista&nbsp;&nbsp;lasvegasoptic.comBreathe easier this winter: How cold weather affects your lungs&n",
-      "sources": [
-        {
-          "name": "Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPNmxKUGUtRGkzUm0zMW5rYzNxZjhOT3FLMmd6WWNReDAxdTlyTnhzdC1pV1VKSFBydnh5RHVyNTlYNU9NQTlDUVJfa1Jia0dwSk81OGYzbUxBb3RLckl6OWRiTWRhR3p4a091SWpZZW9Rak5TeFE0T0RsM2dFeWJ4TFlYbHoxWDZtdHhMMi1yckhoUDlBQVpqMWkyZ1ZXSXg1aEZ2X2lGSmE5QXIzZmRuVjB5T3N2a3Rha2NmSWdvc1BETFVBUFZJMGtSazBoQWtVTkdRVHJ3RzZMNnRiQk5vVWlFS1lBU0ZjemxtTVVRSjR3UFhOeENqXzYydk5jUlpjYkVSX3JXQktESGtwTGNiVEwwLXAtQmNGbVpNZFpTWTF1NWR30gGqAkFVX3lxTE1sUGxUX0NFaGIxNHZleHphYlMzZ240QVphTUZ1RElDalFuM2swLTF5ajVldWVWalV4NUNqQXQtSUlDVm85NHpWU0VKNmVpRUQ4UU1tdWF1bHFidWFFWFgxdlhyQUZTczFQX05uMmRoUW5HcFpGLWdPams2Z0RjSnB4Ykk1ZDE2VVVpT09UbnRMZ2RIeTFHVFRhc0gyU3lvOTBNMzhLTnFKdGlmSHRDUV9SZ0Izbm11a05icGFZVGxBQWxZSTFxUjV5a3loTjJMMnBWc05salQtZ2xTREcyLU5EZ25QemN2a2xtOUV3elZ1NTR4dFY3bzJwc1VsMnpxOGl5ajNfLWtOc0lvcHFpQ1pmbUhXWDluLWpaZVdrZ0FESHpzS0NvWkFFZmc?oc=5"
+          "name": "Bangalore Mirror",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVERYMG5MSlRnNEwxanp5ZThnMFdrQjV0OUd3UUlXMFhCUFFJYXNhcFBwTGxlWElKSnFGeTBQNkN2TW9HWnFEQk9uUU9YWW9IVXFoREF1ZGZfU0FpWE1ScGR2WnlFMFFiRmtreTgySFV4dlNRMkgzaGpGS0k5X2djcllvNVNGX0ZlN05DMzRuYmFBb1VkU3dZUlNUVWYzWFN2Mk03eVREdHpkbE9PSTJyVGpENk13UmdBalHSAb8BQVVfeXFMUDlDam5mWm9ORFZtaExwdDZqdHRUQjZITnNOZkdBV0FHeFFKdm5RSGJzVmJpVl96Z2JfQ1QyWExtSFJyemFwaTM2emk5dlVVSExsVFliYmtrREh6cUxMOUdPRng4OGNmM1I3dVZHZXdqd1haYzc4TURMZThhYXhCckYzZmhJYjk0STN3dVR2dTFBVHZXa3RQZlctYWlKYkdFUGdudEZZb0p4Tnk3Z2FFMF8teFlqWHhYaHV4a0lUYmM?oc=5"
         }
       ]
     },
@@ -654,18 +666,6 @@
       ]
     },
     {
-      "id": "3427848d4825",
-      "title": "2027 health care opportunity lies in closing the gap between Innovation and access - Hindustan Times",
-      "published": "2026-12-18T10:31:03+00:00",
-      "summary": "2027 health care opportunity lies in closing the gap between Innovation and access&nbsp;&nbsp;Hindustan Times",
-      "sources": [
-        {
-          "name": "Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGhld1dDNkNFS3BwYm81eWtSbmZzTnBuVUZZWGhhSmhjOHZOQUdzc2NnckNGTUVBSXJBOTJLMFFLbmNsUzFrVUtYQ2pEbk11dmVaVU4wVkR6REg4MEpjSDJuOHdUc0pXV1BQU3dVNkxfbzdrenZoVkgwMHhQTFkweC1jX3FkX3ZWZXNUZmo1RzlpcVdPbUYyX21Jd1E1QWVWZ3J0dEJvNzBfTU5xZDJzd25LUXRNMWpTTHEzbDEzcEtnOXdrdE85cmtsbUtwSzJSWTV1NU9BZWs4MTczSnhOdkVLczZZLXkzeWRoMjdCMGg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "0ba80fa13cbc",
       "title": "Bone-to-brain signaling may help maintain cartilage and joint health - News-Medical",
       "published": "2026-12-18T06:32:00+00:00",
@@ -674,18 +674,6 @@
         {
           "name": "News-Medical",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUFGSFNFZGdzYTMwMXJQM0VTRG55aDhBY2FnWkdoX0o1bkNFQTk2eUJuM1J1WDVxNFpQYW03VUU0ZTVGWF9WaTFmOGs0bnJtdGlTNlAxOVp6Vmw2UGJVanl4RGNENGcyZGdwbjQyYndqdk5xQVh0enNGMVpEQnEwR3FHMVNXMXNzTndXa3BNb2o5VlJKQWd3Y1MtYlJkMVJyajFoSHo3cEEtRC1OQ3lTdEYzc3pTclU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c32ac55433fc",
-      "title": "Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine",
-      "published": "2026-12-17T19:29:56+00:00",
-      "summary": "Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency&nbsp;&nbsp;Inside Precision MedicineWhy Pancreatic Cancer Vaccine Trials Rarely Improve Survival&nbsp;&nbsp;EMJCancer Vaccine Studies Reveal Progress and Clinical Limits&nbsp;&nbsp;cwibc.co.idPersonalized cancer vaccines and KRAS drugs: where the clinical breakthroughs stand&nbsp;&nbsp;www.razonysaber.comPancreatic cancer vaccines show promise, but survival gains remain elusive&nbsp;&nbsp;Bol News",
-      "sources": [
-        {
-          "name": "Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5"
         }
       ]
     },
@@ -714,30 +702,6 @@
       ]
     },
     {
-      "id": "53812f7ac7d3",
-      "title": "Falling asleep faster is linked to changes in brain chemistry - Medical Xpress",
-      "published": "2026-12-17T15:20:11+00:00",
-      "summary": "Falling asleep faster is linked to changes in brain chemistry&nbsp;&nbsp;Medical XpressSee more headlines and perspectives on Google News",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWhmUVJ1d3JMa0tNMGVJbHF3MmZIemRORGVoLWItX0VVVlhoTTI0ejkxbjNRRzZEMFlMbTAtS2l1UjdHYzQ0T09acDlPYmpsRURNRkNHbDRjWVk5dHpVMXRSRDB5YUlSSll3ZEJYNlZ5Q3hFaGtKUHA1bFZXMkdwNUQyWTk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "40c67d368588",
-      "title": "Cancer Risk Rises Among People Receiving Long-Term Dialysis - EMJ",
-      "published": "2026-12-17T11:18:34+00:00",
-      "summary": "Cancer Risk Rises Among People Receiving Long-Term Dialysis&nbsp;&nbsp;EMJ",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzZPNzFRck9YamFMc1pTNnFhc1BzQzVRMVk3R0NMMUZ1TURXUEo2TVJ0dk85RDdkdFdCanpXMGI0X2ltYzdhRjlKcnE4bGRhTEU5ZmlDaldmcGtjblczNUNhM2VOVG5mQ1ZJczhlTHhaa1k3Yk9pTms1M1FKR1lSeFRreDVERWdIc1I0elAwWjVIZUY4TUNLcmd6cmxJTjhiMDZiUjZn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d94cf7aaac97",
       "title": "Air pollution raises lung cancer risk: One in four cases not linked to smoking, say oncologists - Telegraph India",
       "published": "2026-12-17T03:08:54+00:00",
@@ -753,23 +717,11 @@
       "id": "8e8c273b36af",
       "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease - NEJM",
       "published": "2026-12-16T22:56:35+00:00",
-      "summary": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease&nbsp;&nbsp;NEJMPerspective Sets Evidence Rules for Cross-Species Ebola Vaccination&nbsp;&nbsp;Bioengineer.orgExtraordinary meet on Ebola vaccine&nbsp;&nbsp;BusinessLine",
+      "summary": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease&nbsp;&nbsp;NEJMPerspective Sets Evidence Rules for Cross-Species Ebola Vaccination&nbsp;&nbsp;Bioengineer.org",
       "sources": [
         {
           "name": "NEJM",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8weEdhckttM3h0a3ZzcF9CNFp0QkRBdUtxbV9GYllzOExMS3NWQUU0bU1jb3RReFRPVDZ2X3ZkajVZZm9tZjNHQmJud0tSSzhJSFZMSVJkV0U3UlBheDRR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "747ae35978eb",
-      "title": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases - Eos",
-      "published": "2026-12-16T17:02:54+00:00",
-      "summary": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases&nbsp;&nbsp;EosDengue surges in Peru and Ecuador amid El Niño-driven heat and floods&nbsp;&nbsp;Mongabay‘Worst dengue season in history’: El Niño fuels health emergency in Peru&nbsp;&nbsp;The GuardianPeru Dengue Death Toll Hits 193 As El Nino Fuels Outbreak&nbsp;&nbsp;Mena FNPeru Dengue&nbsp;&nbsp;Bluefield Daily Telegraph",
-      "sources": [
-        {
-          "name": "Eos",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWV0RkUyZmQtWk9Fblp4aDlGd0pRNklUYl9lU204dGZjZjlGVmdiU1l4THY0N2h2bTVlRWlHTFF6Z0dWQk1yMVU2OEJ5M3NPZU5Tbk9WbTNrc19lSXJrNmFkc2xKUllBMTI3RzJBTzl3VHNwYVV3Wk5fMTNSdTNzNDlBZV9wdWdxa1dOV0dKaktCeC1wTUdJYVlrS0llcWNzaU9RYlR4WWs?oc=5"
         }
       ]
     },
@@ -813,7 +765,7 @@
       "id": "f1b3ec687b87",
       "title": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease: Study - Connected to India",
       "published": "2026-12-15T09:45:19+00:00",
-      "summary": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease: Study&nbsp;&nbsp;Connected to IndiaHealthy Plant-Based Diets Tied to Better Long-Term Outcomes&nbsp;&nbsp;MedscapeNot all ultra-processed foods are unhealthy: Study | To read the study in detail | Inshorts&nbsp;&nbsp;InshortsDiet quality matters more than food processing for heart health&nbsp;&nbsp;News-MedicalHealthy Ultraprocessed Veggies? Athletes' Elevated Troponin; Cardiologist Sex Gap&nbsp;&nbsp;MedPage T",
+      "summary": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease: Study&nbsp;&nbsp;Connected to IndiaHealthy Plant-Based Diets Tied to Better Long-Term Outcomes&nbsp;&nbsp;MedscapeHarvard study suggests some ultraprocessed foods may be healthier choices&nbsp;&nbsp;Scripps NewsHealthy Ultraprocessed Veggies? Athletes' Elevated Troponin; Cardiologist Sex Gap&nbsp;&nbsp;MedPage TodayMajor study reveals some ultra-processed foods may be good for you&nbsp;&nbsp;7NEWS",
       "sources": [
         {
           "name": "Connected to India",
@@ -825,11 +777,23 @@
       "id": "c85f7d6b6526",
       "title": "Bathroom viruses can reach your sofa and bed in just 24 hours - News-Medical",
       "published": "2026-12-14T15:34:00+00:00",
-      "summary": "Bathroom viruses can reach your sofa and bed in just 24 hours&nbsp;&nbsp;News-MedicalWhat happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests&nbsp;&nbsp;CIDRAPWhat happens in your bathroom doesn’t stay there, new virus study reveals&nbsp;&nbsp;Fox NewsNew Study Reveals Just How Far Germs From Your Bathroom Can Travel Throughout Your House&nbsp;&nbsp;PreventionThis Is How Viruses Spread Through Your Home (& What It Means For Cold & Flu Season)&nbsp;&nbsp;Yaho",
+      "summary": "Bathroom viruses can reach your sofa and bed in just 24 hours&nbsp;&nbsp;News-MedicalWhat happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests&nbsp;&nbsp;CIDRAPNew Study Reveals Just How Far Germs From Your Bathroom Can Travel Throughout Your House&nbsp;&nbsp;PreventionThis Is How Viruses Spread Through Your Home (& What It Means For Cold & Flu Season)&nbsp;&nbsp;Yahoo HealthCan Viruses In Your Bathroom Spread Throughout Your Home?&nbsp;&nbsp;RTTNews",
       "sources": [
         {
           "name": "News-Medical",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGFtR1pham5wTUo2UVBLSmpMWkxybEZvZ3o4b09Pc29pb2Rvc1JiTW5KUDRKbENrbS13QXRSS0RzcXl1SmtNQzNxQ3daZk44OENhQTJUaEVadWFLaEVCM3FIQ09lY0diYmJlWktoYkNXX1dIc2NDMlllekJ5YjR0dFhuWU9PR0hrNGJEQmVlakY1UnpRT0k4aldMTzFzdG80b012SXAzTXpIbmdjbnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "87c3c6a4c41e",
+      "title": "Winter alert for asthma patients: Symptoms, prevention tips & more - Deccan Herald",
+      "published": "2026-12-14T13:48:14+00:00",
+      "summary": "Winter alert for asthma patients: Symptoms, prevention tips & more&nbsp;&nbsp;Deccan HeraldFrom persistent coughs to recurring colds: Doctors explain why winter brings more respiratory infections and when you should worry&nbsp;&nbsp;Hindustan TimesBreathe easier this winter: How cold weather affects your lungs&nbsp;&nbsp;The Courier ExpressHealth officials say winter can be a tough time for respiratory illnesses&nbsp;&nbsp;Yahoo10 Tips for Winter Allergy and Asthma Management&nbsp;&nbsp;Respirat",
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQk5IZ0c2M0t3OWFBMUg3dWtWWDM4bE03Q2dxckZiWHhXa05ld0haOUJzRVN0WXVTYmdOUlNSOGZwWXc3ZHJJTktGUkJFQmlTV1hJeGkxWXl6Qm92dHREU3BCaTlLeHczd1Q1WVZqVnR2dEZHTXdFZHZSYzZhTWJvV29sMWJRZlpwTGtHNDhMbkhhNVhnSjJMcmR5Tm0xOWxyT1VTeDJSeVdtRTljRGJvWTRoZGotbGZN?oc=5"
         }
       ]
     },
@@ -842,6 +806,18 @@
         {
           "name": "Hindustan Times",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1VTOC1mNlNjVlN4OFYyMWktMnd1WW9hWVh6WDZrdkczcEtfWFFPUHZMUG41ZFJzeVNia2lQR1BuTXJmOTdUa1NXalBxQU8zbDZaS2NER0taNDFwUnJOblM2YzFtNm5zRnRYQXdOTFdVSEJVZVVDbGUxQlo1UW42R1k0TW9IR0tGLWdxNllFZVl0ZGxZLXpKS2ZyQmhueGFNM3FCTVp6bUlPWFAzVTItR3BJcVNlUUtKa2xDVklVek94S1hVTkdpcEN6VUhvakZhT0Zn0gHYAUFVX3lxTE5FSVM0TkgtZVRxZVVEbEJ3TTBJeDJfUWNFZEU0SHFiZTdHRG5NUzdpOUkyYTN2aGRIN3J1SE1aSlBUSDdYUml6SkV4NmFCOVR3bWZxWjgxbzFtTHlzTTRDWGhRdU5SVks2Z2VFdXZ5MmZvTDFMUXJRbjg0Tnl5ajhQZVBGbmlXVnhldDZzMEJnUlFqU3NmMlQyOVE3eS1OUC1sU0ZPUW5Xc3BRUFktZTJjdjJTV2k1LThMYXo0WUFFRVpiRTJSdEtkc2tVYlRRT1N4VUtaMlhzTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aa192de65981",
+      "title": "Protest against new Israel's new government in Tel Aviv - in pictures - www.thenationalnews.com",
+      "published": "2026-12-14T12:02:04+00:00",
+      "summary": "Protest against new Israel's new government in Tel Aviv - in pictures&nbsp;&nbsp;www.thenationalnews.comNASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots&nbsp;&nbsp;SpaceNASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough&nbsp;&nbsp;Science DailyNASA’s Roman Telescope Just Captured Thousands of Galaxies in a Single Snapshot&nbsp;&nbsp;SciTechDaily",
+      "sources": [
+        {
+          "name": "www.thenationalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjlab0NOV3AzRlJQQ3Q4NzE3UWlRWk9QZGhyRVFYVkx0V3FpNE90NURJY251ZFpZb3FnTVI5T2xOSVc1QmVndC1qT3ZTbm4zYU0yRWRDVXVsNHpWNnl1ZlNLZ1NoZHRWZFJmZk1hdEdQVlJpT2FBYnA1VmFVOHFlWURxQURXNFRjVEFianJSeXFnSDJPSHdzZEFoaUVEaDEtbjR6YjJGV21YWXdkYks2WnhOR1d5Zw?oc=5"
         }
       ]
     }

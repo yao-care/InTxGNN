@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Serial Electrocardiographic Amplitude Variability Across Potassium States: An Exploratory Study With Stable Controls](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbkNXSmpVcm9JcmlvZ1ZRZmFNS0l3cDU1QXQ4Sl9YNmJTNng4YzBHWTVFRlZNcTVaVExBanlVUmRXWEd6eTRjY2pNQXAxbjVvcFFBNml5bDF6aUhRbUxxVVpOemVMSVNEX0RwQ3IzYkQxWnVBUzZKZFRoLTA5dVZjelI0VWI1LUpkUDJWcl9pN05FMmJubmJqUGpZN3JJV1p2MjdtdXpHYVFjNXhkLTB1LVhPellWbWJsTVNMa016dzBBcnZLTzlGOEpGNmgwRzMtWldldVc0REFhTTQ5aENCa1MwZHBSTVFSOHc?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbkNXSmpVcm
 <span class="news-basis">Link: “potassium” → the news mentions this drug</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRkJDbnRpNDlvcTdpNjdlNXFKSllXSTk5Q1YzaU5OenhyS1B2a2haeEQtVVZScENmdU5qcy1talU5bGpic0JSd3o3OW9fQU5fdktFUFEwLXBTU1Rsd1ZV?oc=5)
+
+---
+
+### [Too Little or TOO MUCH Potassium Poses Major Danger - The People's Pharmacy](https://news.google.com/rss/articles/CBMifEFVX3lxTE0yTkJzNkVrLWs1RldQZHZvV0hrV1F4Y3J3R0hFUVlyTGw1R1FIR2d4QUJvVFBralBEc3dMdUhxSWJBUjBaZjk0VDNaeFFaNHZXR0RXMzdVVTIxQXdERVdsZnlwcnZHTk4tWHREZEloYXFYUnozaDhNVTQ1aVI?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Potassium</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMifEFVX3lxTE0yTkJzNkVrLWs1RldQZHZvV0hrV1F4Y3J3R0hFUVlyTGw1R1FIR2d4QUJvVFBralBEc3dMdUhxSWJBUjBaZjk0VDNaeFFaNHZXR0RXMzdVVTIxQXdERVdsZnlwcnZHTk4tWHREZEloYXFYUnozaDhNVTQ1aVI?oc=5)
 
 ---
 
