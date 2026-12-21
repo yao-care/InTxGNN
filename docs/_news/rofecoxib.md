@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Rofecoxib News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 
 ## Related News (50)
 
+### [CARE Hospitals Experts Share Winter Joint Pain Precautions - Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
+
+---
+
+### [Risk for Autoimmune, Inflammatory Rheumatic Disease Increased With History of COVID-19 - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2RMNVBHYTBVd0FiUTI1ME1oMHBiU1Y0ZDl0ZGNuTEZhcHBxcDZ2d3NzMWgwM2FENHVOa2NvR01oWVpZbUtFemlYU3Z4TzJVYk1iVTVQZ2VRMVlKVkRuNkU0SXBuYkVCd0QtMnBicUp4bzcyZ0h1WnBPR004OXFvS2p5R3MyQkdpYkpBeUhreDFvTHNvYkVPU2w3OGVDMnFUelVVQUlhSU55X1FkaGlyeG5SWHJzT2c3UWRvNnVCMFg1Y09CTlJ1RE5kRno?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2RMNVBHYTBVd0FiUTI1ME1oMHBiU1Y0ZDl0ZGNuTEZhcHBxcDZ2d3NzMWgwM2FENHVOa2NvR01oWVpZbUtFemlYU3Z4TzJVYk1iVTVQZ2VRMVlKVkRuNkU0SXBuYkVCd0QtMnBicUp4bzcyZ0h1WnBPR004OXFvS2p5R3MyQkdpYkpBeUhreDFvTHNvYkVPU2w3OGVDMnFUelVVQUlhSU55X1FkaGlyeG5SWHJzT2c3UWRvNnVCMFg1Y09CTlJ1RE5kRno?oc=5)
+
+---
+
+### [7 Simple Ways to Cope with Joint Pain in Winter](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDRRQVJVSlZKaFIxSlM5RUh6eDJvemtPYnV3OU5EYzNwa2xPUFlIVjhyOS1PNEduajdJeWl2dHJNWEpGQnZtcEN1OE9NcDVDY251RnB2VXUtdXo4NFZ5Z1JFaExsLTE5c0Nfb3FZZXhzVnR0SFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDRRQVJVSlZKaFIxSlM5RUh6eDJvemtPYnV3OU5EYzNwa2xPUFlIVjhyOS1PNEduajdJeWl2dHJNWEpGQnZtcEN1OE9NcDVDY251RnB2VXUtdXo4NFZ5Z1JFaExsLTE5c0Nfb3FZZXhzVnR0SFE?oc=5)
+
+---
+
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">migraines</span>
@@ -50,6 +80,16 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 <span class="news-basis">Link: “migraines” → original (approved) indication</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
+
+### [Can your joint pain really predict changes in the weather? - The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
 
 ---
 
@@ -73,6 +113,16 @@ Source: [Baku.ws](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tT
 
 ---
 
+### [BAKING SODA Can Remove All Belly Fat in Just One Week/Reduce joint pain/Keto Healthy Recipe](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
+
+---
+
 ### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
@@ -80,6 +130,16 @@ Source: [Baku.ws](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tT
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
+### [How to reduce joint pain in cold weather](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25p
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnFuUUFlM25aYmtWRTE2RFRicFlOR3VuUzAxNVNkbU9OLU5hOGZFX3Ntd3ppVTI3T0RaYWN3bUdQbFluUHNFdWU4NXBVQnczMDU5UW9DMnY1eXBQMEo5MnpzSEVMRFdnM1l4YUFUODZTREY5bVRfOWZsbHI4RTFYSFdxR1NFa2RueTZKMlIxM1QwQ1ExWlA5UVZ0U1BEOVR4Y2ZCcTQ1VjJNWDQ?oc=5)
-
----
-
-### [The winter inactivity trap: How reduced movement can affect joint health - The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
-
----
-
-### [Terumo BCT & Taiwan Bio expand collaboration to automate manufacturing of knee osteoarthritis cell therapy - Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
-
-2026-12-06 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXdkX1FzZTdoNDBNRXBoa01LdUNwZTlXM1BiWHUtS1g3b3ZMbUpra0h2VUhsd2tpcEhPMjZ3RGh1eUR3QVBRZnZvR002ZTBFUHZHbnVKNzhRT2MxbEN1LWhfOWJMSGJqX2pwTTJmLVAyNkNqaUxuSzBwX3l1UzVtelphakNwRmRLWGtFVTBBeDNfaVZHVEs1QW5EWFZqZVFoX0t0TFlKNWxjOTZWRk1vRFhhSGF2eXZPdUFFX0pCQ2hiaExJYnBla0h2aENWSG43V19MelkwcUNyQ1RKTFI2QjhR0gHoAUFVX3lxTE1sTTVOOVVrYUE3ZG0wQzhzaFlmaVRmZ0FmTHRmbDJiOF9aT3hSZjNmNGJIem56azU5MHZvOXd2V1RBeWE5bS1xTXRoLWJpMkQ3b2JsS3NSVl9vRjVFWVd4UjBlM3ZkOGFoNXZ0LU1UQTFlSnBJM3FpQW5GT2xicldXSmNIUDd0bjVENlo3ajhPZ0VEYkU4ZjJEcUdlenlNTTRQb2tuS21nRU1Nb3BqUzZSMUxFUHZHMGR0aTV4bDNZandkU0hSZDdYcFlBR0FCUURBV3ZEdjhUM2ZXT1ZmSkpuSUhUeExIa3o?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
----
-
-### [Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
----
-
-### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
 
 ---
 

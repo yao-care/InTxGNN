@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [Year in Review: AI Advances in Cardiology With Evolution of Agents and LLMs](https://news.google.com/rss/articles/CBMikAFBVV95cUxObWVPcnJkc3lFUTlha2F1MEZLXzRqNzRWZE1TLW96S2taWmlMUFNnNEE3eFpuNWJDRHBzYzZwLXBYZm9sRko1QkZQN29zUFdsQkRsVGJuRlhoLTRqSWdFaWpNaTFycmcyV0FtOWpPRHNyTmpwV19VV2tUczA2RVc4dXk1N2h0VHIxZWF0Um4yMUc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [TCTMD.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxObWVPcnJkc3lFUTlha2F1MEZLXzRqNzRWZE1TLW96S2taWmlMUFNnNEE3eFpuNWJDRHBzYzZwLXBYZm9sRko1QkZQN29zUFdsQkRsVGJuRlhoLTRqSWdFaWpNaTFycmcyV0FtOWpPRHNyTmpwV19VV2tUczA2RVc4dXk1N2h0VHIxZWF0Um4yMUc?oc=5)
+
+---
+
+### [Without the need for open surgery, a 73-year-old patient with severe heart disease recovered quickly after a 3-hour procedure.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
+
+---
+
 ### [Belly fat may explain why ultraprocessed foods are linked to heart disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
@@ -221,7 +241,7 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUl
 
 ### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
 
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -516,26 +536,6 @@ Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihgFB
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
-
----
-
-### [Nearly 4 in 10 participants in 27-city study found to have fatty liver; Pacific OneHealth marks Gut Health Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [TheWire.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk5wWVBNOU15ak5wMG5HcnM0QW5KTXlvVEx5SUs2QWhxMUYxUUNtSkFYQlZKOVF4b2o0ZTdLcGljcnJncWZGSHpPZlNPTXYwVmluZHdOeUdmYVRxQnZ4VWczRGRmTkY0TUxTRDRwNGR3ZHF6eWRoSEFESkhHZmRBbDhwZDF5VnNnQmlWekl5eG9XbmlHdjh0bWJtZ3NhWURvMms1ZTZYQTJRSmRld0FxUmtFeUF4OWRmRnE1NmVrMmttMWc3ZUZ3aDNkM1lvMHZHUnprM1lTb3k4OGt5eGpGRmxfMNIB6AFBVV95cUxOWWhvU1RrenRURjFQa3R2dTFvd2VoLUtNUEFLcFM4OU9lbmNxeEt3OGRZUWtjQy1aTU9nSzFWYlEzU2hCTnhFRndkQmlaeWR6MXVuVWxXYS1jRFRSeHdSaGZUV2ZleDZYSm8xY2x6Tld0ekE1cmtZTXlfeGxUOUx0ZjVZMW1yY093RE1SMEZSTDA4Q0NiY1lUa0Q2SGV6ZHltODJYVm1BWkUzTWg2aUYzQ0pib0g3SHk0NktHSTFsUjNfMFNxYlhVWDZ2NG5MalRtRm42VE5jd3VHb0lsZVk0SGRnRHRiR3lh?oc=5)
-
----
-
-### ['Nearly 4 in 10 participants in 27-city study found to have fatty liver;' Pacific OneHealth marks Gut Health Week - Business Standard](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkxGTThlcmF4dHdibUFTZ2wwbUx3QkdnMFItRGRZZFByNkswYXZoUHV3YWFsaTk2Qm1OOUJ3TkZhS25GcThkYXRaZVA0REl5UW9WWHhiZFZmaHUwQVlIMlNFMTllYVZKRkpvZkxuNG15RFotZE5IVmhWSER2UWFDZWJmNGFvWDl1eFhqYmstSmNLLXZvZ1JWa2R4N1VNeU9pTFpmc2JCcmtqSjhWRmM4QlVUZlBqeUlKaXZNUURlYnFZblNSZnlweFlKRVFBeWhESVpuOVJNYlQ3V0JXdWswR0tMTUl6VjM2Y290ZVF3el9NQkhYZ200X0JTc1V0ZXE4bThycFNIZTByZF9Odi1jUjBoZG9QdHgxZExn0gGgAkFVX3lxTE1VeURBNGxzazMwREhOVkdqVE84U0k4M255OUNtNlFleEl1MlU5RDlMamtqcUFOTzJtT2VXZWhyWU00QWVXcER6QlJKODRUM3prRnROa0tybG54WFRsZ2czTHQ0b1VVV2Q2OHhHRERpN01zQnpBN2J0cDItN0lLVmJWU0piT2pPLVI3SW1keVQtcndGV2t2R282VVJxcGtwSGV3YmtHaW1DdGJzcDJoMktxOXlXclNybmxtZFYzaW1xaXJmZWlPQ2RPbG9PdVpfYWtnNkl1Nmd1Zm9Wb0c2c1MwdUJpd3V4RjJWVWZpa19yb2lWSjJpMHFkczM1THI0MHlJME1uZTJRUmE5dE9BUWhFc21mZm1QbG8xUTkyQ29mRg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Business Standard](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkxGTThlcmF4dHdibUFTZ2wwbUx3QkdnMFItRGRZZFByNkswYXZoUHV3YWFsaTk2Qm1OOUJ3TkZhS25GcThkYXRaZVA0REl5UW9WWHhiZFZmaHUwQVlIMlNFMTllYVZKRkpvZkxuNG15RFotZE5IVmhWSER2UWFDZWJmNGFvWDl1eFhqYmstSmNLLXZvZ1JWa2R4N1VNeU9pTFpmc2JCcmtqSjhWRmM4QlVUZlBqeUlKaXZNUURlYnFZblNSZnlweFlKRVFBeWhESVpuOVJNYlQ3V0JXdWswR0tMTUl6VjM2Y290ZVF3el9NQkhYZ200X0JTc1V0ZXE4bThycFNIZTByZF9Odi1jUjBoZG9QdHgxZExn0gGgAkFVX3lxTE1VeURBNGxzazMwREhOVkdqVE84U0k4M255OUNtNlFleEl1MlU5RDlMamtqcUFOTzJtT2VXZWhyWU00QWVXcER6QlJKODRUM3prRnROa0tybG54WFRsZ2czTHQ0b1VVV2Q2OHhHRERpN01zQnpBN2J0cDItN0lLVmJWU0piT2pPLVI3SW1keVQtcndGV2t2R282VVJxcGtwSGV3YmtHaW1DdGJzcDJoMktxOXlXclNybmxtZFYzaW1xaXJmZWlPQ2RPbG9PdVpfYWtnNkl1Nmd1Zm9Wb0c2c1MwdUJpd3V4RjJWVWZpa19yb2lWSjJpMHFkczM1THI0MHlJME1uZTJRUmE5dE9BUWhFc21mZm1QbG8xUTkyQ29mRg?oc=5)
 
 ---
 

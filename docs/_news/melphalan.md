@@ -80,6 +80,16 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV9
 
 ---
 
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
 ### [Deep learning-based ultrasound imaging for early detection of estrogen receptor-positive (ER+) breast cancer: current advances and challenges](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa
 <span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
-
----
-
-### [Genentech’s Wilserdly approved by FDA for early-stage ER-positive breast cancer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWJ5WFEtYUZRSlBnRkI4T0FUcDBvSTVtT1pYdlhTeVc4ZUd4ZXc3Um9uc3dYcmFlRWpPc1NHcVJvQmFXMkJiTDZtUnpIQ1BVRkJETDNGaE5zSW14MXFJSnlfX2FIMXJRNnhDOTFRSkVFSENMNlo2NWdHYmQ1YTZaTVc3cFZpYnRkSkhLME5IRjZJVFZEOGdhRFFBektEUDZSbTNsVFNLZ2s5dmVWaGVB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [PMLiVE](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWJ5WFEtYUZRSlBnRkI4T0FUcDBvSTVtT1pYdlhTeVc4ZUd4ZXc3Um9uc3dYcmFlRWpPc1NHcVJvQmFXMkJiTDZtUnpIQ1BVRkJETDNGaE5zSW14MXFJSnlfX2FIMXJRNnhDOTFRSkVFSENMNlo2NWdHYmQ1YTZaTVc3cFZpYnRkSkhLME5IRjZJVFZEOGdhRFFBektEUDZSbTNsVFNLZ2s5dmVWaGVB?oc=5)
 
 ---
 

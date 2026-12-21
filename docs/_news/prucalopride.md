@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Prucalopride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Doctor explains if papaya really helps with constipation, bloating and indigestion | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">constipation</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+---
 
 ### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 

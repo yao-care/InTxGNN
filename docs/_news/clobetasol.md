@@ -35,6 +35,66 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 
 ## Related News (50)
 
+### [Personalized Cancer Vaccines Market Report: Next Approval Expected by 2031 as More Than 20 Vaccines Advance in Clinical Trials, Profiling Moderna, Merck, BioNTech & 7 Other Key Players - Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWxmQ0hTTmZOT2x5S2ZiSkFFWTdhTkhqaUE2SU5tdnhoYXB1WGljWVg2d1ZJSmFyU0hNc0NwM2lpWFNydGUwR0ppYUtmOE8teWR4enVQczVhZ0xfSXc2ZWl3a2V1ZnVSejl6UXRGQ21STG80amh0cnZlZldKUjhkaDhiMHk0UHF5ODVBVjhsdlM0MnlMWXc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWxmQ0hTTmZOT2x5S2ZiSkFFWTdhTkhqaUE2SU5tdnhoYXB1WGljWVg2d1ZJSmFyU0hNc0NwM2lpWFNydGUwR0ppYUtmOE8teWR4enVQczVhZ0xfSXc2ZWl3a2V1ZnVSejl6UXRGQ21STG80amh0cnZlZldKUjhkaDhiMHk0UHF5ODVBVjhsdlM0MnlMWXc?oc=5)
+
+---
+
+### [Engineered T cells recognize solid tumors in three ways](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWcxV0VqWDcxTjhybXNrX1hoZ3F4Y3h3LWFJekYxWHNxVDl5Sl9XNmRHanhUeEljcEg4RW1QaElXaG5QTVNESEJMQVRoaFZxcldPS1BDb0l4bGVrb2VrTk53UzlYeGRDZ2wzeUQ1Tng1dzNsb3FreVQ4RV91aTFucUNBWmUtVGtibEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumour</span>
+
+<span class="news-basis">Link: “tumour” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [RegMedNet](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWcxV0VqWDcxTjhybXNrX1hoZ3F4Y3h3LWFJekYxWHNxVDl5Sl9XNmRHanhUeEljcEg4RW1QaElXaG5QTVNESEJMQVRoaFZxcldPS1BDb0l4bGVrb2VrTk53UzlYeGRDZ2wzeUQ1Tng1dzNsb3FreVQ4RV91aTFucUNBWmUtVGtibEE?oc=5)
+
+---
+
+### [Galleri Cancer Detection Test Wins US FDA Approval, Raising Hopes for Early Cancer Detection - The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpPaGVOenFWTVVFX1d0OHR3anMxclU2bFpHMWFCeGRBT3c4RTVSSEVMU2puQ0g0TFFEeUdnRUJ1U2dTQ3hRd09kTDRhWHlDVlNpNVRSTjd4SS1PZWNXMGt3SmNxSWw2TUJQUG80QnhLa1J0YVZMOVFkTjRTek1CZFA2dTM3T2tRS2gwTDZHWjhNNE0xbmhmbVRqSXQySzE1Mk9YUXhlRVQ0bGhXdmUzODFiVlNyRG13UHRUQXhBUTlJd2RP?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpPaGVOenFWTVVFX1d0OHR3anMxclU2bFpHMWFCeGRBT3c4RTVSSEVMU2puQ0g0TFFEeUdnRUJ1U2dTQ3hRd09kTDRhWHlDVlNpNVRSTjd4SS1PZWNXMGt3SmNxSWw2TUJQUG80QnhLa1J0YVZMOVFkTjRTek1CZFA2dTM3T2tRS2gwTDZHWjhNNE0xbmhmbVRqSXQySzE1Mk9YUXhlRVQ0bGhXdmUzODFiVlNyRG13UHRUQXhBUTlJd2RP?oc=5)
+
+---
+
+### [New cancer-fighting advances theranostics](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
+
+---
+
+### [The future of cancer care is precision-led - Express Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXpGY3BxblFyRlRiVkM5RFhuc1dVTzVJcmg3b1VwZlFJdGRHR3FfVHpSRTNuSk1OWTNRV0NjTVIxUzRGMUN3TWZGVkZFaWw3VVdPd1BwZDI2OWJiVWdBSFQ0VEZLYUVsUC1FTjNlaFVmSUJXckFrdlFldVdBdzNiUE95MXppZkwwTGJVbkJuOWdWZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Express Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXpGY3BxblFyRlRiVkM5RFhuc1dVTzVJcmg3b1VwZlFJdGRHR3FfVHpSRTNuSk1OWTNRV0NjTVIxUzRGMUN3TWZGVkZFaWw3VVdPd1BwZDI2OWJiVWdBSFQ0VEZLYUVsUC1FTjNlaFVmSUJXckFrdlFldVdBdzNiUE95MXppZkwwTGJVbkJuOWdWZw?oc=5)
+
+---
+
+### [Ampath Labs Launches Blood Test to Screen for 10 Types of Cancer - Digital Health News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTdmMnBsNlUyQWR2cVdleG9LWDN4N2pkZlVUa0s2MjJzRkszZDhFRlVFQl9RRDlkTExXZG96d0dFbjFOT2F4ZnkwcnhNc2JfcGhhd0MtRVNYMGtVV0ozdjJJQjdmakZ2Q1o1UGJLSUlEOGNqcnpiU1Q1Ny10VkJnRmk3Y3UzcHJJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Digital Health News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTdmMnBsNlUyQWR2cVdleG9LWDN4N2pkZlVUa0s2MjJzRkszZDhFRlVFQl9RRDlkTExXZG96d0dFbjFOT2F4ZnkwcnhNc2JfcGhhd0MtRVNYMGtVV0ozdjJJQjdmakZ2Q1o1UGJLSUlEOGNqcnpiU1Q1Ny10VkJnRmk3Y3UzcHJJ?oc=5)
+
+---
+
 ### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
 
 2026-12-20 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
@@ -245,6 +305,16 @@ Source: [Farmers Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQ
 
 ---
 
+### [Cancer Pills, Weight-Loss Drugs To AI Breakthroughs: 7 Science Developments That Made Headlines In 2026](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC1mdnZhWExSV0RnbGNQcnNCazZuRnJuMkRTX0twREZEWFZNeGJvU0h1VjR4M1hDLWFPUGtHOXdKNjRlUVNicU9ya0pka2Ruc3ZlWXFSNHV3b0FWeU1KN3Y4eE9pT212T2dVdnBVZk1zNHl6TEJmaTVFUE1BRkY4TVU00gHuAUFVX3lxTFB6SnZMSEJSdkZhSVY4QUVOOGs0UzdlUU43d1VGV0xMM2hQSE92SXBpOGxfdTY3WUYyVXFGSFJid3FSQVlvM1hQczJHWl9sOVU4ckllNkZRQjBnN2tUVnlXajN6UmRpekJwQ1QyR29sdTJ4YkRjbU5ib0dOZlZrWkNLT0lUWlBTdWY0T19hOU9FMGx1Y05mM045MXlNVjllSVVJbHRqVTYxamNfbHJ4ZEtvNFVXd2xWR0hicGpNdDNqNTNGazE3RXR0U2ZoWTAteVVYTzM2VlZMOWNROUdIbTZxVlRlRjlROFJ0VGVsaUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC1mdnZhWExSV0RnbGNQcnNCazZuRnJuMkRTX0twREZEWFZNeGJvU0h1VjR4M1hDLWFPUGtHOXdKNjRlUVNicU9ya0pka2Ruc3ZlWXFSNHV3b0FWeU1KN3Y4eE9pT212T2dVdnBVZk1zNHl6TEJmaTVFUE1BRkY4TVU00gHuAUFVX3lxTFB6SnZMSEJSdkZhSVY4QUVOOGs0UzdlUU43d1VGV0xMM2hQSE92SXBpOGxfdTY3WUYyVXFGSFJid3FSQVlvM1hQczJHWl9sOVU4ckllNkZRQjBnN2tUVnlXajN6UmRpekJwQ1QyR29sdTJ4YkRjbU5ib0dOZlZrWkNLT0lUWlBTdWY0T19hOU9FMGx1Y05mM045MXlNVjllSVVJbHRqVTYxamNfbHJ4ZEtvNFVXd2xWR0hicGpNdDNqNTNGazE3RXR0U2ZoWTAteVVYTzM2VlZMOWNROUdIbTZxVlRlRjlROFJ0VGVsaUE?oc=5)
+
+---
+
 ### [Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative - International Atomic Energy Agency](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdklQT19MSHE1WEVZWndJa3cxUnQ4XzllVVVya3dHRjN6RDZxd1c2Q1lOZG5jYXZDeXNLWW8tc0dZbTlMSlVocW5UYWdzVmltanE2clg5QW9tWmVRT1Z4OGY2eGNXbkRQYjhoWEJVYmxvT3JOek56eFN5bDdJbktRLXdrc01iQlpaZWJLZ3U2LVczMDhITm9Cbjc3ZGR2VGt2TFZfcXhsbU5JYnl1Z1ZiT01IdzZ3ZlNhOEtPSWZyMzdTcGJWa0tPZExQdnQzQnJ5YzBxTThUMklYLTVRdjl3cEdlYUxIdmNI?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span>
@@ -385,6 +455,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3
 
 ---
 
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
 ### [Family’s plea for grandad’s workmates to come forward after cancer death - Kent Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDhOX1VpVHlSTXJ6enFMRndfbk14ajlhVms3WGhYTTY1RS1FM2FodUFsQmNtQTlnRmM2NkJoMXJUc3ZzX3gwQVRhVk1KTjdhbWxnTFN6WDJCZ0gzV0lKd2dPOVJKakRId1owRzZqbnJETkFyYU1fZXFtWEdvU1B5aEhpR1V0YkMybHhCdWQ2cHpYZnhvOE81UktfaGlyczhnaGxhRFN2X3dnOHBhaEg4NA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span>
@@ -452,86 +532,6 @@ Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxO
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
-
----
-
-### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
-
----
-
-### [Cancer Horoscope Today: December 20, 2026 - Vogue India](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WmhQVGl5WlVKX1lIRk5XRTRERHVjOTNwc3hBY05PbEVuWnVTQ2hGckNMcU9fNGFpY0hsdTlQbHZ5Y1Q4TjNzT3NNY04teDNmLW50SVd0X09uanZMd2hJV1YxazQyR013TG51YXViSFg5aDVzbzdn?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Vogue India](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WmhQVGl5WlVKX1lIRk5XRTRERHVjOTNwc3hBY05PbEVuWnVTQ2hGckNMcU9fNGFpY0hsdTlQbHZ5Y1Q4TjNzT3NNY04teDNmLW50SVd0X09uanZMd2hJV1YxazQyR013TG51YXViSFg5aDVzbzdn?oc=5)
-
----
-
-### [Meet the Newly Elected Foundation Scientific Advisory Board Members - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzI3WXBSNkFGTFNrdEZ0MjM5dXNodjdhbWF5RTMzMlB6cDFObVFzNk05QUtsTWRkVVlyOFJWTjFGRmYxQWhyYWUyYmFSdHFJV3ppSTFOenQ4RmM4WnNuOV9QVTJIOGxLVUFuM3ZMbWR1Ty0xLWtWb3IyeC0tWkJnckFnWG9VQWJ3SEFRLVRPWXB4ZFZ0WTBfQlgwSDE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzI3WXBSNkFGTFNrdEZ0MjM5dXNodjdhbWF5RTMzMlB6cDFObVFzNk05QUtsTWRkVVlyOFJWTjFGRmYxQWhyYWUyYmFSdHFJV3ppSTFOenQ4RmM4WnNuOV9QVTJIOGxLVUFuM3ZMbWR1Ty0xLWtWb3IyeC0tWkJnckFnWG9VQWJ3SEFRLVRPWXB4ZFZ0WTBfQlgwSDE?oc=5)
-
----
-
-### [Cancer astrological prediction for December 20, 2026: Work conditions may improve and your spouse’s company could feel especially warm | Astrology - Hindustan Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck1QUE5NWmVRYXRoYlg5dWhkS1MxTFU3Y0dqLUlTSWZuV3VMaWRybGhJY0NNOWVUZ2J2c1pWcTBLVjh4V3J2N1Z0QTJrX1JPX3B4SG0yS0VpenRSQ3R1eWp1NEJrOGFOMkQ3MHlLZldiZ2ladTU2VXBLVU9XYWVPd0Q5UDJ5Yk5YVUQ0NEEyYlVub2RPS1FvbmlFUnhIWWZTNVNfaW9KcHhOYjVDcHhFN1hlaEt3eXBOa3VIWGhPOTjSAcYBQVVfeXFMTlVMaTR1YWN3ZzNQVVRPdkhKcm1lQjhwS2xDNzJtcXRlQ1pXM1ZmdnM0eXV0WVF6UEw3S2M3VGZfYlVGdEU0YkR5bmo0dm1zbWc3M3hKc0tvYlhaNm0yVDE4dnh2a1U5R0Y2WjJjb2RLUGRCblVvWGlaOWJLN0JqX0VicDRGS2pCTldZWEVCSUhWczZXZ2VWWWllcWNSVW13Q2phVTJLcnZuUWhfTDd4VVNpejRBZFZnb21aZkhLR3pFLWVEUzFR?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck1QUE5NWmVRYXRoYlg5dWhkS1MxTFU3Y0dqLUlTSWZuV3VMaWRybGhJY0NNOWVUZ2J2c1pWcTBLVjh4V3J2N1Z0QTJrX1JPX3B4SG0yS0VpenRSQ3R1eWp1NEJrOGFOMkQ3MHlLZldiZ2ladTU2VXBLVU9XYWVPd0Q5UDJ5Yk5YVUQ0NEEyYlVub2RPS1FvbmlFUnhIWWZTNVNfaW9KcHhOYjVDcHhFN1hlaEt3eXBOa3VIWGhPOTjSAcYBQVVfeXFMTlVMaTR1YWN3ZzNQVVRPdkhKcm1lQjhwS2xDNzJtcXRlQ1pXM1ZmdnM0eXV0WVF6UEw3S2M3VGZfYlVGdEU0YkR5bmo0dm1zbWc3M3hKc0tvYlhaNm0yVDE4dnh2a1U5R0Y2WjJjb2RLUGRCblVvWGlaOWJLN0JqX0VicDRGS2pCTldZWEVCSUhWczZXZ2VWWWllcWNSVW13Q2phVTJLcnZuUWhfTDd4VVNpejRBZFZnb21aZkhLR3pFLWVEUzFR?oc=5)
-
----
-
-### [Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
-
----
-
-### [Choosing Tomorrow, When Tomorrow Didn’t Feel Promised - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmdpcjAyRnRUUktwRGhvMFlmT1pCWEhVX2Y0eTQxdTFpZ3ZhbkNZX0o3MXh5dHVCenZTbWJ3WUlEOHZ0NC1yM3RPay1oN1c3SlVJWXhWQUtuaG8xd0RTVXJMeVM1b0E4ZTVPNEVGTG9VdjktU1k3eng1ZjJVazU3NGE3T1M?oc=5)
-
-2026-12-19 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmdpcjAyRnRUUktwRGhvMFlmT1pCWEhVX2Y0eTQxdTFpZ3ZhbkNZX0o3MXh5dHVCenZTbWJ3WUlEOHZ0NC1yM3RPay1oN1c3SlVJWXhWQUtuaG8xd0RTVXJMeVM1b0E4ZTVPNEVGTG9VdjktU1k3eng1ZjJVazU3NGE3T1M?oc=5)
-
----
-
-### [Do GLP-1s Affect Breast Cancer Treatment? A Conversation with BCRF Researcher Dr. Sherry Shen - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
-
----
-
-### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
 
 ---
 

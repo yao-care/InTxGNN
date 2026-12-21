@@ -3,7 +3,7 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 27 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 26 articles, 2 related drugs."
 permalink: /news/skin-cancer/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
 
@@ -238,14 +238,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOM
 2026-11-21
 
 Source: [The Portugal News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVMN0tMaDF1NnVOak83RmJsQi1KQVlxOFhUS29sUHRxclY2WHRhbFpobTd6VEZmYjh2QXN6NEZvX1U2NV9pOG5wLWxQdVFKWTJxeGlqZDIwSjdZWmpER3ZWLU9Na0x2Mm15cks1TTNlSnFockFmMmpMLVlFcVJZdUwya0JQQmo1bzFUczFUQ0JXVEVwMkl2NHR2ckszZnBubEttTk5ab3lSZHdqWFp4bDg4a09qRXk5SHRZSXlCakM1WTd3RzhaeHJKcw?oc=5)
-
----
-
-### [A global atlas of digital dermatology to map innovation and disparities](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOVYtbWhRUGZwUEtkQWZHNmhIMTNpY0VhRDZDNjFRU2tWUmxEZmNyd3QyMXJjRGFJdlNxeG5JS2FrVHBRYUVCMThpTzQ4UERfakdGNTVYUWxN?oc=5)
-
-2026-11-21
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOVYtbWhRUGZwUEtkQWZHNmhIMTNpY0VhRDZDNjFRU2tWUmxEZmNyd3QyMXJjRGFJdlNxeG5JS2FrVHBRYUVCMThpTzQ4UERfakdGNTVYUWxN?oc=5)
 
 ---
 

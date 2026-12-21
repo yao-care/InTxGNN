@@ -3,9 +3,9 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 38 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 41 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # anaemia (anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>38 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (38)
+## Related News (41)
+
+### [Iron Deficiency in Women Extends Beyond Anemia, Review Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
+
+---
+
+### [Kidney Transplant Case Reports Clots During Anemia Drug Treatment](https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWQ2dlBULVFKdl9kZWxDVFhScExoUjNlWWdOUFVacGFTdXN0a1VjcVVjaUFFXzBzS0x1aUtWVnI4SmFWMGl2UDE3UGs5UVZBWWpQandFbkxWclppVW4yZFExaHNMTzZVSUV4YkhHc1plbHpRbDMtaU1FR2R6MVdicmM0S19ZRDIzbFRxRUIzWUY4Uml4?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxPeWQ2dlBULVFKdl9kZWxDVFhScExoUjNlWWdOUFVacGFTdXN0a1VjcVVjaUFFXzBzS0x1aUtWVnI4SmFWMGl2UDE3UGs5UVZBWWpQandFbkxWclppVW4yZFExaHNMTzZVSUV4YkhHc1plbHpRbDMtaU1FR2R6MVdicmM0S19ZRDIzbFRxRUIzWUY4Uml4?oc=5)
+
+---
+
+### [Iron Saturation Transferrin Binding Tests Market Growth Supported by Anemia Screening and Chronic Kidney Disease Monitoring Through 2035 - News and Statistics](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+2026-12-21
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
 
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
@@ -46,6 +70,14 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RT
 2026-12-18
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW9CN3d2WkcwS05JTld1NWxBcGkwWVQzT0t5ZWZSSTFQem1PVXYwNTRoT19yVWhJWWFJQjByTjNVc3lFU002aWpUQjc4SXNIcTVNUzVXYVFRNHNqRlBCZDZUbEpFLTZwd1hyQ2RqS1UxSW9vSGNkVUZGZ2ZxeVNIQ0ZSdXBNWGlqakEzeFJ6SmVrVERZTk9LNGhLZEhuTnpkblIwcDFudkVBbVZLdkU0LUNlNFpIWTFtUkJaclpOR0U2RWxk?oc=5)
+
+---
+
+### [Early IV Iron Improves Anemia in Pregnancy, With Rupsa C. Boelig, MD](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
+
+2026-12-17
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
 
 ---
 
@@ -326,14 +358,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 2026-11-28
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
-
----
-
-### [Assam hospitals feature in study linking anaemia to higher heart failure risk during pregnancy](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
-2026-11-21
-
-Source: [NENow.in](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
 
 ---
 

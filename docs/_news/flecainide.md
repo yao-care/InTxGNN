@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Insomnia linked to higher risk of stroke in new review - Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
+
+---
 
 ### [AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
 
@@ -163,6 +173,16 @@ Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUx
 
 ---
 
+### [Shanghai doctor rewrites US and European stroke treatment guidelines - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
+
+---
+
 ### [Columbus Science Pub Presents: Moving Again: Brain-Computer Interfaces and Neurotechnologies After Paralysis - Columbus Underground](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSERMR2t4Z3JNajBnRWU5MFJKaERSYUZPbGxORHhpWUtnNVlFcGJXdVZlSU9DV0huTldNRUVGdkdZNFNXNjFXSG1YaXBwYWJveWFmVHpNem9ncUQwM2U1VHczNUNfdjYzRlFMdE5PTFNzSndxWTNGSElNZTdLaGRsbjZQSDd5ZEJJekhoOV8yUWdqZmh5UWd3cWZ1TXFCX2JEOG96ek03SUoxMUFEcGQyX2tuR0c5YmtDSzljN0JKdEZvTm8wbGdkXzJVaEVwdlp1WjNwR3VCc1hVM1QtNnBJ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">paralysis</span>
@@ -213,6 +233,16 @@ Source: [JurnalPost](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWUzeH
 
 ---
 
+### [New stroke guidelines highlight MRI’s role in assessing Alzheimer’s treatment-related bleeds - Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+---
+
 ### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">paralysis</span> <span class="news-indication-tag">stroke</span>
@@ -250,6 +280,16 @@ Source: [Cynopsis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXdyR2dU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzNFa1FCMGw4M1IxU3ozZ0RBUVMycnB5elRCeFM0WmlBVWp6WmVzd2JnakdVYUk0a0szTWI0U0lCcFpYbmRJXzNLZk9VNEhZS1VXWUJPazU2S0FBNVk1Rm02WFVWRWwxWFEzaVNiQ2pab19SVndnNGdTSHY1RC02bTNjMFRISVlMNXJGN182VGVSdzQzNG1QZ0lNdDdNQWc?oc=5)
+
+---
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [virus.hr](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcFpMMmhU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Techno-Science](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmJFWFhXUWtPWENMVkZpYksxZFRGb1BlMXk1Z0cwSS13LXMtUF9seHY0WjMzcFlkX1YxZm1wQVdwUHRBSGhfaG5zLVMxTUE0bk40cjFray1BYXVNSGZoamZYMGR0eHNRbEFCcGxRRTZUTTFzUUpVdElnOFJBemg3WWYtWlNZYjR6SS1Daw?oc=5)
-
----
-
-### [How Kai went from sudden paralysis to world champ shredder - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVNQRGJ4cGxfaV9GbUlBMVl6S0RVRTYzWjhMV2tfdUQtWWJCT29LUTkzV2oyMktDQnQ2b3NmemE2WlFkYzVaRUo3OHdWU0gxbzBQa0cxTDFlR1B6NS1rTGxlbzBycWtjQXotWVpNdTVuc25UaHg2LVpiVU9mRDc1LTdnWXI4QQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVNQRGJ4cGxfaV9GbUlBMVl6S0RVRTYzWjhMV2tfdUQtWWJCT29LUTkzV2oyMktDQnQ2b3NmemE2WlFkYzVaRUo3OHdWU0gxbzBQa0cxTDFlR1B6NS1rTGxlbzBycWtjQXotWVpNdTVuc25UaHg2LVpiVU9mRDc1LTdnWXI4QQ?oc=5)
-
----
-
-### [Female patient suffering left side paralysis at motel, Milford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmtCM1hLcDZPMlpoNzBSbW95dFUtb2VwMmdEcEZQdG9vbUlMcjZIT08yUWxOSFowdEZETzFSUFdxaXU1SXlLdnVtaUZOamw4dTJwVTVHZ1FNRld2WjlicW41dk5weEM1RUxpMkh1SGtKVzNJcVN0X2ExZm9fTm5pM2w0b0MwbnBqNWp6T1NqcnY2VEZvdnE5OFh6cHgxRVpkYjJid2Y3RERHTWxlUTIzeW1vc1JUdl9UNEFWTjR6RQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmtCM1hLcDZPMlpoNzBSbW95dFUtb2VwMmdEcEZQdG9vbUlMcjZIT08yUWxOSFowdEZETzFSUFdxaXU1SXlLdnVtaUZOamw4dTJwVTVHZ1FNRld2WjlicW41dk5weEM1RUxpMkh1SGtKVzNJcVN0X2ExZm9fTm5pM2w0b0MwbnBqNWp6T1NqcnY2VEZvdnE5OFh6cHgxRVpkYjJid2Y3RERHTWxlUTIzeW1vc1JUdl9UNEFWTjR6RQ?oc=5)
-
----
-
-### [Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers - The Maritime Executive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaU9PUG5DVTFTVFlJT3ZDb3cydE1WOHEtTnA5NVh6SS1zU1lYY2RBWWJ1c0w5Y0V1d2NucThOaVVOZGlFQ0RQcm5DeDh4NTV6OXFiV3hYR1hTZXlOR2l6Q1RkSVRJR0JUb1AzUVBDaFRJTGttU3B0eDZ0SHRJdWVpNHQ0NE5nMEhyZDBtU29jLWQ3REZMeHplZjQ3Rlk5ZEJTMWp4RFNPX1R4VlVXUzZwbDdR?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Ethanol</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Maritime Executive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaU9PUG5DVTFTVFlJT3ZDb3cydE1WOHEtTnA5NVh6SS1zU1lYY2RBWWJ1c0w5Y0V1d2NucThOaVVOZGlFQ0RQcm5DeDh4NTV6OXFiV3hYR1hTZXlOR2l6Q1RkSVRJR0JUb1AzUVBDaFRJTGttU3B0eDZ0SHRJdWVpNHQ0NE5nMEhyZDBtU29jLWQ3REZMeHplZjQ3Rlk5ZEJTMWp4RFNPX1R4VlVXUzZwbDdR?oc=5)
-
----
-
-### [Who first discovered the four-stroke principle used in most modern automobile engines?](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnJYR291RzFTWF9haTJUY3hRUVFpb0JqRG9QT1EzNjZmWEdLUlJyLVZiVDJ3NHdiYjNhekZERGFkdUs2OHJtRUt1MDJUTFlvdm9aV3dGV3JRbTJyb0lyTWtMWmhub1d2MG5FcGJXNkU1VnlXVEFwSVA5VXQ5T1JiVG9yb3NoVkxDX2pJX1hseS1ldXhkVHBlanpfYjVydWJSczgyb0wxV2czYk5BOVgwQWNLaFl0Uzk4eVJHZjlOV2M?oc=5)
-
-2026-12-12 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnJYR291RzFTWF9haTJUY3hRUVFpb0JqRG9QT1EzNjZmWEdLUlJyLVZiVDJ3NHdiYjNhekZERGFkdUs2OHJtRUt1MDJUTFlvdm9aV3dGV3JRbTJyb0lyTWtMWmhub1d2MG5FcGJXNkU1VnlXVEFwSVA5VXQ5T1JiVG9yb3NoVkxDX2pJX1hseS1ldXhkVHBlanpfYjVydWJSczgyb0wxV2czYk5BOVgwQWNLaFl0Uzk4eVJHZjlOV2M?oc=5)
 
 ---
 

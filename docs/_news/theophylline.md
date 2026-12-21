@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Early-Life Allergen Exposure May Not Increase Childhood Asthma](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
 
@@ -297,16 +297,6 @@ Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
-
----
-
-### [Wheezing, Dyspnea, and Bronchial Calcifications Revealing Suspected Keutel Syndrome: A Case Report](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
-
-2026-11-21 <span class="news-indication-tag">wheezing</span>
-
-<span class="news-basis">Link: “wheezing” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
 
 ---
 

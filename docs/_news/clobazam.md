@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
 
@@ -141,6 +141,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi6gFBVV95cU
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
 
 Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5)
+
+---
+
+### [El Niño Nearly Doubles the Rate of Atmospheric CO₂ Growth — What Are the Risks?](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1RoNGI2TDA0cXJ4TmdJZ1BCQ1BMMHF3S0hiZzFxbmFxaGhjcHh3emJzZ2VHbG5MLXZsMm04WlVaM0Ffb20xUE9vbG5SRlVncnp3VnVpclJDRGdDN1oxcHNNUWJsMm82ZXRxZG9ONEtSQlFBcEhIa1NtbjlpRnMzWF9ZNGl3WUhMZFV4eXhPRG1ER0FoQ0Q0dlBHRjRWOWlDdUQ2NVFoWEhFSm5aekE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [News.by](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1RoNGI2TDA0cXJ4TmdJZ1BCQ1BMMHF3S0hiZzFxbmFxaGhjcHh3emJzZ2VHbG5MLXZsMm04WlVaM0Ffb20xUE9vbG5SRlVncnp3VnVpclJDRGdDN1oxcHNNUWJsMm82ZXRxZG9ONEtSQlFBcEhIa1NtbjlpRnMzWF9ZNGl3WUhMZFV4eXhPRG1ER0FoQ0Q0dlBHRjRWOWlDdUQ2NVFoWEhFSm5aekE?oc=5)
 
 ---
 

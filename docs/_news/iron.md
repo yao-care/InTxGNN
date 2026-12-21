@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,107 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Iron Injections and Drips: When They Are Needed](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkJqeHJMUnI1UG1IaVp5Yk1kaXhwRlEybVBTeFdhZ0dmMjVPZlc3ZEpfUGlVNHF4bkhLWlpQeEhiV2szN1M2NFFWR05xUWRsV1ZRT1AxOXVYUVZFNzhhTm94MmpUelpqTlVNOExMUFB1aEdZaGc3TDR0aC1MVWVVbXVWbnZ0SVcxT3NtcE1R?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkJqeHJMUnI1UG1IaVp5Yk1kaXhwRlEybVBTeFdhZ0dmMjVPZlc3ZEpfUGlVNHF4bkhLWlpQeEhiV2szN1M2NFFWR05xUWRsV1ZRT1AxOXVYUVZFNzhhTm94MmpUelpqTlVNOExMUFB1aEdZaGc3TDR0aC1MVWVVbXVWbnZ0SVcxT3NtcE1R?oc=5)
+
+---
+
+### [Iron Deficiency in Women Extends Beyond Anemia, Review Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
+
+---
+
+### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">iron overload</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
+
+---
+
+### [High-Iron Diet Alters Liver Zonation and Lipid Metabolism in Mice](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
+
+---
+
+### [Iron Saturation Transferrin Binding Tests Market Growth Supported by Anemia Screening and Chronic Kidney Disease Monitoring Through 2035 - News and Statistics](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
+
+### [A Cleveland Clinic Dermatologist Says Hair Shedding May Be the First Sign of Low Iron - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnlVR01CSDBZMWpwWmw3dk9rNmVvS2lDQkFsLW1HYkVCV2s3XzJHZzJQM3h2Y3ZIa0thY016clZxNWxSNE1NeUIyUmNVWmt3V0NSNm5IU0szdVpOUHlkRG1TZ3EzVE9Lb09ScU15MUxiV292NnFGU2ZmOXZBSHpYbktNVjQzUGlobjh6cU9xYUVWQ3dQbGlnM3FFR0E3bTMzUU5oTHZGWU1sMkk3NXpiQkVFVmNqclBCV1NUeDYxVXZQcFppZWNwR0hfaV83RHhoMUNYdUI0WUx1bjE3MHY1eVJ3SEJjZw?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnlVR01CSDBZMWpwWmw3dk9rNmVvS2lDQkFsLW1HYkVCV2s3XzJHZzJQM3h2Y3ZIa0thY016clZxNWxSNE1NeUIyUmNVWmt3V0NSNm5IU0szdVpOUHlkRG1TZ3EzVE9Lb09ScU15MUxiV292NnFGU2ZmOXZBSHpYbktNVjQzUGlobjh6cU9xYUVWQ3dQbGlnM3FFR0E3bTMzUU5oTHZGWU1sMkk3NXpiQkVFVmNqclBCV1NUeDYxVXZQcFppZWNwR0hfaV83RHhoMUNYdUI0WUx1bjE3MHY1eVJ3SEJjZw?oc=5)
+
+---
+
+### [7 Things to Know About Low Iron When Your Blood Work Says You're Fine - EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2pQbkNCSnRQb3ZmR3RhOTI5ODZKMnZqbjVfUVV0cUhMZUxpakI4QUc1NXdyVTVKWXp4am9NUjU1S1hZdWhPOEprYUJ5Ym5xNUhYMk5PUWxyTXR0NlF4N0FqVlFNTEgzNFo2VmtabHd6REJfa1JFbUk1SXhjNUhQaUxxQXNGN3kwWl9YTkxNdWZuVlhORDVoTEUxMEFKdFBpRXdxZjFmTmFmM3ZJ?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2pQbkNCSnRQb3ZmR3RhOTI5ODZKMnZqbjVfUVV0cUhMZUxpakI4QUc1NXdyVTVKWXp4am9NUjU1S1hZdWhPOEprYUJ5Ym5xNUhYMk5PUWxyTXR0NlF4N0FqVlFNTEgzNFo2VmtabHd6REJfa1JFbUk1SXhjNUhQaUxxQXNGN3kwWl9YTkxNdWZuVlhORDVoTEUxMEFKdFBpRXdxZjFmTmFmM3ZJ?oc=5)
+
+---
+
+### [It may not be the winter blues: What Black women should know about iron deficiency](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGt2aUI0UlZWMVkyanBfMC1nLTdrRS1HbUwtRHpQNGtZdHZQVWV2YUhPdkFjb001NVhqM1BWcWxheERweGtnR3ZOQmdRNHJYSHhDekhYUXVfVmRsWmxKeHd1dXFzTTV3UjZXLUNIMUJMaE5LNW5YMWxQX0RIY3ZjdEdIMzVSUm5ScEtLTkxYcXYzVzR6TVNOaGdxTmo1WHFfNkVyWmRWTFViUmhwVG5JQmpaaw?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [TheGrio](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGt2aUI0UlZWMVkyanBfMC1nLTdrRS1HbUwtRHpQNGtZdHZQVWV2YUhPdkFjb001NVhqM1BWcWxheERweGtnR3ZOQmdRNHJYSHhDekhYUXVfVmRsWmxKeHd1dXFzTTV3UjZXLUNIMUJMaE5LNW5YMWxQX0RIY3ZjdEdIMzVSUm5ScEtLTkxYcXYzVzR6TVNOaGdxTmo1WHFfNkVyWmRWTFViUmhwVG5JQmpaaw?oc=5)
+
+---
+
+### [New research could help tailor iron deficiency treatment to women's individual needs - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ19iV05Fa2F3WE5YaWdtTWc3WTNHU05iR0xoVDF5U25VRFlETS1VMENkSDFMMk1LVVlGQlpUMTY1di1DU25EZHFudHhIOHBVZ0xOeTlXVDJSY3ZmaEkteWFScFQ1ekNZU0Z1YUJoR2tnaTd1ZElsMnJibXI5VWRNcld0bXJZejMwZEE?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ19iV05Fa2F3WE5YaWdtTWc3WTNHU05iR0xoVDF5U25VRFlETS1VMENkSDFMMk1LVVlGQlpUMTY1di1DU25EZHFudHhIOHBVZ0xOeTlXVDJSY3ZmaEkteWFScFQ1ekNZU0Z1YUJoR2tnaTd1ZElsMnJibXI5VWRNcld0bXJZejMwZEE?oc=5)
+
+---
+
+### [Nearly Half Of Women Under 50 Are Iron-Deficient Under New Guidelines](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdRM0QxUzhtb0RGUGNzbEdMcDYtbkhyLU9TbmtmRlp1NjNGMWhRdU5MSWFxVEtWRUo0d1VFRWlDU1QtOFF5TWI3eDRaWmRZaEFWakdSM01BelllRThsRTZGQ2JhUk1oMkVqajJYQWs3dkp4aHhvb2xNUEtDWjN5RTR3STlJcGNfT3FJZ3kzM0NBV1ZuRnUyWXo1bHZMaDY1MU15anQyMS1ZWFB5TDBGeGNxTnpNUUVzMmdyTVJ6dGZOMUk?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdRM0QxUzhtb0RGUGNzbEdMcDYtbkhyLU9TbmtmRlp1NjNGMWhRdU5MSWFxVEtWRUo0d1VFRWlDU1QtOFF5TWI3eDRaWmRZaEFWakdSM01BelllRThsRTZGQ2JhUk1oMkVqajJYQWs3dkp4aHhvb2xNUEtDWjN5RTR3STlJcGNfT3FJZ3kzM0NBV1ZuRnUyWXo1bHZMaDY1MU15anQyMS1ZWFB5TDBGeGNxTnpNUUVzMmdyTVJ6dGZOMUk?oc=5)
+
+---
 
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
@@ -46,6 +146,36 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
+
+---
+
+### [Almost Half of US Women Under 50 May Be Iron-Deficient, Harvard Scientists Say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVFxZ3BDMnZpcWFUMDIyX1dmeDA0dk81NDZudnRJazJiRktzME53TC1UbTVzNXVmTW9lT3pHRkdsQktpY2Y3UUd4UW1Bc3ljN0FMTmdBRHhoU0hYeDBxN0hzRmwzb3hhakJ4RnB6TG0wRGJZWF84dDFCc2tLbk9XbENTRENabThFYmY5dXpSanlnazBlWWNnSDA4VE1LTExxamc2QlFEczhrUQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVFxZ3BDMnZpcWFUMDIyX1dmeDA0dk81NDZudnRJazJiRktzME53TC1UbTVzNXVmTW9lT3pHRkdsQktpY2Y3UUd4UW1Bc3ljN0FMTmdBRHhoU0hYeDBxN0hzRmwzb3hhakJ4RnB6TG0wRGJZWF84dDFCc2tLbk9XbENTRENabThFYmY5dXpSanlnazBlWWNnSDA4VE1LTExxamc2QlFEczhrUQ?oc=5)
+
+---
+
+### [Iron Deficiency Is a Major Health Issue for Black Women - Black Health Matters](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYW1TV28yeEk0dThHUzhXZ1h5TU96OW5PTnVIbUhQNkdXZmdDaHVvXzN1Qmk2THNLVmVXU1ZuNERUaVRCY0dZSzhoRzFrZzJWTGF6QmtXckttSXFLeE45QTQyUUNsRWQ5di1URUVxeVpCR0NQV3hBb2NfdU4wYkdTTHBjblRBakx5eFpUUnY4d3Y?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Black Health Matters](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYW1TV28yeEk0dThHUzhXZ1h5TU96OW5PTnVIbUhQNkdXZmdDaHVvXzN1Qmk2THNLVmVXU1ZuNERUaVRCY0dZSzhoRzFrZzJWTGF6QmtXckttSXFLeE45QTQyUUNsRWQ5di1URUVxeVpCR0NQV3hBb2NfdU4wYkdTTHBjblRBakx5eFpUUnY4d3Y?oc=5)
+
+---
+
+### [Early IV Iron Improves Anemia in Pregnancy, With Rupsa C. Boelig, MD](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
 
 ---
 
@@ -66,6 +196,36 @@ Source: [VICE](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFox
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
+### [Study reveals nearly half of US women and female adolescents meet new criteria for iron deficiency - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVBFSGRuVVdjMXE0a2tUQk1GWS1xMmJDQmZBNWVmRW9MWlQyR25zcGdDR2JVNzExb3haR0NZRU9VT0d1enM2TldEX0pHZWRrb0hkS3FLRXZVc09DWjM3NmxFeGZRUi10YUlRb1pPcUlYdnhDcW53Q2M4c1NYWG9PSmpVbER5ZHJxVTN4cUtR?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVBFSGRuVVdjMXE0a2tUQk1GWS1xMmJDQmZBNWVmRW9MWlQyR25zcGdDR2JVNzExb3haR0NZRU9VT0d1enM2TldEX0pHZWRrb0hkS3FLRXZVc09DWjM3NmxFeGZRUi10YUlRb1pPcUlYdnhDcW53Q2M4c1NYWG9PSmpVbER5ZHJxVTN4cUtR?oc=5)
+
+---
+
+### [Iron Overload Syndrome Market Outlook 2032: Growth Trends,](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQjFQS1F5VnR1NkxqdWd2b0hFYnBUaHVfd3pkY1lCLUxZemVVMlhPejVka0RxRjA2UGVkb2otMWJWQmNENFM2ZEVsbWFKTHhkX1IxNjhTQ2dQdlZOdlVRV2FpWV9NM2dTN0w2TnFRUDZ0QUt6R3psZXdndklKdnRMZWxpWmk4T20xTjVUOHdMQkk2WEFR?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">iron overload</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQjFQS1F5VnR1NkxqdWd2b0hFYnBUaHVfd3pkY1lCLUxZemVVMlhPejVka0RxRjA2UGVkb2otMWJWQmNENFM2ZEVsbWFKTHhkX1IxNjhTQ2dQdlZOdlVRV2FpWV9NM2dTN0w2TnFRUDZ0QUt6R3psZXdndklKdnRMZWxpWmk4T20xTjVUOHdMQkk2WEFR?oc=5)
+
+---
+
+### [Forecast Indicates Global Iron Chelation Therapy Market Will Exceed $3.68 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
 
 ---
 
@@ -376,126 +536,6 @@ Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Darwin Nutrition](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tRUdHRFJGejFHWjA5Ym5xWXRmVXlmT3RwVGNYbkxuOGZLbGo4SXdiN203Vk1hS04tdThGbjZoNDJ6VUUzUjBNMl9heWl3aFB4Q25QWmY2ejhhRVJRYk5rMXE4ME9lQQ?oc=5)
-
----
-
-### [ICMR-NIN Study Finds Anaemia in Pregnant Women Despite Adequate Iron Stores - Deccan Chronicle](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWFE5UGZVVkVVZW1tRUg1YVpoT1Q0Qkh1R0RGcUtYUFJNOXktc1l2cC1mVjhMVnNmOEdETHg1SzU1dlRzRGpoLXk1VlZiM2lpaF9LSTR0bElHMmItd3JxaThiZEhYbWpZTk5uTm1UOW1xdUJlcGVuZmhxVnR4SWk1NTFheGNhWTUwOHgwRmJpdlRCMUh2WG1sUnVfa1JBeW1GeU4xTVZoY2JrUldyZFJ6bV9sVHRJeExDQy0tQjJSV0EtTnNJclJRSGhRRU5iQ0tfWmloWmZOaGrSAd4BQVVfeXFMTzkzS1RGYUtNdVJEaEtIRmxid004OGFIcGNjb215QTFLaHVmOVVGLXlpeEc2Nm9XZ1F1bTQtN2tvcjlWdlJkem1SUW1LQXc0OWptVDZSWWJDTzVKWVRzOTVRTDVhM1ZRNmFhbVdkaGRQYzE4MTRyZnVwMXdFUUxjUTFCbFNBSlBuc2t4Z3I5Q2dRWXY1VEQxa09LY21XNzJheTJFejlxSF9FaVpYSVEtR3ZyVTZDeDNxbC1EUXhiaG9pNEhyZEMxSE5SYXZRZ1dPeFExN3NoYmljN3Q4OVln?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWFE5UGZVVkVVZW1tRUg1YVpoT1Q0Qkh1R0RGcUtYUFJNOXktc1l2cC1mVjhMVnNmOEdETHg1SzU1dlRzRGpoLXk1VlZiM2lpaF9LSTR0bElHMmItd3JxaThiZEhYbWpZTk5uTm1UOW1xdUJlcGVuZmhxVnR4SWk1NTFheGNhWTUwOHgwRmJpdlRCMUh2WG1sUnVfa1JBeW1GeU4xTVZoY2JrUldyZFJ6bV9sVHRJeExDQy0tQjJSV0EtTnNJclJRSGhRRU5iQ0tfWmloWmZOaGrSAd4BQVVfeXFMTzkzS1RGYUtNdVJEaEtIRmxid004OGFIcGNjb215QTFLaHVmOVVGLXlpeEc2Nm9XZ1F1bTQtN2tvcjlWdlJkem1SUW1LQXc0OWptVDZSWWJDTzVKWVRzOTVRTDVhM1ZRNmFhbVdkaGRQYzE4MTRyZnVwMXdFUUxjUTFCbFNBSlBuc2t4Z3I5Q2dRWXY1VEQxa09LY21XNzJheTJFejlxSF9FaVpYSVEtR3ZyVTZDeDNxbC1EUXhiaG9pNEhyZEMxSE5SYXZRZ1dPeFExN3NoYmljN3Q4OVln?oc=5)
-
----
-
-### [ICMR-NIN study finds hormonal response may explain anaemia in pregnant women despite adequate iron - The Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeERSNGtjYlhEamVtWWdQdzhBUWlHVlZXbzktZ3pkcjJ5Tlo2RjRic3RpV1hfekJ0S2pjbmV4ZlNvb2l1bjRpc1FBT1ZjSlNNRlV5d3VaSkVSaEoyYWQ0OGx0VTV5RV9RYW83aWFXeE1HNm9ibXlKVU9OS0hLcTg4Z0lqb2ZvNnZjYjVTREFQdzhNTVh1aDJmYlBQZk9WQzVIemhPUmd5ai1iOXNFSFhSaDFHSl9BTGNuVUxEaHhqX1BDazluRXltaHpBVUUtSHl6U19uZUdyUdIB2wFBVV95cUxQUk5yV3BVQlhzWUFFR3FZUDNpQk5QTzZ3WFkzU2ZWVi1kQWF2MEMzSHlaS2VOTGR6c0dPT0NwTm9xTGgyM1kzNnQzVHJ2NmRRSWF3NWd6Q3ZiOXpwbm5uQWsxZWZZRVFVZzRNU3FaM3NmQ21QMjdhZ0ZsMmNLNkdtenJiZjFrRUZPdnFrMFhLMjlBSTJsTzdMOHRPcnF4U2s2TzRKcnVZb3drSnltWDNfenkwWkpqSVkzM0VYeW96YlhYWFVZQWRUUlhtcktmdUJVMlcxU2ZCSmFwUGs?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [The Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeERSNGtjYlhEamVtWWdQdzhBUWlHVlZXbzktZ3pkcjJ5Tlo2RjRic3RpV1hfekJ0S2pjbmV4ZlNvb2l1bjRpc1FBT1ZjSlNNRlV5d3VaSkVSaEoyYWQ0OGx0VTV5RV9RYW83aWFXeE1HNm9ibXlKVU9OS0hLcTg4Z0lqb2ZvNnZjYjVTREFQdzhNTVh1aDJmYlBQZk9WQzVIemhPUmd5ai1iOXNFSFhSaDFHSl9BTGNuVUxEaHhqX1BDazluRXltaHpBVUUtSHl6U19uZUdyUdIB2wFBVV95cUxQUk5yV3BVQlhzWUFFR3FZUDNpQk5QTzZ3WFkzU2ZWVi1kQWF2MEMzSHlaS2VOTGR6c0dPT0NwTm9xTGgyM1kzNnQzVHJ2NmRRSWF3NWd6Q3ZiOXpwbm5uQWsxZWZZRVFVZzRNU3FaM3NmQ21QMjdhZ0ZsMmNLNkdtenJiZjFrRUZPdnFrMFhLMjlBSTJsTzdMOHRPcnF4U2s2TzRKcnVZb3drSnltWDNfenkwWkpqSVkzM0VYeW96YlhYWFVZQWRUUlhtcktmdUJVMlcxU2ZCSmFwUGs?oc=5)
-
----
-
-### [New research could help tailor iron deficiency treatment to women’s individual needs - Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEpDNVhCUmZOUTBwSDZ2a3B3a3I3QU5PRlJqdDlOaWRpYTg0WmFTa2JELWUyNUFUQUw0OEQydGlpdU4xQWJOTWRiQXB2Z2otMm5NWjlzcldjU3hGd2RqMWwyV2p6a203OEszVWVQNzJ2ZU9ObDRpR0FBbThVRG5oQVo1WGkwTzRnMHNSS1RxbmFpcFpjNDhqNnRKWFQ4Ui1DZFFDMC12c0lDZEZJbV9vQ3Ytaw?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Radcliffe Department of Medicine](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEpDNVhCUmZOUTBwSDZ2a3B3a3I3QU5PRlJqdDlOaWRpYTg0WmFTa2JELWUyNUFUQUw0OEQydGlpdU4xQWJOTWRiQXB2Z2otMm5NWjlzcldjU3hGd2RqMWwyV2p6a203OEszVWVQNzJ2ZU9ObDRpR0FBbThVRG5oQVo1WGkwTzRnMHNSS1RxbmFpcFpjNDhqNnRKWFQ4Ui1DZFFDMC12c0lDZEZJbV9vQ3Ytaw?oc=5)
-
----
-
-### [ICMR-NIN Study Explains Anaemia in Pregnant People With Adequate Iron Stores - Hyderabad Mail](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2ptVmQ2T2FETHhDU0xZWG9ud1JOVmZJN20xRnlOR2U1ZWRZWmJzR1YyUElsakpBX1M0RlBlTEhiS1lDNG53QmhjRURnZ0llU3RJOWVfMjRzYkFNRmpidHBPbG5CcHQ1WmRRakNaM2Z2UURjMDRZc09nX2pBbFlrSWUtMUZBQTBma21PZGZzOA?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Hyderabad Mail](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2ptVmQ2T2FETHhDU0xZWG9ud1JOVmZJN20xRnlOR2U1ZWRZWmJzR1YyUElsakpBX1M0RlBlTEhiS1lDNG53QmhjRURnZ0llU3RJOWVfMjRzYkFNRmpidHBPbG5CcHQ1WmRRakNaM2Z2UURjMDRZc09nX2pBbFlrSWUtMUZBQTBma21PZGZzOA?oc=5)
-
----
-
-### [Quercetin-conjugated dextran-coated superparamagnetic iron oxide nanoparticles exhibit preferential antibacterial activity against Escherichia coli over Lactobacillus acidophilus](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY0RGd3EtSXEwaXhabmVJb2d0ZUx4R1YycWZneWN1NjQ1XzNnLV9jMHpEQkdROXdDaGJrT3AycmdLdFRDUlFrbVNzRzIzZTZhN1JLZkFYZW5TZ0lRQl9R?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uY0RGd3EtSXEwaXhabmVJb2d0ZUx4R1YycWZneWN1NjQ1XzNnLV9jMHpEQkdROXdDaGJrT3AycmdLdFRDUlFrbVNzRzIzZTZhN1JLZkFYZW5TZ0lRQl9R?oc=5)
-
----
-
-### [Beyond Iron: Vitamin D Supplementation Enhances Anemia Recovery, Finds AIIMS New Delhi Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
----
-
-### [Why does sleep get worse with age? A common vitamin deficiency may offer a clue](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzhPMEF0NkRSYWpoWEZBZWZja2hBRldBaHZINU9EQnJnem9zdWVTSDBxRnBiM0xLbkpDZXdrTURUV3ZrbmlTMjlfRWQ2X2NkbWRFSXRYUWlOUjdmVWFBV2tUMHljZDZuWHdpNEpJM0NoOUlydTYwR2RzS2NzT2RhWlVUMkluakdncVEtUHJIOUlLOHl3TzJiVGNhVzRnSUxJUkJUaUFUNU5reTViMlRNOA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">vitamin deficiency</span>
-
-<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
-
-Source: [Earth.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzhPMEF0NkRSYWpoWEZBZWZja2hBRldBaHZINU9EQnJnem9zdWVTSDBxRnBiM0xLbkpDZXdrTURUV3ZrbmlTMjlfRWQ2X2NkbWRFSXRYUWlOUjdmVWFBV2tUMHljZDZuWHdpNEpJM0NoOUlydTYwR2RzS2NzT2RhWlVUMkluakdncVEtUHJIOUlLOHl3TzJiVGNhVzRnSUxJUkJUaUFUNU5reTViMlRNOA?oc=5)
-
----
-
-### [Ferritin Associates with Interspecific Variation in Iron Accumulation among Five Economically Important Bivalves: Sequence, Expression, and Functional Analyses - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CclYzOE1IR1gzcVo4WGNBbDg1MHNtWEM3dDhIZHFnbnhyRC1UT0x0N20tOVIxYUM2NVFZVkhRMHhzWXJUOF9jZXVhQWJSYnk5aXQw?oc=5)
-
-2026-11-26 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CclYzOE1IR1gzcVo4WGNBbDg1MHNtWEM3dDhIZHFnbnhyRC1UT0x0N20tOVIxYUM2NVFZVkhRMHhzWXJUOF9jZXVhQWJSYnk5aXQw?oc=5)
-
----
-
-### [Feeling tired and losing your hair? You might have low iron - even if you've tested 'normal' before.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGpRRXhaZEROZ1hnNkh4cGNzdUpfanpWZkJ0ZXFDYXhrbmlKR1ZhZTdiZWtxU0pSejB2Qkx6MG5tWHZGWFBOYWpfS3loUTRVQUctQURzVkFFbTZfQzZOcXVLOVNMb0UxMURfc1ZqUGtCYkliX1dwSmNQTW9PTE51MFVDM21GVmZmSlVic1QyYlNsMWpqYUpUSEZScWJXd2F1SHA0ZS1aMmRaNzFDVTV5dTFCTXFGZmVJQVUwSnBhZWJRMFBOcGgybDNJZVVVS0ozZE9TbFBxbFJQVFVKUC1vQk1heFM?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Morningstar](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGpRRXhaZEROZ1hnNkh4cGNzdUpfanpWZkJ0ZXFDYXhrbmlKR1ZhZTdiZWtxU0pSejB2Qkx6MG5tWHZGWFBOYWpfS3loUTRVQUctQURzVkFFbTZfQzZOcXVLOVNMb0UxMURfc1ZqUGtCYkliX1dwSmNQTW9PTE51MFVDM21GVmZmSlVic1QyYlNsMWpqYUpUSEZScWJXd2F1SHA0ZS1aMmRaNzFDVTV5dTFCTXFGZmVJQVUwSnBhZWJRMFBOcGgybDNJZVVVS0ozZE9TbFBxbFJQVFVKUC1vQk1heFM?oc=5)
-
----
-
-### [Feeling tired and losing your hair? You might have low iron - even if you've tested 'normal' before.](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYll1dWczRHFtQk02ZjlieGNuNm9GUHcxUHBPRTdpQkgtMVhBRzhSZkU1c2JaSU0yMU1Wdm5xMjg2M2YxaUdFUGI5Z2dYVTExTmI1OVEtV3E3MTR1Y3BmcEZKdjk4MXM5dlpTMGFtLUp0VFJfcTJIaXhUV3d5TTFnZ2FPNnMyUFVfOGxEdlczRjRVcnRSTHBmRzkzN05YU0ZXTkp1bWpoeWppYnhRdHdSTkJwS1JSY1dQT2dBd2kwdndXTDg3aEZzMGZHUzJBUjUxazZPcnB4dHdid0FFU3J4NmNTSQ?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Morningstar](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYll1dWczRHFtQk02ZjlieGNuNm9GUHcxUHBPRTdpQkgtMVhBRzhSZkU1c2JaSU0yMU1Wdm5xMjg2M2YxaUdFUGI5Z2dYVTExTmI1OVEtV3E3MTR1Y3BmcEZKdjk4MXM5dlpTMGFtLUp0VFJfcTJIaXhUV3d5TTFnZ2FPNnMyUFVfOGxEdlczRjRVcnRSTHBmRzkzN05YU0ZXTkp1bWpoeWppYnhRdHdSTkJwS1JSY1dQT2dBd2kwdndXTDg3aEZzMGZHUzJBUjUxazZPcnB4dHdid0FFU3J4NmNTSQ?oc=5)
-
----
-
-### [Association between iron status and gallstone disease: a systematic review and meta-analysis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ya3lmX21rUlp3R3o1WWx0THgxZkE3dUtDaUZ3OElBaEhfV3hwWXc2OXNvLXdnLTh1T2JUN0xHN2ViSlJhQTY1Z0xjUXNmTzhUREdJTGgwVS1HTHhoa1VV?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ya3lmX21rUlp3R3o1WWx0THgxZkE3dUtDaUZ3OElBaEhfV3hwWXc2OXNvLXdnLTh1T2JUN0xHN2ViSlJhQTY1Z0xjUXNmTzhUREdJTGgwVS1HTHhoa1VV?oc=5)
-
----
-
-### [Assam hospitals feature in study linking anaemia to higher heart failure risk during pregnancy](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [NENow.in](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRXF4NkRncG1KRmk4LTdiQUJLdGx4SDA5YVB2RnNFeTlVZHFyRzJXVzd2YlU3T1hYdldjRm9CZXFWWkJOWVk5MWlxOURSLUlXSlhSclNkX01nZTZVT2xsNmNBNUZyV015Tks4WDNrV1Z3N1lfWWZwOU9zTU9PN2lXakpDSGM1WVphT1FyVDZuWl9PbjhjQWVOTlMya1RVRFB2MXlTUWwtcnJFUVZKbE55azNsRjUyNVpXbFBNS0FFWVM4Q0J5SnpjaWpOeWxWQ01aRUlqRNIB1AFBVV95cUxNSldzcEoyNmxUQlZKWldITTJvQW40VGFTd3pvZWFlZkJ2VUpFZ2VLbEFzZ24zSTVqSElCUlcyU1VKeWVab1d5WjZOV3RfQVhtZTEyZFpfeXNMdDdlbEhldFZKSmRPdVlweUhGbFJiZTZXaW9VcldJb1dBSHc2SFc2b2hjVlQ3b20tY0NBYXBpUjNQWkJ0RzM5NTFjbFpEa1NMZEp1aHlDMldyZWFWRkRJSTJlMHh4NXpQR2tEWXJJNGdURjJ4N3A1TURCSmxhUHNvRUlNMA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Domperidone. 1 predicted indications."
 permalink: /news/domperidone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Domperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Domperidone?">
-<strong>Domperidone</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Domperidone</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Domperidone with the latest 
 <p><a href="{{ '/drugs/domperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Doctor explains if papaya really helps with constipation, bloating and indigestion | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">constipation</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+---
 
 ### [Is it normal to experience gas and indigestion so frequently? Top doctors answer this, and more - The Times of India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNak1feHltaTFha3NHTXhJckxJanJsOVNVU3dtLWNvM01sZTM0S043eFlRZ3UtV205QV9SU0xuSmNTZUdaWEFIZTVkZl9YanJmWFdHak9TcHg2S0ZhV2pzS2l0RE9OejJKTFc0Qy12b0dDbjNpVjl1R2o3VzdGdXNGd3dlUGJtandCRlByZUhJbTVpMXlMUFBQNk1kRnB0NGk3b3dEeWM2Z18xTjd1TE9jTlRwcWpWX3RqZlltQnpnX3doQ2NCbmdBUmZEalBRMjRXdWNtUnhxS1lwWDhNVUx2UlY3cDgyWXRyWmxNbm9JLU5qSDZIX19uZ3Z4WmrSAfwBQVVfeXFMTWpNX3h5bWkxYWtzR014SXJMSWpybDlTVVN3bS1jbzNNbGUzNEtON3hZUWd1LVdtOUFfUlNMbkpjU2VHWlhBSGU1ZGZfWGpyZlhXR2pPU3B4NktGYVdqc0tpdERPTnoySkxXNEMtdm9HQ24zaVY5dUdqN1c3RnVzRnd3ZVBibWp3QkZQcmVISW01aTF5TFBQUDZNZEZwdDRpN293RHljNmdfMU43dUxPY05UcHFqVl90amZZbUJ6Z193aENjQm5nQVJmRGpQUTI0V3VjbVJ4cUtZcFg4TVVMdlJWN3A4Mll0clpsTW5vSS1Oakg2SF9fbmd2eFpq?oc=5)
 

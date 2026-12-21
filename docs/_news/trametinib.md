@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
 
@@ -302,16 +302,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOM
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [The Portugal News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVMN0tMaDF1NnVOak83RmJsQi1KQVlxOFhUS29sUHRxclY2WHRhbFpobTd6VEZmYjh2QXN6NEZvX1U2NV9pOG5wLWxQdVFKWTJxeGlqZDIwSjdZWmpER3ZWLU9Na0x2Mm15cks1TTNlSnFockFmMmpMLVlFcVJZdUwya0JQQmo1bzFUczFUQ0JXVEVwMkl2NHR2ckszZnBubEttTk5ab3lSZHdqWFp4bDg4a09qRXk5SHRZSXlCakM1WTd3RzhaeHJKcw?oc=5)
-
----
-
-### [A global atlas of digital dermatology to map innovation and disparities](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOVYtbWhRUGZwUEtkQWZHNmhIMTNpY0VhRDZDNjFRU2tWUmxEZmNyd3QyMXJjRGFJdlNxeG5JS2FrVHBRYUVCMThpTzQ4UERfakdGNTVYUWxN?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42SFFtZGhLOVYtbWhRUGZwUEtkQWZHNmhIMTNpY0VhRDZDNjFRU2tWUmxEZmNyd3QyMXJjRGFJdlNxeG5JS2FrVHBRYUVCMThpTzQ4UERfakdGNTVYUWxN?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # paralysis (stroke) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “paralysis” and lists
 </div>
 
 ## Related News (50)
+
+### [Insomnia linked to higher risk of stroke in new review - Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
+
+2026-12-21
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
+
+---
 
 ### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
 
@@ -104,6 +112,14 @@ Source: [Haaretz](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEVFZ1Y1R
 
 ---
 
+### [Shanghai doctor rewrites US and European stroke treatment guidelines - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
+
+2026-12-18
+
+Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
+
+---
+
 ### [Columbus Science Pub Presents: Moving Again: Brain-Computer Interfaces and Neurotechnologies After Paralysis - Columbus Underground](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSERMR2t4Z3JNajBnRWU5MFJKaERSYUZPbGxORHhpWUtnNVlFcGJXdVZlSU9DV0huTldNRUVGdkdZNFNXNjFXSG1YaXBwYWJveWFmVHpNem9ncUQwM2U1VHczNUNfdjYzRlFMdE5PTFNzSndxWTNGSElNZTdLaGRsbjZQSDd5ZEJJekhoOV8yUWdqZmh5UWd3cWZ1TXFCX2JEOG96ek03SUoxMUFEcGQyX2tuR0c5YmtDSzljN0JKdEZvTm8wbGdkXzJVaEVwdlp1WjNwR3VCc1hVM1QtNnBJ?oc=5)
 
 2026-12-18
@@ -144,6 +160,14 @@ Source: [JurnalPost](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWUzeH
 
 ---
 
+### [New stroke guidelines highlight MRI’s role in assessing Alzheimer’s treatment-related bleeds - Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+2026-12-18
+
+Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
+
+---
+
 ### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
 
 2026-12-18
@@ -173,6 +197,14 @@ Source: [Cynopsis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXdyR2dU
 2026-12-17
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzNFa1FCMGw4M1IxU3ozZ0RBUVMycnB5elRCeFM0WmlBVWp6WmVzd2JnakdVYUk0a0szTWI0U0lCcFpYbmRJXzNLZk9VNEhZS1VXWUJPazU2S0FBNVk1Rm02WFVWRWwxWFEzaVNiQ2pab19SVndnNGdTSHY1RC02bTNjMFRISVlMNXJGN182VGVSdzQzNG1QZ0lNdDdNQWc?oc=5)
+
+---
+
+### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
+
+2026-12-17
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMilwJBVV95cU
 2026-12-12
 
 Source: [Press Trust of India](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDlheE5xZlEweXhDS0hlR1FWb2JhRGV0bWwyLTQxbUlTeEtQbUNZOVllX3ZUNDhZcEZHcnBYN1JnUFZTSHluNWVUa0Vwdllsblo0Wi0ybEZuTnVFZUJjQVAtOW9QZlVYS2lWTTlDZ0l4dFlWYklPVzc0aFVqd1ZOVTZHbEVPZkJvcGV1X1I4ODlONGZFaUQ4RGlxS0xMYWJ3azMtVWJyQ2lhU1gxc29rRA?oc=5)
-
----
-
-### [AI Can Speed Up Stroke Diagnosis, Reduce Treatment Delays: Experts - Kashmir Observer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdHdkMERaR0dSU1phUEJWT1VEUlhPTTgtOFlrN21CS01BOVpOQU91MUFwZEVVVC0tNU5XZzRGVG13NjNEUDctYjgtaTlmMXpDYkNMbnNaeEh1b3U0WFZHVzRVYkVMRHRaU1Z0aFROY0tGWnhSUGJlVlFBbXp6a2x4Z0lBX24zS0pzWkdvY2wxZjhVOFRmVnpEbEltaU5mRXpiUmJzLXJLRQ?oc=5)
-
-2026-12-12
-
-Source: [Kashmir Observer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdHdkMERaR0dSU1phUEJWT1VEUlhPTTgtOFlrN21CS01BOVpOQU91MUFwZEVVVC0tNU5XZzRGVG13NjNEUDctYjgtaTlmMXpDYkNMbnNaeEh1b3U0WFZHVzRVYkVMRHRaU1Z0aFROY0tGWnhSUGJlVlFBbXp6a2x4Z0lBX24zS0pzWkdvY2wxZjhVOFRmVnpEbEltaU5mRXpiUmJzLXJLRQ?oc=5)
-
----
-
-### [SMHS Hospital Receives 28 Heart Attack Cases in 36 Hours Amid Winter Chill - Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
-2026-12-12
-
-Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBOYlEtd0FfX2RHNXIzeERmVHJxaTh2Ty1NX2FZbVlueHh0LUlVYWZhVVUwQ1BxWFJXcnZnVlh5ZzQ2SGd3bjBERWFiaUFacm5Gc0tqYkZha1luLWl3a1BVS2s5U2xLaHpUZUlodGdoLXVOZThUeERDdHhJaUJkMjJGZkhieHpFNTQwdDA3UTZnWUNpOG9TMzc1NGFCbWR6V1BCZ04tdnFkdw?oc=5)
-
----
-
-### [Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
-
-2026-12-12
-
-Source: [Futurism](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
-
----
-
-### [Stroke survivors design rehabilitation lounge at Maidstone Hospital](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16LXlXQlBiWHpBSGd2NDBtUkZpWnlVT2p4YXE3ajJWZFZNNDZNQUpMbVZXN2tGSUpfLU1zbi10YXFCSW1pNzd0c1AtYXpRSEF0TGVyS2xTU3V1eVU?oc=5)
-
-2026-12-12
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE16LXlXQlBiWHpBSGd2NDBtUkZpWnlVT2p4YXE3ajJWZFZNNDZNQUpMbVZXN2tGSUpfLU1zbi10YXFCSW1pNzd0c1AtYXpRSEF0TGVyS2xTU3V1eVU?oc=5)
 
 ---
 
