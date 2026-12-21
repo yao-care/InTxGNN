@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Besifloxacin. 8 predicted indications."
 permalink: /news/besifloxacin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Besifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Besifloxacin?">
-<strong>Besifloxacin</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Besifloxacin</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Besifloxacin with the latest
 <p><a href="{{ '/drugs/besifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+---
 
 ### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
 

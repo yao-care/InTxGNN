@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "type 2 diabetes (type 2 diabetes mellitus) News"
+title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 37 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 39 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# type 2 diabetes (type 2 diabetes mellitus) News
+# sugar (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>37 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>39 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (37)
+## Related News (39)
+
+### [First patient gets gene therapy that could help muscle cells regulate blood sugar](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
+
+2026-12-21
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
+
+---
 
 ### [Systematic review of Food Insulin Index studies in people with type 2 diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
 
@@ -51,6 +59,22 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZX
 2026-12-19
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
+
+---
+
+### [India's diabetes burden: Could once-weekly insulin make treatment easier? - The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+2026-12-18
+
+Source: [The Week](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk5zRXQ1RXVoOG5uQzJoaktDR1NFLXc1RVBwYzFSYlB3TmZyM1o3RVl3ZkxDQXZCUHpaRU9ubldhV1lkV0lRdVhFZkpRMmxpSDI5WWJkcW5XNFBQV0Zvdm42TXVzdGkxTlh4NEEtaV9ZUTFsMm1IdDY1dVBiS3l3bVJtNmp5TDFBV0JmbERMdXpBeHdDUjN2UUlSQU1jYWtoa25TOFZETFJFQmNjWS1YYkJndXJ0My1CNks5bUR30gHDAUFVX3lxTE9nbHhJaDRhMVlZajdIcHBnSWkwU0tRUXkzb3FhRFhMa1RYUjV5MEJ0MjR4MWZLYm9XMlBpVlJoc3dRdHdBM1F0XzlscDI2M2QtZnFpclg5a0tEeFBBMXRTM2R2ZWkySURvNElhRHZCXzMxQ1Q2WlpLYUhZWXl2OEVJa1J2QUNTTzVZMFptTmYzZ1hiYXFxVkp6c2VCbGRqUlRtV3dhZ1RiSzhYX2thZGdEQmdZNVduMFZtRTQybElVcTY2dw?oc=5)
+
+---
+
+### [Persistently Elevated Glucose Linked to Worse Cognitive Performance - The Cardiology Advisor](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG41QWtoRXNTUTVHLWlQYTNDT1BmMC1RS3NjbS1vUlYtcWo3VUlCY09KYmxER2dpVWc3Sl9SdU9rdEtfeUs4UFJKOVZBbl9GcmUtU1VxWl9KRTlxM3ptM2JLX3lCTWh4UU9xeWV3RFhSNzd1UjVGVldKd1kwbjF5dGkwc294SFdQV3VydzFXLWZ3aDNPSDNGTy02V1pIQmJLd0RpaHFmRHF2RGJ6WXQ4?oc=5)
+
+2026-12-18
+
+Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG41QWtoRXNTUTVHLWlQYTNDT1BmMC1RS3NjbS1vUlYtcWo3VUlCY09KYmxER2dpVWc3Sl9SdU9rdEtfeUs4UFJKOVZBbl9GcmUtU1VxWl9KRTlxM3ptM2JLX3lCTWh4UU9xeWV3RFhSNzd1UjVGVldKd1kwbjF5dGkwc294SFdQV3VydzFXLWZ3aDNPSDNGTy02V1pIQmJLd0RpaHFmRHF2RGJ6WXQ4?oc=5)
 
 ---
 
@@ -323,14 +347,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cU
 2026-11-23
 
 Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFp2WktwbjZPakxHcnZiRmhWc0xCZ1REMXVMNlY2OVVBc2xxVUFFQUFjdDJobDRvZU53QkxSOWFSMlhwZ2lBdFF6WjBhOTVJb28yUFVxX1QyckRkMHQ4SW9HVHJVWnA5TUhfeFVybXdtY3BrYWlQVmtoU3l6MkxtbERBTEJBQUNGRzV4OElmVllZVzkxNEZ1anZUNVozS2g2cDdIUg?oc=5)
-
----
-
-### [Winter heart health: Cardiologist explains why cold mornings increase heart attack risk and what precautions you should take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
-
-2026-11-20
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVGRFeHlDUDhUUHpUMUJBOHpUS0tCeVVRbXVVU1VkZW5vRWJvX0I2Z1BYdkswZjBDSU1hZGtjSlZyS1ZQSjFvVGg4MG5PT2Y2ZmQ3UkxkY0QzeDRVSGlLajA3RW1BYndtdlY0SkMyd2RyUEpCNFBLQ19rYW4zNjZ0NVIwN053R2VpTEdvemNHR3A4UmNYWFlzVFpmY2h5SHhZcXZpc2tFbEVaNkN0bl8ySFlqVWl6d19OSF9mZTI4WjlNOUQ1TEZVc1ltZ3lBNnNaYjFOR3d4cFZFQTQxZmxSVkxicDY2ekFqdlVlaHJiWDd0aV81ckxtTUVUSS1IaWJldE5OYkNrX3NEN0NCOWRmeFJOMk1mdTdNS0ZtNdIBogJBVV95cUxNQndOdDlhdVB2cmxHeHpRa0ZYeXpkeW94Ny1zdUtvT0luSzc5SHBSdF9keTBVcE9GWUhuOGtPemNIUXp3enV5dmdfRTNLdXM0bnk3TzUwTmFSU1pUSDNqVko4cDRZUngzQUtjMGxzTFdqNDhBS1VCVDQxUHhVb19tTkFGMDBRUE9saS1fZ21WbkZxNmM2OWhYZWNsZkY5ZWJ6WnlOS2NxZlpoRW13NzA1Nld5UnhYOVVUeFBQdEVUTTgwcXZJSnE2RU1DcjJEamwtUmhvYmZxYzNCMTZ3NEthUGZnOUdyb2JaU1d0WGFla1hGOGtJdzJ6R1cybUlEOExlVXVYZ1dxMkYxSG5HWmlZQkVvR20yQXFTYVM2U3RpdTU1dw?oc=5)
 
 ---
 

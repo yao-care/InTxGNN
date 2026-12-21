@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Seratrodast. 9 predicted indications."
 permalink: /news/seratrodast/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Seratrodast News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Seratrodast with the latest 
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>migraine with brainstem aura</li>
 <li>kyphoscoliotic heart disease</li>
 <li>brachydactyly-syndactyly syndrome</li>
@@ -42,6 +42,76 @@ This page combines the AI-predicted indications for Seratrodast with the latest 
 </div>
 
 ## Related News (50)
+
+### [CARE Hospitals Experts Share Winter Joint Pain Precautions - Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
+
+---
+
+### [Risk for Autoimmune, Inflammatory Rheumatic Disease Increased With History of COVID-19 - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2RMNVBHYTBVd0FiUTI1ME1oMHBiU1Y0ZDl0ZGNuTEZhcHBxcDZ2d3NzMWgwM2FENHVOa2NvR01oWVpZbUtFemlYU3Z4TzJVYk1iVTVQZ2VRMVlKVkRuNkU0SXBuYkVCd0QtMnBicUp4bzcyZ0h1WnBPR004OXFvS2p5R3MyQkdpYkpBeUhreDFvTHNvYkVPU2w3OGVDMnFUelVVQUlhSU55X1FkaGlyeG5SWHJzT2c3UWRvNnVCMFg1Y09CTlJ1RE5kRno?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2RMNVBHYTBVd0FiUTI1ME1oMHBiU1Y0ZDl0ZGNuTEZhcHBxcDZ2d3NzMWgwM2FENHVOa2NvR01oWVpZbUtFemlYU3Z4TzJVYk1iVTVQZ2VRMVlKVkRuNkU0SXBuYkVCd0QtMnBicUp4bzcyZ0h1WnBPR004OXFvS2p5R3MyQkdpYkpBeUhreDFvTHNvYkVPU2w3OGVDMnFUelVVQUlhSU55X1FkaGlyeG5SWHJzT2c3UWRvNnVCMFg1Y09CTlJ1RE5kRno?oc=5)
+
+---
+
+### [7 Simple Ways to Cope with Joint Pain in Winter](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDRRQVJVSlZKaFIxSlM5RUh6eDJvemtPYnV3OU5EYzNwa2xPUFlIVjhyOS1PNEduajdJeWl2dHJNWEpGQnZtcEN1OE9NcDVDY251RnB2VXUtdXo4NFZ5Z1JFaExsLTE5c0Nfb3FZZXhzVnR0SFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDRRQVJVSlZKaFIxSlM5RUh6eDJvemtPYnV3OU5EYzNwa2xPUFlIVjhyOS1PNEduajdJeWl2dHJNWEpGQnZtcEN1OE9NcDVDY251RnB2VXUtdXo4NFZ5Z1JFaExsLTE5c0Nfb3FZZXhzVnR0SFE?oc=5)
+
+---
+
+### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
+
+### [Can your joint pain really predict changes in the weather? - The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
+
+---
+
+### [BAKING SODA Can Remove All Belly Fat in Just One Week/Reduce joint pain/Keto Healthy Recipe](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
+
+---
+
+### [How to reduce joint pain in cold weather](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
+
+---
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
@@ -80,6 +150,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
 
 ---
 
@@ -190,6 +270,16 @@ Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMim
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+---
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
 
 ---
 
@@ -450,96 +540,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYVF
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVTZTSTFpZjVlRHc0YzRJS2VWc3JiVXBGR0FMY1ZlVUoxd1NQTnRPdHpZekExdTFGbWJPV1J0WEtfVGdSYXA4LWd0VTNJWnJiQVU1SDR1dHBMbjBnYmFBa25HUzJyTHEwLXZreDZQWkRKcGtqcFdjLWRYeGM2WDBHODZ4cjRyNGdwY0VyZjVuODQzVEZaT3BDbVJiYTJEMW50dkwwV3BHcGpnOWdRVGZqTW41b1FUSG9JT0dNRXc5Z9IBxAFBVV95cUxOZXhsd0FYZk5XNkJabE4wRzlmRmFEMWFpck1abXdsdG1vQ3Q2aXJPUUItbXJDZW1HTVQya3ZWMU1pNDFQeWcxZXVCbWczTngxb0l3V3FJQlhPN25vME1MblFlU29wTEMtU2NjUUF5cmdtdXlsdUhMQnVjbnN1U0NyaW1CX2FENGpGYTRnN1ZXdV9BeWE3c2JGaFhfdnVtdlBfdkh4NUtOcXlJSWdDMmNQNTlLeWc3WXc4eFN0bUgyMEdwdVM0?oc=5)
-
----
-
-### [Maintain stable uric acid control by eating eggs, avoid these 3 types of meat](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
-
-2026-12-06 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NPVDAyQVlXb1ptLTlrZGVpRHhIRk1VYm1iN1N5TXR2WmpPMy12T3R2eVNLQTZKTm9Md296cldZMG9aMWJmQk13UVQ3LWVoeHQ1Mmc1RXF5WU9ZUDVRUkNqUDUxQjktUERQYXE2UGlHTUQ3VGNFRGg5MnVBT1luWm9zb2VGM3J0T0JZMVJGOGJTemo4SEE4dXAwR1ZFYV9RSnVJX2toZzgwNkQy?oc=5)
-
----
-
-### [Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5)
-
----
-
-### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
----
-
-### [Does Turmeric Help Osteoarthritis? Review Finds Limited Benefit](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">joint pain</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [Six people with severe rheumatoid arthritis had tried up to eight drugs without lasting success. After a single infusion of engineered immune cells, three went into remission and stopped all their medication - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
----
-
-### [Rheumatoid arthritis doesn’t begin with aching joints. Biological processes start years before](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
-
----
-
-### [As Cold Winds Blow, Knees Ache... '5 Ways' to Manage Arthritis in Winter](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1FNZUktZVM5eFZoUUdKVTgyd2d0REg0b29YWXFjVloyWFV6Z01SbW95QWhPajRhZy1GRjRtY0Y5N1JFc2psOVFwQjdzU0JTcGJWSmtIWjdrYkdmWDJtT085ZGZjVnNrZFFWcmJsMzdrSFNzcV8zTlRETDlTQWpldg?oc=5)
-
-2026-11-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1FNZUktZVM5eFZoUUdKVTgyd2d0REg0b29YWXFjVloyWFV6Z01SbW95QWhPajRhZy1GRjRtY0Y5N1JFc2psOVFwQjdzU0JTcGJWSmtIWjdrYkdmWDJtT085ZGZjVnNrZFFWcmJsMzdrSFNzcV8zTlRETDlTQWpldg?oc=5)
 
 ---
 

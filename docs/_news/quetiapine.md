@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Quetiapine?">
-<strong>Quetiapine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Quetiapine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Quetiapine with the latest h
 <p><a href="{{ '/drugs/quetiapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (34)
+
+### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+---
+
+### [Well-being check for person with bipolar disorder at apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
 
 ### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 
@@ -54,6 +74,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication; “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
+
 ### [Two Species Showed Exploratory MetS Severity Links in Stable Schizophrenia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
 
 2026-12-19 <span class="news-indication-tag">schizophrenia</span>
@@ -61,6 +91,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
+
+---
+
+### [Person with mental disorder causing disturbance at apartment, Rosedale MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1F4SktvaTdaZFdLN0duRTFLZDZiMHZMdGx2TkVONC11Ykl0ZDNYbmc4VVBJaVFDQjk3enNFWE40UGEtTnlGU3E1cGxYaHBKX0RxLVc0VkhEc3VLaHU1bXFHSlkyeHBmYmdlVWQ3V19nOUczeGNXcWdMV0sxOFlQVV9QUDg3dVUtS3JDdlJrVjBJdVB4WFg0SEUtWWpETUJRQ2h1MS1sMlotTXFxVXkwa2JKYkRiS2hTVzNtYUlPZVBULUxqbVBRaWVUMVJtQlE?oc=5)
 
 ---
 
@@ -101,6 +141,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDRtbG
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcmVXd0haM1ZYZW1sX0NUNktYTjBZQjFOWGUtZ1lPMzhFa0lEVVZTV1VSNk5CUENqd0NJYVl5c28tcloxWFRiaGxrU2otVTkyQkNlNzRUa0Z1SV9uREl2bndiVFBCQy1TZEI3akY2dUhnQ1JhU3p6SjZlS1YtNDk3LUhsY1NFZTluWHdLMHBfRnN3THJ5TU1pdVR5S1R6UUZfcktTemF5TnNOOC0wNGlyUjJqOW9xVXpVSFJ1cy1ySjhyZ3JaQmtTTjZHaHRBSmdlUGZRR2JKd2FsQk54d2dzT2ZYRU5RczJRbDBUTllqeUkwNXEzZzRrRVJvcmU4ZkpqQjktbGdiSjlqN3VSSGFGTHRWMWdoS1lwamZaOGxDMUlJY09PclVEYzI0VGpBN2NDdG1wTFZERGxDdHBIdkJRN05UaVdmUkswRE9yTEl6VHh5ZjYwYl9faEdyWVNRUdIB4wJBVV95cUxNYnBHVHpiTWViRnIxWE5KTHIwTWE0OW9CUWZ6R0JaM182TEtPUkdEanZ1QjZJZk14dEJITGJSLThTRUMwYkFzRUduMm1aYWFuSC0wMkNGRnQ4dVVLX0dQWTNJR3AxY2kwc250UUdPUVFiQkZmcmhxellMVkQwUlhDUExGcXplMEVsSE5CR0dEVXlYUUwxdDVxcEdBbHc3YkcxemFFMXJQZGJvNlg3cXBTdjltRk1PQWF0Umd3ZGppSTdoeFVQbHFzZnpoQVluRGhKTjJHcU5vVzFWV1JJLXpxNEVTbmFGbFdDcWFBQlNEbHQ0a2xReklENFZJVWt5eTdWdlpQajRfY0JaYXJwYzBOQ0h1RERmYVVaUGpVQVVnRUI5UVEyMktOaE8wQ1JvdkJKSXVuWW1OTmNOdHJJM3pOS0lqdkRzSFNkNWl1akhUZmtweFRTLVc3NkNBVTZLdlgxNFJV?oc=5)
+
+---
+
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
 
 ---
 

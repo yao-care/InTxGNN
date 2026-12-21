@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemcitabine. 8 predicted indications."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Gemcitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Gemcitabine?">
-<strong>Gemcitabine</strong> currently has <strong>43 news articles</strong>, with 8 predicted indications.
+<strong>Gemcitabine</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Gemcitabine with the latest 
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
+### [Bowel cancer leaves patient bedridden as family struggles financially [WATCH] - NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+---
 
 ### [Colorectal cancer deaths among younger adults represent a much larger share of lost earnings, ACS analysis finds - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
 
@@ -59,6 +79,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzV
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+
+---
+
+### [Two or three children diagnosed with colorectal cancer; doctor points out common habits.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
 
 ---
 
@@ -112,6 +142,16 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tz
 
 ---
 
+### [I dismissed my bloating... it turned out to be stage four bowel cancer - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
+
+---
+
 ### [Oncologists Reveal How Regular Exercise Can Lower Your Colon Cancer Risk - Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
@@ -122,13 +162,13 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 
 ---
 
-### [Cancer vaccines trigger immune responses but face clinical challenges - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
 
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
-Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 ---
 
@@ -439,36 +479,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQO
 <span class="news-basis">Link: “gemcitabine” → the news mentions this drug</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYl8wX3hTMkpULVdxSjVkY2ctYWpoRkhJcjFMdkFCWll5djFBMldqdmFmSUowbkhsbUl4aGJFWG5EWG1mdTNmYy1tM0ZYdnJzbEd6QldfLW4zRml6NmZJ?oc=5)
-
----
-
-### [Machine learning analysis of serum ATR-FTIR spectra for colorectal cancer discrimination](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
----
-
-### [Daraxonrasib Pill Offers Promising Hope for Pancreatic Cancer - India News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxQY005RENtWmhrTURWX3lBWTRDRTIydGVuTWFMc1BuYy1kelo4d19QQ3BhazRfUHRkQm5BdGs4REhBNFZDVUVsWDQwUkUtQlFzYkZCZ1dGX3g1aFhydG5DdEgxcHdOOVpkUmVQYUdCNHlyTFktcnpoR2pOOC0zQlVmSnlMT1NyLXZCRmFuQ01xc2dSNHp2Mzk4Ui1pejNuUWhMZ2tjXw?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Gemcitabine</span> <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “gemcitabine” → the news mentions this drug</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxQY005RENtWmhrTURWX3lBWTRDRTIydGVuTWFMc1BuYy1kelo4d19QQ3BhazRfUHRkQm5BdGs4REhBNFZDVUVsWDQwUkUtQlFzYkZCZ1dGX3g1aFhydG5DdEgxcHdOOVpkUmVQYUdCNHlyTFktcnpoR2pOOC0zQlVmSnlMT1NyLXZCRmFuQ01xc2dSNHp2Mzk4Ui1pejNuUWhMZ2tjXw?oc=5)
-
----
-
-### [Revolution Medicines Highlights Strong 12-Month Overall Survival Rate for Lead Cancer Drug Regimen](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdnZvRW55S2t6elVkdUJ2OGhuXzYyMjRULTBmYndlNWREV3pfcGtoQy1VcHoxUDN2UjU2QjRtckl3Z0V3Z0pLb1dYRXJMZ2ZFeTdDdGlEYTBIS2JjME5NbnRHY1NaUDNNME5UdkhoX1Z6aGE3bm5wSEFwUFpQajJtSVZ2cmcwLTk3UGwwU201dXExZUNMUzE3a1pHcldCVVVhbWlzb2pHWmhtVTVJVUhBdG9ydUYwWEFtQVRJTkF1RE4tbU1rRVl3TlZwdjlXa3NWS0FZLVdLS0l0bmw4OHdvWFhQZ3RiaVBVOUJLT05B?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Gemcitabine</span> <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “gemcitabine” → the news mentions this drug</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdnZvRW55S2t6elVkdUJ2OGhuXzYyMjRULTBmYndlNWREV3pfcGtoQy1VcHoxUDN2UjU2QjRtckl3Z0V3Z0pLb1dYRXJMZ2ZFeTdDdGlEYTBIS2JjME5NbnRHY1NaUDNNME5UdkhoX1Z6aGE3bm5wSEFwUFpQajJtSVZ2cmcwLTk3UGwwU201dXExZUNMUzE3a1pHcldCVVVhbWlzb2pHWmhtVTVJVUhBdG9ydUYwWEFtQVRJTkF1RE4tbU1rRVl3TlZwdjlXa3NWS0FZLVdLS0l0bmw4OHdvWFhQZ3RiaVBVOUJLT05B?oc=5)
 
 ---
 

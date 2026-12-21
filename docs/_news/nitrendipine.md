@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrendipine. 3 predicted indications."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nitrendipine News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Nitrendipine with the latest
 </div>
 
 ## Related News (50)
+
+### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
 
 ### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
 
@@ -524,16 +534,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
-
----
-
-### [IPHA supported ICHCA Congress: an effective teaching, research and networking platform advancing care in children and adolescents with hypertension worldwide - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
 
 ---
 

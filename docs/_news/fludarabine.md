@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Fludarabine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>plasma cell myeloma</li>
-<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
+<li>hyperthyroidism</li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>indolent plasma cell myeloma</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -44,503 +44,503 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 
 ## Related News (50)
 
-### [Colorectal cancer deaths among younger adults represent a much larger share of lost earnings, ACS analysis finds - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
+### [Personalized Cancer Vaccines Market Report: Next Approval Expected by 2031 as More Than 20 Vaccines Advance in Clinical Trials, Profiling Moderna, Merck, BioNTech & 7 Other Key Players - Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWxmQ0hTTmZOT2x5S2ZiSkFFWTdhTkhqaUE2SU5tdnhoYXB1WGljWVg2d1ZJSmFyU0hNc0NwM2lpWFNydGUwR0ppYUtmOE8teWR4enVQczVhZ0xfSXc2ZWl3a2V1ZnVSejl6UXRGQ21STG80amh0cnZlZldKUjhkaDhiMHk0UHF5ODVBVjhsdlM0MnlMWXc?oc=5)
 
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
-
----
-
-### [Eight-Gene Signature Links Colorectal Cancer Survival to Immune Profiles](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+2026-12-21 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWxmQ0hTTmZOT2x5S2ZiSkFFWTdhTkhqaUE2SU5tdnhoYXB1WGljWVg2d1ZJSmFyU0hNc0NwM2lpWFNydGUwR0ppYUtmOE8teWR4enVQczVhZ0xfSXc2ZWl3a2V1ZnVSejl6UXRGQ21STG80amh0cnZlZldKUjhkaDhiMHk0UHF5ODVBVjhsdlM0MnlMWXc?oc=5)
 
 ---
 
-### [Bruno Hochhegger: Only 1 in 6 Older Lung Cancer Patients Completes Recommended CT Follow-Up](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbThLOXVycXB2MHctcTR2czlBcFJRUFk4OU5IdFlBNl81N0NsSnJVMjQwSjJqMXNhZHpLRFA1eGJJdEpIbm1rWWFIaWhBbkZoTW52RFE4SlZDbGxnd2lMNEp4LTZfN0xNZTBVYklIVE0?oc=5)
+### [Engineered T cells recognize solid tumors in three ways](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWcxV0VqWDcxTjhybXNrX1hoZ3F4Y3h3LWFJekYxWHNxVDl5Sl9XNmRHanhUeEljcEg4RW1QaElXaG5QTVNESEJMQVRoaFZxcldPS1BDb0l4bGVrb2VrTk53UzlYeGRDZ2wzeUQ1Tng1dzNsb3FreVQ4RV91aTFucUNBWmUtVGtibEE?oc=5)
 
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbThLOXVycXB2MHctcTR2czlBcFJRUFk4OU5IdFlBNl81N0NsSnJVMjQwSjJqMXNhZHpLRFA1eGJJdEpIbm1rWWFIaWhBbkZoTW52RFE4SlZDbGxnd2lMNEp4LTZfN0xNZTBVYklIVE0?oc=5)
-
----
-
-### [People in Kerala, Himachal 3 to 4 times more likely to report cancer diagnosis: Study - Press Trust of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkJsbWNnNTd0R1NNLWw5eDFsVnJmWE9TTHBkVklwYk91MmFPU2hYSS1Ic1JVT0xwd192cHNrZmJ1Q1dISE5LRTZHMUNlbXFySEkyMEgyeEQ0YmFZam43S01Na1gzMlByOEZkRTVVc3FJZkJwNjFzTVRFUVRyT1MtQm9pM3ZWTUpYZnVtaW4xdHF0dG5GTkRGUUYyM3VLSFJRT0g0enFVY2F2TU04SnNmblB0YnlVRDJzU0dTOGRyZjVlMUdqdTgxWHhn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Press Trust of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkJsbWNnNTd0R1NNLWw5eDFsVnJmWE9TTHBkVklwYk91MmFPU2hYSS1Ic1JVT0xwd192cHNrZmJ1Q1dISE5LRTZHMUNlbXFySEkyMEgyeEQ0YmFZam43S01Na1gzMlByOEZkRTVVc3FJZkJwNjFzTVRFUVRyT1MtQm9pM3ZWTUpYZnVtaW4xdHF0dG5GTkRGUUYyM3VLSFJRT0g0enFVY2F2TU04SnNmblB0YnlVRDJzU0dTOGRyZjVlMUdqdTgxWHhn?oc=5)
-
----
-
-### [Gilberto Lopes: Fifteen Lung Cancer Trials to Follow in 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
-
----
-
-### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
----
-
-### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
-
-<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
-
-Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
-
----
-
-### [Three children all diagnosed with colorectal cancer; doctors point out a common habit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
-
----
-
-### [Oldham toy firm raises £25,000 in memory of colleagues lost to cancer - Oldham Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDFycG5rVWNqSEZUQk9lQmpQXzlpS2o4LWN1cWNQYXp6cnp2SXRIcFZuTi1mYTlod2xzNGVpa25CYXFOVmh6SGpCOWFvTWpNZF9DUFhRMVhJQ0NXNm14X1VVeFJnOE1qUE1Bd19jbFNSTm12bU5uU1M0SFV0Y3g4UUVjNjdzQXdqMmlvM2xkcmlqUExGV1RKUXpUNGUxZW5pN0E?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oldham Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDFycG5rVWNqSEZUQk9lQmpQXzlpS2o4LWN1cWNQYXp6cnp2SXRIcFZuTi1mYTlod2xzNGVpa25CYXFOVmh6SGpCOWFvTWpNZF9DUFhRMVhJQ0NXNm14X1VVeFJnOE1qUE1Bd19jbFNSTm12bU5uU1M0SFV0Y3g4UUVjNjdzQXdqMmlvM2xkcmlqUExGV1RKUXpUNGUxZW5pN0E?oc=5)
-
----
-
-### [Obesity linked to most common form of stomach cancer: study](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ25qZ2xXMGpoZjBhVi1kZWtUYTVLSm5BVHlPNVNoYUhkTUtSMEVsRmp5V1YxMDhSS3ljN3FIZDFFV0V5VnZQUjZ3ZXlyNmx2UE5QMHZpcEhnNGZzZ3dSTHRBZERHTmpmSUJ0NlRBYUhUcWpMV1YwVlJOVzdCN0ltdUVNZGc3UE5VajNOZE5NUHJXakVKbUZULVFuckpFV1FNbUxBclc1M3lvOHNjOUd0RTNGRQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [myRepublica](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ25qZ2xXMGpoZjBhVi1kZWtUYTVLSm5BVHlPNVNoYUhkTUtSMEVsRmp5V1YxMDhSS3ljN3FIZDFFV0V5VnZQUjZ3ZXlyNmx2UE5QMHZpcEhnNGZzZ3dSTHRBZERHTmpmSUJ0NlRBYUhUcWpMV1YwVlJOVzdCN0ltdUVNZGc3UE5VajNOZE5NUHJXakVKbUZULVFuckpFV1FNbUxBclc1M3lvOHNjOUd0RTNGRQ?oc=5)
-
----
-
-### [Three Mitochondrial Gene Subtypes Track Colorectal Cancer Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
-
----
-
-### [Cervical cancer tests see few takers - Bangalore Mirror](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVERYMG5MSlRnNEwxanp5ZThnMFdrQjV0OUd3UUlXMFhCUFFJYXNhcFBwTGxlWElKSnFGeTBQNkN2TW9HWnFEQk9uUU9YWW9IVXFoREF1ZGZfU0FpWE1ScGR2WnlFMFFiRmtreTgySFV4dlNRMkgzaGpGS0k5X2djcllvNVNGX0ZlN05DMzRuYmFBb1VkU3dZUlNUVWYzWFN2Mk03eVREdHpkbE9PSTJyVGpENk13UmdBalHSAb8BQVVfeXFMUDlDam5mWm9ORFZtaExwdDZqdHRUQjZITnNOZkdBV0FHeFFKdm5RSGJzVmJpVl96Z2JfQ1QyWExtSFJyemFwaTM2emk5dlVVSExsVFliYmtrREh6cUxMOUdPRng4OGNmM1I3dVZHZXdqd1haYzc4TURMZThhYXhCckYzZmhJYjk0STN3dVR2dTFBVHZXa3RQZlctYWlKYkdFUGdudEZZb0p4Tnk3Z2FFMF8teFlqWHhYaHV4a0lUYmM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bangalore Mirror](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVERYMG5MSlRnNEwxanp5ZThnMFdrQjV0OUd3UUlXMFhCUFFJYXNhcFBwTGxlWElKSnFGeTBQNkN2TW9HWnFEQk9uUU9YWW9IVXFoREF1ZGZfU0FpWE1ScGR2WnlFMFFiRmtreTgySFV4dlNRMkgzaGpGS0k5X2djcllvNVNGX0ZlN05DMzRuYmFBb1VkU3dZUlNUVWYzWFN2Mk03eVREdHpkbE9PSTJyVGpENk13UmdBalHSAb8BQVVfeXFMUDlDam5mWm9ORFZtaExwdDZqdHRUQjZITnNOZkdBV0FHeFFKdm5RSGJzVmJpVl96Z2JfQ1QyWExtSFJyemFwaTM2emk5dlVVSExsVFliYmtrREh6cUxMOUdPRng4OGNmM1I3dVZHZXdqd1haYzc4TURMZThhYXhCckYzZmhJYjk0STN3dVR2dTFBVHZXa3RQZlctYWlKYkdFUGdudEZZb0p4Tnk3Z2FFMF8teFlqWHhYaHV4a0lUYmM?oc=5)
-
----
-
-### [Considerable financial burden seen for colorectal cancer deaths in people under 50 - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFV1UUFWSzl6dldiSi1qUW00cHd4eGw1QVpFYUhMUVR3Zy1KU3EtTnVsUW5jNl8zTzFMNlhUTjVfbTBJMlhoOFZZc1AyR3I3dUpfdnBONXhPaFRET1dwcTRiZ1dVNEstLWU0MHpyUXpVLUxydVNkQzlVcWV3U3RfcUhyS0Vxai1iRUJYazZtTDZCQWVfZ3c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFV1UUFWSzl6dldiSi1qUW00cHd4eGw1QVpFYUhMUVR3Zy1KU3EtTnVsUW5jNl8zTzFMNlhUTjVfbTBJMlhoOFZZc1AyR3I3dUpfdnBONXhPaFRET1dwcTRiZ1dVNEstLWU0MHpyUXpVLUxydVNkQzlVcWV3U3RfcUhyS0Vxai1iRUJYazZtTDZCQWVfZ3c?oc=5)
-
----
-
-### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
-
----
-
-### [Ampath Labs launches blood test to screen 10 types of cancer - ET HealthWorld](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWWRPeU81OTJZbGZmdmxjczBYOWtUbUlHSGxQdDE2djhRbEJnd3VsUHo1SWNzbkVSQ2w3VENmYzJlN3ZUbXM5TTMwZjRoRnJnLW5Nbmt6cVN5WHNDazA5ODJzdzBURi1NR1E2SVJiczhiVHcwTmxvUV9WTFE1dmZId19Rb3g3TFNDRVc3eUdrY2loYzhiY3pRZDBPNVVING9TYzlDRWd0UG50LVBjUlJmZzlzWnU5MFI4V01YbXpYUElCSlhhRFNTLVpsVdIB0AFBVV95cUxQWWZBNTFBOUctVFB6QmR1eEh1XzZ4M3c2UU1wSjJrei05MkhLd2dYMW1RRUNaUXg0SnJ1NFZ5VlBGQ2NYTG4zUGVneWJYbUgyV29mUTdjVEZJcHhVM3doVE0yVk96dGFPRUtpTUV0czFjazJRenJBa1pPOUVWbnpDMFBkdHctbXdtY3g1WThhOURZNGg0dDNPcjkyMkoycmFEck81eUszeFp5S0pkSmdWQXQtd3A1cVUxR0piLTB3VTBEUWp5SUhEVzRyZlVjRFVG?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWWRPeU81OTJZbGZmdmxjczBYOWtUbUlHSGxQdDE2djhRbEJnd3VsUHo1SWNzbkVSQ2w3VENmYzJlN3ZUbXM5TTMwZjRoRnJnLW5Nbmt6cVN5WHNDazA5ODJzdzBURi1NR1E2SVJiczhiVHcwTmxvUV9WTFE1dmZId19Rb3g3TFNDRVc3eUdrY2loYzhiY3pRZDBPNVVING9TYzlDRWd0UG50LVBjUlJmZzlzWnU5MFI4V01YbXpYUElCSlhhRFNTLVpsVdIB0AFBVV95cUxQWWZBNTFBOUctVFB6QmR1eEh1XzZ4M3c2UU1wSjJrei05MkhLd2dYMW1RRUNaUXg0SnJ1NFZ5VlBGQ2NYTG4zUGVneWJYbUgyV29mUTdjVEZJcHhVM3doVE0yVk96dGFPRUtpTUV0czFjazJRenJBa1pPOUVWbnpDMFBkdHctbXdtY3g1WThhOURZNGg0dDNPcjkyMkoycmFEck81eUszeFp5S0pkSmdWQXQtd3A1cVUxR0piLTB3VTBEUWp5SUhEVzRyZlVjRFVG?oc=5)
-
----
-
-### [Khloé Kardashian’s fashion brand loses $9 million cancer lawsuit - Daily Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPRG8ycXJLZ2EzSk1sekl1SjM5T19jVTRRdmtRSWpac01HSDRMeHZvc1ZNQkNGc24yMG9fYnJ0U2U3TjZBSExjMDBfcWJPYTRudW51aVd4VnZiVTFuVFdINlRfM2R5NVgtMFFXcXJza1I2RTE4d21OU1VyUzlmVHg0bjR6alN1NUNUZ2F5MksyaVJXRnNjaUlHOWJBSUFSdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Daily Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPRG8ycXJLZ2EzSk1sekl1SjM5T19jVTRRdmtRSWpac01HSDRMeHZvc1ZNQkNGc24yMG9fYnJ0U2U3TjZBSExjMDBfcWJPYTRudW51aVd4VnZiVTFuVFdINlRfM2R5NVgtMFFXcXJza1I2RTE4d21OU1VyUzlmVHg0bjR6alN1NUNUZ2F5MksyaVJXRnNjaUlHOWJBSUFSdw?oc=5)
-
----
-
-### [Study finds sharp variations in cancer diagnoses across states - The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUlNcXhkamZwSWcyVFVGU2RuSFhyZjlycGdhX0c5T0tZVFdGVUJ2aDZCSHk2eEsyODc2eUJZX3lxM2l4ejc3X3FnUkhVcm05bjBYMzZkZGlNRkR4c2xTcHNpbG12ZDd2RHBOc2hEZWxfNHVCSURNWTVYY2lZWHdkR2ZRTmJ1bVQ0LWJmRFBGdkgyRUtST0tDV2g2QzQ0Sjk1NWhja0tscjU1VDRNb2JPNF9lX0xMUm9ERXFlTHJsTDhpQmhBdTBsektR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUlNcXhkamZwSWcyVFVGU2RuSFhyZjlycGdhX0c5T0tZVFdGVUJ2aDZCSHk2eEsyODc2eUJZX3lxM2l4ejc3X3FnUkhVcm05bjBYMzZkZGlNRkR4c2xTcHNpbG12ZDd2RHBOc2hEZWxfNHVCSURNWTVYY2lZWHdkR2ZRTmJ1bVQ0LWJmRFBGdkgyRUtST0tDV2g2QzQ0Sjk1NWhja0tscjU1VDRNb2JPNF9lX0xMUm9ERXFlTHJsTDhpQmhBdTBsektR?oc=5)
-
----
-
-### [Abhishek Shankar: Improving Quality of Life for Cancer Survivors and Their Caregivers](https://news.google.com/rss/articles/CBMickFVX3lxTE9aeFhKeTlZeHV1b1NLNmEzUW9lbC00eVA1Q1g3akxTX2dLdnZYSHZSU3V5Z1BvYzZjWmxYSVdpTVNwekxhR0w4SlYtRktoMDdQRkk4MVZ2OWhKZ0N2LW50aFViZnVsdlFIbkFNTTZuRl9zQQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE9aeFhKeTlZeHV1b1NLNmEzUW9lbC00eVA1Q1g3akxTX2dLdnZYSHZSU3V5Z1BvYzZjWmxYSVdpTVNwekxhR0w4SlYtRktoMDdQRkk4MVZ2OWhKZ0N2LW50aFViZnVsdlFIbkFNTTZuRl9zQQ?oc=5)
-
----
-
-### [Colorectal cancer: When to call a doctor and how to reduce your risk - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
-
----
-
-### [PMV Pharmaceuticals reports 48% ORR in ovarian cancer trial data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmxQUG1lYkVOQ2VvMkxUNEE4SU1qZGM3ZXptRlpXcmRrOFBXdUl0WkJWN0dDY0VYaGZTSjlaeXFOb3lWU283eW9ESndyVEhZWWIzNTNzX3Jqd2ZFaHd3cnNFN1hDSkVHY0xmTUk4RXlwSE1ieXo0NHFtbmxWcGRUbWUwWC0tbVRycXpwZEQySGFiQlpDdE1CMVEycjlKR1FlV29wRzJHOGhGbWNGWEk1TXBDR0U5UVBz?oc=5)
-
----
-
-### [Simple diet shift before cancer surgery may improve patients’ outcomes - Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ1dV9id3JNbjlNR1llR1p5Wnh1NTBPdEhSdzRaVVNkRm5vTUpDYmE5V2d6bXVheGNSM3FsLXA4bS1WT2dGX2c4OW5fQmpKeldQRm10RU85V3hJQlBwdngzal9HcFh4LXh3MDI2V3EtazU4T2RrRzk2SFczbDF2OFlGUGh1V0JlQWpDQUkzM1o0YkV4VkNfZHAwYWcyeWdnMGd4T3lucjlaSm96REExMndiU18yNm16?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTJ1dV9id3JNbjlNR1llR1p5Wnh1NTBPdEhSdzRaVVNkRm5vTUpDYmE5V2d6bXVheGNSM3FsLXA4bS1WT2dGX2c4OW5fQmpKeldQRm10RU85V3hJQlBwdngzal9HcFh4LXh3MDI2V3EtazU4T2RrRzk2SFczbDF2OFlGUGh1V0JlQWpDQUkzM1o0YkV4VkNfZHAwYWcyeWdnMGd4T3lucjlaSm96REExMndiU18yNm16?oc=5)
-
----
-
-### [Anixa CAR-T patient shows stable disease after 90 days in ovarian cancer trial](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0RHdlhtZ0dCc1VybXNWaTJjczhzWUZpLVVyOWNQcUdUYnFBQ2R3WENEem16dkVIVXc5STZaS3hnZF9IWWxrdkl5ZXZGX0MtWHlnTUtIVWxOa3Y2cGVTQl92eGZtazlnY1l5S3Y3czBXUjFtRlk2aEhheUxPX1NBbHBwbFg5TzZLNnpDdlJFM0FwZGthRGF1c0ExVTVJRElydHBGNllESTNFdlp1WFVmREFncGN6TWJaMklfVFlCbS0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0RHdlhtZ0dCc1VybXNWaTJjczhzWUZpLVVyOWNQcUdUYnFBQ2R3WENEem16dkVIVXc5STZaS3hnZF9IWWxrdkl5ZXZGX0MtWHlnTUtIVWxOa3Y2cGVTQl92eGZtazlnY1l5S3Y3czBXUjFtRlk2aEhheUxPX1NBbHBwbFg5TzZLNnpDdlJFM0FwZGthRGF1c0ExVTVJRElydHBGNllESTNFdlp1WFVmREFncGN6TWJaMklfVFlCbS0?oc=5)
-
----
-
-### [CEL-SCI study shows Multikine boosts 5-year survival to 73.4% in oral cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
-
----
-
-### [Delivering Carols & Comfort to Cancer Patients in NJ](https://news.google.com/rss/articles/CBMikAFBVV95cUxON2F2d2FFSFFmYXFuRGVZM2VzZk51czM1NHZvUVBJUVV0RmFSYl9HS0gwQU9TZW9vN2FvVUNvd25SSWstYnl2WHp6Um9iV1g4V1RsVUFmcHFnOF9vVWxwQXlsTGo3V1g0R3gxUFZvZUJrV0JFbFF4dzh3bEduWFF4TnVaamRNMUE1SnlSZWxFQVA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [PHL17.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxON2F2d2FFSFFmYXFuRGVZM2VzZk51czM1NHZvUVBJUVV0RmFSYl9HS0gwQU9TZW9vN2FvVUNvd25SSWstYnl2WHp6Um9iV1g4V1RsVUFmcHFnOF9vVWxwQXlsTGo3V1g0R3gxUFZvZUJrV0JFbFF4dzh3bEduWFF4TnVaamRNMUE1SnlSZWxFQVA?oc=5)
-
----
-
-### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
----
-
-### [Oncologists Reveal How Regular Exercise Can Lower Your Colon Cancer Risk - Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
-
----
-
-### [BeOne’s Ovarian Cancer Study Reaches Completion: What Investors Need to Know](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
-
----
-
-### [Cancer vaccines trigger immune responses but face clinical challenges - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
-
----
-
-### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
----
-
-### [97% of women with an inherited cancer risk don’t know it: Is it time for wider genetic testing? - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlJ4Szh2THZFZXpoQkU2QmhQVHNQcUtHQTFuZWQ1eGZLXzA4WXgydnI4aElUS2JCeVlmbW1iUjlhTHlMX1ItcU5ETTE3czMwQVpvV0txU1Z3Y0Q2b1Z3b3ltbXUxOTI0N0pHZENURkFjM3dXTTRSSTVLR2tKcm1MVEdKTm5MeHN1YXRfcTNVQ2l3VDBhRWJsRExCTEk2ZHhHajZ4SGdWNWlmczU3amtEcUItckx3MkJDVDk1WG5UVzhNUHF6MERrOXhtaHhVTGdrbkFZcVFfaw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlJ4Szh2THZFZXpoQkU2QmhQVHNQcUtHQTFuZWQ1eGZLXzA4WXgydnI4aElUS2JCeVlmbW1iUjlhTHlMX1ItcU5ETTE3czMwQVpvV0txU1Z3Y0Q2b1Z3b3ltbXUxOTI0N0pHZENURkFjM3dXTTRSSTVLR2tKcm1MVEdKTm5MeHN1YXRfcTNVQ2l3VDBhRWJsRExCTEk2ZHhHajZ4SGdWNWlmczU3amtEcUItckx3MkJDVDk1WG5UVzhNUHF6MERrOXhtaHhVTGdrbkFZcVFfaw?oc=5)
-
----
-
-### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
----
-
-### [Beyond Routine Blood Tests: New Biomarkers Offer Clues to Cancer, Alzheimer’s and Heart Disease - The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
-
----
-
-### [Cervical Cancer: Why HPV Vaccination, Early Screening And Timely Treatment Matter For Every Woman - Asianet Newsable](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT0t4ZHZCQVpxdVF6VWNsV2hnSXY0YWtwMUNXRlZMNW9HbXRrazhBUG1ONzdVR19qZ1VGZkNrZWhzOEtzLUo5UTVHVlplOXRDcUgxR1FsNERIeVVUUUJMWHpfMVhBdnU2SG85QS1oczM4NDJsZHpDb3V1ODdOVHJhZFE2ajR3RnE3eXZFU3FxQWUzd3JQSDZmM3NLTk1ONjQxOUN0RUFUejM3NEdodUo2dDB6X0p0b2x5NDF1ZFlhbjdLQ2lsTzhMR2ZqcnhRLUE1NUJRZE9OM2xYNUN5UnBQWnRObl9ndzFEZ001YnJTcy01eTFJQk01dFhiNFTSAYICQVVfeXFMTURMQWZHTjM1ZDF6NEU3SDhTTHdBQ3VlU0EyU0UtQWliMHVYRTcxRkxEZlAwcTZ3dlBxS0gyOUNDQ1ozT3RhMEt3a0F5YThFQlgwQV9QRkpsNU5Lb2JqTXUxb0Q1bzZPNWVYQVIydnBrejZNcmtvRFh5MnlQVmdjaWNBSUcwUHdVMFc2aHpRdkZqcVc3b1dkT1lXcEZZYVYyQkNORmJJU3U5TE9oSWxYenZiMnhKa3dwMGtORnhfd0dIMTFXT29Sd1hXTXBtUDBGdGZ6XzgtQWpQMGlIUksyQVBBV3FjcXJaTTEyeUJuTXJwNWFPNmRLOGZiZzlUMXhrWTJB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT0t4ZHZCQVpxdVF6VWNsV2hnSXY0YWtwMUNXRlZMNW9HbXRrazhBUG1ONzdVR19qZ1VGZkNrZWhzOEtzLUo5UTVHVlplOXRDcUgxR1FsNERIeVVUUUJMWHpfMVhBdnU2SG85QS1oczM4NDJsZHpDb3V1ODdOVHJhZFE2ajR3RnE3eXZFU3FxQWUzd3JQSDZmM3NLTk1ONjQxOUN0RUFUejM3NEdodUo2dDB6X0p0b2x5NDF1ZFlhbjdLQ2lsTzhMR2ZqcnhRLUE1NUJRZE9OM2xYNUN5UnBQWnRObl9ndzFEZ001YnJTcy01eTFJQk01dFhiNFTSAYICQVVfeXFMTURMQWZHTjM1ZDF6NEU3SDhTTHdBQ3VlU0EyU0UtQWliMHVYRTcxRkxEZlAwcTZ3dlBxS0gyOUNDQ1ozT3RhMEt3a0F5YThFQlgwQV9QRkpsNU5Lb2JqTXUxb0Q1bzZPNWVYQVIydnBrejZNcmtvRFh5MnlQVmdjaWNBSUcwUHdVMFc2aHpRdkZqcVc3b1dkT1lXcEZZYVYyQkNORmJJU3U5TE9oSWxYenZiMnhKa3dwMGtORnhfd0dIMTFXT29Sd1hXTXBtUDBGdGZ6XzgtQWpQMGlIUksyQVBBV3FjcXJaTTEyeUJuTXJwNWFPNmRLOGZiZzlUMXhrWTJB?oc=5)
-
----
-
-### [Arecoline-Linked Methylation Reshapes Lipid Metabolism in Oral Cancer Models](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGRpanRVN3Uyd0VqaHlza1RRYU1qUFVyVWpfQjloRlhRUGpMUVl5bWRSQ0VzbDZRVWdtek1HdURYYlZSSFNONlkwZjVVTlR6MmNvLUNNZDNTY0NwOGxTczlzMmxsVXhNbnhuQWd6RnVQUDd0bEE0SUVJREpTaUJqLTNfRmpoZ19tZW10aGZaSDZCaFpacktEUVFDdmR4OS1LN1Vz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGRpanRVN3Uyd0VqaHlza1RRYU1qUFVyVWpfQjloRlhRUGpMUVl5bWRSQ0VzbDZRVWdtek1HdURYYlZSSFNONlkwZjVVTlR6MmNvLUNNZDNTY0NwOGxTczlzMmxsVXhNbnhuQWd6RnVQUDd0bEE0SUVJREpTaUJqLTNfRmpoZ19tZW10aGZaSDZCaFpacktEUVFDdmR4OS1LN1Vz?oc=5)
-
----
-
-### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
-
----
-
-### [Male Infertility Warning: Men face higher risk of cancer, heart disease and early death, study finds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
-
----
-
-### [Health experts give verdict on taking contraception amid brain tumour fears - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjd2QTRBa1hwVWROQlQyeGktdXNEYmRjeDc5R2VoNVJZOVR4RGZJTmotMUNMZ0VLZGVwUEtfcUFtMTdvaWFOTGhQcUl6Z2xtM3MwbGk5T0dvb2l1ak5OVGJQb3Z0Z1VQRHpWa1huX0hJU0ROdzAyXzhGTVl4dVVFWVA1UzBDQ3FDSW9HZXFicWVyWERiRGpvWG5haFFQLUdNVEE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
+2026-12-21 <span class="news-indication-tag">tumour</span>
 
 <span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjd2QTRBa1hwVWROQlQyeGktdXNEYmRjeDc5R2VoNVJZOVR4RGZJTmotMUNMZ0VLZGVwUEtfcUFtMTdvaWFOTGhQcUl6Z2xtM3MwbGk5T0dvb2l1ak5OVGJQb3Z0Z1VQRHpWa1huX0hJU0ROdzAyXzhGTVl4dVVFWVA1UzBDQ3FDSW9HZXFicWVyWERiRGpvWG5haFFQLUdNVEE?oc=5)
+Source: [RegMedNet](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWcxV0VqWDcxTjhybXNrX1hoZ3F4Y3h3LWFJekYxWHNxVDl5Sl9XNmRHanhUeEljcEg4RW1QaElXaG5QTVNESEJMQVRoaFZxcldPS1BDb0l4bGVrb2VrTk53UzlYeGRDZ2wzeUQ1Tng1dzNsb3FreVQ4RV91aTFucUNBWmUtVGtibEE?oc=5)
 
 ---
 
-### [Why Can Two Older Adults Need Different Cancer Treatments?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzJON2M0R1dScnM2VFdVUXNNRVNTcjRnaGFXblVBNmprUGNsY2JPcjF4R2FqUjdqb08wNWFoaHlaQmtwdEl1enNMa1hYblJuS0YzQXRRc2NHeHNfYVlnVmhTOEpjbHBJSFdYMlhuT0FVR3g2dFRfQUpzb0oyWDRBaVpjQ0hfVlRjaTNVTmk3eFRvdXFHXzJCN0dBb1BqMHlLa0pETE9WQXR4TjQ?oc=5)
+### [Galleri Cancer Detection Test Wins US FDA Approval, Raising Hopes for Early Cancer Detection - The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpPaGVOenFWTVVFX1d0OHR3anMxclU2bFpHMWFCeGRBT3c4RTVSSEVMU2puQ0g0TFFEeUdnRUJ1U2dTQ3hRd09kTDRhWHlDVlNpNVRSTjd4SS1PZWNXMGt3SmNxSWw2TUJQUG80QnhLa1J0YVZMOVFkTjRTek1CZFA2dTM3T2tRS2gwTDZHWjhNNE0xbmhmbVRqSXQySzE1Mk9YUXhlRVQ0bGhXdmUzODFiVlNyRG13UHRUQXhBUTlJd2RP?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-21 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzJON2M0R1dScnM2VFdVUXNNRVNTcjRnaGFXblVBNmprUGNsY2JPcjF4R2FqUjdqb08wNWFoaHlaQmtwdEl1enNMa1hYblJuS0YzQXRRc2NHeHNfYVlnVmhTOEpjbHBJSFdYMlhuT0FVR3g2dFRfQUpzb0oyWDRBaVpjQ0hfVlRjaTNVTmk3eFRvdXFHXzJCN0dBb1BqMHlLa0pETE9WQXR4TjQ?oc=5)
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpPaGVOenFWTVVFX1d0OHR3anMxclU2bFpHMWFCeGRBT3c4RTVSSEVMU2puQ0g0TFFEeUdnRUJ1U2dTQ3hRd09kTDRhWHlDVlNpNVRSTjd4SS1PZWNXMGt3SmNxSWw2TUJQUG80QnhLa1J0YVZMOVFkTjRTek1CZFA2dTM3T2tRS2gwTDZHWjhNNE0xbmhmbVRqSXQySzE1Mk9YUXhlRVQ0bGhXdmUzODFiVlNyRG13UHRUQXhBUTlJd2RP?oc=5)
 
 ---
 
-### [Standardising the Management and Follow-Up Pathway for Suspected Testicular Cancer: A Two-Cycle Clinical Audit at a UK District General Hospital Trust](https://news.google.com/rss/articles/CBMilwJBVV95cUxQdmU4RDdGSUpXTG1MNWd4ZzdBT2J1TGY2OXlORXhSS3d6MWMtRU1VbzlKaDZxZ1JmTzVoN0VMNlBIa2M2NUVSNjJicFVCRXFYOXNaTzNzaDZDNnVxR0NuTS1tYjV6Q3lPUmV3TlNZdkNUWmttSzJMb1hseUtQQ0xKUDdqVHFjNUhaZmNacXh2NzU0Xy12M1p6UkJZWlVVbEJFYjVYSng2S3NQSDFYcVhmaEJlSTRWRFI4TWhFY2l1cXRNenVqdjBvc1lzWHpFUUNUZGxwM19DM2tTNkl5b3YxQUEwY1AxQjRwMVBpMWdfbGpaSWRuT3lqUTRQUlgwbVNXMlVyM2V3a2FLT1Z0Wk84SkxCNjRmVGc?oc=5)
+### [New cancer-fighting advances theranostics](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxQdmU4RDdGSUpXTG1MNWd4ZzdBT2J1TGY2OXlORXhSS3d6MWMtRU1VbzlKaDZxZ1JmTzVoN0VMNlBIa2M2NUVSNjJicFVCRXFYOXNaTzNzaDZDNnVxR0NuTS1tYjV6Q3lPUmV3TlNZdkNUWmttSzJMb1hseUtQQ0xKUDdqVHFjNUhaZmNacXh2NzU0Xy12M1p6UkJZWlVVbEJFYjVYSng2S3NQSDFYcVhmaEJlSTRWRFI4TWhFY2l1cXRNenVqdjBvc1lzWHpFUUNUZGxwM19DM2tTNkl5b3YxQUEwY1AxQjRwMVBpMWdfbGpaSWRuT3lqUTRQUlgwbVNXMlVyM2V3a2FLT1Z0Wk84SkxCNjRmVGc?oc=5)
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
 
 ---
 
-### [Renal Cell Carcinoma With Venous Tumor Thrombus: Can Neoadjuvant Therapy Transform Surgical Outcomes? New Insights Into Immunotherapy, Thrombectomy and Anticoagulation with Daniel V. Araujo](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVXBWS2ZBTmZKY0hrODdDOTJzTE9sdmFXYVpTTjkxY195ZmwyT3YyUG5PbWVRb2xBenZ0cmFYWkdWYXBzUE9fa2hBbkN5dUdJdFgySklPeExtR2QwSEFBMURmS2p0ZGlnZnctWW4yYw?oc=5)
+### [The future of cancer care is precision-led - Express Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXpGY3BxblFyRlRiVkM5RFhuc1dVTzVJcmg3b1VwZlFJdGRHR3FfVHpSRTNuSk1OWTNRV0NjTVIxUzRGMUN3TWZGVkZFaWw3VVdPd1BwZDI2OWJiVWdBSFQ0VEZLYUVsUC1FTjNlaFVmSUJXckFrdlFldVdBdzNiUE95MXppZkwwTGJVbkJuOWdWZw?oc=5)
 
-2026-12-18 <span class="news-indication-tag">tumor</span>
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Express Healthcare](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXpGY3BxblFyRlRiVkM5RFhuc1dVTzVJcmg3b1VwZlFJdGRHR3FfVHpSRTNuSk1OWTNRV0NjTVIxUzRGMUN3TWZGVkZFaWw3VVdPd1BwZDI2OWJiVWdBSFQ0VEZLYUVsUC1FTjNlaFVmSUJXckFrdlFldVdBdzNiUE95MXppZkwwTGJVbkJuOWdWZw?oc=5)
+
+---
+
+### [Ampath Labs Launches Blood Test to Screen for 10 Types of Cancer - Digital Health News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTdmMnBsNlUyQWR2cVdleG9LWDN4N2pkZlVUa0s2MjJzRkszZDhFRlVFQl9RRDlkTExXZG96d0dFbjFOT2F4ZnkwcnhNc2JfcGhhd0MtRVNYMGtVV0ozdjJJQjdmakZ2Q1o1UGJLSUlEOGNqcnpiU1Q1Ny10VkJnRmk3Y3UzcHJJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Digital Health News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTdmMnBsNlUyQWR2cVdleG9LWDN4N2pkZlVUa0s2MjJzRkszZDhFRlVFQl9RRDlkTExXZG96d0dFbjFOT2F4ZnkwcnhNc2JfcGhhd0MtRVNYMGtVV0ozdjJJQjdmakZ2Q1o1UGJLSUlEOGNqcnpiU1Q1Ny10VkJnRmk3Y3UzcHJJ?oc=5)
+
+---
+
+### [Silvia Martín Lluesma։ Reduced IL-2 Intensity and Outcomes in Tumor-Infiltrating Lymphocyte Therapy for Metastatic Melanoma](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">melanoma</span>
 
 <span class="news-basis">Link: “tumor” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mVXBWS2ZBTmZKY0hrODdDOTJzTE9sdmFXYVpTTjkxY195ZmwyT3YyUG5PbWVRb2xBenZ0cmFYWkdWYXBzUE9fa2hBbkN5dUdJdFgySklPeExtR2QwSEFBMURmS2p0ZGlnZnctWW4yYw?oc=5)
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQjZ2UzIxMWVfQTBpUzB6UzMwYlR5UXlrV2hsMGp2bVpRbXRfMlRPT2gxUWR3ZmFTZGZCRm9XRFA2NUhDZk1XcmMtUFgxREJTcDBCRzJJQ1ZsYVZuTnFXM0ptNGZjOFdrV0xfZ1FLSEg0UzdkQUJmS3JB?oc=5)
 
 ---
 
-### [AI-Assisted Ultrasound Not Non-Inferior to MRI in Detecting Prostate Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
+### [Moderna's Cancer Pipeline Nears a Decision Point as EU Panel Backs Its Flu Shot - AD HOC NEWS](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSllKRVRRTllucE50a1drVXhLQlFGSkZYdVJvZVNDb0tuV21LMmFhSndQWWY4S2RfaUpwOHZGUFVKOEF5TnBjWVJULWVxcVJ2N2h1RHhabXJjaWdKTm85aVc1MGhYYmt4MGtuUEl4Y1Z6cVNjSElOdWJHWjBpQkgxWDZOa1R4d1YzV21YY0tVdzd1S05kVHQzM0ZrTUQ1YlFkc0tRaHA0NjhiaV95S1V6STk2bWkxbE5JRjZLM0o4cnJGTWpfbWxWV3Y4dmdqY1pZbU84VHBQSFlOcEV3MHVGbXNsOTNBQQ?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSllKRVRRTllucE50a1drVXhLQlFGSkZYdVJvZVNDb0tuV21LMmFhSndQWWY4S2RfaUpwOHZGUFVKOEF5TnBjWVJULWVxcVJ2N2h1RHhabXJjaWdKTm85aVc1MGhYYmt4MGtuUEl4Y1Z6cVNjSElOdWJHWjBpQkgxWDZOa1R4d1YzV21YY0tVdzd1S05kVHQzM0ZrTUQ1YlFkc0tRaHA0NjhiaV95S1V6STk2bWkxbE5JRjZLM0o4cnJGTWpfbWxWV3Y4dmdqY1pZbU84VHBQSFlOcEV3MHVGbXNsOTNBQQ?oc=5)
 
 ---
 
-### [Do not stop taking contraception over brain tumour concerns, experts urge - The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
+### [Racura Oncology Expands HARNESS-1 Lung Cancer Trial Across Australia - BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
 
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkJ1MlpWUWxWcWY5SE94VmhoOXZFOVphY21INDEtelpQR0xUcEsxZ1dxQkgySDBwQ1JMN1FyNHRsWVFxWTJzVFA1bGpCS09jZG05SnpZTFNVaG1BZ3lRS1F6LXRCOVA3Zy15eFBIc0FTSW9qNC1JMERTVVVpYU9MZHlaeFNja0lxWDhSUFk3X0Y3djREMFFhbmFtcmRKclR2b1E?oc=5)
-
----
-
-### [Fixed HCC Molecular Scores Correlate Across Two Tumour Cohorts](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTRvZ09qWGM5bVBUWExPbXhJSVN2aFdjLXFFNXh5MTB2bktMdmdCa0EwYks0WUZxQzhYb2tpUDFxRmh3eEwwMGZ2OHRMWjJqOUExaUhhYklMZDdTbWR2bEh3OHFsQVhPRngyc28taGY5cmJFVmZlTWdHMVAxMFZ3dWx4dWM5Zk5kZkVYcjRCVEQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTRvZ09qWGM5bVBUWExPbXhJSVN2aFdjLXFFNXh5MTB2bktMdmdCa0EwYks0WUZxQzhYb2tpUDFxRmh3eEwwMGZ2OHRMWjJqOUExaUhhYklMZDdTbWR2bEh3OHFsQVhPRngyc28taGY5cmJFVmZlTWdHMVAxMFZ3dWx4dWM5Zk5kZkVYcjRCVEQ?oc=5)
-
----
-
-### [Omega-3 fats may boost cancer immunotherapy, Weill Cornell mouse study finds - Nutrition Insight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVhkMjhaNjdpd2wxV2dMcFdSQ1BrOHNaVFV3d01paGEzR1l5Z1B1bHNGNllNSG9sRkZXaVJGc1I1Z21oQ2VLZVU5aHVTZ1JFbGlpX1otQkVSUXFJNUNfeDNBeW9RMWJYdTBoY3lyN1R5aVc0YXJhM01UNE5RVnZNUF9CWFJOQndwRmQtSUp0VQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Nutrition Insight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVhkMjhaNjdpd2wxV2dMcFdSQ1BrOHNaVFV3d01paGEzR1l5Z1B1bHNGNllNSG9sRkZXaVJGc1I1Z21oQ2VLZVU5aHVTZ1JFbGlpX1otQkVSUXFJNUNfeDNBeW9RMWJYdTBoY3lyN1R5aVc0YXJhM01UNE5RVnZNUF9CWFJOQndwRmQtSUp0VQ?oc=5)
+Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
 
 ---
 
-### [From ignoring symptoms to skipping screenings: Habits women should rethink to protect their health - The Times of India](https://news.google.com/rss/articles/CBMijgJBVV95cUxONkFGVS1fMFp1ZnlTbm9wX21rNmNpdUY5RjJPVld2aU5oVEFGdEVwZXlQYmRhNjdvVmcxR2VsUWdXTlRKbmM5eU9IRWpzcTV5czJXSDJJMTZsRVdEUW9RaGV2cEo1NEV4WVBmTVQ5SFhELVlpeks0ZjlZc0hFVDA1Z3V5SGlDWDVZS3ZnVHdjd3NEbG9PQUxjdzlVcURHdHVwZlZSRmQ1bUFDMV90WG5hX055MWdiYkNMdFVyUFFPVWtFZURpZmxPNUVLM2FRNDVpMmE3NU1adHFpbk8zN3ljNnFxQ0JoYnJMNTlIQkpFalhqQkxVbU5SRE5wNGpaY2wzb0V6N1BFNE9xcjR2b3fSAZMCQVVfeXFMTXpCbGxCc1UyTWtnNlFOWjRlUjdSUllLbUJVTmRKWnp5ZFFnRmdmVGI3MHZlVXpLSF9QZkFOVWdtNENjY29qUzhNZV9FOGNtZ0d2UDI2aHhQenBJSHBqaWpkQmpqbEtWZnpCa185V25uR21iNWtHRTFiVEVWQ0kyRHdOWlBiNnFpT1MtUlJMbFY0Sl9GY3hIUlBReWhrNndfMWNRWS1ZNE1ydk8xMW9tT3pVd3lGdkpVWi13MG0tbVE5eVlYYWhmVnNmS096dGJLVEJqNENja05EcnpsaHY2RjhZSjVKZnRORXNNMEVyUlZNbW40c01NeG1idmEwallwLVhjR1hUS2FVUG1FV0JaNGxrMXc?oc=5)
+### [Saratoga Springs Mother Morgan Scheib Battles Metastatic Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBYRXdIVmxCamhMbnlZck9WM3FVODJHM2dXckE4SzFRYndIT280Vk5iSTBXTU1rdVVMYUNZM05rMlNTYW9UcWpGU2M3bWplNFNOMDRpM0hfa0hGWW5JRWNrNWJNZk1wS1pmOVI1NEhfNGl2NG9LMlA4MlUxdmFnX0hKdFlqNk94VE44NTBCNS1VNW5mZzdUamxkNnU2YmZadjVIUU9tcFU?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">metastatic cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [The Times of India](https://news.google.com/rss/articles/CBMijgJBVV95cUxONkFGVS1fMFp1ZnlTbm9wX21rNmNpdUY5RjJPVld2aU5oVEFGdEVwZXlQYmRhNjdvVmcxR2VsUWdXTlRKbmM5eU9IRWpzcTV5czJXSDJJMTZsRVdEUW9RaGV2cEo1NEV4WVBmTVQ5SFhELVlpeks0ZjlZc0hFVDA1Z3V5SGlDWDVZS3ZnVHdjd3NEbG9PQUxjdzlVcURHdHVwZlZSRmQ1bUFDMV90WG5hX055MWdiYkNMdFVyUFFPVWtFZURpZmxPNUVLM2FRNDVpMmE3NU1adHFpbk8zN3ljNnFxQ0JoYnJMNTlIQkpFalhqQkxVbU5SRE5wNGpaY2wzb0V6N1BFNE9xcjR2b3fSAZMCQVVfeXFMTXpCbGxCc1UyTWtnNlFOWjRlUjdSUllLbUJVTmRKWnp5ZFFnRmdmVGI3MHZlVXpLSF9QZkFOVWdtNENjY29qUzhNZV9FOGNtZ0d2UDI2aHhQenBJSHBqaWpkQmpqbEtWZnpCa185V25uR21iNWtHRTFiVEVWQ0kyRHdOWlBiNnFpT1MtUlJMbFY0Sl9GY3hIUlBReWhrNndfMWNRWS1ZNE1ydk8xMW9tT3pVd3lGdkpVWi13MG0tbVE5eVlYYWhmVnNmS096dGJLVEJqNENja05EcnpsaHY2RjhZSjVKZnRORXNNMEVyUlZNbW40c01NeG1idmEwallwLVhjR1hUS2FVUG1FV0JaNGxrMXc?oc=5)
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkJWaFBYRXdIVmxCamhMbnlZck9WM3FVODJHM2dXckE4SzFRYndIT280Vk5iSTBXTU1rdVVMYUNZM05rMlNTYW9UcWpGU2M3bWplNFNOMDRpM0hfa0hGWW5JRWNrNWJNZk1wS1pmOVI1NEhfNGl2NG9LMlA4MlUxdmFnX0hKdFlqNk94VE44NTBCNS1VNW5mZzdUamxkNnU2YmZadjVIUU9tcFU?oc=5)
 
 ---
 
-### [Obesity is more than a weight concern: Doctors explain how excess body fat may influence upper and lower stomach cancer risk | Health - Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxPdkdYWm81U3BtR28zU3B3ZllQQXVVTUxRNzBud3k2Tm1uQVFCSC1XaHhQcWh0d2tUUzV1eVdVRGdRTWVXb1Bfd0k0UlRNMVJWWVUxRTZnU1FIeGlGQUduZU05RnN4Q1pWRmhIeHZXY1pmZHgtck9UNURRVElsRG1UR2Uxbk8teWt5NjJ1OEpTM3NLdERQclRJSlBlRnl2X2VES3RXeTJsNFI3U0tfR2gyVy1aVGJfbDBmZldDNWI5MVJjSFVQeW9uWlc1aWx3YUNaSkotcWxmbW5tdzQ4aldYZnJPVVhOanFnc0I4V05kMWtzbkxJYzRwT0pZM0xBbEtOdEdLVDRZWlVoRGZPNGZEQ2lWTk1XT3RVWkMyNtIBogJBVV95cUxQMFEtWjZVVzdkVlhzSW82WlByTXNzRU5hMGEzb1Y4cnlGSFdaMFFIZ0JqXzdIN2pBN2UzRXZOWDRRNXh3YXRkRkhTdElGaU1tOUotVjNlVlVLVXM3N1NXOGVyTUh4Zm5qVVlKTzJTVHBwYWJEWm1TODk3VGZ5UjM4NzdnVmdEX1JTbExDd0VHd2htVVVOVWg1SzBMS1JWemFMS2p3VFpXenZ5TmtEVE5hWDVNUlMwc0hzUnlBSFFZOG0xSkctQ0JTNXdrLWo0OEo2aGJ1S0lmM3ZlOFFKUloyZ1NRT3d3bHVrQTJ2RUY1RG1hXzdzeGdWTG5Sa09oODlUbkJWY1N1dnd2alFkRjBVeVkyYUZKekJ3MWx0NW9yMzB1Zw?oc=5)
+### [Atsushi Fushimi: How Does Tamoxifen Work? Understanding SERMs in ER-Positive Breast Cancer](https://news.google.com/rss/articles/CBMic0FVX3lxTE0tY0o5cnFPSEREampMQXVvcl9qb0VpWFNyUGNKSEd6a29VWmJ3VTN5VE81d0xKaVdkUzJubUtuQWR4ZUo2amZhVVgtMXBleHJqTDh0Vkwwd1V1ZHduN05ZLWstMUlhOUJXWlI0VzhLbEpYMEE?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-20 <span class="news-drug-tag">Tamoxifen</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxPdkdYWm81U3BtR28zU3B3ZllQQXVVTUxRNzBud3k2Tm1uQVFCSC1XaHhQcWh0d2tUUzV1eVdVRGdRTWVXb1Bfd0k0UlRNMVJWWVUxRTZnU1FIeGlGQUduZU05RnN4Q1pWRmhIeHZXY1pmZHgtck9UNURRVElsRG1UR2Uxbk8teWt5NjJ1OEpTM3NLdERQclRJSlBlRnl2X2VES3RXeTJsNFI3U0tfR2gyVy1aVGJfbDBmZldDNWI5MVJjSFVQeW9uWlc1aWx3YUNaSkotcWxmbW5tdzQ4aldYZnJPVVhOanFnc0I4V05kMWtzbkxJYzRwT0pZM0xBbEtOdEdLVDRZWlVoRGZPNGZEQ2lWTk1XT3RVWkMyNtIBogJBVV95cUxQMFEtWjZVVzdkVlhzSW82WlByTXNzRU5hMGEzb1Y4cnlGSFdaMFFIZ0JqXzdIN2pBN2UzRXZOWDRRNXh3YXRkRkhTdElGaU1tOUotVjNlVlVLVXM3N1NXOGVyTUh4Zm5qVVlKTzJTVHBwYWJEWm1TODk3VGZ5UjM4NzdnVmdEX1JTbExDd0VHd2htVVVOVWg1SzBMS1JWemFMS2p3VFpXenZ5TmtEVE5hWDVNUlMwc0hzUnlBSFFZOG0xSkctQ0JTNXdrLWo0OEo2aGJ1S0lmM3ZlOFFKUloyZ1NRT3d3bHVrQTJ2RUY1RG1hXzdzeGdWTG5Sa09oODlUbkJWY1N1dnd2alFkRjBVeVkyYUZKekJ3MWx0NW9yMzB1Zw?oc=5)
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE0tY0o5cnFPSEREampMQXVvcl9qb0VpWFNyUGNKSEd6a29VWmJ3VTN5VE81d0xKaVdkUzJubUtuQWR4ZUo2amZhVVgtMXBleHJqTDh0Vkwwd1V1ZHduN05ZLWstMUlhOUJXWlI0VzhLbEpYMEE?oc=5)
 
 ---
 
-### [Khloé Kardashian's brand Good American forced to pay $9M after worker with cancer fired](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dmMTlwb3VpVnJOUFZUNVJFMXU0YV9aR243NHRkMnVNMUNMR0ppMFVQdFNobFA4Ny1uTU1NSnVnak85Rkk1Y1ljSE1iSHdGODVSRHFtVU5LZGNkczFVa1NYYTFXWFBFNzR5RWtXenhPMjk2UTJucFh1QkZVTVJkSmJCS1lQQUFTYkp2cVB4eTBobEJxY2VuZEc1WERoZXByZnRYeENKLTZXcUd6V3NRaU94UQ?oc=5)
+### [Rasha Aboelhassan: How Can We Translate Clinical Trial Results Into Meaningful Real-World Practice in HER2-Positive Breast Cancer?](https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZ0xRZko2WGU5TmhDRk5mX3R3S2ItVU9JOXc1d012NUJTbUJqTWwzWUxSbmN3a1d3Z2k5dUFSRDdiaHBkVHVVUHBmNWVkOG9VdTRWLWkyVU5NUEV2ZHBNWTRHSzFIYk1vaGJHRkE2blFHNEplY3c?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Tyla](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dmMTlwb3VpVnJOUFZUNVJFMXU0YV9aR243NHRkMnVNMUNMR0ppMFVQdFNobFA4Ny1uTU1NSnVnak85Rkk1Y1ljSE1iSHdGODVSRHFtVU5LZGNkczFVa1NYYTFXWFBFNzR5RWtXenhPMjk2UTJucFh1QkZVTVJkSmJCS1lQQUFTYkp2cVB4eTBobEJxY2VuZEc1WERoZXByZnRYeENKLTZXcUd6V3NRaU94UQ?oc=5)
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZ0xRZko2WGU5TmhDRk5mX3R3S2ItVU9JOXc1d012NUJTbUJqTWwzWUxSbmN3a1d3Z2k5dUFSRDdiaHBkVHVVUHBmNWVkOG9VdTRWLWkyVU5NUEV2ZHBNWTRHSzFIYk1vaGJHRkE2blFHNEplY3c?oc=5)
 
 ---
 
-### [Does Long-Term Dialysis Increase Your Risk Of Cancer? - Times Now](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSVVWQ0hHVmVwdUR4MG55SW50UVFkYnBvTEg1VnF5bmN3d2xPd1B5dkVUeV8tWFNoQXVDdmc2cUdsdVBXU0xuUnBoYlRrd1pUcHRwY0ZTWG1hYkFSWVYzN3Nmb0NjdW1Ld1duZkt0MTZBYzQ3VEw5YWRCVlY2RmZaQ2dRd01VV2p6ckY2aXpJcFdvQWhNSGkxVWtVUUVKekI4RjAtX0Q5c3drdw?oc=5)
+### [Clostridium septicum Bacteremia in the Absence of Radiologically Apparent Malignancy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHFuUjJGdElQUzdXV1UwbHhDZXFrNEVMd1VIMzZQUXdXaTFaTWs3djNPX3FpT1dPSUoyTXMxYWM0SjdLRWhPTDNOZy1TNzFaU1VfSDRqZkRPWEhWRkh4bGN2LXJoaTZ0VlZGSUdoTmtTb0E1TVZCMnJvMDdTanh2V20zMW02TFpWeTJ3dlFQQ0RzbUlxSWpYZ285RzA4WmNkSHlZbHd6d1VWRE5IVm5zdmdaNk9DSDVVeXRPeG1FX0VfUUJwbVU4RzRxaDgxaTFicy04?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">malignancy</span>
+
+<span class="news-basis">Link: “malignancy” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHFuUjJGdElQUzdXV1UwbHhDZXFrNEVMd1VIMzZQUXdXaTFaTWs3djNPX3FpT1dPSUoyTXMxYWM0SjdLRWhPTDNOZy1TNzFaU1VfSDRqZkRPWEhWRkh4bGN2LXJoaTZ0VlZGSUdoTmtTb0E1TVZCMnJvMDdTanh2V20zMW02TFpWeTJ3dlFQQ0RzbUlxSWpYZ285RzA4WmNkSHlZbHd6d1VWRE5IVm5zdmdaNk9DSDVVeXRPeG1FX0VfUUJwbVU4RzRxaDgxaTFicy04?oc=5)
+
+---
+
+### [Beloved Vocalist Opens Up On His Changed Attitude After Surviving Cancer](https://news.google.com/rss/articles/CBMikAFBVV95cUxQY292OU92X19EcDBmamJsRXBJR3lUY2ZDOEhpVTRkSTdJRW5QTFhWNkNfczJIVDBhazcyam02U1hrRi1ubWhobC15RkFFQlZRbTRIYWJiQnJoWkotX1J4TmpybndmeXdGOUZaejhpSE9JVEp6MHJhSGRQeFF3S21XZG9sQWJRY0FZbk1pcXI2MGU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [Times Now](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSVVWQ0hHVmVwdUR4MG55SW50UVFkYnBvTEg1VnF5bmN3d2xPd1B5dkVUeV8tWFNoQXVDdmc2cUdsdVBXU0xuUnBoYlRrd1pUcHRwY0ZTWG1hYkFSWVYzN3Nmb0NjdW1Ld1duZkt0MTZBYzQ3VEw5YWRCVlY2RmZaQ2dRd01VV2p6ckY2aXpJcFdvQWhNSGkxVWtVUUVKekI4RjAtX0Q5c3drdw?oc=5)
+Source: [Koreaboo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQY292OU92X19EcDBmamJsRXBJR3lUY2ZDOEhpVTRkSTdJRW5QTFhWNkNfczJIVDBhazcyam02U1hrRi1ubWhobC15RkFFQlZRbTRIYWJiQnJoWkotX1J4TmpybndmeXdGOUZaejhpSE9JVEp6MHJhSGRQeFF3S21XZG9sQWJRY0FZbk1pcXI2MGU?oc=5)
 
 ---
 
-### [Celebrating Christmas one year after my brain tumour diagnosis - Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdHc0hPdkJDWEc1MnBxb2tpLTFXa0JmN2cwX3BwSVBXeEhmOFBoZHladUt3anV2UjNHMnc0YWREREEzLS12SXo2OGVUbTdxV3VIU25ud0RoYl95MmRpOGlGdnNRS09UMURQem1ZeFVoazFjLU9nMm9yUk1MeVVHazY4aU1LZWpTcWY1Z09xLWpiT0ZzT0VucmRnMXI3QmptckJHNGVlWHR1eG9USWdnc05R?oc=5)
+### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
 
-2026-12-18 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Brain Tumour Research](https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdHc0hPdkJDWEc1MnBxb2tpLTFXa0JmN2cwX3BwSVBXeEhmOFBoZHladUt3anV2UjNHMnc0YWREREEzLS12SXo2OGVUbTdxV3VIU25ud0RoYl95MmRpOGlGdnNRS09UMURQem1ZeFVoazFjLU9nMm9yUk1MeVVHazY4aU1LZWpTcWY1Z09xLWpiT0ZzT0VucmRnMXI3QmptckJHNGVlWHR1eG9USWdnc05R?oc=5)
-
----
-
-### [New immune-boosting drug shows promise when paired with radiotherapy - The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
-Source: [The Institute of Cancer Research (ICR)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHptck5GT0thS1ZLZnE2U1pldG0tWWJkTEtMQl9LMHU2dHZjYzdmMmNtel93Qmp2STQ4NHFnZWtxSFpHa19HVXh0VGZRNktKWUt6UE5hNkVWdzBWdVRGNVRUa0ZGSGNZWHNvMmZ0eGY0SVljZmEtcmt6c2dFU3FFTF8zVGQ4bG15YmRmLUZIVjV5NVRXUDFySnZ2TkxqLVlZSDRmNDFuZDdTMXNHMTJ1V3NKeGdhdw?oc=5)
+Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+---
+
+### [How Oncologists Sequence T-DXd and TROP2 ADCs in HER2-Low Breast Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1Zab0lDcm5Kdm9XLU5uUnBWSHc3bGhjeGt4RVlCTy1OSm9VZ2hYcFF1dXM0OEZESEtiSUtSRWpyT0RoVlhERko3SkJLcXIycWhITm9wU0xfUVJMX0drQmgwOG15V3hBVUpJaTBvcjlXQTdpMHExSVFKUkVXTS02ckFjTUV6VnNpbUk4X09jMzlEbTE5RXRpa1VyQkJOb0tJRFhfNjdxU1UxZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN1Zab0lDcm5Kdm9XLU5uUnBWSHc3bGhjeGt4RVlCTy1OSm9VZ2hYcFF1dXM0OEZESEtiSUtSRWpyT0RoVlhERko3SkJLcXIycWhITm9wU0xfUVJMX0drQmgwOG15V3hBVUpJaTBvcjlXQTdpMHExSVFKUkVXTS02ckFjTUV6VnNpbUk4X09jMzlEbTE5RXRpa1VyQkJOb0tJRFhfNjdxU1UxZw?oc=5)
+
+---
+
+### [Therapeutic Cancer Vaccines Gain Further Validation as Universal Approach Emerges as a New Breakthrough](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWhjMmF1ZzlPSXJPdFM5aGVSNGV3MUwyUFg1c3VDT1FDdGcwX2JzaDFNa3J5d25NQ1Q5d0I3bHZ1TF9hOGM3NW1wdDZHVExRZnRRLWs5QUJYekp3UkR4V01YeG9TVHV5dlp2WV9Pb08tUU1uZTRkbFliUzZMc0tzS3dtZjhLVlo2UlUwdlJIUzVsaDNmTGtBYVdBcTJKdzM5R0VFYXVNWlMtV3p0MFIzdzQ0T3hCUUNmQmtLUUZPM0o3dw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [富途牛牛](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWhjMmF1ZzlPSXJPdFM5aGVSNGV3MUwyUFg1c3VDT1FDdGcwX2JzaDFNa3J5d25NQ1Q5d0I3bHZ1TF9hOGM3NW1wdDZHVExRZnRRLWs5QUJYekp3UkR4V01YeG9TVHV5dlp2WV9Pb08tUU1uZTRkbFliUzZMc0tzS3dtZjhLVlo2UlUwdlJIUzVsaDNmTGtBYVdBcTJKdzM5R0VFYXVNWlMtV3p0MFIzdzQ0T3hCUUNmQmtLUUZPM0o3dw?oc=5)
+
+---
+
+### [UH Cancer Center researchers uncover how 2 proteins work together to promote cancer growth - Kauai Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXhOdWdfZmhpWG1BdWs0NkxSWHV3MVpVT3luNUhuTE5obk9XQVVTYUtySW5VUWNmNHBscUVHeUpJRDZsMXh6RXN1eWJ2SkxaVHhQeDYyYXpBd1MyakdhZ0FNMnMwTDR0ZFUxZk1oZjVWa2U2WDdUMGZ0RkVIUkFBZl80YXJtaE8tdWJwMlAxblJPdWwzMWJSOGx3NDV0WEs0elQ0eHNseGJrZEJtR21GY1NNbFFhY25rRTA5alFHSV92NnczNVE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Kauai Now](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXhOdWdfZmhpWG1BdWs0NkxSWHV3MVpVT3luNUhuTE5obk9XQVVTYUtySW5VUWNmNHBscUVHeUpJRDZsMXh6RXN1eWJ2SkxaVHhQeDYyYXpBd1MyakdhZ0FNMnMwTDR0ZFUxZk1oZjVWa2U2WDdUMGZ0RkVIUkFBZl80YXJtaE8tdWJwMlAxblJPdWwzMWJSOGx3NDV0WEs0elQ0eHNseGJrZEJtR21GY1NNbFFhY25rRTA5alFHSV92NnczNVE?oc=5)
+
+---
+
+### [Rare Intratesticular Ectopic Spleen Mimicking a Testicular Tumor: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
+
+---
+
+### [ctDNA, Oral Therapies and Cost in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
+
+---
+
+### [Molecular Profiling Reveals Tumour Heterogeneity in Lung Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
+
+---
+
+### [Over 1000 farmers in Northern Ireland given opportunity to improve cancer knowledge during winter fair - Farmers Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnluSEJFQkpaZDBJSkZ2VTc4ZzluUDFYQkwtRURCMWJ5YmN3bnVpQVBONkZKZjJveFNqOUJqbGUtX1JjUkJ5ZUhXVjJQSmZTQ2JmYU9SejlDTlJmMG9oUncxRWxCVnlBR1ltU01nS0RCU2pnYUZoaGtJMHQ2Zm5iUWI2QVByUkZUcnVJZXpiaDVlWnRJc3FlUU0waGM4ZEFTelJqcFZ4REhsYjE3TWgwRW13enhkbXZyU1RhaEJITm4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Farmers Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnluSEJFQkpaZDBJSkZ2VTc4ZzluUDFYQkwtRURCMWJ5YmN3bnVpQVBONkZKZjJveFNqOUJqbGUtX1JjUkJ5ZUhXVjJQSmZTQ2JmYU9SejlDTlJmMG9oUncxRWxCVnlBR1ltU01nS0RCU2pnYUZoaGtJMHQ2Zm5iUWI2QVByUkZUcnVJZXpiaDVlWnRJc3FlUU0waGM4ZEFTelJqcFZ4REhsYjE3TWgwRW13enhkbXZyU1RhaEJITm4?oc=5)
+
+---
+
+### [Cancer Pills, Weight-Loss Drugs To AI Breakthroughs: 7 Science Developments That Made Headlines In 2026](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC1mdnZhWExSV0RnbGNQcnNCazZuRnJuMkRTX0twREZEWFZNeGJvU0h1VjR4M1hDLWFPUGtHOXdKNjRlUVNicU9ya0pka2Ruc3ZlWXFSNHV3b0FWeU1KN3Y4eE9pT212T2dVdnBVZk1zNHl6TEJmaTVFUE1BRkY4TVU00gHuAUFVX3lxTFB6SnZMSEJSdkZhSVY4QUVOOGs0UzdlUU43d1VGV0xMM2hQSE92SXBpOGxfdTY3WUYyVXFGSFJid3FSQVlvM1hQczJHWl9sOVU4ckllNkZRQjBnN2tUVnlXajN6UmRpekJwQ1QyR29sdTJ4YkRjbU5ib0dOZlZrWkNLT0lUWlBTdWY0T19hOU9FMGx1Y05mM045MXlNVjllSVVJbHRqVTYxamNfbHJ4ZEtvNFVXd2xWR0hicGpNdDNqNTNGazE3RXR0U2ZoWTAteVVYTzM2VlZMOWNROUdIbTZxVlRlRjlROFJ0VGVsaUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWTZ0NEZUSDNac3E4ak9kTlIwSWpqV1IwYTZZZ29VRndweUNGaUx6RXNBSXZ3NHN5TVUxZzJuVXFmSkZrUVZLUkstejBxQy1sc0RFR0tKX1pJNmxxOVhERHRodUZQWFNvV2ttV2Y2WC1mdnZhWExSV0RnbGNQcnNCazZuRnJuMkRTX0twREZEWFZNeGJvU0h1VjR4M1hDLWFPUGtHOXdKNjRlUVNicU9ya0pka2Ruc3ZlWXFSNHV3b0FWeU1KN3Y4eE9pT212T2dVdnBVZk1zNHl6TEJmaTVFUE1BRkY4TVU00gHuAUFVX3lxTFB6SnZMSEJSdkZhSVY4QUVOOGs0UzdlUU43d1VGV0xMM2hQSE92SXBpOGxfdTY3WUYyVXFGSFJid3FSQVlvM1hQczJHWl9sOVU4ckllNkZRQjBnN2tUVnlXajN6UmRpekJwQ1QyR29sdTJ4YkRjbU5ib0dOZlZrWkNLT0lUWlBTdWY0T19hOU9FMGx1Y05mM045MXlNVjllSVVJbHRqVTYxamNfbHJ4ZEtvNFVXd2xWR0hicGpNdDNqNTNGazE3RXR0U2ZoWTAteVVYTzM2VlZMOWNROUdIbTZxVlRlRjlROFJ0VGVsaUE?oc=5)
+
+---
+
+### [Sudan National Cancer Institute Restarts Radiotherapy Services with Support of IAEA Rays of Hope Initiative - International Atomic Energy Agency](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdklQT19MSHE1WEVZWndJa3cxUnQ4XzllVVVya3dHRjN6RDZxd1c2Q1lOZG5jYXZDeXNLWW8tc0dZbTlMSlVocW5UYWdzVmltanE2clg5QW9tWmVRT1Z4OGY2eGNXbkRQYjhoWEJVYmxvT3JOek56eFN5bDdJbktRLXdrc01iQlpaZWJLZ3U2LVczMDhITm9Cbjc3ZGR2VGt2TFZfcXhsbU5JYnl1Z1ZiT01IdzZ3ZlNhOEtPSWZyMzdTcGJWa0tPZExQdnQzQnJ5YzBxTThUMklYLTVRdjl3cEdlYUxIdmNI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [International Atomic Energy Agency](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdklQT19MSHE1WEVZWndJa3cxUnQ4XzllVVVya3dHRjN6RDZxd1c2Q1lOZG5jYXZDeXNLWW8tc0dZbTlMSlVocW5UYWdzVmltanE2clg5QW9tWmVRT1Z4OGY2eGNXbkRQYjhoWEJVYmxvT3JOek56eFN5bDdJbktRLXdrc01iQlpaZWJLZ3U2LVczMDhITm9Cbjc3ZGR2VGt2TFZfcXhsbU5JYnl1Z1ZiT01IdzZ3ZlNhOEtPSWZyMzdTcGJWa0tPZExQdnQzQnJ5YzBxTThUMklYLTVRdjl3cEdlYUxIdmNI?oc=5)
+
+---
+
+### [Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+---
+
+### [Undertreatment of Cancer Pain With a Neuropathic Component: An Integrative Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmNJdDJyVEZZVVhxUHFiemkzQnp4TGd4ZVNDd3Z6dFJtMXg1aVVldzRTTFB3VnhDWGozeWJ1NTBabGJabjhYVGpWTUkxaXRkNnJneFhGUUVra0p2WTBiMmsyeVMzdmRwcG9OR1c3bTRzZEthcHNDbVp4ZXNqOFBtbjhsazNJYVE3ZGk5RUF6blBkbFFWalRVaWM3NGhxeXM1Zm11SmhqWGdwVTlNTTcyTWVDbjg2end5NTdj?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmNJdDJyVEZZVVhxUHFiemkzQnp4TGd4ZVNDd3Z6dFJtMXg1aVVldzRTTFB3VnhDWGozeWJ1NTBabGJabjhYVGpWTUkxaXRkNnJneFhGUUVra0p2WTBiMmsyeVMzdmRwcG9OR1c3bTRzZEthcHNDbVp4ZXNqOFBtbjhsazNJYVE3ZGk5RUF6blBkbFFWalRVaWM3NGhxeXM1Zm11SmhqWGdwVTlNTTcyTWVDbjg2end5NTdj?oc=5)
+
+---
+
+### [Karan Sood: Defining MET-Positive Disease in EGFR-Mutated Lung Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
+
+---
+
+### [Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOVER0VmtYR284cVNGQjNBQVhvYVF4ZjNrbEhzZF9HbklIQ2RxcDZnVFlvTWc5dE5fajVEVXBFeWdsVHVNbGtzT1ExOU92SDM4VU85TjY3NEo2b205bVVCTl9ETnYyRzFaUzM1SE16bFQzVnVpMWdtZEtNQUlacUVTbVVFVnBCS1VodTNrS1B0U200UDBPWkVlVWJZVDAtXzQ5dG9jejBYeERCdWJTUVBQVmttTFFjWjZQNUk0UndfT0JYUlVWdV9wRDJBYkkxQnB2UmRHa1NReW9wMHItOC1UdzZ0ek9OZlpxNG8zdkM2RVdmRFp2N2RoR2ZkeEJuYm56bk9UYzFhc9IBjAJBVV95cUxNTHJ0UG5QdVpEd0tFaDJNRkdYZHgtZjRLa3RjMVB0Wi1VX1hEdkp5cXFtd3gzaUlneXdhU2lfQ1o2ZnFXTXA2TEgxZmZUOVo0WkY1RF9iRXNISDdOYmRnOVhDSF9RM0Y1UjZnOFRHamQ3OS1wYXZkMWRGRVViMDNmVktVT3Q3X21qazM5ZGpoblZBeHRuZWdXWXBTZUh3dzltdDl4TGtLd1BNdE53dk5qNDg2ZDZSNjNQQ2hCNTBqS3pSMFcxWWkxek5iUkF6VVE5Nk56TUhKVjF6R1lra3RSeWw4Y2lLTC1RYWtNdk81QndVY3dFbWlxclNQZEdrNkJVa055aktkcWY4eWNF?oc=5)
+
+---
+
+### [Operational recommendations for defining and studying drug-tolerant persister cells in cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VYTU3T01fSXBNQWFYWnQ4dDd5RVlHU290OFNoa2c5eWcwTXFjUnI1aU5NTFRHa0QxSWdWWV9mNXdEMTJZYmZwTVUxZ2ZXSTRqdjRNR1ZJNVoxNGExRXRj?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VYTU3T01fSXBNQWFYWnQ4dDd5RVlHU290OFNoa2c5eWcwTXFjUnI1aU5NTFRHa0QxSWdWWV9mNXdEMTJZYmZwTVUxZ2ZXSTRqdjRNR1ZJNVoxNGExRXRj?oc=5)
+
+---
+
+### [Stretchy, See-Through Patch Could Fight Skin Cancer With Just Sunlight and Copper](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2FBemlFMHpDeHA1akdQZ01iZEQzT0ZITXUtTlFIR2xvUzZnVWRfTDVjM255TUxJRGZUbmw1NTNkWGRITmVWOEViVE9tNnplV01Zb0xTcldNUWFIYmdIaWhoYTYySk5lUTZNTFZOSElUUzBLbXlWT1NNZHdXYTVMcndZV0kxc21MbTBYLXc0MFFoMlQzQmJnTm1aV0h5OVJ5QnVJN19zYw?oc=5)
+
+---
+
+### [Pretreatment serum multiomics and pathological regression in gastric cancer with computational phip target annotation](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKZkhPZzNGY2FNNUhaNUZTUnh5TlQ1NDVHUEEyai1BbkpjRThaSWVoRlpzLXkzZG45cjV2VllLalZjVTFWdm5ZVk41OTRBS3I0SmpUU2E3UC1mbGRNVkNN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKZkhPZzNGY2FNNUhaNUZTUnh5TlQ1NDVHUEEyai1BbkpjRThaSWVoRlpzLXkzZG45cjV2VllLalZjVTFWdm5ZVk41OTRBS3I0SmpUU2E3UC1mbGRNVkNN?oc=5)
+
+---
+
+### [AI for Cancer Research May Speed Drug Discovery, but Hurdles Remain](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnZfTFA5TTBjY3hTQXNMalp2MjFMWUFzOTdYZXZERTJnZEFlVEZsRXZmcXdheTNMcDBxZGRURVZhUmN3THFlU1VSallvY1RvUTBwRUQ1QV9OTGthV2VHa3hHZlJ5RVZZSGN1dXMzcWs0TVV5M1ZKemg2UnlKUGxyNFMwRDNIZmlycnJZOVBsdEhmdnBUcFBLUnZvZDFMMHFuRnkwTGpTdHZob1Jp?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnZfTFA5TTBjY3hTQXNMalp2MjFMWUFzOTdYZXZERTJnZEFlVEZsRXZmcXdheTNMcDBxZGRURVZhUmN3THFlU1VSallvY1RvUTBwRUQ1QV9OTGthV2VHa3hHZlJ5RVZZSGN1dXMzcWs0TVV5M1ZKemg2UnlKUGxyNFMwRDNIZmlycnJZOVBsdEhmdnBUcFBLUnZvZDFMMHFuRnkwTGpTdHZob1Jp?oc=5)
+
+---
+
+### [Aakash Desai: Temab-A Phase 1 Study Reports Efficacy and Safety Outcomes in Lung Cancer](https://news.google.com/rss/articles/CBMibkFVX3lxTE53WlAtWmFNdE81c1VsQW9yMjZTSGUxTUlqeTRkblBHZkpJNkdmSU5tUHdYWjJfNVFJVWw3U0Y4dkhHMFotWG5UdmxGS2l5akllM2lNZ1JLYmxrWkplOUJablhGM1V0STVwOVhwOXd3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE53WlAtWmFNdE81c1VsQW9yMjZTSGUxTUlqeTRkblBHZkpJNkdmSU5tUHdYWjJfNVFJVWw3U0Y4dkhHMFotWG5UdmxGS2l5akllM2lNZ1JLYmxrWkplOUJablhGM1V0STVwOVhwOXd3?oc=5)
+
+---
+
+### [Ovarian cancer: FAPI PET outperforms CT](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RcnVlaUppZ3ZubnFYY2JWNDRleDBKUXZILXNrOUNkTVJIR2piS2d0RndrN1BYX3Jta0RjS1pMdG9SdzdBeGROZGRZelRYcWtxbGxlRHdWSlJXYkxYblNxQmItamtoMDgxS3NlRmlsM21iOElvcm14NA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE1RcnVlaUppZ3ZubnFYY2JWNDRleDBKUXZILXNrOUNkTVJIR2piS2d0RndrN1BYX3Jta0RjS1pMdG9SdzdBeGROZGRZelRYcWtxbGxlRHdWSlJXYkxYblNxQmItamtoMDgxS3NlRmlsM21iOElvcm14NA?oc=5)
+
+---
+
+### [GAA star diagnosed with stage four cancer at 21 shares 'completely unimaginable' update - Irish Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWIzSFNGZWVrRDA5dWsybEJEczVRdkthdmpySlVJaHpiaGU1Z1dNWTROWUFIbkVuSjM5aUJ6MnRlWlZjRE43RVhrTFZHNWVMd1FiNWNMbnVwRjBWZlpDd1VsQlh3dWRvV0JlbC1DRmtVSGg3aFpKT1FBZ1U2Mk12T3YtMjZSTnFa0gGOAUFVX3lxTFBDV2c1ZlpUb3FZcFNpLUw3QURieGVrU0pacGRTY2Fkb2dybXhXR3RDNlI0RnRfMlVmSUNxWU9fNW4zSDZkcnlGb0FwRTdGYXBTdV9fR3NXXzV2Q1RqVVdRYmZYejdOVmw5d2hSVmNMTmVYbjY2UVJQYmNsSVlwRFByUlQ2YmpxcWYwUXJlbnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWIzSFNGZWVrRDA5dWsybEJEczVRdkthdmpySlVJaHpiaGU1Z1dNWTROWUFIbkVuSjM5aUJ6MnRlWlZjRE43RVhrTFZHNWVMd1FiNWNMbnVwRjBWZlpDd1VsQlh3dWRvV0JlbC1DRmtVSGg3aFpKT1FBZ1U2Mk12T3YtMjZSTnFa0gGOAUFVX3lxTFBDV2c1ZlpUb3FZcFNpLUw3QURieGVrU0pacGRTY2Fkb2dybXhXR3RDNlI0RnRfMlVmSUNxWU9fNW4zSDZkcnlGb0FwRTdGYXBTdV9fR3NXXzV2Q1RqVVdRYmZYejdOVmw5d2hSVmNMTmVYbjY2UVJQYmNsSVlwRFByUlQ2YmpxcWYwUXJlbnc?oc=5)
+
+---
+
+### [Blood cancer patients talk about the symptoms that helped them detect the disease.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5)
+
+---
+
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
+### [Family’s plea for grandad’s workmates to come forward after cancer death - Kent Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDhOX1VpVHlSTXJ6enFMRndfbk14ajlhVms3WGhYTTY1RS1FM2FodUFsQmNtQTlnRmM2NkJoMXJUc3ZzX3gwQVRhVk1KTjdhbWxnTFN6WDJCZ0gzV0lKd2dPOVJKakRId1owRzZqbnJETkFyYU1fZXFtWEdvU1B5aEhpR1V0YkMybHhCdWQ2cHpYZnhvOE81UktfaGlyczhnaGxhRFN2X3dnOHBhaEg4NA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Kent Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDhOX1VpVHlSTXJ6enFMRndfbk14ajlhVms3WGhYTTY1RS1FM2FodUFsQmNtQTlnRmM2NkJoMXJUc3ZzX3gwQVRhVk1KTjdhbWxnTFN6WDJCZ0gzV0lKd2dPOVJKakRId1owRzZqbnJETkFyYU1fZXFtWEdvU1B5aEhpR1V0YkMybHhCdWQ2cHpYZnhvOE81UktfaGlyczhnaGxhRFN2X3dnOHBhaEg4NA?oc=5)
+
+---
+
+### [Stomach cancer risk linked to obesity? What new research reveals](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
+
+---
+
+### [Blood-cancer survivor succeeds at tech career after decades of treatment - Báo VietNamNet](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTUtbnItaGtSX09KbmVndXVMdG1PWTR2YmxCbk1GLXBFbGc5Tk14SUNzb0hVcFVTc0FWakRuMDBnRmlUMmJNODN4VGlxdERDZzZEMi1WUWluTlVFYkZia3liTzR6YTFob2ExXzNSQVdoV3YyNEpzWm13MXBNUUl2UW5rVjZDOWs3NVRuSjduOGF0QUdmZXptdmdB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Báo VietNamNet](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTUtbnItaGtSX09KbmVndXVMdG1PWTR2YmxCbk1GLXBFbGc5Tk14SUNzb0hVcFVTc0FWakRuMDBnRmlUMmJNODN4VGlxdERDZzZEMi1WUWluTlVFYkZia3liTzR6YTFob2ExXzNSQVdoV3YyNEpzWm13MXBNUUl2UW5rVjZDOWs3NVRuSjduOGF0QUdmZXptdmdB?oc=5)
+
+---
+
+### [New Guidelines Recommend Regular PSA Screening for Men from Age 50](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
+
+### [Deep learning-based ultrasound imaging for early detection of estrogen receptor-positive (ER+) breast cancer: current advances and challenges](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelVub3M1dmtFUDFFTXU5MFk1VndYbUg1dEw4SDBMc1NfQmtHUXFDSFpzdVVZNjgtZkdzQTJMVUp3Y3Zfb1hkQWNmSlRqdW9jd1pQbFJpTy13VXFXdUR5b084WXhjWVBOS2hVNkpGd2l3V21udGxScTBNQVg0VzlweW1YZkN1WlZBeTBZMTlkOVJfemp5d1hZZUlOX0MtSHBkMW03VDE5UGxEQW1jRTVZdkdLUUZXeFg1S05FYXp3NzFvOXoyZTNyODFBZm5VSGxrVEtGWDg2VXJGZkZHNHc?oc=5)
+
+---
+
+### [Bowel cancer leaves patient bedridden as family struggles financially [WATCH] - NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+---
+
+### [KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GclNSWTRXRU8xTzByZHBxWW80b3daZXpZM05KNFljb0M2Q3diZWlJQzdJdEF4YU80U1p3bTJCSVcwVVRNdDlkTFg1WmpPdURuUVhXS3Z4N3ktVHdmeUNR?oc=5)
+
+---
+
+### [Cancer Horoscope Today: December 20, 2026 - Vogue India](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WmhQVGl5WlVKX1lIRk5XRTRERHVjOTNwc3hBY05PbEVuWnVTQ2hGckNMcU9fNGFpY0hsdTlQbHZ5Y1Q4TjNzT3NNY04teDNmLW50SVd0X09uanZMd2hJV1YxazQyR013TG51YXViSFg5aDVzbzdn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Vogue India](https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WmhQVGl5WlVKX1lIRk5XRTRERHVjOTNwc3hBY05PbEVuWnVTQ2hGckNMcU9fNGFpY0hsdTlQbHZ5Y1Q4TjNzT3NNY04teDNmLW50SVd0X09uanZMd2hJV1YxazQyR013TG51YXViSFg5aDVzbzdn?oc=5)
+
+---
+
+### [Cancer astrological prediction for December 20, 2026: Work conditions may improve and your spouse’s company could feel especially warm | Astrology - Hindustan Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck1QUE5NWmVRYXRoYlg5dWhkS1MxTFU3Y0dqLUlTSWZuV3VMaWRybGhJY0NNOWVUZ2J2c1pWcTBLVjh4V3J2N1Z0QTJrX1JPX3B4SG0yS0VpenRSQ3R1eWp1NEJrOGFOMkQ3MHlLZldiZ2ladTU2VXBLVU9XYWVPd0Q5UDJ5Yk5YVUQ0NEEyYlVub2RPS1FvbmlFUnhIWWZTNVNfaW9KcHhOYjVDcHhFN1hlaEt3eXBOa3VIWGhPOTjSAcYBQVVfeXFMTlVMaTR1YWN3ZzNQVVRPdkhKcm1lQjhwS2xDNzJtcXRlQ1pXM1ZmdnM0eXV0WVF6UEw3S2M3VGZfYlVGdEU0YkR5bmo0dm1zbWc3M3hKc0tvYlhaNm0yVDE4dnh2a1U5R0Y2WjJjb2RLUGRCblVvWGlaOWJLN0JqX0VicDRGS2pCTldZWEVCSUhWczZXZ2VWWWllcWNSVW13Q2phVTJLcnZuUWhfTDd4VVNpejRBZFZnb21aZkhLR3pFLWVEUzFR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck1QUE5NWmVRYXRoYlg5dWhkS1MxTFU3Y0dqLUlTSWZuV3VMaWRybGhJY0NNOWVUZ2J2c1pWcTBLVjh4V3J2N1Z0QTJrX1JPX3B4SG0yS0VpenRSQ3R1eWp1NEJrOGFOMkQ3MHlLZldiZ2ladTU2VXBLVU9XYWVPd0Q5UDJ5Yk5YVUQ0NEEyYlVub2RPS1FvbmlFUnhIWWZTNVNfaW9KcHhOYjVDcHhFN1hlaEt3eXBOa3VIWGhPOTjSAcYBQVVfeXFMTlVMaTR1YWN3ZzNQVVRPdkhKcm1lQjhwS2xDNzJtcXRlQ1pXM1ZmdnM0eXV0WVF6UEw3S2M3VGZfYlVGdEU0YkR5bmo0dm1zbWc3M3hKc0tvYlhaNm0yVDE4dnh2a1U5R0Y2WjJjb2RLUGRCblVvWGlaOWJLN0JqX0VicDRGS2pCTldZWEVCSUhWczZXZ2VWWWllcWNSVW13Q2phVTJLcnZuUWhfTDd4VVNpejRBZFZnb21aZkhLR3pFLWVEUzFR?oc=5)
+
+---
+
+### [Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
+
+---
+
+### [Do GLP-1s Affect Breast Cancer Treatment? A Conversation with BCRF Researcher Dr. Sherry Shen - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9TNmk0bm5XdXBSVTdLVmJpVm5HRjF4dHN3RS1hWTR3RmFtR0NQS0tsTG5Icl9UeFBSSUhfM1ZrWmJFakRiSVdPc1Z6OC1QMW1BMXZVTFlTNFhYdWpoZEtjODUtblJsZE5LYmJxcFNHQ0ljSHhrdHhFMEVab3FUYlVFVmdnaUlG?oc=5)
+
+---
+
+### [Forum: Six funerals in one day — A call to act on prostate cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3pnRmU4QW5DV2ZGQkwwN2NYUVY5NmFJMktCd3EyXzduSDB0N0JSd3A5S0oyMjh6bzhfdGZFRFlnaXVzLVlhU2dYZXQ3bXNYVmd6anVmQkk1MzJfdGVQSl9XbnBOMzFPUHowMVNlWVdSdEVPRG43cUVzLWExNkF6UFk1NURZLUNVcTNlc2JnMG5YMF96S0lJanpqUzdWZHdzdGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [HeraldNet.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3pnRmU4QW5DV2ZGQkwwN2NYUVY5NmFJMktCd3EyXzduSDB0N0JSd3A5S0oyMjh6bzhfdGZFRFlnaXVzLVlhU2dYZXQ3bXNYVmd6anVmQkk1MzJfdGVQSl9XbnBOMzFPUHowMVNlWVdSdEVPRG43cUVzLWExNkF6UFk1NURZLUNVcTNlc2JnMG5YMF96S0lJanpqUzdWZHdzdGc?oc=5)
 
 ---
 

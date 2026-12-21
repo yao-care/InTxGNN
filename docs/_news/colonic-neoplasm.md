@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colorectal cancer (colonic neoplasm) News"
+title: "colon cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colorectal cancer (colonic neoplasm). 32 articles, 8 related drugs."
+description: "Health news about colon cancer (colonic neoplasm). 35 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# colorectal cancer (colonic neoplasm) News
+# colon cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colorectal cancer (colonic neoplasm)?">
-<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>32 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about colon cancer (colonic neoplasm)?">
+<strong>colon cancer (colonic neoplasm)</strong> currently has <strong>35 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colorectal cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colon cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,23 @@ This page brings together the latest health news about “colorectal cancer” a
 </ul>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+---
+
+### [Bowel cancer leaves patient bedridden as family struggles financially [WATCH] - NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+2026-12-20
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWZnY0ZLNjgycS1pd1BJUVJkalZXeGFKd0ctMkZMUDNTVUI1RVVNc2ZHNFFBS05qdWVWOHNUMmRxTWNkbWtTMFo5cnBtSDhzeUIyZWhIYkNFX2YtUV9WS3Y0X3BBTHZDaG80ei00TU5nTXp0Ri1acnEzYURzX0duNGxyLVlMb3kxVlMzYWNDcTcxaW1oRXV4Y2Z1TWdjVHlIclJjMVVKTWZ1LTA2TnlJTlc2RDlJc0FU0gG-AUFVX3lxTE5NWmJaMDNSSmRHRXhqaENjQUUwekxXXzBqWkNZYTJrM0hua2tOX3hnSkNhMnpCTDd0bHc1bnBhTE13X285cV9qd1ZYVURfNldUUEdORi1UZlJ6YjNwUloyVTdlNm1ZSTY5RzNQVHM1eGcya1ZGc0pGOUdYaFlBbXlKVDltcFpfV1dXWDVmNEp4Yy1yUGlfV19Od2w4OTZDd3RzZmxCNFZhSFRsRU00VHM3M2dIa2dMQ3BkcE05cGc?oc=5)
+
+---
 
 ### [Colorectal cancer deaths among younger adults represent a much larger share of lost earnings, ACS analysis finds - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzVxVGtnSXItbEVEaENCeFVKSXlGMzMzNnd1d1ZfdkdUZnJmeEJIaTU4emhQR1BCSnUxSHZsUG52eTlFVklxTVhXUmVhQVRsX19yVXY1cUFNNVhDRnJTNnZVUENIN21uc2RuTElJVGFvNVlqZ0NBeE1NclpmY0RHYlpoY2VYbFVJQzRZdTJnbw?oc=5)
 
@@ -59,6 +75,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzV
 2026-12-19
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY1NVR2ZxNWNIcWRMSE9QM0o3UjlvdXFncjVGOGpiRFhlMUpBb1l2THpMamh6NVFZcEtyNUp5S2dQT0ltNVpFWDZBWmxrTUJYRXJjVHNvMzR2N3ZrNDN6TUhwNE5SOERhcFVGTEMtLVpjU091ZFZPbEE2OTVtOUhITE0zNHBzREhaMnN0NWJGWXBCbUpFNExBd1Z1SFhsUQ?oc=5)
+
+---
+
+### [Two or three children diagnosed with colorectal cancer; doctor points out common habits.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
+
+2026-12-19
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
 
 ---
 
@@ -102,6 +126,14 @@ Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tz
 
 ---
 
+### [I dismissed my bloating... it turned out to be stage four bowel cancer - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
+
+2026-12-18
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
+
+---
+
 ### [Oncologists Reveal How Regular Exercise Can Lower Your Colon Cancer Risk - Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxqN1NCejRrWkdDQlVzWmRWeVllNUlLSDY4dXlLbWhQdExkOVJzOVp3VFFFYW5paW04alJvVmRORV9rblNYMXFvMkdfRVdJV1dhbUF2NDRmaXplRHB5UHFTTW02WEItVE1WWjVXM2FPZnlTS09nZG5YbnhLWFhyN1JaMTNKcTlCZU5zNlloSklqUlhjOGZGTnA4MkIxbkl0bDdhcXpIYnFvM1VIclZ6SkpQR0REQWZSVkdhUnRUXzJDVDN1?oc=5)
 
 2026-12-18
@@ -110,11 +142,11 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 
 ---
 
-### [Cancer vaccines trigger immune responses but face clinical challenges - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 2026-12-18
 
-Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWpVU3UzUjFqSW1qb2VMUGp1OXJ5ZFpmUDRFX0VFNFBWNDlEQXJtQTg0V25HN0QyVDRiOHlza091OXBIRk0wb2lQTVVKWWQ4bW5Cc3U1ekV0MzNCaUtyeE82X1Rfa3oxWjM0aGNSdFVEWFZONWhEWkYyMDczYlpZSktQakFPTUlQM3pVeFJNU3VLMURQb29UZ3ZSMnh6aWdXbGxmQ0ZXbTJzZVROcmxledIBrAFBVV95cUxQVEVTNTZYMWF4MmE3SFZWRDdpZVlZMi1udVJCWThDeVBCcW5OUDRDSmNQemVIWV9xRFMtcDd2SnRuMVNGRnBmY0JDby0tZjZvY2hxZmRDeHpQU3JILW5nUkRXSGhEOTRnUVZDbE5JYXAwenNEdDFDWW00T3FzOHBqcTVuRDVfam1abTBGcHprVVNOcXU5RjUwNm8xZGJ3ZGdVSFRfSkoyWVNVSC1I?oc=5)
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 ---
 
@@ -291,14 +323,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQ
 2026-12-01
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
-
----
-
-### [Machine learning analysis of serum ATR-FTIR spectra for colorectal cancer discrimination](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
-
-2026-11-21
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tZktYbEhXdUI3OWxrNUFWZXFkT1VQYTE0VWdFRmdkRzdEUFFGQWV1VWota21pNTVkLWVTeFZiekttczJGLXMxWEJ5MG8yNnlJVjl1MExNUUp4Zzc0VWFJ?oc=5)
 
 ---
 

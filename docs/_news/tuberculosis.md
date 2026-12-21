@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tuberculosis. 24 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # tuberculosis News
@@ -35,6 +35,14 @@ This page brings together the latest health news about “tuberculosis” and li
 </div>
 
 ## Related News (24)
+
+### [FDA finalizes guidances aimed at reducing risk of TB transmission and sepsis risk through donated human cells and tissues](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
+
+2026-12-21
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
+
+---
 
 ### [FDA tightens donor screening rules to curb tuberculosis & sepsis risks in donated human tissues - Indian Pharma Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVDZFbUJndnpkYng4UXhmWW5XY2ctSDFPdzlVcGJOTlBrVjV3Vk1mQTl4ZGhLdDdSTkw3S2h0TXJ5RnFjSFJpUFItTjV3VWJaRFlDUlRMN3VCZk5scHJXUDlzWHFkbEYyNmVlM0lBaTVwVkNaWlR6VFdPaVNCY2VnOFBBbm1vQVpCSGljN1BzenB0OXo5Q0lzN0szMzNjSV8xWkNUVXhieGFFWWFybm03eFZTSWx2UmhXSndmWFg1OVR4UzlKM1hjbWdpQjVnbGVvOENMX2k0QnhTMFXSAeIBQVVfeXFMUFdVSlFrc1NhQnI4bjRzc2s4NWdWdGxCOVowcWNxcGxhSG5ZTVZBRE5Ddjk5dWMxajlaQVZFcnl2a0h4eU1tMW5ISzdmZHdtME5QaUt0YWtiWkd0bTJzNE1hSFU0VG5meGZHOUlDbUp3QUkyaDJYMkRPbF8taGFGU29NWEZiQnpxNnRjOHgtZjRXWkF1cE81VXFBOVAyaGRWSlpqckdmaDBoTjRqdUI0UzQ0SXJqOVo2N29aYmU4YzdOdlA5dG1wMHRHT29pemcwYmNkV3AwbU1DS2JJSS1lZmlYUQ?oc=5)
 
@@ -217,14 +225,6 @@ Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0z
 2026-11-28
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
----
-
-### [Tuberculosis and Childhood Cancer in Asia: Physician Perspectives on Diagnostic Delay and Treatment Interference](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU9KSGlxYW4ybmZtWUliLTVzUDlCaV82eXlXSDlaY2hOOVN5Vml3bmVfUlZhakhMMDl0MzAxNGZTamRYTTV3YWtkY2w3b1M2VXJ6Z2RUcHh5ZHpqTjdrTVdiRGJMNXJFVzFSd2tUaVJoSUJabnRBNHlJWExzQzhEc0xNN1l4ZDlNOXhWcDFrd0pUWjdsem8zRmZma2t2TzdCTzNSeC01bWptTXBNQzZ6Sk5JbndhTzdNbjNQSnBheThLOGlqUzgwZ3gtSEo3c0FtWDd1VFFlMGxSWHBVU3I?oc=5)
-
-2026-11-21
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUlY1bEZKSU9KSGlxYW4ybmZtWUliLTVzUDlCaV82eXlXSDlaY2hOOVN5Vml3bmVfUlZhakhMMDl0MzAxNGZTamRYTTV3YWtkY2w3b1M2VXJ6Z2RUcHh5ZHpqTjdrTVdiRGJMNXJFVzFSd2tUaVJoSUJabnRBNHlJWExzQzhEc0xNN1l4ZDlNOXhWcDFrd0pUWjdsem8zRmZma2t2TzdCTzNSeC01bWptTXBNQzZ6Sk5JbndhTzdNbjNQSnBheThLOGlqUzgwZ3gtSEo3c0FtWDd1VFFlMGxSWHBVU3I?oc=5)
 
 ---
 

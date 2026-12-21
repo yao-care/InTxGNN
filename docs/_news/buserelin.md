@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (34)
+
+### [New cancer-fighting advances theranostics](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
+
+---
+
+### [Toxicity, Durability, and Biomarker Selection Guide Treatment Intensification in Advanced Prostate Cancer](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFhNkFKOHR0bVRDeEdCSVdjcVVUamlQZ044c3ZuQzNOd3dTZWFhYW9xVDlNZHNMM0V3bGFKam82TnlSaFlsQndLRjFsWERYbWJrQ1NnY2JkRXhtc1F6UHVGR0V0Y1BBTWZHV2JHMTh5NU41NV9Ob01IWGltenlYR1FvWm5qaUhaa3BmVDVGLWRGdzcwMGtTNGh0Y1NsMzJITGQ5RWZTZXA4bmUydUtXMWFFcTZ6aHBkUnhzcDNySQ?oc=5)
+
+---
+
+### [New Guidelines Recommend Regular PSA Screening for Men from Age 50](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2lyYlJmaVItNkFpY3VnOWI4RXo5WVpHNnJoTUtqeGhyTlI0Zk5WeUZVM2dkZnZQVTFtZXkzcGNCcGpGbi04UVBaN1NzeDQ2N09DYVpuOFN5VFpwLWcwZHQ3OEhSS2NZZDJmWEJzdnZDMno3UFp5MHJOaTVzb3B1SFJpSjQ0cEcyNWRHQzRTLUxjRDZCTDdUTWxFX08yLUZOTkdDajFtaVFQWnM?oc=5)
+
+---
+
+### [Forum: Six funerals in one day — A call to act on prostate cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3pnRmU4QW5DV2ZGQkwwN2NYUVY5NmFJMktCd3EyXzduSDB0N0JSd3A5S0oyMjh6bzhfdGZFRFlnaXVzLVlhU2dYZXQ3bXNYVmd6anVmQkk1MzJfdGVQSl9XbnBOMzFPUHowMVNlWVdSdEVPRG43cUVzLWExNkF6UFk1NURZLUNVcTNlc2JnMG5YMF96S0lJanpqUzdWZHdzdGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [HeraldNet.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3pnRmU4QW5DV2ZGQkwwN2NYUVY5NmFJMktCd3EyXzduSDB0N0JSd3A5S0oyMjh6bzhfdGZFRFlnaXVzLVlhU2dYZXQ3bXNYVmd6anVmQkk1MzJfdGVQSl9XbnBOMzFPUHowMVNlWVdSdEVPRG43cUVzLWExNkF6UFk1NURZLUNVcTNlc2JnMG5YMF96S0lJanpqUzdWZHdzdGc?oc=5)
+
+---
 
 ### [AI-Assisted Ultrasound Not Non-Inferior to MRI in Detecting Prostate Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTRPMThlVHk2R0xQczFDZU5fWmVCSC1aUWZyT0VtSmE2cWVFaUNsYksxMkk3TWpfUWJ3YjlRREhaU2JqUXctbWFsSHkzV29wU2h1a29YeGlUTUZzTy1wczhWMk1remxPc2ozNFFYYVBjbUFtNjdyOTZmN3dHTWhqWlUtT1ZJbTZNMHBEd3FGa2wwSUx2ZlB0Ums4YkRUS2ZCdWVCWkZn?oc=5)
 
@@ -106,6 +146,26 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3RURHpDcTRrb
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBweVBVeDZFT2otajk0SEhjVXFUc2dRZlo2MEFfbzBZNy1PMlFtYXdXVGxNUVdRakRDSmNpS0Q4dktDRzY0UDJLWWdPa183UjZZekhwSVRDTGhrZVdlUDFlVWlVQ2pUeFlFRmFMNkVHM3lGb2JyX3c?oc=5)
+
+---
+
+### [Review Finds HPV–Prostate Cancer Link Remains Unproven](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDR3bHhhNUdGQ0R1cmkzdlFOekdidFUwVnYtVG0yckF2YnRqMzNEbUVueXVDRTF1SDloeEhIR0xadXpROUVlMUg3QjdBSGtQdmZGSVpvSzc0bk8yTzRlVWE3b2NudVA3aGxpeXhEYmFMTnRDUnNEbTZsREhZUElSRGVOYVd2UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDR3bHhhNUdGQ0R1cmkzdlFOekdidFUwVnYtVG0yckF2YnRqMzNEbUVueXVDRTF1SDloeEhIR0xadXpROUVlMUg3QjdBSGtQdmZGSVpvSzc0bk8yTzRlVWE3b2NudVA3aGxpeXhEYmFMTnRDUnNEbTZsREhZUElSRGVOYVd2UQ?oc=5)
+
+---
+
+### [What breast cancer in the family means for men and prostate cancer screening - K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGhWaUlrM3JVRHREUjRkckhqeGJBNl9qUl9JeHFHc1dYR3ZTS1REa1NkQkRuOVM5dTlXXzI0SmNkNDZMX293TUs4RjIyTVR2ZGxGLW9Vc0l3eHNZYW5BU2ljOC1wTDk3aUlLU3RzbjVwMWpsRFB0QnRzTmpaUlpCb091SjJKUlFqbnQ4SVJDTnJlWmV2R3FrT0ZUTGdaaVYtMDlIQjROY2I3aGNuTklXS3NiMGdzM203eTJtckNqYXZyclE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGhWaUlrM3JVRHREUjRkckhqeGJBNl9qUl9JeHFHc1dYR3ZTS1REa1NkQkRuOVM5dTlXXzI0SmNkNDZMX293TUs4RjIyTVR2ZGxGLW9Vc0l3eHNZYW5BU2ljOC1wTDk3aUlLU3RzbjVwMWpsRFB0QnRzTmpaUlpCb091SjJKUlFqbnQ4SVJDTnJlWmV2R3FrT0ZUTGdaaVYtMDlIQjROY2I3aGNuTklXS3NiMGdzM203eTJtckNqYXZyclE?oc=5)
 
 ---
 
@@ -316,16 +376,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaH
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4aVpCYTZub1pLbW5BYWZ6RkR4bWx6LTBFMklHcHJhWGl5Sy1IWmdDcUlnN1VaNzlUVVNPT3ctcnI5c1B3VHRCSHk5cFAtUFdtS2UtUDJiWm1rbnhNV2Z1VnNCeUZXNW5QblkwTzFFTjlrbWtFazhSREpub2prR244SlhvbUlRdEhONE5uUVNsdC1CNFJOTzBZbzBidFFhT0tGWVZIeUpadFdLNGIzQkFfdw?oc=5)
-
----
-
-### [ctDNA Predicts Outcomes After SBRT in Prostate Cancer](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25ncGc4NFJYXzEwOEpjaDFLcHJtU0VURVJJdmtHYjd2LTlwRnBDOGpKa3UxV3FpbFBaTnV1OWNRLTl5aHlwUDd2S0ttVUZ5enByQ29UVlZjU1V6dUh3cGdsSzdYbE1yTlB2MjRPNlN6LVBhYXBIRUcxOC10WUxRNlF2aU0xMlhRZ0Q5U2pVUFU5NlZ3?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0NMRllHb25ncGc4NFJYXzEwOEpjaDFLcHJtU0VURVJJdmtHYjd2LTlwRnBDOGpKa3UxV3FpbFBaTnV1OWNRLTl5aHlwUDd2S0ttVUZ5enByQ29UVlZjU1V6dUh3cGdsSzdYbE1yTlB2MjRPNlN6LVBhYXBIRUcxOC10WUxRNlF2aU0xMlhRZ0Q5U2pVUFU5NlZ3?oc=5)
 
 ---
 

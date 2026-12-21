@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 14 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 20 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (20)
+
+### [Study identifies a molecular "on switch" that may help asbestos-related mesothelioma grow and spread—but no treatment exists yet - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+2026-12-20
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+---
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVFRNVZrd2o3akU2Rk5rYW5vdUg5Q3g2d0hSaGh1TThzanhfX2pQeDVuWV9GQ1YyTHlGbHQxcHJxZkw3NVNMYkRoVXhFd2xOMDlhUzRMbEVuX2hfNVJWRWsxU0JVZ0N5QkxHRlA3Wm9vQ2s1VXBhNjgxY3A0TlA3T1drZWp5TE9LZ0d3NTJzenl1Y0JTTmJtWFBrcFJ2VkxZb29UUWNONVVlZHNVMVNNeHZiei0ydGpHRVhuRG0zdG5MNllodlJTNHRwUEk4S3pJSHlucEZ1NDYyR1hF?oc=5)
+
+2026-12-18
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVFRNVZrd2o3akU2Rk5rYW5vdUg5Q3g2d0hSaGh1TThzanhfX2pQeDVuWV9GQ1YyTHlGbHQxcHJxZkw3NVNMYkRoVXhFd2xOMDlhUzRMbEVuX2hfNVJWRWsxU0JVZ0N5QkxHRlA3Wm9vQ2s1VXBhNjgxY3A0TlA3T1drZWp5TE9LZ0d3NTJzenl1Y0JTTmJtWFBrcFJ2VkxZb29UUWNONVVlZHNVMVNNeHZiei0ydGpHRVhuRG0zdG5MNllodlJTNHRwUEk4S3pJSHlucEZ1NDYyR1hF?oc=5)
+
+---
+
+### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+2026-12-18
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+---
+
+### [12 Great Holiday Gifts for Cancer Patients Receiving Treatment](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+2026-12-18
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+---
+
+### [Study Shows Mesothelioma Care Differs Between China and the US](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+2026-12-17
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1NRak1jMmJFaDZsYWNxMm1OTnNmcE1BNnNScUdBWTlNVlpMMS1kS1BUMnQyX3hqcF9JZFV6WUVlUDFMallOcFE3NG9hZ0dvem00SzlLOXRTdWVfbzdySTIxUTI0WTFHRExxOElBLVB1blBSUXpFai1kRXZpc2NzRzhUVUpnQ1JfQ2dsTHhMU21Md09MbnItWktlYWhNTUFRbVE?oc=5)
+
+2026-12-17
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1NRak1jMmJFaDZsYWNxMm1OTnNmcE1BNnNScUdBWTlNVlpMMS1kS1BUMnQyX3hqcF9JZFV6WUVlUDFMallOcFE3NG9hZ0dvem00SzlLOXRTdWVfbzdySTIxUTI0WTFHRExxOElBLVB1blBSUXpFai1kRXZpc2NzRzhUVUpnQ1JfQ2dsTHhMU21Md09MbnItWktlYWhNTUFRbVE?oc=5)
+
+---
 
 ### [Vivace Raises $140M for Mesothelioma Trial - Mesothelioma Guide](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXpFbGtMUFlibFVuWjdra3ZIVGNLQUNBenk1Z2otbkNXQ1paV2VJOTNObVRTcDRhenRNdnNJU3F3TWtQb2tSOUJBaUpYaE90MHNYTGc1X254cXVOamN2VTI2NkpCWmd0bE9UUzBoZTRDdmQ5cF9DbExwZFUtMTNRRw?oc=5)
 

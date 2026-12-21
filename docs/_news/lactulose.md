@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Doctor explains if papaya really helps with constipation, bloating and indigestion | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">constipation</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+---
 
 ### [Kidney Stone Recurrence Linked to Modest Urine Volume Increases](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
 

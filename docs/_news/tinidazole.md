@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Tinidazole News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
+
+---
+
+### [Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life - The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHpvY0Rsa0xJbDRXbWtJYVk1YXBfSDUtRjJ6T3lRTmNoQjNuVXFVVV9CVnJVUEU2b2tUTlpLTUU4dHlWQlg1MlQ0QVJnX2pxZ29jMzBOWTdwQV9YWHVDVWVxaklpRlNlalQ1S3h1ZGdJZkYwV0tDaEVOT0ZLUy10dDY0NG82dUpWQW80N3pFQnlYMjNrMVN4dHJnT1d1S0pzWkVZYjRpMmdObktwbE1LVzF4QzZSRnR0UDhnc0E4ZDl4a3JyTnFkeFpCaUHSAdYBQVVfeXFMT1ZCMkZIMkJaUU1CalFFY3ZkTHpSREt0dGRWX1hIeU5MQXVHdlFoR3VLdmhkSE9raXpaZTVhdDNSN3JyeXM2NU5TdURybER0QnkybkgzdmFHdDQ4c2ZpM1hLaUQ4T3ZUYzBqWDJ2MS1iTFYxY29kQlRxdEhHX2d3UU9aREZuRGJCRWlzOU9FS3VEOU80Q0pxXzRIRVI4Qy12TVdRT1luR1dUVUhkdjNPZmJlbEtnUnJCR2dfbWV0RE45MFpycjVsRENMNDViTGg4cER3MWNiUQ?oc=5)
+
+---
 
 ### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
 
@@ -141,6 +161,16 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [evo India](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHRYZi00UEJXcEV1d2RNekpndEZhd2xHSGpjNm5YRENtSXlGYURtb19DaVFKVS05UlQ2X2VCNWZZYTNSd2pmZFlPN0FqNWx6WWZSZmp5Y2piZmk2dFFUWklUcFoydkdRMEpoOHpMdmxvd25vdmRaRkl1MnpKYlZxUWRFMU9WaDdWSzNwVHNobFZBNThrUjRXUVcxNURXT3dXZGJ5TUln?oc=5)
+
+---
+
+### [History and Hope: HIV in America](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZE5wdXhIUTNQbjVzdDRyZ0laWWRiZ2R3b0l4MGpOZ1U5Qlk1YWFzODZoWjNDYjJaUm1OV0lJZlh3d1hUckhUOF9sb09hQWVydGdmT2p5bEtJMkJBWF9sSFBlQUxCNVdxa0puc0xsOVJVZm8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZE5wdXhIUTNQbjVzdDRyZ0laWWRiZ2R3b0l4MGpOZ1U5Qlk1YWFzODZoWjNDYjJaUm1OV0lJZlh3d1hUckhUOF9sb09hQWVydGdmT2p5bEtJMkJBWF9sSFBlQUxCNVdxa0puc0xsOVJVZm8?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFe
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
-
----
-
-### [Himachal Pradesh makes progress in HIV/AIDS control, seven districts declared safe - News On AIR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObklMazAzOENJeTg4YlVRVU12RzFGS0VsX2psbXI1SFBPS2JGZGVickpOSFZpNmpEUTIwdDlza2E5eXJiNlRLNTQwYTViVW5GMW90dzUyakFHUkh6UXlzT2ZJZFg0YXFqQWRUMTVDbkc0WlBDdEVhRnF0ZUlsMlZsQUdZOEp3RTBVTnpPWGo4bkV5S3VPel9pTzFMUjhSRlRjd1dmMlhmblI5S1k?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObklMazAzOENJeTg4YlVRVU12RzFGS0VsX2psbXI1SFBPS2JGZGVickpOSFZpNmpEUTIwdDlza2E5eXJiNlRLNTQwYTViVW5GMW90dzUyakFHUkh6UXlzT2ZJZFg0YXFqQWRUMTVDbkc0WlBDdEVhRnF0ZUlsMlZsQUdZOEp3RTBVTnpPWGo4bkV5S3VPel9pTzFMUjhSRlRjd1dmMlhmblI5S1k?oc=5)
-
----
-
-### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
----
-
-### [Whatever happened to AIDS? - American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
 
 ---
 

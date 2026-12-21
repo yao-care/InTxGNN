@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Mometasone News
@@ -34,6 +34,106 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
+
+---
+
+### [Ascentage Pharma Group International Reports 62.5% Response in Early Lymphoma Study](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXZUQ1MzVGZaUzdEaEVuWUdZWGo0TEtlazNsRzhEb0JXeHY0Y0xRWmlQSEhpekY2azJESlhoZy1lYkF3ZVBYa0JDRGk3b2EyYmFwRlVwN0FrOG9XZm45dFBqTUxzVU1iUl96NWR5OTI4MDV4cWZ1WkR2NGtlMFB5UkRKTGF5Wll0UUpmckMzWGJvRGxHQUZ6UWpLTjAtT1l5YmVjTW9TR01KRl82Y19fZ2czdWRHdER6QWZyQ0NaRzhKRlJ2bEVGbUN4M0pWWGJiUlJvRHNaU3JCTkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXZUQ1MzVGZaUzdEaEVuWUdZWGo0TEtlazNsRzhEb0JXeHY0Y0xRWmlQSEhpekY2azJESlhoZy1lYkF3ZVBYa0JDRGk3b2EyYmFwRlVwN0FrOG9XZm45dFBqTUxzVU1iUl96NWR5OTI4MDV4cWZ1WkR2NGtlMFB5UkRKTGF5Wll0UUpmckMzWGJvRGxHQUZ6UWpLTjAtT1l5YmVjTW9TR01KRl82Y19fZ2czdWRHdER6QWZyQ0NaRzhKRlJ2bEVGbUN4M0pWWGJiUlJvRHNaU3JCTkk?oc=5)
+
+---
+
+### [The U.S. Food and Drug Administration (FDA) Grants Accelerated Approval to Tirabrutinib for Primary Central Nervous System Lymphoma - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTjNqT0tyYWdhOXVIcklidVFJMV9JYmRJcUVuTk5xZ3ZjdW44bEhIUVBjeDhLcmJ0MUdvM0pLV1FJMUdUTktFdFRKV0Q2a1dBTXM3X3QzS05Fb0hUNmwwSDNqbmxwaEdRR3h3VkpGUUtWNW8xVUg1TGZ3V3hwQ0Z4d2FWcjg4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTjNqT0tyYWdhOXVIcklidVFJMV9JYmRJcUVuTk5xZ3ZjdW44bEhIUVBjeDhLcmJ0MUdvM0pLV1FJMUdUTktFdFRKV0Q2a1dBTXM3X3QzS05Fb0hUNmwwSDNqbmxwaEdRR3h3VkpGUUtWNW8xVUg1TGZ3V3hwQ0Z4d2FWcjg4?oc=5)
+
+---
+
+### [AI Model Predicts Severe Myelosuppression Risk in Lymphoma](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXFRTmpqdzVIUGl2emhxZ0NjOFJ1OEYzZ3JrVjJ1N282M3ZUQ0dIZTdoel94MUZLX2tHZ3BiS25UR2FfdVY3ZGVBME9PeW1LOWJseUJFWnBIb0NTTU9GVFhYV3kxMkFKa2o4VXZnSFlHc0RIYXcybnhqRDd3NXVaREdsdFR4TzdqVk0yTlJxemhIYi0waTh5Ry15anpjS2p5ZVZYRg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXFRTmpqdzVIUGl2emhxZ0NjOFJ1OEYzZ3JrVjJ1N282M3ZUQ0dIZTdoel94MUZLX2tHZ3BiS25UR2FfdVY3ZGVBME9PeW1LOWJseUJFWnBIb0NTTU9GVFhYV3kxMkFKa2o4VXZnSFlHc0RIYXcybnhqRDd3NXVaREdsdFR4TzdqVk0yTlJxemhIYi0waTh5Ry15anpjS2p5ZVZYRg?oc=5)
+
+---
+
+### [Top 5 Mantle Cell Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Qb2czc0RuNVgxczAzVURLSVlwNXRXTFA1LURsTFRZbjRkUWFxRVFuTUoyeWxSQjI1eXFnREpnTmhnemFvTXdRclh2cGRES0p6cmR5bTNLbENkOThvVEs3S3k3bGJ3NVBoNl9qU3NjVnNvRjhTWnQw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Qb2czc0RuNVgxczAzVURLSVlwNXRXTFA1LURsTFRZbjRkUWFxRVFuTUoyeWxSQjI1eXFnREpnTmhnemFvTXdRclh2cGRES0p6cmR5bTNLbENkOThvVEs3S3k3bGJ3NVBoNl9qU3NjVnNvRjhTWnQw?oc=5)
+
+---
+
+### [BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEl2cVF6Rno2aWdsQ3c3anNBTVNvWHViN1Q1ZjJuX04yaUFrNlBzRW00akRlMFNZdEYtTFdhc05QNkNMRVZuMFpNR2F4b09TMU53a0tTeHJGSGlZSVJnQlhST1JIYnlEV1U0MHNvVXk0RzhTLWRqSTFnQlFpNFlud3FYNWNOc2Y1NVJta3Y0WVlmdzlqUGkwdmZMSm95cTZKbG1iNDhsYkNjbk04LVBvQk1DT0RlWmV1YlZISFktZE9CVTg5UlgxN2FXWjlRbnc3YXNV?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [MarketBeat](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEl2cVF6Rno2aWdsQ3c3anNBTVNvWHViN1Q1ZjJuX04yaUFrNlBzRW00akRlMFNZdEYtTFdhc05QNkNMRVZuMFpNR2F4b09TMU53a0tTeHJGSGlZSVJnQlhST1JIYnlEV1U0MHNvVXk0RzhTLWRqSTFnQlFpNFlud3FYNWNOc2Y1NVJta3Y0WVlmdzlqUGkwdmZMSm95cTZKbG1iNDhsYkNjbk04LVBvQk1DT0RlWmV1YlZISFktZE9CVTg5UlgxN2FXWjlRbnc3YXNV?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
+
+---
+
+### [Meet the Newly Elected Foundation Scientific Advisory Board Members - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzI3WXBSNkFGTFNrdEZ0MjM5dXNodjdhbWF5RTMzMlB6cDFObVFzNk05QUtsTWRkVVlyOFJWTjFGRmYxQWhyYWUyYmFSdHFJV3ppSTFOenQ4RmM4WnNuOV9QVTJIOGxLVUFuM3ZMbWR1Ty0xLWtWb3IyeC0tWkJnckFnWG9VQWJ3SEFRLVRPWXB4ZFZ0WTBfQlgwSDE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzI3WXBSNkFGTFNrdEZ0MjM5dXNodjdhbWF5RTMzMlB6cDFObVFzNk05QUtsTWRkVVlyOFJWTjFGRmYxQWhyYWUyYmFSdHFJV3ppSTFOenQ4RmM4WnNuOV9QVTJIOGxLVUFuM3ZMbWR1Ty0xLWtWb3IyeC0tWkJnckFnWG9VQWJ3SEFRLVRPWXB4ZFZ0WTBfQlgwSDE?oc=5)
+
+---
+
+### [Choosing Tomorrow, When Tomorrow Didn’t Feel Promised - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmdpcjAyRnRUUktwRGhvMFlmT1pCWEhVX2Y0eTQxdTFpZ3ZhbkNZX0o3MXh5dHVCenZTbWJ3WUlEOHZ0NC1yM3RPay1oN1c3SlVJWXhWQUtuaG8xd0RTVXJMeVM1b0E4ZTVPNEVGTG9VdjktU1k3eng1ZjJVazU3NGE3T1M?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmdpcjAyRnRUUktwRGhvMFlmT1pCWEhVX2Y0eTQxdTFpZ3ZhbkNZX0o3MXh5dHVCenZTbWJ3WUlEOHZ0NC1yM3RPay1oN1c3SlVJWXhWQUtuaG8xd0RTVXJMeVM1b0E4ZTVPNEVGTG9VdjktU1k3eng1ZjJVazU3NGE3T1M?oc=5)
+
+---
+
+### [Malini Garg: New 3 Important Frontline Treatment Updates in Classical Hodgkin Lymphoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmcDVLS2VjRUdGeklSZ01palpJR1pBQ3A1RVFIbHBiNVcyTzVsT1NMZjJsc2t1eFJrSERrNVJtQWYtNzlGRjdzcGwwekxuMFRwYjgwazhIS3lndUswNGljUi03cklnaDJmTXh3QzR3?oc=5)
+
+---
+
+### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+---
 
 ### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
 
@@ -175,16 +275,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYk
 
 ---
 
-### [The U.S. Food and Drug Administration (FDA) Grants Accelerated Approval to Tirabrutinib for Primary Central Nervous System Lymphoma - Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTjNqT0tyYWdhOXVIcklidVFJMV9JYmRJcUVuTk5xZ3ZjdW44bEhIUVBjeDhLcmJ0MUdvM0pLV1FJMUdUTktFdFRKV0Q2a1dBTXM3X3QzS05Fb0hUNmwwSDNqbmxwaEdRR3h3VkpGUUtWNW8xVUg1TGZ3V3hwQ0Z4d2FWcjg4?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Lymphoma Research Foundation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0ZjOV9CNjNLbW1LckpCUjRPV0tHbUk5eFo1eUcwb3dNMEVNX3VpcWx4ZjM0cDhmMFlUd1lneGxnNUR2SHoydGs4QU12em9vWUdjZ2pHcy1XTEs5cFVreTZqWGIxVS1PaldUWHZiTjNqT0tyYWdhOXVIcklidVFJMV9JYmRJcUVuTk5xZ3ZjdW44bEhIUVBjeDhLcmJ0MUdvM0pLV1FJMUdUTktFdFRKV0Q2a1dBTXM3X3QzS05Fb0hUNmwwSDNqbmxwaEdRR3h3VkpGUUtWNW8xVUg1TGZ3V3hwQ0Z4d2FWcjg4?oc=5)
-
----
-
 ### [Stroke after lymphoma diagnosis associated with higher risk of early death - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
 
 2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">stroke</span>
@@ -302,6 +392,16 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBOMzRR
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
+
+---
+
+### [Roche Reports Lunsumio Combo Trial Results in Lymphoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
 
 ---
 
@@ -432,106 +532,6 @@ Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHND
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
-
----
-
-### [Gastric Lymphoma Found During Follow-Up of Localized AL Amyloidosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
-
----
-
-### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
-
-2026-12-10 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
-
----
-
-### [Phase II ROSEWOOD trial final analysis: Zanubrutinib + obinutuzumab in R/R FL - Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG10YXV2MDFLbU5OM1VDY21mNFNQZUViVmtCT2VLWEQ3SHJmNzdmZjhJUXFoQ0NZT1FidDZXTGc3UWlBMlU5SlEtcjBZemZLcEFHQVZtRHktSU1yUE1nVkdrdlFHcElqNE83VnNkalRWTFAzaERTTVlpMjEzSG9Ma1JKcUJHcTE0RWlpNTR4TmF0R2VnV1kwSzFublplU1hiM01VU1pqbXVURms1VlVJZUxDcTdJOUVH?oc=5)
-
----
-
-### [Dupixent Injections Linked to Cutaneous T-Cell Lymphoma Diagnosis in Woman’s Lawsuit](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNndXSXRNcUlSVWtfeV8xcjJQWTZKWUdnNnZYMzctemRMR0k5b3JfckdpajFJU2VYbkZJaHotS3J4Y04zZEhjZi1GM3pGZkhkX0xFQkNOb0F6YzlreEFEVld1TEozN01wUXpybVJyWlJkTUZuaE4yMTRHUkNLbkdtMWF0cWFNM0xYYUFNdGVvTXZEcldvQkRZcHpKV2lYMWtFYTNXeDhQeG1fdHY1Q1N3Umt3NWFkR0dMdGc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNndXSXRNcUlSVWtfeV8xcjJQWTZKWUdnNnZYMzctemRMR0k5b3JfckdpajFJU2VYbkZJaHotS3J4Y04zZEhjZi1GM3pGZkhkX0xFQkNOb0F6YzlreEFEVld1TEozN01wUXpybVJyWlJkTUZuaE4yMTRHUkNLbkdtMWF0cWFNM0xYYUFNdGVvTXZEcldvQkRZcHpKV2lYMWtFYTNXeDhQeG1fdHY1Q1N3Umt3NWFkR0dMdGc?oc=5)
-
----
-
-### [M. Bilal Abid: Top 5 Indolent Lymphoma Abstracts at ASH 2026](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
-2026-12-09 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VmtrZTh5ZDFBS0hOMlhkMFYzSEVLeEFZZUFtNUhsQkVoMkc1SVBSd0xpeXh4VkZMb2xrb2F3SGJrY1FSREFTYksxYm9BdDRDWmRwaEJmTHlSVEhD?oc=5)
-
----
-
-### [Bispecific Combos and Cytotoxic-Free Regimens Headline Lymphoma at ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
-
-2026-12-08 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeThxeUZ4VzRhbXBsRU9xU0JnQWswajI3cW9fdHAtYW9UbTNtVHZyVG5BWWx1aEdJcGhXeXdwRDhMSEVSVFRxUnk1RmtuZ3JDYUt0ZnZFT1lEVGUxbTVhMThyMm4wNTk3Tm9za2NnN1VRU19mOVp0TDBFTEYzUXpBMkpwMGNXMWtCdG13bEZRRWpvR3VRdmlTNnV1UDk5STdyeDlfTFdLVG9NWDE5RUxr?oc=5)
-
----
-
-### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’ - BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [BioPharma Dive](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVB4aUtYakZLYXlncmlCUExmUlB1VFEzU2RvMWF6M3N5S1laN1JZQzJYaWwwcUVGOTN2LTY1NUFBS09GWGZTQjlFdUR0V3dEd2tTODRhbHB3bHBzTFA5MzZ4Y0o2S0dKZXV0RTIxSVRIVHJPRW5vMFZ0NXhIODFQRm9TYXBvNzlqaFJMa29IX0xBWWwydHc?oc=5)
-
----
-
-### [An explainable deep learning framework with region channel attention for optimized malignant lymphoma classification from histopathological images](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWRoenBKUjdSMGpqbVRXN1lMdjVLM2c0OWtEcUdQSV9ETDdlWkxXT2FubjVuV0pLcFlmakJ3cVA3a1JkSDF4YUpLbHVOenByQmlpVzdXUjVWcFJuVHRB?oc=5)
-
----
-
-### [Oral Velexbru Becomes First FDA-Approved Brain Lymphoma Drug, With 68% Responding](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [inkl](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHNZNFFKMVBEZDZZY0hDYTdkZFliTE1BTFpwUE1sZDFxdUNfLUtJTGFySzhuWF9tZjZVdVplTjVqV3ROcWdiY0tZMV91dEZWWlBGQ1FiN0wyUHhiaHBleFJ3R2JPUVRYZldOMTRoZ01TLUFCUDBWSEt5aHBuRGZsSDZXeVd0emw0a1MzWkt4V1d5azZMMkgzT0hPVmZ2bGx1cndSNUpIOGc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 2 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 3 articles, 1 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “toxoplasmosis” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
 
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+---
+
+### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxNdzRqLUY3SXVhQlFFa0FXY0pHTTd0TE9KZENBQ1l3YUZaN09DcjJIcGFkNzBsTmRvREtyYW94SmU0ZzFqU3I1Tm1PRFUyVzd5czk4Q2x4R2pwWTVfVWhHMEJCSDREQ1R4OWg0QURnR285aE12SHJHY3NOc1dHS3VMNzFQb1Z5R1VvcDRBN2x2cFdERzZuY1JPVWR0LWYzWFBuSHcwMFVhMjdxY2loLS02THdQbmQtYWg5R1FQWklKM3pVek4zckNrT3BDQlpYMFU4X3NUZWVSNHhFaTFGQjhTaURLdlRrUHBuZXh4ek9IcGtPSGFoTHZMd2xURWc0NnhwQjRzUkhqOGhGODZVbmNBU3diSUhQSjg?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNdzRqLUY3SXVhQlFFa0FXY0pHTTd0TE9KZENBQ1l3YUZaN09DcjJIcGFkNzBsTmRvREtyYW94SmU0ZzFqU3I1Tm1PRFUyVzd5czk4Q2x4R2pwWTVfVWhHMEJCSDREQ1R4OWg0QURnR285aE12SHJHY3NOc1dHS3VMNzFQb1Z5R1VvcDRBN2x2cFdERzZuY1JPVWR0LWYzWFBuSHcwMFVhMjdxY2loLS02THdQbmQtYWg5R1FQWklKM3pVek4zckNrT3BDQlpYMFU4X3NUZWVSNHhFaTFGQjhTaURLdlRrUHBuZXh4ek9IcGtPSGFoTHZMd2xURWc0NnhwQjRzUkhqOGhGODZVbmNBU3diSUhQSjg?oc=5)
 
 ---
 

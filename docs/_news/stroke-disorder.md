@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "stroke (stroke disorder) News"
+title: "brain stroke (stroke disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke (stroke disorder). 1 articles, 4 related drugs."
+description: "Health news about brain stroke (stroke disorder). 4 articles, 4 related drugs."
 permalink: /news/stroke-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# stroke (stroke disorder) News
+# brain stroke (stroke disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about stroke (stroke disorder)?">
-<strong>stroke (stroke disorder)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about brain stroke (stroke disorder)?">
+<strong>brain stroke (stroke disorder)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “stroke” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “brain stroke” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,13 +40,37 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Mumbai: Family alleges police mistreatment left 70-year-old man with brain stroke](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
+
+2026-12-19
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
+
+---
 
 ### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
 
 2026-12-18
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+---
+
+### [Vinod Kambli suffers brain clot: Clotting increases brain stroke risk: 10 warning signs that need immediate... - Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
+
+2026-12-14
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
+
+---
+
+### [Clotting increases brain stroke risk: 10 warning signs that need immediate medical attention - Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
+
+2026-12-14
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
 
 ---
 

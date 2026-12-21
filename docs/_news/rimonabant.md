@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Rimonabant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Rimonabant?">
-<strong>Rimonabant</strong> currently has <strong>48 news articles</strong>, with 7 predicted indications.
+<strong>Rimonabant</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <p><a href="{{ '/drugs/rimonabant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
 
 ### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
+
+---
+
+### [Stomach cancer risk linked to obesity? What new research reveals](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFOOE14OW8yNXFLV0tyS3JfNnJJQ3NFV25OS0VET2R4cm5pdUg0T0RLb09TM2xwbGplMm8wUEFzZ2NSMUE3YTM3WDdyQTE0VDNSSzlGSy1EYjNjNU1lMlZ5TXVHX3I0dnRDbjJYdWllOUd3b3ZPWnU3eGc4bHkzbVlHVzdvTXQ0UmlvekJhOXlvNjMzWnlJQXk3S2JQOTlLbFZvcVoyaDgtTmxlQ0d4bHNlTdIBuAFBVV95cUxNeHlINm5SUDRWc2Q5NGtxSWlVcjFEM2RTUXhjcExiTlhaMEZwZlE0clJRNEItTmlYQjNiRnIxX1UwUVdXdXN4c29KTmxtNko3MTVpUUVWZkV1Ni1BWWdLWDdzbDAya01PTmVaMW51VDB0Z193WkJ6cVNMUEFCbGg2MGNDdjNwTXNfN0Vka1B0NDFPcE1CWGVseHpNeGhVU1JpbTJ0UHZjdFVxQ2Y4ZUY1dF92YjNUS3li?oc=5)
 
 ---
 
@@ -93,11 +103,21 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUl
 
 ### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
 
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
+
+---
+
+### [I am a dietitian, and I tell my clients why eating after 7 pm does not cause weight gain - India Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmd3cVE1WlNZRkVVdUxxaUlIeXRzZm9MamJJd0pFR0x0eUZMcERRckFLLVFOclBZejBxbEY5YjFONmFVLWx1TnlnQUI4bzZsMFgtcDZuVXFkNElQakk1a2xyNHNQT2VhRTlnTERBVURwUjMxUjhNSjR4RTEycXZ3SFU4amhnSkhzU2ZZVXFIOWo5d3M2bnVMSk40VXRJS1M1TDhLbEdGZWdNWXFRa3ZwY0hTbW5fb2dUdmdaczd3c01DUzBob1JqV0gwUmIzOWFkVjc0TFl4aktzZjY1U1HSAeMBQVVfeXFMUENfamtHSktaRm4wQnB2d0hEUUhJYTQ3MnNWQm9fWXJSakx3VWhtYjJqelF1WE12NDVkYU9wZENoclBlOE5URWMxbFRELThVREdTcVNDZTc5eXlLU3R6OWVjXzBOdzVXeldocHVuOE1qc0owQUowUkVmazUwbElJNGJ0TGhSY1daSEFZeEZ5TXFzODBtb1NEVE55MDJVQWhPaWVKZHQyMGc0Q1hiUFNNeURNZThXU0Z0QURPUk9MWGVkVV81cDBvb3lfcmdJRm5BaEpfc0RRTE13UkstdjV4dGlsekU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmd3cVE1WlNZRkVVdUxxaUlIeXRzZm9MamJJd0pFR0x0eUZMcERRckFLLVFOclBZejBxbEY5YjFONmFVLWx1TnlnQUI4bzZsMFgtcDZuVXFkNElQakk1a2xyNHNQT2VhRTlnTERBVURwUjMxUjhNSjR4RTEycXZ3SFU4amhnSkhzU2ZZVXFIOWo5d3M2bnVMSk40VXRJS1M1TDhLbEdGZWdNWXFRa3ZwY0hTbW5fb2dUdmdaczd3c01DUzBob1JqV0gwUmIzOWFkVjc0TFl4aktzZjY1U1HSAeMBQVVfeXFMUENfamtHSktaRm4wQnB2d0hEUUhJYTQ3MnNWQm9fWXJSakx3VWhtYjJqelF1WE12NDVkYU9wZENoclBlOE5URWMxbFRELThVREdTcVNDZTc5eXlLU3R6OWVjXzBOdzVXeldocHVuOE1qc0owQUowUkVmazUwbElJNGJ0TGhSY1daSEFZeEZ5TXFzODBtb1NEVE55MDJVQWhPaWVKZHQyMGc0Q1hiUFNNeURNZThXU0Z0QURPUk9MWGVkVV81cDBvb3lfcmdJRm5BaEpfc0RRTE13UkstdjV4dGlsekU?oc=5)
 
 ---
 

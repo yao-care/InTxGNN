@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "invasive candidiasis (candidiasis, invasive) News"
+title: "candidemia (candidiasis, invasive) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about invasive candidiasis (candidiasis, invasive). 1 articles, 3 related drugs."
+description: "Health news about candidemia (candidiasis, invasive). 3 articles, 3 related drugs."
 permalink: /news/candidiasis-invasive/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
-# invasive candidiasis (candidiasis, invasive) News
+# candidemia (candidiasis, invasive) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about invasive candidiasis (candidiasis, invasive)?">
-<strong>invasive candidiasis (candidiasis, invasive)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about candidemia (candidiasis, invasive)?">
+<strong>candidemia (candidiasis, invasive)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “invasive candidiasis” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “candidemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “invasive candidiasis�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Candida auris Persisted as Greek Hospital Candidemia Shifted Beyond ICUs](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPS2E0NkxlS2hCVXBkM1dzd01KZV9fTzVZb0o0YUl4M3E0endUUl91VUhHSlU4X2h1MHJEdlNtMUI4RmkzbHZWREMyd0c1OXMxUl94NWVRQmloMDhZcXAyNUNwd25LdnQyMkxSdktQcnVQQTNodmd3SkdMSWVfLVdib1ZaLWRCMmxwOWlXLXd0MHpSVEdodHVDUld1bDdCQQ?oc=5)
+
+---
+
+### [Small PICU Study Links Low Lymphocyte Percentages to Candidemia Deaths](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzhXUXBmOW81ZWJnUW85ZElkRVBlZGtYTG9HTXA5MklDNWxuVVRrYjlLMDNMRnJlem9adjQxWFFDM1FnMjRZREY2ZFJET2VtYXk4Wk9hYWtyazlzWFRJRXVYLXVMN3V5SFNIYnIxSmJMb2ZveWpHMXpacU53TllUMEVmdEJiXzJ4TkV0dHpxMTlPX3NuYzJtSlN3Yw?oc=5)
+
+---
 
 ### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 

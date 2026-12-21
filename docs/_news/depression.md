@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 37 articles, 4 related drugs."
+description: "Health news about sadness (depression). 38 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>37 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
+
+2026-12-20
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
+
+---
 
 ### [Multimodal depression detection from audio, visual, and textual cues and a comparison of adaptive gating with naive concatenation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNVdBa08tN0VwdHRLNDI4a25JLUlhVzhUaWZ4RWppaTRqcXdvU2VwLXFTOWdfX3RNMDFfYy1hV0lfb0t0Y2hDWG1NUktlTjBkeHh6YWl6V2s2eGUwbUFR?oc=5)
 

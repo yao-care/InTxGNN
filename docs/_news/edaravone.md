@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Mumbai: Family alleges police mistreatment left 70-year-old man with brain stroke](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → original (approved) indication</span>
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
+
+---
 
 ### [Deep drops in temperature increase the risk of facial paralysis and stroke.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
 
@@ -43,6 +53,26 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <span class="news-basis">Link: “stroke” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQazcyZjZGaVpiVTZSVkQzTE9UZmpjcWdCOVJJdmE2cU1ORkNEb2Y1bllNVlRRS0g1c2JnRkJhZFIwYzZfekwzLUVWX3RfNXZyXzVtdV9FSEVtY3FpLUMyN2NBUlV2VlJzVnVrX2lVeWNEVTNzRU9KU2l4ZWpuQVZjdVJHYw?oc=5)
+
+---
+
+### [Vinod Kambli suffers brain clot: Clotting increases brain stroke risk: 10 warning signs that need immediate... - Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → original (approved) indication</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
+
+---
+
+### [Clotting increases brain stroke risk: 10 warning signs that need immediate medical attention - Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → original (approved) indication</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "wheezing (asthma) News"
+title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wheezing (asthma). 21 articles, 2 related drugs."
+description: "Health news about asthma. 22 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
-# wheezing (asthma) News
+# asthma News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about wheezing (asthma)?">
-<strong>wheezing (asthma)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about asthma?">
+<strong>asthma</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “wheezing” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “asthma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “wheezing” and lists 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Early-Life Allergen Exposure May Not Increase Childhood Asthma](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
+
+2026-12-20
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
+
+---
 
 ### [Infant Airway Development May Predict Early Allergy Risk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEplMDZ1M29kWnNLMldsZWxUQ2tWQjZpTFpKN1JRYjNjdGZ5c21zTVFKQllQeWIySHlZaVBKaHVCaHhPS0FjQ0wza3cxeDJXenFuQ0xCc2VpRDJiRFZrTEZtREVDUEk5SXBKZFY5WTdjZzB5TUthUHltWG1aV1hmcFpzTFFnelZ1blpQQlZiTFVXUHBCTGVrNmdkMUZXWUl4ZG00ZEFIZG9vSk8x?oc=5)
 
@@ -61,6 +69,14 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-18
 
 Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck9UTWdKak92bTdzeHlra2NtQ3pqVHlfalJXdnhnaU1CYnEwZUVwdTkxdlE5bkJlT3gtVmpZcFNac1pYalp4Um5VVFZyMV92YkZmUlgxTkFZUklXX0hpUVZWLU8zSV8wNjRUbFZNdmJJcGZ6QURFVjRnM1pFSWZ5cHlEVFRFb19KYmhieEhmLW9mdExzQloxYU13eWx5WDlaS2FMOWlpOFZ4b3czYi1lSFdJM2k5a1hSODI4?oc=5)
+
+---
+
+### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
+
+2026-12-18
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
 
 ---
 
@@ -189,14 +205,6 @@ Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Y
 2026-11-26
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
-
----
-
-### [Wheezing, Dyspnea, and Bronchial Calcifications Revealing Suspected Keutel Syndrome: A Case Report](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
-
-2026-11-21
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXVvNVNDNjFodUtxLU9vSEhybU5OMlc2T0NEV1JPbHlHbzlyREY4dnZhZ3dJNVBmdTh5a24yV0NYSEh1Zm9CbVpLdFN6S2phR0Y2VVlFOEEwUEIxWE1IY1BORkVqNDJJYU9fenRoZUpLc1paQ3M1RXE1aEZlbHVPeUJfZ0NJVjlHREJVWmtCNjFaZmlRR0hnTWdXQ1lTcHdWYU1tNW95d1cxd0RhWkw3Nk1DcHRwV3ZOUjFzRUpfbmVLMEJCUlRaVkVwYWVaVk0?oc=5)
 
 ---
 

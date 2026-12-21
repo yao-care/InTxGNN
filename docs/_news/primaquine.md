@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primaquine. 7 predicted indications."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Primaquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Primaquine?">
-<strong>Primaquine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Primaquine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1QwRE5pMnpjM2lNd2FQb25aVHRUZXpzYi1lMHEzNUlJMEMzRGFHVVA5OU10bHI1OWphbVh3aEtOYkRIVkdTSEZrMWU2RERFc0kwRVlidW5SNUJmNzVHNkZqaUZfZmpiTUxBVUVvVENCamtueVMxZ2hUMllxMERKaWltU2lwdDhhNmRjMHhnVHVQZ1FieUVMM3FkamlpZGFJaXBKNERCbjR1MmFBTFJ6WFNCQnVmZnREdU5NQmFhdmw0MzVTYmFqTmw0ZTVNV3ptMDB4T3N2OXNZWGxOTjNrd0JhQ3h4ZXg1djYwczFQNnFoY1VKNEFGY3lpSzBaQQ?oc=5)
+
+---
+
+### [Cerebral Toxoplasmosis With Molecular Detection of Multiple Bacterial Organisms in a Dual-Organ Transplant Recipient: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxNdzRqLUY3SXVhQlFFa0FXY0pHTTd0TE9KZENBQ1l3YUZaN09DcjJIcGFkNzBsTmRvREtyYW94SmU0ZzFqU3I1Tm1PRFUyVzd5czk4Q2x4R2pwWTVfVWhHMEJCSDREQ1R4OWg0QURnR285aE12SHJHY3NOc1dHS3VMNzFQb1Z5R1VvcDRBN2x2cFdERzZuY1JPVWR0LWYzWFBuSHcwMFVhMjdxY2loLS02THdQbmQtYWg5R1FQWklKM3pVek4zckNrT3BDQlpYMFU4X3NUZWVSNHhFaTFGQjhTaURLdlRrUHBuZXh4ek9IcGtPSGFoTHZMd2xURWc0NnhwQjRzUkhqOGhGODZVbmNBU3diSUhQSjg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">toxoplasmosis</span>
+
+<span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNdzRqLUY3SXVhQlFFa0FXY0pHTTd0TE9KZENBQ1l3YUZaN09DcjJIcGFkNzBsTmRvREtyYW94SmU0ZzFqU3I1Tm1PRFUyVzd5czk4Q2x4R2pwWTVfVWhHMEJCSDREQ1R4OWg0QURnR285aE12SHJHY3NOc1dHS3VMNzFQb1Z5R1VvcDRBN2x2cFdERzZuY1JPVWR0LWYzWFBuSHcwMFVhMjdxY2loLS02THdQbmQtYWg5R1FQWklKM3pVek4zckNrT3BDQlpYMFU4X3NUZWVSNHhFaTFGQjhTaURLdlRrUHBuZXh4ek9IcGtPSGFoTHZMd2xURWc0NnhwQjRzUkhqOGhGODZVbmNBU3diSUhQSjg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofazimine. 3 predicted indications."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Clofazimine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
+<li>pneumocystosis</li>
 <li class="indication-matched">malaria<span class="indication-tag">📰 malaria</span></li>
 <li>gastrin secretion abnormality</li>
 </ul></li>
@@ -36,6 +36,116 @@ This page combines the AI-predicted indications for Clofazimine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNFk0cGhNMWl0QXlKbURNUGxEQmdmNUxaTUtpeWhwNE9hVVUzN3N1NFFwV0hJSkFYa3pYeFEwRzM2cXhKZFBRX2NDMzFMVHFUMnV2WG5PVGVFNWxrSDlB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNFk0cGhNMWl0QXlKbURNUGxEQmdmNUxaTUtpeWhwNE9hVVUzN3N1NFFwV0hJSkFYa3pYeFEwRzM2cXhKZFBRX2NDMzFMVHFUMnV2WG5PVGVFNWxrSDlB?oc=5)
+
+---
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+---
+
+### [Review Finds No Significant Difference Between Malaria Strategies in Pregnancy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJBbS1ZbTd6emlkOGdsUVVpclhFZzcyUU5WeU9TOE92M3duUHpiMFQxdUhKVmljN0Y0UDJmd1JSeW83M3UtSG4waXB5MEZKSlBjaVFlM19ZekFOVjdMOFpES1BBWnZWN3JxSDNGZGpKTHNGV1NyVmxUcFFDMFNyRXZqSkN0akc1ZmpmS29BSnp1eGhzVkNHa25uQWdoaDFfWXZKWU1B?oc=5)
+
+2026-12-20 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJBbS1ZbTd6emlkOGdsUVVpclhFZzcyUU5WeU9TOE92M3duUHpiMFQxdUhKVmljN0Y0UDJmd1JSeW83M3UtSG4waXB5MEZKSlBjaVFlM19ZekFOVjdMOFpES1BBWnZWN3JxSDNGZGpKTHNGV1NyVmxUcFFDMFNyRXZqSkN0akc1ZmpmS29BSnp1eGhzVkNHa25uQWdoaDFfWXZKWU1B?oc=5)
+
+---
+
+### [Post 3 cerebral malaria deaths in 3 weeks, East Singhbhum cracks down on quacks - The Times of India](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcjdqVmdQYk1KbkxibTBoRmRjVVZSc1gydWlsRmZ5anNDc0ZVQVgtd3ZMVmdiSGhiSVB1emlCbzJXTUFNMUxIM3diVUdmZzh1bnlkRzQ0ai14OXUxamNhY3JCV1dWZGFMUWtBelVlNnROTlJwbjRRdTUyX19vSTl1SzU5STV1d0gySWwtWVhXMlBXNmJlWkRkbzZjVkNqVl84cGZpTjhwS0w1cjBKSXBiUG1vY2FfNWZVLU1ZbVpENEI1SkxGZjNQRHdKX1pQMmpodl8xTFFhcWd0Uk1QSUo1VFdjempfRVnSAewBQVVfeXFMTXRSaFVZeklQMDlZSEtjZ0hqU3FSQmJWMHNLVTYzSnlaQzFDcGhWRnlGUGt3UUZDNmVTYlhaRThyM2h4bDJaaTZtRnhjYVhXZ2lEaVlsdHJDYVQ0dW5lR2ZtUWZvZ0xrbW1RRmU4NWtoekFHZFJ4TnRQanVxc3YtVjExRnhybXl5OTBrT0dqOG9valhBcUQxeWg5Ry1maUUwTVQ5Y2t0U3FmQ0p4ZnZGTlNLVXE3MGxXYmthY0dKbFdTRUt3cUU3Y0dyY1FGV3FITmg5TWJxd1RfNlVIRHZmQlVNRHdLMXFPb1NST2k?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcjdqVmdQYk1KbkxibTBoRmRjVVZSc1gydWlsRmZ5anNDc0ZVQVgtd3ZMVmdiSGhiSVB1emlCbzJXTUFNMUxIM3diVUdmZzh1bnlkRzQ0ai14OXUxamNhY3JCV1dWZGFMUWtBelVlNnROTlJwbjRRdTUyX19vSTl1SzU5STV1d0gySWwtWVhXMlBXNmJlWkRkbzZjVkNqVl84cGZpTjhwS0w1cjBKSXBiUG1vY2FfNWZVLU1ZbVpENEI1SkxGZjNQRHdKX1pQMmpodl8xTFFhcWd0Uk1QSUo1VFdjempfRVnSAewBQVVfeXFMTXRSaFVZeklQMDlZSEtjZ0hqU3FSQmJWMHNLVTYzSnlaQzFDcGhWRnlGUGt3UUZDNmVTYlhaRThyM2h4bDJaaTZtRnhjYVhXZ2lEaVlsdHJDYVQ0dW5lR2ZtUWZvZ0xrbW1RRmU4NWtoekFHZFJ4TnRQanVxc3YtVjExRnhybXl5OTBrT0dqOG9valhBcUQxeWg5Ry1maUUwTVQ5Y2t0U3FmQ0p4ZnZGTlNLVXE3MGxXYmthY0dKbFdTRUt3cUU3Y0dyY1FGV3FITmg5TWJxd1RfNlVIRHZmQlVNRHdLMXFPb1NST2k?oc=5)
+
+---
+
+### [Malaria Drugs Drop from ₦3,000 To ₦581 As Government Expands Healthcare Access - - TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [TVC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzAtQ3lqWkwzRHd1bUYtc0hMQTFzcHVpUmg5Q0RTYmZnQWtkYTN1SDZyYy1jRWZsQ1JLN0RsU3VGZU5kOGE3d2piZjM3TUdmTzBVVmdYMVUyX1d3dGVlaEgxLUlUTk03QkJUN3ZnYmhVV2l0ZEVZM2FxVGpCQ0IzV0JvcFAzcTZBWlpZTEI1eEU2VU1sNzRBZ0FWMlVzUkQ1N1pEdGtJQmoyQjNYSWlqdkNOU0lzQUtv?oc=5)
+
+---
+
+### [Zimbabwe’s Malaria Deaths Rose More Than Sixfold: Can Faster Emergency Care Close The Rural Healthcare Gap?](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Devdiscourse](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOei1GcXgyMDFMZGM3bWhOYjNCQWpKYjg2dnJqSDBCQWxLMmZDTDBGLUFCYnBocm9YOVliS3dPZzh0SWFSZG1FanRlOEltUGZtU0VMTnRESzVyVXFpX3hPckdxVnh0eDZJem1ZZXdKdlNIaWk4YkhvQ3hLbjRMLWl4dno3ekVWSmhiOEVxWmdGajhBMDlScWxXY1FFM3prNFJEd2dwY0FsUzUwRFVGRnAtb3Z6c2dvdlFic0M2cDdnaHBxOWJDQjVETEZ2RC12c2dQemtPblpmaGx2OTlIYzFlRnFnNWY0d3FqeFJ1ctIB8gFBVV95cUxQUF91WEw2cnY0bWE5RW11MnZnNzd4TmhCWVB6bzVyTmpyTlpGbTFBaWRla3ZvMVQwT1drN0xIcjhFQlhDUnFPdV95WWZtbUhEOU50OXA4OHRVNk5Pd2JpdkpZZm1Scjh3Qi1yOUxTcnlKY1MwbGVuWGwxWjNHVmwzNmNja05idU5RSGdicDF3WndmMF81MWtlVVRSQUVoaGI5amw3dXh5akhZd2N0eEJtUVdfaFJnUGo0emljVm9SejN6MlZXU2pZNWhpOFVsTlJYZTVrT2JFMGI0amlwZWhIMzMyTjFMWHl1NEdST1BZQkpTUQ?oc=5)
+
+---
+
+### [Malaria cases on the rise in Raja County, says Commissioner - Eye Radio](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUklybGN0T0lSeTF4NXhQQ09pNkpIeDY4SXhkMXU0RDU3azdfdC1xNTNOdUM1OVBaRjFUdWlKTUpYN1NnSDVCUUtZNHVXVlpPU0tvZnVWdXJUYzVHbDBkdnRISG5HU3BMdElfanFVUlZ3WGVsLVVhWVlIYkh1SFlaUlFLRXUzSUnSAYwBQVVfeXFMT21CUGl5b0R5M1pSNDZ4dTAzZ0ZpSW1pQm15Y0p6SkZPVWZLd1hqdVFGd0FqZThrYTZQUHowejZfazgzU2hHT2lKdzlNUjJ2Zm5QT21sZjEtZTF2aXM5OTJqM2Z1MTNHczFYaEhuZ05qSUxqYVZNdjE4MnNIWnE5YkVUeGszbk5XeERqTWk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Eye Radio](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUklybGN0T0lSeTF4NXhQQ09pNkpIeDY4SXhkMXU0RDU3azdfdC1xNTNOdUM1OVBaRjFUdWlKTUpYN1NnSDVCUUtZNHVXVlpPU0tvZnVWdXJUYzVHbDBkdnRISG5HU3BMdElfanFVUlZ3WGVsLVVhWVlIYkh1SFlaUlFLRXUzSUnSAYwBQVVfeXFMT21CUGl5b0R5M1pSNDZ4dTAzZ0ZpSW1pQm15Y0p6SkZPVWZLd1hqdVFGd0FqZThrYTZQUHowejZfazgzU2hHT2lKdzlNUjJ2Zm5QT21sZjEtZTF2aXM5OTJqM2Z1MTNHczFYaEhuZ05qSUxqYVZNdjE4MnNIWnE5YkVUeGszbk5XeERqTWk?oc=5)
+
+---
+
+### [US$500k boost in malaria response](https://news.google.com/rss/articles/CBMickFVX3lxTFB4MkdSU2JDZU1pcTdDRE53ZFZtSkI0YnFiamlOYUJyUXFjRmJzZjBNbWw5OEVCYkt4aU9mX0xWVVRaVTZOSmZ2NS1kWlBRYjhZTTlGRUVNdkJ2OWpIMUtSQms0TzVHLUU3VjUxWURsOTJFZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMickFVX3lxTFB4MkdSU2JDZU1pcTdDRE53ZFZtSkI0YnFiamlOYUJyUXFjRmJzZjBNbWw5OEVCYkt4aU9mX0xWVVRaVTZOSmZ2NS1kWlBRYjhZTTlGRUVNdkJ2OWpIMUtSQms0TzVHLUU3VjUxWURsOTJFZw?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
+
+### [How did Leslie Leiserowitz’s crystal research contribute to malaria drug research?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDkzcTNoTGpxclFOVF9oeDVZQXJDWHdtbFN3WDhXSENPdHhXYXBSMWgzbmI2YlJ5ckFzQVNaeWhQd2V2ZWRQWmFEOWl4R2FnakdtdFhpeGh1Y0R5ckZlV2tCUzNqYWVCNmpoa0QyanhkTEprd3JwTEFMdUYtbVJnOXRzOEd5QnRXUmpDZjRmNHhoTWlrWEItb1RrT21sWHVTOWl2c0dCXzJ4blNkS2FLeHV0bGQ5SVRY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDkzcTNoTGpxclFOVF9oeDVZQXJDWHdtbFN3WDhXSENPdHhXYXBSMWgzbmI2YlJ5ckFzQVNaeWhQd2V2ZWRQWmFEOWl4R2FnakdtdFhpeGh1Y0R5ckZlV2tCUzNqYWVCNmpoa0QyanhkTEprd3JwTEFMdUYtbVJnOXRzOEd5QnRXUmpDZjRmNHhoTWlrWEItb1RrT21sWHVTOWl2c0dCXzJ4blNkS2FLeHV0bGQ5SVRY?oc=5)
+
+---
+
+### [How has Meir Lahav’s research on crystal growth been applied to ice formation and malaria research?](https://news.google.com/rss/articles/CBMizwFBVV95cUxOenM3MmtuV2IwQmEzelhTMVJoc3JlcDdJT2tKVW5ZWlFnbkdPZ1g3WDg2dG9vOEdqN28xT3B5a0hnaFRISFBCMmd4VFFHOFh1OUhfTmg3ZWt1c0RIaUVpVmd5TllkVXFPVEhPd0ZsRzVxWWRnTXJ1YlhqRG8zMUpiU0hDc08wVDlrZ2xSNEtvOC1nbTJsWmVCZHAtWkJubE9wMkV0cWRoUlBIT1ZhZFZjQjNLN0o0TXVUaUs1TXcyZDlrU0Myb2xNalVMNjdLbUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMizwFBVV95cUxOenM3MmtuV2IwQmEzelhTMVJoc3JlcDdJT2tKVW5ZWlFnbkdPZ1g3WDg2dG9vOEdqN28xT3B5a0hnaFRISFBCMmd4VFFHOFh1OUhfTmg3ZWt1c0RIaUVpVmd5TllkVXFPVEhPd0ZsRzVxWWRnTXJ1YlhqRG8zMUpiU0hDc08wVDlrZ2xSNEtvOC1nbTJsWmVCZHAtWkJubE9wMkV0cWRoUlBIT1ZhZFZjQjNLN0o0TXVUaUs1TXcyZDlrU0Myb2xNalVMNjdLbUE?oc=5)
+
+---
 
 ### [World malaria report 2026 - The Naked Scientists](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3lrRTdTS2t2MHpYNHozeUhKTS1lR001a2loZ2RZakFzSWwtY0h0UmFiZWlyQldrbFhjUmFXd0QyaC1OLXVPYzFESHhTeThoWnY1NFJhOG0zeGRwemUyRHVxX242TFZXUFpkdUxPZExoVTIzTzlMT0s5SUtWYjVVR1hiOHVNcWs?oc=5)
 
@@ -187,6 +297,16 @@ Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1
 
 ---
 
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+---
+
 ### [Nippon Life loses bid to end decade-old malaria income claim - Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTTR4RXhIY0RrVW5jbTRnS2daUmJQcEJLaHRzTWptOTBwdDFOV1l0UlN0eFNrU3Vpd0RhS3VpS2c0RWlhSkZsQlVCb0c4cVAyeDBZcy00Z3gzcFNQdE96aVViLXdLUmZJY0hEaXNXblZHVXQ3R1NJMWZGMGtVT0JyMzkxWF9IR3pjZm9JNzBtaTRmcDRtVlAtV3REcFR4Yi1ZYXRCX016NmRYczlxQU42ckxKSmRNUXFGMml6THcyZzJ4LW5WNTk1YVlSVQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">malaria</span>
@@ -197,13 +317,13 @@ Source: [Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cU
 
 ---
 
-### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+### [Bhutan certified malaria-free by WHO - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">malaria</span>
 
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
-Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+Source: [UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
 
 ---
 
@@ -414,126 +534,6 @@ Source: [Tech Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcFRjaE
 <span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnU0Z2RBemtfaERwOUZ1M05aWGtVa2p6VzhjaHU3djJTbTlCZlhDU2FhZUVsMDE2aHptOGZfWnhvM1RvbGE5X1JuTDMzV2hJR2RJSGZmUjVpcklDUHNmUk5CVU5La0N2SWw5cWU1andqWHlpcWR2SV85NEx4dXJHSkdZeElPeFVtVTFXdUhPTEJBdUVhcHdEZDN6Z2tzYmxZOVd4YTlTemZrRzRtN2RUa2J3?oc=5)
-
----
-
-### [Three people contracted malaria after returning from Africa, one case becoming severe.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlk5WURlTjR5bzNwVW90b3lmM1RXRVVuZ0FUckZOdll0eVpJR3g5Zzlrb1VuVmlYdWNxLTNXMjFDaFpTODd5SDI5QXpVUnBYRFBxd1FOaU1tTnlHM3Y5dWZuUUs3aE1vNkxvclJOTWJmOWVsWlNiRUhmWjdkTXVLTkJDMXBOZDVubVRRRWlCcWVzcXZMY1E?oc=5)
-
----
-
-### [Three people returning from Tanzania contracted malaria, one case of which had progressed to a malignant form.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
-
-2026-12-03 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnoxcFRiWGQ0c3NiUmt5ak9uRTFvYkpHSXUxZzJPdE5OOHVBWndxNnJGbG1YRk93NUhHXzVfUEdWVUU3V3FxSzByRHY1NDZpdVIybVBzUV8tQWtaaHVTdG9IVUJkYVpFb0tYQzdOZnhGbG8xSFBXSWZYOUFQUnhkc1BkdF9tR3V0bTdNUVJfNXNGb1BwRFR6b3JiMHRSOE5y?oc=5)
-
----
-
-### [Malaria prevention drug can clear common sexually transmitted infections in 28 days - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzAwQ0dLdEhLbVVnOUJVNk1qN2ZwR3pWQlo5d0lPQ0FkYnZ1R0JOYWNaVldtWjhOYm5pQTFJUURoZkRENkNxZlRXQ2N1czRlS0RFU2szRGZLaC1ycXRJQ1VUbEpuRWRBQmJwRDNmNHcxTEdPbW1UemVtUGdpcnM0enN0di1CWFJFTkhucg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzAwQ0dLdEhLbVVnOUJVNk1qN2ZwR3pWQlo5d0lPQ0FkYnZ1R0JOYWNaVldtWjhOYm5pQTFJUURoZkRENkNxZlRXQ2N1czRlS0RFU2szRGZLaC1ycXRJQ1VUbEpuRWRBQmJwRDNmNHcxTEdPbW1UemVtUGdpcnM0enN0di1CWFJFTkhucg?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [Ending malaria: Major scientific advances help reduce deaths but implementation is uneven](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
-
-2026-11-30 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Scroll.in](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenNQXzRLd0ozcERIdTlocmdPVWlhZGJsTDA0U1ptbHRsRWxxVWwzLXVDOUQtbjVKTnB3OE1CUVc3azVQTGEwaUwwcUpFUkFiNFM0OV9UWWRyRUhxSlZsUXZTVHgwMjVGektsU3pEMWw5S1RlQlNQckhFTGMwX0lTZnFqTktzaThPeVBTTUdTaG1QU3BRTlRZaG5UUU5PQU5HekVoaUNPcVBNOW5YaldjZXp1amJjUl9sSDhnVHVpWdIBxAFBVV95cUxNSnQwYm5lMmxnQXVCSjdtd281RHBFbXlHZ1lWVGJxN21oNWFkZDhIRjVieVNEeWIwQUg3aGd0ZVhwLVhvNi12RG1wanlBemdsQWNKVXVmT0s3aGdOZ25jVUVyaS1PNHZmSDhGSnY0R0NFWnhGZjZ6aFVjNDZqeVFOY1MwMTJRYzFpbmRxdzBqbXQtamxMZ2F3bXhvMGI1dEFTZ01rQThjSmhPaTVoNERDcW9GWGpEZ2l6NjJBbnpKcWNLdmlW?oc=5)
-
----
-
-### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
----
-
-### [Five-year trends in Malaria prevalence, Plasmodium species distribution, demographic patterns, and seasonal variation at Yejube health center, Baso Liben district, East Gojjam zone, Ethiopia, 2020-2024: Implications for Malaria elimination - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQSi1NOHFjblVPbXROVGd1ZFNCRl81N1hSc09MOVowbU5ZRWpEM3l3N2pSNGNOOU15U0lyTkNXblhmajFDNG56Mnk4aU5nSnFEX0JGOHVnbWFwdzVTdF9TYUprNHJhdEpGQ1pZVjBGRkJpZWZheE1DY0FMU3JkdW1YcVpPcW1mdHZvcC12MTRmRXIzMjlSdy1mUGVYTnhLSHhlYWFVenQ5Rk9lSUlxX2poUnoyUE5fenF2R2hCYUNrOWxKVUNvd3VSMTQzUk05WjVpTUxRNWtlaS16WGtRbzRna2RGaF9rbU1jYzU2bnVyUG91bGt1Y3c4ZDZiWEJoaW1EdzJTb0Q3VzBIcm4wQW9iTkd1YUkxdUo5QzdIUWQwZVpZLWhYTE9oRTB3?oc=5)
-
----
-
-### [Mathematical modelling of malaria-HIV/AIDS-tuberculosis triple co-infection: dynamics, bifurcation, and Sub-Saharan African data calibration](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
-2026-11-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVAxSjdWdGpoTXBjT0NBYTF6VEdubzhRVkVqTTZ2dTQxMDdGTHV2Q1lzVFVOM01LSEV4cVA2RG1heW5aMDUtb3BuMlBnQVVFWEd4RFl6Uk1fVEY1dnZN?oc=5)
-
----
-
-### [Gene variant helps malaria mosquito adapt to high temperatures, study finds - Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
-
-2026-11-28 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Macau Business](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRfdlVZc0NzYmRuX2lfMV9KV3RkNFk3UUhlNURMN0N4WVJ0TkhWeWh0TFI3cFZTRFFJTldjdkUyeklsMGFNcHIySVMwR3I3dzBCcTRqTnFFM1hZMnc0bFZZTTNFVF9RVmRWRUFpelpqSjFwOTdnb3ZFc21GdzJKUUtGNVQ4Mlg1YzB5d010U1FiRGFYeFNLOHl5N2N6cTZ4T2R3?oc=5)
-
----
-
-### [Gavi secures up to $214M to restore malaria vaccine funding - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2Yk5GamRZM3RkVUxoS0F1QU5ERzdETXpYbEZfZDlRVGR2TW9HeV9aMWZPdDhBY3pZOXY3SnNueXhhWFU0ZDlLMEI5cFlGZFhXOURB?oc=5)
-
-2026-11-27 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2Yk5GamRZM3RkVUxoS0F1QU5ERzdETXpYbEZfZDlRVGR2TW9HeV9aMWZPdDhBY3pZOXY3SnNueXhhWFU0ZDlLMEI5cFlGZFhXOURB?oc=5)
-
----
-
-### [President Droupadi Murmu Inaugurates Golden Jubilee Celebrations of ICMR-NIMR - Drishti IAS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOWg1NHc0aWhUN1F5OU92TEJXSHVhZWZqTzlEUE1jNWRWWUNrUjhpaTJHSEFKbEJqb3JDeE1adkxVRkhVX1VKbjF5Y1E3NlpLLXFnUXpuR2NPQXp6RUsyeGlQcUJxZTN6NFVpYnZNRE9GZUVSVVVHdElFRnBVOEFEaGIwRENnUHU1RTRPWFBnemtuZVdvdzBOTU5QRXEwMlVLQ3RhUzdudV95elVVd29GSU1tMjg3WFQxaTROM2x3emxuRUlWMXZ5YlN3?oc=5)
-
-2026-11-20 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [Drishti IAS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOWg1NHc0aWhUN1F5OU92TEJXSHVhZWZqTzlEUE1jNWRWWUNrUjhpaTJHSEFKbEJqb3JDeE1adkxVRkhVX1VKbjF5Y1E3NlpLLXFnUXpuR2NPQXp6RUsyeGlQcUJxZTN6NFVpYnZNRE9GZUVSVVVHdElFRnBVOEFEaGIwRENnUHU1RTRPWFBnemtuZVdvdzBOTU5QRXEwMlVLQ3RhUzdudV95elVVd29GSU1tMjg3WFQxaTROM2x3emxuRUlWMXZ5YlN3?oc=5)
-
----
-
-### [Seasonal mass vaccination for malaria control in west Africa - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWl6U1dEdVJnV3h4c3ZzNE9CbG9WSTJJUkdvX3ZSSzNfal9oQUFGZHZkb3hWQ095ZTVTTUJkY0t2ZUtkekdnWUZVZzFTN1JhRUNudlVNREhKcktFWEVzVGprRUhEamFuRDEwTjA3NFY5OXJSNnlYZ241d1R4Z0tJXzFyLTB5a0g2c1RZ?oc=5)
-
-2026-11-20 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → predicted indication “malaria” (L5)</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWl6U1dEdVJnV3h4c3ZzNE9CbG9WSTJJUkdvX3ZSSzNfal9oQUFGZHZkb3hWQ095ZTVTTUJkY0t2ZUtkekdnWUZVZzFTN1JhRUNudlVNREhKcktFWEVzVGprRUhEamFuRDEwTjA3NFY5OXJSNnlYZ241d1R4Z0tJXzFyLTB5a0g2c1RZ?oc=5)
 
 ---
 

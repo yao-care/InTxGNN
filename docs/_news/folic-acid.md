@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Folic Acid. 1 predicted indications."
 permalink: /news/folic-acid/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Folic Acid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Folic Acid?">
-<strong>Folic Acid</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Folic Acid</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Folic Acid with the latest h
 
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Bread, pasta cakes in UK have changed - not just added folic acid - Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTBpaWY0LTFtQXY2NTZBelQwdElSY1U1Yk83SUE0R19nUDlvRTFDUU9NSEd6dEZaT3RsVDVhdlA5VjFNeHVEZG5XZnlaVGFKMGk2dTRTTjVGU0dGSHhMUS04aTJjRXk0UDJzSm9OUjB6WkpKaVIyaDQ5aFdMU3N2S2pONDR6Vml1YTF3TGliX04?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Folic Acid</span>
+
+<span class="news-basis">Link: “folic acid” → the news mentions this drug</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTBpaWY0LTFtQXY2NTZBelQwdElSY1U1Yk83SUE0R19nUDlvRTFDUU9NSEd6dEZaT3RsVDVhdlA5VjFNeHVEZG5XZnlaVGFKMGk2dTRTTjVGU0dGSHhMUS04aTJjRXk0UDJzSm9OUjB6WkpKaVIyaDQ5aFdMU3N2S2pONDR6Vml1YTF3TGliX04?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTlPT0FZenl3MUNxV29oTG8zaXFXbXJVcHFoemhIOTJyMmNoaG5sM2xnQ25QRGdzVmoyNXFlbTZLaXk1V1J1dFJKcWxiaTdZdEt1ZzN1TlRjNjVyY0l6blBwODQycGFJMm5SMFJMOUxOMVRZYlIzbC1IaUpqTGplZklVNUhiblJJZUE?oc=5)
+
+---
 
 ### [Survey puts anaemia prevalence among Karnataka women near 50% across age groups — Bengaluru](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RTgyYXFLb3dNTlFRaDdTcFh0TUZsX0FFck5VM004RkRROHRobVN2UXVnckxwSXVsWnFkOGpnUlBGMzZsNXlzQzRYVzdGOURkQ3UyRU92OGw5T1l0WE5OeWlGOW9RX1V1NVBxVnYtQk9qYWRMTDk3RUc2Wkt0cGdfLU13VVdZMmVDVkpDUm1PbWF4dk9RTGxOMXRnRjZZeGRzYw?oc=5)
 
