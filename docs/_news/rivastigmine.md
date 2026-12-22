@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
@@ -72,6 +72,16 @@ Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

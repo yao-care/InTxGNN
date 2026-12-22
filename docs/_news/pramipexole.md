@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Pramipexole News
@@ -151,6 +151,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
-
----
-
-### [Researchers Propose Integrative Three-Domain EEG Biomarker Hypothesis for ADHD Assessment](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
 
 ---
 

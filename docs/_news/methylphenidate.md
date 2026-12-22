@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methylphenidate. 4 predicted indications."
 permalink: /news/methylphenidate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Methylphenidate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Methylphenidate?">
-<strong>Methylphenidate</strong> currently has <strong>45 news articles</strong>, with 4 predicted indications.
+<strong>Methylphenidate</strong> currently has <strong>46 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Methylphenidate with the lat
 <p><a href="{{ '/drugs/methylphenidate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Independent review into mental health conditions, ADHD and autism: executive summary](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYjVxMXVSYklFb3NBeU1GdDBWSkNwZ1E1cVBqbFcxV21FSGlLbDNfanVQWHZLTkxIbFE0ZWRtNkdKZWw4bEtEYmFONi12eGdFdXJsaEJkN1RpUnVrcDJLbTVRODhFWkRUSHh5alJHUmVyVzhTSHJxa09mTU9VTEJ6N2pnUXRjU0IyZ2xkX2lYVUM2MFFCRnBidmRHVXFXTU8xbHJPdkhuQTE5bHY3cDhBNGZxOXhKNnVkZ3N5Zmpqc3pzdjl1bTNPU2xIZmR2cTh4ZUtaeS1zRW9ONE1HNGpfTzJ4anVXc05hRXJ0MWtmcjhDUWZHbVZrb0FIeURPVU1oVG1iRVZKRjh5aExtMktEZ2V0SmFleXpNVy1ZZDBVV3A5bXFqUlRJVDFEUQ?oc=5)
 
@@ -55,6 +55,16 @@ Source: [GOV.UK](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYjVxMXVSYk
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 ---
 

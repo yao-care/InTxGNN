@@ -3,9 +3,9 @@ layout: default
 title: "thrombocytopenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrombocytopenia. 2 articles, 3 related drugs."
+description: "Health news about thrombocytopenia. 5 articles, 3 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # thrombocytopenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about thrombocytopenia?">
-<strong>thrombocytopenia</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>thrombocytopenia</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “thrombocytopenia” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+2026-12-21
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
+
+---
+
+### [Novartis’ ianalumab misses the primary endpoint in the phase 3 VAYHIT1 trial for first-line immune thrombocytopenia - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
+
+2026-12-21
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
+
+---
+
+### [Novartis' ianalumab flunks immune thrombocytopenia trial](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTh2ZFgwNE41bkNXLTVLZERlRXhMZVY4eFdqbkQ5ZW5nOVd6SEZESDAxdTBTeXktQ1dyV1V2ZjNNQTVscFlBamdzV1Y2b2lJeXNmVGk0NGlMRTVrMnFTN0JqUGszU3QtemIwaFYySE1ialUyczlUajNDVEFfUWNXeEt2VzZ1NldCYXc3TUZ3?oc=5)
+
+2026-12-21
+
+Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTh2ZFgwNE41bkNXLTVLZERlRXhMZVY4eFdqbkQ5ZW5nOVd6SEZESDAxdTBTeXktQ1dyV1V2ZjNNQTVscFlBamdzV1Y2b2lJeXNmVGk0NGlMRTVrMnFTN0JqUGszU3QtemIwaFYySE1ialUyczlUajNDVEFfUWNXeEt2VzZ1NldCYXc3TUZ3?oc=5)
+
+---
 
 ### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
 

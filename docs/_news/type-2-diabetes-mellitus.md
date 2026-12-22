@@ -3,9 +3,9 @@ layout: default
 title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 39 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 41 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>39 news articles</strong> and 9 related drugs.
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>41 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Take a walk, tame your sugar - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1dRN3lQUDlsQ2NldGg2MnJIRlBhYmtmRGQtM0dxQ04zNlBmdGhSZC1Xb1BrSG5KeHpaemt0YlFYZ013MWNsOFNCZldQNFRqYTRTZ1d5eEJPQ2FRUkxzbVVWY3VvWmJFMDlpVEUwNGFLRmxiM3o2ZWllRVZMRUNRM0ZObloyUHNnc1A5VFRBWkR1RjDSAaABQVVfeXFMTnFiNFAtNTR4dDNqOXByWFJLTjFrNnRIUFo5b0JsZVYwbEMtMkozTUdOTEJKWE1vTFdLZnVRNHhpV3Nic3NuSGpBdV9QZmVwdXV3d005ODNrOWJ5UmZpcWIwMTRfd2ViREt3ZTJCWGFiX2RWOGdsVWRUNnREcDVvWFUtWWMxbmRSdjZNWDBQMExLeS1NSWJfcUxrZ0hPWDV0NQ?oc=5)
+
+2026-12-21
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1dRN3lQUDlsQ2NldGg2MnJIRlBhYmtmRGQtM0dxQ04zNlBmdGhSZC1Xb1BrSG5KeHpaemt0YlFYZ013MWNsOFNCZldQNFRqYTRTZ1d5eEJPQ2FRUkxzbVVWY3VvWmJFMDlpVEUwNGFLRmxiM3o2ZWllRVZMRUNRM0ZObloyUHNnc1A5VFRBWkR1RjDSAaABQVVfeXFMTnFiNFAtNTR4dDNqOXByWFJLTjFrNnRIUFo5b0JsZVYwbEMtMkozTUdOTEJKWE1vTFdLZnVRNHhpV3Nic3NuSGpBdV9QZmVwdXV3d005ODNrOWJ5UmZpcWIwMTRfd2ViREt3ZTJCWGFiX2RWOGdsVWRUNnREcDVvWFUtWWMxbmRSdjZNWDBQMExLeS1NSWJfcUxrZ0hPWDV0NQ?oc=5)
+
+---
+
+### [First Patient Gets Experimental Gene Therapy for Type 1 Diabetes That Uses Muscle to Control Blood Sugar - International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
+
+2026-12-21
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
+
+---
 
 ### [First patient gets gene therapy that could help muscle cells regulate blood sugar](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atomoxetine. 10 predicted indications."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Atomoxetine News
@@ -71,6 +71,16 @@ Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNq
 <span class="news-basis">Link: “ADHD” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [ADHD treatment in pregnancy not linked to autism in children, study finds](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9nVko4MS1Ebjd4SU42bDRNZG80NkNKTDBXcm1uTXhBdVJHWENONDRqTDk2ZEZoSHdTYWtlWDZlSVVEQXJ3SjJ6dVQ2dlVhRVpqcjdXNnBweTlUeEI3Vk05UDNxQS1kX0VFdWk2bGk1MkVuSEQ4ZV80SWZyZ1VKX3hGUm1OeGt6aWRXS0s4RWwyTmNmV0VWT2Rzb3ZsaWN6NlJpYXhWN1U0TEd5WWE1TVhUcTJGd042?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [www.thepharmacist.co.uk](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYl9nVko4MS1Ebjd4SU42bDRNZG80NkNKTDBXcm1uTXhBdVJHWENONDRqTDk2ZEZoSHdTYWtlWDZlSVVEQXJ3SjJ6dVQ2dlVhRVpqcjdXNnBweTlUeEI3Vk05UDNxQS1kX0VFdWk2bGk1MkVuSEQ4ZV80SWZyZ1VKX3hGUm1OeGt6aWRXS0s4RWwyTmNmV0VWT2Rzb3ZsaWN6NlJpYXhWN1U0TEd5WWE1TVhUcTJGd042?oc=5)
 
 ---
 

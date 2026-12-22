@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
 <li>epiglottitis</li>
 <li>laryngitis</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>Lyme disease</li>
 <li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
 
@@ -108,6 +108,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRi1rQW
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnV0a2EtS0k4U3JFR0NZLTQtNGlSLVl2SE5wZndVaEJldjBUVFlXLWJnaFdTakVoaE9PMURjd0puNWs0TkpWa2tzc2h2ekc1UXBqRWR1Mjc5Z1U1Nl91U1NuVnhCR3BwY0dONGJvSFN2QXRCYzlxMm5xOEhad3NkcDJtYWFmRU1CNUV6bFNtNDAtemxsTXd5bEpROXlwM3c?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">typhoid fever</span> <span class="news-indication-tag">paratyphoid fever</span>
+
+<span class="news-basis">Link: “paratyphoid fever” → predicted indication “paratyphoid fever” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

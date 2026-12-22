@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocetirizine. 3 predicted indications."
 permalink: /news/levocetirizine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Levocetirizine News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Levocetirizine with the late
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
+
+---
+
+### [Risk for Autoimmune, Inflammatory Rheumatic Disease Increased With History of COVID-19 - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkRHZDhLeE9Hd3B4NFlQT3BPR2R6ZjlRVFUxRDBwZ2RQUGFlcjZWZGpETnFFOVpYRjJnbVFJT3k3TUo0VVIwZkJkN0ZVUTZqVEtES2p3OTViZjRQNWVEamlIdXBFZUI5dnFtWVVxUzBpYks0d2g0OWRUYWQzbEdPaGRLeUxCOURfNFNFalJUTWs0eER5eWpsbFM1WWNQQWh0MllLZmdveGRIclJrcV9CNWYyUEk3SnZBZDVBNnhGZ0IyZ3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkRHZDhLeE9Hd3B4NFlQT3BPR2R6ZjlRVFUxRDBwZ2RQUGFlcjZWZGpETnFFOVpYRjJnbVFJT3k3TUo0VVIwZkJkN0ZVUTZqVEtES2p3OTViZjRQNWVEamlIdXBFZUI5dnFtWVVxUzBpYks0d2g0OWRUYWQzbEdPaGRLeUxCOURfNFNFalJUTWs0eER5eWpsbFM1WWNQQWh0MllLZmdveGRIclJrcV9CNWYyUEk3SnZBZDVBNnhGZ0IyZ3c?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWF
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
----
-
-### [Rheumatoid arthritis doesn’t begin with aching joints. Biological processes start years before](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEp2Q0tka3JhcXNmRUtiUTFBMzQyWncwYU5JYy1TM0ltQkNQWWh5NmVCd3lPS3JVaWZ4Mm5Ja19QMW1UaURXVzlNdjB0VHV0Xy1zVnFvU1JhVk05V3VOdWRJd1lYazAwZHRUQnp3a0c2UDMtUjU2UG8zTHg2MVMtZFFfdExad1V0MWZVX1loOVVEbmhvcmxJ0gGcAUFVX3lxTFBFdTBJWmczdVdQQnd1UEoxWnEtTWRna0VteTNUSk53QkdWeTh6dzRtSDRUaGhwY2cyZDZ0c0RLeVZRRzU2aXBybGdvaVJLTmhEc3BManoySUphX08xOEczQ1dhY2xocllQLWcwdXVGUTVtYkNjRFNOcjU1U0JNMmgtU2pSWjBjSkQ5UnRYb3Y1MEluYS1xR2lHeTd6LQ?oc=5)
 
 ---
 

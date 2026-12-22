@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Trametinib News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 </div>
 
 ## Related News (27)
+
+### [Melanoma Study Flags FAM46C as a Candidate Tumour Suppressor](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBVSklLUUZqdzRwak53NzFuMkZ2Z3JDNUgxRS1iazlpeEtBQ1U2QjlMVjNoY19uTkFfUTFvR0hyUjNaOGx4dk9xMzBIUzlqaXlSN1MwVTNvZldRWGQtc05zR1hyXzJmRVNVXy1MODdRRzAyVk1UV3h5MHJPWXJKOG8wZzR3c1EtUXlmU09n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBVSklLUUZqdzRwak53NzFuMkZ2Z3JDNUgxRS1iazlpeEtBQ1U2QjlMVjNoY19uTkFfUTFvR0hyUjNaOGx4dk9xMzBIUzlqaXlSN1MwVTNvZldRWGQtc05zR1hyXzJmRVNVXy1MODdRRzAyVk1UV3h5MHJPWXJKOG8wZzR3c1EtUXlmU09n?oc=5)
+
+---
 
 ### [4 Signs Your Mole Might Be Melanoma: Expert Guidance on Detection - Azat TV](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZR3AtbWRHbUNCVy1kMmpHb1d2YlNDekkwcVlOQW1JMF9zSXRtbEtXQ1dwS3JzdGo5anNVbFNvTFhEWVBsc2ZBc1U3c0FTdDZyQ19oNEU2eGczYzJhLUxDOGRKTQ?oc=5)
 
@@ -292,16 +302,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbjQ
 <span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxOMHVCRWJsX2lRUENPXzZxcHYwRkwwTDFMcDdHT0tVNUpOX2VtLTdQbVI0cDl2cGlha252YTJyTWEyM3Nzd0R6OHQ2LU9Say1HcEs4NHZFZHVFOWtRTUY3UEVuSlcwMWFadDhVZTBWdTl1T0VZLUtHOFNVTlp4bUhoVVd0U0dYMmRIS2ZMcEFVSjNWWnNhdVZSeHBxOThfejlJcGE4MzFrczh5MGFQS3FFT1BfODl0ZjFYWUppTVJFdmpySE4yaXc0dHp4QXdIZ2xweVRaNV9VTHNYUTFaWDNabUlJRGgycG9VNXQxeHJwWkkxejVyTm5WTzZuUWljU2JlU21CbWctTUlVc1FuMDAzZFpoUTTSAZoCQVVfeXFMTjc0UWdnaEVnajNoTlEzb1ZIT2VuU3JHaWJIYmp0VGtZcEVnemtiaC1BTTVMUDkycTk1bDVJSUgwYjdXVjVXSXBZT1RRRGczeGw4aHQyd3R1MVk2S1NTQV9oeXlNNmhGczdpcFVFdmlvU3ZHU1VQUHRaVkhqbzBRWVhzTWdOWmZCWk5FUEFMSURWUjJJRmJKU0MwczBNc1poOVl6WVBUZ1lFMkx5cW9MaENmQ29tVGdqMGdzT2JMOEhjNDJLT2pzc201dDZMZ2hMNnNPaTFFRTBDM1NycVVMMmpKbWJnSURTRkVIYkVCbHZOZDM3YlBZLV93bW9Nc3ZsQkZXOEg1RnhicVpKYWduN2dQZnFWTEtoNUJn?oc=5)
-
----
-
-### [Portugal patients take part in personalised melanoma vaccine trial - The Portugal News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVMN0tMaDF1NnVOak83RmJsQi1KQVlxOFhUS29sUHRxclY2WHRhbFpobTd6VEZmYjh2QXN6NEZvX1U2NV9pOG5wLWxQdVFKWTJxeGlqZDIwSjdZWmpER3ZWLU9Na0x2Mm15cks1TTNlSnFockFmMmpMLVlFcVJZdUwya0JQQmo1bzFUczFUQ0JXVEVwMkl2NHR2ckszZnBubEttTk5ab3lSZHdqWFp4bDg4a09qRXk5SHRZSXlCakM1WTd3RzhaeHJKcw?oc=5)
-
-2026-11-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [The Portugal News](https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVMN0tMaDF1NnVOak83RmJsQi1KQVlxOFhUS29sUHRxclY2WHRhbFpobTd6VEZmYjh2QXN6NEZvX1U2NV9pOG5wLWxQdVFKWTJxeGlqZDIwSjdZWmpER3ZWLU9Na0x2Mm15cks1TTNlSnFockFmMmpMLVlFcVJZdUwya0JQQmo1bzFUczFUQ0JXVEVwMkl2NHR2ckszZnBubEttTk5ab3lSZHdqWFp4bDg4a09qRXk5SHRZSXlCakM1WTd3RzhaeHJKcw?oc=5)
 
 ---
 

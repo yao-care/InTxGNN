@@ -3,9 +3,9 @@ layout: default
 title: "ringworm (tinea corporis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ringworm (tinea corporis). 2 articles, 4 related drugs."
+description: "Health news about ringworm (tinea corporis). 3 articles, 4 related drugs."
 permalink: /news/tinea-corporis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ringworm (tinea corporis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about ringworm (tinea corporis)?">
-<strong>ringworm (tinea corporis)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>ringworm (tinea corporis)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “ringworm” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+---
 
 ### [Molly Ringworm, Chest Pain (18th anniversary), Puppy Mill, Pain God, Imminent End | Brushy Street Commons | Music - The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkhWXzRPYV9wOEFIV09EbFNMTVNPNjF4SFdvVl9TaXhLNjhmTGtiQ3NEcUtfU2hBV3FlYVZVVXpmSEJxYWxxY0dEZ3RkWmdHM05QOVZodW5TLXBSbGhOb3JscnBqVTR2dlREZXdtMzR2czM0dHEtNkF3SGJzbnNoVjNwWXl3V19EakVINWp6LVctdkd1b0Y2cVhVUVNraVRReElwbC03M3B6alBXWHhwXzFuRHVMMlhWd1lCNzJXT1QtUE00SVE?oc=5)
 

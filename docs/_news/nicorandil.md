@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nicorandil News
@@ -187,6 +187,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUn
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
+
+---
+
+### [Hair shedding or hair loss? Here’s how to tell the difference and the best treatments for both - NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01Tzkyc
 <span class="news-basis">Link: “chest pain” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0hvOE1oVmhQME5RZEpNZ3FJY0VVazlOaU4tdkpkTFJpR1JQOWM4X2xpMmwtd3lNWmJ5eS04ZWpMeTVtc3NMdEJTYVJBWjAxdWhIRk1zMjdPV1pMQ2ZKYU5Oam91emszRFVfaHVnbHByVUlva09mRFgtNnBXSmk2eXV2R2FpTG5JZ1daOXhjOU9OMDRzSTdnUlFmdlVMWEpYaUVUck5oX0J2amJjdFpXd0lkeF9SMmpKY1ZNT2NYeENlYnRQRFlOU2JnTjRJUzJlTk1jUkhR0gHWAUFVX3lxTE83SG84TWhWaFAwTlFkSk1ncUljRVVrOU5pTi12SmRMUmlHUlA5YzhfbGkybC13eU1aYnl5LThlakx5NW1zc0x0QlNhUkFaMDF1aEhGTXMyN09XWkxDZkphTk5qb3V6azNEVV9odWdscHJVSW9rT2ZEWC02cFdKaTZ5dXZHYWlMbklnV1o5eGM5T04wNHNJN2dSUWZ2VUxYSlhpRVRyTmhfQnZqYmN0Wld3SWR4X1IyakpjVk1PY1h4Q2VidFBEWU5TYmdONElTMmVOTWNSSFE?oc=5)
-
----
-
-### [Tibial Knee Replacement Components Market To 2035: Aging Demographics and Osteoarthritis Burden Support Steady Demand Growth - News and Statistics](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEdWejdNcUNSUFhNRVp5ZDBNNXVCSE02Zlh1N1JYbzdrZTUwY05XVmNGOXZVVFB5N09ERFRWd0ZXSzFzc21qRzRNdkpBVlViNmNVc1FiWVF0cTA5R2pPVF92dWJWU2dmam5BcVF0NG9kcXJ1YlA5SjVXNlZFUGNxelFqeUh4SXNRaVYxQ0VkXzJPX1B5UVVkWWpobUF5ZmVJVHozM2lCUmlWdnRSYVZvaWs5Y3lURU9DWEs1NUdRLTFJTVlfTkh1MUk5MWZmblFsdDQzeDdWY2xjaFdlY0VCUUNxbkVsclNxYld5OGw4bGJUU3ltM1VNUkNXS3Q?oc=5)
-
-2026-12-04 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEdWejdNcUNSUFhNRVp5ZDBNNXVCSE02Zlh1N1JYbzdrZTUwY05XVmNGOXZVVFB5N09ERFRWd0ZXSzFzc21qRzRNdkpBVlViNmNVc1FiWVF0cTA5R2pPVF92dWJWU2dmam5BcVF0NG9kcXJ1YlA5SjVXNlZFUGNxelFqeUh4SXNRaVYxQ0VkXzJPX1B5UVVkWWpobUF5ZmVJVHozM2lCUmlWdnRSYVZvaWs5Y3lURU9DWEs1NUdRLTFJTVlfTkh1MUk5MWZmblFsdDQzeDdWY2xjaFdlY0VCUUNxbkVsclNxYld5OGw4bGJUU3ltM1VNUkNXS3Q?oc=5)
 
 ---
 

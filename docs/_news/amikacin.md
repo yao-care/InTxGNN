@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>diffuse scleroderma</li>
 <li>punctate epithelial keratoconjunctivitis</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid fever</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (37)
+
+### [Minister alarmed as typhoid fever cases in Oti region hit 22,000](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+---
 
 ### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
 
@@ -74,6 +84,46 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPV
 
 ---
 
+### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
+
+---
+
+### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMic0FVX3lxTE45aW05c1dRODFVXzFDZk1CWVhxY1VjRnJjUl9jRkpHSzhJckdBVzNVYnZ6MW81OHZndTFCMmlqNlB3SEZFZkV1ay1HTHNuZFJUenFrTElQalIyRVc5Wmxta2VsR0gwQmUyQ0ZBaE9yaTAtekk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMic0FVX3lxTE45aW05c1dRODFVXzFDZk1CWVhxY1VjRnJjUl9jRkpHSzhJckdBVzNVYnZ6MW81OHZndTFCMmlqNlB3SEZFZkV1ay1HTHNuZFJUenFrTElQalIyRVc5Wmxta2VsR0gwQmUyQ0ZBaE9yaTAtekk?oc=5)
+
+---
+
+### [Typhoid vaccination campaign begins across Bangladesh - New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+---
+
+### [Typhoid vaccine campaign - New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
+
 ### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">salmonellosis</span>
@@ -81,6 +131,16 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPV
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">typhoid fever</span> <span class="news-indication-tag">paratyphoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5); “paratyphoid fever” → predicted indication “paratyphoid fever” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

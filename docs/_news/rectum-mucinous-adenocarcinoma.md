@@ -3,9 +3,9 @@ layout: default
 title: "rectal cancer (rectum mucinous adenocarcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rectal cancer (rectum mucinous adenocarcinoma). 7 articles, 6 related drugs."
+description: "Health news about rectal cancer (rectum mucinous adenocarcinoma). 8 articles, 6 related drugs."
 permalink: /news/rectum-mucinous-adenocarcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # rectal cancer (rectum mucinous adenocarcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about rectal cancer (rectum mucinous adenocarcinoma)?">
-<strong>rectal cancer (rectum mucinous adenocarcinoma)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
+<strong>rectal cancer (rectum mucinous adenocarcinoma)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “rectal cancer” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Rectal Cancer Review Finds Strongest Response Signal in CD8 T Cells](https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2xkUTF4TTFpQ2xwMWJIYVhOVjQ0ZXgxbGFDcGN4THF2dDF4LThsWnpEYnFJM3JzNXRJUDFiZDVPdzM5cVBRV2VWZ01EMDFTLWU1UGJ1NUZXai1nYk1COFRKZDEwNWJ4UnQ1THh3UFhSSEFEZ1JtUHhJUG1XOFJrTlNZTFZiOXcxdFlLM3ltU2RNS3lrWFNn?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2xkUTF4TTFpQ2xwMWJIYVhOVjQ0ZXgxbGFDcGN4THF2dDF4LThsWnpEYnFJM3JzNXRJUDFiZDVPdzM5cVBRV2VWZ01EMDFTLWU1UGJ1NUZXai1nYk1COFRKZDEwNWJ4UnQ1THh3UFhSSEFEZ1JtUHhJUG1XOFJrTlNZTFZiOXcxdFlLM3ltU2RNS3lrWFNn?oc=5)
+
+---
 
 ### [FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcncyaHpmWGZxa1NoQjVOTk9pWmFkUUE0UExUbzFRcGFyM2xCaV90NkNGSEtxWnZhdDBYWnA1eHpIN3EzRVc3a2hTNmplMFhsYkh1d1JiQUJBN0tFc0xkVFdiVHFVX1drQjlHRWV6UzFlaEFWdTFYQ2ZHUGFaTm9UQm81aEo0Qk1tV3lMYzZGeHBHbWtuazRfTlFHNA?oc=5)
 

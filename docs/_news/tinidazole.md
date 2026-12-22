@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tinidazole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 </div>
 
 ## Related News (50)
+
+### [TheBodyPro | Top 10 HIV clinical developments of 2026 - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExEMll6MmdwaVdQeW5FcnNoWXg0OFNoY1liajhORWxRTWVlNnpFVEtzUVJ6Tm5Rb1RXM3pYRmVjc0g5NS1DUzI1ZTVaNXdSM2lSTlYxWl95cFRGeUdHNVdHNWo4cG8zMUNNeklLVUo5RW1hWWFWWEU3ZEJZM0Y0N013bjFyTzlocXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExEMll6MmdwaVdQeW5FcnNoWXg0OFNoY1liajhORWxRTWVlNnpFVEtzUVJ6Tm5Rb1RXM3pYRmVjc0g5NS1DUzI1ZTVaNXdSM2lSTlYxWl95cFRGeUdHNVdHNWo4cG8zMUNNeklLVUo5RW1hWWFWWEU3ZEJZM0Y0N013bjFyTzlocXc?oc=5)
+
+---
 
 ### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
----
-
-### [Seminar, rally and signature campaign mark World AIDS Day - The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
 
 ---
 

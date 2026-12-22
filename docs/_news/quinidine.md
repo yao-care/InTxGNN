@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Quinidine News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Starting Anticoagulation in AFib: Stroke Scores and Modifiable Bleeding Risk - Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AFib</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “AFib” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
+
+---
+
+### [After a Stroke in AFib: Bleeding Fears, Timing, and Care Transitions - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpsWlJYOXo0YVpVUDBEZDQxNndVTEk3amh5YUVSb2ZDc2NDckJKQm54cE9Ia3RVSkx0UHUwRFJKSTlEcF9IVUJFSDdjXzVOU1B2bWllQy1pbXhqTXl5d2pKSGJJWlBISkxRUHl6YW5BMVV5MXdTWVpWTUdHdERHX1Y4MHg2a1lSam1hME1BYnF1VWg4T0Itc0tNOVNFSlFRaDloNWNwSQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AFib</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “AFib” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpsWlJYOXo0YVpVUDBEZDQxNndVTEk3amh5YUVSb2ZDc2NDckJKQm54cE9Ia3RVSkx0UHUwRFJKSTlEcF9IVUJFSDdjXzVOU1B2bWllQy1pbXhqTXl5d2pKSGJJWlBISkxRUHl6YW5BMVV5MXdTWVpWTUdHdERHX1Y4MHg2a1lSam1hME1BYnF1VWg4T0Itc0tNOVNFSlFRaDloNWNwSQ?oc=5) · [NeurologyLive](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnpuekNpNEJLZTh3QlUtNV9LbWVRVl8yQzhqekZVeVpzZjdyZTBtRVBQYlZTRkY2aDE3Z21Sd2xEWG9LeDM2Q0Zmb1ZkaFRHdG41d1VKa19XQlV2UjlsT2ZqRHJYa0dRVG9XeUV5U1ZLcG9PNEZNbDlSeExXSkpJUVdkOW93Tk16MWNFVHlFUzU3dF9OamFEazRTMjdhV1NWWEE?oc=5)
+
+---
 
 ### [Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNFk0cGhNMWl0QXlKbURNUGxEQmdmNUxaTUtpeWhwNE9hVVUzN3N1NFFwV0hJSkFYa3pYeFEwRzM2cXhKZFBRX2NDMzFMVHFUMnV2WG5PVGVFNWxrSDlB?oc=5)
 
@@ -512,26 +532,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRll
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
-
----
-
-### [NR-7h Shows Potential Against Malaria and Kala-Azar - GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
-
----
-
-### [Malaria changed us more profoundly than we thought: impact of malaria on early human populations - The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA2WWlUd2ZORVR5UVhzZHZNc3RNRFNhY1JFVm5FWERRZ3VURVN3QmM2RElfT1VRcjMxaWJCY3VIRDNpNVVLdy1CUC0tcklRaHdvQWNZZkVkb1FDRlFFT3A0VEJYUW5aMXhMRE9pcFdhaXVZSlNoNEhzeUlmQzQtX0Rkc0hyQzF4ZGtSZDl5OVhlUlZBbmhLeC1DS3hpSWhVQnc0eGU4bEQ1LTBzeXB3YW9McGRjWWNsOVMtb1REZ2l4SmtsUnFScl9fYkxXMk1fUG9mM0F5d1BHaDB4cnBOa2Z1YkkwTXhJR3pn0gH0AUFVX3lxTE5rRHhMNUgzVm83Ym4yelFWd1c4RnpmNnYzWjBRUGFRRkJaV3hybkRnNnBMRW5pRWVYNHZwN2hlMkxMckg3NDZBOUlGRVVweEo4SjdOYy1NdC1QcTI2aFluaktoRVhPQzgyZDg4UGcyWURJZ0hQd0JaUVRfdlBDcHRFU3NqbkpOMHpvWmMydllHWHI4bUl0U3UtRjlaTUpWdmp1QmpnblNjVDN4UVFpOTZLcnhvVlRmUWxZUkFTc21ESUZ2eXBnOUJ0bmE2c3I4SUJmX0xOZzVmc01xa09tWTRPQ2drRkpSRXhoVEpGcFhLM0hCZC0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlBVZFA2WWlUd2ZORVR5UVhzZHZNc3RNRFNhY1JFVm5FWERRZ3VURVN3QmM2RElfT1VRcjMxaWJCY3VIRDNpNVVLdy1CUC0tcklRaHdvQWNZZkVkb1FDRlFFT3A0VEJYUW5aMXhMRE9pcFdhaXVZSlNoNEhzeUlmQzQtX0Rkc0hyQzF4ZGtSZDl5OVhlUlZBbmhLeC1DS3hpSWhVQnc0eGU4bEQ1LTBzeXB3YW9McGRjWWNsOVMtb1REZ2l4SmtsUnFScl9fYkxXMk1fUG9mM0F5d1BHaDB4cnBOa2Z1YkkwTXhJR3pn0gH0AUFVX3lxTE5rRHhMNUgzVm83Ym4yelFWd1c4RnpmNnYzWjBRUGFRRkJaV3hybkRnNnBMRW5pRWVYNHZwN2hlMkxMckg3NDZBOUlGRVVweEo4SjdOYy1NdC1QcTI2aFluaktoRVhPQzgyZDg4UGcyWURJZ0hQd0JaUVRfdlBDcHRFU3NqbkpOMHpvWmMydllHWHI4bUl0U3UtRjlaTUpWdmp1QmpnblNjVDN4UVFpOTZLcnhvVlRmUWxZUkFTc21ESUZ2eXBnOUJ0bmE2c3I4SUJmX0xOZzVmc01xa09tWTRPQ2drRkpSRXhoVEpGcFhLM0hCZC0?oc=5)
 
 ---
 

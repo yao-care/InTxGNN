@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "drug abuse (substance abuse/dependence) News"
+title: "substance abuse (substance abuse/dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about drug abuse (substance abuse/dependence). 9 articles, 2 related drugs."
+description: "Health news about substance abuse (substance abuse/dependence). 13 articles, 2 related drugs."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
-# drug abuse (substance abuse/dependence) News
+# substance abuse (substance abuse/dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about drug abuse (substance abuse/dependence)?">
-<strong>drug abuse (substance abuse/dependence)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about substance abuse (substance abuse/dependence)?">
+<strong>substance abuse (substance abuse/dependence)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “drug abuse” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “substance abuse” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,39 @@ This page brings together the latest health news about “drug abuse” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (13)
+
+### [NADA India teaches schoolchildren the difference between doping and substance abuse at KIYG](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+2026-12-21
+
+Source: [EdexLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+---
+
+### [Odisha Govt Directs Schools To Become Substance Abuse-Free By December 31 - Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+2026-12-21
+
+Source: [Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+---
+
+### [Babcock VC urges national action against drug abuse, unveils measures to support students - Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+2026-12-21
+
+Source: [Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+---
+
+### [Ward 44 takes stand against drug abuse through church music festival](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+2026-12-21
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+---
 
 ### [Drug abuse, gambling: Neuropsychiatric doctors seek early intervention among students - Vanguard News](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUFRaTF5bUF6TVlUQ2NqSzloQklyelBSSW16UThsTlZqNTNfTUx3M3JkSGhGUV8xMDQzME1Fa2tHT1hCczBCODhWN3RIU1hCZGVTTGtnaDVQdWdIR1FmaEUtVW1COGhzd0ZMc2ZQeS1PakRSa1hVbi1lMnZsRTVQOEZKQ2NTcmttLXRmRVV6cjI1cEdsUW5ycVFCLWZOVVA3YmNxUDhxZ0NJQ0VySlVVMVlRRmx5UXpyS3VRYtIBwgFBVV95cUxPaWF2QzFZbjU2ODBOSEZHWUNrQ25BaVd3Sl9qRnlMWVBWSFFoU05pblJTUV9NX0FNdjV6WmNyLVVMcS1vbXI0ZnpxalgzNnBvb2FDVHdPYTk2LThWS0FaNHM0RWJfQ0hlclNqMGE2VC1GMS1rTzZCWlRRS19rNURha3BoREppSzhKVUY4MVhVbTc5SGZqNDliUFRQOEJkV0w4VWlyd1JibVQyRXBSMldubTRDeW5BZUw4XzAxU0Juc2ppUQ?oc=5)
 

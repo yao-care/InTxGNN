@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
 
 ### [FDA finalizes guidances aimed at reducing risk of TB transmission and sepsis risk through donated human cells and tissues](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
+
+---
+
+### [Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more - The Hindu](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNXlaZHUzajFTZ281bnZNcmV5MWtqd3NPSVljR1RaUkxyYjJYbVZUM0tOdF91SVhWbFNydUZGUXZCbFZPZEN2eC01N1QtUGl1R3hMMUprX280a3lBMFNRNTJmbkd3Y2dScVhLODZCVzNtcFM3Q0lVX3UtaVZHSDAwc3ZlZ1pmRnJ4TnNmVFZPeFRUVkM0bHRtQWNwZ0o0WmdEZkVsVTgxU2pBUzVGN01odU9fSVAzR2dmVWp6OWRSbExvcExYdTJ2cDZha1J6aU1iV3RjaG93ajh6NW14amJvX0pLZTVobmo5RjBpbXNfU2FnUWpzbXk5UTF5VQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNXlaZHUzajFTZ281bnZNcmV5MWtqd3NPSVljR1RaUkxyYjJYbVZUM0tOdF91SVhWbFNydUZGUXZCbFZPZEN2eC01N1QtUGl1R3hMMUprX280a3lBMFNRNTJmbkd3Y2dScVhLODZCVzNtcFM3Q0lVX3UtaVZHSDAwc3ZlZ1pmRnJ4TnNmVFZPeFRUVkM0bHRtQWNwZ0o0WmdEZkVsVTgxU2pBUzVGN01odU9fSVAzR2dmVWp6OWRSbExvcExYdTJ2cDZha1J6aU1iV3RjaG93ajh6NW14amJvX0pLZTVobmo5RjBpbXNfU2FnUWpzbXk5UTF5VQ?oc=5)
 
 ---
 
@@ -151,6 +161,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRi1rQW
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L4)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnV0a2EtS0k4U3JFR0NZLTQtNGlSLVl2SE5wZndVaEJldjBUVFlXLWJnaFdTakVoaE9PMURjd0puNWs0TkpWa2tzc2h2ekc1UXBqRWR1Mjc5Z1U1Nl91U1NuVnhCR3BwY0dONGJvSFN2QXRCYzlxMm5xOEhad3NkcDJtYWFmRU1CNUV6bFNtNDAtemxsTXd5bEpROXlwM3c?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
 ---
 

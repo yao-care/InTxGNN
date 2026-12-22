@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Hydroxyurea News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <li>sickle cell-hemoglobin E disease syndrome</li>
 <li>cervical adenosarcoma</li>
 <li>colon mucinous adenocarcinoma</li>
-<li>rectum mucinous adenocarcinoma</li>
+<li class="indication-matched">rectum mucinous adenocarcinoma<span class="indication-tag">📰 rectal cancer</span></li>
 <li>gallbladder mucinous adenocarcinoma</li>
 </ul></li>
 </ul>
@@ -39,6 +39,126 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 </div>
 
 ## Related News (50)
+
+### [Could TILs Help Reduce Chemotherapy in Early Triple-Negative Breast Cancer? - MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
+
+---
+
+### [Tumour Size Helps Estimate Rare High Nodal Burden in Early Breast Cancer](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
+
+---
+
+### [Triple-Negative Breast Cancer Has Poorest Outcomes in Colombia Cohort - Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQejhLcW5mTXVldmVSUjFXZk9ROWdsZU1sSl95V0wwM25sTFZ5SGlwNDRLYmttaDVQU2hKV1BoN0t6OGp4Y0xTT2pyNEJiRFFQX0FBUExNUER4UE1rQnA2bm1VWkc1NFNhQmdhZXcxNDJzMnZTQXN4dW5Edjc0eE9MZ3FlQjRneUFlc3hGbWFMWUNLX1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQejhLcW5mTXVldmVSUjFXZk9ROWdsZU1sSl95V0wwM25sTFZ5SGlwNDRLYmttaDVQU2hKV1BoN0t6OGp4Y0xTT2pyNEJiRFFQX0FBUExNUER4UE1rQnA2bm1VWkc1NFNhQmdhZXcxNDJzMnZTQXN4dW5Edjc0eE9MZ3FlQjRneUFlc3hGbWFMWUNLX1E?oc=5)
+
+---
+
+### [Age-associated differences in clinicopathological features of triple-negative breast cancer: implications for patient outcomes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SmlfbVBtb2EtSTRnQ29BejNISmt5SWVjaWo5LVYyVl9pVzV0YmFlNU1JdXJIQk9IWUJEUWJXTWctT1pHb29FaXZPZWhHM0JjRzJtWUV1alNiOXhQdG13?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SmlfbVBtb2EtSTRnQ29BejNISmt5SWVjaWo5LVYyVl9pVzV0YmFlNU1JdXJIQk9IWUJEUWJXTWctT1pHb29FaXZPZWhHM0JjRzJtWUV1alNiOXhQdG13?oc=5)
+
+---
+
+### [5 Takeaways on GLP-1 Agonists in Breast Cancer From SABCS 2026](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmJ4M04tMGg4cVlpZjZlY2U5Mmk4c3VxOFJhWUxCd3FEN1JqcmhZZTJMWGVncENNdjVkRFpiLVJlWnpQZW14eVZldXNId0E2VXcyNGo5SGJ3VF9mM3RKMmlDdGdKb1djQnRvbHNKdGN5dzlGTEFiRFFya1BwaThyRFV6dTVaUG9YbkdMcmc5LUw2U0pwWUxfamREd1FJdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmJ4M04tMGg4cVlpZjZlY2U5Mmk4c3VxOFJhWUxCd3FEN1JqcmhZZTJMWGVncENNdjVkRFpiLVJlWnpQZW14eVZldXNId0E2VXcyNGo5SGJ3VF9mM3RKMmlDdGdKb1djQnRvbHNKdGN5dzlGTEFiRFFya1BwaThyRFV6dTVaUG9YbkdMcmc5LUw2U0pwWUxfamREd1FJdw?oc=5)
+
+---
+
+### [RCSI researchers find possible block to metastatic breast cancer - IDA Ireland](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWZxeXJ6cG10T2xWQ0Ziakc5bGx0MnlpeUJWOVRacmdLV0pFekJqSGo1RUltRnlrVEpmbmJYYlN0MTdPSmR2d0UyU0thSHFyQnJ6SFI1Ty1SeEZKMUV0UDJFb01NeHM0aUJzajd4em0xcDR4YXVZYWdiUjlyOGVDTUtfQTdrclllNWhsZ2VjQlJFQkJuRFdma3JYakpmZDJQNVMxTVdoWTVaTEZCLTRRTnl3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [IDA Ireland](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWZxeXJ6cG10T2xWQ0Ziakc5bGx0MnlpeUJWOVRacmdLV0pFekJqSGo1RUltRnlrVEpmbmJYYlN0MTdPSmR2d0UyU0thSHFyQnJ6SFI1Ty1SeEZKMUV0UDJFb01NeHM0aUJzajd4em0xcDR4YXVZYWdiUjlyOGVDTUtfQTdrclllNWhsZ2VjQlJFQkJuRFdma3JYakpmZDJQNVMxTVdoWTVaTEZCLTRRTnl3?oc=5)
+
+---
+
+### [Shoulder Pain After Radiation Therapy for Breast Cancer: Why It Happens and Tips for Relief - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
+
+---
+
+### [Rectal Cancer Review Finds Strongest Response Signal in CD8 T Cells](https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2xkUTF4TTFpQ2xwMWJIYVhOVjQ0ZXgxbGFDcGN4THF2dDF4LThsWnpEYnFJM3JzNXRJUDFiZDVPdzM5cVBRV2VWZ01EMDFTLWU1UGJ1NUZXai1nYk1COFRKZDEwNWJ4UnQ1THh3UFhSSEFEZ1JtUHhJUG1XOFJrTlNZTFZiOXcxdFlLM3ltU2RNS3lrWFNn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
+
+<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2xkUTF4TTFpQ2xwMWJIYVhOVjQ0ZXgxbGFDcGN4THF2dDF4LThsWnpEYnFJM3JzNXRJUDFiZDVPdzM5cVBRV2VWZ01EMDFTLWU1UGJ1NUZXai1nYk1COFRKZDEwNWJ4UnQ1THh3UFhSSEFEZ1JtUHhJUG1XOFJrTlNZTFZiOXcxdFlLM3ltU2RNS3lrWFNn?oc=5)
+
+---
+
+### [T-DXd, ADCs and Trial Access in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
+
+---
+
+### [Melanoma Study Flags FAM46C as a Candidate Tumour Suppressor](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBVSklLUUZqdzRwak53NzFuMkZ2Z3JDNUgxRS1iazlpeEtBQ1U2QjlMVjNoY19uTkFfUTFvR0hyUjNaOGx4dk9xMzBIUzlqaXlSN1MwVTNvZldRWGQtc05zR1hyXzJmRVNVXy1MODdRRzAyVk1UV3h5MHJPWXJKOG8wZzR3c1EtUXlmU09n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tumour</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBVSklLUUZqdzRwak53NzFuMkZ2Z3JDNUgxRS1iazlpeEtBQ1U2QjlMVjNoY19uTkFfUTFvR0hyUjNaOGx4dk9xMzBIUzlqaXlSN1MwVTNvZldRWGQtc05zR1hyXzJmRVNVXy1MODdRRzAyVk1UV3h5MHJPWXJKOG8wZzR3c1EtUXlmU09n?oc=5)
+
+---
+
+### [FXYD3 Analysis Finds No Clear Breast Cancer Response Signal](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
+
+---
+
+### [Lab Study Links miR-489-3p to Reduced Aggressive Breast Cancer Cell Behaviors](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEdyVktJX2lLRmlER2JVdzhOWlIwQm11U0tfMlo0dTcxYjc0Z01NdDlGT3dBeHdDVlZHSUZ6M2NoUy1yUG9vUmJOYUpBeTg4NFMwSTNpSDR2QU5GT1Nrc21WZHZXU1k0QXhSTXk1ZXJYNERFeWxlSklfbWpJakd1b2R3WTZSWFlJRVVBU1NaNWF0MU1lMUsyTEYwbVpvMkd4SUJ6VA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEdyVktJX2lLRmlER2JVdzhOWlIwQm11U0tfMlo0dTcxYjc0Z01NdDlGT3dBeHdDVlZHSUZ6M2NoUy1yUG9vUmJOYUpBeTg4NFMwSTNpSDR2QU5GT1Nrc21WZHZXU1k0QXhSTXk1ZXJYNERFeWxlSklfbWpJakd1b2R3WTZSWFlJRVVBU1NaNWF0MU1lMUsyTEYwbVpvMkd4SUJ6VA?oc=5)
+
+---
 
 ### [Iron Deficiency in Women Extends Beyond Anemia, Review Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
 
@@ -417,126 +537,6 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZmNFN1RT
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
----
-
-### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
-
----
-
-### [US Adult Death Records Listing Melanoma Show Shifts in Death Locations](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb054QVZZVlpuY0ZfUWJ4QjdWdC1rcnd1Y19hMWJtaWZlbjMweHZJSWlGZnhIWFl0UHNicFZEYmhMaS0yWTdQT3Bic0tDQUc3RHpNOW0zamZWaDZRRlJmcnFpdEdYZFQ4c3VNaThmaVR1bWs1WFRjbENTSkJuTmlFVkFIRlVEMVVlV251YnVrWnhHNFhHLWp5bWVlWQ?oc=5)
-
----
-
-### [22-year-old woman with low blood pressure at hospital, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW9CN3d2WkcwS05JTld1NWxBcGkwWVQzT0t5ZWZSSTFQem1PVXYwNTRoT19yVWhJWWFJQjByTjNVc3lFU002aWpUQjc4SXNIcTVNUzVXYVFRNHNqRlBCZDZUbEpFLTZwd1hyQ2RqS1UxSW9vSGNkVUZGZ2ZxeVNIQ0ZSdXBNWGlqakEzeFJ6SmVrVERZTk9LNGhLZEhuTnpkblIwcDFudkVBbVZLdkU0LUNlNFpIWTFtUkJaclpOR0U2RWxk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “low blood” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW9CN3d2WkcwS05JTld1NWxBcGkwWVQzT0t5ZWZSSTFQem1PVXYwNTRoT19yVWhJWWFJQjByTjNVc3lFU002aWpUQjc4SXNIcTVNUzVXYVFRNHNqRlBCZDZUbEpFLTZwd1hyQ2RqS1UxSW9vSGNkVUZGZ2ZxeVNIQ0ZSdXBNWGlqakEzeFJ6SmVrVERZTk9LNGhLZEhuTnpkblIwcDFudkVBbVZLdkU0LUNlNFpIWTFtUkJaclpOR0U2RWxk?oc=5)
-
----
-
-### [New treatment at UW Health offers hope for patients with advanced melanoma - WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2VoalphX0VwRzY3MUhxTkdNZGlkck5WaDd5TkM4ZjZXYnhWRm13YWlnOXJzeW0xUW4zRTZ4RGtkZmQ1OG84QmlmMFNjYWczOWZOS0ppcVdZbk9mY1pSVFVxQUNLMHByU3o0a05xeng0OE5QV1AxXzh6bV9WSjI2NmZHMXh6TlZwWDVaeVotck1uYThlVTI2cTc2d2Zyakh4MWhZb3pxNXJ0U2dsdDJ4TGxR?oc=5) · [WMTV 15 NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa2pWX0Ffa1NnWXRmTENTSWFNWF9ZYTlQaHVYaVg0NWZSVDFPdW9Oc3k2ZldtTkhhbjlwUEhvNS0wWVNpT0szZk16NjNjQzFHWXpPUUlVeDdwYkpLSEpRZFlYX2lxVzE4UERSN1RtLXFQN0pUS1dwb1JJY0k5aUlkaEhJS25hc1czSkxaZTBDZmp4UWxXY0NXTXhMMk53TjNveUx3N0lJLUg3Z9IBvgFBVV95cUxQVVRsOExpbGNjMnktb3V4Zjk1LWRiMm9XbjZNRXF0ZE4wbnpIeEthUWkwNklZcy1wdnA4QVFOVExHUHhRSTJFTnExdXg1VHhISng3TjFzaUhfbDNmV0t2VW5GNzRMZlFIdHhXYlBQdmlzUG1QMVl5Z21CcW1xOTdvS3gtWEJqVGVfX2pSRmFJWHhWZEp3TlJQajlaS2RHMVBjX3BMVEFmNnhKNHJBbTF4REY2ZUhBWjBXa2d3SHB3?oc=5)
-
----
-
-### [Plymouth man becomes the world's first patient of new skin cancer treatment | News - Greatest Hits Radio (Devon)](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Rayo](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmcwMkx0WWdwNVVHODUyc010NndyMGRsaVB4dVQxX2V3QU9xSWpPbElSR0xHOEZUSGhJU2p0b0hnNXpyVV9oY0ZjaWE5SDdlV1lkNWlhdWtaek9nYWdaMG1teElVZFBvMXJraVhkT2k4V19DNnFJUm9GOXRPaXFiTS1ucVMtYzNuMTk1ZVhDWVduQndHY1E4SVZwMEg2QlhPU01CZ0xsSVBKVGJONmg2N25SRHNiUjAtQl81SDlZZWZZYmxW?oc=5)
-
----
-
-### [Early IV Iron Improves Anemia in Pregnancy, With Rupsa C. Boelig, MD](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “anemia” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVB4TnRZQXZ1Yl9uazhPeE5KSTV3T0RoMWctbnN0T1UtYmdfV2d0V0k4UXRNUENtZzdmZGM3OGtGc1Q1eDdaNEdjRkp5cFlIdjZrbUdZa3RTeE84dWcxbkhuZFVwQ3FocDBZTDZWa294TVdHVWpWdEItX0NmOGY4bzA1Q1dVa2YxMWRSMQ?oc=5)
-
----
-
-### [Melanoma in children is rare, but experts are seeing an uptick in diagnosis - Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
-
-2026-12-17 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFZoX3hNVWFlZ29od3dMaGU3eDZ4OWdSd1lIN0hETk5WS3lwQzl3SjE3UVF2clE0dVEwMkMxOW90aVh6bWlOUHJLY0VKWnJlVkx2aGlqTTBGajFpa3hYTC1CSUJEeENJcTdSbVZ5SnZYUmh1eXNNU0FjVlk3dzcwOGs2U2VkSUFDMzdPcEo1SFEyQkpSRWJYRjlrWHNqZ0pOS1l2R1dtRk1xV2Fq?oc=5)
-
----
-
-### [Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
-
----
-
-### [AI shows promise in advancing colorectal cancer screening, diagnosis, and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
-
----
-
-### [When HER2-Positive Breast Cancer Stops Behaving Like HER2-Positive Disease: A New Mechanism of Treatment Resistance](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening | Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
 
 ---
 

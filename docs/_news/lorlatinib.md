@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorlatinib. 9 predicted indications."
 permalink: /news/lorlatinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Lorlatinib News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Lorlatinib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Narjust Florez: Study Examines Lung Cancer Patterns Beyond Tobacco](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
+
+---
 
 ### [OSUCCC – James Research Identifies Genetic Deficiency Linked to Better Immunotherapy Response in NSCLC](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
 
@@ -323,6 +333,16 @@ Source: [Yale School of Medicine](https://news.google.com/rss/articles/CBMihgFBV
 
 ---
 
+### [Rockland County Legislature Issues Proclamation Reinforcing Importance of Lung Cancer Prevention - American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWd2QlpxdFhnU01NZ0xZUlcxc0pob01mVlNJbThTS1dFUzlFeWl2YjBPRGFka1lmLXFjZEhMeFBPRDMzWnlDVDZkdFA3UDVSWVRWU3FOWWs5V2JkOFJJMWtNRlpPc0w5V3JMNWdXZHZLcXl4NnhRZTI5U3RyaWFYNVpaZ3o?oc=5)
+
+---
+
 ### [Air pollution raises lung cancer risk: One in four cases not linked to smoking, say oncologists - Telegraph India](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbzBQNXJNclFHUGpuRWtDc1d0RW5JUFJibUhNcE13RVQyX3o1TEw2b3c0N19PMjlBTE9OM3lBSlltaFFuRzhURTg2bURzTFhDOWNlV0loeUQ0Tkk1LVIxUVBoM2FNRjlLRlVWc2YyNDdWTThJY2ZXZncxODRGcVFsVTFZV0QxZVk4WW80NjQ4QTg4ajlYdnRlcmVEY2w4RXgtVTQ2RUVFekpjcFBzWWw1Wjd5OE1GZkNCOFZmc2lFTFdiTC1RZ3lrUUt2ZkJZWldJWGJWcnFOMW5jd29kWU1aSDkyZUhvcG9YaWlTWkZYNkluMm_SAfgBQVVfeXFMTjNtck9ydVJENWE3RXM5QVRhU29yWFQxSGdtQ1Bwc3RNRWFIbnZPMFFlM3Jvd21RT3p4TnM5R0hiOUdGbllLNWdzTGpTYjcydVZRb3F3V0NWcDdGYXAzN3VsZl9kTUduZDV0YVBXcGJtNWFwWno5b21xV2JZLVBkeE1VYXlONl9oQjNnYWpqWGJkMENPcE5STlhORjV3YndUblhTS09TclIwdW1XYjExSl9FeHR2LUY0NUxKWFh4ZUVpZldOeEdXNnVhYlUzcmhDVGdtOFhwQTU1QTdkcW5mQ0NYRWFIYmFmbm15UjV0MWJDem84b2dwOHA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -520,26 +540,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1N
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [Grehlakshmi](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkJkQnNUdndvT0t6bnFJTGdUYW5INHN6R1VwZXVBSnZNM3g3YUpNbExBSU5oc2FTUERwdkRCakhycHR5Ny05VXRtZ0lWTDFMeUdwNklqX3ZycFR2S1htN3J3eUtqUHRKdkI0ajJLak5XY0pCSThPQVYxY3pxWEI3WmZzRDlhdEFhbk1nX3ZfZzQtUlp5NDFkdFYtUGhsaFBQWFRFUkp5V1NzNGhWX1pPWXQzSVZfT0ZYODZ0QnNhRi1RMTcxLVp1aUVR0gHKAUFVX3lxTE1mQmRCc1R2d29PS3pucUlMZ1Rhbkg0c3pHVXBldUFKdk0zeDdhSk1sTEFJTmhzYVNQRHB2REJqSHJwdHk3LTlVdG1nSVZMMUx5R3A2SWpfdnJwVHZLWG03cnd5S2pQdEp2QjRqMktqTldjSkJJOE9BVjFjenFYQjdaZnNEOWF0QWFuTWdfdl9nNC1SWnk0MWR0Vi1QaGxoUFBYVEVSSnlXU3M0aFZfWk9ZdDNJVl9PRlg4NnRCc2FGLVExNzEtWnVpRVE?oc=5)
-
----
-
-### [Lung Cancer Screening Adds Workload but Builds Expertise](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGtibWJKYW1FeFdKNWNmdUJyb2s5X2xEVm9wZEVnWnNsaUROS2RNemIzZG8yUU5ESHlyUFB5U1JEYzVzVXVnNmwzMTlOQVp4M2hSMm1mR1gwTzVKSTYzOU1XZEI0VzZVLXV1d3NoUEV1Q2k1S1lDNjBuWjhoc3FoM0ZWUGxDX25aaTVzdGNGVXZGWWU2M0llY0pYdWd1TllZ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGtibWJKYW1FeFdKNWNmdUJyb2s5X2xEVm9wZEVnWnNsaUROS2RNemIzZG8yUU5ESHlyUFB5U1JEYzVzVXVnNmwzMTlOQVp4M2hSMm1mR1gwTzVKSTYzOU1XZEI0VzZVLXV1d3NoUEV1Q2k1S1lDNjBuWjhoc3FoM0ZWUGxDX25aaTVzdGNGVXZGWWU2M0llY0pYdWd1TllZ?oc=5)
-
----
-
-### [Covid-19 mRNA vaccines may improve lung cancer treatment outcomes, new study finds - India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwREtYTXF0RWpFYnlzNzk5ODdNcWhSdnVLNnhnbkVrcTQ4ZDdxS1NBOHVyaUFhbG5od3VESG1mSFczZ05JYlhELW5iVDRYM3J3czF2S29hTU4zTzNlWFQwMDJVQU5Qak9Va0lFMXR1UGJPUlFNbGpPd1FnODRxdEtpbFkwZm0xVHlNU2ZjRHMzX0hMeXpzWWhaS0dzWnZKQVo1SVVpYXRxWUx2NFVyLVdsS0dFdEhiWmxkblVMZXBTUmNkbnI0dUpWdExXT2drXy10Vnd30gHbAUFVX3lxTFAyM1RDbUJSUGhjb2JtZExFTFgtTVM4UWhHRFZNS2g5X1duOUdLM2hZNG5uVDZoa1h6MUhScUxDR3l0NmlNckVjQW10YkQxMExGbS02LUs4RDhXdTRfaUVRLWZXQ19LX252aE9YaXpqZ0xuUjFQUUN5ZzY5S2FieVRRRFBob0Y0ZjFTOUFXWGRWWkFTRmd2ZkE4NjRvOHpNU21LdU43TXltZ3ZZNmxDQVpCaWRZUlhiaTNCcm9od241ZGpqdFcyOVVLTXFTdnFxMU4yZVpGTkx0anZJQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlFwREtYTXF0RWpFYnlzNzk5ODdNcWhSdnVLNnhnbkVrcTQ4ZDdxS1NBOHVyaUFhbG5od3VESG1mSFczZ05JYlhELW5iVDRYM3J3czF2S29hTU4zTzNlWFQwMDJVQU5Qak9Va0lFMXR1UGJPUlFNbGpPd1FnODRxdEtpbFkwZm0xVHlNU2ZjRHMzX0hMeXpzWWhaS0dzWnZKQVo1SVVpYXRxWUx2NFVyLVdsS0dFdEhiWmxkblVMZXBTUmNkbnI0dUpWdExXT2drXy10Vnd30gHbAUFVX3lxTFAyM1RDbUJSUGhjb2JtZExFTFgtTVM4UWhHRFZNS2g5X1duOUdLM2hZNG5uVDZoa1h6MUhScUxDR3l0NmlNckVjQW10YkQxMExGbS02LUs4RDhXdTRfaUVRLWZXQ19LX252aE9YaXpqZ0xuUjFQUUN5ZzY5S2FieVRRRFBob0Y0ZjFTOUFXWGRWWkFTRmd2ZkE4NjRvOHpNU21LdU43TXltZ3ZZNmxDQVpCaWRZUlhiaTNCcm9od241ZGpqdFcyOVVLTXFTdnFxMU4yZVpGTkx0anZJQQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Favipiravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>18 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
+
+---
+
+### [Higher Maternal Vaccine Dose Boosts Immunity to Influenza in Infants](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQktXWFdiS05QOS1lUTFIOF8xVHBhcW9IT1hISnhVa2NwdTRQV1ozY1lWVTBfaUxPRGMxWmVvU1U3UmlFNHVpc1VZNXNhb3E5emZ6VExqMjRmaXMzZ29hS2xhQWlFb3ZZeHlTaGg5eElkeWs1MlYxUkRZODlDRDVjc0Q0d1R0YjRBZFlRQmVOTndaWWFiaFI0ZFA2RmI2TnNQOG9zVlJ5UlpMdk54REx0ZDlDTzZ3dXdFVU5seA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQktXWFdiS05QOS1lUTFIOF8xVHBhcW9IT1hISnhVa2NwdTRQV1ozY1lWVTBfaUxPRGMxWmVvU1U3UmlFNHVpc1VZNXNhb3E5emZ6VExqMjRmaXMzZ29hS2xhQWlFb3ZZeHlTaGg5eElkeWs1MlYxUkRZODlDRDVjc0Q0d1R0YjRBZFlRQmVOTndaWWFiaFI0ZFA2RmI2TnNQOG9zVlJ5UlpMdk54REx0ZDlDTzZ3dXdFVU5seA?oc=5)
+
+---
 
 ### [Influenza, COVID-19 infections cannot be linked directly to concert – MOH - The Malaysian Reserve](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2UyRG9hanozanB6UDF2dFAxcDBuanlwS1h6cnFIRl9FQWRnc2VNWkFDMDhxMmJIdVE2ZlBLMmhDNWFudlpqRkFtMUtLUE14QzBsLUlkOHZRTGFJdTFsSXJFQndhRGoyTklGM1lLZnBfdVpMV3BGRWRvdnM5eGhJaWdDaHN0d0ltSTRRZUZyUkJ6Ri1yVG1MaS1wWmlnVHFqZnE2ak5nTHFJSTdEejN3QmIta2s?oc=5)
 
@@ -84,6 +104,16 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Northeast Radio SD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWV1Zy1iZ3l6RWRJNnF4NFpyN2UxTTlBS0JyWC1rc0hleEcwQi1EUUlxYjJWZVRyczFxcDRCWmlwV1gxeU41bGcyR2RDUzViWk9TeXRvV21ULWkyX2NSNDNiQkttdktaZEl5NEFPMGVXajNKSVRXOElaRURLN2lubGYxaG9WaE1SOUNJelRPcWRzT0NCQWRlMUdEN2ZndjIwamg0Slh1eUo0MjV1RHN6dVlLT1ViUmdOYklKemRrcUFsVTVmTzRxRXFfa0VGZnotSnpZTw?oc=5)
+
+---
+
+### [What’s New With Avian Flu](https://news.google.com/rss/articles/CBMieEFVX3lxTE9aU3RUX2ZGbmFvSE9GQmUwcGxGc3lObU9ENFk4UXIwam9LOXJTRzNpUnRJLVItRHhLdEZDSjNuSVpqYTFpZlR1T2Y2eVhmaW1kaVh2X0JwenE2WE90aE5aY3lsYTBLQ3BXUnBPckhzVGdZT09TTVpfRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMieEFVX3lxTE9aU3RUX2ZGbmFvSE9GQmUwcGxGc3lObU9ENFk4UXIwam9LOXJTRzNpUnRJLVItRHhLdEZDSjNuSVpqYTFpZlR1T2Y2eVhmaW1kaVh2X0JwenE2WE90aE5aY3lsYTBLQ3BXUnBPckhzVGdZT09TTVpfRQ?oc=5)
 
 ---
 

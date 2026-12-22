@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Thiopental News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Thiopental?">
-<strong>Thiopental</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
+<strong>Thiopental</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [NADA India teaches schoolchildren the difference between doping and substance abuse at KIYG](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+2026-12-21 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [EdexLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+---
+
+### [Odisha Govt Directs Schools To Become Substance Abuse-Free By December 31 - Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+---
+
+### [Babcock VC urges national action against drug abuse, unveils measures to support students - Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+---
+
+### [Ward 44 takes stand against drug abuse through church music festival](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → predicted indication “substance abuse/dependence” (L5)</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+---
 
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 

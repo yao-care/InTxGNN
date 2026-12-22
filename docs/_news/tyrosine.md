@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
-<li>traumatic glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
 <li>aqueous misdirection</li>
 <li>neovascular glaucoma</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Rangers' Yegor Sidorov: Pots pair with new team - CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWRmRFIweHp6a25seDlQXzJ3WmlBRmk4ZUM3WDBTLXhfT0NaU2NnSThveE5SZERGSnRwaHhzQVJYMnRDSXhRQnc1Z1ZLclNFWWY0NmZJcEZuN1hjWjRUR1Q1bDBTRXljNjB2d3Z6MWVUUHdzWjlCaE9OOWRUWUphYVN0bG43cFhsUlc2SlhSRENFUk5DNDVB?oc=5)
 
@@ -221,6 +221,16 @@ Source: [CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGY5SG
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [CBS Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3JpczFSbFlqcmdhdG5uRWhPcDNfTWFVdkE5UDg3NUdRRHhYTk92dkJNRGl5b2RCQVlvbXZpNnREanhORDJQVm1NNVVMc0tsb080WGw3VWI5UGFNYVhSY1ZEVXJvVHE3UDBMMTR3d1kxTjBLalViRlZKUE55d3JBaVdjSVN2WFpQTnNmYk8wSFkyVUphREJUWg?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
 ---
 

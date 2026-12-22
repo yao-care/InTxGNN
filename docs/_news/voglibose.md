@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voglibose. 9 predicted indications."
 permalink: /news/voglibose/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Voglibose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Voglibose?">
-<strong>Voglibose</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Voglibose</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Voglibose with the latest he
 <p><a href="{{ '/drugs/voglibose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (25)
+
+### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
+
+---
+
+### [Sana Biotechnology Soars 29% on FDA Clearance for Type 1 Diabetes Trial: CEO Targets “A Functional Cure”](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHlGYWE2Rmk1NndLWG1SaFltRl9hSXU0dWJWaWpWTHBpVnAtNWlhcHlmSjQ3TzQ1QzcySV9oTnlDenNiWUVRR3pTX0xOc0NRSnlvSi1mbXBWT0NJUW5peEUzLXRPNDZ1RTdkN0Fudm82cDJ4NXFaM3cyelN0MTZCWDlVeE5nU1ZvVWUxcXptNVNDdXctdXJXUk1GZHRHc0xUZ0Q1bDk0LUpReWx6WGxfM0pOdUNaRzVWWk9rd0ZqcTVfdUdsT2c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHlGYWE2Rmk1NndLWG1SaFltRl9hSXU0dWJWaWpWTHBpVnAtNWlhcHlmSjQ3TzQ1QzcySV9oTnlDenNiWUVRR3pTX0xOc0NRSnlvSi1mbXBWT0NJUW5peEUzLXRPNDZ1RTdkN0Fudm82cDJ4NXFaM3cyelN0MTZCWDlVeE5nU1ZvVWUxcXptNVNDdXctdXJXUk1GZHRHc0xUZ0Q1bDk0LUpReWx6WGxfM0pOdUNaRzVWWk9rd0ZqcTVfdUdsT2c?oc=5)
+
+---
+
+### [Type 1 diabetes cure could be possible within years, Israeli expert says - The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYklrWFRWeTc2VG5jMDNBV0VsQjlrM2ViUHdLdlRDMndLRzdNLW5YSTE5TDlyLVJYUGNiMURCLS1udmZENW00S3RwRVROM1BveExwMU1mcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYklrWFRWeTc2VG5jMDNBV0VsQjlrM2ViUHdLdlRDMndLRzdNLW5YSTE5TDlyLVJYUGNiMURCLS1udmZENW00S3RwRVROM1BveExwMU1mcw?oc=5)
+
+---
+
+### [First Patient Gets Experimental Gene Therapy for Type 1 Diabetes That Uses Muscle to Control Blood Sugar - International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
+
+---
+
+### [Monash spinout Lorikeet raises $1.3M to develop type 1 diabetes drug](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXp3ellEanJfcTBqSEFvYWhyN0U5VTBzazBjTFcteFhlaE5DNWtqSDM5c2V0RU9zaWNyQVdvZV83TGx1YzY2X0FoY3dsRzZsM0xwQzJSMEltSmoxb3JzS0VlVE9zREcyMUtwdFU4LW02VWlZaExsRGQ2OFlqczM3YnNON2h6b1UtWHZrZDFZWENEbVpvQlpjSnFXaHA1R252MWJ3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXp3ellEanJfcTBqSEFvYWhyN0U5VTBzazBjTFcteFhlaE5DNWtqSDM5c2V0RU9zaWNyQVdvZV83TGx1YzY2X0FoY3dsRzZsM0xwQzJSMEltSmoxb3JzS0VlVE9zREcyMUtwdFU4LW02VWlZaExsRGQ2OFlqczM3YnNON2h6b1UtWHZrZDFZWENEbVpvQlpjSnFXaHA1R252MWJ3?oc=5)
+
+---
+
+### [Romeo Miller Gets Candid About His Daughter’s Type 1 Diabetes Diagnosis and the Fitness Goal He’s Set for 2027](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2p2YkU4cXVaaWMwS245U0hGRERfbmpHN0dma3BnZWRBbUJXUl9FbW1PX0J5enFrM0x0c2Y0Q3BYYXdHdHYzbTlWY0FCSERPSjdpWmNsQXFZaGE1Vl8xQWpKX0FfM05FaFkxY3ZTWXNZdEtIYzdrZWlQT3F0WEtaZlg0MTcxRV9XX3EtbW90TjBMOWpad2F5bnBZa050cGZMdjRlc244ek91VmgyNEJ1UzFFZHg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2p2YkU4cXVaaWMwS245U0hGRERfbmpHN0dma3BnZWRBbUJXUl9FbW1PX0J5enFrM0x0c2Y0Q3BYYXdHdHYzbTlWY0FCSERPSjdpWmNsQXFZaGE1Vl8xQWpKX0FfM05FaFkxY3ZTWXNZdEtIYzdrZWlQT3F0WEtaZlg0MTcxRV9XX3EtbW90TjBMOWpad2F5bnBZa050cGZMdjRlc244ek91VmgyNEJ1UzFFZHg?oc=5)
+
+---
+
+### [Diabetes Management Self-Efficacy Among Caregivers of Children and Adolescents With Type 1 Diabetes: Findings From a Tertiary Care Center in North India](https://news.google.com/rss/articles/CBMimgJBVV95cUxNY3BpZlVPMEVXNDU3MTNRR3M3Sm1vdHBWckRfY2FfMUpqXzFtQWp1ekkxczNlWGk1REx0dEZIQ0hMU0VxeHNiNGIxazAzbmFzNnUzSU93XzdfTUpKLWRZTExCOUhkenJqYjVsRnNDTFowLTYzUVFaZFlpaG1NLVd0VThSMTBCVWdFenBvUlk1NzMtT3pWYjJyWXRzV29HODNxY1RBdWpSa2ZONkE0bHFONlpjVndXWWFpdEdaaTFsQmM1cWFfVF9SSWluVk9MbmhhSEN1SThpeWNzQjh5X1ZUOWlwQlVaZmlZenYwWEtyVHV5QnFFNlliWXpXNmlpcnVPMC1MSk43enBkWVRCSTV3cUdMbGswSzRGUkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxNY3BpZlVPMEVXNDU3MTNRR3M3Sm1vdHBWckRfY2FfMUpqXzFtQWp1ekkxczNlWGk1REx0dEZIQ0hMU0VxeHNiNGIxazAzbmFzNnUzSU93XzdfTUpKLWRZTExCOUhkenJqYjVsRnNDTFowLTYzUVFaZFlpaG1NLVd0VThSMTBCVWdFenBvUlk1NzMtT3pWYjJyWXRzV29HODNxY1RBdWpSa2ZONkE0bHFONlpjVndXWWFpdEdaaTFsQmM1cWFfVF9SSWluVk9MbmhhSEN1SThpeWNzQjh5X1ZUOWlwQlVaZmlZenYwWEtyVHV5QnFFNlliWXpXNmlpcnVPMC1MSk43enBkWVRCSTV3cUdMbGswSzRGUkE?oc=5)
+
+---
+
+### [Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBYYjJHQ3F2VHY2b0Z0bDJHMm1RYkhXTlZWaGhGQTFHU2Vibm42ZXFLNFB5V0xEa0NQUnUxY0xLd2o5NXAzTV9xdWFDNElJQmJaVkFZOENaMl8yakEwejZadGdkSDNxUTNvMmtneFQwNGJMZWNtOVVEWlBsUFREZ1hBOUxUM2kwMW1sckxtNk15RlltUzNGRDVUSTM1NXREQWJ1UkJCdldFZEVnVW9kVmlLVUMyOGhudE5OOW1pa0FINWJrdFhKejlYNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBYYjJHQ3F2VHY2b0Z0bDJHMm1RYkhXTlZWaGhGQTFHU2Vibm42ZXFLNFB5V0xEa0NQUnUxY0xLd2o5NXAzTV9xdWFDNElJQmJaVkFZOENaMl8yakEwejZadGdkSDNxUTNvMmtneFQwNGJMZWNtOVVEWlBsUFREZ1hBOUxUM2kwMW1sckxtNk15RlltUzNGRDVUSTM1NXREQWJ1UkJCdldFZEVnVW9kVmlLVUMyOGhudE5OOW1pa0FINWJrdFhKejlYNA?oc=5)
+
+---
 
 ### [First patient gets gene therapy that could help muscle cells regulate blood sugar](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
 

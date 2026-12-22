@@ -3,9 +3,9 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 34 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 36 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [When Should PSA Screening Start in Men with a Family History of Prostate Cancer? - NEJM Clinician](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYXU1dmsza2xSSzV5SUhNaWRPSjhIZEZoNS1WeFpnYVI1SVZLUjZyQ0ZlanJYMnBBbkliTERGUkVjZkx1QTJWSzFIWjdHYVpYblE?oc=5)
+
+2026-12-21
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYXU1dmsza2xSSzV5SUhNaWRPSjhIZEZoNS1WeFpnYVI1SVZLUjZyQ0ZlanJYMnBBbkliTERGUkVjZkx1QTJWSzFIWjdHYVpYblE?oc=5)
+
+---
+
+### [Hidden genetic switches reveal new tumor suppressor genes in prostate cancer - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWVWcE1mVVNqbWZNUW9LWlBHZ2prUnZyejB0elN1bVhrYVhiNENyeVI2bmlQTmNUT09XQVQtbE1TT2xLQlBIM0ZjQUF1V3RfS25NMjI1YkRwMGFOeTdWeVd1NHlsM291a01FVnhTYUJMWFNVM09nQi1EdnViRDFURnRZMWk0YzA5SEE?oc=5)
+
+2026-12-21
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWVWcE1mVVNqbWZNUW9LWlBHZ2prUnZyejB0elN1bVhrYVhiNENyeVI2bmlQTmNUT09XQVQtbE1TT2xLQlBIM0ZjQUF1V3RfS25NMjI1YkRwMGFOeTdWeVd1NHlsM291a01FVnhTYUJMWFNVM09nQi1EdnViRDFURnRZMWk0YzA5SEE?oc=5)
+
+---
 
 ### [New cancer-fighting advances theranostics](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
 

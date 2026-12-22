@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pregabalin. 6 predicted indications."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Pregabalin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Pregabalin?">
-<strong>Pregabalin</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Pregabalin</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
 <li>inclusion body myositis</li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Aaron Wiggins out for at least 10 games with Achilles tendinitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONE9GWk1yY0g3QW95V2RLZU81NVlCNmZmcG5xTklKSkpiaGE5Q3ZOVFUzY3BCM0V1Tjd6WjhxNm9FVTRCN1F1S0M3MEtuMUdpQ2M1RDF6LVJtMnlPOXItRzltNXU2VW5oQ0xTN0x4b0d2R2VLczJ0TFJaOHQwNUpjSEJHOHZQLUdsejZrOElpYktGUEMwQzVfYW1xcXJrYVFVRWN1YjdSMEhNai10TUNrdEh3Szg4TmhMUFVNaVVwWDdsbFo4ODBpVlpKMWZXLVpZZEU5b1pQYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONE9GWk1yY0g3QW95V2RLZU81NVlCNmZmcG5xTklKSkpiaGE5Q3ZOVFUzY3BCM0V1Tjd6WjhxNm9FVTRCN1F1S0M3MEtuMUdpQ2M1RDF6LVJtMnlPOXItRzltNXU2VW5oQ0xTN0x4b0d2R2VLczJ0TFJaOHQwNUpjSEJHOHZQLUdsejZrOElpYktGUEMwQzVfYW1xcXJrYVFVRWN1YjdSMEhNai10TUNrdEh3Szg4TmhMUFVNaVVwWDdsbFo4ODBpVlpKMWZXLVpZZEU5b1pQYw?oc=5)
+
+---
 
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 
@@ -47,6 +57,36 @@ This page combines the AI-predicted indications for Pregabalin with the latest h
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
+
+---
+
+### [49ers WR Mike Evans Has Achilles Tendinitis In Both Ankles - BVM Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGlDMXUtM2RiUWJ5UkxGQlZlZDVLb1pOb2R2RTdMSVZsS2s4OWZEZnJQLXc4SEZ3cWtsZHFaZndYZEtiZGdfSVdvUG5ta1RNSVhIUFFLRVVZbDdMVGZZM3hXck1BWVotZWlvWklQNy1ycW1JSTkxdGNlR212MmNWYkEyZUlReXJQY2J1MmJySDBkYmhodTAw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGlDMXUtM2RiUWJ5UkxGQlZlZDVLb1pOb2R2RTdMSVZsS2s4OWZEZnJQLXc4SEZ3cWtsZHFaZndYZEtiZGdfSVdvUG5ta1RNSVhIUFFLRVVZbDdMVGZZM3hXck1BWVotZWlvWklQNy1ycW1JSTkxdGNlR212MmNWYkEyZUlReXJQY2J1MmJySDBkYmhodTAw?oc=5) · [NFLTradeRumors.co](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNklLZjhDWEhTT2lDRTV6eXNUZzdsQ3lOWVlHYzZtWV9POUdiUkh3T0NnWE4wQTVHdHVWTzkyTFFSdUlPZS1EQ1NiQTlocDhZcW5hdHdsd0tOaVdVSlN2M3dhT3ZGVXJralllUktmNzZGVmNmS2lKRm1DdExLZWNSNjg0bmFaeHBlMW5GYVJ3?oc=5)
+
+---
+
+### [Aaron Wiggins Out At Least 10-14 Days With Achilles Tendinitis - Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
+
+---
+
+### [Aaron Wiggins out for at least 10 games with Achilles tendinitis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorcaserin. 4 predicted indications."
 permalink: /news/lorcaserin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Lorcaserin News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Correction: Influence of Lactobacillus plantarum on anthropometric and inflammatory parameters in obesity: a GRADE-assessed systematic review and meta-analysis of randomized controlled trials](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLURXT1gwcjVVd0xpR1plcDJ6T0NwV2gtMjdjQ3VxV2R5TVJYZUo4dmlQbHZhR01oSUdLbXAtamhFNi1tSjJZdWV4LWNoT3ZjYUZfdEJ5TEc2ZVBrU0t3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLURXT1gwcjVVd0xpR1plcDJ6T0NwV2gtMjdjQ3VxV2R5TVJYZUo4dmlQbHZhR01oSUdLbXAtamhFNi1tSjJZdWV4LWNoT3ZjYUZfdEJ5TEc2ZVBrU0t3?oc=5)
+
+---
 
 ### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
 
@@ -100,7 +110,7 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc0pkRUl
 
 ### [Obesity Linked to Common Form of Stomach Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0RoazBPTlBXOUJPYlNxZ3pPVnFraWl3Zm9JVUtubUhoM1B2SUl5bzFNd295SnlqeS1wNDVsWmwzUExadnV6V3dxZFM5Zk9jVW1Bc05QX2xhTG1IaS0zdVlvMGhEcExHb2pUOHgwUk1ycjFGYlVqTk1pazZaRXZEZzVvSGJtc3N2TWQwS094T25BbFpxa0JPOHNuTl9oM2E1dXNDbVk3TTJsdw?oc=5)
 
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
@@ -525,16 +535,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVl
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
-
----
-
-### [GLP-1s Linked to Cardiac Recovery in HFrEF With Obesity](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJxek1WNWZQV1I3TUh1MFdTbzZZM3h1M1lBRklwZnc4NzRfa2lMeDd0MllfM1dwQkdwRlZ1VTRlNFZVUU9SZktrOUl5MDM2bkR4QjdYTGo2MFVFUFgwSm1JZm9idzNPeWhhdy1SeTI4T3EweXFfVlk1dGtjSUp3dUlfeGFSU0F2Q0Mya2kxMVRSQ2pXcVF3?oc=5)
-
-2026-11-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUlBenJxek1WNWZQV1I3TUh1MFdTbzZZM3h1M1lBRklwZnc4NzRfa2lMeDd0MllfM1dwQkdwRlZ1VTRlNFZVUU9SZktrOUl5MDM2bkR4QjdYTGo2MFVFUFgwSm1JZm9idzNPeWhhdy1SeTI4T3EweXFfVlk1dGtjSUp3dUlfeGFSU0F2Q0Mya2kxMVRSQ2pXcVF3?oc=5)
 
 ---
 

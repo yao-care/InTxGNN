@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
-<li>lingual-facial-buccal dyskinesia</li>
+<li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>chronic tic disorder</li>
 <li>continuous spikes and waves during sleep</li>
 <li>benign shuddering attacks</li>
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (21)
+
+### [NADA India teaches schoolchildren the difference between doping and substance abuse at KIYG](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+2026-12-21 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → original (approved) indication</span>
+
+Source: [EdexLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
+
+---
+
+### [Odisha Govt Directs Schools To Become Substance Abuse-Free By December 31 - Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">substance abuse</span>
+
+<span class="news-basis">Link: “substance abuse” → original (approved) indication</span>
+
+Source: [Ommcom News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2pBeXhxS2VuYThFNEhUSkJzazk3WTB5Znp1MlhzSkNEeFAwV3F2c3NmNGF0Wlc4N1ZSeHhXaktYeDFUTjBHYXUwdG5PMjE5dGhrNTZYdjN0VHpsS0tuaHlvQThVX1E3UDJOUlEyYTZNRHVQRGVfUVpaSThZbHN5NXJxS21ESGNFSE5xdmRqVmEwZU4tRFExNFZUZ1BXV3FVSVRiNHdvRHFSMkFrenc?oc=5)
+
+---
+
+### [Babcock VC urges national action against drug abuse, unveils measures to support students - Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → original (approved) indication</span>
+
+Source: [Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDVLblc4azhsZjlKWFN1c25tS3hkZGQxMFBjdmlOUWFOUGFySllILW8zT3BPVWpvTE94Zi1abHYyQkluZ19tSU5nTFUxWTl6eW5MN0pPV2VFRHBZS2pIYllTekZaZHpHNlRwRzlIRWpzT3pKRWJoT2RuQ2dwOTMySm5LeUktN1d6dFpfdU1zbnBJdC0tbFZubHBnMS1TMjJCT3BudGwzUFpFWVRpWmQ5U2Rid1ROTXpmQjJRQnktbFBMQ0nSAcgBQVVfeXFMTmJVcnZ3R3ZTbV9FSC1kX3M0a1JmTlZwSVdzby1CWTJyM094Z1JtLVpBZmJGU3VYNDd0a2g3Sk1uazZLZmZFM3BJVmJBUFU2VW5JSk1RN3AyY0YxS3VNZmtuYVEzcG03ZllHSWw2WGlrcTNlS05OdGI1cllfLTdIR2J6U3RyQURlWTdhQXdiMGdLLUFNV0prVnNzaGFHaDEyTXVmclo0d3FVVl81NENkUFpUbW5qaW55TVhONkdydWE3ZnlYcFVOZmo?oc=5)
+
+---
+
+### [Ward 44 takes stand against drug abuse through church music festival](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">drug abuse</span>
+
+<span class="news-basis">Link: “drug abuse” → original (approved) indication</span>
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
+
+---
+
+### [Tardive Dyskinesia Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+---
 
 ### [Urine tests may guide porphyria treatment during pregnancy - Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
 
@@ -47,6 +97,46 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
 
 Source: [Porphyria News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1NIajVBTlYwU0RkYTlSS3dBYW1aVlJfekN2ZENKU1dhWWsycjEzQW1pY1FSTnN0VEhXTmo0dmxLYmItMGk0X3BTNkJUUWw3WndrTjFZUG9iSEdGZUhubFBHRTVxb2J2bktsMktNUEQzNzdUbzNJS1Y4X19wN3NVTi0xQzlRQQ?oc=5)
+
+---
+
+### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+---
+
+### [Closing Gaps in Tardive Dyskinesia Screening and Risk Assessment - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+---
+
+### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+---
+
+### [Choosing and Accessing VMAT2 Inhibitors for Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
 
 ---
 

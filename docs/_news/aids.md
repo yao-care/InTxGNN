@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # aids News
@@ -48,6 +48,14 @@ This page brings together the latest health news about “aids” and lists the 
 </div>
 
 ## Related News (50)
+
+### [TheBodyPro | Top 10 HIV clinical developments of 2026 - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExEMll6MmdwaVdQeW5FcnNoWXg0OFNoY1liajhORWxRTWVlNnpFVEtzUVJ6Tm5Rb1RXM3pYRmVjc0g5NS1DUzI1ZTVaNXdSM2lSTlYxWl95cFRGeUdHNVdHNWo4cG8zMUNNeklLVUo5RW1hWWFWWEU3ZEJZM0Y0N013bjFyTzlocXc?oc=5)
+
+2026-12-20
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExEMll6MmdwaVdQeW5FcnNoWXg0OFNoY1liajhORWxRTWVlNnpFVEtzUVJ6Tm5Rb1RXM3pYRmVjc0g5NS1DUzI1ZTVaNXdSM2lSTlYxWl95cFRGeUdHNVdHNWo4cG8zMUNNeklLVUo5RW1hWWFWWEU3ZEJZM0Y0N013bjFyTzlocXc?oc=5)
+
+---
 
 ### [Proactive prevention and control of infectious diseases and HIV/AIDS.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd05yNU9lV0VKLU04WWMxTkRYUGFVQ2gwSjJMdHMtMHBlWUI2WmRidEp2Z3RNMF8xVlhlakEzOWRGZlBlYUxzQV9Pb0NtVy13eFBnREx4WlBFSlpOVzhLUnlYZlg2TmN5U1MxSmVQYm9DNW5YNG9ETmNQcE5ha08tcXdn?oc=5)
 
@@ -438,14 +446,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZ
 2026-12-01
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [World AIDS Day 2026: India Has Free HIV Treatment. Why Do Patients Still Reach Hospitals Late?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
-2026-12-01
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
 
 ---
 
