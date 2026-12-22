@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 
 ## Related News (50)
 
+### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+---
+
+### [Get help for joint pain](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+2026-12-21 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+---
+
+### [Antibiotic used for tuberculosis and leprosy in ‘limited supply’, DHSC announces - The Pharmacist](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUVSYm5NcjdBSUlnV01nU1VaMXJmczdjempOT1FObElZRmFlczBFazBfNWQtOGRjVW5sSkJpVjFuZHdObDk2NTRpZG4wUW9zbWRISlRIQXY2b1dtbXdVVmtfeUFzQkJHdFR4R3dUZEJ4SE8yQWgtejFmTWZjbkhRZFRsYm0wYWhzbUdvd2E5SnBIbnNOdkczaWZwNmdheTktSVZvelEwS3c5RVhpTUotTWNtY2VYbDh5MGFsdFpmZHhtLWlKYjNXOTdyZkVobHd4czR1dFpmdUN5WGd5dWtuRw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUVSYm5NcjdBSUlnV01nU1VaMXJmczdjempOT1FObElZRmFlczBFazBfNWQtOGRjVW5sSkJpVjFuZHdObDk2NTRpZG4wUW9zbWRISlRIQXY2b1dtbXdVVmtfeUFzQkJHdFR4R3dUZEJ4SE8yQWgtejFmTWZjbkhRZFRsYm0wYWhzbUdvd2E5SnBIbnNOdkczaWZwNmdheTktSVZvelEwS3c5RVhpTUotTWNtY2VYbDh5MGFsdFpmZHhtLWlKYjNXOTdyZkVobHd4czR1dFpmdUN5WGd5dWtuRw?oc=5)
+
+---
+
 ### [FDA finalizes guidances aimed at reducing risk of TB transmission and sepsis risk through donated human cells and tissues](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
 
 2026-12-21 <span class="news-indication-tag">tuberculosis</span>
@@ -111,6 +141,16 @@ Source: [The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95c
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
+
+---
+
+### [Respiratory tuberculosis cases among children more than double in Kharkiv region, Ukraine](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWg1VHQzSlVNbmFJMXBKc0dZcmZMcDFVcll4M0VhdWIySW94QjRkLWRPU0RSU3dxWGFwRzJDYTRNTGtONThsUEFoRnl1SlQtUHl4dnFIS3gyc1hveXBzZGl1Wmo2d3R6aW54djNVMjlyeWE5SkFMVVZ6ODBWdUFEMS02ZUNRSFpZalZyV21FZHR1cGN5THBzM002OTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Beaconbio.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWg1VHQzSlVNbmFJMXBKc0dZcmZMcDFVcll4M0VhdWIySW94QjRkLWRPU0RSU3dxWGFwRzJDYTRNTGtONThsUEFoRnl1SlQtUHl4dnFIS3gyc1hveXBzZGl1Wmo2d3R6aW54djNVMjlyeWE5SkFMVVZ6ODBWdUFEMS02ZUNRSFpZalZyV21FZHR1cGN5THBzM002OTQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IM25
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
-
----
-
-### [India reaffirms commitment to equitable access to next-generation TB vaccines at global summit - News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHpacEZWZTFuWjlYVUZqSXdhSXF5R0M3cENCZHVXMU9pMjJwSkR4dFNnOWdZUmN4THJ1LXNIVW9ISTNwYTc0VlFQOGs0WGJJOW1pRm84Nkh0MmxTdjNBQmp6SU13aFpEVVctUTBEVGNMZlhJMElSOXVSZENPWTd5Mm1UM19JZnB5OFRmOFVGTWxVdE5hYjhlSnJRSVdKcXZrMGtBQ0RsV01pTGZ5NjZpNTZiVlY3bW9NZjNCZg?oc=5)
-
----
-
-### [India reaffirms commitment to equitable access to next-generation TB vaccines - Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
-
-2026-12-08 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Press Information Bureau](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdGNIZEpkRGNRbHBfdXlfWjdMZG1PaV9YeF9yU1I0eUZiUUF2Y0dMOFJnWkVpQnZJdDlqaFlSaVlHaUg3U0xKaUlBMkZER1M0WTJVVGdib3h1TVoyOFJocGR0MktheU03?oc=5)
-
----
-
-### [Monte Rosa Therapeutics stock backed by H.C. Wainwright on gout trial progress - Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
 
 ---
 

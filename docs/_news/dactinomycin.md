@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>40 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>39 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [CEL-SCI study shows Multikine boosts 5-year survival to 73.4% in oral cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
 
@@ -425,16 +425,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txa
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mamxOZ2pxYzA2WGY5aXFObDctTUhiN2xSMlRzbFFibVl5cUh6T1hSYUhIX0lOcTNnZHlldzRTc3B0NFJBV1c0clBYWEZkNGQ4T3lYX19HaVhGU0lQSlBR?oc=5)
-
----
-
-### [Assessment of the knowledge, attitudes, and practices of oral and maxillofacial surgeons in Türkiye regarding oral potentially malignant disorders and oral cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleEJyVVNTQW1PZ0lkbE83MU5YeFNRU1FybF8taFVTS3VBZGo2TXpZRHA0am96eS1lMmNtQk9vQjFsT1daZk4xdFltYmNpeXlnX2l3cjlkYklz?oc=5)
-
-2026-11-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80bGswb1NleEJyVVNTQW1PZ0lkbE83MU5YeFNRU1FybF8taFVTS3VBZGo2TXpZRHA0am96eS1lMmNtQk9vQjFsT1daZk4xdFltYmNpeXlnX2l3cjlkYklz?oc=5)
 
 ---
 

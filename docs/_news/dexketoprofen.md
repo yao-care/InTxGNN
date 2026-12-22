@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Dexketoprofen with the lates
 
 ## Related News (50)
 
+### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+---
+
+### [Get help for joint pain](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+2026-12-21 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+---
+
 ### [CARE Hospitals Experts Share Winter Joint Pain Precautions - Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">joint pain</span>
@@ -521,26 +541,6 @@ Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFht
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
----
-
-### [What Does the First Patient Enrollment in GEMINI-1 Mean for Monte Rosa Therapeutics' (Nasdaq:GLUE) MRT-8102 Gout Study?](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
 
 ---
 

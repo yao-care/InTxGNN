@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 32 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 33 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Erythrodermic Psoriasis Risk Factors Differ by Disease Course](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
+
+2026-12-21
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
+
+---
 
 ### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
 

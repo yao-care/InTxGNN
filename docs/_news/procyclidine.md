@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Procyclidine?">
-<strong>Procyclidine</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Procyclidine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Procyclidine with the latest
 <p><a href="{{ '/drugs/procyclidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Independent review into mental health conditions, ADHD and autism: executive summary](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYjVxMXVSYklFb3NBeU1GdDBWSkNwZ1E1cVBqbFcxV21FSGlLbDNfanVQWHZLTkxIbFE0ZWRtNkdKZWw4bEtEYmFONi12eGdFdXJsaEJkN1RpUnVrcDJLbTVRODhFWkRUSHh5alJHUmVyVzhTSHJxa09mTU9VTEJ6N2pnUXRjU0IyZ2xkX2lYVUM2MFFCRnBidmRHVXFXTU8xbHJPdkhuQTE5bHY3cDhBNGZxOXhKNnVkZ3N5Zmpqc3pzdjl1bTNPU2xIZmR2cTh4ZUtaeS1zRW9ONE1HNGpfTzJ4anVXc05hRXJ0MWtmcjhDUWZHbVZrb0FIeURPVU1oVG1iRVZKRjh5aExtMktEZ2V0SmFleXpNVy1ZZDBVV3A5bXFqUlRJVDFEUQ?oc=5)
 
@@ -101,6 +101,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDg4VkV6
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+---
+
+### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
 
 ---
 

@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Cefoperazone with the latest
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>brachydactyly-syndactyly syndrome</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gouty arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
 <li>infectious otitis media</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Cefoperazone with the latest
 </div>
 
 ## Related News (50)
+
+### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+---
+
+### [Get help for joint pain](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+2026-12-21 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+---
 
 ### [CARE Hospitals Experts Share Winter Joint Pain Precautions - Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1T
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
 
 Source: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
-
----
-
-### [Gout Therapeutics Market Revenue Expected to Surpass $5.6 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW1fdE9xbF85WVZncUlMMzBkQjY5YUQ3eTAwTFdqMXRCbWplSE5CbkRoLVRoWG8zbVlnQXV4RU50X0s3ek9zOFpqOHJycGZEeEpWSTRDb1FhWWZRc093c1JXcXJCR0hoS0dUNTNjVkpzRHF0cUlQSVNLbGdXR3NyUGVlcFBCUV9xN1Z5ZGRZcnE0UW9KVXYteHEzYm5OdnNSYnRDV0ZIT3M5bUR2TEZfZGRXTGFMMjJDRDA5SU10S25hbXVUOFh5X0U5V2lvcEJhdWRJNzRIZ2dvZw?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
 
 ---
 

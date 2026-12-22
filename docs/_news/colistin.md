@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Heavy metals from Ukraine war may increase antibiotic resistance](https://news.google.com/rss/articles/CBMilwFBVV95cUxORGdzNXZ6Nk1LdS1PRThvTVNMU3ZIdjFiM0Znd2ZoMmNjbHZ0WkNyRjhxZVNHbFlJbkZqcW1NZUxUcDA3c3ZpYWdDVG4zT1RNdm9iY2hNUGdLRW1wa0dMMlBDSXZSLUdJSGdma09qY0xGZlpWZjNvYThOX2RibWRMN05oMEE1NTNCckhBUzF6VU05VTVjS1Vn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Colistin</span>
+
+<span class="news-basis">Link: “colistin” → the news mentions this drug</span>
+
+Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxORGdzNXZ6Nk1LdS1PRThvTVNMU3ZIdjFiM0Znd2ZoMmNjbHZ0WkNyRjhxZVNHbFlJbkZqcW1NZUxUcDA3c3ZpYWdDVG4zT1RNdm9iY2hNUGdLRW1wa0dMMlBDSXZSLUdJSGdma09qY0xGZlpWZjNvYThOX2RibWRMN05oMEE1NTNCckhBUzF6VU05VTVjS1Vn?oc=5)
+
+---
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 

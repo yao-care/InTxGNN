@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>18 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
+
+---
+
+### [Social ranking may shape these monkeys’ immune response, new study suggests](https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2xyXzc0RFF3ckVnWlZITUNsWXBEUHBrSDJ3ckM0RWZSSzBBN2owa0oyRVVyNmE0dHZXQkg0elpuWWpxSmM3WVdkNV9lWUF3b0NlVXlleU1McDkyVGtYczlTR1U4VGozTUQ3ajBtQlhLaE5zMmlMT29YWEZzYVRkejNLZ0VnZjZkSGx3SERYN2lESGN6X3VtaldvVkt5QW9JTGxkMHUxaktkcW9KSFdxNDZ0RlFnek42S0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [NPR](https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2xyXzc0RFF3ckVnWlZITUNsWXBEUHBrSDJ3ckM0RWZSSzBBN2owa0oyRVVyNmE0dHZXQkg0elpuWWpxSmM3WVdkNV9lWUF3b0NlVXlleU1McDkyVGtYczlTR1U4VGozTUQ3ajBtQlhLaE5zMmlMT29YWEZzYVRkejNLZ0VnZjZkSGx3SERYN2lESGN6X3VtaldvVkt5QW9JTGxkMHUxaktkcW9KSFdxNDZ0RlFnek42S0E?oc=5)
 
 ---
 

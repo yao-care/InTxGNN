@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leuprolide. 2 predicted indications."
 permalink: /news/leuprolide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Leuprolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+---
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 

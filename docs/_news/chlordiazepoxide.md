@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Chlordiazepoxide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 </div>
 
 ## Related News (50)
+
+### [Magnesium supplement is no magic pill for BP, do not stop your medicines - The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+---
 
 ### [Insomnia linked to higher risk of stroke in new review - Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxP
 <span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
-
----
-
-### [6 Calming Self-Care Activities for People With Anxiety Disorders - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZY0c1dEhON2YwTmtkNXhmbHExMHAxLXYtQmliMXVoUmJ2Mkp6TjhlQW9Mc0xTWDdISzB2MTF2R202V25MZXI5b0pMWVZ1ZUpxYnlXc2l0eWg2WUFnVUVLaV9PYm5OVDUzeGl6RkNHUTMxUmMwYWZnUUU1VHhHbWtSenRhYzlrQ2l5a2ROVnJaak1LTUFsOVlodUI1aC1CQ1g5VVp4blNkMGNhRjREWHBn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOajlZY0c1dEhON2YwTmtkNXhmbHExMHAxLXYtQmliMXVoUmJ2Mkp6TjhlQW9Mc0xTWDdISzB2MTF2R202V25MZXI5b0pMWVZ1ZUpxYnlXc2l0eWg2WUFnVUVLaV9PYm5OVDUzeGl6RkNHUTMxUmMwYWZnUUU1VHhHbWtSenRhYzlrQ2l5a2ROVnJaak1LTUFsOVlodUI1aC1CQ1g5VVp4blNkMGNhRjREWHBn?oc=5)
 
 ---
 

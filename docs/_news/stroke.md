@@ -32,6 +32,14 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [SLEEP, INTERRUPTE­D](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+2026-12-22
+
+Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+---
+
 ### [Makati Med opens centre for rare stroke-causing disease - Healthcare Asia Magazine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1JieVJob1JzLTFyaGp1YnRfLTFwMldUVWg2bmhpTWcwclFqcHdsSGx1bFFjZDV1MlRvVy1HZEhjeHdyelNlMUxQV1RwRzVJOTR0SThhZzhpLWs5dE1PSE9PaF93bnl0bGZzc1JwSmNmYkoyaDd1Q0FYeVBiQ2lHQld5X0ZDQ01QNExSU01aci1SQlpnVHNybi1USk03NHRSOEszVXM0a3Z6U1k?oc=5)
 
 2026-12-21
@@ -421,14 +429,6 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivAFBV
 2026-12-13
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmF6bGZReEtaeGxZVnFFOEUtV0hxcDNmLXBkTEszeVNFNW84R2QtaEFNM0pRNjV2aEY2QWxXeW1rLVY5eW84SVBGT3I3ZGpWdlYxRWVlUTVSdlhyaEd5S0tGZV9xV0lGT1h0Rk56bGI0RmprTEdiZUhZekxsRndpc1ItSmVMNVlfUmhBNE5yNHBpb0R6V0dLOWhEM2o?oc=5)
-
----
-
-### [Eye-popping police sketch turns into nightmare fuel for unsuspecting scrollers: ‘Sleep paralysis demon’ - New York Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUNrWmxyWDdYU01tTG5TajM4ZzVoYW9UR1lIOXR4M0NJZWNrMUJMWVlhQUdTc2R0YXRDWjMzeEFQQWplZXlETVhtNzdCdjUtT21pQlJ0V2Nld3JBLXlJLUl0N1A4a0N4SGxFZGlidm5SYS1Cbms1dVpEbUxjMmZZdDhlQnBlM1VBSnN2UHpxNUxOa1VvekFBS0wzUFkyWGowaFFBVHVFWXFvOGNxS0VLQXg3SGF1MVI5RUpWMQ?oc=5)
-
-2026-12-13
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUNrWmxyWDdYU01tTG5TajM4ZzVoYW9UR1lIOXR4M0NJZWNrMUJMWVlhQUdTc2R0YXRDWjMzeEFQQWplZXlETVhtNzdCdjUtT21pQlJ0V2Nld3JBLXlJLUl0N1A4a0N4SGxFZGlidm5SYS1Cbms1dVpEbUxjMmZZdDhlQnBlM1VBSnN2UHpxNUxOa1VvekFBS0wzUFkyWGowaFFBVHVFWXFvOGNxS0VLQXg3SGF1MVI5RUpWMQ?oc=5)
 
 ---
 

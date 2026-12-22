@@ -3,9 +3,9 @@ layout: default
 title: "kidney stone (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stone (nephrolithiasis). 4 articles, 1 related drugs."
+description: "Health news about kidney stone (nephrolithiasis). 14 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # kidney stone (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
-<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “kidney stone” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (14)
+
+### [Tablo recalls near-fatal kidney stone attack in London](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
+
+2026-12-22
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
+
+---
+
+### [Why do older adults and people with diabetes need to take special precautions against kidney stones in cold weather?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+2026-12-22
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+---
+
+### [Man with kidney stone pain transported to Ashburn HealthPlex, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckgwbFJyWE04bk1pRlFDYVh5WjlPbmhhVzk1V1dBTlEycUN6N2hManVKYUlkWWhRblFIUFJQVXVRdTZfVVBTOVB0c3RaS1prU2luNXU3VG9oR3NCWjdldXZTVlBLbnE5WXBvRzBVWVh0V0ZwZjRnTXVpeE9LODFROTV5OHlCUk95RTlMWjdlM0lMdGxUMUNmODc3YUNFUDBMR1NXaGxYU2VvOXhSVHM4MlJMQnZMV2stZkJaQnEyWGpLd3RGRk1xaVNIMzZudw?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckgwbFJyWE04bk1pRlFDYVh5WjlPbmhhVzk1V1dBTlEycUN6N2hManVKYUlkWWhRblFIUFJQVXVRdTZfVVBTOVB0c3RaS1prU2luNXU3VG9oR3NCWjdldXZTVlBLbnE5WXBvRzBVWVh0V0ZwZjRnTXVpeE9LODFROTV5OHlCUk95RTlMWjdlM0lMdGxUMUNmODc3YUNFUDBMR1NXaGxYU2VvOXhSVHM4MlJMQnZMV2stZkJaQnEyWGpLd3RGRk1xaVNIMzZudw?oc=5)
+
+---
+
+### [Woman with kidney stone pain en route to hospital, Cheboygan MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEJOaTFvNjV3blFINl8wdjlYc19EX3dJSlUwUjZ6ZkVxQloyRjFhOVd6OGpHTGN6b29pak9haWtFUFlEYUtxTXQ4emJXR0RuVmhIVVBMSHJrWmNLQkhfS1p0VHlpdGtkU3ppUVR0RGUwMXplNXRreUxYZ19McGphVnRDVm1fZTI5S2hwVkpDRURsWU4zQ3FYSi1NX01NYUJuV2lDMm1PZkVpZmNIb3FCZ2RsR3BXT3hIYVR1Rw?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEJOaTFvNjV3blFINl8wdjlYc19EX3dJSlUwUjZ6ZkVxQloyRjFhOVd6OGpHTGN6b29pak9haWtFUFlEYUtxTXQ4emJXR0RuVmhIVVBMSHJrWmNLQkhfS1p0VHlpdGtkU3ppUVR0RGUwMXplNXRreUxYZ19McGphVnRDVm1fZTI5S2hwVkpDRURsWU4zQ3FYSi1NX01NYUJuV2lDMm1PZkVpZmNIb3FCZ2RsR3BXT3hIYVR1Rw?oc=5)
+
+---
+
+### [PSH introduces new kidney stone treatment - FBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTVFaWWJIWXdJUmREU0tyX1htX3JrcWppSWp6WHZEQ2xwZDlEOFp6ejZVZS12T3h2d1Q3MlRnaTlPbS12clk3OW5NMmZTS25FRC05NktnNVMzNVF2SHVfcENvZWlSdVV4V3BSeVZnMTZ6MllrZWd1ZFhTd0VRSTA?oc=5)
+
+2026-12-21
+
+Source: [FBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTVFaWWJIWXdJUmREU0tyX1htX3JrcWppSWp6WHZEQ2xwZDlEOFp6ejZVZS12T3h2d1Q3MlRnaTlPbS12clk3OW5NMmZTS25FRC05NktnNVMzNVF2SHVfcENvZWlSdVV4V3BSeVZnMTZ6MllrZWd1ZFhTd0VRSTA?oc=5)
+
+---
+
+### [Possible kidney stones call on Connecticut Ave in Stamford, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeFBzOVE4eEh3UlN0elVBMEgxU21obXJnNy1NelRxVVNzVXV5NmdiTkFOT0dCbUI4NnlnRGt4NTAxRERvQ2pteE9id3g1bUVUWkk2R1oxaDlWc3JIeTBabEl0a01HR01wOXF6NWZ4STk5UWpCOXl2LXJnb0VPUHNMdW9iQVhBUER4T19MRzIwSllaNWJ2UzV4UGlSXzVDd0NDWGowdWJhaHVOYW9jTTNWOFh6cU5kSEFJYmpXVVFZUzJoRGZBM2dVbDRjTzhQeW13?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeFBzOVE4eEh3UlN0elVBMEgxU21obXJnNy1NelRxVVNzVXV5NmdiTkFOT0dCbUI4NnlnRGt4NTAxRERvQ2pteE9id3g1bUVUWkk2R1oxaDlWc3JIeTBabEl0a01HR01wOXF6NWZ4STk5UWpCOXl2LXJnb0VPUHNMdW9iQVhBUER4T19MRzIwSllaNWJ2UzV4UGlSXzVDd0NDWGowdWJhaHVOYW9jTTNWOFh6cU5kSEFJYmpXVVFZUzJoRGZBM2dVbDRjTzhQeW13?oc=5)
+
+---
+
+### [Person with possible kidney stones and lower back pain, Stamford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0xHOEF6VGo2cTZWTjB0RU1yMVd4MmplQjJsRF9lMHpObTlyLU1Yc2xpUzV5LWpqUGFCallfbEMxdU0wc0stWmJUWXphZUtkNnMtLWRublJoU0ZTVUlTQ2t3ZTNrbWpQNVdGMkRQbVh0aURXcGE0MF8tM21rMzRySFM2amN5MU9RMVVlQ0RDLU0zY01PWS15NDRvSjBqbUZQR0gwbWUwbTBKbHljbURuZW05ODFqUmhiaDIwRXY5ZWdwdw?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0xHOEF6VGo2cTZWTjB0RU1yMVd4MmplQjJsRF9lMHpObTlyLU1Yc2xpUzV5LWpqUGFCallfbEMxdU0wc0stWmJUWXphZUtkNnMtLWRublJoU0ZTVUlTQ2t3ZTNrbWpQNVdGMkRQbVh0aURXcGE0MF8tM21rMzRySFM2amN5MU9RMVVlQ0RDLU0zY01PWS15NDRvSjBqbUZQR0gwbWUwbTBKbHljbURuZW05ODFqUmhiaDIwRXY5ZWdwdw?oc=5)
+
+---
+
+### [Doc Talk | Drinking Less Water In Winter? Heres How It Can Increase Your Kidney Stone Risk - ABP Live English](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXVLOEh1TkRvaDd2bHkzOFZFc1pYQ0ctMlIwV1J3WGN2LVk2b2dtVVUxZ2pzQXpCbW5xQmtQSDRFcDdPaVd1RkRHTTFkbC1FWG1KZUdNVy1VS1dRR1U3ZkxBQnZkdWZUS20zek9fUi1CZ1Z2aWRIal9QMkxpX25zWDFPZFc5Uzh0Tk9EMEpjcHM1a0FFMThvV2ZQWmFpM2RVaTZTTDZ2SmhnNHBaNG9TdXg2VERNTjhDRlFxOHBkWjVBN3BKUDlz0gHMAUFVX3lxTE85eVNlTVhGa3RSMHFfdkNGSmVpMzh3X2dCbUdJM3VDU2lBLWI5UEp5VkQ3LVByVjZYSGlKSHRVWGhNUThrenRvN0h5ZWV1eGVHS0ZaVEtud2ZzY0lDYUNLZ3pTNDdoZm9DRHN2RFR3OURsYlA0a3NtQWM0aEh3Wm85b0hiUHlhT2k1bU5VMUJaTWJxZU9rTnZQdWpTQUcwTHM0U3A2Y3hzYk02U0ZnSExnZ0JHOWpsMTNCeE1ZUVJKd1RrRk5hMjhBRHhRVw?oc=5)
+
+2026-12-20
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSXVLOEh1TkRvaDd2bHkzOFZFc1pYQ0ctMlIwV1J3WGN2LVk2b2dtVVUxZ2pzQXpCbW5xQmtQSDRFcDdPaVd1RkRHTTFkbC1FWG1KZUdNVy1VS1dRR1U3ZkxBQnZkdWZUS20zek9fUi1CZ1Z2aWRIal9QMkxpX25zWDFPZFc5Uzh0Tk9EMEpjcHM1a0FFMThvV2ZQWmFpM2RVaTZTTDZ2SmhnNHBaNG9TdXg2VERNTjhDRlFxOHBkWjVBN3BKUDlz0gHMAUFVX3lxTE85eVNlTVhGa3RSMHFfdkNGSmVpMzh3X2dCbUdJM3VDU2lBLWI5UEp5VkQ3LVByVjZYSGlKSHRVWGhNUThrenRvN0h5ZWV1eGVHS0ZaVEtud2ZzY0lDYUNLZ3pTNDdoZm9DRHN2RFR3OURsYlA0a3NtQWM0aEh3Wm85b0hiUHlhT2k1bU5VMUJaTWJxZU9rTnZQdWpTQUcwTHM0U3A2Y3hzYk02U0ZnSExnZ0JHOWpsMTNCeE1ZUVJKd1RrRk5hMjhBRHhRVw?oc=5)
+
+---
+
+### [Doctors explain why the risk of kidney stones in senior citizens and diabetics rises in winter | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeE5mWTZFNG1tand1ZkwzZlNEejFvNkFSX0haejBxODVJQmlzQ1R3RHZ6NVNtWlFLcDE1QjdETGFvR080MjZCb01KbDhmRmRHTUhCUC1uRXV5bEpwUzJ0dEp6UjUtQ1lST0pEdkRDM3pRQ0lFczdYUW00bU4tSk1rVFZDT184X3VqVldNQkY1RHdjaUxXQzRQOWNXd3hua0dvLWpQemN5cXd1RElpRFduVWtJR19XT29WaXpfd3Y2ZGxsdFZjMU14T0RUWVpYT0VaNVA2Z2VWQXlzWE9fd25BX05nZ3dpdzQ4NUlaYzBiaTVObEcyWnfSAfsBQVVfeXFMTjBudDkyQ19HdG5JekRVYXZaY1BmamhFOS1JVC1ZVC1TOVBxYmtjZzVWT2ZnRk1HMThOVXhYUFZsZl9Qdjd1QV8wNzNtMEFpbjVobGhvYy13WnVhWm1HS0lpVkpsU1pCYS1paUFWSjRTQVJMVWd6UERseElsSGZtUlpVa1YzeE54M3FUWHYzNUNrSTFOUThpdGRoWWY2aGd2QVpaOFYwUWdfZzRoSGhiaGo1SjFKZ3FRWWg3RWlQVTlWSHR0eDlnTWN3TE45U3hKREJKeG95SEZwZUVPSEFIM1FTOU5KOUV0eEh2UHJVRnUzUkxXRnZ5cjBkejA?oc=5)
+
+2026-12-18
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeE5mWTZFNG1tand1ZkwzZlNEejFvNkFSX0haejBxODVJQmlzQ1R3RHZ6NVNtWlFLcDE1QjdETGFvR080MjZCb01KbDhmRmRHTUhCUC1uRXV5bEpwUzJ0dEp6UjUtQ1lST0pEdkRDM3pRQ0lFczdYUW00bU4tSk1rVFZDT184X3VqVldNQkY1RHdjaUxXQzRQOWNXd3hua0dvLWpQemN5cXd1RElpRFduVWtJR19XT29WaXpfd3Y2ZGxsdFZjMU14T0RUWVpYT0VaNVA2Z2VWQXlzWE9fd25BX05nZ3dpdzQ4NUlaYzBiaTVObEcyWnfSAfsBQVVfeXFMTjBudDkyQ19HdG5JekRVYXZaY1BmamhFOS1JVC1ZVC1TOVBxYmtjZzVWT2ZnRk1HMThOVXhYUFZsZl9Qdjd1QV8wNzNtMEFpbjVobGhvYy13WnVhWm1HS0lpVkpsU1pCYS1paUFWSjRTQVJMVWd6UERseElsSGZtUlpVa1YzeE54M3FUWHYzNUNrSTFOUThpdGRoWWY2aGd2QVpaOFYwUWdfZzRoSGhiaGo1SjFKZ3FRWWg3RWlQVTlWSHR0eDlnTWN3TE45U3hKREJKeG95SEZwZUVPSEFIM1FTOU5KOUV0eEh2UHJVRnUzUkxXRnZ5cjBkejA?oc=5)
+
+---
+
+### [Break Wave launches on US commercial market for noninvasive kidney stone treatment - Urology Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWl1R2VXQkFnUUdndW02ZDAxN2FDanR3c1Etd1JORXl1TmxHbHVHbWxpTEk4NjBOOFAtZC1WdWpCVFJRbnVLZktxT3BDdGZrSkZiV2xXaG9oV2pqeDVyakFtekJjU0RYdnFpTDV1T1JISUd6bTdxajh6MUlERGpLTE1HZTA3STVXNk1GaHZyWVV0M21RRUxDQURuUjRkMFBvcjdkMHVpQ2JiRUc1WklfSlhYMFd4RUU?oc=5)
+
+2026-12-17
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWl1R2VXQkFnUUdndW02ZDAxN2FDanR3c1Etd1JORXl1TmxHbHVHbWxpTEk4NjBOOFAtZC1WdWpCVFJRbnVLZktxT3BDdGZrSkZiV2xXaG9oV2pqeDVyakFtekJjU0RYdnFpTDV1T1JISUd6bTdxajh6MUlERGpLTE1HZTA3STVXNk1GaHZyWVV0M21RRUxDQURuUjRkMFBvcjdkMHVpQ2JiRUc1WklfSlhYMFd4RUU?oc=5)
+
+---
 
 ### [Kidney Stone Recurrence Linked to Modest Urine Volume Increases](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHhJNnRHYTFBRW5CWm5remlUSVl6UmZCTWowN2thV0x2aU0xZy1KRUpNb0NNa3I5WnV3SGxCTmNpOEhuWnBGQllhQ0JXSnhJdU5NWWZGejN5ekE3UVJqelp3MHlUT0sxWG95N2g1dHQtNEhVUnduSFoyaFZBNGptLXdXWndNU3EtanE3Y1ZNcEVUaHZfUTdOSnBpUGVvM2pTOVRyQUs4Zw?oc=5)
 

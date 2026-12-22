@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Fewer Patients Report Constant Hand Eczema After Early Care](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWF1OFVHakp4amp1STU2c1BPcDNHRDJLTUZBaUJ2Q3dWVTJ1Zm1GOFZld1JFb0JOQnEwN0tJWUR3eExoUkJhYlhJcV9oOERaT3RsZElydkhna0cwZF9XX3NUVTNSbjdmbXNKV2lDVy0zWHRIQkpuS2YxVDdkLXZ4aGtSbEpCU3FjMXNKWWxoLUZlREdaS2cteEpwUi1GNjRfRHlhVHVGNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWF1OFVHakp4amp1STU2c1BPcDNHRDJLTUZBaUJ2Q3dWVTJ1Zm1GOFZld1JFb0JOQnEwN0tJWUR3eExoUkJhYlhJcV9oOERaT3RsZElydkhna0cwZF9XX3NUVTNSbjdmbXNKV2lDVy0zWHRIQkpuS2YxVDdkLXZ4aGtSbEpCU3FjMXNKWWxoLUZlREdaS2cteEpwUi1GNjRfRHlhVHVGNA?oc=5)
+
+---
 
 ### [Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates](https://news.google.com/rss/articles/CBMilgJBVV95cUxOYTQ3X01PN1Z2WGd4bURpNmdDN0lHV0h1aFd2bFVGbUpvdlBCTC1jakVkVmxzTURMWVpNM2pPdFRBWGJKVmJlbWRycmhINWNZRFBDemVIWjFpd3J0ZWktX1JsWGhabXdCMndSUnRkLVJLbWdidF8xSmgyWWg1ZFk2YXhfUlljOEtVQnlrTDVtbkU3cG50SGNwR1lkTjVoNW1EeF9CWURjUGZ2cTViTUpqNkpDVHVTQk5lZUI5WTRXelhvZWpQX2MySEVwbUFKV2NLWjFybmJ1TkktM3EzcmNfX0tFNklVbV9NcDVRajQ0Zm9aWjFqNjJhaWtNSi1SV2s4YmJWX05QRmo3ZHc0NE9zZHNQY29xZw?oc=5)
 

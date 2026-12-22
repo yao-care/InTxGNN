@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Iron News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 </div>
 
 ## Related News (50)
+
+### [In Mice, Iron Deficiency Did Not Significantly Worsen Severe Pseudomonas Pneumonia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpRODFiU1Ntd1F5aGVNYThJS1hXTl9xUlNPc2pDcW9vd01WUUdXRTNxQWstMG84dV9iSmlFN1owaDN0SzBJMXd0RzZuak9MOVhqQzJaeTk5VHhNOEVPUWxMNlV1Yzl3MjRteDdFR1NBWXNtNmsxVmRsUGhjTU5xaDJzMGwzSDhvN1RBa2VzYnZ4bDk5T3Y3X213WE9lS0dEOGlxRWNiamFSQQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpRODFiU1Ntd1F5aGVNYThJS1hXTl9xUlNPc2pDcW9vd01WUUdXRTNxQWstMG84dV9iSmlFN1owaDN0SzBJMXd0RzZuak9MOVhqQzJaeTk5VHhNOEVPUWxMNlV1Yzl3MjRteDdFR1NBWXNtNmsxVmRsUGhjTU5xaDJzMGwzSDhvN1RBa2VzYnZ4bDk5T3Y3X213WE9lS0dEOGlxRWNiamFSQQ?oc=5)
+
+---
 
 ### [Iron Injections and Drips: When They Are Needed](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkJqeHJMUnI1UG1IaVp5Yk1kaXhwRlEybVBTeFdhZ0dmMjVPZlc3ZEpfUGlVNHF4bkhLWlpQeEhiV2szN1M2NFFWR05xUWRsV1ZRT1AxOXVYUVZFNzhhTm94MmpUelpqTlVNOExMUFB1aEdZaGc3TDR0aC1MVWVVbXVWbnZ0SVcxT3NtcE1R?oc=5)
 
@@ -86,6 +96,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQd
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
+
+### [ALIVE 2026 Dr. Firas Kreidieh - Iron Deficiency - MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aM0tqSVRlX29jQ0VHaVlYM3pIZ01jTlRvS0RVQ0VPbEJEeU5GamVvRUV4U19MVjkyNEJoSkFBRGsyWGR4UTZONHRaQXcxcnJzWGZtUmNtcTBXRmRRQjEweA?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aM0tqSVRlX29jQ0VHaVlYM3pIZ01jTlRvS0RVQ0VPbEJEeU5GamVvRUV4U19MVjkyNEJoSkFBRGsyWGR4UTZONHRaQXcxcnJzWGZtUmNtcTBXRmRRQjEweA?oc=5)
 
 ---
 
@@ -219,6 +239,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQj
 
 ---
 
+### [Revenue of the Iron Deficiency Injectable Market Expected to Surpass $25.69 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
+
+---
+
 ### [Forecast Indicates Global Iron Chelation Therapy Market Will Exceed $3.68 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
 
 2026-12-17 <span class="news-drug-tag">Iron</span>
@@ -226,6 +256,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ZZQj
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
+
+---
+
+### [One Case Links Iron Repletion With Mood Remission, but Cannot Prove Cause](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQe
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlpCcmwwZldyRHVUQzR3MWk3TFZqaUlzbmcyOGlpeENxWkR3UXNpZGdLbnJ3bWJVTzZfMWtoZ3g0T09yMk9vS0RpMGdYMWVRaHF2VHdyVjRBakFjSWhBYWpTaE5scUJwQm1Id2JJaU9hRnROenRpd1l3NlU3RnlFLVJTUF9pVzc4SGpIS0VsWEpVUjBIdEd4X3g5YXA2MnVUeFpQQ1liLXQzeHRsMDdDakVKX3FkNERDZ0pxbnBuSm9rMnA2UXdYcWxsSDFyNTdw0gHWAUFVX3lxTE5zbWI1M1VoaUZqXzVMa3BnUWZYa3pFSll2WldYNmM2cTVsRTRWUjBSbkxib1hMQ09pMFRodklNWm1vTTZEbUVyT0w1LXZJMm5Lem5ZVEVlb0F1WUtMcW1lNXkwOE5GekRaQkkxWm9fcHZMNmNGMFJ6OGRfcmZENW9nRklxc3JXWU93QkVhRjFmR3BRX3F1NlByaC12RUZMbVZ1bXpUSzNZRmJYWmdPa19WVDJMdDZ3aE9iQnI2cFpURktnWmlBam9VelZZVExmSUtFR2VmeUE?oc=5)
-
----
-
-### [Enough iron, but anaemic: ICMR-NIN studies Hyderabad pregnant women, challenges one-size-fits-all approach - The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">fits</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5c1lKRlZqbnJvMWZnQ1c3WmZhZ2piZGVoWHNlZ0NnaFI2RGotUGNGanNkWnc4VG1TTFZTSEhQaW1iYm9xdVJyTEIyazF0UWFHZ3gxcDI4bDhpcG93X1FJNGs1Qk1qUm5NV0FWTmRaT0l4TVVHMlk1Q0pMd3pTTHc?oc=5)
-
----
-
-### [Comprehensive Report on Hemochromatosis (Iron Overload) Disease Treatment Market Including Forecasts & Industry Outlook - EIN News](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSkVCVWZtdjQwWmxfVGo2Y3pTS0ZlMTJDcEdaWkw3dWNUMy1FM1VqamJlYlBNMU04MWNsbnZOeXU4TmpHMzB1Wk9sanpRWkhzaXZDeWJxdWs3ZWVrTDVhSDNkTGxiWU5FOThqcXptNm41M19OQi1sMHNLUDFzMW5kZC15aVR1ZWdEX3drV2VUT2RTNmtELWY0aHdQQ3dJZ2xUaW5jM1pYM1lMdG5JVmJPanZBakxXNWVldkhxTGh6Qm56Y1BCTjdDSDJVODYzVWxoUVBsUFN2MENZdEUzVk1pN1gzLVEyU2xqczFveFVB?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">iron overload</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSkVCVWZtdjQwWmxfVGo2Y3pTS0ZlMTJDcEdaWkw3dWNUMy1FM1VqamJlYlBNMU04MWNsbnZOeXU4TmpHMzB1Wk9sanpRWkhzaXZDeWJxdWs3ZWVrTDVhSDNkTGxiWU5FOThqcXptNm41M19OQi1sMHNLUDFzMW5kZC15aVR1ZWdEX3drV2VUT2RTNmtELWY0aHdQQ3dJZ2xUaW5jM1pYM1lMdG5JVmJPanZBakxXNWVldkhxTGh6Qm56Y1BCTjdDSDJVODYzVWxoUVBsUFN2MENZdEUzVk1pN1gzLVEyU2xqczFveFVB?oc=5)
-
----
-
-### [Properties of the two-orbital Hubbard model originally proposed for the iron pnictides: A variational Monte Carlo study - APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2eWgzbHlTNFZxdDhsemczSGVzaU1Jb0p2aVp2eUVfdFJ0eW5sNDRMSEhsVGJTVTBtZVZQcVFyN1JremVIQ0s3VFZqVWJ6Qk5PVHlRNWdQQ2JhUHRmYUh1NFlWZw?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [APS Journals](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jUXZ2eWgzbHlTNFZxdDhsemczSGVzaU1Jb0p2aVp2eUVfdFJ0eW5sNDRMSEhsVGJTVTBtZVZQcVFyN1JremVIQ0s3VFZqVWJ6Qk5PVHlRNWdQQ2JhUHRmYUh1NFlWZw?oc=5)
-
----
-
-### [Spirulina and iron: content, absorption, deficiency, care - Darwin Nutrition](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tRUdHRFJGejFHWjA5Ym5xWXRmVXlmT3RwVGNYbkxuOGZLbGo4SXdiN203Vk1hS04tdThGbjZoNDJ6VUUzUjBNMl9heWl3aFB4Q25QWmY2ejhhRVJRYk5rMXE4ME9lQQ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Darwin Nutrition](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tRUdHRFJGejFHWjA5Ym5xWXRmVXlmT3RwVGNYbkxuOGZLbGo4SXdiN203Vk1hS04tdThGbjZoNDJ6VUUzUjBNMl9heWl3aFB4Q25QWmY2ejhhRVJRYk5rMXE4ME9lQQ?oc=5)
 
 ---
 

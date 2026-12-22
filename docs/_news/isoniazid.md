@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Antibiotic used for tuberculosis and leprosy in ‘limited supply’, DHSC announces - The Pharmacist](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUVSYm5NcjdBSUlnV01nU1VaMXJmczdjempOT1FObElZRmFlczBFazBfNWQtOGRjVW5sSkJpVjFuZHdObDk2NTRpZG4wUW9zbWRISlRIQXY2b1dtbXdVVmtfeUFzQkJHdFR4R3dUZEJ4SE8yQWgtejFmTWZjbkhRZFRsYm0wYWhzbUdvd2E5SnBIbnNOdkczaWZwNmdheTktSVZvelEwS3c5RVhpTUotTWNtY2VYbDh5MGFsdFpmZHhtLWlKYjNXOTdyZkVobHd4czR1dFpmdUN5WGd5dWtuRw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tuberculosis</span> <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUVSYm5NcjdBSUlnV01nU1VaMXJmczdjempOT1FObElZRmFlczBFazBfNWQtOGRjVW5sSkJpVjFuZHdObDk2NTRpZG4wUW9zbWRISlRIQXY2b1dtbXdVVmtfeUFzQkJHdFR4R3dUZEJ4SE8yQWgtejFmTWZjbkhRZFRsYm0wYWhzbUdvd2E5SnBIbnNOdkczaWZwNmdheTktSVZvelEwS3c5RVhpTUotTWNtY2VYbDh5MGFsdFpmZHhtLWlKYjNXOTdyZkVobHd4czR1dFpmdUN5WGd5dWtuRw?oc=5)
+
+---
 
 ### [FDA finalizes guidances aimed at reducing risk of TB transmission and sepsis risk through donated human cells and tissues](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
 
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE9EV1A1TnlzY29mX0gxZDVaTzBFVlZKOFBDblZzV3RIZ3VDTi1aSDVDV3dValpZSlM5dDJkMWk0clRnQS1GcFNqN3VNa19JWExtTWl0bnJhb0ktR0RPZkZFOEV2WDJwejlOQnhN?oc=5)
+
+---
+
+### [Respiratory tuberculosis cases among children more than double in Kharkiv region, Ukraine](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWg1VHQzSlVNbmFJMXBKc0dZcmZMcDFVcll4M0VhdWIySW94QjRkLWRPU0RSU3dxWGFwRzJDYTRNTGtONThsUEFoRnl1SlQtUHl4dnFIS3gyc1hveXBzZGl1Wmo2d3R6aW54djNVMjlyeWE5SkFMVVZ6ODBWdUFEMS02ZUNRSFpZalZyV21FZHR1cGN5THBzM002OTQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Beaconbio.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWg1VHQzSlVNbmFJMXBKc0dZcmZMcDFVcll4M0VhdWIySW94QjRkLWRPU0RSU3dxWGFwRzJDYTRNTGtONThsUEFoRnl1SlQtUHl4dnFIS3gyc1hveXBzZGl1Wmo2d3R6aW54djNVMjlyeWE5SkFMVVZ6ODBWdUFEMS02ZUNRSFpZalZyV21FZHR1cGN5THBzM002OTQ?oc=5)
 
 ---
 

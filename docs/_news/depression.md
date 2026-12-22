@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 38 articles, 4 related drugs."
+description: "Health news about sadness (depression). 39 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Psychological therapies for depression and risk of multiple long-term conditions: a population analysis from linked healthcare datasets in England](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MXliSjVacllmaEZubXhCU0JrMWtnV1drc1huUGtuc3pkeWR6RnRvV21OdU9JeTR3TnhKd0w0TGRzSTRXRUFsa0JBOTROZU04d0V2VFJ4UDJZ?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MXliSjVacllmaEZubXhCU0JrMWtnV1drc1huUGtuc3pkeWR6RnRvV21OdU9JeTR3TnhKd0w0TGRzSTRXRUFsa0JBOTROZU04d0V2VFJ4UDJZ?oc=5)
+
+---
 
 ### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
 

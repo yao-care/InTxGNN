@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ranibizumab. 9 predicted indications."
 permalink: /news/ranibizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ranibizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Ranibizumab?">
-<strong>Ranibizumab</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Ranibizumab</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ranibizumab with the latest 
 <p><a href="{{ '/drugs/ranibizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
 
@@ -140,16 +140,6 @@ Source: [The Medical University of South Carolina](https://news.google.com/rss/a
 <span class="news-basis">Link: “diabetic retinopathy” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
-
----
-
-### [Treatment of spontaneous hyphema in Fuch's heterochromic iridocyclitis with intravitreal anti-VEGF ranibizumab - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmxNd1hZN1lUSlFSVmE0MjNqUXRXUnlNSWxCLWQzX1lsOTRUNWJqS2lDZ2FEbmFndnFJYkJPY0dYcDlycTNaM2tPTjVmekFvZlhORTAwRFM1a2w1VTQyTWFycHM4SnVodEZGLWpHLVIwcF9XdHUwdUNZeEhxQXhUOEFnc0hzUWIzYnlXc2hjRmV4NTZ1azlva2FRYkYtOUx5ZkpXYnBzeTlzMWpNRk5sdE5OY244cjN6YUJCQWZ6WHhILTVBUnRRaVRPdmk4VFE5MXdaVkNQcWJmSDRsWU5SSU5kNGVibVdSbjhycG1IUEhfQVpzeFhhZW85clRXc3pxWTF2aTB6WGhaSFhpUmF4bVgwQkY1RmYwekcyTUcxWkM?oc=5)
-
-2026-11-22 <span class="news-drug-tag">Ranibizumab</span>
-
-<span class="news-basis">Link: “ranibizumab” → the news mentions this drug</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMioAJBVV95cUxQQmxNd1hZN1lUSlFSVmE0MjNqUXRXUnlNSWxCLWQzX1lsOTRUNWJqS2lDZ2FEbmFndnFJYkJPY0dYcDlycTNaM2tPTjVmekFvZlhORTAwRFM1a2w1VTQyTWFycHM4SnVodEZGLWpHLVIwcF9XdHUwdUNZeEhxQXhUOEFnc0hzUWIzYnlXc2hjRmV4NTZ1azlva2FRYkYtOUx5ZkpXYnBzeTlzMWpNRk5sdE5OY244cjN6YUJCQWZ6WHhILTVBUnRRaVRPdmk4VFE5MXdaVkNQcWJmSDRsWU5SSU5kNGVibVdSbjhycG1IUEhfQVpzeFhhZW85clRXc3pxWTF2aTB6WGhaSFhpUmF4bVgwQkY1RmYwekcyTUcxWkM?oc=5)
 
 ---
 

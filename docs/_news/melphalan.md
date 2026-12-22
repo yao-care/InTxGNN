@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Melphalan with the latest he
 
 ## Related News (50)
 
+### [OrigAMI-1: Amivantamab in RAS/BRAF Wild-Type Metastatic Colorectal Cancer](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
+
+---
+
+### [PREVENT equations underestimate cardiovascular risk in women with breast cancer](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
+
+---
+
 ### [Could TILs Help Reduce Chemotherapy in Early Triple-Negative Breast Cancer? - MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -517,26 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [NewBeauty](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVMyeDk4UGVZalI1OGhpcnhyVVRsbVIwSmdZbUh6X2tId2o4NzV5b0NrV0Z3bXRFVzlTQnk5bWhldEE0cVB2ZU5YT0xDanlLZGNBT2FCbmpUN2c?oc=5)
-
----
-
-### [In-vitro Colorectal Cancer Screening Tests Market is Experiencing Rapid Growth and is Projected to Reach $1.82Bn by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
-
----
-
-### [Myriad Genetics, DoMore Diagnostics Launch Phase III Colon Cancer Trial With Multimodal Dx Strategy](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
 
 ---
 

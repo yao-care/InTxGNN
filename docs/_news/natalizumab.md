@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>37 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Erythrodermic Psoriasis Risk Factors Differ by Disease Course](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
+
+---
 
 ### [IL-23 Inhibitors Linked to Cardiovascular Risk in Psoriasis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
 

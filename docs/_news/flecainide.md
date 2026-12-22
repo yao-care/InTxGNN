@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [SLEEP, INTERRUPTE­D](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+---
+
 ### [Makati Med opens centre for rare stroke-causing disease - Healthcare Asia Magazine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1JieVJob1JzLTFyaGp1YnRfLTFwMldUVWg2bmhpTWcwclFqcHdsSGx1bFFjZDV1MlRvVy1HZEhjeHdyelNlMUxQV1RwRzVJOTR0SThhZzhpLWs5dE1PSE9PaF93bnl0bGZzc1JwSmNmYkoyaDd1Q0FYeVBiQ2lHQld5X0ZDQ01QNExSU01aci1SQlpnVHNybi1USk03NHRSOEszVXM0a3Z6U1k?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3); “brain stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
-
----
-
-### [People who followed the Planetary Health Diet most closely had a 40% lower stroke risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWt0azgxWWxoajY3YkZTTE1ySXdwVzRHb2RIdU5yLVNKSTVQMUk0SG1LNGxORUJ2eUhReGgwNVg0QUxpSHVGTVl5R3FOT3A5S0pIWkhVYi0zZ1hmdjNyaHNtRUhiTXhSQmpVZXkzSGhJWVN4QzVSOTNuYlBseEptMEVVNU4tS2ZfaE5zTWZza3RxclJYRlF3dHhxZ0FoeHlBSnVQNkx1eV9zNXlNbk9zdWV0cDYzNDJ6bDhEdmRQU1FmeGprNVhaNVFkR2NWVzdP?oc=5)
-
-2026-12-14 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWt0azgxWWxoajY3YkZTTE1ySXdwVzRHb2RIdU5yLVNKSTVQMUk0SG1LNGxORUJ2eUhReGgwNVg0QUxpSHVGTVl5R3FOT3A5S0pIWkhVYi0zZ1hmdjNyaHNtRUhiTXhSQmpVZXkzSGhJWVN4QzVSOTNuYlBseEptMEVVNU4tS2ZfaE5zTWZza3RxclJYRlF3dHhxZ0FoeHlBSnVQNkx1eV9zNXlNbk9zdWV0cDYzNDJ6bDhEdmRQU1FmeGprNVhaNVFkR2NWVzdP?oc=5)
 
 ---
 

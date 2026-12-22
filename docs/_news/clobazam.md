@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Satellites Reveal Doubling of CO₂ in 2026 Due to El Niño, Droughts, and Fires in Indonesia, According to Caltech Study - Noticias Ambientales](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY0ZPX1BCdzdGeVY5Z1o1MExiR0xyMVg5RU5HeDFsQlAxdW1zckYtR25VZF9wZjBTVk5fTE05QUxZdXhITnpsWjA5ZnE1ak0yMmhPc3NaXzd0VDlrWHRYclBFZjFtZUR1MXFkSWRNWEcyZFJBMjZPQVJOUFBlMU9sczR3RFB2dW81YUQ1LUo0RE1pOERnWnpUT2RJV3RoWHJCeHlIS1cxOXF3ckhQbmQzQTRheEtYNnV1b0RtVXJZUUFBVE5xVjhxRFVkQzQ3ME9CQldCbU9rclZmNWRKTnBrbUQzU1FKR0R1Vk5sdnp0c3ZDOHd4RTRN0gH8AUFVX3lxTE1UWDRNblR2X2pKNlNOYkhmb2RlN1Rtc21OaWZDSGJDMkpHdkhzckFvY054RFUyYlBuNnVaZnlVQUxaOVpHS1N4dzI3bmk0V0VCRFVOSWRqYjYwZ0VGb1MxQmRoNjVrcDd5dVliQ00tVnpYbXh3QzhJTDU1N3Y5Tkc0eTlHOWRja2J6WmtoRGh1Sl84M2VsWDdxMFZLOHpJNFlUR1Zudnl3ekdQYWFKMUJNRFdZeEFxMGlleW5NS21ROG5xT2VMcTljNXVuZ1JYdjdFYzItZldDaHl1Y2NGNVAyWXBWTWpibGJRVW90Nml3bm16NDhGYTNLWkl0Mw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
+
+Source: [Noticias Ambientales](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY0ZPX1BCdzdGeVY5Z1o1MExiR0xyMVg5RU5HeDFsQlAxdW1zckYtR25VZF9wZjBTVk5fTE05QUxZdXhITnpsWjA5ZnE1ak0yMmhPc3NaXzd0VDlrWHRYclBFZjFtZUR1MXFkSWRNWEcyZFJBMjZPQVJOUFBlMU9sczR3RFB2dW81YUQ1LUo0RE1pOERnWnpUT2RJV3RoWHJCeHlIS1cxOXF3ckhQbmQzQTRheEtYNnV1b0RtVXJZUUFBVE5xVjhxRFVkQzQ3ME9CQldCbU9rclZmNWRKTnBrbUQzU1FKR0R1Vk5sdnp0c3ZDOHd4RTRN0gH8AUFVX3lxTE1UWDRNblR2X2pKNlNOYkhmb2RlN1Rtc21OaWZDSGJDMkpHdkhzckFvY054RFUyYlBuNnVaZnlVQUxaOVpHS1N4dzI3bmk0V0VCRFVOSWRqYjYwZ0VGb1MxQmRoNjVrcDd5dVliQ00tVnpYbXh3QzhJTDU1N3Y5Tkc0eTlHOWRja2J6WmtoRGh1Sl84M2VsWDdxMFZLOHpJNFlUR1Zudnl3ekdQYWFKMUJNRFdZeEFxMGlleW5NS21ROG5xT2VMcTljNXVuZ1JYdjdFYzItZldDaHl1Y2NGNVAyWXBWTWpibGJRVW90Nml3bm16NDhGYTNLWkl0Mw?oc=5)
+
+---
 
 ### [Two Vessels Hit by Unidentified Projectiles in Strait of Hormuz, Fires Reported - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0NTJ3U0RPTjUtVlZ0QS1JQnhBbEp3bHFTQzI1c0IxWUJneEg1M2R0M0wyb1hTd0ROUnU4TXQ2RTJpQmVrWGE0VFBELVQ5VF9TOTlNSWZJem41WWZ3eVpidXVfaXdfOV9GeEhXWERMOUpZUWFleWRISEc5MFJQQUNFaGtYVG9jLVZBcFdLdzZmOVZiZXFRRWpCclJlZFU?oc=5)
 

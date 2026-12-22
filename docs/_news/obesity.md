@@ -42,6 +42,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLURXT1gwcj
 
 ---
 
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
+
 ### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
 
 2026-12-20
@@ -423,14 +431,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxV
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVlN6R2tTZ2pZbUJjVVhtUmV3bWNYWlVzTDNKaEhBVW9CeGMzdld5cnpRNFVLd19FRHpic1NvZmpYbXpXSmNibTNGTGIxc2Z2S1ZVdXVBZWJFdTZZclEyZ2lScmpKcDZjZ0pHRlQ1S2VRM1gxZ2oxX1BIVVIyTkI2UmZTU3h3U2NqQ3hDQ3AtOGdWSHg3UTNmemtPZw?oc=5)
-
----
-
-### [Access to Glucagon-Like Peptide-1 Receptor Agonists for Obesity Treatment in Severe Mental Illness: A Question of Therapeutic Equity](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
-
-2026-11-28
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
 
 ---
 

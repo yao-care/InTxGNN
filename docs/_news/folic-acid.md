@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Folic Acid. 1 predicted indications."
 permalink: /news/folic-acid/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Folic Acid News
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Folic Acid with the latest h
 
 ## Related News (3)
 
-### [Bread, pasta cakes in UK have changed - not just added folic acid - Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTBpaWY0LTFtQXY2NTZBelQwdElSY1U1Yk83SUE0R19nUDlvRTFDUU9NSEd6dEZaT3RsVDVhdlA5VjFNeHVEZG5XZnlaVGFKMGk2dTRTTjVGU0dGSHhMUS04aTJjRXk0UDJzSm9OUjB6WkpKaVIyaDQ5aFdMU3N2S2pONDR6Vml1YTF3TGliX04?oc=5)
+### [Bread, pasta cakes in UK have changed - not just added folic acid - Coventry Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPck1vWWhKWVlkcTFucTctOVF0Y1EwQ3d3Sk1IaUMxMk5ZTkt5aGx2eGRKZUk2UV9lLVRVZllyUi0xckRpZVRkNUdweU5BSzJJRzRCeGp3UjhjM1lpb2dzemo2WnJtTVBKZ1BDeDg5aXM3YTVNNVNZZXVFY2FzQnZzOUxxRmpYWml5RzFHM2JxbnByUQ?oc=5)
 
 2026-12-21 <span class="news-drug-tag">Folic Acid</span>
 
 <span class="news-basis">Link: “folic acid” → the news mentions this drug</span>
 
-Source: [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTBpaWY0LTFtQXY2NTZBelQwdElSY1U1Yk83SUE0R19nUDlvRTFDUU9NSEd6dEZaT3RsVDVhdlA5VjFNeHVEZG5XZnlaVGFKMGk2dTRTTjVGU0dGSHhMUS04aTJjRXk0UDJzSm9OUjB6WkpKaVIyaDQ5aFdMU3N2S2pONDR6Vml1YTF3TGliX04?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTlPT0FZenl3MUNxV29oTG8zaXFXbXJVcHFoemhIOTJyMmNoaG5sM2xnQ25QRGdzVmoyNXFlbTZLaXk1V1J1dFJKcWxiaTdZdEt1ZzN1TlRjNjVyY0l6blBwODQycGFJMm5SMFJMOUxOMVRZYlIzbC1IaUpqTGplZklVNUhiblJJZUE?oc=5)
+Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPck1vWWhKWVlkcTFucTctOVF0Y1EwQ3d3Sk1IaUMxMk5ZTkt5aGx2eGRKZUk2UV9lLVRVZllyUi0xckRpZVRkNUdweU5BSzJJRzRCeGp3UjhjM1lpb2dzemo2WnJtTVBKZ1BDeDg5aXM3YTVNNVNZZXVFY2FzQnZzOUxxRmpYWml5RzFHM2JxbnByUQ?oc=5) · [Cambridge News](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTBpaWY0LTFtQXY2NTZBelQwdElSY1U1Yk83SUE0R19nUDlvRTFDUU9NSEd6dEZaT3RsVDVhdlA5VjFNeHVEZG5XZnlaVGFKMGk2dTRTTjVGU0dGSHhMUS04aTJjRXk0UDJzSm9OUjB6WkpKaVIyaDQ5aFdMU3N2S2pONDR6Vml1YTF3TGliX04?oc=5)
 
 ---
 

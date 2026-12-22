@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 36 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 35 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [Self-assembly of carfilzomib-loaded nanomicelles for Multiple myeloma therapy - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE12eU1sa1QwS2F4SnpXdVgzUUJ1aFl3Z2F4R0pYVzIwMUVoSkFYaF9ydFRnTmJaeEJiVzMtWVlHd3E0T0pEU2dzaG1oalExOGlXZlNiMjJ3NzlOb3g0QXhzT19aSEFra1k5REQ5eQ?oc=5)
 
@@ -317,14 +317,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX
 2026-11-30
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
-
----
-
-### [Multiple Myeloma Shows Highest Heart Attack Risk in Cancer Patients](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhfNXYzcWVQNUUzb3FMLWwwR2RIeEd4TnlHcE5lcnlfWWtWNmd4QUtGMFRJbnhENUI3bXdTYTNRVTRVazhzRGZlZzhRNWxwZzNJMEY0dzF5YUtVMndwc215OE9idHJVd1FOUEJBOHduX2lOajA0SHd1R3h0U2ZEQ05uU01NM3F0SHZUdWt5a0tpNzFlNXV5NjNVbjMwNURJZGk1SEdaazNqM01zZUE?oc=5)
-
-2026-11-22
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblhfNXYzcWVQNUUzb3FMLWwwR2RIeEd4TnlHcE5lcnlfWWtWNmd4QUtGMFRJbnhENUI3bXdTYTNRVTRVazhzRGZlZzhRNWxwZzNJMEY0dzF5YUtVMndwc215OE9idHJVd1FOUEJBOHduX2lOajA0SHd1R3h0U2ZEQ05uU01NM3F0SHZUdWt5a0tpNzFlNXV5NjNVbjMwNURJZGk1SEdaazNqM01zZUE?oc=5)
 
 ---
 

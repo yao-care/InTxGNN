@@ -3,7 +3,7 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 25 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 26 articles, 2 related drugs."
 permalink: /news/iddm-1/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
 
@@ -181,6 +181,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOY
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+---
+
+### [New Monash spinout Lorikeet Therapeutics to advance type 1 diabetes treatment research - Monash University](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHl6cENkdmdWSTB5dDN5M2dYb2k3a3RWaFh1dzRhUk5YeUNTMnp4WVNRb2o3N2Rhak83OWwxRVpQVmtpVFFEU3c0QjUtSVV5VURxNVQ0dVdjTFdaUWVHRDBfZDRpS3dQOEgzaHExTlQ2cDRxLTIzc2JtUldDcGtPektiT1JGSVBnVlBfbUxUZ0w3QnJ2SDk5cmY5RE9CUy1DTzZuYXIyWW1jeXNKdnlfcUJHQVcxS25Ld0ZBMy1BYkMxczVKSlA0?oc=5)
+
+2026-12-17
+
+Source: [Monash University](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHl6cENkdmdWSTB5dDN5M2dYb2k3a3RWaFh1dzRhUk5YeUNTMnp4WVNRb2o3N2Rhak83OWwxRVpQVmtpVFFEU3c0QjUtSVV5VURxNVQ0dVdjTFdaUWVHRDBfZDRpS3dQOEgzaHExTlQ2cDRxLTIzc2JtUldDcGtPektiT1JGSVBnVlBfbUxUZ0w3QnJ2SDk5cmY5RE9CUy1DTzZuYXIyWW1jeXNKdnlfcUJHQVcxS25Ld0ZBMy1BYkMxczVKSlA0?oc=5)
 
 ---
 

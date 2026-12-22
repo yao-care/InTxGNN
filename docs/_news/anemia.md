@@ -3,9 +3,9 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 41 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 42 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # anaemia (anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Iron Deficiency in Women Extends Beyond Anemia, Review Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxPe
 2026-12-21
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
+
+### [Patient Wasn’t Warned About Anemia Due to Xarelto, Lawsuit Claims - Top Class Actions](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjJ0enh5RUhMUnI4d1pvUi1aeVUwam9IdG5CRUZUenh0MU9NLVZrbDlhWHNobEljSWw0dG9IdTZWQm5uSm1oUk04MlZNOE1ndDRyNmtrb1hRMFh5V1k2WHNkNXcxNnhQMVo2RUM4RFN2Z3dVcmlIRDV4ZVZleXRrNnUwUUZqUTFlaEo2SWRkSklVTlhtUlVQVjNsdVl2N2FPS3B1V1NsLTI3STY0dmRXbXk4bWJiMkgzVk9BV3ZLVmIxd1U?oc=5)
+
+2026-12-18
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjJ0enh5RUhMUnI4d1pvUi1aeVUwam9IdG5CRUZUenh0MU9NLVZrbDlhWHNobEljSWw0dG9IdTZWQm5uSm1oUk04MlZNOE1ndDRyNmtrb1hRMFh5V1k2WHNkNXcxNnhQMVo2RUM4RFN2Z3dVcmlIRDV4ZVZleXRrNnUwUUZqUTFlaEo2SWRkSklVTlhtUlVQVjNsdVl2N2FPS3B1V1NsLTI3STY0dmRXbXk4bWJiMkgzVk9BV3ZLVmIxd1U?oc=5)
 
 ---
 

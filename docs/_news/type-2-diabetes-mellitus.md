@@ -3,7 +3,7 @@ layout: default
 title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 41 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 42 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>41 news articles</strong> and 9 related drugs.
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>42 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Why people with diabetes need to think beyond blood sugar as they age - The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
+
+2026-12-22
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
+
+---
 
 ### [Take a walk, tame your sugar - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1dRN3lQUDlsQ2NldGg2MnJIRlBhYmtmRGQtM0dxQ04zNlBmdGhSZC1Xb1BrSG5KeHpaemt0YlFYZ013MWNsOFNCZldQNFRqYTRTZ1d5eEJPQ2FRUkxzbVVWY3VvWmJFMDlpVEUwNGFLRmxiM3o2ZWllRVZMRUNRM0ZObloyUHNnc1A5VFRBWkR1RjDSAaABQVVfeXFMTnFiNFAtNTR4dDNqOXByWFJLTjFrNnRIUFo5b0JsZVYwbEMtMkozTUdOTEJKWE1vTFdLZnVRNHhpV3Nic3NuSGpBdV9QZmVwdXV3d005ODNrOWJ5UmZpcWIwMTRfd2ViREt3ZTJCWGFiX2RWOGdsVWRUNnREcDVvWFUtWWMxbmRSdjZNWDBQMExLeS1NSWJfcUxrZ0hPWDV0NQ?oc=5)
 
