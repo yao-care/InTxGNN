@@ -21,10 +21,10 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 
 - `/` Home
 - `/drugs/` All Drugs — All drug validation reports and evidence level statistics in InTxGNN.
-- `/evidence-high/` High Evidence (L1-L2) — L1-L2 drug repurposing candidates in InTxGNN, supported by clinical trials or systematic reviews.
+- `/evidence-high/` High Evidence (L1-L2) — 52 medicines at evidence level L1–L2 on this site (India), e.g. Bendamustine, Bromfenac, Bupropion, with the main predicted new indication, local products in the Indian Medicine Dataset and review-log entries for each.
 - `/clinical-trial-evidence/` Indian Medicines with Trial Evidence for a New Indication — Medicines sold in India (Indian Medicine Dataset) whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, trials.
-- `/evidence-medium/` Moderate Evidence (L3-L4) — L3-L4 drug repurposing candidates in InTxGNN, backed by observational or preclinical evidence.
-- `/evidence-low/` Model Prediction Only (L5) — L5 candidates in InTxGNN: model prediction only, with no clinical or literature evidence yet.
+- `/evidence-medium/` Moderate Evidence (L3-L4) — 89 medicines at evidence level L3–L4 on this site (India), e.g. Abatacept, Acitretin, Alprazolam, with the main predicted new indication, local products in the Indian Medicine Dataset and review-log entries for each.
+- `/evidence-low/` Model Prediction Only (L5) — 698 medicines at evidence level L5 on this site (India), e.g. Acarbose, Aceclofenac, Acenocoumarol, with the main predicted new indication, local products in the Indian Medicine Dataset and review-log entries for each.
 - `/methodology/` Methodology — How InTxGNN produces and validates predictions: TxGNN deep learning prediction, evidence collection, L1-L5 grading, and decision recommendations.
 - `/guide/` User Guide — InTxGNN user guide: how to look up drugs, read evidence levels and interpret recommendations.
 - `/sources/` Data Sources — Data sources behind InTxGNN: the public Indian Medicine Dataset (GitHub), TxGNN, ClinicalTrials.gov, PubMed and DrugBank.
