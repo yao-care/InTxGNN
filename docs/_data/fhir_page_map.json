@@ -48,6 +48,7 @@
         "AuTxGNN",
         "CHTxGNN",
         "CaTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN",
         "UkTxGNN"
@@ -333,6 +334,7 @@
         "CaTxGNN",
         "ITTxGNN",
         "SATxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN"
       ]
@@ -1339,6 +1341,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN"
       ]
     },
@@ -1595,6 +1598,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1900,6 +1904,7 @@
       "sources": [
         "CHTxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN"
       ]
