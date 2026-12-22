@@ -129,6 +129,16 @@ Source: [House.gov](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR
 
 ---
 
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
 ### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -526,16 +536,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekN
 <span class="news-basis">Link: “myeloid leukaemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFalBjZkt6anE3RlFCeXNGZ0g4Y2doRU1CaFdyaHgtMHhKUk5JOUFadHd6UU05RmtEakhyb1JqNTAybFlJYWFmYmsxSmNEQXFYY2xKVTU4azdrM1c3VlZoWWJXTnJMbk1oSG9vOEEwYzlCbVlBd1RfckNrQ2lObmhmLWFqLUQzT19LSGZZTE5kQi1OVlp5Sl9reF9ITnNXLWNyYmx4V0oxVUNFZVRsQXV0b3p5REVBbE8yV2FWd3Z3Mk1VZTFqSGtFc2puS3NiZzU5VkJqN1lMdWF6ODhJUTNiSFo5RTd0RGtrMHFOSnlTa2IyZXpqZG10YXo4amVIQ043ZVNHSEdRaTdVemN6MndKYTY4d1h5aDZOUm1NbVQtQkxMMkFqbTBuLURRcmwxZE5jZnhmdw?oc=5)
-
----
-
-### [UK Mom Says Doctors Initially Dismissed Symptoms Before 2-Year-Old’s Leukemia Diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnMxZlJFTlFrd1JyaXh3QjZWWEpDQnNZRjh2NzNkVmdxT3g0M2ZQOUdhT0RLR3REaXBjaUFTRXVnN09ic2NYOVl4UHMtY01ienlLTTdDbk5VT2tmRWRKMF9lbmt1Y19kZ3RyRkQ3REQ5RnFjX0cxb2JoYnNSU2tBMndNYWF2NjAwZEk5WG1pU29LSVNPQVdCRlEyVGZKd2VUVjFMU2xyYXgxVGZSd2cyOXYxVQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnMxZlJFTlFrd1JyaXh3QjZWWEpDQnNZRjh2NzNkVmdxT3g0M2ZQOUdhT0RLR3REaXBjaUFTRXVnN09ic2NYOVl4UHMtY01ienlLTTdDbk5VT2tmRWRKMF9lbmt1Y19kZ3RyRkQ3REQ5RnFjX0cxb2JoYnNSU2tBMndNYWF2NjAwZEk5WG1pU29LSVNPQVdCRlEyVGZKd2VUVjFMU2xyYXgxVGZSd2cyOXYxVQ?oc=5)
 
 ---
 

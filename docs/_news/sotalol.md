@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+---
 
 ### [Starting Anticoagulation in AFib: Stroke Scores and Modifiable Bleeding Risk - Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
 
@@ -87,6 +97,16 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt
 <span class="news-basis">Link: “brain stroke” → predicted indication “stroke disorder” (L5)</span>
 
 Source: [Mid-Day](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
+
+---
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 ---
 

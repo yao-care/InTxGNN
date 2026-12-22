@@ -3,7 +3,7 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 10 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 12 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+---
 
 ### [Starting Anticoagulation in AFib: Stroke Scores and Modifiable Bleeding Risk - Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
 
@@ -64,6 +72,14 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 2026-12-19
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 ---
 

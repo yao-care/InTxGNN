@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Retrospective Study Finds No Significant Adalimumab Benefit in Sarcoid Uveitis](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjVwLUh5X0JfWEItQmtwN1FjXzhEdi12eTBYUzlacW9TNlRVX2xUN00xbC1Ha2hyOVJwd1M5Rkk5dTFwVHdOQzdzVG5VQk1yRDdRaUFqeFFCSnJOaFNWX3J1bVB2Y2Nfb2xSaFJWbjFrWVE0N012OVVsaEczLXpzV0cyWlRtSURieWV0bGZGVEgyeXRJdEpOM1hMTjFFX3lsTnNqVjBB?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Adalimumab</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjVwLUh5X0JfWEItQmtwN1FjXzhEdi12eTBYUzlacW9TNlRVX2xUN00xbC1Ha2hyOVJwd1M5Rkk5dTFwVHdOQzdzVG5VQk1yRDdRaUFqeFFCSnJOaFNWX3J1bVB2Y2Nfb2xSaFJWbjFrWVE0N012OVVsaEczLXpzV0cyWlRtSURieWV0bGZGVEgyeXRJdEpOM1hMTjFFX3lsTnNqVjBB?oc=5)
+
+---
+
+### [Pediatric uveitis prevalence doubled since 2016, study finds - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMisgFBVV95cUxQemJOQnhlWTNwZHhpNWE1VWpwcmNDdzl2dEExWFhrUWJrSDFtckxUVFJWNlFoREdMNEV3bkJnS1c4cGpBY3FHUXk0dW1sZmJNaDhvWUQzU1NzX2ZPQWI3X0FJSzVsUkJiZHhKYzlKS1pGeGsxRi10aGpKeG9pSVBpcWpjb1B1U0RPclgyQnRqeXBoRTBXYnA2ZWF2aS1NMFFkLTVwTjFaV1V1SkJkUXVtU3pn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMisgFBVV95cUxQemJOQnhlWTNwZHhpNWE1VWpwcmNDdzl2dEExWFhrUWJrSDFtckxUVFJWNlFoREdMNEV3bkJnS1c4cGpBY3FHUXk0dW1sZmJNaDhvWUQzU1NzX2ZPQWI3X0FJSzVsUkJiZHhKYzlKS1pGeGsxRi10aGpKeG9pSVBpcWpjb1B1U0RPclgyQnRqeXBoRTBXYnA2ZWF2aS1NMFFkLTVwTjFaV1V1SkJkUXVtU3pn?oc=5)
+
+---
+
+### [77-year-old man with ventricular tachycardia transported, Dearborn MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → predicted indication “ventricular tachycardia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+---
 
 ### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
 
@@ -111,6 +141,16 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaEx
 <span class="news-basis">Link: “ventricular tachycardia” → predicted indication “ventricular tachycardia” (L5)</span>
 
 Source: [McGill University Health Centre](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaURxaEVIaUUwTE1MMk5HRTNKVVBOQzIxR2MzVGlJLUxoWDRNVnViazdXalBuT1NCNHFIQ3NUQk43R25MejdST3hJSU95MXVOWEFlX2dZMzJDMVlzQUtOSm1BN1F4aXhka3IyeGY3eWhCMzVlZXpsSTNmcnhxSVVLN18wYVp1YUlYSVBiRXNDSDQ5NHNHN2tQNmRPT3BmanVDakYw?oc=5)
+
+---
+
+### [Field Medical Enrolls First Patient in VERITAS Scar VT Pivotal Study of FieldForce™ Pulsed Field Ablation System for Ventricular Tachycardia - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → predicted indication “ventricular tachycardia” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
 
 ---
 

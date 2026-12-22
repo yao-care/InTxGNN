@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+---
+
+### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
+
+---
+
 ### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hypertension</span>
@@ -511,36 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
-
----
-
-### [Horror blood pressure warning issued to older adults as doctor reveals 7 simple fixes - Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
 
 ---
 

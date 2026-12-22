@@ -164,6 +164,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQ
 
 ---
 
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
 ### [OSUCCC – James Research Identifies Genetic Deficiency Linked to Better Immunotherapy Response in NSCLC](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
 
 2026-12-20 <span class="news-indication-tag">NSCLC</span>
@@ -531,16 +541,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2NMNlU5Y
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
-
----
-
-### [circNTNG1 Overexpression Slows Lung Cancer Cell Growth in Lab and Mice](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
 
 ---
 

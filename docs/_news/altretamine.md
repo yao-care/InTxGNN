@@ -40,6 +40,56 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 
 ## Related News (50)
 
+### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
+
+---
+
+### [CWH43 Links Breast Cancer Cell Traits to Metabolic Signalling](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVRLWUctZGw1MVcxRGt5NWlwaXJKMDBYWUIwMndLX3d2UkFYWVJKaHVVNHdER2FEbVVyZm5scTBFT01qdHhOaWt0RVlEQmdiUHBvWkVubHVDY21LbWFfM2hJalYyQmdxMWlKZjcwS1NCRTJZTWNNYXRzT1FCRHJhNW8yYzlzS0w2NEtBUEVkNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVRLWUctZGw1MVcxRGt5NWlwaXJKMDBYWUIwMndLX3d2UkFYWVJKaHVVNHdER2FEbVVyZm5scTBFT01qdHhOaWt0RVlEQmdiUHBvWkVubHVDY21LbWFfM2hJalYyQmdxMWlKZjcwS1NCRTJZTWNNYXRzT1FCRHJhNW8yYzlzS0w2NEtBUEVkNA?oc=5)
+
+---
+
+### [Cancer immunotherapy through the ages: Historical development, current role and future perspectives in triple-negative breast cancer - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CemtjMWgyenJqWGxVQ3FoNWRHak9ubHJQeDhweUlvamxKU3k3RXFyVmtLUHp5bFRidGxUV2VmcndlYnpKMHNLNEwwaUJhaFQ0ZC1mazRXN1RxRG5pX21GR3E0RFFIdmdLQ280?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CemtjMWgyenJqWGxVQ3FoNWRHak9ubHJQeDhweUlvamxKU3k3RXFyVmtLUHp5bFRidGxUV2VmcndlYnpKMHNLNEwwaUJhaFQ0ZC1mazRXN1RxRG5pX21GR3E0RFFIdmdLQ280?oc=5)
+
+---
+
+### [CAMK1D Drives Metastatic Traits in Triple-Negative Breast Cancer Models](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
+
+---
+
+### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
+
+---
+
 ### [OrigAMI-1: Amivantamab in RAS/BRAF Wild-Type Metastatic Colorectal Cancer](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -487,56 +537,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening | Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
----
-
-### [Study: Healthy diet helps patients prepare for colorectal cancer surgery | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
-
----
-
-### [Verastem: Intelligent Development In Colorectal Cancer Could Carve Out A Niche (VSTM) - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
-
----
-
-### [College of American Pathologists (CAP) Updates 25 Cancer Reporting Protocols, Introducing Major Changes in Breast and Colorectal Cancer Staging](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
-
----
-
-### [Male Breast Cancer: Signs, Risks and What to Know](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVMyeDk4UGVZalI1OGhpcnhyVVRsbVIwSmdZbUh6X2tId2o4NzV5b0NrV0Z3bXRFVzlTQnk5bWhldEE0cVB2ZU5YT0xDanlLZGNBT2FCbmpUN2c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVMyeDk4UGVZalI1OGhpcnhyVVRsbVIwSmdZbUh6X2tId2o4NzV5b0NrV0Z3bXRFVzlTQnk5bWhldEE0cVB2ZU5YT0xDanlLZGNBT2FCbmpUN2c?oc=5)
 
 ---
 

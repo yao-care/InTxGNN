@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ## Related News (50)
 
+### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
 ### [Reduced sun exposure in winter increases vitamin D deficiency risk: Doctor shares warning signs and steps to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">vitamin D deficiency</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNM
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVJEQ1F0WjdadXBFd3BtVnNqS3FPNWl3SFdINFRnTlh6WmIxMjIydTRCNkh3R1JxR3NLaHRZSzg5NjdGejNOVGs1aG1zeE42ekZNVFIwYWlnOWtKYVY5WXdIOVpCSGFwdzVWYTdfV2Y5eHBWWkJtaTYzTGNrOExuaVNUQXpXb2w2LVQ5ckk5UDQ4R19wdDlJYmtmZzh6Q0QwblBCSGNR?oc=5)
-
----
-
-### [Seongdong-gu Expands Hypertension and Diabetes Medical Expense Support to All Ages, Up to KRW 80,000 a Year](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
 
 ---
 

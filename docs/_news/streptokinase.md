@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [New research underway on Field Medical’s PFA system for VT - Cardiovascular Business](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkRLNW9sTjdSaEtPaGlvX2pHdFQ5UWNsZ3hQVzJFRWdVX2RZVExDclAwaHpOdWd1VjJJU2lfblJ6R0s4QjRlS2h6VEhfLXZFSGI3VEdsY0pzSEIwTUZPclZrUHMxMENHU2ttQlAyZDM4S3pzTTg0czhvUE4xMnd6UmxNQ3BYYllBeTJ1cFlycWprT0Z2U0xoNGd2WFNPUnV1dkJGNGdJczV1N1hUMGZ2U1ByV292cEc5?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkRLNW9sTjdSaEtPaGlvX2pHdFQ5UWNsZ3hQVzJFRWdVX2RZVExDclAwaHpOdWd1VjJJU2lfblJ6R0s4QjRlS2h6VEhfLXZFSGI3VEdsY0pzSEIwTUZPclZrUHMxMENHU2ttQlAyZDM4S3pzTTg0czhvUE4xMnd6UmxNQ3BYYllBeTJ1cFlycWprT0Z2U0xoNGd2WFNPUnV1dkJGNGdJczV1N1hUMGZ2U1ByV292cEc5?oc=5)
+
+---
+
 ### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">heart disease</span>
@@ -59,6 +69,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3
 
 ---
 
+### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
 ### [PREVENT equations underestimate cardiovascular risk in women with breast cancer](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">breast cancer</span>
@@ -71,7 +91,7 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRS
 
 ### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
 
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span>
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -99,6 +119,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTU
 
 ---
 
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">angina</span> <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
 ### [Belly fat may explain why ultraprocessed foods are linked to heart disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
@@ -116,6 +146,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “cardiac disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWxkUE14TEktbFdHUmg1akRDR2RCQWJVdFBYeS01dTduQnBVTzdBeGl5dm9rTmdaXzE5bHZzcnYxMjhKdWd3RkpNaHVVYVlrTkZQOW4yMnR3aVR6elppYVNqcG5wdDUtaHE3OEhFekQtU0RHbDE5ZmpOMHYtREh6dGRyTTlHNzl4Tl9YdzJ0UURxeWVJWVdjX09Sczg1WXJJZ0hqdXBIQ1ZjRFRQd29MYzFYaVN2NzRSNXIybk1vZW5zTEg1US1LSEFPLWVxUi00QjYwM3o3dDNROTNLRFRFMEF0WjNzRFd6cG53R3kxdlhCbDBhUk9V?oc=5)
+
+---
+
+### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9OVXYzUUJVQ
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Connected to India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNakxKZnRES1ZqQlUzQmU3YjV4Q01PWWRQbDhOVzhXRld0VndVUElkejF2cTdOZm8xdkVoNGZocEVienhDNENoa1paMGFuLTJtWDUyZUtnY2FmeTV2WlY5NUl3VXRVa20yU1BrYlhKMmtEbS02Z1Juek96TjdiTkhsMWplaUNGN1RJYWJIV1FGa2VPZ3lTY3pBVEFsZWxxMlI3VFNVNUJIYzJsTVF4alFhaktrZlgzMHpmel9xWS1fcw?oc=5)
-
----
-
-### [Updated CVD Guidelines: Screen Earlier, Factor in Sex](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1pVbnVUZ3NYQlBLQkZBX0JYZWhsMFp3Umg2dGtsNjFFY2tQMnI2bjhFNnM2VXoxRFdXZEkxX1JGNHpkbUZWWXRSckJWemJUYlF3T3dfX0x6bDlnT3VlZWd4bm0yQjM3NEZfcE96QlljOFJNMjRMS0IwemRWZms4VTR6UEJsbkxiWnhXODFzUTBGczg4WmtTQVVkYTR2aTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1pVbnVUZ3NYQlBLQkZBX0JYZWhsMFp3Umg2dGtsNjFFY2tQMnI2bjhFNnM2VXoxRFdXZEkxX1JGNHpkbUZWWXRSckJWemJUYlF3T3dfX0x6bDlnT3VlZWd4bm0yQjM3NEZfcE96QlljOFJNMjRMS0IwemRWZms4VTR6UEJsbkxiWnhXODFzUTBGczg4WmtTQVVkYTR2aTg?oc=5)
-
----
-
-### [Infertility may signal increased risk of serious health conditions in men](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMk5RN1VCWlNPNU5kOGxwVm1UTjlJNWRKc3FVLXN4bzlMSjQzMVUwZGVPYlNMMl9iQVVqZTRkVXllZ3VxTDVsMFkyVVRnaGJiWW5nMERlVlpYYm4xLWVnY2RpNnl4OUw3MmppeXVYckI0WDhZY1FaYmxLdG9iUFpxV2xuTHk5NXhDY0lfZTE2czFNNEV6UDlXdVh4WnJQVUxYeFNNY2EtOUV6aGpxaVZhR0I2SXIyTURDd3NsRnpn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMk5RN1VCWlNPNU5kOGxwVm1UTjlJNWRKc3FVLXN4bzlMSjQzMVUwZGVPYlNMMl9iQVVqZTRkVXllZ3VxTDVsMFkyVVRnaGJiWW5nMERlVlpYYm4xLWVnY2RpNnl4OUw3MmppeXVYckI0WDhZY1FaYmxLdG9iUFpxV2xuTHk5NXhDY0lfZTE2czFNNEV6UDlXdVh4WnJQVUxYeFNNY2EtOUV6aGpxaVZhR0I2SXIyTURDd3NsRnpn?oc=5)
-
----
-
-### [50 years of heart: The next era in cardiovascular care - University of Ottawa Heart Institute](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlU5ZDBCREhJRUJkWTlwTGpJNTBKV2xMZDRaU0J3SHRNcnRfVjlCTzA0NlNWYWZoZ1VJRVJWNnA1YVhjaFAwdG1SUWlRMkV2WV83aFRteWVXa1FNUURqLWxxQ3VUSjk3RjAwQk9ZdWl1NUg1aDkwb1k5XzNGOWNkR0V2YTl1ZmxUSEVuQ291aElSQQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [University of Ottawa Heart Institute](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlU5ZDBCREhJRUJkWTlwTGpJNTBKV2xMZDRaU0J3SHRNcnRfVjlCTzA0NlNWYWZoZ1VJRVJWNnA1YVhjaFAwdG1SUWlRMkV2WV83aFRteWVXa1FNUURqLWxxQ3VUSjk3RjAwQk9ZdWl1NUg1aDkwb1k5XzNGOWNkR0V2YTl1ZmxUSEVuQ291aElSQQ?oc=5)
-
----
-
-### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 

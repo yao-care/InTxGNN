@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
+
+---
+
+### [Vitamin D Deficiency Linked to Poor Sleep in Hospitalized Heart Failure Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
 
 ---
 

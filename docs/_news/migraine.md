@@ -3,9 +3,9 @@ layout: default
 title: "severe headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe headache (migraine). 21 articles, 1 related drugs."
+description: "Health news about severe headache (migraine). 22 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # severe headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about severe headache (migraine)?">
-<strong>severe headache (migraine)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>severe headache (migraine)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “severe headache” and
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
 
 ### [Christiane Endler misses OL Lyonnes' 5-0 win with migraine - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVlWSGxMMmtmZk5ySWRlbTBkYTNTRVRUTEZHcWhfaFFmSnh3cGU3d04zTzBOUE9NLUstQmd2eF9ZSl95ZWU3Tk93ZDk2NWlTVW1MeFRFLTExUmZ5TGhlWkJOMENQRHE3NE5WQ1JvRnBfQkozZ1lrcnNram9GVWtnTEQtbU1DdE83aUlMYTdUTGVSaldCMjE3dHdSNHREalIwQlE?oc=5)
 

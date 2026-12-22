@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topiramate. 1 predicted indications."
 permalink: /news/topiramate/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Topiramate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Topiramate?">
-<strong>Topiramate</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
+<strong>Topiramate</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Topiramate with the latest h
 <p><a href="{{ '/drugs/topiramate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Individualizing Exercise Prescription For CV Disease Prevention - American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">fits</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
+
+---
+
+### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+---
 
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 

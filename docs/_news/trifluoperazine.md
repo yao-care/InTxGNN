@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Trifluoperazine with the lat
 
 ## Related News (50)
 
+### [Covid vaccine tech could offer a new way to treat schizophrenia, study finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk9MSXZySC1KU2c3aHJ6WWxaRnYtTk9NSml0VmhMZk5yVDhNOXBNdWluRFdZNzlwZWFudC1LalRmOFBRdUthbzhkMUtVS3VVTXVRVmtTdzVmLVo4X1VwS19PQUVvUlRoNWFIMFNDZnNURm5GZUJnMWRCTm9hSXZyVjR4QzFGbGFJcG5JRUtCMm85T1RibzBEZ1BFU2FkbzVEUXZDazJCZVdETHViR25sWUZB0gG3AUFVX3lxTE5GWWZRUThBam1pdDRCVlRrdTZ3RGhCZjhPeTNCSTlXdTJ0TE1KRGlPNkpibUs1REozQ1FCSU5rUkh6d2h4ZUlfcmo3Z05CVzQ2T2xXREhNakkzN0lGVVpGd0ZGdkR6ZUxtUm5qMnpLS1duS2Q5X3pXNUdYOFlMajlFQTdTYjFaUGVMM2pRRjYtcjJxZ09WZ3JiWkZtNkdRVzFZMUdPNHp2SjJZcGR3Mnlxd1dnS0JSaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk9MSXZySC1KU2c3aHJ6WWxaRnYtTk9NSml0VmhMZk5yVDhNOXBNdWluRFdZNzlwZWFudC1LalRmOFBRdUthbzhkMUtVS3VVTXVRVmtTdzVmLVo4X1VwS19PQUVvUlRoNWFIMFNDZnNURm5GZUJnMWRCTm9hSXZyVjR4QzFGbGFJcG5JRUtCMm85T1RibzBEZ1BFU2FkbzVEUXZDazJCZVdETHViR25sWUZB0gG3AUFVX3lxTE5GWWZRUThBam1pdDRCVlRrdTZ3RGhCZjhPeTNCSTlXdTJ0TE1KRGlPNkpibUs1REozQ1FCSU5rUkh6d2h4ZUlfcmo3Z05CVzQ2T2xXREhNakkzN0lGVVpGd0ZGdkR6ZUxtUm5qMnpLS1duS2Q5X3pXNUdYOFlMajlFQTdTYjFaUGVMM2pRRjYtcjJxZ09WZ3JiWkZtNkdRVzFZMUdPNHp2SjJZcGR3Mnlxd1dnS0JSaw?oc=5)
+
+---
+
 ### [Magnesium supplement is no magic pill for BP, do not stop your medicines - The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">anxiety</span>
@@ -522,16 +532,6 @@ Source: [MSN](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWN0NDNFc0swe
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [E! News](https://news.google.com/rss/articles/CBMingFBVV95cUxPeW5DSm0zS3d6aXFaZE9pellrV3FiWElscnE5VEpNWFh0YnJ1eUVlSVVUeHlhR2RjaC1va2xoSTVrZ0NRUnUxeUp4WC1VdzRUN0VROE1JNXJTRlhyTTMxek9yZmFTcFNTQlotcWNKMlBwZzhTcW5iRl96RHc0MTl5MjJ0bXZmNzNpeHVYbHppV3FsVDFhT2dac25yWkowdw?oc=5)
-
----
-
-### [Common Personality Trait Linked to a Higher Risk of Depression and Anxiety, Say Scientists](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
 
 ---
 

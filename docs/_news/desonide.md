@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>polyp of vocal cord</li>
+<li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 vocal cord polyp</span></li>
 <li>polyp of middle ear</li>
 <li>polyp of external auditory canal</li>
 <li>polyp of frontal sinus</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Mika Nakashima Pauses Singing Activities After Vocal Cord Polyp Diagnosis, Hopes to Return for Upcoming Festival - 玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
+
+2026-12-22 <span class="news-indication-tag">vocal cord polyp</span>
+
+<span class="news-basis">Link: “vocal cord polyp” → predicted indication “polyp of vocal cord” (L5)</span>
+
+Source: [玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 

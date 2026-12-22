@@ -161,6 +161,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQ
 
 ---
 
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
 ### [OSUCCC – James Research Identifies Genetic Deficiency Linked to Better Immunotherapy Response in NSCLC](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
 
 2026-12-20 <span class="news-indication-tag">NSCLC</span>
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPL
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Philippine Information Agency](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjV0bGhBQjJVaDZXbk1GTWpjbV9iaFlZVDR4eFZYV0xMZVY5SGZ3VjRZSzJRbUlibkRNYjJFTzYzUU80T21DeEdjTXloTUZJSkRnNF83QmR3U25vbmFLLXVaZjYwaWdOb2gtTjNsd216dENtcGdFTnpGMDhGSkJyS0Z1blZucDYtZ0E?oc=5)
-
----
-
-### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
-
-2026-12-18 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
 
 ---
 

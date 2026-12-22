@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paliperidone. 9 predicted indications."
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Paliperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Paliperidone?">
-<strong>Paliperidone</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Paliperidone</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Paliperidone with the latest
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Covid vaccine tech could offer a new way to treat schizophrenia, study finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk9MSXZySC1KU2c3aHJ6WWxaRnYtTk9NSml0VmhMZk5yVDhNOXBNdWluRFdZNzlwZWFudC1LalRmOFBRdUthbzhkMUtVS3VVTXVRVmtTdzVmLVo4X1VwS19PQUVvUlRoNWFIMFNDZnNURm5GZUJnMWRCTm9hSXZyVjR4QzFGbGFJcG5JRUtCMm85T1RibzBEZ1BFU2FkbzVEUXZDazJCZVdETHViR25sWUZB0gG3AUFVX3lxTE5GWWZRUThBam1pdDRCVlRrdTZ3RGhCZjhPeTNCSTlXdTJ0TE1KRGlPNkpibUs1REozQ1FCSU5rUkh6d2h4ZUlfcmo3Z05CVzQ2T2xXREhNakkzN0lGVVpGd0ZGdkR6ZUxtUm5qMnpLS1duS2Q5X3pXNUdYOFlMajlFQTdTYjFaUGVMM2pRRjYtcjJxZ09WZ3JiWkZtNkdRVzFZMUdPNHp2SjJZcGR3Mnlxd1dnS0JSaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk9MSXZySC1KU2c3aHJ6WWxaRnYtTk9NSml0VmhMZk5yVDhNOXBNdWluRFdZNzlwZWFudC1LalRmOFBRdUthbzhkMUtVS3VVTXVRVmtTdzVmLVo4X1VwS19PQUVvUlRoNWFIMFNDZnNURm5GZUJnMWRCTm9hSXZyVjR4QzFGbGFJcG5JRUtCMm85T1RibzBEZ1BFU2FkbzVEUXZDazJCZVdETHViR25sWUZB0gG3AUFVX3lxTE5GWWZRUThBam1pdDRCVlRrdTZ3RGhCZjhPeTNCSTlXdTJ0TE1KRGlPNkpibUs1REozQ1FCSU5rUkh6d2h4ZUlfcmo3Z05CVzQ2T2xXREhNakkzN0lGVVpGd0ZGdkR6ZUxtUm5qMnpLS1duS2Q5X3pXNUdYOFlMajlFQTdTYjFaUGVMM2pRRjYtcjJxZ09WZ3JiWkZtNkdRVzFZMUdPNHp2SjJZcGR3Mnlxd1dnS0JSaw?oc=5)
+
+---
 
 ### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 

@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">stroke disorder<span class="indication-tag">📰 brain stroke</span></li>
+<li class="indication-matched">stroke disorder<span class="indication-tag">📰 stroke</span></li>
 <li>sick sinus syndrome 2, autosomal dominant</li>
 <li>ABri amyloidosis</li>
 <li>sarcoglycanopathy</li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
+
+### [US researchers revive dormant spinal circuits in 47 paralyzed volunteers](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
+
+---
+
 ### [SLEEP, INTERRUPTE­D](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
 
 2026-12-22 <span class="news-indication-tag">stroke</span>
@@ -50,6 +70,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+---
+
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+---
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
 
 ---
 
@@ -143,6 +183,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 
 ---
 
+### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
+
+---
+
 ### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">stroke</span>
@@ -233,6 +283,16 @@ Source: [Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReT
 
 ---
 
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
+
 ### [After Two Years of Paralysis, Dennis Prager Just Gave AmericaFest a Moment to Remember](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGY3OVh3S251QTZwUjhvUlNOZnBoWjc2QTNlakNCYi01S1NTSmhYRW04VlM1OFhGeTlJQ0M1N1NneUV5RXo3YUhzeFI2U2otU0VRcWE3OHI0eXFmOXpJZnhTSm1RczJmM2dvellxdXBIVGNMUy1vQ2hCOEZHUlNvU2dVd3I4bUhzanM2VktiUHVCaFNwQUpNYlNCOVBDdjdfRkpNUHkxQXdrTUdvbkI1ZXlwdGhZY21JNWU5cHliNzJaQmhRVW94M3IyMDFzS3NYbjFUUg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">paralysis</span>
@@ -300,6 +360,16 @@ Source: [www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
+
+---
+
+### [After suffering a stroke in the cold weather, the man stayed home for 3 days and rubbed menthol balm on himself.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVQ1YXVqRzN3X2RtMGhUTEZYMm1TbmdURWg1Q0t2LXZqVXVqeDluSEp6LVRaem9qbmd3WW9tazFiTmVMcmdKMVpYU0ZodUJtVDFTNS1xVm9OV1JUVGFhRU1HN3FWNW9XcU9wSHVjbWNwdmJGaU1KU1ZtdDFuMy1zUTRtVUhTMDdWSEFGS0k1MTkyZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVQ1YXVqRzN3X2RtMGhUTEZYMm1TbmdURWg1Q0t2LXZqVXVqeDluSEp6LVRaem9qbmd3WW9tazFiTmVMcmdKMVpYU0ZodUJtVDFTNS1xVm9OV1JUVGFhRU1HN3FWNW9XcU9wSHVjbWNwdmJGaU1KU1ZtdDFuMy1zUTRtVUhTMDdWSEFGS0k1MTkyZw?oc=5)
 
 ---
 
@@ -403,6 +473,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 
 ---
 
+### [Understanding Justin Bieber’s facial paralysis - The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [The University of North Carolina at Chapel Hill](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWV3V2Z2ZmtEeU05Q0xLUjM1eTg3dkU0aUNiNFJIbGZ1Y0RRN0h3WklfYzdTTUstcDFWZ3NPNTNwejduVEV3RjB0ZnhUQ25PU3hHR0hPLXFfZjN5WmRURmZ1MC1HeS1sSmxIZWtJeEt0Q0N1MjJNZUVaYkRtX2RrNQ?oc=5)
+
+---
+
 ### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 2026-12-17 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
@@ -460,86 +540,6 @@ Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
-
----
-
-### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
----
-
-### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
-
----
-
-### [European study: planetary-health diet adherence linked to approximately 40% lower stroke risk](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Dairynews.today](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTW0xZFdCN1NFM1FXazhDSzhHWGhEOF9UMXI3R0JaZ1BLUy1YaE1WWjM1RFpYQUZ4M0dhV1lxMXZaNWpYRVl0d0tndld5Z19ERXQ4ODNKV2l0ak9ydU9qZDUtdWJCQThKQVVaUEdtdmNTTXRfM3hsYWwzZHBVUGNOTzRJMl9MaEt2VnFVVUVuMUp0ZFRRbWtfVW9VdF9vbkVrREpSV1BGSFZvZjhHTkJrWVpuUU5xR0xfdkFVd3J6b09ZZDB0R282clctbEdrdw?oc=5)
-
----
-
-### [Improving Intermittent Pneumatic Compression Prescribing in a Stroke Service: An Uncontrolled Before-and-After Quality Improvement Study With Follow-Up](https://news.google.com/rss/articles/CBMisgJBVV95cUxPM0VZWnRUTFdCS290dGV2Y0NjRkktaFFLY1VIODNyNVl1NjhPN1ZsTGJZVU9YbUVqY0RwaFpCNncwZ3lUNlBHSnFvQUw2S1BxcGpTZFZ3VEJEQkVTMk5vVDNiRy1VNUE1ejdRTUxOaXVpOUlybDBSdm5vb3U2QlVoRk1kNkJ3TlZ6a1R3SFpOSy10eU02ZFQtTGI3MUVXNW5yR3BWTzBIaFItZ0E4SkREczN1czNPSGNfZHZQMnF3VE9Rd19KNUE5Z1VERlFnLVN0QlUxMmxIUURSa1hmeEk1S3VXRTNRSllRT1hwZHhrV0pTd1VVcEFwejZsWVJZWkRMelg2MjZnSDRKYWliMnBwRHE5RW5RVkFGN3ZSWWRFd0lhZnUwUjFwS0VyS2VWMVFMZlE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMisgJBVV95cUxPM0VZWnRUTFdCS290dGV2Y0NjRkktaFFLY1VIODNyNVl1NjhPN1ZsTGJZVU9YbUVqY0RwaFpCNncwZ3lUNlBHSnFvQUw2S1BxcGpTZFZ3VEJEQkVTMk5vVDNiRy1VNUE1ejdRTUxOaXVpOUlybDBSdm5vb3U2QlVoRk1kNkJ3TlZ6a1R3SFpOSy10eU02ZFQtTGI3MUVXNW5yR3BWTzBIaFItZ0E4SkREczN1czNPSGNfZHZQMnF3VE9Rd19KNUE5Z1VERlFnLVN0QlUxMmxIUURSa1hmeEk1S3VXRTNRSllRT1hwZHhrV0pTd1VVcEFwejZsWVJZWkRMelg2MjZnSDRKYWliMnBwRHE5RW5RVkFGN3ZSWWRFd0lhZnUwUjFwS0VyS2VWMVFMZlE?oc=5)
-
----
-
-### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
-
----
-
-### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
-
----
-
-### [Vinod Kambli suffers brain clot: Clotting increases brain stroke risk: 10 warning signs that need immediate... - Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
-
-2026-12-14 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3); “brain stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZQWEowbUpPQVlJOWJZUGtpUlJTaVRnVXFhV3VHNG1odVNkdXZMbWxDNDZKNEpBSktKRnpJb0RfbzhYN1BIbmxkWTIyMVEzSmhiMzR1RkJ0RUpoV0RvMWVZekxhVlhHeTdMS3FEUmtZRDRQejlfcDB3d19RWFQ4Ql8yd3pNdVpQNDI1eUpkOEJkUFdrcU1EUDl5U3VwRmV0S2hBVHZMQUhJemlJX1pSN2dteHVTZnVRZUg00gHAAUFVX3lxTE1kVEh2WWxNZ1NaNDdseHBQWGl0LTdLaDFmcG96bFRONm02WF9xOS1xcDYwMjJjMnpzb3VqSW9xeEozdjlZY0hYY24tMTVfLTlFUkhCTmtXMFQtd2xycWw1S3kzV3NBcmxPemstdWxlTGQyS2V0ODR1VTctTjJqcU95TEtWeENNQTdhU1plci1UMEJ6WTFUWW1rU2pHMGRHWV91V2RHM3ljcEFaSzU0ODV6ZnBWYWlPMWwxOWNVSk9Qag?oc=5)
-
----
-
-### [Clotting increases brain stroke risk: 10 warning signs that need immediate medical attention - Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3); “brain stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMmk2QTQ2YjAyZGE2LTRyQUttSFVRZ2ZacUtRLTFvVm04ZTRKT1ZjX2dBbE9Eamhfbll2QXJ4cm5VYnF1ZnhNZFdqODlwakhxNG5FSVNPdFB3NXBObncwZGkxd3hmUVpNRDFPOTFnVWtaNHl1NlI2dGwyamN3WnBDV3kzZnJ5OG1FaER6UDV1ZG01eDV2YUNZT01Vd0oxQW9lc2hiYjhPS0l0TW96czd6VEFoNXJlVE85M1pjeHB3RTZnR2N2VGVJUklxSQ?oc=5)
 
 ---
 

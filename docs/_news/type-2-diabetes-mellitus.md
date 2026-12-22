@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sugar (type 2 diabetes mellitus) News"
+title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 42 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 44 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
 
-# sugar (type 2 diabetes mellitus) News
+# type 2 diabetes (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>42 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>44 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (42)
+## Related News (44)
+
+### [A New Chapter in Type 2 Diabetes Care - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
+
+2026-12-22
+
+Source: [Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
+
+---
+
+### [Metformin no longer the first choice of diabetes treatment? What new ADA guidelines mean - The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
+
+2026-12-22
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
+
+---
 
 ### [Why people with diabetes need to think beyond blood sugar as they age - The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
 

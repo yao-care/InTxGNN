@@ -74,6 +74,16 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVdzZHp
 
 ---
 
+### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+---
+
 ### [TAG’s 2026 Pipeline Report: Research Toward a Cure and Immune-Based Therapies - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG9kalZfVnZHd1JKWndqN19SYWtGWFdxT1Z1c1FHaGRRMEE5aEF4VVhydGczbnpkdnpMVjFnc0VUaGlQSHc4T2pEUjdUZExQREoyVzJ2Q2hqckd3bDhNaUwxaW81U0s1WXlkYzQxZ0ctdlZEY05yWUVsU0VUaVc2T1l4RXNPdV81akFwd2dIdTJ2SnE0YjlwbEFUUFQwNThOelQ2V2dERkRVUQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -531,16 +541,6 @@ Source: [United News of India](https://news.google.com/rss/articles/CBMif0FVX3lx
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2xpNVZHZm9BM0tSMzZyT0dfZXlQRm1UVUpsYUFiVGZxZl9sMlZzdDdBME8tX1dPVDlrUWMwUnNFVzd6N2dkRXYyeW5tcVdsN2J3RGdRbGdhQldYamt2WlJzVlk4Qk5hZEhsM1E4cXFTcVZybnQzZ3Itd3B5eTZYSjNaSlo0b2JZQlNxQ202c0IwYXM0WE01R0tSckVkUkQzckliZTBkSFEyam5Oa3R0ZlBXRV8xODJMUV9GcFlyVHhIQ1BleTV3dm5sd9IB0AFBVV95cUxOdlhrTUtFdUlscEdGaW8zbVdlMVl6VzkyRWtYWVI4anVYYm9aenhLQ3V4eHdlTU5UX1pPZHp6d21ZSnNhcHVLbTV4MnpBbF9kQVpHbTlhMmZwRWRzS0ZUcGFlUnpjZEZLYlprdDViakNsX3p2VnlCVjZSbkhxcEdtU3VmaG9pS1hrRC1neVd2ZmtFZEo5bGdmeVZVWllnemotRDg1MW9zRklSLV9wOTI2bUlYSExJWWt2bXBBWlYwMjFTSVNGdDB4Yi1ZTUhnRkk2?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
 
 ---
 

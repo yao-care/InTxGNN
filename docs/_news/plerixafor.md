@@ -130,6 +130,16 @@ Source: [House.gov](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR
 
 ---
 
+### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
+
+---
+
 ### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -527,16 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxPbzA5a1FFal
 <span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnMxZlJFTlFrd1JyaXh3QjZWWEpDQnNZRjh2NzNkVmdxT3g0M2ZQOUdhT0RLR3REaXBjaUFTRXVnN09ic2NYOVl4UHMtY01ienlLTTdDbk5VT2tmRWRKMF9lbmt1Y19kZ3RyRkQ3REQ5RnFjX0cxb2JoYnNSU2tBMndNYWF2NjAwZEk5WG1pU29LSVNPQVdCRlEyVGZKd2VUVjFMU2xyYXgxVGZSd2cyOXYxVQ?oc=5)
-
----
-
-### [Multilayered Regulation and Clonal Dynamics of the miR-15a/16-1 Cluster in Chronic Lymphocytic Leukemia with del(13q) - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiswJBVV95cUxNOWlST3FRdTU5aGtaNUhKWlVGbXlEcEFINkI4X3pmRF9sZ1JVWTJOUzQ1LWF4cHI4ZE1aaFpYZUF1dGdEWEdIbEhhbnBXSFhDdE5EenUtYTV1VnNkZE5vOVBnRGxQMmRZbVpNWC11V19DT1UtdkVYODdnLVZJaDU2ZEhrbmlENG5vczIxX2tVRjVrSldjc0lqUlpqV1pVWXBFWVNudWJ0V3lJSHlXVE9naXlQNEhWOXROd2ZyYjhURk5aZExXRG4xbkJ5N0l4QVJKNFdNVFpCTExLdUNBTHJPdDY2M2YwZFVaSU5vT2h1OUo2REM1WWF5c2dfM0tzcjg4R1Jfcmk5TEFTQ3lYcmtoSks1TUFVQVpsWk9GcElQc0kyT2ZOb3BOdVRjM015ang3ajhF?oc=5)
-
-2026-11-26 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiswJBVV95cUxNOWlST3FRdTU5aGtaNUhKWlVGbXlEcEFINkI4X3pmRF9sZ1JVWTJOUzQ1LWF4cHI4ZE1aaFpYZUF1dGdEWEdIbEhhbnBXSFhDdE5EenUtYTV1VnNkZE5vOVBnRGxQMmRZbVpNWC11V19DT1UtdkVYODdnLVZJaDU2ZEhrbmlENG5vczIxX2tVRjVrSldjc0lqUlpqV1pVWXBFWVNudWJ0V3lJSHlXVE9naXlQNEhWOXROd2ZyYjhURk5aZExXRG4xbkJ5N0l4QVJKNFdNVFpCTExLdUNBTHJPdDY2M2YwZFVaSU5vT2h1OUo2REM1WWF5c2dfM0tzcjg4R1Jfcmk5TEFTQ3lYcmtoSks1TUFVQVpsWk9GcElQc0kyT2ZOb3BOdVRjM015ang3ajhF?oc=5)
 
 ---
 

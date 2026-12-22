@@ -3,7 +3,7 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 26 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 31 articles, 2 related drugs."
 permalink: /news/iddm-1/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (26)
+## Related News (31)
+
+### [London-area teen gets diabetic alert dog to help manage Type 1 diabetes - CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
+
+2026-12-22
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
+
+---
+
+### [Years of Uncontrolled Type 1 Diabetes Leave British Woman in Her 30s With End-Stage Kidney Failure](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVFVT2V0QWFFSVVOam5SOHlMZlNFdFNQV2VDY0g1Rm5kVC1RN3BWLWVCUVV3VTRQNm9mdGg0YmVaa1RWZkduNWM4T19MbkR2U0JUakhDMkdmcGxhX2RHWnVXdldkcjRvRndFZHdGTTA0R0w5TTlGTjhVNHhSSXdIT3lfM2dXMzJmbkE?oc=5)
+
+2026-12-22
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVFVT2V0QWFFSVVOam5SOHlMZlNFdFNQV2VDY0g1Rm5kVC1RN3BWLWVCUVV3VTRQNm9mdGg0YmVaa1RWZkduNWM4T19MbkR2U0JUakhDMkdmcGxhX2RHWnVXdldkcjRvRndFZHdGTTA0R0w5TTlGTjhVNHhSSXdIT3lfM2dXMzJmbkE?oc=5)
+
+---
+
+### [FDA Clears IND for Sana's SC451 Islet Cell Therapy in Type 1 Diabetes - BioPharm International](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDEyclVjLWtsTlJLM2Z1Y3BQQ205TVY2Z1BpSEJoWUEtSi03dGtqR1prQWljSTlGU1p5VFBRYVMxMHVVUklNaEVjdTd6Y0MtengxTTVQMmFSdVhDMG1UZmdIS1doMFh3SEJzM01SaFNVUzgxTUpFeWNoaElwaGw4NlI3cHJUdmxaaEZRVG9pQTA1T2tJZjNNSlJtaExnM1RoZFQxYTE2ak5Yc1dFTEtlREtB?oc=5)
+
+2026-12-22
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDEyclVjLWtsTlJLM2Z1Y3BQQ205TVY2Z1BpSEJoWUEtSi03dGtqR1prQWljSTlGU1p5VFBRYVMxMHVVUklNaEVjdTd6Y0MtengxTTVQMmFSdVhDMG1UZmdIS1doMFh3SEJzM01SaFNVUzgxTUpFeWNoaElwaGw4NlI3cHJUdmxaaEZRVG9pQTA1T2tJZjNNSlJtaExnM1RoZFQxYTE2ak5Yc1dFTEtlREtB?oc=5)
+
+---
+
+### [FDA clears IND for Sana’s SC-451 for type 1 diabetes - BioWorld News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUdvTF9zdlFWY2tLaF9Ub0gyMUhnWGkyZFI5ZUl5cXRSazgySU5RcnM3MnhibGZuYWQ1T2ZrNE16d0xud1lHUnJZOVl4Smd1Rk9GRmFxd25CanRkX1RJSGUwdVFJdkxZYWRNSk5tOGw2YVJPXzJWVWkxOGZKSGwyOXdvOGRLcVBvTnNfaTNEREt2cmcwRDYw?oc=5)
+
+2026-12-22
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUdvTF9zdlFWY2tLaF9Ub0gyMUhnWGkyZFI5ZUl5cXRSazgySU5RcnM3MnhibGZuYWQ1T2ZrNE16d0xud1lHUnJZOVl4Smd1Rk9GRmFxd25CanRkX1RJSGUwdVFJdkxZYWRNSk5tOGw2YVJPXzJWVWkxOGZKSGwyOXdvOGRLcVBvTnNfaTNEREt2cmcwRDYw?oc=5)
+
+---
+
+### [Team Novo and the University of Graz Launch Multi-Year Project On Professional Cycling Team Living with Type 1 Diabetes - PR Newswire](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTFJEOHdDX1VuczR3LVRKS1Vrek1faEUtRV9kd3JvdDRYQm5TSy1iLWdLaGUwQ3lvd1IxVXJGY3h6UjlWRmt0OXRxX1NkUm9GWS1LYkJpMy1zd1dsM3Y4WUJ0LW9nWDJjeFhrbG9pM3kxMkRHak1HRzl4aFB6RW15bE5aR0VZMlFjaHJlWWYyNE5jblpGaVBma1B0RGdJSzE2SUZfTDg0VjBQc0plbDNBSFRneU51S2VoSllubjNkSmR6N0loaUc3UnFhQkxVaDQwYWp2WkhvVXNOZVhCb3Awc0dDSGJfNkE5RHRQeThTakJ5NmlkekZ6SDNMMmZSSzJTZUhocmlR?oc=5)
+
+2026-12-22
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMihgJBVV95cUxOTFJEOHdDX1VuczR3LVRKS1Vrek1faEUtRV9kd3JvdDRYQm5TSy1iLWdLaGUwQ3lvd1IxVXJGY3h6UjlWRmt0OXRxX1NkUm9GWS1LYkJpMy1zd1dsM3Y4WUJ0LW9nWDJjeFhrbG9pM3kxMkRHak1HRzl4aFB6RW15bE5aR0VZMlFjaHJlWWYyNE5jblpGaVBma1B0RGdJSzE2SUZfTDg0VjBQc0plbDNBSFRneU51S2VoSllubjNkSmR6N0loaUc3UnFhQkxVaDQwYWp2WkhvVXNOZVhCb3Awc0dDSGJfNkE5RHRQeThTakJ5NmlkekZ6SDNMMmZSSzJTZUhocmlR?oc=5)
+
+---
 
 ### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
 
