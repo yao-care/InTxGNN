@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T05:22:41.059811",
+  "last_check": "2026-12-22T18:48:18.534799",
   "seen_trials": {
     "Albendazole": [
       "NCT07873398"
@@ -302,6 +302,9 @@
     ],
     "Minoxidil": [
       "NCT04207931"
+    ],
+    "Prasugrel": [
+      "NCT07629635"
     ]
   }
 }
