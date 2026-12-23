@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Imipramine News
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95c
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1dudktZVDhTbWJuY1ZtWVNCLXI3SUZhRWlJNGRIQ0VMZ2JqTEZlUi04VWh2YVgyRk1faTVfT3JMRXR3U1lpeDhHS3QyX3M1dlVTWk1rdXo0R1FsNVZBaFVTVENxeERxQWsxT3JQeWptSnE3cjNnTlM0T1NXT1ZudVp3NlB6QnAtWFhCUTJpZHJsSU1kVWFOeFdPVnAyeXpPS1MwSg?oc=5)
-
----
-
-### [HKU study finds little link between pregnancy antidepressants and autism or ADHD - The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amineptine. 8 predicted indications."
 permalink: /news/amineptine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Amineptine News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Amineptine with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Harvard Business Review](https://news.google.com/rss/articles/CBMijAFBV
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Vocal, You Beautiful Neurosis Inducing Bastard](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
 
 ---
 

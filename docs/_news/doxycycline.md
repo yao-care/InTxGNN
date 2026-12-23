@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
 
 ### [In Mice, Iron Deficiency Did Not Significantly Worsen Severe Pseudomonas Pneumonia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpRODFiU1Ntd1F5aGVNYThJS1hXTl9xUlNPc2pDcW9vd01WUUdXRTNxQWstMG84dV9iSmlFN1owaDN0SzBJMXd0RzZuak9MOVhqQzJaeTk5VHhNOEVPUWxMNlV1Yzl3MjRteDdFR1NBWXNtNmsxVmRsUGhjTU5xaDJzMGwzSDhvN1RBa2VzYnZ4bDk5T3Y3X213WE9lS0dEOGlxRWNiamFSQQ?oc=5)
 

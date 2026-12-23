@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about high blood pressure (hypertension). 50 articles, 16 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # high blood pressure (hypertension) News
@@ -46,6 +46,14 @@ This page brings together the latest health news about “high blood pressure”
 </div>
 
 ## Related News (50)
+
+### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
+
+---
 
 ### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
 
@@ -436,14 +444,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cU
 2026-12-04
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN2NjSnltNFByZWYyYnI4cWVweHZJR1pfY0tvWjU4NXJaOFJxT25vOVFLVG1IUmJVWUFYOEJpdTcxZ1dpN2FJY1c4alp2eklwVTdwQWVkMmtiYnoteVpLc0t6REQ0TFl6bVVUX0lqYzBWVXdqYklTZ2pNV19memE5VTNBZjlMNThuNW9pc3k2SXdhQ0tQVnpYa0Fob3k4ZVhjWTZKSTcxV18yMEFfSncxX2ZnaHZyWUI3YTY1VjZXQVNmTDFXSDBmTUQycjhLQm5tcmdJOVpZYnROZHg1bnk0WU9kbWrSAegBQVVfeXFMTUJsZFdBMEZkWXcxTHU4X1RGOTBhamIwSzNfVlhLMGJoaW53NEJ2OThRVjJUbmV0NG1iZmJPdElNdURjN0ZZMnVOMi00ZExwcWJPWUx6YVNEdFNCcDJ6NldiWDBiU25ENlhjZ3hqU2hZRVBpMUhOek9JaHNqQ3BGMVZ1bjVGaWpZQ0RBWWNsRVJsQzZ6blI4bFlpRjJoWEF5cHprRGdkOTVoOGliZ28yU2dicmJ0cy0tdkNpUTJ1SnpKWWhoN2QyNW5xSVhzc1VSLWQtTkM1WE10ZFJiZ2pkN2FEa3VJREtycw?oc=5)
-
----
-
-### [IPHA supported ICHCA Congress: an effective teaching, research and networking platform advancing care in children and adolescents with hypertension worldwide - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
-
-2026-12-04
-
-Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE5iN1MyaW1Dc3hwVm5PMDZub3lDem1Hc3kyUjdLT2JCVGMxUWRDT3lkNGo4LXplWHV3RXl5N3FTMXVuLWJGNk4zQ002ZVJ3cDVjWHNBdXdJcEJzRzdNaWJRVmJNTGFuVjU3c1F4UQ?oc=5)
 
 ---
 

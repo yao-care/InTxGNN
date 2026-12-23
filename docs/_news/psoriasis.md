@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 33 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 34 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Erythrodermic Psoriasis Risk Factors Differ by Disease Course](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
 
 2026-12-21
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTU5Z0tHUldTQ0NXaXZ1QkJOdFJDTFJzQUFvNXVJMEN4NkZpdmNSYXpQM1ZodUtKaDUtTDRJNG8xcnFfQ0xMd0xOaE5ZalZjSk9RY3dTWlVGYi0tQmllYmVCTFQ3OTlyaW1QRW51RERKbmdSSlYxbmRfcmVKYnljOGJqVGR1THNXRy03V281ZklycFZsaXVlaDdUZS0wbzAxOTh2YUQxcDNKZw?oc=5)
+
+---
+
+### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
 
 ---
 

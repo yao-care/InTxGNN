@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Fluvoxamine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li>paranoid personality disorder</li>
 <li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 chinta</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTldaOXZB
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Delimitation will harm the country: Chinta Mohan - The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">chinta</span>
-
-<span class="news-basis">Link: “chinta” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFYTnRoZlZyWHpWek5UUWZEV0dVVXMzUG9QbWY4ZXlpTVkxbXRKc1JxTFBGX1Jib0Z5Q09YcnZJamo0Q045VmMwOWgxNlkydjFoS0ZvY1hURWo2X3BGbVU4NV9wVDFldS1WS2t6YU1lVnM3LUlTN1IzX2dFVmwwTEgzcldDemdPMjh3bUxYMXZ0Ml9YbDlNQnZKdWxuS2lGZXJGQUp30gGrAUFVX3lxTFBaVWJBaVNVV1h5R3lQSlI5UHE5c043Z3UyNlZHU0JtVFlhOUVVc0JObnc3UERfelpaVXpobUl4NV9WUlBKVERQcmtScm9idDluOWI4SW9DOG9vQ3AxblVSV180RFlGRkxnN2w3UElqanlkSUs2TnhHc0paSVVwSmdiV1VVRlhQeWRhRnF4RjVwSXYyQWI4V2J4NEpyMHNhaEcxQWREamkzTTF4WQ?oc=5)
 
 ---
 

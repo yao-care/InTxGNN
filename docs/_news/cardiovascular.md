@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # heart disease (cardiovascular) News
@@ -32,11 +32,43 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [Dissolving stents could transform cardiovascular treatment, but manufacturing precision is critical - Digital Journal](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMHVGa29ScExsYVNUQngxZXg3NHl2X2ZWWUw2SU9LYWlaU2R0aGhDRmEtVnNtczFZUXY2RzZzNlFzXzNFcm1YSnhqRlV2elJBOVVkd1VYejJCQzc1RVpnazByRlRzUmpTSWdURHlxMkhaYU0wWmFZX0JVTF8xRG50amNuc2hwcURGZ2dDY0VxUndfTEw4QXpSdV9USEdVbkdlekl6UEtpOWNESnA0VE8yenRsMUE3bXlSVDk4d2Q0VkQwSzI4ckd1SU9iRHFFRlVoZWlwSQ?oc=5)
+
+2026-12-22
+
+Source: [Digital Journal](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMHVGa29ScExsYVNUQngxZXg3NHl2X2ZWWUw2SU9LYWlaU2R0aGhDRmEtVnNtczFZUXY2RzZzNlFzXzNFcm1YSnhqRlV2elJBOVVkd1VYejJCQzc1RVpnazByRlRzUmpTSWdURHlxMkhaYU0wWmFZX0JVTF8xRG50amNuc2hwcURGZ2dDY0VxUndfTEw4QXpSdV9USEdVbkdlekl6UEtpOWNESnA0VE8yenRsMUE3bXlSVDk4d2Q0VkQwSzI4ckd1SU9iRHFFRlVoZWlwSQ?oc=5)
+
+---
+
+### [Q&A: How social factors influence genetic risk predictions for heart disease - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+2026-12-22
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnMtZm5obFd0ZllxQ0RreVc0VjFld3ZZaHpzTTVieWRxQVdlU2hKMXd5SThzeHlydE9EblY2SWtsaGxCUm02bFlzZDBTVXdtZ1R6WXd4Nk15VzZicFBNMmNXRkl0WUR4RWVCZVhBSkFGQVhtbGR4N0ZTTW9PTXZaTA?oc=5)
+
+---
+
 ### [New research underway on Field Medical’s PFA system for VT - Cardiovascular Business](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkRLNW9sTjdSaEtPaGlvX2pHdFQ5UWNsZ3hQVzJFRWdVX2RZVExDclAwaHpOdWd1VjJJU2lfblJ6R0s4QjRlS2h6VEhfLXZFSGI3VEdsY0pzSEIwTUZPclZrUHMxMENHU2ttQlAyZDM4S3pzTTg0czhvUE4xMnd6UmxNQ3BYYllBeTJ1cFlycWprT0Z2U0xoNGd2WFNPUnV1dkJGNGdJczV1N1hUMGZ2U1ByV292cEc5?oc=5)
 
 2026-12-22
 
 Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkRLNW9sTjdSaEtPaGlvX2pHdFQ5UWNsZ3hQVzJFRWdVX2RZVExDclAwaHpOdWd1VjJJU2lfblJ6R0s4QjRlS2h6VEhfLXZFSGI3VEdsY0pzSEIwTUZPclZrUHMxMENHU2ttQlAyZDM4S3pzTTg0czhvUE4xMnd6UmxNQ3BYYllBeTJ1cFlycWprT0Z2U0xoNGd2WFNPUnV1dkJGNGdJczV1N1hUMGZ2U1ByV292cEc5?oc=5)
+
+---
+
+### [Individualizing Exercise Prescription For CV Disease Prevention - American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
+
+2026-12-22
+
+Source: [American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
 
 ---
 
@@ -232,6 +264,14 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMinAJBVV95cUxPd
 
 ---
 
+### [Scientific conference on the integration of Traditional and Modern Medicine in the treatment of Cardiovascular-Neuro-Metabolic Syndromes.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkFQVllJZS1DVmtkZTFOeGM4OG1rU0x2V0NNazV5bzBQT1RCWFB0RXN5S01UdHlwT2VsOENFbTFJNTBCcUczRUY2NlFsSkw3NFFJTlY1SU5OWWMwNFc3VWFiYktUVXM0N24xVEYtRnpSay1KdEwyRUhYc1dhNTl4VXFrUHNNWUFSMFU1SlNFSWZOVEVRZGFKVmJ3aUxiR05yNmc3LUtxM2NVZnN5MlBYdUpqWktZT3N4RllZR3l1allxZlo5OGEzSC1oNk4wZDA0QVF1MQ?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkFQVllJZS1DVmtkZTFOeGM4OG1rU0x2V0NNazV5bzBQT1RCWFB0RXN5S01UdHlwT2VsOENFbTFJNTBCcUczRUY2NlFsSkw3NFFJTlY1SU5OWWMwNFc3VWFiYktUVXM0N24xVEYtRnpSay1KdEwyRUhYc1dhNTl4VXFrUHNNWUFSMFU1SlNFSWZOVEVRZGFKVmJ3aUxiR05yNmc3LUtxM2NVZnN5MlBYdUpqWktZT3N4RllZR3l1allxZlo5OGEzSC1oNk4wZDA0QVF1MQ?oc=5)
+
+---
+
 ### [Diet Quality Matters More Than Whether Food Is Ultraprocessed - Gastroenterology Advisor](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUhpZWFoeFg0QmtrdHpVZEM1cWFFQTVTU0g1NmZEbGlDOEQ1alI4Z0NmWFk3VTQyWlhERUwwaXBzdHphclJSM0xLSmVWV19NMWNOVkc3Qk51Qjc0SkxMVEtnWHVad1Zhb3RESUdVcHVJUlZ3QU1JeVUtUnRnQUcxSUk4QWhIeWNwaEQzVGFodmZjSzFPandKV05qNnFhLUI4NWtJSWxQS25hb2M?oc=5)
 
 2026-12-18
@@ -389,46 +429,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE9abHd
 2026-12-15
 
 Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMingFBVV95cUxPT1IwTE9pQjROVmg0Z08tbXEzX2w4Z0l5MGF2SkRRcHRZdGU5LVdMLXdqb2ppUjlCcHRtZDNkUEVzX2s5MkVaWi16UWs3Z01vZjNZajIydnZ4dFR4WWdRcGMzWnlmY2RuTjdXb2RHQUNYTGJvX09TdUJzYUxid084a19ZOFZuSXhYcktmQ1lrR0VKdzdMRm9yckE3c2c5UQ?oc=5)
-
----
-
-### [Infertility in men indicates an increased risk of health problems in later life, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHNKZWdzRHhyY0p4NFB5b3BxMERpczlzeVlQZmFJckxyQmllWUl5M19ZNGFKakF5bFBkYVN1aG5RRmJtZ1hFWXp6R185cW1sMzBOQ0VBWDVEZzUwV25xa29leVJJOVE5YXo3ZWtFRXRuanY1eERXWE1HM2F2dkp4RlRPdElUY2tUNmMwMVAyeTFOYlZEM3N2ek0tTjd2dTR6a2gtM281VmZtcEZNV19Idk1BLWEwQUhaTUNVanFXVGFyQjBZMEE4dEdwWVA2SUxEcmY2aTdHMFlBUQ?oc=5)
-
-2026-12-15
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHNKZWdzRHhyY0p4NFB5b3BxMERpczlzeVlQZmFJckxyQmllWUl5M19ZNGFKakF5bFBkYVN1aG5RRmJtZ1hFWXp6R185cW1sMzBOQ0VBWDVEZzUwV25xa29leVJJOVE5YXo3ZWtFRXRuanY1eERXWE1HM2F2dkp4RlRPdElUY2tUNmMwMVAyeTFOYlZEM3N2ek0tTjd2dTR6a2gtM281VmZtcEZNV19Idk1BLWEwQUhaTUNVanFXVGFyQjBZMEE4dEdwWVA2SUxEcmY2aTdHMFlBUQ?oc=5)
-
----
-
-### [HF in Congenital Heart Disease: The 3-Month Mortality Shift](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkl1ckJ2RmUwUldYVjhCQTJSRnBmbV9IbVBCMUV5amhMekc3aUROeWsxWGFmSjJMczZGYzR3aFRVU1R1Z0VHdnVfWklkeHFiZjRJX2Z5Q0NINk1qcDVtdU5wMHZqVjR2X0xrWkozRlZRaVVVV3AyTHhkV0drS3puRF9iYlN2N0VWXzRubEFxaEtIcWdnc1RndTBLUVhtcmthNEdDcTB4WmpkZw?oc=5)
-
-2026-12-15
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkl1ckJ2RmUwUldYVjhCQTJSRnBmbV9IbVBCMUV5amhMekc3aUROeWsxWGFmSjJMczZGYzR3aFRVU1R1Z0VHdnVfWklkeHFiZjRJX2Z5Q0NINk1qcDVtdU5wMHZqVjR2X0xrWkozRlZRaVVVV3AyTHhkV0drS3puRF9iYlN2N0VWXzRubEFxaEtIcWdnc1RndTBLUVhtcmthNEdDcTB4WmpkZw?oc=5)
-
----
-
-### [Study Links COVID-19 Vaccination to Low Cardiovascular Events](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9OVXYzUUJVQWV5TjJPYWQ1Rm1HVGFRM19xSW13QzhCYUI4TnQwVERqT3VrTXRfeVZGZzlTcjZJZDZaclY2b3FtT3JyYVVyWG5UdFhaUU5HdVpmZno3R0JteHJSTlJXUWV2SjhXMU16TEFVdGJXbzVfS1I2dFNZSDlEYWNIdDY4NUlURzh6OFREdTJtTHVzZ0FUS212M3VBZU5obGhDRDA?oc=5)
-
-2026-12-15
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9OVXYzUUJVQWV5TjJPYWQ1Rm1HVGFRM19xSW13QzhCYUI4TnQwVERqT3VrTXRfeVZGZzlTcjZJZDZaclY2b3FtT3JyYVVyWG5UdFhaUU5HdVpmZno3R0JteHJSTlJXUWV2SjhXMU16TEFVdGJXbzVfS1I2dFNZSDlEYWNIdDY4NUlURzh6OFREdTJtTHVzZ0FUS212M3VBZU5obGhDRDA?oc=5)
-
----
-
-### [Healthy diet, even with certain ultra-processed foods, linked to lower heart disease: Study - Connected to India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNakxKZnRES1ZqQlUzQmU3YjV4Q01PWWRQbDhOVzhXRld0VndVUElkejF2cTdOZm8xdkVoNGZocEVienhDNENoa1paMGFuLTJtWDUyZUtnY2FmeTV2WlY5NUl3VXRVa20yU1BrYlhKMmtEbS02Z1Juek96TjdiTkhsMWplaUNGN1RJYWJIV1FGa2VPZ3lTY3pBVEFsZWxxMlI3VFNVNUJIYzJsTVF4alFhaktrZlgzMHpmel9xWS1fcw?oc=5)
-
-2026-12-15
-
-Source: [Connected to India](https://news.google.com/rss/articles/CBMivwFBVV95cUxNakxKZnRES1ZqQlUzQmU3YjV4Q01PWWRQbDhOVzhXRld0VndVUElkejF2cTdOZm8xdkVoNGZocEVienhDNENoa1paMGFuLTJtWDUyZUtnY2FmeTV2WlY5NUl3VXRVa20yU1BrYlhKMmtEbS02Z1Juek96TjdiTkhsMWplaUNGN1RJYWJIV1FGa2VPZ3lTY3pBVEFsZWxxMlI3VFNVNUJIYzJsTVF4alFhaktrZlgzMHpmel9xWS1fcw?oc=5)
-
----
-
-### [Updated CVD Guidelines: Screen Earlier, Factor in Sex](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1pVbnVUZ3NYQlBLQkZBX0JYZWhsMFp3Umg2dGtsNjFFY2tQMnI2bjhFNnM2VXoxRFdXZEkxX1JGNHpkbUZWWXRSckJWemJUYlF3T3dfX0x6bDlnT3VlZWd4bm0yQjM3NEZfcE96QlljOFJNMjRMS0IwemRWZms4VTR6UEJsbkxiWnhXODFzUTBGczg4WmtTQVVkYTR2aTg?oc=5)
-
-2026-12-15
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1pVbnVUZ3NYQlBLQkZBX0JYZWhsMFp3Umg2dGtsNjFFY2tQMnI2bjhFNnM2VXoxRFdXZEkxX1JGNHpkbUZWWXRSckJWemJUYlF3T3dfX0x6bDlnT3VlZWd4bm0yQjM3NEZfcE96QlljOFJNMjRMS0IwemRWZms4VTR6UEJsbkxiWnhXODFzUTBGczg4WmtTQVVkYTR2aTg?oc=5)
 
 ---
 

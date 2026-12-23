@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prucalopride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Dear Doctor: My heart failure medication is causing extreme constipation — can anything help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
+
+2026-12-22 <span class="news-indication-tag">constipation</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
+
+---
 
 ### [Doctor explains if papaya really helps with constipation, bloating and indigestion | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
 

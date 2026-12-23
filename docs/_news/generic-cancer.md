@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "tumor News"
+title: "cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor. 50 articles, 23 related drugs."
+description: "Health news about cancer. 50 articles, 23 related drugs."
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# tumor News
+# cancer News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about tumor?">
-<strong>tumor</strong> currently has <strong>50 news articles</strong> and 23 related drugs.
+<p class="key-answer" data-question="What news is there about cancer?">
+<strong>cancer</strong> currently has <strong>50 news articles</strong> and 23 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “tumor” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -53,6 +53,22 @@ This page brings together the latest health news about “tumor” and lists the
 </div>
 
 ## Related News (50)
+
+### [Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5)
+
+2026-12-23
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5)
+
+---
+
+### [The FDA-approved cancer test leaves a big question | Gulf Today - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVg5bjJ3MzMzcXlxMU03WmdwVmNpM08zWTlUVzVFaEJQd09aOWwyeTFXU1locFk0V09nYjhnVTExcExNMGNydEFHMzlJMVFsdjNqcEFYS0hSR1N2c1dVZXA1SVM1ZVVQeDRUem0yai1Gc3VZLU9rdnViTGpCVjlEYzZZZFJSdDN6V2JRUUJMdUthYWhYSzNnZ1hIZjJUZGZlS3hfSA?oc=5)
+
+2026-12-23
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVg5bjJ3MzMzcXlxMU03WmdwVmNpM08zWTlUVzVFaEJQd09aOWwyeTFXU1locFk0V09nYjhnVTExcExNMGNydEFHMzlJMVFsdjNqcEFYS0hSR1N2c1dVZXA1SVM1ZVVQeDRUem0yai1Gc3VZLU9rdnViTGpCVjlEYzZZZFJSdDN6V2JRUUJMdUthYWhYSzNnZ1hIZjJUZGZlS3hfSA?oc=5)
+
+---
 
 ### [Ascension St. Vincent’s neurosurgeon contributes to national brain tumor research published in the Journal of Clinical Oncology - Healthcare | Ascension](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWGR6RHZhdzRkeVZlNTVUdXlfbU9RUmZFQkI2MGZMalYtQ280UWp2N1lfQmRGeUkyNEhGWVUwZjFUc01MMlBfNEJNR3hPTHRiWXB1U09ucS0zNHFaQUZ2YmYzalo0QTVVc2w4bzBBcWVfQjJBUGFTMTVrTzBGMXVRWVZ6RWkxSUZnTEpoQk13YUdhRXlwNXZaVjZPQnVmR2JJQmlnR2RtNHoxLVVzZTFRb3VYR3UzSXRUY3l2Q3RwRVYwZ1N5U3JTS3BuWFBPaG5rWjhLNGlXTnd6X2paLVdMYWFINFpYQld1R3l1WFBjM096eGFzV3RRT1lTODk5Rm10OFE?oc=5)
 
@@ -171,6 +187,14 @@ Source: [Macau Business](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVl
 2026-12-22
 
 Source: [Medical Independent](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOejA3Sms3ZFZBbFl0N1JjSVlTd2xJNmxKZ1BHZ3h6RGg1NXBOcV9teE9QSWhDaDdiOXUzb2F5bndzSHkxTlhXMzFPRlIwU2pidzNSUXBjY2JQaUxDOXN0X2VkMTBDekZPZmNCNEpoSFVaN1Y3V3Rib1dXX2VVLXVYTkF5MkVwOVU2VXNvYnJoaDlSaU5YaV80a2R2SEo2U1lBSWktcnJNQ1NfVEVpd1RHVHh5WWZIdVJpaEVDRWh0a0lMTFc4Ylp5R2Ewb2xCQWJEMGtZZnFB?oc=5)
+
+---
+
+### [FDA Approves First Generic Esketamine Nasal Spray for Treatment-Resistant Depression - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWVEV0Y1NmtmeTFWR1kzUHB0bWpoWW42R0lWd1V3MTA0eF9kQ3pQR3RIRWJ5OGJPWGdtci04X2FuamZmV0xnNmgzYVN6NTgyTzlpR2pkODZRZk1saDU3UzM1eW01RW5HR2E3UmE4N3lTRHY1Q3IwQ09iX2I2a1kyaXI5bjRPdnRxa2p2UEdXNnhvRUF1akZKczBNcW84cjRXMnA1Uk45OTM1RUJZNUg2by03YXB2bzZabS1TdEE3TGk4YmxldjlXa00wMGtJb0Zo0gHWAUFVX3lxTE5tY2JGR0N0VVl2QzBFMmVrZlBxai1oeF92eHg0dzAxT3lobWFXYnU4bF9EM1Q4MXJ2aFlfMDZEUHFkV3JEa01KWHVWZ0NYb2Jic2NuT3A4cS14RDBUUEsyWUppbVdQY1dtQXRYcERRbGJUeDgyNmlzdVktdkFIQWpYOV9GSXRCc1AyYU5YS2piaElwaWVncEl2TVdCendHUHNuaFUyUTc4OHlvY0NoS05DT0FjSk54QW1XZUo0eWgxd0FSQWJqTXhFRDJuR3pyYUYzdXREbVE?oc=5)
+
+2026-12-22
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWVEV0Y1NmtmeTFWR1kzUHB0bWpoWW42R0lWd1V3MTA0eF9kQ3pQR3RIRWJ5OGJPWGdtci04X2FuamZmV0xnNmgzYVN6NTgyTzlpR2pkODZRZk1saDU3UzM1eW01RW5HR2E3UmE4N3lTRHY1Q3IwQ09iX2I2a1kyaXI5bjRPdnRxa2p2UEdXNnhvRUF1akZKczBNcW84cjRXMnA1Uk45OTM1RUJZNUg2by03YXB2bzZabS1TdEE3TGk4YmxldjlXa00wMGtJb0Zo0gHWAUFVX3lxTE5tY2JGR0N0VVl2QzBFMmVrZlBxai1oeF92eHg0dzAxT3lobWFXYnU4bF9EM1Q4MXJ2aFlfMDZEUHFkV3JEa01KWHVWZ0NYb2Jic2NuT3A4cS14RDBUUEsyWUppbVdQY1dtQXRYcERRbGJUeDgyNmlzdVktdkFIQWpYOV9GSXRCc1AyYU5YS2piaElwaWVncEl2TVdCendHUHNuaFUyUTc4OHlvY0NoS05DT0FjSk54QW1XZUo0eWgxd0FSQWJqTXhFRDJuR3pyYUYzdXREbVE?oc=5)
 
 ---
 
@@ -427,30 +451,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUh
 2026-12-21
 
 Source: [MillenniumPost](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaG5NV3lpalQxNWhtWG9vdXRKMzREQ1RJNVhjN3JDbUY2RVdVbEQyYk9McENVRTRsTl82T0xVWm1wSjA3bVZScHozaHk3MzY3NjNFQTBpMU01R1h4SGZOcm9IZE5xU3Z4V1RRaW02azNzeURKaUFQX240TWhPcUJCbE1QZi1HcDV1NzQyRkhfQXJ4TmVjVFNQcFpVOXNWX0dqYkc1OU14X0xvd9IBrwFBVV95cUxQVE5mekFQVnBudnl6MjRTZXhmQVNOVlFvcnN0emJCWlVhbmRiOTY1OFozNUhESVZFQnVrVi01dDZHS2M5aFVDMFB5X3lIaUJFcnlwOXJsVjJEaTZ0d211NEo1RUFnZERBMEFUbVFSczdLbVZrTjVXT0VVRVMzUW9pRUZVU2dJX0RhT3lQVmRPZG1qVnBJTUtYa3EzTFluWTB2WGFiSEN1NEgyNUxTNFNF?oc=5)
-
----
-
-### [GB Pant Hospital Successfully Removes Massive Abdominal Tumour from One-Year-Old Nicobari Girl - Andaman Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTnNVQW9mdkRkOV9sUm9hbENwOU8wYTJKTHlrN1RXSGJxUi1MYmNveGpZTzVTakJaNXoyc3VDOXVCQjZteV91djh2U2JfQkVKMnJWQ0pwU3hoeVhzRHJlOHU1YXBZTy10bXo3MFBVa3B3Nl9hbUk4TDNGYjV1Yy1hRHVjSHJnbWxMVmJaMXpLTGxQT2JBRGxMcVZWRndFRTF0ZVh1YWRuN3pIem0wLTlqVVhzbF9GWm1kX295d2oybjRRZw?oc=5)
-
-2026-12-21
-
-Source: [Andaman Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTnNVQW9mdkRkOV9sUm9hbENwOU8wYTJKTHlrN1RXSGJxUi1MYmNveGpZTzVTakJaNXoyc3VDOXVCQjZteV91djh2U2JfQkVKMnJWQ0pwU3hoeVhzRHJlOHU1YXBZTy10bXo3MFBVa3B3Nl9hbUk4TDNGYjV1Yy1hRHVjSHJnbWxMVmJaMXpLTGxQT2JBRGxMcVZWRndFRTF0ZVh1YWRuN3pIem0wLTlqVVhzbF9GWm1kX295d2oybjRRZw?oc=5)
-
----
-
-### [Tumour Size Helps Estimate Rare High Nodal Burden in Early Breast Cancer](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
-
-2026-12-21
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
-
----
-
-### [Narjust Florez: Study Examines Lung Cancer Patterns Beyond Tobacco](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
-
-2026-12-21
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
 
 ---
 

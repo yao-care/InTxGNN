@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trifluoperazine. 1 predicted indications."
 permalink: /news/trifluoperazine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Trifluoperazine News
@@ -52,6 +52,16 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYk9MSXZy
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
+
+---
+
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Rediff.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTT
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [MSN](https://news.google.com/rss/articles/CBMihwJBVV95cUxQbWN0NDNFc0sweEVmZUlCQjRCVmhZQm1BeXJ6NGJXMkc1NjBoM2YyeTJlcVpfd2gxZVRzc2hJY2RCRWhRem9NUjYzSlNiUTZfM01SR01SdnlvNHBCa3JQMy10TkkwbzU0U0JYUHZFZUtsaFZnOVFuWFQyUWNpODZFcG8wYk5UVlFaNnNnYlNXM2kzWTRGd2JGNklST0tNRFV2ZjF2SFVEb3ROQnYzUkVwQkVuN1E0azVyUng5UWVLaTh2b0ZobzdTeG5GaV9vUzk0TmpaeWlCMkZieHdUMDIwSnhxN0NzWUhTLXFfd3U5VE5iRFduVDNXUl9lbVc2TnhjZGNVc2N6WQ?oc=5)
-
----
-
-### [Jesse Eisenberg Details Being Institutionalized for Anxiety as a Child - E! News](https://news.google.com/rss/articles/CBMingFBVV95cUxPeW5DSm0zS3d6aXFaZE9pellrV3FiWElscnE5VEpNWFh0YnJ1eUVlSVVUeHlhR2RjaC1va2xoSTVrZ0NRUnUxeUp4WC1VdzRUN0VROE1JNXJTRlhyTTMxek9yZmFTcFNTQlotcWNKMlBwZzhTcW5iRl96RHc0MTl5MjJ0bXZmNzNpeHVYbHppV3FsVDFhT2dac25yWkowdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [E! News](https://news.google.com/rss/articles/CBMingFBVV95cUxPeW5DSm0zS3d6aXFaZE9pellrV3FiWElscnE5VEpNWFh0YnJ1eUVlSVVUeHlhR2RjaC1va2xoSTVrZ0NRUnUxeUp4WC1VdzRUN0VROE1JNXJTRlhyTTMxek9yZmFTcFNTQlotcWNKMlBwZzhTcW5iRl96RHc0MTl5MjJ0bXZmNzNpeHVYbHppV3FsVDFhT2dac25yWkowdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <span class="news-basis">Link: “venous thromboembolism” → predicted indication “venous thromboembolism” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQWkhPV0doYnlkaWNhQW82WE9NaVpIUS1SNmthOWw2ZXQ2SW5oVXZTVEFCeXhPNU9nVE9qTmR3WlBqQnB0RDlnY0NJeXNjTXB3ZWtlV244UWdYTG9sQ2RFeEpMbFlmSHRzaFBncUl1M1hNYVFKYV9hOW5HQXFPa1dXYzBBeTFwQjR5S1dYYzNIRWFhY1RGV0VXLVNoLWp0dFhfZ0FyTXJKdEd3dmxyVlR6Tlo3SjFuenAwb0J4YzZ2dGhRZ0VyQzFEUGpYazJ3UlJpVkFXaHBuUHRwNXFJa3VoQ1lXT2dYdmt3bkNnUDNRZm9sdFVTZFlabHItNi1zVEZvR2FWcllpeUd2MU96QXd3MjZ3?oc=5)
+
+---
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
 
 ---
 

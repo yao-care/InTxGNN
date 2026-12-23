@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Fludarabine News
@@ -36,13 +36,33 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <li>myelodysplastic syndrome</li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5)
+
+---
+
+### [The FDA-approved cancer test leaves a big question | Gulf Today - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVg5bjJ3MzMzcXlxMU03WmdwVmNpM08zWTlUVzVFaEJQd09aOWwyeTFXU1locFk0V09nYjhnVTExcExNMGNydEFHMzlJMVFsdjNqcEFYS0hSR1N2c1dVZXA1SVM1ZVVQeDRUem0yai1Gc3VZLU9rdnViTGpCVjlEYzZZZFJSdDN6V2JRUUJMdUthYWhYSzNnZ1hIZjJUZGZlS3hfSA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVg5bjJ3MzMzcXlxMU03WmdwVmNpM08zWTlUVzVFaEJQd09aOWwyeTFXU1locFk0V09nYjhnVTExcExNMGNydEFHMzlJMVFsdjNqcEFYS0hSR1N2c1dVZXA1SVM1ZVVQeDRUem0yai1Gc3VZLU9rdnViTGpCVjlEYzZZZFJSdDN6V2JRUUJMdUthYWhYSzNnZ1hIZjJUZGZlS3hfSA?oc=5)
+
+---
 
 ### [Ascension St. Vincent’s neurosurgeon contributes to national brain tumor research published in the Journal of Clinical Oncology - Healthcare | Ascension](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWGR6RHZhdzRkeVZlNTVUdXlfbU9RUmZFQkI2MGZMalYtQ280UWp2N1lfQmRGeUkyNEhGWVUwZjFUc01MMlBfNEJNR3hPTHRiWXB1U09ucS0zNHFaQUZ2YmYzalo0QTVVc2w4bzBBcWVfQjJBUGFTMTVrTzBGMXVRWVZ6RWkxSUZnTEpoQk13YUdhRXlwNXZaVjZPQnVmR2JJQmlnR2RtNHoxLVVzZTFRb3VYR3UzSXRUY3l2Q3RwRVYwZ1N5U3JTS3BuWFBPaG5rWjhLNGlXTnd6X2paLVdMYWFINFpYQld1R3l1WFBjM096eGFzV3RRT1lTODk5Rm10OFE?oc=5)
 
@@ -194,6 +214,16 @@ Source: [Medical Independent](https://news.google.com/rss/articles/CBMi1gFBVV95c
 
 ---
 
+### [FDA Approves First Generic Esketamine Nasal Spray for Treatment-Resistant Depression - Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWVEV0Y1NmtmeTFWR1kzUHB0bWpoWW42R0lWd1V3MTA0eF9kQ3pQR3RIRWJ5OGJPWGdtci04X2FuamZmV0xnNmgzYVN6NTgyTzlpR2pkODZRZk1saDU3UzM1eW01RW5HR2E3UmE4N3lTRHY1Q3IwQ09iX2I2a1kyaXI5bjRPdnRxa2p2UEdXNnhvRUF1akZKczBNcW84cjRXMnA1Uk45OTM1RUJZNUg2by03YXB2bzZabS1TdEE3TGk4YmxldjlXa00wMGtJb0Zo0gHWAUFVX3lxTE5tY2JGR0N0VVl2QzBFMmVrZlBxai1oeF92eHg0dzAxT3lobWFXYnU4bF9EM1Q4MXJ2aFlfMDZEUHFkV3JEa01KWHVWZ0NYb2Jic2NuT3A4cS14RDBUUEsyWUppbVdQY1dtQXRYcERRbGJUeDgyNmlzdVktdkFIQWpYOV9GSXRCc1AyYU5YS2piaElwaWVncEl2TVdCendHUHNuaFUyUTc4OHlvY0NoS05DT0FjSk54QW1XZUo0eWgxd0FSQWJqTXhFRDJuR3pyYUYzdXREbVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWVEV0Y1NmtmeTFWR1kzUHB0bWpoWW42R0lWd1V3MTA0eF9kQ3pQR3RIRWJ5OGJPWGdtci04X2FuamZmV0xnNmgzYVN6NTgyTzlpR2pkODZRZk1saDU3UzM1eW01RW5HR2E3UmE4N3lTRHY1Q3IwQ09iX2I2a1kyaXI5bjRPdnRxa2p2UEdXNnhvRUF1akZKczBNcW84cjRXMnA1Uk45OTM1RUJZNUg2by03YXB2bzZabS1TdEE3TGk4YmxldjlXa00wMGtJb0Zo0gHWAUFVX3lxTE5tY2JGR0N0VVl2QzBFMmVrZlBxai1oeF92eHg0dzAxT3lobWFXYnU4bF9EM1Q4MXJ2aFlfMDZEUHFkV3JEa01KWHVWZ0NYb2Jic2NuT3A4cS14RDBUUEsyWUppbVdQY1dtQXRYcERRbGJUeDgyNmlzdVktdkFIQWpYOV9GSXRCc1AyYU5YS2piaElwaWVncEl2TVdCendHUHNuaFUyUTc4OHlvY0NoS05DT0FjSk54QW1XZUo0eWgxd0FSQWJqTXhFRDJuR3pyYUYzdXREbVE?oc=5)
+
+---
+
 ### [Moderna's Cancer Vaccine Gets Priority FDA Review as Kidney Data Loom - AD HOC NEWS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeFFNRXVHbHBnODhuVkE2WVBjbWp1cjJIbWdMRGxxQVBaUzM3c2I0QWRGaGdIOGZ6RHBqQUd2LTFON3ktS1Z5RzFUcGpVc2VYQ2pmclJvdndIWkQ1RlNzMHNCaG5JQTlwT0RHTW9YaC1qS2l0YXNWSUg2VkNtcW96RWd0aFNxU2NCekRkbmJTZjdrLUo3ZWV4TE1DSUFpZEc0M3Z5Mm8wbmtwbTNpMWE0aThxT1k1cjJrU0NHUEdoNEdRd3FBVWU5VGtodFNWcGJMNGhTcGNxSVo?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -321,6 +351,26 @@ Source: [Press Information Bureau](https://news.google.com/rss/articles/CBMia0FV
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
+
+---
+
+### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+---
+
+### [SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [RNZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNc19iS3JyZnd1e
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
-
----
-
-### [Could TILs Help Reduce Chemotherapy in Early Triple-Negative Breast Cancer? - MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
-
----
-
-### [‘Early diagnosis key to improving brain tumour patients’ survival’](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaG5NV3lpalQxNWhtWG9vdXRKMzREQ1RJNVhjN3JDbUY2RVdVbEQyYk9McENVRTRsTl82T0xVWm1wSjA3bVZScHozaHk3MzY3NjNFQTBpMU01R1h4SGZOcm9IZE5xU3Z4V1RRaW02azNzeURKaUFQX240TWhPcUJCbE1QZi1HcDV1NzQyRkhfQXJ4TmVjVFNQcFpVOXNWX0dqYkc1OU14X0xvd9IBrwFBVV95cUxQVE5mekFQVnBudnl6MjRTZXhmQVNOVlFvcnN0emJCWlVhbmRiOTY1OFozNUhESVZFQnVrVi01dDZHS2M5aFVDMFB5X3lIaUJFcnlwOXJsVjJEaTZ0d211NEo1RUFnZERBMEFUbVFSczdLbVZrTjVXT0VVRVMzUW9pRUZVU2dJX0RhT3lQVmRPZG1qVnBJTUtYa3EzTFluWTB2WGFiSEN1NEgyNUxTNFNF?oc=5)
-
-2026-12-21 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaG5NV3lpalQxNWhtWG9vdXRKMzREQ1RJNVhjN3JDbUY2RVdVbEQyYk9McENVRTRsTl82T0xVWm1wSjA3bVZScHozaHk3MzY3NjNFQTBpMU01R1h4SGZOcm9IZE5xU3Z4V1RRaW02azNzeURKaUFQX240TWhPcUJCbE1QZi1HcDV1NzQyRkhfQXJ4TmVjVFNQcFpVOXNWX0dqYkc1OU14X0xvd9IBrwFBVV95cUxQVE5mekFQVnBudnl6MjRTZXhmQVNOVlFvcnN0emJCWlVhbmRiOTY1OFozNUhESVZFQnVrVi01dDZHS2M5aFVDMFB5X3lIaUJFcnlwOXJsVjJEaTZ0d211NEo1RUFnZERBMEFUbVFSczdLbVZrTjVXT0VVRVMzUW9pRUZVU2dJX0RhT3lQVmRPZG1qVnBJTUtYa3EzTFluWTB2WGFiSEN1NEgyNUxTNFNF?oc=5)
-
----
-
-### [GB Pant Hospital Successfully Removes Massive Abdominal Tumour from One-Year-Old Nicobari Girl - Andaman Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTnNVQW9mdkRkOV9sUm9hbENwOU8wYTJKTHlrN1RXSGJxUi1MYmNveGpZTzVTakJaNXoyc3VDOXVCQjZteV91djh2U2JfQkVKMnJWQ0pwU3hoeVhzRHJlOHU1YXBZTy10bXo3MFBVa3B3Nl9hbUk4TDNGYjV1Yy1hRHVjSHJnbWxMVmJaMXpLTGxQT2JBRGxMcVZWRndFRTF0ZVh1YWRuN3pIem0wLTlqVVhzbF9GWm1kX295d2oybjRRZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">tumour</span>
-
-<span class="news-basis">Link: “tumour” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Andaman Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTnNVQW9mdkRkOV9sUm9hbENwOU8wYTJKTHlrN1RXSGJxUi1MYmNveGpZTzVTakJaNXoyc3VDOXVCQjZteV91djh2U2JfQkVKMnJWQ0pwU3hoeVhzRHJlOHU1YXBZTy10bXo3MFBVa3B3Nl9hbUk4TDNGYjV1Yy1hRHVjSHJnbWxMVmJaMXpLTGxQT2JBRGxMcVZWRndFRTF0ZVh1YWRuN3pIem0wLTlqVVhzbF9GWm1kX295d2oybjRRZw?oc=5)
-
----
-
-### [Tumour Size Helps Estimate Rare High Nodal Burden in Early Breast Cancer](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
-
----
-
-### [Narjust Florez: Study Examines Lung Cancer Patterns Beyond Tobacco](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
 
 ---
 

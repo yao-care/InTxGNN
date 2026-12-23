@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ebastine. 2 predicted indications."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Ebastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
+
+### [Development of ST-Elevation Myocardial Infarction During the Recovery Phase of Exercise Stress Testing in a Patient With Established Coronary Artery Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">rhinitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 
