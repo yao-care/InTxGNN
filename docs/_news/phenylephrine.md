@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylephrine?">
-<strong>Phenylephrine</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Phenylephrine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Phenylephrine with the lates
 <p><a href="{{ '/drugs/phenylephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Honey for Pediatric Cough: Evidence Beyond Tradition](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+---
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 

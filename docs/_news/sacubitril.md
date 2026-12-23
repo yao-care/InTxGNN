@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 
 ## Related News (50)
 
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
 ### [A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">diabetic kidney disease</span>
@@ -349,6 +359,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 
 ---
 
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
+
 ### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">joint pain</span>
@@ -516,26 +536,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
----
-
-### [Monte Rosa Therapeutics stock backed by H.C. Wainwright on gout trial progress - Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
 
 ---
 

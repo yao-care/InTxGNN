@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eptifibatide. 10 predicted indications."
 permalink: /news/eptifibatide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Eptifibatide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Eptifibatide with the latest
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
 
 ### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FN
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
 
 ---
 

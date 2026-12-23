@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dobutamine. 10 predicted indications."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Dobutamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Dobutamine?">
-<strong>Dobutamine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Dobutamine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -42,7 +42,137 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <p><a href="{{ '/drugs/dobutamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (50)
+
+### [Lizzo Documents Hair Transplant Surgery After Alopecia Struggles: ‘My Biggest Insecurity’ - Us Weekly](https://news.google.com/rss/articles/CBMimwFBVV95cUxNME1zRXdPRVVINEhMX3FWbE9FdXZ3ZmZXQjRQZzUtbW53VzlMSU9OeElKRWN1Z2JPM3ZCSEtxNXRoZS1UdlV2cmgzWFRoN0h0bkc1R2hkYnBKWUUzWEVMdm9HVUJGakJwOXFnWDFvVHFfTmdXSjJHRHpkQjZfeGcySmRxOUNLa0FlbjhZZGhEZ2R2TFFVNk1YSzdsWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMimwFBVV95cUxNME1zRXdPRVVINEhMX3FWbE9FdXZ3ZmZXQjRQZzUtbW53VzlMSU9OeElKRWN1Z2JPM3ZCSEtxNXRoZS1UdlV2cmgzWFRoN0h0bkc1R2hkYnBKWUUzWEVMdm9HVUJGakJwOXFnWDFvVHFfTmdXSjJHRHpkQjZfeGcySmRxOUNLa0FlbjhZZGhEZ2R2TFFVNk1YSzdsWQ?oc=5)
+
+---
+
+### [Lizzo Details Traction Alopecia, Gets Hair Transplant: 'We're Gonna Push Through'](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFRQUHpCaFozLXJnQ041cUhQR1cxM3A2WVJSN204b190TzFiWVBmS2RnXzRLd3BQVS11ejhOTUd6SmViUDJvc0kxU1VmWUJ5RTJVYUJLSTg0ZnhIbDRtUGd2V3F1VkFxa1FpZW02T18zS2xCYnl5MEkxdUM0bzRpS1hoQjAyQ2pTeFFTY20zZHA0enZ5VTRPV1JsaWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Complex](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFRQUHpCaFozLXJnQ041cUhQR1cxM3A2WVJSN204b190TzFiWVBmS2RnXzRLd3BQVS11ejhOTUd6SmViUDJvc0kxU1VmWUJ5RTJVYUJLSTg0ZnhIbDRtUGd2V3F1VkFxa1FpZW02T18zS2xCYnl5MEkxdUM0bzRpS1hoQjAyQ2pTeFFTY20zZHA0enZ5VTRPV1JsaWc?oc=5)
+
+---
+
+### [Anthony Carrigan, how alopecia became a source of strength in Hollywood](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNThDbzhqMHl2bkpaQ2p2a3BzczR2YlVkLWR2WmVrclJNeEpLMTA0bUJxX0NyNXFKN3A3eEZaY0lvZXlHZlB0N2FRU1pZdkc2d3l0VmpRS1M0MTdDaHZ2T2VTcmRtbVFqYlhBVVU0b0tha0ZCZHVfOGxxUnl5TGFBcjAxNWtVWFNVcURCdVR2T0ZnWWczaFM3NU1RM2NweWNWNVF3UEl2ekItSF9MSXRKTDhDcHFlSnJWVWxqTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNThDbzhqMHl2bkpaQ2p2a3BzczR2YlVkLWR2WmVrclJNeEpLMTA0bUJxX0NyNXFKN3A3eEZaY0lvZXlHZlB0N2FRU1pZdkc2d3l0VmpRS1M0MTdDaHZ2T2VTcmRtbVFqYlhBVVU0b0tha0ZCZHVfOGxxUnl5TGFBcjAxNWtVWFNVcURCdVR2T0ZnWWczaFM3NU1RM2NweWNWNVF3UEl2ekItSF9MSXRKTDhDcHFlSnJWVWxqTw?oc=5)
+
+---
+
+### [Survey Finds Reported Regrowth Across Hair Sites in Severe Alopecia](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
+
+---
+
+### [Lizzo Shares Bloody Video of Cosmetic ‘Hair Surgery’ After Claiming ‘Irresponsible Stylist’ Gave Her Traction Alopecia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
+
+---
+
+### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
+
+---
+
+### [Nektar’s rezpegaldesleukin enters the phase 3 ZENITH AA trial for severe-to-very-severe alopecia areata - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUk9yTTNuYWE3MHBYcDhHbFBjeEJoV3pTLWVhcy1QQmFyMUp4UnJDakRvT2x1T091bkRzNi1CQm1fV25JVHBkSlNNVEs1LTRFdV9BYWItX1dONnZBLXRIXzZKamVWWllZSVJkMGRPVDBicVIzVnF2VjJaWGwyX3RDc2k2eDY4eWMzdW0zUmtwTDhjQ2s0Z21KZFh3bjEtYWpOWGV4bFRTWGlqd1czYXRhX2d3NGJGVnZNbUkxZmlDM2JMblpfUXlVeU5ZN213THpU?oc=5)
+
+---
+
+### [Nektar Launches Pivotal Phase 3 Trial of Rezpegaldesleukin in Severe Alopecia Areata - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
+
+---
+
+### [Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
+
+---
+
+### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+---
+
+### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+---
+
+### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+---
+
+### [Nektar Therapeutics Announces Start Of Phase 3 Zenith Aa Study Evaluating Rezpegaldesleukin In Severe-To-Very-Severe Alopecia Areata](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
+
+---
 
 ### [Reduced sun exposure in winter increases vitamin D deficiency risk: Doctor shares warning signs and steps to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
 
@@ -411,46 +541,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
----
-
-### [Mental health warnings for baldness, prostate medications - Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [Best red light therapy for hair loss (2026): Devices and what actually works](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wareable](https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5)
-
----
-
-### [Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Dutasteride</span> <span class="news-drug-tag">Finasteride</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
-
----
-
-### [Brushing your way to thicker hair? Electric comb promotes rapid hair regrowth in bald mice](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [BioTechniques](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmZwSjhpYUpEYVNaX3NaMmpHWFNxTUQ3RVhqMXpBZ1ZPemlQV0xMSHNxYUVSYU1ETEJyNWNPWXlqaUZrd2RYZTNXWUpZbFFaV1lES1I5bHl1ZlFvajV5VTBxN2dhTTRmYXFxeFJqaUE5YW9BVVVFWHBuQWR4THEzOHhRMklUeEJETHJCV2FhM3UxQXRfZWJNMVUxeU5iVkt1S2NZZzRSaVJXWmNSeTA5Nm1HS1ZqMXVLcm1VTUVPU2dCNVUwTHRSYS0wbWVPRVZseC1GNFFUWURIVHhyUnFJ?oc=5)
 
 ---
 

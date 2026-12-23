@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [AI can use smartwatch signals to detect high blood pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+---
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
 
 ### [Late Recoarctation of the Aorta Presenting With Severe Hypertension and Chest Pain in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
 
@@ -422,6 +442,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 
 ---
 
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
+
 ### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">joint pain</span>
@@ -509,36 +539,6 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzV
 <span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary hypertension” → original (approved) indication</span>
 
 Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary hypertension” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
-
----
-
-### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
 
 ---
 

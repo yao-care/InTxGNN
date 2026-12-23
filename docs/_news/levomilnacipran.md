@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Levomilnacipran?">
-<strong>Levomilnacipran</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
+<strong>Levomilnacipran</strong> currently has <strong>20 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Levomilnacipran with the lat
 <p><a href="{{ '/drugs/levomilnacipran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
@@ -94,6 +94,16 @@ Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1z
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+---
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 
 ---
 

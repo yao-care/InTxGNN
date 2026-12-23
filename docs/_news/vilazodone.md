@@ -161,6 +161,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNVdBa08tN0
 
 ---
 
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
+
 ### [Polypharmacy in Cardiovascular Patients Linked to Depression](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">depression</span>
@@ -528,16 +538,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SF
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJPZmdOQXNPdzB5VHVya2NzelFFeEtLbkNRcW96eHF0ZjFYTHBYR2JZQXlZaV8xQ3laYXRlSG9QZ2ZBNFp1S0tJUGR4YWlSeFgwQU9RVWFvNVJ0ZmRxTDBOelh6V1A3NW9LUGpKd0UxaVdXdGlXa3k5ajh2VW4xQ3B3ejlKWVVFbVdjUjRGMlRfbEdJeHUzVzBxV25iczM1Q2NjaHdHdUU3UE84M1Bnd29NRDN4SjlneWdoajl5SXXSAcABQVVfeXFMTUpiT2ZnTkFzT3cweVR1cmtjc3pRRXhLS25DUXFvenhxdGYxWExwWEdiWUF5WWlfMUN5WmF0ZUhvUGdmQTRadUtLSVBkeGFpUnhYMEFPUVVhbzVSdGZkcUwwTnpYeldQNzVvS1BqSndFMWlXV3RpV2t5OWo4dlVuMUNwd3o5SllVRW1XY1I0RjJUX2xHSXh1M1cwcVduYnMzNUNjY2h3R3VFN1BPODNQZ3dvTUQzeEo5Z3lnaGo5eUl1?oc=5)
-
----
-
-### [Accelerated, Standard Deep TMS Show Durable 12-Month Benefit in MDD](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWFwXzhLRDQzMWFQQ1JqUWMwd1BKanMtclphX0JFVVJYb3dCd2FtcXMyRXZjUWZLX2xFM3pMc0N3V0dRcWpDYlZoWlQ1OTlzT3dMMFB3dVpEZExQSXQ0VU9VR2JWUHZDRDduTE04VDduUGxENFZxTmdKR2FULWxpa253OEtNc3MyYjQ2Ym1Ral8?oc=5)
-
-2026-12-04 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWFwXzhLRDQzMWFQQ1JqUWMwd1BKanMtclphX0JFVVJYb3dCd2FtcXMyRXZjUWZLX2xFM3pMc0N3V0dRcWpDYlZoWlQ1OTlzT3dMMFB3dVpEZExQSXQ0VU9VR2JWUHZDRDduTE04VDduUGxENFZxTmdKR2FULWxpa253OEtNc3MyYjQ2Ym1Ral8?oc=5)
 
 ---
 

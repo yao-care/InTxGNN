@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [AI can use smartwatch signals to detect high blood pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+---
+
 ### [Late Recoarctation of the Aorta Presenting With Severe Hypertension and Chest Pain in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chest pain</span>
@@ -81,6 +91,16 @@ Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgF
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [AppleInsider](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVUNTVHNCb3FVdkRDRTRDeS1fS2licGxqdWE5VGNBb1JtV2U0aW42clhnS0tidGRMclo0SGZ2T0tBSUVBV2VralA4a1k1V253eGRxdnhfcm83VFduRHh0bEk0UQ?oc=5)
-
----
-
-### [Apple gets the green light for Hypertension Notification feature](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlrRVk1by1kMDJ1V2xkdEpMNERVeTF4TXJCclNRcVRiMHprN0ROT3lIenZrQU1LMjNsMkwtcmhjZ2hBSUlpci1wNUVzRk5LYzJZMDVtQlJPeVU2WFE2TEhaMzRCb0xBWXowLTd1aTFSMXN4M0hDSDhzdw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Mashable](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlrRVk1by1kMDJ1V2xkdEpMNERVeTF4TXJCclNRcVRiMHprN0ROT3lIenZrQU1LMjNsMkwtcmhjZ2hBSUlpci1wNUVzRk5LYzJZMDVtQlJPeVU2WFE2TEhaMzRCb0xBWXowLTd1aTFSMXN4M0hDSDhzdw?oc=5)
-
----
-
-### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
 
 ---
 

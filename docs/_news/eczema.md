@@ -3,7 +3,7 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 30 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 31 articles, 3 related drugs."
 permalink: /news/eczema/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Tobacco smoke residue can penetrate children’s skin and increase asthma risk](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+2026-12-23
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+---
 
 ### [Fewer Patients Report Constant Hand Eczema After Early Care](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWF1OFVHakp4amp1STU2c1BPcDNHRDJLTUZBaUJ2Q3dWVTJ1Zm1GOFZld1JFb0JOQnEwN0tJWUR3eExoUkJhYlhJcV9oOERaT3RsZElydkhna0cwZF9XX3NUVTNSbjdmbXNKV2lDVy0zWHRIQkpuS2YxVDdkLXZ4aGtSbEpCU3FjMXNKWWxoLUZlREdaS2cteEpwUi1GNjRfRHlhVHVGNA?oc=5)
 

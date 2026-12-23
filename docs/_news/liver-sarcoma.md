@@ -3,9 +3,9 @@ layout: default
 title: "liver cancer (liver sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liver cancer (liver sarcoma). 14 articles, 4 related drugs."
+description: "Health news about liver cancer (liver sarcoma). 15 articles, 4 related drugs."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # liver cancer (liver sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about liver cancer (liver sarcoma)?">
-<strong>liver cancer (liver sarcoma)</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
+<strong>liver cancer (liver sarcoma)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “liver cancer” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Achyut Saroj: Improving Liver Cancer Detection Through Gender-Specific Surveillance Strategies](https://news.google.com/rss/articles/CBMib0FVX3lxTE91T2hLNEl3VG9pV1pmV1laUC1hWUZhZkE3RW16VU9ZeVpfX3RjRGJEODdUYVVtVjhjVGRjaFF3R2FodDVmNzZrSldPZXpCeGI3eDRna2p1cjJKeVFPUWtTZVpZLVlfWmdfOVJYNUZjYw?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE91T2hLNEl3VG9pV1pmV1laUC1hWUZhZkE3RW16VU9ZeVpfX3RjRGJEODdUYVVtVjhjVGRjaFF3R2FodDVmNzZrSldPZXpCeGI3eDRna2p1cjJKeVFPUWtTZVpZLVlfWmdfOVJYNUZjYw?oc=5)
+
+---
 
 ### [MAIT cells target liver cancer and tumor-protecting immune cells](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
 

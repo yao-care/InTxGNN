@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaprozin. 8 predicted indications."
 permalink: /news/oxaprozin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Oxaprozin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Oxaprozin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
 
 ### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 

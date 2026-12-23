@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piroxicam. 10 predicted indications."
 permalink: /news/piroxicam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Piroxicam News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Piroxicam with the latest he
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
 
 ### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxO
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
-
----
-
-### [Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">juvenile idiopathic arthritis</span>
-
-<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
 
 ---
 

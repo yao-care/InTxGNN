@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Irinotecan News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Colorectal cancer in young adults: Oncologist shares 6 warning signs, risk factors and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX05GYTBRWGtBWnBrRE5IMTdXS0tRUGFaUXhPc3VRdnVnYzdJbmNnYmVJTnBoOWx6UElvalRDZFR0b1BZZUVaaE9rUjF2V2ptM1Bnb0JRSEJRM09xSzR3ZV8xRHd4MUUwU3pKOW1wOTZoVlF3Y3NFQ3BoN0dlVE9CNHlXQTV1bW1FWC12R0N5T0pfZ2diNHVyTVZhN24zdWlMQVBtVHE1QVJEb2wxR3JYem1CX055Y0p3SWVhdXpHTjNNRjcwTkJYengzbUNXcnFPWFdtR0ZMQnV0YWR6am9QcnluUE1UeGpmanpBbjZwMUtEWlc3cWFRR1pFcnUzZ9IBgwJBVV95cUxPNTNRaFZtZWdMUzk3MFBpVUhjVEcyMlpjRHk4dHFlSV9PVDlwT1NNRVVmZTRQVEFuZkhzQkVBb2hpZlUzd200T19iRHVWZjZtd1BQNG1VbmJtUFgtZml1TDZVcUI4NkdRRlNJR2k4a0pBbjZPcmVpRlp1NzdpOUJDakUzUjBjMUQ1VkhvaTJRdFdYTnp0aDBxQTVwU2FnT0NESmhmb0JvamhwcU90dUVoVTFDZHhfZWNxX2RvQ3owMVFUVHU4N04xVW01SmhFY3Jzbm9lQVh6ZVdzbV9LeWJQNU83Nzc0dGZHbDNaN2JuVm4zbi1iM3VOVzBWNzNUWUVFQm9R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX05GYTBRWGtBWnBrRE5IMTdXS0tRUGFaUXhPc3VRdnVnYzdJbmNnYmVJTnBoOWx6UElvalRDZFR0b1BZZUVaaE9rUjF2V2ptM1Bnb0JRSEJRM09xSzR3ZV8xRHd4MUUwU3pKOW1wOTZoVlF3Y3NFQ3BoN0dlVE9CNHlXQTV1bW1FWC12R0N5T0pfZ2diNHVyTVZhN24zdWlMQVBtVHE1QVJEb2wxR3JYem1CX055Y0p3SWVhdXpHTjNNRjcwTkJYengzbUNXcnFPWFdtR0ZMQnV0YWR6am9QcnluUE1UeGpmanpBbjZwMUtEWlc3cWFRR1pFcnUzZ9IBgwJBVV95cUxPNTNRaFZtZWdMUzk3MFBpVUhjVEcyMlpjRHk4dHFlSV9PVDlwT1NNRVVmZTRQVEFuZkhzQkVBb2hpZlUzd200T19iRHVWZjZtd1BQNG1VbmJtUFgtZml1TDZVcUI4NkdRRlNJR2k4a0pBbjZPcmVpRlp1NzdpOUJDakUzUjBjMUQ1VkhvaTJRdFdYTnp0aDBxQTVwU2FnT0NESmhmb0JvamhwcU90dUVoVTFDZHhfZWNxX2RvQ3owMVFUVHU4N04xVW01SmhFY3Jzbm9lQVh6ZVdzbV9LeWJQNU83Nzc0dGZHbDNaN2JuVm4zbi1iM3VOVzBWNzNUWUVFQm9R?oc=5)
+
+---
 
 ### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
 
@@ -522,16 +532,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ea2FaZ3Q0dTktMFlPRjk5VV9yNExFWnpoWWd0WVcxWC1ndEg4dVlRbkdlRlM1UHFzbWktVzJWeE9GMm1QeWx4eFV3NlRnQS1zTGNJYi1fVXBHM29mcUphZDF3UjAtamlT?oc=5)
-
----
-
-### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening | Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
 
 ---
 

@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 
 ## Related News (50)
 
+### [AI can use smartwatch signals to detect high blood pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+---
+
 ### [Late Recoarctation of the Aorta Presenting With Severe Hypertension and Chest Pain in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chest pain</span>
@@ -99,6 +109,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExK
 <span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcUlEeUFNNUZPU1NIaTd1czdHWFFuWGlHeWh5RHJnaW5TU2xaaUN3TEUwamNjRnBTQTBOWGhnTGF3UDI1aWZxLVYzVG1jcWNfR3UtTHRSUmVZQkRUZWZqdmZaRm1YMUg4VHM4R1FXRHZveDF3X2VPVDNxLXptbFNCWEVjMkVBaURreHFZMWFRTHBnVUZRWGJxYTFpdW9WWGNFbUNGR0RjbjVSVDhEM1NvdVNzejJROWRzX2tvc2xCVGFtUlJnekRrdWJCYU40NVZuXzd1YW9MUGo2aW9LckV4bg?oc=5)
+
+---
+
+### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Mashable](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlr
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
----
-
-### [Mobilized at 56 years old, later diagnosed with hypertension and heart defect: veteran with disability group II appealed to court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
-
----
-
-### [About 5 Extra Grams of Nuts a Day Was Tied to a Reduction in Glaucoma Odds Comparable to 94 Grams More Vegetables in a Study of 5,613 Dutch Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
 
 ---
 

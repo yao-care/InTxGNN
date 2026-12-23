@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 22 articles, 2 related drugs."
+description: "Health news about asthma. 29 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (22)
+## Related News (29)
+
+### [Don't let allergies and asthma ruin your holiday celebrations](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
+
+2026-12-23
+
+Source: [ConsumerAffairs](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
+
+---
+
+### [Tobacco smoke residue can penetrate children’s skin and increase asthma risk](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+2026-12-23
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+---
+
+### [Biologics Win as Add-On Against Asthma Exacerbations](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1XRHV1V0lxdW9hQkdTSDU0MmdITC1MVXNJV2dreU94NkF2ZHBqNUJCVktLU2FqdXA0bUU3cUQxRlUzUVNyZmlVVUhmb1EtTTRVVkZ0Tk1YV2hVZ0VqV2lSb2lxamxVSmFMb2pjSm5GdzZRVklyMDVvZjUxQkpud29JM0xnMV83Y0VXRzFEekREak11OXltT2NXX18?oc=5)
+
+2026-12-23
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1XRHV1V0lxdW9hQkdTSDU0MmdITC1MVXNJV2dreU94NkF2ZHBqNUJCVktLU2FqdXA0bUU3cUQxRlUzUVNyZmlVVUhmb1EtTTRVVkZ0Tk1YV2hVZ0VqV2lSb2lxamxVSmFMb2pjSm5GdzZRVklyMDVvZjUxQkpud29JM0xnMV83Y0VXRzFEekREak11OXltT2NXX18?oc=5)
+
+---
+
+### [Disease burden, lung function, and treatment patterns among patients with uncontrolled asthma in Brazilian primary care: baseline data from the CuidAR cluster-randomized trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tQzRURnFMSnVlYl9Pc1RPUG9fSndlekUzTmFvZnJGZ3MtNV9keXhtbmpYQlpoQXBVbHVINlVVTl95Z3NhWmsyZ3VEbzlWMl9ZYWZaNkV1WWNSN2huNnAw?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tQzRURnFMSnVlYl9Pc1RPUG9fSndlekUzTmFvZnJGZ3MtNV9keXhtbmpYQlpoQXBVbHVINlVVTl95Z3NhWmsyZ3VEbzlWMl9ZYWZaNkV1WWNSN2huNnAw?oc=5)
+
+---
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
 
 ### [Early-Life Allergen Exposure May Not Increase Childhood Asthma](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXhHa0JVSlN5WUlwaEQ3TjFkSWYyUTJtYTF1R2JLZWdXTUxOOHhEWS03aXhJWHpFVEFwTnAzRG94YTE5Y0hlOFVZaXZQNVp3RGJaSU1CSkZ5VFIxS1h4Z1NSLVJJbHpHNXZodjNXQmN1cGNySkphMGZGSGFDbGF5Vy1yRU43Tm5DaEptbDVFVm9LOU0yZU80OGt5ejRjelVNTmV0R2V3SGxWS29zczVYa1JLX1g?oc=5)
 
@@ -56,6 +96,14 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipAJBVV95cUxPN
 
 ---
 
+### [Season-specific associations of air pollution temperature and pollen with asthma emergency department visits in New York City](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+---
+
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
 2026-12-18
@@ -77,6 +125,14 @@ Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMiuwFBVV95c
 2026-12-18
 
 Source: [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSENZbTZvTFFqalByVmY3Yll1TFg3a2lQM1NtZlNHdm4tUzBqT3Jfdnplek1NTXR1cmpYQkpIR3NOTkszb2dSb2FDUUtxa0FfMHNyWXc0dC1NU2lSRWNONk1ULVBLSF9aZ2hJRl85VVFxellTUVQtYVNwT09XMGprQWVmeDJQWXdpMEhWVVBMTGRNdDRo?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 
 ---
 

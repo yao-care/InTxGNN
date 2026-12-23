@@ -3,9 +3,9 @@ layout: default
 title: "adrenal insufficiency (adrenocortical insufficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 3 articles, 3 related drugs."
+description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 5 articles, 3 related drugs."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # adrenal insufficiency (adrenocortical insufficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about adrenal insufficiency (adrenocortical insufficiency)?">
-<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about â€œadrenal insufficiencyâ
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Adrenal insufficiency due to painkiller abuse.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
 
 ### [Adrenal Insufficiency: Prednisolone Switch Tied to Benefits](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2RISEhmcUpnNDg0dnl1RHpOaFQ2eU1fNVdWX3hQQ3I5ZmpCdkMyT01qem5adTVVWjBGZTR3WWxvSVF0VFRhWVAyNzRKdXVUT01qRFN1RXNzNWxLTnN2M2ZSRlNhdG44eGR2VmhlNk9HRDhkVU83aFVFUk5aZ3hzeFphVE8xQjlJMkgzUnlFTWF3QVpYdXBPd2RtU1hIMzVGdnBfWE5lZDhBTUU?oc=5)
 

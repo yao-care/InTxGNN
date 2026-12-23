@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Scientists Engineer Tobacco Plants to Produce Key Chemotherapy Drug Paclitaxel - The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
 
@@ -113,16 +113,6 @@ Source: [Forbes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVVXQ3A4N1
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [Nature Asia](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MQlZqeXBXOWIzRDI5cFdnWXVHcm82VkdvaG15dFFtUzRjSXhSR2V5bHZQLVpkWnBURmx5TTYtNjVydFZ1WTdJU2I0dHd6QmQzU3lCaW1zQThUaFRVNjR3Q3hYQkRLZ1Z6SmxUYkRR?oc=5)
-
----
-
-### [Complete biosynthesis and production of paclitaxel in a plant host](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZE1PNm5jdlJCV3JrLUdKR201X1ZhTDVnamhITUR1UktJbHZleXJIaGp1UE5wT0pQWVJRUFdFcEY2Y2pNOGx4N2R2WG1VT3hQUzJNRlBvY2E3cVpJcTU4?oc=5)
-
-2026-11-23 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZE1PNm5jdlJCV3JrLUdKR201X1ZhTDVnamhITUR1UktJbHZleXJIaGp1UE5wT0pQWVJRUFdFcEY2Y2pNOGx4N2R2WG1VT3hQUzJNRlBvY2E3cVpJcTU4?oc=5)
 
 ---
 

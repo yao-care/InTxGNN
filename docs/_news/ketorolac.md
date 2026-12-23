@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketorolac. 3 predicted indications."
 permalink: /news/ketorolac/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Ketorolac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ketorolac?">
-<strong>Ketorolac</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Ketorolac</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Ketorolac with the latest he
 <p><a href="{{ '/drugs/ketorolac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Ketorolac-Induced Bronchospasm Precipitating Cardiopulmonary Arrest in | JAA - Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWGlaeTc3U1MySXRuSkU2T2xxNWFIM3VmQ0J2cEhTYWFQTS1qLWdtOXNqbE1zVGNSWDhFVzJRcklSTzlVbkdTQ002OVh1b1NscTVBbGUwNzhkNHFFdmhDYzdxOUtmNGFXZ2RUWE13T2pleFBCeF9WaWZfQkJXMDJSdWZHUk1DVmlsaXlPMERiTTl0c1QyOUVsN01SMm9kWVZ5dWNVS1RQUUlBaVlYdW1VWV9YaUE5TG80TkNEZkMzR0pVUFIwMThNVTcwaw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Ketorolac</span>
+
+<span class="news-basis">Link: “ketorolac” → the news mentions this drug</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWGlaeTc3U1MySXRuSkU2T2xxNWFIM3VmQ0J2cEhTYWFQTS1qLWdtOXNqbE1zVGNSWDhFVzJRcklSTzlVbkdTQ002OVh1b1NscTVBbGUwNzhkNHFFdmhDYzdxOUtmNGFXZ2RUWE13T2pleFBCeF9WaWZfQkJXMDJSdWZHUk1DVmlsaXlPMERiTTl0c1QyOUVsN01SMm9kWVZ5dWNVS1RQUUlBaVlYdW1VWV9YaUE5TG80TkNEZkMzR0pVUFIwMThNVTcwaw?oc=5)
+
+---
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 

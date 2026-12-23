@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 14 articles, 5 related drugs."
+description: "Health news about seizures (epilepsy). 15 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>14 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Boy's Missing Tears Went Unreported Until Seizures and Darkening Skin Exposed Rare Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+2026-12-23
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+---
 
 ### [Individualizing Exercise Prescription For CV Disease Prevention - American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
 

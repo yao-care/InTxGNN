@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoprenaline. 10 predicted indications."
 permalink: /news/isoprenaline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Isoprenaline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Isoprenaline?">
-<strong>Isoprenaline</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Isoprenaline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Isoprenaline with the latest
 <p><a href="{{ '/drugs/isoprenaline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Honey for Pediatric Cough: Evidence Beyond Tradition](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+---
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 

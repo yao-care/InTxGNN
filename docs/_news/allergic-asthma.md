@@ -3,9 +3,9 @@ layout: default
 title: "allergy asthma (allergic asthma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergy asthma (allergic asthma). 2 articles, 2 related drugs."
+description: "Health news about allergy asthma (allergic asthma). 3 articles, 2 related drugs."
 permalink: /news/allergic-asthma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # allergy asthma (allergic asthma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about allergy asthma (allergic asthma)?">
-<strong>allergy asthma (allergic asthma)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>allergy asthma (allergic asthma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “allergy asthma” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
 
 ### [Is Christmas Tree Allergy a real thing? - American College of Allergy Asthma and Immunology](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PcWZxdmhJTFBqRFNpLVM0OWs2d04ycE5PS21JOUhpOVljZURwT0VvOWZCNWpzYjA4TXVrTlZPRm9wMUZxQnc5QWk5OFlVVlBtSi00SUYxZlRtX2VUUnpvZDE4NnR1ZE9QZWlNa2R1WEx0N28?oc=5)
 

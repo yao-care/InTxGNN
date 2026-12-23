@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nelfinavir. 4 predicted indications."
 permalink: /news/nelfinavir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nelfinavir News
@@ -37,6 +37,106 @@ This page combines the AI-predicted indications for Nelfinavir with the latest h
 </div>
 
 ## Related News (50)
+
+### [Meet the Next President and CEO of AIDS Foundation Chicago](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZmblMycUx5Nl9Ea2JWQWRVdVZpVExRWE5PV1NyNUpNNUVSaS04NDVUOG1rMlJIbUdIbmpvaVRkMzB6QU9GeWxvNTRVQUwwY0RjUHVqNWRMNlVmRUVaa0c0NXJxeVZ3TmgwQ1lFUHBScWhNbUw5aWVleEVPSmo2Q2x2Z2xDTXVUY0RZOW9ocXZCTHh5NEowUmNEY0ZwbXZQLVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [POZ](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZmblMycUx5Nl9Ea2JWQWRVdVZpVExRWE5PV1NyNUpNNUVSaS04NDVUOG1rMlJIbUdIbmpvaVRkMzB6QU9GeWxvNTRVQUwwY0RjUHVqNWRMNlVmRUVaa0c0NXJxeVZ3TmgwQ1lFUHBScWhNbUw5aWVleEVPSmo2Q2x2Z2xDTXVUY0RZOW9ocXZCTHh5NEowUmNEY0ZwbXZQLVE?oc=5)
+
+---
+
+### [Service Tax: Training for government AIDS control programme is exempt as service relating to public health - CESTAT Ahmedabad](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYl9nVFNOUjQ1bWVKbFlkZnlLWlJJM1RhS3Y5SF9TVnI4b0ptQ2IwRnBFeHRmVDYycjhIQ201QU1JX0FIbDdCWkR4RkxOMXZBU1ZuV1hhVXM4RTBEWFVNQjVWWk15Z1JNb1pwc1N1ZFZIWTROWGN4SmNkNGZpSEhzLUU3aFlvQkM3V0R2RzJTOWprZGp4ZmluaExfX3Nzb2ZmenBLV1RJM1hoNFFKOVZMemdESy1ydjg0YWFPZmxSLTNsRmhocjhnODF0OG5fYVgzTTVUN2dXeUo0SGxUXzdIUEtsV2pEZkpERzdzY1RIRllQdnZfZnEySzdpUlZnWWM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [CAclubindia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYl9nVFNOUjQ1bWVKbFlkZnlLWlJJM1RhS3Y5SF9TVnI4b0ptQ2IwRnBFeHRmVDYycjhIQ201QU1JX0FIbDdCWkR4RkxOMXZBU1ZuV1hhVXM4RTBEWFVNQjVWWk15Z1JNb1pwc1N1ZFZIWTROWGN4SmNkNGZpSEhzLUU3aFlvQkM3V0R2RzJTOWprZGp4ZmluaExfX3Nzb2ZmenBLV1RJM1hoNFFKOVZMemdESy1ydjg0YWFPZmxSLTNsRmhocjhnODF0OG5fYVgzTTVUN2dXeUo0SGxUXzdIUEtsV2pEZkpERzdzY1RIRllQdnZfZnEySzdpUlZnWWM?oc=5)
+
+---
+
+### [Haas summoned to stewards over driver aids on formation lap, as Renault protest Racing Point again - Formula 1](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0czNGFxZHFuT2dHWE1TaU5raWZON2Y5OG5NZkNxNVlRRjBQR1JDOXdydFNHMWhTY0hLWHRzR3dHc0FZWVdIOENwN05MTXRJaUxTWHRSNE9SYm5ISi1CR09hak9aektGWDg4b3ltbDFaWDJmUXBBMzlLMWY4LUpxXzd5UDdzeG5GV3FWZ0VWbnR4WHFKSEZYRDNkamdGeVdnNUkyUDZKSnN3VkFhWEJGdi10ZWRTTWpsZEw0a0FLaVRkenZNM1FfQWNDNGVRNlJ5akx0cE13?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Formula 1](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0czNGFxZHFuT2dHWE1TaU5raWZON2Y5OG5NZkNxNVlRRjBQR1JDOXdydFNHMWhTY0hLWHRzR3dHc0FZWVdIOENwN05MTXRJaUxTWHRSNE9SYm5ISi1CR09hak9aektGWDg4b3ltbDFaWDJmUXBBMzlLMWY4LUpxXzd5UDdzeG5GV3FWZ0VWbnR4WHFKSEZYRDNkamdGeVdnNUkyUDZKSnN3VkFhWEJGdi10ZWRTTWpsZEw0a0FLaVRkenZNM1FfQWNDNGVRNlJ5akx0cE13?oc=5)
+
+---
+
+### [As AI aids scammers, NJ governments struggle to keep pace - New Jersey Monitor](https://news.google.com/rss/articles/CBMidkFVX3lxTE5neHJQa1V6STN6cGJCRGMtS1gzOVZkMFNzZ2h0OXdqRkUwQmZBY0EtdnJ6MVBXZl9hLUQ1VXZjRFFpYkh6bWJfYUJWTTlfbThIZlphU2NnQVJiSnl2OUdoaEd5QTNmM3dPTkFmUzRhbmg4Z3dIeXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMidkFVX3lxTE5neHJQa1V6STN6cGJCRGMtS1gzOVZkMFNzZ2h0OXdqRkUwQmZBY0EtdnJ6MVBXZl9hLUQ1VXZjRFFpYkh6bWJfYUJWTTlfbThIZlphU2NnQVJiSnl2OUdoaEd5QTNmM3dPTkFmUzRhbmg4Z3dIeXc?oc=5)
+
+---
+
+### [Château Le Fantôme collaborates with (RED) in its fight to end AIDS as a public health crisis.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY09jenBmMFBicFlYdXQ0UER5cTdOZUNpaC0wQkQyV1k5Y1d5b05nWHNES0E5cjVDLVpfSkFBd0NmZ0w3eHdHNTgwTm9NbXh3WFJ5SUE2RDNINUZIS0VuSFY4QU1ZZzRJZ1BPMkVkQzQwSU9HMWY5SURaWVp5cnJoVFcxQ0RZMWtUWlg3RThkZl9JSmUxQ1RsY0ZILVRPRl9hbGlMLWQtNDVlUnJCaEFZSjhwUWtVRjhhQ1Vaa1h3RFcyVjU5cFFtVmw4MGdaNUltODFfVEE4MGNsQW1zWlI3RjdpZVk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Morningstar](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY09jenBmMFBicFlYdXQ0UER5cTdOZUNpaC0wQkQyV1k5Y1d5b05nWHNES0E5cjVDLVpfSkFBd0NmZ0w3eHdHNTgwTm9NbXh3WFJ5SUE2RDNINUZIS0VuSFY4QU1ZZzRJZ1BPMkVkQzQwSU9HMWY5SURaWVp5cnJoVFcxQ0RZMWtUWlg3RThkZl9JSmUxQ1RsY0ZILVRPRl9hbGlMLWQtNDVlUnJCaEFZSjhwUWtVRjhhQ1Vaa1h3RFcyVjU5cFFtVmw4MGdaNUltODFfVEE4MGNsQW1zWlI3RjdpZVk?oc=5)
+
+---
+
+### [World AIDS Day to be marked with vigils and rallies - Yeni Safak English](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVZkbHY4dFpMcXlfQlBiWlBJRHg3emNZRlF3SnZDZl92SWhXMngxUlJ0bGgxeWEwM1hPNHNJWm5LLWdqNkppb3Q0eENrWHJFYThXOHgySWtacnFxajVuM1RUd2VNUFE0WWo1S3FNMjltLXNOVU1fZWZJM2VIZGY0X254QnhiQmhfRzJ0NUFjY3Jxak5f?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Yeni Safak English](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVZkbHY4dFpMcXlfQlBiWlBJRHg3emNZRlF3SnZDZl92SWhXMngxUlJ0bGgxeWEwM1hPNHNJWm5LLWdqNkppb3Q0eENrWHJFYThXOHgySWtacnFxajVuM1RUd2VNUFE0WWo1S3FNMjltLXNOVU1fZWZJM2VIZGY0X254QnhiQmhfRzJ0NUFjY3Jxak5f?oc=5)
+
+---
+
+### [Oregon Zoo aids in conservation efforts with extinct-in-the-wild bird](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJWYmRXNUg4a0JTbXBqV0cybElMR2otbDZfV2RiaXJ3ZHJzNVp1MnAwbFRfWlhFc1RvZ0NXenNYWjYyWDc5QmIxbG1uLUcxMjJ6Z1V2aXhoVGctUHFqNGUyNE05bkl5ZXFXVlFkLW84aGFPbVRuc29KdzVRUVFsOGV6Rkt0bGdIVHdiTjIyX3l4M3lLYUFqRk9XZjhBUzlndWMtcHB0NXZoVmFOTWhta3J5Q3pHWlBmSVJLNkZ1QnB2cU9wTGxMeFdzR3lEamtxa0Y3SGhzYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [KATU](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJWYmRXNUg4a0JTbXBqV0cybElMR2otbDZfV2RiaXJ3ZHJzNVp1MnAwbFRfWlhFc1RvZ0NXenNYWjYyWDc5QmIxbG1uLUcxMjJ6Z1V2aXhoVGctUHFqNGUyNE05bkl5ZXFXVlFkLW84aGFPbVRuc29KdzVRUVFsOGV6Rkt0bGdIVHdiTjIyX3l4M3lLYUFqRk9XZjhBUzlndWMtcHB0NXZoVmFOTWhta3J5Q3pHWlBmSVJLNkZ1QnB2cU9wTGxMeFdzR3lEamtxa0Y3SGhzYw?oc=5)
+
+---
+
+### [Amazon aids in the nearly $149M purchase of Bellevue complex](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xeUl5cEl0OUVheElacFJaV3ptdjZ6emhFZW9PZVNDbi1tYmlBMGZTcng2c0plV0NiTGFnUlhaRmV0TnhaeUMzVjFCNHZPX3V3cEdF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [DJC](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xeUl5cEl0OUVheElacFJaV3ptdjZ6emhFZW9PZVNDbi1tYmlBMGZTcng2c0plV0NiTGFnUlhaRmV0TnhaeUMzVjFCNHZPX3V3cEdF?oc=5)
+
+---
+
+### [West, Central Africa lag behind in HIV/AIDS response - Yeni Safak English](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkc3enYwekU0eFZLWUdPTVNIUkMxcV8zTEZpc0o3MWhYWmdaZzM0Y3k0SHAwRjVSenJiZDdMM0liUFZXRGV6TEhfcFpYVnh0Wk4xazRXLUxCMzlIOEI4Ni03Nk9Wb0U5RjF1ekxTeWJScDVlMjN3ZlJqVFEzR3Y1eWp4YTJzdkxGUWdwMXFINHowTEk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Yeni Safak English](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkc3enYwekU0eFZLWUdPTVNIUkMxcV8zTEZpc0o3MWhYWmdaZzM0Y3k0SHAwRjVSenJiZDdMM0liUFZXRGV6TEhfcFpYVnh0Wk4xazRXLUxCMzlIOEI4Ni03Nk9Wb0U5RjF1ekxTeWJScDVlMjN3ZlJqVFEzR3Y1eWp4YTJzdkxGUWdwMXFINHowTEk?oc=5)
+
+---
+
+### [St Mary’s School, Mohali, observes World AIDS Day - The Tribune](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2x6TjlCSFlvajVnWUxidnRsMGt4SHJ6S1ZXcDJacDZSMXBvcVZoWVFyaFVrajl1YW9lX2hrWnVqTGJfNlNPb1dpazNBM1B6UnVYb2h4d3Z0Q3k1NFZzQWNIMzFSMUZBblI3elhUR2RFNGxwUjUwV0JNNm5aRldGQWJaMmxvMkdPQU5idkY5LVdQYzTSAZcBQVVfeXFMTllrNTNGaV9tZ1QzeU9CbmRodE8xeEdFNXd0Q01JWWNjRmV6a01wUmd4VkZ1bmxxb3JIQ2ZfSVZtUkxoZTZLTFdTVFFtbUM5U3pRVWVVU25kZ1d5SFNHVnNmS3haU3pETUJna3c5cDBkMHowX2FURE8xcWczSVczcHVqS3p5Y1djUzFibEcwUXYwM2xid1JHaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2x6TjlCSFlvajVnWUxidnRsMGt4SHJ6S1ZXcDJacDZSMXBvcVZoWVFyaFVrajl1YW9lX2hrWnVqTGJfNlNPb1dpazNBM1B6UnVYb2h4d3Z0Q3k1NFZzQWNIMzFSMUZBblI3elhUR2RFNGxwUjUwV0JNNm5aRldGQWJaMmxvMkdPQU5idkY5LVdQYzTSAZcBQVVfeXFMTllrNTNGaV9tZ1QzeU9CbmRodE8xeEdFNXd0Q01JWWNjRmV6a01wUmd4VkZ1bmxxb3JIQ2ZfSVZtUkxoZTZLTFdTVFFtbUM5U3pRVWVVU25kZ1d5SFNHVnNmS3haU3pETUJna3c5cDBkMHowX2FURE8xcWczSVczcHVqS3p5Y1djUzFibEcwUXYwM2xid1JHaw?oc=5)
+
+---
 
 ### [TheBodyPro | Top 10 HIV clinical developments of 2026 - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExEMll6MmdwaVdQeW5FcnNoWXg0OFNoY1liajhORWxRTWVlNnpFVEtzUVJ6Tm5Rb1RXM3pYRmVjc0g5NS1DUzI1ZTVaNXdSM2lSTlYxWl95cFRGeUdHNVdHNWo4cG8zMUNNeklLVUo5RW1hWWFWWEU3ZEJZM0Y0N013bjFyTzlocXc?oc=5)
 
@@ -435,106 +535,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [E-Pao.net](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBb0ozTUUwMndybVZrYkZrWWFxQzRaM2YwSko2V1JudkF4LXpsRFNLT25ETjR3RExTTk5jdWN3bkg3ME5ScmFIdkpMb3U3ZFpqNW9mT3RRX3dCdTdIU3VJ?oc=5)
-
----
-
-### [Funding cuts threaten to reverse decades of HIV, gender equality gains](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z2Q1UGJIdlFXaTZZM0NSWmE0M2NEREgyWjdSa0dQSldMRjJHOU5ZV3kxUG10UUEwLXMySDBYTnZNX1RseFdTMGJJX3FoQzNOcE05eGE0VkJMTnRYN2dGbjZ2UG1xZHRtZy1xWVZ1d3lIZC1uVmlzUmpyTk1Bdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Counterview](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z2Q1UGJIdlFXaTZZM0NSWmE0M2NEREgyWjdSa0dQSldMRjJHOU5ZV3kxUG10UUEwLXMySDBYTnZNX1RseFdTMGJJX3FoQzNOcE05eGE0VkJMTnRYN2dGbjZ2UG1xZHRtZy1xWVZ1d3lIZC1uVmlzUmpyTk1Bdw?oc=5)
-
----
-
-### [World AIDS Day observed in Longleng and Kiphire - Nagaland Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2NhLWFpMFVEaDhPOExKNHowRWNXSjFkZGp0elY2Sm00aUJVYzVHZTNDYl9Ga1o0N2JHMWJWMlFEV2R3UXNCcl9kWGVGa3ROZkNfQXFocUlXVjJtNDE3UnJHMERzdWxYYXlFSHdJNmlSZWtnWHFxWTJ6Zk1LVGRIcA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Nagaland Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2NhLWFpMFVEaDhPOExKNHowRWNXSjFkZGp0elY2Sm00aUJVYzVHZTNDYl9Ga1o0N2JHMWJWMlFEV2R3UXNCcl9kWGVGa3ROZkNfQXFocUlXVjJtNDE3UnJHMERzdWxYYXlFSHdJNmlSZWtnWHFxWTJ6Zk1LVGRIcA?oc=5)
-
----
-
-### [Government College of Education Srinagar organises Canvas Poster- Making Competition to observe World Aids Day 2026 - JK MONITOR](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMHdaWVBKdHRaZzNRZTBVX0lnSC14bUc0dk1hMXA0cTdnS2tYdG1jaVMxTl94NmNOTFZFdEExMjQtM1ZSU3RCU29tWTBLNUlrYS1BWXlrYWNzVWU4cHM1cmN4LTQwazZvNjY2U3E1UVkyUlBxZnFOWEVSOHVkN1g1bmxsTHJwN1VCVVgtSTRaRDljb2U0a1NHOXZaS19mbzRRN2VGdm5nZ2ZnU1VtSDl4NkVIT2pBWXJhVmFEMHZMMWVRNzJBUDBReDVuVGVzM2FfRW9yWXNQcnVrU1VnUmdYUXFHczg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [JK MONITOR](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMHdaWVBKdHRaZzNRZTBVX0lnSC14bUc0dk1hMXA0cTdnS2tYdG1jaVMxTl94NmNOTFZFdEExMjQtM1ZSU3RCU29tWTBLNUlrYS1BWXlrYWNzVWU4cHM1cmN4LTQwazZvNjY2U3E1UVkyUlBxZnFOWEVSOHVkN1g1bmxsTHJwN1VCVVgtSTRaRDljb2U0a1NHOXZaS19mbzRRN2VGdm5nZ2ZnU1VtSDl4NkVIT2pBWXJhVmFEMHZMMWVRNzJBUDBReDVuVGVzM2FfRW9yWXNQcnVrU1VnUmdYUXFHczg?oc=5)
-
----
-
-### [World AIDS Day 2026 - Drishti IAS](https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOFlTMXgtY0VLdDFkVVg4bnRPNmhSRXJNUFRjcVc2R0dpdnpOMDJoSTBlMlRKOTVWekwyVjliUnhEZHZDaEdkTlNYbHNLZUJSTHp5cWtMTHAzNnBzMnVpNkdIdThnc3U3b1kxOEdERzUwZ0gtZWszUjcyT1BVU0E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Drishti IAS](https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOFlTMXgtY0VLdDFkVVg4bnRPNmhSRXJNUFRjcVc2R0dpdnpOMDJoSTBlMlRKOTVWekwyVjliUnhEZHZDaEdkTlNYbHNLZUJSTHp5cWtMTHAzNnBzMnVpNkdIdThnc3U3b1kxOEdERzUwZ0gtZWszUjcyT1BVU0E?oc=5)
-
----
-
-### [World AIDS Day: India's progress on HIV treatment undermined by health insurance gaps - Down To Earth](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjZ5WEtxcjlHUmtmT2xkV0Mtemt4a0dTTHBYcTU1TUdiSzN4bmhEX0FJMkV4aVdYNzcwT0tnbHd3VkZXaHdBLVJYRDE4VlpsczJQb05HR1RobUVpdEF6cEwxeW1UalRCUzFiaVJTc0lVXzlfU09UVk1JN3NTNDA1MFVTeFl4bmo3UEM0ZVNxaTNDQkJWX1J2UTdhRmh0dFh3UnlqT0U0NGNTV1NnOTg1bFlySFZIRG5VNVp0Ylpn0gHLAUFVX3lxTE5HWHEzZng2ZjRoRk9JY0pvdi13OG94U2J5aWNXQjhqb0pUbVRFNUxNRUk3R2U0cWFjd3A2aDFVMEx3Y3pXa21FZG5BT3RSTHJZT2FBdDZ2bmhaVzY5MmVJcmRGNWRsTE5YMkVjeENVMXB5ZE5fZVdZNG1SN2t0OXBEbXhLZVdjNW9QV1EzeG5mbFg5ZExoV3Bsd0ZpY2ZKOTEtTzNoQ0MzNXoxa2VQYXF3SjNrdjRoZEpXdnhWZG9wbjZtd0lmVkpzU2gw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Down To Earth](https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjZ5WEtxcjlHUmtmT2xkV0Mtemt4a0dTTHBYcTU1TUdiSzN4bmhEX0FJMkV4aVdYNzcwT0tnbHd3VkZXaHdBLVJYRDE4VlpsczJQb05HR1RobUVpdEF6cEwxeW1UalRCUzFiaVJTc0lVXzlfU09UVk1JN3NTNDA1MFVTeFl4bmo3UEM0ZVNxaTNDQkJWX1J2UTdhRmh0dFh3UnlqT0U0NGNTV1NnOTg1bFlySFZIRG5VNVp0Ylpn0gHLAUFVX3lxTE5HWHEzZng2ZjRoRk9JY0pvdi13OG94U2J5aWNXQjhqb0pUbVRFNUxNRUk3R2U0cWFjd3A2aDFVMEx3Y3pXa21FZG5BT3RSTHJZT2FBdDZ2bmhaVzY5MmVJcmRGNWRsTE5YMkVjeENVMXB5ZE5fZVdZNG1SN2t0OXBEbXhLZVdjNW9QV1EzeG5mbFg5ZExoV3Bsd0ZpY2ZKOTEtTzNoQ0MzNXoxa2VQYXF3SjNrdjRoZEpXdnhWZG9wbjZtd0lmVkpzU2gw?oc=5)
-
----
-
-### [Experts stress timely test, treatment to contain HIV - The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHhVbEJCS09QTHY5bjlnOGtNVFVidGpfWEF0VWFfMjk5NFZLSTFTS1BIRC1YNFl5M0FlUUpJV0s4bjFLRHZackx4cThER0g5WGpfdnVxV1E0NHNUWi1FVjlsR0dQLVFKWkg3NnY0SEp2R3RscVBvaEg0Qi1wRmY1UVVVNkxiaDlMemJYNG41T2lPUVhjZm9iN1V3NFdhM3hybnNpS3R3bFlGSnQ2RmR6ZERvS1QxNi0tbTVvZjhRLWIwWmFJ0gHKAUFVX3lxTFBNN2MxRkU0RktDN1Bybi1hQlZ6cTFzdklxdWUyZUk0Q1F5d1duRmVzX0llQlozS2pQaFNub2hOekgxbjhVTkkwYTh2UUROOFctRWVRajgxXzhNYmtSZjJYaVdQX19FeTVYVWJsNndvSFYzQjJWZk5IcnN3cl9oTzZINlZBQVdkN1RRdElzdDRKQmdlMTVMUUFuaXNad1Q4em42Tk45LUFuRWdHREE5MWFLMGFPZ1ZHaDRieUJWbF84Ul9naTFuMzAxN2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZHhVbEJCS09QTHY5bjlnOGtNVFVidGpfWEF0VWFfMjk5NFZLSTFTS1BIRC1YNFl5M0FlUUpJV0s4bjFLRHZackx4cThER0g5WGpfdnVxV1E0NHNUWi1FVjlsR0dQLVFKWkg3NnY0SEp2R3RscVBvaEg0Qi1wRmY1UVVVNkxiaDlMemJYNG41T2lPUVhjZm9iN1V3NFdhM3hybnNpS3R3bFlGSnQ2RmR6ZERvS1QxNi0tbTVvZjhRLWIwWmFJ0gHKAUFVX3lxTFBNN2MxRkU0RktDN1Bybi1hQlZ6cTFzdklxdWUyZUk0Q1F5d1duRmVzX0llQlozS2pQaFNub2hOekgxbjhVTkkwYTh2UUROOFctRWVRajgxXzhNYmtSZjJYaVdQX19FeTVYVWJsNndvSFYzQjJWZk5IcnN3cl9oTzZINlZBQVdkN1RRdElzdDRKQmdlMTVMUUFuaXNad1Q4em42Tk45LUFuRWdHREE5MWFLMGFPZ1ZHaDRieUJWbF84Ul9naTFuMzAxN2c?oc=5)
-
----
-
-### [CUHP organises blood donation camp, HIV/AIDS awareness programme on world aids day - United News of India](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yOWJDYy1KdGdxenRueGN6SlJRNWptNUlkT1hCMGUyamlzb2NDWWVKRzJlMkZpNkF0VXpkdzR4Y1RZWkFSYlFscnU0bWIxRW00Q1dBa0N3V2ZxbV8wOTlnM1BfM2dSbnBtWjNqZEZfb0hOc3BpS0drQXd0OWpxQjA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [United News of India](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yOWJDYy1KdGdxenRueGN6SlJRNWptNUlkT1hCMGUyamlzb2NDWWVKRzJlMkZpNkF0VXpkdzR4Y1RZWkFSYlFscnU0bWIxRW00Q1dBa0N3V2ZxbV8wOTlnM1BfM2dSbnBtWjNqZEZfb0hOc3BpS0drQXd0OWpxQjA?oc=5)
-
----
-
-### [‘Need to eliminate stigma against people living with HIV’ - The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2xpNVZHZm9BM0tSMzZyT0dfZXlQRm1UVUpsYUFiVGZxZl9sMlZzdDdBME8tX1dPVDlrUWMwUnNFVzd6N2dkRXYyeW5tcVdsN2J3RGdRbGdhQldYamt2WlJzVlk4Qk5hZEhsM1E4cXFTcVZybnQzZ3Itd3B5eTZYSjNaSlo0b2JZQlNxQ202c0IwYXM0WE01R0tSckVkUkQzckliZTBkSFEyam5Oa3R0ZlBXRV8xODJMUV9GcFlyVHhIQ1BleTV3dm5sd9IB0AFBVV95cUxOdlhrTUtFdUlscEdGaW8zbVdlMVl6VzkyRWtYWVI4anVYYm9aenhLQ3V4eHdlTU5UX1pPZHp6d21ZSnNhcHVLbTV4MnpBbF9kQVpHbTlhMmZwRWRzS0ZUcGFlUnpjZEZLYlprdDViakNsX3p2VnlCVjZSbkhxcEdtU3VmaG9pS1hrRC1neVd2ZmtFZEo5bGdmeVZVWllnemotRDg1MW9zRklSLV9wOTI2bUlYSExJWWt2bXBBWlYwMjFTSVNGdDB4Yi1ZTUhnRkk2?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2xpNVZHZm9BM0tSMzZyT0dfZXlQRm1UVUpsYUFiVGZxZl9sMlZzdDdBME8tX1dPVDlrUWMwUnNFVzd6N2dkRXYyeW5tcVdsN2J3RGdRbGdhQldYamt2WlJzVlk4Qk5hZEhsM1E4cXFTcVZybnQzZ3Itd3B5eTZYSjNaSlo0b2JZQlNxQ202c0IwYXM0WE01R0tSckVkUkQzckliZTBkSFEyam5Oa3R0ZlBXRV8xODJMUV9GcFlyVHhIQ1BleTV3dm5sd9IB0AFBVV95cUxOdlhrTUtFdUlscEdGaW8zbVdlMVl6VzkyRWtYWVI4anVYYm9aenhLQ3V4eHdlTU5UX1pPZHp6d21ZSnNhcHVLbTV4MnpBbF9kQVpHbTlhMmZwRWRzS0ZUcGFlUnpjZEZLYlprdDViakNsX3p2VnlCVjZSbkhxcEdtU3VmaG9pS1hrRC1neVd2ZmtFZEo5bGdmeVZVWllnemotRDg1MW9zRklSLV9wOTI2bUlYSExJWWt2bXBBWlYwMjFTSVNGdDB4Yi1ZTUhnRkk2?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFeDNSRXQwMTJOaUJ0LVF6eldhYWFmU3BvSGtfRlpUZHZwNlpKS2lJV2dsYzdtTkRVUDV2RmFJRzFTOVJ5NmRYSEhYblFmemNweUpwakpncm5BTUJmNFdaRmVHcVhvaFBfWmxqSzJEcGJONFZkS0plblV30gF-QVVfeXFMTmF4ODJRT3dwY0ZxbVptaUIyUUNERWxVc3FvMDJNNE9vUVI5aG9pcVZ6TEJmVUhsX2VLMVFUd1g4V3NGTEpIb282dy1EOEVVZFdiTmZtaHlxNVJsNVh1bU9RX1V2bUR3RjAyeFllNkM2VFZaeE1semZrdWc3R3R3?oc=5)
-
----
-
-### [Seminar, rally and signature campaign mark World AIDS Day - The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQamlzRUtGc3pPZG9rWW16eG5RX3NvYVY5XzgwN2NDQ05jTFRuOEZwbS04QmlTMVYzdVBNRUVkRTZKaGtlUGFSSjlCVngzazZfbzd6NzBGUXFZc0RNQjVoeU9UZzNXTS04dWpJc2FOV2s5b2diNDBZQmpDVjNoYURRZUgwNlc4VVl2ZDh4elhqSVBzVUkxLWFnWXJYTk1YMksyelZEakE5dEVScEkyZVNDMDNzSml5OW9oSEtFUVN4amNDaVhCNVBWY21R0gHPAUFVX3lxTE9KbHlSd1huVXo0MkVoaVR5V1VxYi1uSXFISHgxOF95OEZOYUd5aS1ET2YzTTJLNEhudTR5YU1UVW5FcFR5Z0dvbnA1MzAwczRXZmtXRWt6VDV4STE0aGFyOC0zMU1Gd05mTHpXX3lZeU04RENfUVRVVDVGa04zbTVhRHNLSFdRYzU1TVZ5TzM5ZWswX01nNXFPWTNMMFp4TmFMejhXcEFPd3NoNmowMjFBS0JfV2ZzbENPamZQRzdHWWN6c1FoXy1INHFTQzZMVQ?oc=5)
 
 ---
 

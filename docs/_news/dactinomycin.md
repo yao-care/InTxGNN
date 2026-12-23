@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>38 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>39 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Achyut Saroj: Improving Liver Cancer Detection Through Gender-Specific Surveillance Strategies](https://news.google.com/rss/articles/CBMib0FVX3lxTE91T2hLNEl3VG9pV1pmV1laUC1hWUZhZkE3RW16VU9ZeVpfX3RjRGJEODdUYVVtVjhjVGRjaFF3R2FodDVmNzZrSldPZXpCeGI3eDRna2p1cjJKeVFPUWtTZVpZLVlfWmdfOVJYNUZjYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE91T2hLNEl3VG9pV1pmV1laUC1hWUZhZkE3RW16VU9ZeVpfX3RjRGJEODdUYVVtVjhjVGRjaFF3R2FodDVmNzZrSldPZXpCeGI3eDRna2p1cjJKeVFPUWtTZVpZLVlfWmdfOVJYNUZjYw?oc=5)
+
+---
 
 ### [CEL-SCI study shows Multikine boosts 5-year survival to 73.4% in oral cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
 

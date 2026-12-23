@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+---
 
 ### [Nigeria Expands AI-Powered Tuberculosis Screening To Improve Early Detection](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
+
+---
+
+### [Honey for Pediatric Cough: Evidence Beyond Tradition](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
 
 ---
 

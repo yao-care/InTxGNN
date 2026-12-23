@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 
 ## Related News (50)
 
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
+### [Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+---
+
 ### [Nigeria Expands AI-Powered Tuberculosis Screening To Improve Early Detection](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
 
 2026-12-23 <span class="news-indication-tag">tuberculosis</span>
@@ -364,6 +384,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 
 ---
 
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
+
 ### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">joint pain</span>
@@ -511,36 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNVU5Z2
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5); “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGFjWXRzeEUzY3ViNE0ybXZVdWZ1S3QwVl9UMXdTWlhNTlF4Rm15R29lNm1Jalh3S1FPS09qdGFnSHFnNUh5SjFtbGRab0ZydHlJM1p0dnhSS1hkSjllSTg2dXRWMGhhTFQtMlZseG1ZZVExMHNsVHNpVDV3SmRacnpUUmFOMnljNU1zeTFROGtDbDN2bjRCbTBrWEdtcWlxaWdyV0hESXJnLUU?oc=5)
-
----
-
-### [Outbreak of Mycobacterium bovis tuberculosis associated with travel to Taourirt, Morocco, 2025 to 2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3Rfb2FORUpmOXJpNFBseHpteEx5clptMnhybmNESDYzaWFfdk5ScXNqRnZWTExQWm04Z0pBaHMzdTNUZTc3ZFo2emhTXzRCdEFNdjZpMmsxSnVqT3B2Si15RjVBWE9waXhBbXZPS1U2OW04dThhV3NDcEtmWkV1Njl4dFc2MHc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Eurosurveillance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3Rfb2FORUpmOXJpNFBseHpteEx5clptMnhybmNESDYzaWFfdk5ScXNqRnZWTExQWm04Z0pBaHMzdTNUZTc3ZFo2emhTXzRCdEFNdjZpMmsxSnVqT3B2Si15RjVBWE9waXhBbXZPS1U2OW04dThhV3NDcEtmWkV1Njl4dFc2MHc?oc=5)
-
----
-
-### [India Pushes For Equitable Access To Next Gen TB Vaccines - BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWFQc2ZxSGtSci04bWdGc2dJQmJWRl9Mb1ZEbXptNDlwVUVoUDgxWFlDRHZGdFdBTGdCWV9oOWNpZXpwYzlzT1NnaXdPckxLNGJYeUx1OVhLdlBvYV9lUW5JZmVZbGFFeXU1RFJWSWdRQ3FoOWFHWnpiZ0pPTlFLYllUZkdLdW9ocTYwdHBCa1Y3YklIVWxJVWIybzlSS1RrUENzMFQ4OUVSdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWFQc2ZxSGtSci04bWdGc2dJQmJWRl9Mb1ZEbXptNDlwVUVoUDgxWFlDRHZGdFdBTGdCWV9oOWNpZXpwYzlzT1NnaXdPckxLNGJYeUx1OVhLdlBvYV9lUW5JZmVZbGFFeXU1RFJWSWdRQ3FoOWFHWnpiZ0pPTlFLYllUZkdLdW9ocTYwdHBCa1Y3YklIVWxJVWIybzlSS1RrUENzMFQ4OUVSdw?oc=5)
-
----
-
-### [Knowledge Nugget | Over 100 years after BCG, a new TB vaccine enters the spotlight: What is MTBVac? - The Indian Express](https://news.google.com/rss/articles/CBMiygFBVV95cUxORXBfNUFzMUtmQS1iZDk5dVAxQmVaOEZxR0FmdUtQQVJhdE04dXdtT2RQNWtxRFEwTTJ0QWR2WU5rQTFqaGlnOFV0c3RDM21NNnNQcm9uencxTXZSOWlQQ082Z3dmbEtnNmlyMzlTUGgwa09XMTVlY21jcHRnYXJoUzItSXBScW9SLXkybi1FNEx2eFRPdU5jUmhBM1J3c3N5UUhCcG1rRHhsN1dZZWZDS0FIakNTRmgtUElMaXlXYVd6cFJsblhUbGNn0gHQAUFVX3lxTE9VVjZFWkNpdU9VQ1FVemJPblVBU0JCc1Rla2tGYnFuZWVkOFhoTnJHdE8tOS1NTXJTQTM2VUhrM2tybWVVR1RqM29SWXhtWWpBcnRpb0FhYUs1UkprWlNsT0Jsd2VyQWxaRzZkcVg2eUUzRURLWmpYeThaODFwNmgyZVRQaHlWTFZMT0YtS3U0NGJkaENmUW96Q2pReVZkc25uTlJ6UlhNcTc2dDg2NkgyLXRaRG94clMxSWtRVTZSYUlNYWlJOXNHWVR6Mkh6Sm4?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMiygFBVV95cUxORXBfNUFzMUtmQS1iZDk5dVAxQmVaOEZxR0FmdUtQQVJhdE04dXdtT2RQNWtxRFEwTTJ0QWR2WU5rQTFqaGlnOFV0c3RDM21NNnNQcm9uencxTXZSOWlQQ082Z3dmbEtnNmlyMzlTUGgwa09XMTVlY21jcHRnYXJoUzItSXBScW9SLXkybi1FNEx2eFRPdU5jUmhBM1J3c3N5UUhCcG1rRHhsN1dZZWZDS0FIakNTRmgtUElMaXlXYVd6cFJsblhUbGNn0gHQAUFVX3lxTE9VVjZFWkNpdU9VQ1FVemJPblVBU0JCc1Rla2tGYnFuZWVkOFhoTnJHdE8tOS1NTXJTQTM2VUhrM2tybWVVR1RqM29SWXhtWWpBcnRpb0FhYUs1UkprWlNsT0Jsd2VyQWxaRzZkcVg2eUUzRURLWmpYeThaODFwNmgyZVRQaHlWTFZMT0YtS3U0NGJkaENmUW96Q2pReVZkc25uTlJ6UlhNcTc2dDg2NkgyLXRaRG94clMxSWtRVTZSYUlNYWlJOXNHWVR6Mkh6Sm4?oc=5)
 
 ---
 

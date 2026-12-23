@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [AVee. (Alexia) (@avee1): "Trump is not even a Republican He is a spinning hellish fire of pure evil."](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+---
+
+### [Queen Máxima and Princesses Amalia, Alexia and Ariane share one fashion detail in glamorous Christmas portrait](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [HOLA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+---
+
+### [Ada Kumru vs Alexia-Shara Iancu Prediction & Odds - Tennis - OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+---
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 

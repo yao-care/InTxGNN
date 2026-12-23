@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [Are we starting statins too late? A study of nearly 20,000 young adults offers clues - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGaEhNalc4bnNzNk54ZEQwdm9zTkNVTmUwbVhVTF9CMVFxZ1FGR1gxQzV2bFdfcklZRHZqY0FJM1dyRmlydHh6RE94U3VwZGxoWFFjak9zT0xBOVlleHlPY2wxclRnWjdLaFhwVTZ4WQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGaEhNalc4bnNzNk54ZEQwdm9zTkNVTmUwbVhVTF9CMVFxZ1FGR1gxQzV2bFdfcklZRHZqY0FJM1dyRmlydHh6RE94U3VwZGxoWFFjak9zT0xBOVlleHlPY2wxclRnWjdLaFhwVTZ4WQ?oc=5)
+
+---
+
+### [Barriers to the Adoption of a Healthy Lifestyle Among Adults With Cardiovascular Diseases at a Tertiary Care Centre in Haryana: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbGJXRDlDdmpkQTh4QzlVdGJOdmJaaDBYN2drZ0xGRU1NLVhIeEswdm5TX2dzU0lWelBRWHNYbDh6bTloa1FtTTdqenFBWGZlbEszQzh6VTVldWtoX1JsamNiWFdoV3JnU28xcUk1bHJCWTFOempuUnhYQ1FBMGxRSDk5S1RDYkRScXhrS1VWUHhEcXZoNFBRM1J5Z3ZZX3kyMnBWRDNTSHRhQkNXY3d2NjJ3WEhZX3diQVUtaXBTUGZEeFgzVmwtY3JrN1JENEVJT3pDRTRYSkZfR0tHNlZVTk5zTFJwUGYweEVyRmpuYTdkRDMzeGliTzdSYlRzTjdRdHIwNXktamlEQ1NSYmdnbXVfa1JHN3ln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbGJXRDlDdmpkQTh4QzlVdGJOdmJaaDBYN2drZ0xGRU1NLVhIeEswdm5TX2dzU0lWelBRWHNYbDh6bTloa1FtTTdqenFBWGZlbEszQzh6VTVldWtoX1JsamNiWFdoV3JnU28xcUk1bHJCWTFOempuUnhYQ1FBMGxRSDk5S1RDYkRScXhrS1VWUHhEcXZoNFBRM1J5Z3ZZX3kyMnBWRDNTSHRhQkNXY3d2NjJ3WEhZX3diQVUtaXBTUGZEeFgzVmwtY3JrN1JENEVJT3pDRTRYSkZfR0tHNlZVTk5zTFJwUGYweEVyRmpuYTdkRDMzeGliTzdSYlRzTjdRdHIwNXktamlEQ1NSYmdnbXVfa1JHN3ln?oc=5)
+
+---
+
 ### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -136,6 +156,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
+
+---
+
+### [Why does cold weather increase the risk of heart problems? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
 
 ---
 
@@ -441,7 +471,7 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2
 
 ### [Fatty liver disease affects 1 in 3 adults globally, heart disease is its top risk - Deccan Herald](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkZ2NmsyWENUaS1qZExzaXVoOWs2OGV6QXhkdGZnZUxPMFhIRDZZT2trT1hBVHdfVTJzTnRTYTRSYlVtb191Q1FQZVpYSi1RMzNjVEpPaDFPUmppSlRvRXlDOVFuQ0g5eVBRcnhicjQwTDZOTmE5Y25KU1FCZVF0dUh3aEUtR1pUY0xoclNfSnRJYWgxNlR6N0dQaEhLUFUxQWd3LWtGYmo3T1A1bG5MdHVzRUoxeE43dUJUVUVLU3pVV01KT1R5QWFKNm9NdC1F?oc=5)
 
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
+2026-12-16 <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -506,36 +536,6 @@ Source: [Research Horizons](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
-
----
-
-### [Medical City Denton launches high-tech cardiovascular and critical care services - Community Impact Newspaper](https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1N1Y0FucERYXzBXMlVia01Yb1RKQnlRTDhWY1VzWnRmcGpsQjV0V2FJYjZwZFZ0d1Q1MkVWRVRHaDRESFRjQ2pwdmVQZllZMnRVUXRqbTNxN04yXzBhdUVpbmdFaHJLRFh5QTY3Tm1XWkk3cnRXUEtBMUswV0t4cjdJZGVmenR1S3pwd1pDUzlJQy1iTnZTNkg5aVJ6QjdJVlZYMTVpZ29hR2tXcUw2VjM1OThVek1VOU1GVnhoV0tWR0xoVnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Community Impact Newspaper](https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1N1Y0FucERYXzBXMlVia01Yb1RKQnlRTDhWY1VzWnRmcGpsQjV0V2FJYjZwZFZ0d1Q1MkVWRVRHaDRESFRjQ2pwdmVQZllZMnRVUXRqbTNxN04yXzBhdUVpbmdFaHJLRFh5QTY3Tm1XWkk3cnRXUEtBMUswV0t4cjdJZGVmenR1S3pwd1pDUzlJQy1iTnZTNkg5aVJ6QjdJVlZYMTVpZ29hR2tXcUw2VjM1OThVek1VOU1GVnhoV0tWR0xoVnc?oc=5)
-
----
-
-### [GLP-1 Receptor Agonists Show Greater Cardiovascular and Kidney Benefits Than MRAs in Resistant... - Medical Dialogues](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0pBLUtraUFjc3I1bWVPbmRydzFKdFh2LVExVjFWQk1DWk1NUThXbXJuUHNsbl85VDFDZlA1Q2I2c3pJTmhERV9oWF9nVElBWmo2cUVFM3RmUHJLbU13YnRRODI4R2dLLWVwb1pVWjlIa3dLVVFZX2dvaHlTU0dEd3BxVUlsbkxlNEVfNEZpZk8yTE94RGdpV2ZhbWpORmg3MHVLLWY3SElyMURUbjE0dEJteXlLTjhDYzRQU1ZuenNnNXc3dG5YVzhNYjJNSFZtb1JJYXo3aVMxVi1ZZjlrbTJuWUJnVTl2ZjUxZWJpZGZ5bTZGazlwd3A3WkNKZ9IBgwJBVV95cUxOZ3RURHBKcXBvWmFsa2tHVnRkVW5FRjZjVHhqRGpvejFVZFhkbTBDSnlHejk0OW1GNkx5V3NoS0dEM2prWXRpbnd5dDlESXVkMF9TVnptTzd6VjhCX3R5aW1yV01MU1JpSzF1UUZtYVQzczZJRjFNYUNNQzA5eDVVQ19MYUw3ckw2eVYwVlVJMnE3aWhIWldLaWRLdlQ2UnNESmdMeHgtaloxZXBBdXJJWDA0aG05bFkyRHpzRk1MOUVjUE91M2c1VUlRYllNT2U3bWtCZXFJNzdudFA1MnZDa09VYzhiNEU2TEs4aVh5aHh0b3N0TWlFV05pTldmX3RCOXZz?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0pBLUtraUFjc3I1bWVPbmRydzFKdFh2LVExVjFWQk1DWk1NUThXbXJuUHNsbl85VDFDZlA1Q2I2c3pJTmhERV9oWF9nVElBWmo2cUVFM3RmUHJLbU13YnRRODI4R2dLLWVwb1pVWjlIa3dLVVFZX2dvaHlTU0dEd3BxVUlsbkxlNEVfNEZpZk8yTE94RGdpV2ZhbWpORmg3MHVLLWY3SElyMURUbjE0dEJteXlLTjhDYzRQU1ZuenNnNXc3dG5YVzhNYjJNSFZtb1JJYXo3aVMxVi1ZZjlrbTJuWUJnVTl2ZjUxZWJpZGZ5bTZGazlwd3A3WkNKZ9IBgwJBVV95cUxOZ3RURHBKcXBvWmFsa2tHVnRkVW5FRjZjVHhqRGpvejFVZFhkbTBDSnlHejk0OW1GNkx5V3NoS0dEM2prWXRpbnd5dDlESXVkMF9TVnptTzd6VjhCX3R5aW1yV01MU1JpSzF1UUZtYVQzczZJRjFNYUNNQzA5eDVVQ19MYUw3ckw2eVYwVlVJMnE3aWhIWldLaWRLdlQ2UnNESmdMeHgtaloxZXBBdXJJWDA0aG05bFkyRHpzRk1MOUVjUE91M2c1VUlRYllNT2U3bWtCZXFJNzdudFA1MnZDa09VYzhiNEU2TEs4aVh5aHh0b3N0TWlFV05pTldmX3RCOXZz?oc=5)
-
----
-
-### [A serviceman suffered a stroke, had heart disease and severe hypertension, but the Military Medical Commission demanded new evidence: even the court did not help - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
 
 ---
 
