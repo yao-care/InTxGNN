@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,13 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myocardial ischemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 
@@ -63,6 +63,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTn
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
+### [Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial ischemia</span>
+
+<span class="news-basis">Link: “myocardial ischemia” → predicted indication “myocardial ischemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
 
 ---
 

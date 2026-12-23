@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cladribine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 </div>
 
 ## Related News (50)
+
+### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
 
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlpZMHUzZmdreDduTHl1RzdCNldYaHZhamh0S0IyLWYyaUJCLTJKNGNvT0RtcGZCVkFrdk1Ub2haQnhCcHkwei12RlVtbC15ZzU4X0ZQdnFKVE9ZSzBkQzRObFJfR09OUlpTNjA2T2NXZlhFeG1oWE1YYmJzRElseV9KRm16VThyWXNxdk5BMzlrMzJhMlg0WUpISzg2OG1RRmNZTEhEWkJlZw?oc=5)
-
----
-
-### [Ajay Major: Patient-Reported Outcomes as Clinical Trial Endpoints in Blood Cancer Research](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
 
 ---
 

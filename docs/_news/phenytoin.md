@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>22 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Individualizing Exercise Prescription For CV Disease Prevention - American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
 
@@ -84,6 +84,16 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JR
 <span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+---
+
+### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
 
 ---
 

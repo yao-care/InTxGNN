@@ -32,6 +32,22 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
+
+2026-12-23
+
+Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
+
+---
+
+### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
+
+---
+
 ### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
 
 2026-12-23
@@ -413,22 +429,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 2026-12-15
 
 Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSDBCTHB0ZVdvUlV3cHZoRkV6NkJNSElfMGVENVBpZFY2SnE1NktFLWwxYVJPNl82YU1tYlVjSGJvQUNyTEVZMWRCNkxSQzktcVZXN1JiSXhSMmxPVnJoMGFQTDl2MGlhTTdfR1U0bFhLU3ZGZ28xbXAta3dqb1E2NmNKSllad1N3WnBQWTgyVDRTaFROaEExZnM2U3dpSm5NQjlmck85Mk1LeUFQY2VXdjZPRWlXOTBfQlhSZ3pEUzRMQ1ZiN3Z2U0wxeVVfUVJ3MlZTSg?oc=5)
-
----
-
-### [Healthy Ultraprocessed Veggies? Athletes' Elevated Troponin; Cardiologist Sex Gap - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE9abHdjSGpvOEo3eXBqTWdZVzdtYnM3RGJnN3JPZ1FaT1dzdG90TW94ODVBbm03ZGxYdGozOVFSM0ZfRF9iME1oa0ZMYnRUNmVmY09uWElyZW5vbTdZV184ZDJycGZzd0tWZEoxVjM0WE5Fdw?oc=5)
-
-2026-12-15
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE9abHdjSGpvOEo3eXBqTWdZVzdtYnM3RGJnN3JPZ1FaT1dzdG90TW94ODVBbm03ZGxYdGozOVFSM0ZfRF9iME1oa0ZMYnRUNmVmY09uWElyZW5vbTdZV184ZDJycGZzd0tWZEoxVjM0WE5Fdw?oc=5)
-
----
-
-### [Colchicine for Secondary Prevention of Cardiovascular Events - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMingFBVV95cUxPT1IwTE9pQjROVmg0Z08tbXEzX2w4Z0l5MGF2SkRRcHRZdGU5LVdMLXdqb2ppUjlCcHRtZDNkUEVzX2s5MkVaWi16UWs3Z01vZjNZajIydnZ4dFR4WWdRcGMzWnlmY2RuTjdXb2RHQUNYTGJvX09TdUJzYUxid084a19ZOFZuSXhYcktmQ1lrR0VKdzdMRm9yckE3c2c5UQ?oc=5)
-
-2026-12-15
-
-Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMingFBVV95cUxPT1IwTE9pQjROVmg0Z08tbXEzX2w4Z0l5MGF2SkRRcHRZdGU5LVdMLXdqb2ppUjlCcHRtZDNkUEVzX2s5MkVaWi16UWs3Z01vZjNZajIydnZ4dFR4WWdRcGMzWnlmY2RuTjdXb2RHQUNYTGJvX09TdUJzYUxid084a19ZOFZuSXhYcktmQ1lrR0VKdzdMRm9yckE3c2c5UQ?oc=5)
 
 ---
 

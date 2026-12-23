@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>38 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Fewer Patients Report Constant Hand Eczema After Early Care](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWF1OFVHakp4amp1STU2c1BPcDNHRDJLTUZBaUJ2Q3dWVTJ1Zm1GOFZld1JFb0JOQnEwN0tJWUR3eExoUkJhYlhJcV9oOERaT3RsZElydkhna0cwZF9XX3NUVTNSbjdmbXNKV2lDVy0zWHRIQkpuS2YxVDdkLXZ4aGtSbEpCU3FjMXNKWWxoLUZlREdaS2cteEpwUi1GNjRfRHlhVHVGNA?oc=5)
 
@@ -204,6 +204,16 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTgzX2R
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUVI2QkFKbDR1MGZSd0NmZGVSM3ZTdFlxMGJzdlhFeWFtQTRndUc5MVdDOGliVy04NWdjcElrMG5hb00xd0NfTmxSQ2dTQjhXMk1maEVXczJ5Zi1iUlZWdUdELURGYU56b2haTFRBWE5NazRGZzg0dXM2M0tqNHBSQTBHQUdzR2xkN1FOOExSOVpaSDFhQk5FTTk1UlpUMlYwZU9IazVzV2k3WWljaXFLNTd2M2JOb1Jsem9oak54YnJDTWNvdkRYa3JuX1pkd0N3LXcwSndXdXFsdTdLRzFZdUhXaXBXdw?oc=5)
+
+---
+
+### [Egle Therapeutics Doses First Patient in Phase 1b Study of EGL-003 in Atopic Dermatitis and Announces Approximately €20 Million Financing from Existing Investors - Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzJ3cTZyLWxpYkRzeWpGbU5HV2JtM3QtbU8yLVN5STN3MkVBci02WGY2ek1FTG41WVV1V2FNV1VQbE1TcTdWTkNZdHRIOW40Z1hsX1NJRVN4QVBTMkNPeVhYaV9RYXotQnQ2T3g4bG0yOHFDdWpqdFg2VzNkaFlWbjdzLUQwbFJOeUdhdGpZTQ?oc=5)
 
 ---
 

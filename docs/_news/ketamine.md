@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [One Inpatient Case Reports Symptom Declines During Psychodynamic Ketamine Therapy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEowa1N4U2lNOFJLOEpxTGczOVdpR1IxZzBaM1RPeVY2WGhVSzctem1obW9oYWQxTGhQbGY2c3B3ZVlMYUNma3VfV2lmM0dqR1hkLW9HZ1ZCaExvZFppYkJKX1c4VmpSSk9OTm43RkU4MTRoOERpa3dBelVXQ0cwOGV0cTdDSWgzc0FZY1c5RlJQcHRyaThRcHN1Y1FEV3VLcXItRVRSZV8ydw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEowa1N4U2lNOFJLOEpxTGczOVdpR1IxZzBaM1RPeVY2WGhVSzctem1obW9oYWQxTGhQbGY2c3B3ZVlMYUNma3VfV2lmM0dqR1hkLW9HZ1ZCaExvZFppYkJKX1c4VmpSSk9OTm43RkU4MTRoOERpa3dBelVXQ0cwOGV0cTdDSWgzc0FZY1c5RlJQcHRyaThRcHN1Y1FEV3VLcXItRVRSZV8ydw?oc=5)
+
+---
 
 ### [Ketamine Is A Confusingly Effective 'Miracle Drug' For Depression, Neuroscientist Explains Its Curious Biochemistry](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZFSnM2RGszM1FNUnI3X0RfZTZfWldmaFk1LVRYenVGb2pjME9USDZpY19Vd1VkNnUwRV9Vc1lKMlhPT0VydGxtM2w3WEdXdjEydkdKcGdVVE5tYk42aVRmci00Z0dHY0NVb2NSLTdzUFI3cGRnakdHM21iYUszclc2NXZjR1Z5Z3FyLVZlSTZNQ2paWE1MUWlMQTA5NFpUQ0pMUmFvSjVSQlljaDJsUlhrTDhIRGRuMHBqMWpZVHBvRUNua1BIY05rXzM3QmkzMXc5RGZxSnBjamtiOA?oc=5)
 

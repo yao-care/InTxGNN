@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 lung cancer</span></li>
+<li>small cell lung carcinoma</li>
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
@@ -35,13 +35,63 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <li>ganglioneuroblastoma (disease)</li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>retroperitoneal neoplasm</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Blood Test and MRI Refine Cancer Risk Assessment](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTBQSGo2OW1ZT1pPYmRmdktWcUFwMHc1Y2hJbkphOUdiTHNDWnJrZXRMcHRfZkRPZlN3UGZfMkQ0U1k3ZlI4LWJtTlBpS3VCZkh2OFFhMzVRNld3TnNWc0dsT1FJYUc5bTdUMmwtbHIwd2hRX1Q2XzQ2MkZ0dDFKY0NnN1VIQlhLaEJoSjFPVlI2QmJ2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTBQSGo2OW1ZT1pPYmRmdktWcUFwMHc1Y2hJbkphOUdiTHNDWnJrZXRMcHRfZkRPZlN3UGZfMkQ0U1k3ZlI4LWJtTlBpS3VCZkh2OFFhMzVRNld3TnNWc0dsT1FJYUc5bTdUMmwtbHIwd2hRX1Q2XzQ2MkZ0dDFKY0NnN1VIQlhLaEJoSjFPVlI2QmJ2?oc=5)
+
+---
+
+### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4); “blood cancer” → original (approved) indication</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
+
+### [“Mom, when are we going home?” Five-year-old Sulaymon still needs $342,000 for cancer treatment](https://news.google.com/rss/articles/CBMixAFBVV95cUxNc082Nng2Zk5qcF85ME1ZYnZ0dm9VN0RuYlZQczFCNFdmdW96aS1xUVBCXzBCbmxhMWRPWnpaeUdWVkxNMFk4Tm1sS2h2TmZOUGNoNk9vb1lZRDFlX1B5WXNuLTFtUDdMYXhhZ29fb0xTTWJYWnBTSHc3QVBTUHM5YVhtMGctLTItcUowR1BmUVotZlhaSTNVZEdvOG11cEVCV3FYOTlvUHZKMmhnejJlbEg4Rllqa1YySGlQaGtiLUhzM0pC?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [Азия-Плюс](https://news.google.com/rss/articles/CBMixAFBVV95cUxNc082Nng2Zk5qcF85ME1ZYnZ0dm9VN0RuYlZQczFCNFdmdW96aS1xUVBCXzBCbmxhMWRPWnpaeUdWVkxNMFk4Tm1sS2h2TmZOUGNoNk9vb1lZRDFlX1B5WXNuLTFtUDdMYXhhZ29fb0xTTWJYWnBTSHc3QVBTUHM5YVhtMGctLTItcUowR1BmUVotZlhaSTNVZEdvOG11cEVCV3FYOTlvUHZKMmhnejJlbEg4Rllqa1YySGlQaGtiLUhzM0pC?oc=5)
+
+---
+
+### [What to Know Before Paying $799 for a Cancer Blood Test | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUXYtVnE3Yjl2OFNseGU2TXV3VlA5UzdKaWdRZ0lXOS0yalU1Ti12QXF2TzhRSzVPM1NQXzJzb1ZfUi03bjNya1JaZ0JpVGkwakhhcUZLenN1aHdkLVlrOFo0SUEwMXRuTGxqQlN5ZVMxTS1PRy1ESDNKQl9DbnJwaE9ENHlteW5pbmV1YkQ1dTFLVFFQV3RUbGE2VEQ0djZoN25qOE1DaWpfTkp3R0xha3o5aGw0NmJkdG9sTA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUXYtVnE3Yjl2OFNseGU2TXV3VlA5UzdKaWdRZ0lXOS0yalU1Ti12QXF2TzhRSzVPM1NQXzJzb1ZfUi03bjNya1JaZ0JpVGkwakhhcUZLenN1aHdkLVlrOFo0SUEwMXRuTGxqQlN5ZVMxTS1PRy1ESDNKQl9DbnJwaE9ENHlteW5pbmV1YkQ1dTFLVFFQV3RUbGE2VEQ0djZoN25qOE1DaWpfTkp3R0xha3o5aGw0NmJkdG9sTA?oc=5)
+
+---
+
+### [Nearly 43 per cent of prostate cancer cases in India diagnosed at metastatic stage: Study - DD News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzJBMDJYb1ZIbE9BRkpYbnpNblNHS2JNbHlyVVhyOVB6UWhyNkZFYkJ0Z0hRMmZEWWM4VVJ2NUptMDFMN0JZNzhBcTBrZXZKZlJ3STFBMGhrRFpDRFBKZGRwQlJLNkJpelpVanA4OVRlZUxDdDRnUjFOcGQ4S01EUERhNklYeDZGNHI5UHg1aTlBN1pqb2dwQkxXOGU4UzJoN1FZZUpJZWhiQS1UYTdCR1lPcHo?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzJBMDJYb1ZIbE9BRkpYbnpNblNHS2JNbHlyVVhyOVB6UWhyNkZFYkJ0Z0hRMmZEWWM4VVJ2NUptMDFMN0JZNzhBcTBrZXZKZlJ3STFBMGhrRFpDRFBKZGRwQlJLNkJpelpVanA4OVRlZUxDdDRnUjFOcGQ4S01EUERhNklYeDZGNHI5UHg1aTlBN1pqb2dwQkxXOGU4UzJoN1FZZUpJZWhiQS1UYTdCR1lPcHo?oc=5)
+
+---
 
 ### [Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFyTnhqOEs1MWZaeG52c1JDaXd1MmllckNzY1hSc0pmSnVleFA0eUNQeHQ0S0dYTWpBa1kyVHRmRzV4bS0xZVplVnk4cTIxNEQ5N3NSWEZhOGdXdC1udDV4bXpPR3dQRGpTczJoMllGUURNZS14M2RZRUY0T1YyakM5OGFPRVdl?oc=5)
 
@@ -333,6 +383,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOX
 
 ---
 
+### [Quiz: The Year in Science News, 2026 - Columbia University](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSUzRob3dvZ3ptSjk5YXpsM0dxWlMtLXVlUUdWellpZnVTcmF1SHVpLUVnUmR1WFVET1haNURYaUNleGY1dUZDbDJVMm9PcnVfazVpRzhSWW1vanB6TGJDcllIbDZILXFYQ0VfX1RsbmpWTU9sbHd3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [Columbia University](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSUzRob3dvZ3ptSjk5YXpsM0dxWlMtLXVlUUdWellpZnVTcmF1SHVpLUVnUmR1WFVET1haNURYaUNleGY1dUZDbDJVMm9PcnVfazVpRzhSWW1vanB6TGJDcllIbDZILXFYQ0VfX1RsbmpWTU9sbHd3?oc=5)
+
+---
+
 ### [India Advances AI Integration In Cancer Screening And Treatment](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDR1TU14SXllekYxRTRnWFhhTWE0VHlGUHhFOHJsSG1TcWVKLS1iSWhURC1QNmU2RVR1bDBDMkUwcjZvUEFkTG5KejVnWGlBTFFDVUFDWlRfS2pKYjJsU0JkcktKUFp3a21nOU1QMENKY0U0dXdESExBWVRmLXBpNTZadHpJd1FTN1JHLUFlTjJ4VnZhZlFfd1R6SjhDOTVKMkE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -403,6 +463,26 @@ Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBV
 
 ---
 
+### [Sonny’s Story - Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L3)</span>
+
+Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMGJTb2k4Q2tlSkcyS1hfM0Z5UVBQWmpKWGNRLTdGNFNUbG9DUEJhMy1tOGtzb3d2RkV2WnN0WWtwN0tSa05kMU9Ia25aWG9BUGthY0JFT1ZIVGl3VGwxNU9GZDZRYUZnNGM3R3JQTQ?oc=5)
+
+---
+
+### [Transporter Genes Track MYCN Status in Neuroblastoma, but Prognostic Links Remain Uncertain](https://news.google.com/rss/articles/CBMitgFBVV95cUxObExsb0U3aU9fZGJuaXhTTnc3elFMdkVPelhuSkZoeUVaOE1mQk95TGpHSEJvMVNZYWpPWlkyelBQbXFSc1YySkdwRWNCSC0xc3QwWEh1RFBsY1JDbHhxZGlkVkNka2haS25wSHd3eW5ST291aEdPVjlpUXpjbkF5RWtac3hhZmV4RkRwRDIyV3kyUlIwUk1qVUUzc2tITExxUk5EN3B2T09NZDBxcWNmWmlLWTlBQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxObExsb0U3aU9fZGJuaXhTTnc3elFMdkVPelhuSkZoeUVaOE1mQk95TGpHSEJvMVNZYWpPWlkyelBQbXFSc1YySkdwRWNCSC0xc3QwWEh1RFBsY1JDbHhxZGlkVkNka2haS25wSHd3eW5ST291aEdPVjlpUXpjbkF5RWtac3hhZmV4RkRwRDIyV3kyUlIwUk1qVUUzc2tITExxUk5EN3B2T09NZDBxcWNmWmlLWTlBQQ?oc=5)
+
+---
+
 ### [Benjamin Ebert: Scott Armstrong Recognized for Transformative Contributions to Leukemia Research](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">leukemia</span>
@@ -410,6 +490,16 @@ Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBV
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
+
+---
+
+### [Four Conflict-Zone Cases Show Gaps in Cancer Care](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ra1ZWVE9WUVFfVlREbGJ4eHIwdXpaM1hyZXlueGNOelJ1b2dCTUdmNVpfWFY5LXdJM1NjaVJNQjN5TjVBNWZoWVpHZ1c2VTBLcHB0R3h6VFQtUFpKX0RpbXZuM0dtWWdLa3VLNHRibjU2YWtialdtMkt2T0VncWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ra1ZWVE9WUVFfVlREbGJ4eHIwdXpaM1hyZXlueGNOelJ1b2dCTUdmNVpfWFY5LXdJM1NjaVJNQjN5TjVBNWZoWVpHZ1c2VTBLcHB0R3h6VFQtUFpKX0RpbXZuM0dtWWdLa3VLNHRibjU2YWtialdtMkt2T0VncWM?oc=5)
 
 ---
 
@@ -450,96 +540,6 @@ Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiywFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
-
----
-
-### [More Than 1 in 8 Diagnosed With Lung Cancer Never Smoked - Oncology Nurse Advisor](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUNDVkZQNE04VmJjSmdEWE8wUnVKMFVsbTJ0NUlJbjlPVTlUdEhrTHpNTzYzbzlsMDNjT1Zyc2wzeWk4SGdwVndERWJidWlzVFdHcFJJVFpFUVpfcEFVV3hycW5yX1dfdl9xdTlVMVFKQjFWZ3ZYWFU0eGw1MU0xNDM2WGdtXzk5SDZGbkUxZlRKMS1nSEZCbURoV3JWREZX?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4); “lung cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Oncology Nurse Advisor](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUNDVkZQNE04VmJjSmdEWE8wUnVKMFVsbTJ0NUlJbjlPVTlUdEhrTHpNTzYzbzlsMDNjT1Zyc2wzeWk4SGdwVndERWJidWlzVFdHcFJJVFpFUVpfcEFVV3hycW5yX1dfdl9xdTlVMVFKQjFWZ3ZYWFU0eGw1MU0xNDM2WGdtXzk5SDZGbkUxZlRKMS1nSEZCbURoV3JWREZX?oc=5)
-
----
-
-### [Cigarette pack warnings get tougher as kidney cancer image added](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SYmhTbEp5VVVHakZRaHpudkk2dnlIZExpZl9qYWw4QzBWa3lhbGg0OGJBTUthRFNsQ2FfdEhMZHBwYWJXdU1idHVSUml4QlhHZXVDSm1Ycw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SYmhTbEp5VVVHakZRaHpudkk2dnlIZExpZl9qYWw4QzBWa3lhbGg0OGJBTUthRFNsQ2FfdEhMZHBwYWJXdU1idHVSUml4QlhHZXVDSm1Ycw?oc=5)
-
----
-
-### [BSV to market ImmunoACT’s blood cancer CAR-T in Philippines](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4); “blood cancer” → original (approved) indication</span>
-
-Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
-
----
-
-### [Four-Fraction Carbon-Ion Therapy Tested in Small Kidney Cancer Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXBGbFdrYlJJWGdJemw1aGl6cVdZZG5BZ2xQbmdzLTE3cERXTGI5clB2TWdQSzFrS0hsY3lzdXVWcFFWU2ZROVZUdzJHQ3AtczRtMzc4ekN1RGFHNS00Vm92d19GbUR5OHhaaWg0ai01a09zY1hrZnZlZ1NTd01Wems5Ql9rdWJMMDJaWGN0YVVDaldFSHFpVQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXBGbFdrYlJJWGdJemw1aGl6cVdZZG5BZ2xQbmdzLTE3cERXTGI5clB2TWdQSzFrS0hsY3lzdXVWcFFWU2ZROVZUdzJHQ3AtczRtMzc4ekN1RGFHNS00Vm92d19GbUR5OHhaaWg0ai01a09zY1hrZnZlZ1NTd01Wems5Ql9rdWJMMDJaWGN0YVVDaldFSHFpVQ?oc=5)
-
----
-
-### ["Smoking ends in lung cancer"... Cigarette Pack Health Warnings Strengthened Starting Dec. 23](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVkR1ZW9UWlZWdzhRVlU3STVicFVDc0pFel9lU2ktaEhMb1hhV3hHRmtUdVZNT3ZnV3UyWHZzUU44Z1pqXzlUTlVld1ZhZzJKX1ROaUFlaXF6a3RsTjZjOHJsRUk?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4); “lung cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVkR1ZW9UWlZWdzhRVlU3STVicFVDc0pFel9lU2ktaEhMb1hhV3hHRmtUdVZNT3ZnV3UyWHZzUU44Z1pqXzlUTlVld1ZhZzJKX1ROaUFlaXF6a3RsTjZjOHJsRUk?oc=5)
-
----
-
-### [Early screening key to reducing cancer deaths, experts stress at CARE campaign launch - Greater Kashmir](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbXRZZTNGN1EwbnZUUWFLbUlTUHRGM0VGMU5QbTVGRHVyN3NZMGNSYjEybWhCR29hakFIS0FyVFl0Nk5OektiUDBBTTNqbWh4X2ZIaWJiRXJOUTd5X3FmTUttYlg5TmQwRzRnU2tkUWtLdTgyMzFTekxLclNmMmRxMVJEYkFxNlhrZXYyY2FoY3MyX3VJLXcyZWxXVmtQejBsYS1fRzNjSk5heWt0bmxEcG5tZHRYNDduOGtlZHZXeVUtdTR1bktlOXYxMNIB0AFBVV95cUxOeVp5TmgzMGVnWXNURTJxak5QOGNtdzdyVTdydUNiaXowMTlBdHpqbGNaZkJKMEE1VzBxcW5YSDUyVC0wTnV4NTVyVm9wbXNrNlZkTW9NaGdwcEI5MnNtVjZMYWY4eEF2aUdtN1VQSEo4NnNQd1BpbGc4RXpVSWxQRERVRkFWT2NfaXdKOHFTOTdJZ3dnWHB4aXNKUkg3bXhlQmNlZm5XOFNVM0ItaEVCaVBTRDAyWm5mVnRTRHl1ekFhYmRNb1R4M3VHZDRvbFpM?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [Greater Kashmir](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbXRZZTNGN1EwbnZUUWFLbUlTUHRGM0VGMU5QbTVGRHVyN3NZMGNSYjEybWhCR29hakFIS0FyVFl0Nk5OektiUDBBTTNqbWh4X2ZIaWJiRXJOUTd5X3FmTUttYlg5TmQwRzRnU2tkUWtLdTgyMzFTekxLclNmMmRxMVJEYkFxNlhrZXYyY2FoY3MyX3VJLXcyZWxXVmtQejBsYS1fRzNjSk5heWt0bmxEcG5tZHRYNDduOGtlZHZXeVUtdTR1bktlOXYxMNIB0AFBVV95cUxOeVp5TmgzMGVnWXNURTJxak5QOGNtdzdyVTdydUNiaXowMTlBdHpqbGNaZkJKMEE1VzBxcW5YSDUyVC0wTnV4NTVyVm9wbXNrNlZkTW9NaGdwcEI5MnNtVjZMYWY4eEF2aUdtN1VQSEo4NnNQd1BpbGc4RXpVSWxQRERVRkFWT2NfaXdKOHFTOTdJZ3dnWHB4aXNKUkg3bXhlQmNlZm5XOFNVM0ItaEVCaVBTRDAyWm5mVnRTRHl1ekFhYmRNb1R4M3VHZDRvbFpM?oc=5)
-
----
-
-### [Michael Bolton Shares David Foster Reunion Amid Cancer Battle](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MS29zNXc2Zlc0RU5lNEJDX08wMW9oTk9VWlZYSEw1QXo4NW5rM1BGUHpubGVydXlIbmF1WlR2STJuempjUW5tYkFyU05VN2ViYm1uYUdiampHUXduWjNSc1NwSlB6MFV3SlltZmliUG8?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MS29zNXc2Zlc0RU5lNEJDX08wMW9oTk9VWlZYSEw1QXo4NW5rM1BGUHpubGVydXlIbmF1WlR2STJuempjUW5tYkFyU05VN2ViYm1uYUdiampHUXduWjNSc1NwSlB6MFV3SlltZmliUG8?oc=5)
-
----
-
-### [Parsyan Cancer Research Presented at 2026 ACB Research Day - Schulich School of Medicine & Dentistry](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmFVVUJwa3ZIQ2FQZS1fQW9jYkd1QzJBM0l1dmVNcW9JSWktTVFpOGhwdHp4SE9YcFN3eDFBRWJDVlU5dndRV2Y0d0ppR1k2RTA3YXhIbFRzVENUVVR5cVhlQjRfeTZ4VzFrb2k0UzZSUlpGQkZrQ1NwWTF3MWJBNEo1YTF2VHlUa3U4ZlRXNEdNMF82R2EzVW56QTd5UUZ6b2VQQTZIWkphMFRPeUYxc0tsRmdFMk1XOUU0cUotdXk?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [Schulich School of Medicine & Dentistry](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmFVVUJwa3ZIQ2FQZS1fQW9jYkd1QzJBM0l1dmVNcW9JSWktTVFpOGhwdHp4SE9YcFN3eDFBRWJDVlU5dndRV2Y0d0ppR1k2RTA3YXhIbFRzVENUVVR5cVhlQjRfeTZ4VzFrb2k0UzZSUlpGQkZrQ1NwWTF3MWJBNEo1YTF2VHlUa3U4ZlRXNEdNMF82R2EzVW56QTd5UUZ6b2VQQTZIWkphMFRPeUYxc0tsRmdFMk1XOUU0cUotdXk?oc=5)
-
----
-
-### [German Registry Finds NET Treatment Varies by Tumor Site](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM2lrby1DcUlHUTZXSFEwWm16ei1weUYzOWx5bE1FcEFSOEVKSnppTll5WHFFZElrX3NuRjdBanBUelJHX1Z6QXhTbUtsX0UxRHVHSy1md1VRMEt1NGYzOEl4dXptOXJSVWtWazMxcjJJOUFFVmFYRzZTNWJFT3JoR2hoSnZRWHFS?oc=5)
-
-2026-12-21 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “small cell lung carcinoma” (L4), predicted indication “primary pulmonary lymphoma” (L4), predicted indication “retroperitoneal neoplasm” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM2lrby1DcUlHUTZXSFEwWm16ei1weUYzOWx5bE1FcEFSOEVKSnppTll5WHFFZElrX3NuRjdBanBUelJHX1Z6QXhTbUtsX0UxRHVHSy1md1VRMEt1NGYzOEl4dXptOXJSVWtWazMxcjJJOUFFVmFYRzZTNWJFT3JoR2hoSnZRWHFS?oc=5)
 
 ---
 

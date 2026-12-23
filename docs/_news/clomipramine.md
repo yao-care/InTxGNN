@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety disorder</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Assessing Emotional Effects of Lisdexamfetamine Therapy in ADHD](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXg5Smg5czhobWt0VVZZbXB0alZaX1NyTFlFSlczeW43Y2cyb1JVbTFqVmRyS05WRkxhRy1zM2dwNDBnTEo4VmZGcHZvNDlyT3pNSEFySURMdjM4ZzhQRkR2T0M5aUwybHVLT2hlR3AtdXY5blRXRzZndFEyQWRGdDdTNURTVVhhUlc5ZG1JbTJDSkR0MXpRZzRjcmllcDkzSVRvZUwwcWFiZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXg5Smg5czhobWt0VVZZbXB0alZaX1NyTFlFSlczeW43Y2cyb1JVbTFqVmRyS05WRkxhRy1zM2dwNDBnTEo4VmZGcHZvNDlyT3pNSEFySURMdjM4ZzhQRkR2T0M5aUwybHVLT2hlR3AtdXY5blRXRzZndFEyQWRGdDdTNURTVVhhUlc5ZG1JbTJDSkR0MXpRZzRjcmllcDkzSVRvZUwwcWFiZw?oc=5)
+
+---
+
+### [Downward revision of UK GDP figures leads to nervousness for 2027](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWg5Y0VwRno0aXdxczE5QW8yZmhiSHlZOUVUVEJidHBCd0tKOHBpUEFOcGtRY2NQUDAwMnFyV1lFLV9QTjBkWWtjQU5GZXZfT3Jlclo4Y2t0cnMzazA4aDRrRjdma3BqXzFPS1UwYVI4cllhejFJZjkzcENiR3BET0k2RGpZR0N6NHFzMW1yYVNBSUIzbUxBX2ZCLVBQeHdtRm5HUk9QODhFemp1Q0ZIbE53N21nV1VNNTNUdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">nervousness</span>
+
+<span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [TheBusinessDesk.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWg5Y0VwRno0aXdxczE5QW8yZmhiSHlZOUVUVEJidHBCd0tKOHBpUEFOcGtRY2NQUDAwMnFyV1lFLV9QTjBkWWtjQU5GZXZfT3Jlclo4Y2t0cnMzazA4aDRrRjdma3BqXzFPS1UwYVI4cllhejFJZjkzcENiR3BET0k2RGpZR0N6NHFzMW1yYVNBSUIzbUxBX2ZCLVBQeHdtRm5HUk9QODhFemp1Q0ZIbE53N21nV1VNNTNUdw?oc=5)
+
+---
 
 ### [Magnesium supplement is no magic pill for BP, do not stop your medicines - The Indian Express](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2hzcDVEWEQzUGptMm42ZUZDY0lBTGVvWW9NUGJFTkR1X045cmNzMHFhdG4xZW9WVHdQQXEyWDNMRWthczNsdXU0Rl9YRDQ3UmZkSDhHQlc0Y0Y2dHc5WlhONEFJOUFIX1prdmZ2bHRJTUpGSklRSE4yS0pCSjFTWXVFUDRpY2U1V3IwRUROWk9vTDNPekw1ONIBnwFBVV95cUxPSG9iejhwbDFoaEZzQTVzZ1kwNzFoOTRnUnRybXRLdFRWNk5DMEh2TC1vVFRqTURNV1pjQlBnMjNnZmx1ejRQMmhZOTdET1hqZVowSjBuc1NseHc1ZmJLT0dyQWk2eVB0TGI1U0dLX29jU2dMN2lTY1BLTThDRVJ5VllSeDJCYURnaGVsVWV2Zm5xQUZWdHVhOHZHS3dRNzQ?oc=5)
 
@@ -69,6 +89,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkFkMmpJdlloaDZxbS00ZkFvVk1FTTQyVC1nQjBPbWVCUmdBOTBKTEVtYlBXdlBPSmw2NmFNUFp4VFhSSHd4WU5LVWRHV1dHcFl4RWdocjMxUXNWLXZDTkJaMl9wTUdmS3FGd3BERG92TkI4SmJDNDQxUnBBdnJrbUJfWXlWcmppNmphQmxfUkpLQ0xqUk1nUTJjRHAxbWNGQTd1MkF3NXV5MmVhRmVBT092Wk91MGhxUkhiZjU2RkNPaC1JNHk4VlbSAdIBQVVfeXFMTkl6dkxBQzhBMjhDQTdmNk9fcGxaSGY4SGNITnFNcmdQRV82ang0X2RCOXBGMlpNZnd4TnljWXhET0hZdkl4d281Z2tPeXR5MnRYMkhqYkZ5LXplcV9FN1BoMXZHbVlTSXVhbjREcWcxelVDTnk5T0k1M2pyV2k2S0RnT3VnQjM0V1hGTF9qNVhxd3A4VDBnckVQUlNXNTlsN0puTXhnRTlzT0gtUGVFNmtrdnNpUUlWZURMUlNSb19VOGdNekpWbWZudk0tTUJWcmFR?oc=5)
+
+---
+
+### [Reuters finds AI anxiety reaching beyond jobs to purpose and humanity’s future - Superpower Daily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWlfSDlWd1E3RXc2eDVlVDdDV0VKcU1XUURhN0kwTUJyWjlfMExoNDdtcHA1aldrZndEOHpxMW94ZnVXd3gtLXlqam9RSFlRaU13UHdSZnRxYW9lQ001UVRDRVdOeFg4V2tlak1la3l3NkM2MmxLVDBUR21MMnFwMDdVLVYwNFJTaldIS0JOMjRuU01yMlc1OERrSnIzNHd0b1hucEpqSjVaMGdTUko0Y3BR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Superpower Daily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWlfSDlWd1E3RXc2eDVlVDdDV0VKcU1XUURhN0kwTUJyWjlfMExoNDdtcHA1aldrZndEOHpxMW94ZnVXd3gtLXlqam9RSFlRaU13UHdSZnRxYW9lQ001UVRDRVdOeFg4V2tlak1la3l3NkM2MmxLVDBUR21MMnFwMDdVLVYwNFJTaldIS0JOMjRuU01yMlc1OERrSnIzNHd0b1hucEpqSjVaMGdTUko0Y3BR?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFscl
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Folkehelseinstituttet - FHI](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
-
----
-
-### [When Anxiety, Depression, and Substance Use Overlap: Understanding Co-Occurring Disorders and the Road to Healing](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
----
-
-### [Ayurvedic Herb Fuels Health Anxiety](https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1dudktZVDhTbWJuY1ZtWVNCLXI3SUZhRWlJNGRIQ0VMZ2JqTEZlUi04VWh2YVgyRk1faTVfT3JMRXR3U1lpeDhHS3QyX3M1dlVTWk1rdXo0R1FsNVZBaFVTVENxeERxQWsxT3JQeWptSnE3cjNnTlM0T1NXT1ZudVp3NlB6QnAtWFhCUTJpZHJsSU1kVWFOeFdPVnAyeXpPS1MwSg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1dudktZVDhTbWJuY1ZtWVNCLXI3SUZhRWlJNGRIQ0VMZ2JqTEZlUi04VWh2YVgyRk1faTVfT3JMRXR3U1lpeDhHS3QyX3M1dlVTWk1rdXo0R1FsNVZBaFVTVENxeERxQWsxT3JQeWptSnE3cjNnTlM0T1NXT1ZudVp3NlB6QnAtWFhCUTJpZHJsSU1kVWFOeFdPVnAyeXpPS1MwSg?oc=5)
-
----
-
-### [HKU study finds little link between pregnancy antidepressants and autism or ADHD - The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
 
 ---
 

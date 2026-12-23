@@ -51,6 +51,14 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 
 ---
 
+### [John Muir Health and Jovive Psychiatry Offer TMS Treatment for Depression and OCD - Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
+
+2026-12-22
+
+Source: [Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
+
+---
+
 ### [Psychological therapies for depression and risk of multiple long-term conditions: a population analysis from linked healthcare datasets in England](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MXliSjVacllmaEZubXhCU0JrMWtnV1drc1huUGtuc3pkeWR6RnRvV21OdU9JeTR3TnhKd0w0TGRzSTRXRUFsa0JBOTROZU04d0V2VFJ4UDJZ?oc=5)
 
 2026-12-22
@@ -352,14 +360,6 @@ Source: [Fisher Center for Alzheimer's Research Foundation](https://news.google.
 2026-11-30
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
----
-
-### [Rheumatoid Arthritis Takes a Psychological Toll Beyond Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
-
-2026-11-23
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSW85OUFLZ0hGMDYyT2toZUxyQzhoc0tuRFJTZFd3OUVpWmxCbnRJc1JvZGZ4bzVnanFadTN4ajVrYll3Vlo1eXZJVVBxTjdtTlU0M2VIRU1UUE14eG1JN0ZoMzVEdElqNXlRTVRySmJzT2MxamVSWTFJcHRoaTNncEt0ZmVfM1dzVVFTaWhtY0hxZTRjUWNHUGl3ZGc4Z0hUa0kyUjY4ZjhSeFZvektEZA?oc=5)
 
 ---
 

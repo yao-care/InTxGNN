@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about prostate cancer (prostate carcinoma). 36 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “prostate cancer” and
 </div>
 
 ## Related News (36)
+
+### [Nearly 43 per cent of prostate cancer cases in India diagnosed at metastatic stage: Study - DD News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzJBMDJYb1ZIbE9BRkpYbnpNblNHS2JNbHlyVVhyOVB6UWhyNkZFYkJ0Z0hRMmZEWWM4VVJ2NUptMDFMN0JZNzhBcTBrZXZKZlJ3STFBMGhrRFpDRFBKZGRwQlJLNkJpelpVanA4OVRlZUxDdDRnUjFOcGQ4S01EUERhNklYeDZGNHI5UHg1aTlBN1pqb2dwQkxXOGU4UzJoN1FZZUpJZWhiQS1UYTdCR1lPcHo?oc=5)
+
+2026-12-23
+
+Source: [DD News](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzJBMDJYb1ZIbE9BRkpYbnpNblNHS2JNbHlyVVhyOVB6UWhyNkZFYkJ0Z0hRMmZEWWM4VVJ2NUptMDFMN0JZNzhBcTBrZXZKZlJ3STFBMGhrRFpDRFBKZGRwQlJLNkJpelpVanA4OVRlZUxDdDRnUjFOcGQ4S01EUERhNklYeDZGNHI5UHg1aTlBN1pqb2dwQkxXOGU4UzJoN1FZZUpJZWhiQS1UYTdCR1lPcHo?oc=5)
+
+---
 
 ### [When Should PSA Screening Start in Men with a Family History of Prostate Cancer? - NEJM Clinician](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYXU1dmsza2xSSzV5SUhNaWRPSjhIZEZoNS1WeFpnYVI1SVZLUjZyQ0ZlanJYMnBBbkliTERGUkVjZkx1QTJWSzFIWjdHYVpYblE?oc=5)
 
@@ -309,14 +317,6 @@ Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lx
 2026-11-24
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
-
----
-
-### [The American Cancer Society Just Issued New Guidelines For Prostate Cancer Screening](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4aVpCYTZub1pLbW5BYWZ6RkR4bWx6LTBFMklHcHJhWGl5Sy1IWmdDcUlnN1VaNzlUVVNPT3ctcnI5c1B3VHRCSHk5cFAtUFdtS2UtUDJiWm1rbnhNV2Z1VnNCeUZXNW5QblkwTzFFTjlrbWtFazhSREpub2prR244SlhvbUlRdEhONE5uUVNsdC1CNFJOTzBZbzBidFFhT0tGWVZIeUpadFdLNGIzQkFfdw?oc=5)
-
-2026-11-23
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXh4aVpCYTZub1pLbW5BYWZ6RkR4bWx6LTBFMklHcHJhWGl5Sy1IWmdDcUlnN1VaNzlUVVNPT3ctcnI5c1B3VHRCSHk5cFAtUFdtS2UtUDJiWm1rbnhNV2Z1VnNCeUZXNW5QblkwTzFFTjlrbWtFazhSREpub2prR244SlhvbUlRdEhONE5uUVNsdC1CNFJOTzBZbzBidFFhT0tGWVZIeUpadFdLNGIzQkFfdw?oc=5)
 
 ---
 

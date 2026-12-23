@@ -3,7 +3,7 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 43 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 45 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>43 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,31 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (43)
+## Related News (45)
+
+### [Rethinking Fructose Metabolism in Type 2 Diabetes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
+
+---
+
+### [A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
+
+---
+
+### [Exclusive: Indians Should Not Stop Taking Metformin For GLP-1 Drugs: Top Diabetes Doctors](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
+
+2026-12-23
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
+
+---
 
 ### [A New Chapter in Type 2 Diabetes Care - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
 
@@ -371,14 +395,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUV
 2026-11-24
 
 Source: [Mezha.net](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
-
----
-
-### [Study reveals that type 2 Diabetes may increase the risk of Alzheimer’s disease by 53% - The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
-
-2026-11-23
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
 
 ---
 

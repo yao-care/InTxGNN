@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Flecainide News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
+
+---
+
+### [Infected Wisdom Tooth Caused Five Cranial-Nerve Paralysis and Threatened Her Cornea - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
+
+---
+
 ### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
@@ -70,6 +90,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9s
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
+
+---
+
+### [Breakthrough Treatment Restores Voluntary Movement in 47 Patients With Severe Spinal Cord Injuries](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZkYmFneVppYU9SQU96QWtWRW41Ny1tSTJIUGZWdEFNQ1hLZl9oQ04wcW0wR1hldE14RUNLMDB1MVpDSElVSS0xcGtRQ2RhUWR0YloyaC1LMGxkRnVLTWF6U2ZkVm5nRkZTdVYtTm1Kb254TWE3V085bDdRcnFzTkZCemQ2dzFrQ0padkhZLU9Dejk3bm9hNHo5dVBXRHgzRTc3S1JpUlN1cWZVMGFtUkFoa1QxczhwcEdZelhHVzFtQWs2T1E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZkYmFneVppYU9SQU96QWtWRW41Ny1tSTJIUGZWdEFNQ1hLZl9oQ04wcW0wR1hldE14RUNLMDB1MVpDSElVSS0xcGtRQ2RhUWR0YloyaC1LMGxkRnVLTWF6U2ZkVm5nRkZTdVYtTm1Kb254TWE3V085bDdRcnFzTkZCemQ2dzFrQ0padkhZLU9Dejk3bm9hNHo5dVBXRHgzRTc3S1JpUlN1cWZVMGFtUkFoa1QxczhwcEdZelhHVzFtQWs2T1E?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZX
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QmdTSE5vYjJhNDJiYTByR1pQUE5xSTRmRWxCSUNHdWRteklHYkJoZnJoSzBMVlhwaFRNakJtVmRLOEtENFRwRi1aRG1SdGVhZzFJLWt5RGMzcDJRWDZr?oc=5)
-
----
-
-### [Protein Delivery Linked to Lower Odds of Poor Outcomes After Severe Stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1VtQmFIV0dSNEptazVSbUNKZEx2bjhaV2tCN1ZMMEJQNHZ4MzdTQzNlb2RSVlRSZDFTdTYyNm9KUExCakwtd21TbnZ0UWRZSFBGWEVXNkxTWThOSXk2NWN2RFFESUdyOFpueFB2SHdCLU9EMmg3dkhmODBIS0pzaDAwaFNfZTBDbXdMckhDMjdxdktMLXFzcmNNNXBuWXdE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1VtQmFIV0dSNEptazVSbUNKZEx2bjhaV2tCN1ZMMEJQNHZ4MzdTQzNlb2RSVlRSZDFTdTYyNm9KUExCakwtd21TbnZ0UWRZSFBGWEVXNkxTWThOSXk2NWN2RFFESUdyOFpueFB2SHdCLU9EMmg3dkhmODBIS0pzaDAwaFNfZTBDbXdMckhDMjdxdktMLXFzcmNNNXBuWXdE?oc=5)
-
----
-
-### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
----
-
-### [Trajectories of Cardiovascular Risk Factors, Biomarkers Diverge Decades Before Events - The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkk1NjZxbFlEOTI5dU94QThaMTlSRFRyMUNOVW93RTZCZ3p2VWlYU1ZOZ1hQbVEydURHXzhUbzFtanUtTFp6andqNTJ1MExfZTRqZ0dFT2tHQm1TaEtyNVBHbG94ZXlLXzhDWEZacDdFakRaZ0M3LUFtTDI4X1djdkNkbGVKcDF6UW5hUXh5emxMQU4xQlVWYWRFTEhLQ1Y3NW1oT2xIVjN3MnZ2a21LUjJ2MERXSzBLVmNQdXE3c2puT2hkUUE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # malaria News
@@ -47,14 +47,6 @@ This page brings together the latest health news about “malaria” and lists t
 2026-12-21
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNFk0cGhNMWl0QXlKbURNUGxEQmdmNUxaTUtpeWhwNE9hVVUzN3N1NFFwV0hJSkFYa3pYeFEwRzM2cXhKZFBRX2NDMzFMVHFUMnV2WG5PVGVFNWxrSDlB?oc=5)
-
----
-
-### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
-
-2026-12-20
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
 
 ---
 
@@ -247,6 +239,14 @@ Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1
 2026-12-16
 
 Source: [Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTTR4RXhIY0RrVW5jbTRnS2daUmJQcEJLaHRzTWptOTBwdDFOV1l0UlN0eFNrU3Vpd0RhS3VpS2c0RWlhSkZsQlVCb0c4cVAyeDBZcy00Z3gzcFNQdE96aVViLXdLUmZJY0hEaXNXblZHVXQ3R1NJMWZGMGtVT0JyMzkxWF9IR3pjZm9JNzBtaTRmcDRtVlAtV3REcFR4Yi1ZYXRCX016NmRYczlxQU42ckxKSmRNUXFGMml6THcyZzJ4LW5WNTk1YVlSVQ?oc=5)
+
+---
+
+### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
+
+2026-12-16
+
+Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
 
 ---
 

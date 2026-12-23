@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Rifampicin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Nigeria Expands AI-Powered Tuberculosis Screening To Improve Early Detection](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
+
+---
 
 ### [Chinese Study Maps Children’s Uric Acid Across Age and Sex](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMiqgFBVV95c
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMiygFBVV95cUxORXBfNUFzMUtmQS1iZDk5dVAxQmVaOEZxR0FmdUtQQVJhdE04dXdtT2RQNWtxRFEwTTJ0QWR2WU5rQTFqaGlnOFV0c3RDM21NNnNQcm9uencxTXZSOWlQQ082Z3dmbEtnNmlyMzlTUGgwa09XMTVlY21jcHRnYXJoUzItSXBScW9SLXkybi1FNEx2eFRPdU5jUmhBM1J3c3N5UUhCcG1rRHhsN1dZZWZDS0FIakNTRmgtUElMaXlXYVd6cFJsblhUbGNn0gHQAUFVX3lxTE9VVjZFWkNpdU9VQ1FVemJPblVBU0JCc1Rla2tGYnFuZWVkOFhoTnJHdE8tOS1NTXJTQTM2VUhrM2tybWVVR1RqM29SWXhtWWpBcnRpb0FhYUs1UkprWlNsT0Jsd2VyQWxaRzZkcVg2eUUzRURLWmpYeThaODFwNmgyZVRQaHlWTFZMT0YtS3U0NGJkaENmUW96Q2pReVZkc25uTlJ6UlhNcTc2dDg2NkgyLXRaRG94clMxSWtRVTZSYUlNYWlJOXNHWVR6Mkh6Sm4?oc=5)
-
----
-
-### [Data Support Genetic Variant Screening Before Starting Allopurinol for Gout - MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Allopurinol</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlRXYVNRTWZQT0ttNjRDaVI3TGxkaFkzN0JHb05NQ1dBbXFqUWZtNVp5YkptWGo4Vk5CVXZGTEUxWk1IdmdiSnVNbHZvclVkVmVBeVZ3cFFKWE5sa0pHdEp4SWVfUmVQbUZyTmdCLUFzVVB2?oc=5)
 
 ---
 

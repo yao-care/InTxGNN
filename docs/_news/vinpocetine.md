@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>14 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myocardial ischemia</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
 <li class="indication-matched">alexia<span class="indication-tag">📰 alexia</span></li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 
@@ -58,6 +58,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajlu
 <span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+---
+
+### [Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial ischemia</span>
+
+<span class="news-basis">Link: “myocardial ischemia” → predicted indication “myocardial ischemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,97 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (45)
+
+### [Frailty and Quadruplet Therapy in Transplant-Ineligible Multiple Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXZwNmgtMkFLMVdTTlh2VUE0WEJLQU5KTFdpNDU1bnZPQ2ZsNmN2LTNKNzNmemxqRGxBZU9lazlIYmJZVGpEeFdiaENROUJUUHJoU28wbmN6QVRoWUJGc3BCMGFfRzFFU0R6VEw0bG5EdjlvbjR1azBZYXBmd3VhOUJpUmE1Vy15dFViLThLMUpvNzNrTTZsMWg2c0I4TFlNa2RPemk0LUt1RzA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXZwNmgtMkFLMVdTTlh2VUE0WEJLQU5KTFdpNDU1bnZPQ2ZsNmN2LTNKNzNmemxqRGxBZU9lazlIYmJZVGpEeFdiaENROUJUUHJoU28wbmN6QVRoWUJGc3BCMGFfRzFFU0R6VEw0bG5EdjlvbjR1azBZYXBmd3VhOUJpUmE1Vy15dFViLThLMUpvNzNrTTZsMWg2c0I4TFlNa2RPemk0LUt1RzA?oc=5)
+
+---
+
+### [Frontline Anti-CD38 Therapy in Transplant-Ineligible Multiple Myeloma](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmUydDZ6blhwWFZsQnhHUzRtWU5WakZoX1lEeS1VTlpEM002bHpEb05ybWFycnN2LWZYZmhEb2o1SVNqWlRnMllBTEpyUEN6a2w2NE9XQS1qak5qRVI0TU9lQi1nSzFsWXdKZF9vY19ZWEZ4ekxEbEZlRnVWSFY5dUY4TXo2SlA1dVhSTnlDT1Bqb09vWWc2SElmVVNObm9JTDQ1TVYtMA?oc=5)
+
+---
+
+### [Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxVkZjaFpENFpENldxVXlOUjlMUDY0SkRLeXBHcmhpWUpXX2tQZzFZcGlpeXplcENVbHhsa0ZXTVFISTk5dHVrTENkSlVHSHQ0YmNtcXkwLVVTNkVETHdR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxVkZjaFpENFpENldxVXlOUjlMUDY0SkRLeXBHcmhpWUpXX2tQZzFZcGlpeXplcENVbHhsa0ZXTVFISTk5dHVrTENkSlVHSHQ0YmNtcXkwLVVTNkVETHdR?oc=5)
+
+---
+
+### [Clinical Scenario: Treatment Selection at First Relapse in Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUhvWE84SWRVUEw3U2FfalpoQjZyelE3N0g4VnctWjFsNjItNDM1T0VZR1IwWGw0Q093WEhwR0JzOEEwZXdCSEw0WjRDVFZJSHdDV3lXRXViZGo1NTVlWnBZMnRBbS1VZWVSbXBkOW13MXhMVHZGNkpwaTdZdFJudGdfd0J5VVFRcXo2RGpMcGlMMUpsMkJBYzNidDZpaXY2T1I1dG5MVFh2eEJsUXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUhvWE84SWRVUEw3U2FfalpoQjZyelE3N0g4VnctWjFsNjItNDM1T0VZR1IwWGw0Q093WEhwR0JzOEEwZXdCSEw0WjRDVFZJSHdDV3lXRXViZGo1NTVlWnBZMnRBbS1VZWVSbXBkOW13MXhMVHZGNkpwaTdZdFJudGdfd0J5VVFRcXo2RGpMcGlMMUpsMkJBYzNidDZpaXY2T1I1dG5MVFh2eEJsUXc?oc=5)
+
+---
+
+### [Dr Dhakal on the Significance of the FDA Approval of Anito-Cel for R/R Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJkU2hLRV9rVnZxaWpqRUlubjJPcVpRLW5WMmpmNGVaNU13QlQ3STFFclpCYUtfcUpNdjZrUDZOUmR5QklkNHZvTzRfT1MtVnMxWmJkVnN6UWR2RHRUcTYycXo0VGt6WmFOb3I0MFNJOFJITEF2SE05WldmWWdsWlZ1RFJ6MlpmNG5lVUxuMDdxQnFvYTd0S3VTdkZkUkJyaXB4eldSX2FnZTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJkU2hLRV9rVnZxaWpqRUlubjJPcVpRLW5WMmpmNGVaNU13QlQ3STFFclpCYUtfcUpNdjZrUDZOUmR5QklkNHZvTzRfT1MtVnMxWmJkVnN6UWR2RHRUcTYycXo0VGt6WmFOb3I0MFNJOFJITEF2SE05WldmWWdsWlZ1RFJ6MlpmNG5lVUxuMDdxQnFvYTd0S3VTdkZkUkJyaXB4eldSX2FnZTQ?oc=5)
+
+---
+
+### [Convenience, Bridging, and Target Considered in Early Relapsed Myeloma - Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkp0Z01QcjkxaGlBaS1JRFR5VTRELVc0ODhVeWlLeE5WTUpGSy1HYnVGNjk5ZHVZTFk3VW14VldwMGFJZ3JtNzN0V3VOSkJ1ZDBNcEtwaEFKYlVMOWdVSHdpc0FRcktIeV9BMjVLczU2ZjNOejJPMVJxN2xadmtuMkdrUi1TcXN2dUw1NQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkp0Z01QcjkxaGlBaS1JRFR5VTRELVc0ODhVeWlLeE5WTUpGSy1HYnVGNjk5ZHVZTFk3VW14VldwMGFJZ3JtNzN0V3VOSkJ1ZDBNcEtwaEFKYlVMOWdVSHdpc0FRcktIeV9BMjVLczU2ZjNOejJPMVJxN2xadmtuMkdrUi1TcXN2dUw1NQ?oc=5)
+
+---
+
+### [Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition - MedCity News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJrZExRSEJsWmttUE9mXzM3eXR5cDFCN29uZzZjTFZZUWVDYWszX0pDQWI2dmlvSTlxdU9oektaWjBvd2oyQkpiMkVpc1JTU1BkdHdIN0hrajB4bEd6R1VUUno5WnNoc3NJSnJwRlVraWU4NXRXN1JiY3hiTWYxWlFHazhTd0lsMEpldGxkSzVKR0N6aWlHSHJxaktMakp1dGhuenhVVG8weWVxeUNuVjh6ZUU5YlJrbTIwWFYxTWY3akJN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [MedCity News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJrZExRSEJsWmttUE9mXzM3eXR5cDFCN29uZzZjTFZZUWVDYWszX0pDQWI2dmlvSTlxdU9oektaWjBvd2oyQkpiMkVpc1JTU1BkdHdIN0hrajB4bEd6R1VUUno5WnNoc3NJSnJwRlVraWU4NXRXN1JiY3hiTWYxWlFHazhTd0lsMEpldGxkSzVKR0N6aWlHSHJxaktMakp1dGhuenhVVG8weWVxeUNuVjh6ZUU5YlJrbTIwWFYxTWY3akJN?oc=5)
+
+---
+
+### [Lymphocyte-Guided Dexamethasone Is Associated With Low Parkinsonism Incidence After Cilta-Cel in R/R Myeloma](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRfcjZWcEUxWjN2WV94VTQ5NURQTmg4QVFFYVhBR3NZQ2d5M09FRERDQUcybDhHNzJ2V2o4V1NlbTRqVlpCbU1veDREQ0N5X3R5eXJBQmNoYko1czEzU2YtQXoySW5TeTl1dGZMWWRBRXFSUkJpUUtGY1V4VmtMVzYyX053akRBV1JKdml4bF9GdXJ6OWo3dEJnZDdqNTN2alNfYmZubmc0TXNZUWo3MkdZeGIwYnRvTUpKQjNR?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Dexamethasone</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRfcjZWcEUxWjN2WV94VTQ5NURQTmg4QVFFYVhBR3NZQ2d5M09FRERDQUcybDhHNzJ2V2o4V1NlbTRqVlpCbU1veDREQ0N5X3R5eXJBQmNoYko1czEzU2YtQXoySW5TeTl1dGZMWWRBRXFSUkJpUUtGY1V4VmtMVzYyX053akRBV1JKdml4bF9GdXJ6OWo3dEJnZDdqNTN2alNfYmZubmc0TXNZUWo3MkdZeGIwYnRvTUpKQjNR?oc=5)
+
+---
+
+### [KOL Views Q&A: Multiple myeloma at ASH — first take on J&J's trispecific, in vivo CAR-Ts, and more - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2c1p1aVRMRWJfbDRZZUdKVGxCUWZMeU8tTU5uN2phNU9TOWVMdWFMRk1VeE44REJ4Nzk3UlgtaWFQYkYwdm82bVNNbDQzOU1IMW5F?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2c1p1aVRMRWJfbDRZZUdKVGxCUWZMeU8tTU5uN2phNU9TOWVMdWFMRk1VeE44REJ4Nzk3UlgtaWFQYkYwdm82bVNNbDQzOU1IMW5F?oc=5)
+
+---
 
 ### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
 

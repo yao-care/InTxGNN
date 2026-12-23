@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Rimonabant News
@@ -40,6 +40,106 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 </div>
 
 ## Related News (50)
+
+### [How obesity affects breathing even when you’re not exercising: Signs of OHS - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2kyOS1RNmRJU1R0VHRzY0ZkLWNTRXdDTGZYbmwtTG4zUUpoNHRILWN1T3VQTFpneTVKRXBvbklHVzFNcGdpdi1FTVZRNmlhSl9EZHh0aWNhWXFwT05xeHBFcFNLUmVrWWFWQTBqa3dIRjdTU0ZIYXhOSXFzSzNTdFdLRmE3UVNpazhIakIzT0ZfWEluYlB3RlBjM3JaYTF3a200ajNTc3VXSjZQcFFxUUk1MktWeDBhVG03cTlHZHZiUkdJR1JNS2N6NXhOaFXSAdYBQVVfeXFMT2ZpQUdBZjBoX1JlOVlaUHlVU3A3TkdpSFJnZXdkUV9va25IUEpKUWZETjNQaXluUlZDRjk3cjJzaGdXNVJuNkJZRUZPNjd0U3JoNENsdU5sMldIMVJPbmM5elM1LXRsQmV4T1Ata3lna2RzeHZhd0doSF9rUmRoeURMYTIwWE5FUGlNazdzb0tKbUxRS3F4UFlNaXppelJ3aXZyaGtFTkRvQXpzWm1pb1o2UDduOVgyWkFKdDlzX2VqMExTNC0wUDJrTnRTTHp5TnM1bTdlUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2kyOS1RNmRJU1R0VHRzY0ZkLWNTRXdDTGZYbmwtTG4zUUpoNHRILWN1T3VQTFpneTVKRXBvbklHVzFNcGdpdi1FTVZRNmlhSl9EZHh0aWNhWXFwT05xeHBFcFNLUmVrWWFWQTBqa3dIRjdTU0ZIYXhOSXFzSzNTdFdLRmE3UVNpazhIakIzT0ZfWEluYlB3RlBjM3JaYTF3a200ajNTc3VXSjZQcFFxUUk1MktWeDBhVG03cTlHZHZiUkdJR1JNS2N6NXhOaFXSAdYBQVVfeXFMT2ZpQUdBZjBoX1JlOVlaUHlVU3A3TkdpSFJnZXdkUV9va25IUEpKUWZETjNQaXluUlZDRjk3cjJzaGdXNVJuNkJZRUZPNjd0U3JoNENsdU5sMldIMVJPbmM5elM1LXRsQmV4T1Ata3lna2RzeHZhd0doSF9rUmRoeURMYTIwWE5FUGlNazdzb0tKbUxRS3F4UFlNaXppelJ3aXZyaGtFTkRvQXpzWm1pb1o2UDduOVgyWkFKdDlzX2VqMExTNC0wUDJrTnRTTHp5TnM1bTdlUQ?oc=5)
+
+---
+
+### [PILA PHARMA AB (publ) (PILA) Seeks Approval for Higher Obesity-Trial Doses](https://news.google.com/rss/articles/CBMizAFBVV95cUxOakExSXZ2b2NwT1ZROEFRWlNwa0l0UTVlUzFyRlk1bzFNUmlpRXZqTmZBRjMtMWo1b2RKdTdTQUV2VXVKdDV6dHk5M0RPWGNlMU9JZEUyblpYTW5yZnphelg5UXpZR1Z2VVZEMk1ZZDVhREMwV0ROSWNGUnZ3dndpZ1NEVURiNkV0T2Q0NFFEZ3k2bmEwZ0lpWEk5Vm1hOFhrZDZWaU5uckw2MmZ5QXdQOF8yNDBjWG9FQzZ0OUhLaVpzVWl0WVp0X2Zicno?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMizAFBVV95cUxOakExSXZ2b2NwT1ZROEFRWlNwa0l0UTVlUzFyRlk1bzFNUmlpRXZqTmZBRjMtMWo1b2RKdTdTQUV2VXVKdDV6dHk5M0RPWGNlMU9JZEUyblpYTW5yZnphelg5UXpZR1Z2VVZEMk1ZZDVhREMwV0ROSWNGUnZ3dndpZ1NEVURiNkV0T2Q0NFFEZ3k2bmEwZ0lpWEk5Vm1hOFhrZDZWaU5uckw2MmZ5QXdQOF8yNDBjWG9FQzZ0OUhLaVpzVWl0WVp0X2Zicno?oc=5)
+
+---
+
+### [Pila Pharma (PILA) Seeks Approval to Test Higher Obesity-Study Doses](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTklRMXlIeDV1SzBJTXlPQmt5bG8zLTY0Z1I1YWFVQTBEMmg0dlFuMXFudnFDSEV5cy11ZmdoTE1nWXp6UHVKY1FfRGFjZ09NVEpBSWI4eHFiUWZCakdhczlCaWhJVjBrXzBuOV9XU2NyeEZVaU1HaUFSUGhRSVBzbDZJeElZaEpWWkhSb05iN2pGZ1FOejRNR3E3SkFrbG5NM05TdmxtSTVUUGJ5NDF4bmRuNnVDaW5OUzM4QkF3WUR4WjItNXl3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTklRMXlIeDV1SzBJTXlPQmt5bG8zLTY0Z1I1YWFVQTBEMmg0dlFuMXFudnFDSEV5cy11ZmdoTE1nWXp6UHVKY1FfRGFjZ09NVEpBSWI4eHFiUWZCakdhczlCaWhJVjBrXzBuOV9XU2NyeEZVaU1HaUFSUGhRSVBzbDZJeElZaEpWWkhSb05iN2pGZ1FOejRNR3E3SkFrbG5NM05TdmxtSTVUUGJ5NDF4bmRuNnVDaW5OUzM4QkF3WUR4WjItNXl3?oc=5)
+
+---
+
+### [Longer-acting obesity treatments could increase employer pharma plan costs - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGdxai1aeWNYbHdCUkJKMFY3V2hsaUtnMFNUQk9nbEViUHNTV2U4WnVjVVNFbmZYbHpoWHZUNlFfVEtMNURoX1ZQV3U4ZDhocnpES3dFU3huYk9EalJhQ1dCSGZsV0E2MXd5WFV6RmZ1dE4zR2Q1X0dqVDNSVFVYRGVaOUI3eWROTVM2THU1WmdrM29Xd182SVZHb0tTcllSa29NbjNvaXFyVkxuVGE4emVhRWc1UVNpY1dKTUkzUzljMG5NSkZ0WE1VNWhwdzYtLUtYR282cTBjaXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGdxai1aeWNYbHdCUkJKMFY3V2hsaUtnMFNUQk9nbEViUHNTV2U4WnVjVVNFbmZYbHpoWHZUNlFfVEtMNURoX1ZQV3U4ZDhocnpES3dFU3huYk9EalJhQ1dCSGZsV0E2MXd5WFV6RmZ1dE4zR2Q1X0dqVDNSVFVYRGVaOUI3eWROTVM2THU1WmdrM29Xd182SVZHb0tTcllSa29NbjNvaXFyVkxuVGE4emVhRWc1UVNpY1dKTUkzUzljMG5NSkZ0WE1VNWhwdzYtLUtYR282cTBjaXc?oc=5)
+
+---
+
+### [As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix - Fierce Pharma](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5)
+
+---
+
+### [Targeted plasma metabolites and gut bacterial genera in relation to obesity in older adults: an exploratory cross-sectional analysis from the Birjand Longitudinal Aging Study (BLAS)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vbkhSRTQtRXp6U3FfME9BWFg2ZDdzeWZfM1N6ZGhyQ2tSYWVTOEdkTFktLUZDb1NmaXN1dC1SN1J0NFFnUDg2aGNHRU5Tc09GN0FpNnA5eGZ5b2tOQkV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vbkhSRTQtRXp6U3FfME9BWFg2ZDdzeWZfM1N6ZGhyQ2tSYWVTOEdkTFktLUZDb1NmaXN1dC1SN1J0NFFnUDg2aGNHRU5Tc09GN0FpNnA5eGZ5b2tOQkV3?oc=5)
+
+---
+
+### [Korea fast-tracks obesity drug that outperformed semaglutide in interim phase 2 trial - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlejhwSFFlbDRETXZWVk80dnFZb3ZUeDRSTm1YdjZERmtOX012U1A0UDQtNUNIUHNIdWw2MWVHLV8wc3AxNTlXY2Jxb0xwaGpkTGNNNm50bVFsaFpHd0dYbTJhd0RJWUIyUVl2Q0V30gFyQVVfeXFMTkVxRzNzbGc3UmZSdzN4ZzNMSlNzTFZrTENtaVFDdVRnNmhlTVRJLTl6V0k2WEk5cldWVDR3c1FZWHJ6NVpURk5RRVRMcG9aemFTZzd2LWFuZDg5R2hhVUtXbk02QWRuTkl6R3poR1pVLURB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlejhwSFFlbDRETXZWVk80dnFZb3ZUeDRSTm1YdjZERmtOX012U1A0UDQtNUNIUHNIdWw2MWVHLV8wc3AxNTlXY2Jxb0xwaGpkTGNNNm50bVFsaFpHd0dYbTJhd0RJWUIyUVl2Q0V30gFyQVVfeXFMTkVxRzNzbGc3UmZSdzN4ZzNMSlNzTFZrTENtaVFDdVRnNmhlTVRJLTl6V0k2WEk5cldWVDR3c1FZWHJ6NVpURk5RRVRMcG9aemFTZzd2LWFuZDg5R2hhVUtXbk02QWRuTkl6R3poR1pVLURB?oc=5)
+
+---
+
+### [Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzRW5ZaXVRZFFld1B5TnRlYUNwaUlUam9paXRqdVNQY3hIbDRfVjFPWXBSS2xyYndROWtxUEhDN1BnYmxSdHpFMTBRUm5xLTZ2LVI1SUVrbnhZS2VXcnc3dVhuZzdRNy1YanZHRm94WHFsbEZmMzVTdzcwbnBiTkpyQlE3VHo3dEpiOWN5MlZqUk5ua0FNN2k0VWZnalBZZHVBaWJpX0dieHJmOHB1MDhXUmVXU3BRVE85dy1STmU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [EU-Startups](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzRW5ZaXVRZFFld1B5TnRlYUNwaUlUam9paXRqdVNQY3hIbDRfVjFPWXBSS2xyYndROWtxUEhDN1BnYmxSdHpFMTBRUm5xLTZ2LVI1SUVrbnhZS2VXcnc3dVhuZzdRNy1YanZHRm94WHFsbEZmMzVTdzcwbnBiTkpyQlE3VHo3dEpiOWN5MlZqUk5ua0FNN2k0VWZnalBZZHVBaWJpX0dieHJmOHB1MDhXUmVXU3BRVE85dy1STmU?oc=5)
+
+---
+
+### [Mounjaro’s rise puts Korea’s obesity surgery market on a diet - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yVENlMHBNZEQzZG1VYTFwZTdETE9BOHlEOFNpTnBkeVNuTXlrMC1iWkc3S0ZCOEVxUlZURVJDaFNBbXQzQzFmQzZVUk9wdHJScjMteWtuQ3BjTmFtM1hjN01pM1E3MHRPNDRiV25n0gFyQVVfeXFMT3REbXdESG02RU0xc2dITm9sUTZBQ2lwSzRTLWJ6TzVNTmZjZ2hnOENwOEdBVG1mUlRZVHlteGtkQm54bG5tYkRONEJKRHVxT1VEbFRlNGJmLVRvUjZkaWpfTmVJSlkzeTZOQ2dfdHMxQXR3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE8yVENlMHBNZEQzZG1VYTFwZTdETE9BOHlEOFNpTnBkeVNuTXlrMC1iWkc3S0ZCOEVxUlZURVJDaFNBbXQzQzFmQzZVUk9wdHJScjMteWtuQ3BjTmFtM1hjN01pM1E3MHRPNDRiV25n0gFyQVVfeXFMT3REbXdESG02RU0xc2dITm9sUTZBQ2lwSzRTLWJ6TzVNTmZjZ2hnOENwOEdBVG1mUlRZVHlteGtkQm54bG5tYkRONEJKRHVxT1VEbFRlNGJmLVRvUjZkaWpfTmVJSlkzeTZOQ2dfdHMxQXR3?oc=5)
+
+---
+
+### [Obesity Drugs in Asia, 2026: Every GLP-1 Approved, Launched, Priced or Copied, Market by Market - BioPharma APAC](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWHBodExCUVdjOWN5UjBvcFFHVmR0cWRnalNTaW9UNEdYTjkzVGIzbkhWZHNNMG1PanhjcWE3UkpPNW85dkNObnVtaDhsamhKVzVVNjYtSE80M1pHQVpEQi1jTTYwWE1TVm5Kbzhwamhod0RPaHk4NWdxNElPUW5EaWZ1N1N6U2hLMV9jMXNQbWpkSlhjSkNKcGtJYm9Fb3lqeVZjX0xVQjREVS0tMDdRa1VLWVJEbDlobWZfVkl2THh0MzFBUUdHa2JxbjJETGFYWGRNbm04blVrdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWHBodExCUVdjOWN5UjBvcFFHVmR0cWRnalNTaW9UNEdYTjkzVGIzbkhWZHNNMG1PanhjcWE3UkpPNW85dkNObnVtaDhsamhKVzVVNjYtSE80M1pHQVpEQi1jTTYwWE1TVm5Kbzhwamhod0RPaHk4NWdxNElPUW5EaWZ1N1N6U2hLMV9jMXNQbWpkSlhjSkNKcGtJYm9Fb3lqeVZjX0xVQjREVS0tMDdRa1VLWVJEbDlobWZfVkl2THh0MzFBUUdHa2JxbjJETGFYWGRNbm04blVrdw?oc=5)
+
+---
 
 ### [Correction: Influence of Lactobacillus plantarum on anthropometric and inflammatory parameters in obesity: a GRADE-assessed systematic review and meta-analysis of randomized controlled trials](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLURXT1gwcjVVd0xpR1plcDJ6T0NwV2gtMjdjQ3VxV2R5TVJYZUo4dmlQbHZhR01oSUdLbXAtamhFNi1tSjJZdWV4LWNoT3ZjYUZfdEJ5TEc2ZVBrU0t3?oc=5)
 
@@ -438,106 +538,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUj
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
----
-
-### [Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxPNEx1czE4ZUh6aVE2MEloMUxGc3JtdVNUREtmV093SUJpMDI1YWlzZDJkaFpQVUhUdURXTWRIVUlNUnBDRzdycFowUW1lUHhsc1NLcjZFOEVjSy1GRkp0elNIMzZOM1R4eXJwNGktUHZvb1pvdkxfMnV4NlJjYjM5Y1FmYlVpZHRUOUpYVkE5TUpfX29LaVRmVHNSR0Z4SGtVb2RlYWU3X1VDVHBUOXhNUy0wSTRyQ3RMOTNkek5ERlNjZEtiYXdmb2RkSEo4bFhIRTFvOFBJekotdnA3SXd3Mm9SMGdqeFVqcjMtaWlXVkdwZ0ZJcnlqOVk5MGhRdVZpdDhMbnhIM2M0MzlfYTltb3dWcUFHS2x5MU9rWW9HbnRFWkYzdFJVOHExYThDUzZmOWRB?oc=5)
-
----
-
-### [Netherlands' Horizon Scan Shows Growing Drug Pipeline, Including New Obesity Drugs and First mRNA Cancer Vaccine - NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [NAVLIN DAILY](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVhVZkh2eGpIZ2VWSFp3ajFSdUMzWTF3a1I5dlF1b3ZWUUI0enBHd09fcUxJUmhDMkdUcjB5WmxHUDAyNWcteHFhbi1pa0w5SnZlVXZVbzhoVi1UUTdZbzJxVFV6ZXA2VXRaOE1hZjJSMWRCb3NpTy1EbDJNc3lHMlZLbzByM3BCVHREMEItR3czeW1PMU45aU1ndC1SVFU5MHE1aDhlblBOenhscmw0ellib2pyZ1F4U3ZzRnlPN2dDLVVJT3lQWEN0MnQ3SFNueWU3UTZpQ1NXejVxdDA4ZVdvX3NPSDA?oc=5)
-
----
-
-### [New peptide BRP3 opens another avenue for obesity treatment - BioWorld News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBKbjhhYjIxQnlIbG1OUFpET0VqbGxNY1lCYlNKMUhIU0dTV01vU1FvQ1V0SXhfLWttOW13anRfZ1lETU40YWdONzVxa2pGc0N2OFRTX0VhODlKY201c2xrRjQzeEJqNFNhelYwQmJzSWJ3SGxiZ3ZJc3hwQ1dudlptdnpmRjdzeGVWenhNVzUzQU1pWkNMVzJRZWctWjBXdGc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [BioWorld News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVBKbjhhYjIxQnlIbG1OUFpET0VqbGxNY1lCYlNKMUhIU0dTV01vU1FvQ1V0SXhfLWttOW13anRfZ1lETU40YWdONzVxa2pGc0N2OFRTX0VhODlKY201c2xrRjQzeEJqNFNhelYwQmJzSWJ3SGxiZ3ZJc3hwQ1dudlptdnpmRjdzeGVWenhNVzUzQU1pWkNMVzJRZWctWjBXdGc?oc=5)
-
----
-
-### [Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
-
----
-
-### [UCB stock upgraded by Barclays to Overweight with EUR 360 target - AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">overweight</span>
-
-<span class="news-basis">Link: “overweight” → original (approved) indication</span>
-
-Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
-
----
-
-### [TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
----
-
-### [New type 1 diabetes guidance for adults puts technology, obesity and heart risk at the center of care - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGE1LUh4NkpFNDZFYkZiRE1abm1vcTJiX21qdTN5NHA5MzdIRzNSR0ZtUXJ1ZUJ1bkRiYmgtcGttS3V2b1IwQVBBc054anQyaERpQVJLYnpTZ25FTy1tbVh3bzlGbTJ4Z0tweDVqZHJtTVBYa2VBT05oVHp6UGw3eWF3dThZSGRqalVlTk5GZXBaVGZySGo3b0w2eDU1cjh2QW9yMTlneEhUTks5MWVqdEl2YzVwejRnbURQT0xBOXVjZkp1d0F6SUN3aDJ3M3hLN2IxUUZjc0VrTWVGb1h3UWJB?oc=5)
-
----
-
-### [GLP-1s Can Reduce Muscle Mass, but Can Protein Help?](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPelozQUxFVnh5NHVFYzZINElla1d4NEo2S0dkSExQNWhHOWxNSExMVVhtNUZCUGNxelFIRTdJcG1wRWNxdjMteHJUMkpETk93NmdmNUoyS0cxYXBDWldzTDVFcDU2RXNaeVZMOFdCN2I4NnVxVnB4amZkTDhld2hHb2g0VFNqOG5fMW11WTNOQ2hub2ZBVDlXdU1OMVE?oc=5)
-
----
-
-### [Obesity Treatments Differ in Cardiovascular Benefits](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3lHdno3SVdxVUVTRjRHS1J5WEo1T29VVzZPX2hyc2RuYlNIb1FHUGJwN0Rwek5RZjh4WHJRS3NpS24xZ2pzdXlPdTVMUlA3c2VhOEJMRlo5azlnMkQ5NVYzVG54OXZRNnRucjBVdS1ha2M1U2Itc2FSR09UY1BSd0RHRFBTbS1TQ0UxLVBLQjBNbDl6OF9UQnFYWGQ?oc=5)
-
----
-
-### [Drivers of the Biliary Tract Cancer Market: Increasing Obesity Rates Propel Industry Growth](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVlN6R2tTZ2pZbUJjVVhtUmV3bWNYWlVzTDNKaEhBVW9CeGMzdld5cnpRNFVLd19FRHpic1NvZmpYbXpXSmNibTNGTGIxc2Z2S1ZVdXVBZWJFdTZZclEyZ2lScmpKcDZjZ0pHRlQ1S2VRM1gxZ2oxX1BIVVIyTkI2UmZTU3h3U2NqQ3hDQ3AtOGdWSHg3UTNmemtPZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQbFlkVlN6R2tTZ2pZbUJjVVhtUmV3bWNYWlVzTDNKaEhBVW9CeGMzdld5cnpRNFVLd19FRHpic1NvZmpYbXpXSmNibTNGTGIxc2Z2S1ZVdXVBZWJFdTZZclEyZ2lScmpKcDZjZ0pHRlQ1S2VRM1gxZ2oxX1BIVVIyTkI2UmZTU3h3U2NqQ3hDQ3AtOGdWSHg3UTNmemtPZw?oc=5)
 
 ---
 

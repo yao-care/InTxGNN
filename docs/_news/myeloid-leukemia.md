@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "leukemia (myeloid leukemia) News"
+title: "blood cancer (myeloid leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (myeloid leukemia). 50 articles, 18 related drugs."
+description: "Health news about blood cancer (myeloid leukemia). 50 articles, 18 related drugs."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# leukemia (myeloid leukemia) News
+# blood cancer (myeloid leukemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about leukemia (myeloid leukemia)?">
-<strong>leukemia (myeloid leukemia)</strong> currently has <strong>50 news articles</strong> and 18 related drugs.
+<p class="key-answer" data-question="What news is there about blood cancer (myeloid leukemia)?">
+<strong>blood cancer (myeloid leukemia)</strong> currently has <strong>50 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “leukemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -54,6 +54,14 @@ This page brings together the latest health news about “leukemia” and lists 
 </div>
 
 ## Related News (50)
+
+### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+2026-12-23
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
 
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 
@@ -444,14 +452,6 @@ Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/r
 2026-11-25
 
 Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiswJBVV95cUxOakZuRHgtTi13b3M5Y0lWZGxXaXVPMW05SENWMUI5WjFwNVBNQkZseXl6RThVUkx6cHUwSVlwMkp5dWIxbVJsV3paMUdvdFdTSnBlT3Y1MEpIN3NSalhzUmJsNmQ0ZDFEWWhDNVVrQnF6UHFXY1ZkV01JcWVaeE1uUjZVZUlGT0hlNGVvRXpyWFRBTWhkRVpoNDkyem9jX0JqSTZXTERqMjkzRmZTUGNyVWE4c0VQV19jZzdlSU9iOTYybF9Sa1JyM2JyRWV4UG8tRTlOODR2VGdXUnlra2g4ekNSUm9aR1pSSGFIcUNvVjBPMUxvS0F6SktmdW0ya0VqcDdhdEk5X1hRWWNJMUtkd0k3UWZUcm14NzJmbExNMHRYeEVxeWROMk5YZWFvQmZlNDVB?oc=5)
-
----
-
-### [First mutations on the path to AML may arise by age 20, study finds](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
-
-2026-11-24
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
 
 ---
 

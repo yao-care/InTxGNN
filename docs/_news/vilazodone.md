@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 
 ## Related News (50)
 
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+---
+
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">parkinson's</span> <span class="news-indication-tag">depression</span>
@@ -61,6 +71,26 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 
 ---
 
+### [John Muir Health and Jovive Psychiatry Offer TMS Treatment for Depression and OCD - Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
+
+---
+
+### [Best Music of 2026, Part 2: Madonna, Neurosis, Noah Kahan, Brian Bromberg - Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Local Spins](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEpidklKamFHUThtUU1JSXRta1RQZ1VfV3RaSjNTblAzRHVOOXVzdnRzUHNHYzJrbDRLbS1lV0x1Rl9NMGIzTHNUR3lQLUJRS2lOalNVRmIwLWpKZkE4eFRKbmZpMUZfNkU2X0lQbFdseXlTZXh0MGd3elQzSVZmeGd0bHRSWnBZYkRhS2YyaVZxMkZDczYwd1B5WG1LM2gzcFJqRENPbw?oc=5)
+
+---
+
 ### [Psychological therapies for depression and risk of multiple long-term conditions: a population analysis from linked healthcare datasets in England](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MXliSjVacllmaEZubXhCU0JrMWtnV1drc1huUGtuc3pkeWR6RnRvV21OdU9JeTR3TnhKd0w0TGRzSTRXRUFsa0JBOTROZU04d0V2VFJ4UDJZ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">depression</span>
@@ -71,6 +101,36 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MX
 
 ---
 
+### [Fashion Neurosis (@fashionneurosis)](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQzIxUlBlLWtxY2xuX20tQWlMWWV1aGVaYlFmU1BRQktQUUF2LU9wbHdIQWVCUENOZnpzWFdjZ0dSeXhoajcwd3R1cUs0MFJyanJSWVFuQUhmSURQZzVpTkU4N20?oc=5)
+
+2026-12-22 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQzIxUlBlLWtxY2xuX20tQWlMWWV1aGVaYlFmU1BRQktQUUF2LU9wbHdIQWVCUENOZnpzWFdjZ0dSeXhoajcwd3R1cUs0MFJyanJSWVFuQUhmSURQZzVpTkU4N20?oc=5)
+
+---
+
+### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+---
+
+### [Neurosis Are Already Planning Their Next Album After 2026 Comeback - The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
+
+---
+
 ### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">depression</span>
@@ -78,6 +138,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvV3d3T0N3MX
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [News9live](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
+
+---
+
+### [Neurosis already looking towards their next album following 2026 comeback](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
 
 ---
 
@@ -98,6 +168,46 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNVdBa08tN0
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTazVpQnVxSS1IMUVKc3B4LV9qY3NOYnFaTXpvZUx1Skp1TWJrSC1OeDZwMTdVZ1lPRk9aUkxMZVJoQVFrbkRuN05oakpuZFZLSm1DekhEdE83WTlkZ29KdlltNUN3Yk5oUDFuYjBiRjhEOTVSMFNHRnRDdTQ0OVkyREY2VlBfa2tITGY5RzhXNkFNb0Y4Njg0M3JCN2h0Zw?oc=5)
+
+---
+
+### [How Neurosis returned from the darkest period of their career to make 2026’s greatest comeback album](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTEtNRjZVRDEtQ3FUc0haTDVJd3JmMUd1WTVuWUZZNVRlTWNTb2xnbk42U3h5c1BHVFB5S0lmRmRfTzBsdXZ6aEk4Q1NGR01WTUtUdVJmVm1aYUg5TjJkU3FZakZqaTFPR3I5b0xnd0Q5azlidU1Yek10M1lnQWRVTGwxUk9EZ1hRUUNfRC1FMzQzWXZfZHRrc2FFYUlCQ3ZDT0pxMVMxbkMzVWdxNjRoczdWZ2c4Snc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTEtNRjZVRDEtQ3FUc0haTDVJd3JmMUd1WTVuWUZZNVRlTWNTb2xnbk42U3h5c1BHVFB5S0lmRmRfTzBsdXZ6aEk4Q1NGR01WTUtUdVJmVm1aYUg5TjJkU3FZakZqaTFPR3I5b0xnd0Q5azlidU1Yek10M1lnQWRVTGwxUk9EZ1hRUUNfRC1FMzQzWXZfZHRrc2FFYUlCQ3ZDT0pxMVMxbkMzVWdxNjRoczdWZ2c4Snc?oc=5)
+
+---
+
+### [NEUROSIS feel inspired to continue writing new material](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Lambgoat](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDBJMzlfYUF3blc5WUVhNTlKejZiMmgwanQ5cXVoWGFxQlhZdmZicm12R2duRVZZRGhoQ0VnYWJVeGRiVmY3c01WRGpzbGs2STNiaDFYS3EyeGhNYnhaanJxQ1lqZ1dzU3c3bzRNY3c1UlhvdXpKVlVjOXZhb2gyUFdhZGd6T20yWGV5c0NLQXRzdw?oc=5)
+
+---
+
+### [Neurosis Are "Itching" To Make More New Music: "We're Super Inspired"](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Theprp.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkV3QWNzR2Q0SGhyUkpNRWhCbG1wRExyLWRyUnBMVHl2Tnh4MVhIUzdKRlRMUnM1a3RtTlcxTFlWa3VKVUhOXzF3QlRrLXRWVUt1WjFmanNLSUI4TDFxZmhpM1NJM21wWWNvT3lKTml0VGlybFBWOHpnOXRMVllLc1QzME82MUwwVmI3X3RBTU5oOUYycXRyTHg0QVVTdUdtTUg2bDhR?oc=5)
+
+---
+
+### [How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy - Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Rolling Stone](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXBDekhiazFwTU1RekRRdWxNSlJEZUNOSTVyVFZjLWc4TnU1MU4tX2lTYTFYTlRseXJQSWc3dUJxSW1JcDZKaTlRWWRZS2JObzJIVXFkLWt3UUpGYTNhdEJidko4VG1DUWJPaFFiNkVIRTRzajlXcmgxbE5oeHRxaDM3REIzSDBCa3JIUjVxNVlPYUlYQnFnY1A5ZXlVR0t1WjUtT28wclFobEUtdDNYWGpvMnJRSkZMNXJJMQ?oc=5)
 
 ---
 
@@ -218,16 +328,6 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUx
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Fact.MR](https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N244VmF6UVg5U1U2aVRTS296YnVkLXd3amxBYlNUM2ZkZnZ1ZURabzk5bDQ3cnptakxGUWZhb2ktRXFlQ3BhcWRCU3lwS3A0ZGhEQVdybTdyTVh3?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 
@@ -438,106 +538,6 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSm
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWFwXzhLRDQzMWFQQ1JqUWMwd1BKanMtclphX0JFVVJYb3dCd2FtcXMyRXZjUWZLX2xFM3pMc0N3V0dRcWpDYlZoWlQ1OTlzT3dMMFB3dVpEZExQSXQ0VU9VR2JWUHZDRDduTE04VDduUGxENFZxTmdKR2FULWxpa253OEtNc3MyYjQ2Ym1Ral8?oc=5)
-
----
-
-### [The Hyderabad Public School Ramanthapur and ICTRC Organised Summit on Childhood Depression - Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
-
----
-
-### [Vocal, You Beautiful Neurosis Inducing Bastard](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
----
-
-### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sadness</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “sadness” → original (approved) indication</span>
-
-Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
----
-
-### [Nebraska Sadness Levels Rebound From 2020 Peak](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sadness</span>
-
-<span class="news-basis">Link: “sadness” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
-
----
-
-### [Across 16 countries and nearly 340,000 observations, memory in people aged 45 to 65 improved with each ge - The Times of India](https://news.google.com/rss/articles/CBMiggNBVV95cUxPNHdLTlV6cVR0RVVIYlZodGlvcWdXYmh6QU9uenVEQ0cwY1N6Z0tQT2NjZlhrS2JjQTlhX19lUEs3Nk9xbEN1SFVYb192Y3VWSUFISEQ4ZWQ3bDVia1NEaUYtcFQtWS1WYU5HQUg0TUtKMmxKTlVHZ2V4cTRfaVBPV2JLdDFVaFpvVnVrdlljMzh6ODFvQk44RkdOemsxaVlWcGFxOE1ick96TENSZlFUZ3BXbEJtbjJJd2hsZlpBd1preFMxSzlhOVYzTnFiM2Rka081NWJoWlJFVWp4Vmo4UC1RRGIyT1RJdGFWZklSVnktcnlLUVpEdWFqaTBlOUFFOG1XbXpMQk5XRThKZFdoRjhraWtWM1IyZ3lzVXFIQzBzNEdva1ZIaTQzdWh2dDdFSjVwQWpfZWozbVlobklTYlQtcnF4Znh5MWstZ2xRZ2xIVjE3WE9MeVhDN0xPN290cldUWGoxYVRVSWxsa242d0s0MmpqaWhSeWVDT1hyMHQxZ9IBhwNBVV95cUxPSVczajRfb21FOW9fYWlZQ1pQTHBCZnNrS2lVcVY3UFZtMDM5QWZGMm1RQWFPNU9mYWJvb0g1dWp4RWVLNXNVYzdKdk01N21JOWpIamlSZDBEOG9KcGFwSzlwa3lLMGc5eHhRTGhNbDVqcW90VDVXdHBFX0RtUTJQXzNSdGtMYWZRc3BMNFJIX0QyMUs1QjA1dW5DR0psQ184Y0VGdzdFMUZpQndYMjB1X1gxdzNfQ2FKMWxmWnhTS3JPWThFaERaRXh2SUVocVRYSGh2M0xEeFFoY2RGekptWnBSLUdEN19JcEw1WmhVOWYzNnlNb3lfcE4zLW11VzVhLUxPZ3JiOFFtSjNoeFhHanprQXNOTjNnLTQ1VmJuZmsyVHVQUEhGUktrUTdvdkNCb1NtSlF5MFZVRkx3RkdBWmNOQmJSYk96MVZWcUdILW9RNjRhbS1yZEtYMXh6LXdPaDZhbWNwcGtLRmpxTnQtYzFiU2o0bHVtSVpDd1dTLTMzdnA4b18w?oc=5)
-
-2026-12-03 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiggNBVV95cUxPNHdLTlV6cVR0RVVIYlZodGlvcWdXYmh6QU9uenVEQ0cwY1N6Z0tQT2NjZlhrS2JjQTlhX19lUEs3Nk9xbEN1SFVYb192Y3VWSUFISEQ4ZWQ3bDVia1NEaUYtcFQtWS1WYU5HQUg0TUtKMmxKTlVHZ2V4cTRfaVBPV2JLdDFVaFpvVnVrdlljMzh6ODFvQk44RkdOemsxaVlWcGFxOE1ick96TENSZlFUZ3BXbEJtbjJJd2hsZlpBd1preFMxSzlhOVYzTnFiM2Rka081NWJoWlJFVWp4Vmo4UC1RRGIyT1RJdGFWZklSVnktcnlLUVpEdWFqaTBlOUFFOG1XbXpMQk5XRThKZFdoRjhraWtWM1IyZ3lzVXFIQzBzNEdva1ZIaTQzdWh2dDdFSjVwQWpfZWozbVlobklTYlQtcnF4Znh5MWstZ2xRZ2xIVjE3WE9MeVhDN0xPN290cldUWGoxYVRVSWxsa242d0s0MmpqaWhSeWVDT1hyMHQxZ9IBhwNBVV95cUxPSVczajRfb21FOW9fYWlZQ1pQTHBCZnNrS2lVcVY3UFZtMDM5QWZGMm1RQWFPNU9mYWJvb0g1dWp4RWVLNXNVYzdKdk01N21JOWpIamlSZDBEOG9KcGFwSzlwa3lLMGc5eHhRTGhNbDVqcW90VDVXdHBFX0RtUTJQXzNSdGtMYWZRc3BMNFJIX0QyMUs1QjA1dW5DR0psQ184Y0VGdzdFMUZpQndYMjB1X1gxdzNfQ2FKMWxmWnhTS3JPWThFaERaRXh2SUVocVRYSGh2M0xEeFFoY2RGekptWnBSLUdEN19JcEw1WmhVOWYzNnlNb3lfcE4zLW11VzVhLUxPZ3JiOFFtSjNoeFhHanprQXNOTjNnLTQ1VmJuZmsyVHVQUEhGUktrUTdvdkNCb1NtSlF5MFZVRkx3RkdBWmNOQmJSYk96MVZWcUdILW9RNjRhbS1yZEtYMXh6LXdPaDZhbWNwcGtLRmpxTnQtYzFiU2o0bHVtSVpDd1dTLTMzdnA4b18w?oc=5)
-
----
-
-### [85% of therapy clients still prefer a human therapist, yet almost half of AI users find chatbots easier to open up to](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Issuewire.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
-
----
-
-### [Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Younger Generations Have Better Brain Health - Fisher Center for Alzheimer's Research Foundation](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlZFUlQwWW03SHlycUdsdFdET1RCcVVDc21TU3U4LXJ0TnFlUTVUeDRLaHNlZll2Vk81UVp3RWYtcXhaS1Q5SjRfUEdra3BGXzN1cEE0V3hTWTlYZE5xRjdLc2hhTjBhQXBxMnZidVBlTHBCbmVKdnlXRVAxX3J2TUVVRlJOQ1FGaFBERHh6YzVRMmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Fisher Center for Alzheimer's Research Foundation](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlZFUlQwWW03SHlycUdsdFdET1RCcVVDc21TU3U4LXJ0TnFlUTVUeDRLaHNlZll2Vk81UVp3RWYtcXhaS1Q5SjRfUEdra3BGXzN1cEE0V3hTWTlYZE5xRjdLc2hhTjBhQXBxMnZidVBlTHBCbmVKdnlXRVAxX3J2TUVVRlJOQ1FGaFBERHh6YzVRMmc?oc=5)
-
----
-
-### [Many young adults turn to AI chatbots for mental health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGx0dm9pSE42ODkzZEdYVFRPOWs1R1F0OUhGS1ZJV0FrTkY4QzRDTE9KNnpzbnlwWkU3RnUxU2tPUjFGRlhLdDdNZ3pWR0ktR3dVbXhrX1VYa01NempkZm50bV95Z3B4MEJ0U09VMGlVMTQ5TjZmTHVRWUtTMFZUN1NiaVdyY1JRWGZTN3NTTk5adjZmbkotNWxqd3FIX0NDYVAzOG13?oc=5)
 
 ---
 
