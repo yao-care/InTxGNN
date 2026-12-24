@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Propofol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Propofol?">
-<strong>Propofol</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
+<strong>Propofol</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">angina</span> <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 

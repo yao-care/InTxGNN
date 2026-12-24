@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Rofecoxib News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
+### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
 
 ### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
 
@@ -80,16 +100,6 @@ Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTg
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lYbVJiZU5Fb2hrNHJsaFF6di1KY1dxa3lyQXBjT2c2MGhVeC1PU2s5Wmp0S3J6dmtTems1MXUxNnZpcFlDU0tqMEVMV2pmdDhBX3B4TlJ1NmhxX0hLUl8weGFjVVFiNkF1ZFFpZ3RnTXV4dEhpc2ZSQXZwVFRyWlJFQkJqYy16NVZ3aW9kN1BRbElLUjhtclpJaDBZSUV1NkUxNnJncWM5ajFXajVtSk5TWWlTVUp6RWhkUkVOTUQzNF83d3B6WjRzeEVBMFU2dVZTM3lobw?oc=5)
-
----
-
-### [Risk for Autoimmune, Inflammatory Rheumatic Disease Increased With History of COVID-19 - Psychiatry Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkRHZDhLeE9Hd3B4NFlQT3BPR2R6ZjlRVFUxRDBwZ2RQUGFlcjZWZGpETnFFOVpYRjJnbVFJT3k3TUo0VVIwZkJkN0ZVUTZqVEtES2p3OTViZjRQNWVEamlIdXBFZUI5dnFtWVVxUzBpYks0d2g0OWRUYWQzbEdPaGRLeUxCOURfNFNFalJUTWs0eER5eWpsbFM1WWNQQWh0MllLZmdveGRIclJrcV9CNWYyUEk3SnZBZDVBNnhGZ0IyZ3c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
-
-Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkRHZDhLeE9Hd3B4NFlQT3BPR2R6ZjlRVFUxRDBwZ2RQUGFlcjZWZGpETnFFOVpYRjJnbVFJT3k3TUo0VVIwZkJkN0ZVUTZqVEtES2p3OTViZjRQNWVEamlIdXBFZUI5dnFtWVVxUzBpYks0d2g0OWRUYWQzbEdPaGRLeUxCOURfNFNFalJUTWs0eER5eWpsbFM1WWNQQWh0MllLZmdveGRIclJrcV9CNWYyUEk3SnZBZDVBNnhGZ0IyZ3c?oc=5)
 
 ---
 
@@ -313,6 +323,16 @@ Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYV
 
 ---
 
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
+
 ### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -520,26 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
----
-
-### [CUHK pioneers Hong Kong’s first hip replacement approach combining 3D printing and robotic technology Elevating precision and durability in complex hip osteoarthritis - CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

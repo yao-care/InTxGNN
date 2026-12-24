@@ -109,6 +109,16 @@ Source: [MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aM0tqS
 
 ---
 
+### [Royal tofu is rich in fiber, iron and notable health benefits](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+---
+
 ### [A Cleveland Clinic Dermatologist Says Hair Shedding May Be the First Sign of Low Iron - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnlVR01CSDBZMWpwWmw3dk9rNmVvS2lDQkFsLW1HYkVCV2s3XzJHZzJQM3h2Y3ZIa0thY016clZxNWxSNE1NeUIyUmNVWmt3V0NSNm5IU0szdVpOUHlkRG1TZ3EzVE9Lb09ScU15MUxiV292NnFGU2ZmOXZBSHpYbktNVjQzUGlobjh6cU9xYUVWQ3dQbGlnM3FFR0E3bTMzUU5oTHZGWU1sMkk3NXpiQkVFVmNqclBCV1NUeDYxVXZQcFppZWNwR0hfaV83RHhoMUNYdUI0WUx1bjE3MHY1eVJ3SEJjZw?oc=5)
 
 2026-12-20 <span class="news-drug-tag">Iron</span>
@@ -526,16 +536,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQT25S
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQekZoRjVURkRvV2w4RkNpQ243QzJKVmQ0V0hwcEhaVGN6ZDk1ZjZCdE5DclNIaC1feFd6NEgxaWFtcDQwenRWd0xndGhZdW51eHBqQVYyQ3VZYW5oUmM2WnNnbDlEMlk3Vi1LYzd2aTFnTWUwYTJGQkM2TGR1ZDJ0dnBibEJEd1p5c2s2WWh4NHpLdw?oc=5)
-
----
-
-### [Iron isn’t always the answer—ICMR-NIN study finds hormonal response may explain anaemia in pregnancy](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlpCcmwwZldyRHVUQzR3MWk3TFZqaUlzbmcyOGlpeENxWkR3UXNpZGdLbnJ3bWJVTzZfMWtoZ3g0T09yMk9vS0RpMGdYMWVRaHF2VHdyVjRBakFjSWhBYWpTaE5scUJwQm1Id2JJaU9hRnROenRpd1l3NlU3RnlFLVJTUF9pVzc4SGpIS0VsWEpVUjBIdEd4X3g5YXA2MnVUeFpQQ1liLXQzeHRsMDdDakVKX3FkNERDZ0pxbnBuSm9rMnA2UXdYcWxsSDFyNTdw0gHWAUFVX3lxTE5zbWI1M1VoaUZqXzVMa3BnUWZYa3pFSll2WldYNmM2cTVsRTRWUjBSbkxib1hMQ09pMFRodklNWm1vTTZEbUVyT0w1LXZJMm5Lem5ZVEVlb0F1WUtMcW1lNXkwOE5GekRaQkkxWm9fcHZMNmNGMFJ6OGRfcmZENW9nRklxc3JXWU93QkVhRjFmR3BRX3F1NlByaC12RUZMbVZ1bXpUSzNZRmJYWmdPa19WVDJMdDZ3aE9iQnI2cFpURktnWmlBam9VelZZVExmSUtFR2VmeUE?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlpCcmwwZldyRHVUQzR3MWk3TFZqaUlzbmcyOGlpeENxWkR3UXNpZGdLbnJ3bWJVTzZfMWtoZ3g0T09yMk9vS0RpMGdYMWVRaHF2VHdyVjRBakFjSWhBYWpTaE5scUJwQm1Id2JJaU9hRnROenRpd1l3NlU3RnlFLVJTUF9pVzc4SGpIS0VsWEpVUjBIdEd4X3g5YXA2MnVUeFpQQ1liLXQzeHRsMDdDakVKX3FkNERDZ0pxbnBuSm9rMnA2UXdYcWxsSDFyNTdw0gHWAUFVX3lxTE5zbWI1M1VoaUZqXzVMa3BnUWZYa3pFSll2WldYNmM2cTVsRTRWUjBSbkxib1hMQ09pMFRodklNWm1vTTZEbUVyT0w1LXZJMm5Lem5ZVEVlb0F1WUtMcW1lNXkwOE5GekRaQkkxWm9fcHZMNmNGMFJ6OGRfcmZENW9nRklxc3JXWU93QkVhRjFmR3BRX3F1NlByaC12RUZMbVZ1bXpUSzNZRmJYWmdPa19WVDJMdDZ3aE9iQnI2cFpURktnWmlBam9VelZZVExmSUtFR2VmeUE?oc=5)
 
 ---
 

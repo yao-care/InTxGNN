@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mometasone. 1 predicted indications."
 permalink: /news/mometasone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Mometasone News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Mometasone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Can a Blood Test Spot Leftover Lymphoma or Pancreatic Cancer? - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+---
 
 ### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
 
@@ -522,16 +532,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxO
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
-
----
-
-### [Ascending Colon High-Grade B-cell Lymphoma Presenting as Ileocolic Intussusception in an Elderly Man](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
 
 ---
 

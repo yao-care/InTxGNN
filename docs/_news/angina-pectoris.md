@@ -3,9 +3,9 @@ layout: default
 title: "chest pain (angina pectoris) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chest pain (angina pectoris). 3 articles, 1 related drugs."
+description: "Health news about chest pain (angina pectoris). 5 articles, 1 related drugs."
 permalink: /news/angina-pectoris/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # chest pain (angina pectoris) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about chest pain (angina pectoris)?">
-<strong>chest pain (angina pectoris)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>chest pain (angina pectoris)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “chest pain” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Late Recoarctation of the Aorta Presenting With Severe Hypertension and Chest Pain in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
+
+---
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [Molly Ringworm, Chest Pain (18th anniversary), Puppy Mill, Pain God, Imminent End | Brushy Street Commons | Music - The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkhWXzRPYV9wOEFIV09EbFNMTVNPNjF4SFdvVl9TaXhLNjhmTGtiQ3NEcUtfU2hBV3FlYVZVVXpmSEJxYWxxY0dEZ3RkWmdHM05QOVZodW5TLXBSbGhOb3JscnBqVTR2dlREZXdtMzR2czM0dHEtNkF3SGJzbnNoVjNwWXl3V19EakVINWp6LVctdkd1b0Y2cVhVUVNraVRReElwbC03M3B6alBXWHhwXzFuRHVMMlhWd1lCNzJXT1QtUE00SVE?oc=5)
 

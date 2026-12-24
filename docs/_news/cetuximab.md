@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (42)
+
+### [Machine learning offers modest gains in predicting colorectal cancer screening](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEROWkF3eDl0NGYxZTNCakxhYmJqVFJYVW5PZGJjeVB0LUtNYldNMG90dHlhY3FGUE9YdzM4TDhjcFhJY1Nxc1h0S09kLUllQ1JzeU1iZDhDa19ZeVRaX0tJV3NCdWdKa1F3aXhOSlRCZWZXMnF4dldtMHd4NjZHZGtTZ2RoRERTQ0pWMzJXRVQ2M3M3NEVldVJfeUQ2UV9FTjZTQjdmQWlXRHYyUFRDZm80UjdWbzRpdnp3Y0dPOWgtTFV6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEROWkF3eDl0NGYxZTNCakxhYmJqVFJYVW5PZGJjeVB0LUtNYldNMG90dHlhY3FGUE9YdzM4TDhjcFhJY1Nxc1h0S09kLUllQ1JzeU1iZDhDa19ZeVRaX0tJV3NCdWdKa1F3aXhOSlRCZWZXMnF4dldtMHd4NjZHZGtTZ2RoRERTQ0pWMzJXRVQ2M3M3NEVldVJfeUQ2UV9FTjZTQjdmQWlXRHYyUFRDZm80UjdWbzRpdnp3Y0dPOWgtTFV6?oc=5)
+
+---
+
+### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+---
+
+### [Colorectal Cancer: Act Early, At Any Age - Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBtUlFrSDQ0TXVFUHZvY0E0QWVSWWF2OUpQemY3ZDFNTUt6U29XdTRrMWxKVFJaRzdzR1pRMWI0eEY4SkZOZ2RKNDVuZEtadkFzeXJ6emxQcm16NnN2WnIzUkdaY3JHbkswX0JjVWhmOXVxMEdM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBtUlFrSDQ0TXVFUHZvY0E0QWVSWWF2OUpQemY3ZDFNTUt6U29XdTRrMWxKVFJaRzdzR1pRMWI0eEY4SkZOZ2RKNDVuZEtadkFzeXJ6emxQcm16NnN2WnIzUkdaY3JHbkswX0JjVWhmOXVxMEdM?oc=5)
+
+---
+
+### [Colorectal cancer in young adults: Oncologist shares 6 warning signs, risk factors and prevention tips | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX05GYTBRWGtBWnBrRE5IMTdXS0tRUGFaUXhPc3VRdnVnYzdJbmNnYmVJTnBoOWx6UElvalRDZFR0b1BZZUVaaE9rUjF2V2ptM1Bnb0JRSEJRM09xSzR3ZV8xRHd4MUUwU3pKOW1wOTZoVlF3Y3NFQ3BoN0dlVE9CNHlXQTV1bW1FWC12R0N5T0pfZ2diNHVyTVZhN24zdWlMQVBtVHE1QVJEb2wxR3JYem1CX055Y0p3SWVhdXpHTjNNRjcwTkJYengzbUNXcnFPWFdtR0ZMQnV0YWR6am9QcnluUE1UeGpmanpBbjZwMUtEWlc3cWFRR1pFcnUzZ9IBgwJBVV95cUxPNTNRaFZtZWdMUzk3MFBpVUhjVEcyMlpjRHk4dHFlSV9PVDlwT1NNRVVmZTRQVEFuZkhzQkVBb2hpZlUzd200T19iRHVWZjZtd1BQNG1VbmJtUFgtZml1TDZVcUI4NkdRRlNJR2k4a0pBbjZPcmVpRlp1NzdpOUJDakUzUjBjMUQ1VkhvaTJRdFdYTnp0aDBxQTVwU2FnT0NESmhmb0JvamhwcU90dUVoVTFDZHhfZWNxX2RvQ3owMVFUVHU4N04xVW01SmhFY3Jzbm9lQVh6ZVdzbV9LeWJQNU83Nzc0dGZHbDNaN2JuVm4zbi1iM3VOVzBWNzNUWUVFQm9R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX05GYTBRWGtBWnBrRE5IMTdXS0tRUGFaUXhPc3VRdnVnYzdJbmNnYmVJTnBoOWx6UElvalRDZFR0b1BZZUVaaE9rUjF2V2ptM1Bnb0JRSEJRM09xSzR3ZV8xRHd4MUUwU3pKOW1wOTZoVlF3Y3NFQ3BoN0dlVE9CNHlXQTV1bW1FWC12R0N5T0pfZ2diNHVyTVZhN24zdWlMQVBtVHE1QVJEb2wxR3JYem1CX055Y0p3SWVhdXpHTjNNRjcwTkJYengzbUNXcnFPWFdtR0ZMQnV0YWR6am9QcnluUE1UeGpmanpBbjZwMUtEWlc3cWFRR1pFcnUzZ9IBgwJBVV95cUxPNTNRaFZtZWdMUzk3MFBpVUhjVEcyMlpjRHk4dHFlSV9PVDlwT1NNRVVmZTRQVEFuZkhzQkVBb2hpZlUzd200T19iRHVWZjZtd1BQNG1VbmJtUFgtZml1TDZVcUI4NkdRRlNJR2k4a0pBbjZPcmVpRlp1NzdpOUJDakUzUjBjMUQ1VkhvaTJRdFdYTnp0aDBxQTVwU2FnT0NESmhmb0JvamhwcU90dUVoVTFDZHhfZWNxX2RvQ3owMVFUVHU4N04xVW01SmhFY3Jzbm9lQVh6ZVdzbV9LeWJQNU83Nzc0dGZHbDNaN2JuVm4zbi1iM3VOVzBWNzNUWUVFQm9R?oc=5)
+
+---
 
 ### [OrigAMI-1: Amivantamab in RAS/BRAF Wild-Type Metastatic Colorectal Cancer](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
 

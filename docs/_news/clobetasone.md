@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Clobetasone News
@@ -27,14 +27,14 @@ This page combines the AI-predicted indications for Clobetasone with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">primary cutaneous T-cell lymphoma<span class="indication-tag">📰 mycosis fungoides</span></li>
+<li>primary cutaneous T-cell lymphoma</li>
 <li>Sezary syndrome</li>
 <li class="indication-matched">primary cutaneous B-cell lymphoma<span class="indication-tag">📰 lymphoma</span></li>
 <li>granulomatous slack skin disease</li>
 <li>Crohn's colitis</li>
 <li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 adrenal insufficiency</span></li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
-<li>nephrotic syndrome</li>
+<li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>cystic teratoma</li>
 <li>spinal cord dermoid cyst</li>
 </ul></li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Clobetasone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Can a Blood Test Spot Leftover Lymphoma or Pancreatic Cancer? - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+---
+
+### [Ancestry Influences Genetic Risk in Nephrotic Syndrome](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
+
+---
 
 ### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
 
@@ -101,6 +121,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [MarketBeat](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEl2cVF6Rno2aWdsQ3c3anNBTVNvWHViN1Q1ZjJuX04yaUFrNlBzRW00akRlMFNZdEYtTFdhc05QNkNMRVZuMFpNR2F4b09TMU53a0tTeHJGSGlZSVJnQlhST1JIYnlEV1U0MHNvVXk0RzhTLWRqSTFnQlFpNFlud3FYNWNOc2Y1NVJta3Y0WVlmdzlqUGkwdmZMSm95cTZKbG1iNDhsYkNjbk04LVBvQk1DT0RlWmV1YlZISFktZE9CVTg5UlgxN2FXWjlRbnc3YXNV?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
+
+---
+
+### [Adrenal insufficiency due to painkiller abuse.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
 
 ---
 
@@ -281,6 +311,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZT0hyUGxpSn
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVN
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
-
----
-
-### [City of Hope Vaccine Boosts CAR T Cells in Lymphoma Patients, Study Finds - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
-
----
-
-### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">mycosis fungoides</span>
-
-<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
-
----
-
-### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
-
----
-
-### [Ascending Colon High-Grade B-cell Lymphoma Presenting as Ileocolic Intussusception in an Elderly Man](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
 
 ---
 

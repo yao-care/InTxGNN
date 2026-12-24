@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li>necrobiosis lipoidica</li>
-<li>nephrotic syndrome</li>
+<li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>iris disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Ancestry Influences Genetic Risk in Nephrotic Syndrome](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
+
+---
+
+### [Adrenal insufficiency due to painkiller abuse.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 
@@ -61,6 +81,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
 
 ---
 

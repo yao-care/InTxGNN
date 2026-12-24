@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>40 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (40)
+
+### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+---
+
+### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+---
+
+### [From Engineer to Luxury Lingerie Founder While Battling Glaucoma | Taquiela Wright on Passion & Faith - FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FsVkJlcVIxdnhONnVCTmxXbmxfRHFuSVp1Q0ZYRjdWaFRzSjlHa2pEajVJOG1UVUZNOTRhTDJPY1A3WTdDWjgzUnVlYjl0SVF5Nmp2MmdyM3RMRkFnUE9BSDJhU01uODBRMVFkM3B3Nml6d0VQenhhQ3ZPSmFHRmhqOHVocWQ3b3pBQ2M3Q2U?oc=5)
+
+---
+
+### [Bausch + Lomb (NYSE:BLCO) Wins FDA Clearance for a Glaucoma Laser and Sharpens Its Vision - Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+---
+
+### [2026 glaucoma highlights: Top expert videos and stories - Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
+
+### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
+
+---
+
+### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+---
 
 ### [Woman with hypertension and eye pressure near Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5XS2lnU0Y1R3J3OHFHWDA3NXJZWDJyUVR2M0d5WGRQeHp2NVU0TU9CYW5aT1YzUFYyR2dyYU9DUUZsQkV5am0xOFppRGZ5SS11LU9BZEZUNjRqN0tSSGZDdmx3eDlSSElzdmJNOEdFUVB4aUNCcERCZkFBaEdXYnE0Vk53Zm1JRGJueUpfS013Z3AwV1J1elRZU3dCaktBLUtJejhHR0tWSVg0T3BUVHZfbnpKblAxWVE0eDZIVC1zY00yNUpidy1ndnF4cm8?oc=5)
 
@@ -82,6 +152,16 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZk
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
 
 ---
 

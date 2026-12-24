@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idoxuridine. 10 predicted indications."
 permalink: /news/idoxuridine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Idoxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Idoxuridine?">
-<strong>Idoxuridine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Idoxuridine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <p><a href="{{ '/drugs/idoxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Genital Herpes Treatment Market to Reach US$2.01 Billion by 2035](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">genital herpes</span>
+
+<span class="news-basis">Link: “genital herpes” → predicted indication “herpetic vulvovaginitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+---
+
+### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+---
 
 ### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 40 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 48 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (40)
+## Related News (48)
+
+### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+2026-12-24
+
+Source: [Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+---
+
+### [What’s New in Heart Failure: Trial Highlights From the 2026 AHA Scientific Sessions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSTBHdEdyOVFnUE5BV2djSWdFdWxRa2NGQzlfUlhCLTdidkdwcXlzdVh5T0Z2Y0k0bW1YOFpDV3k4NkFUZGswSEM1NXJfYm1uWWw1WlJnRlJtamN3NjI2TzRfcURDbXgzcmdlMlJpVXlucFRaRGRrdWhteGt6RTh0M0s0NjhtMlVyTlVwV2Z4NkxrTmppZmJ1TnRpQ3N5RzRrZGRfcklQbFVQRERZVHFUUnlBbS1FRFRiMl9rUUJncXc4RkJibGdaSktLV2hEQy1oQkE?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSTBHdEdyOVFnUE5BV2djSWdFdWxRa2NGQzlfUlhCLTdidkdwcXlzdVh5T0Z2Y0k0bW1YOFpDV3k4NkFUZGswSEM1NXJfYm1uWWw1WlJnRlJtamN3NjI2TzRfcURDbXgzcmdlMlJpVXlucFRaRGRrdWhteGt6RTh0M0s0NjhtMlVyTlVwV2Z4NkxrTmppZmJ1TnRpQ3N5RzRrZGRfcklQbFVQRERZVHFUUnlBbS1FRFRiMl9rUUJncXc4RkJibGdaSktLV2hEQy1oQkE?oc=5)
+
+---
+
+### [Boston City Councilor Henry Santana announces heart failure diagnosis after extended hospitalization over the summer - The Boston Globe](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnVZeS1qUXgxQXJqcldSVmQ0MUh5V2xjTFFaeE96VFVpOEFCRklVeXo1eTM4N053M2Z2aTV3SGpLa1hLV3gtdU50bmV4N2ZlX3ZvR3JQZEVrYjZlZHhQSE81bE5OSlQzOGUxT3VMVUxyUExxSGpia1ZDQnVJNFJBZWY0TFRyMk1xWW80YzA2R3N3aHNETVlmX0xTSlRrVzFHV0pKb05fZkQ?oc=5)
+
+2026-12-23
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnVZeS1qUXgxQXJqcldSVmQ0MUh5V2xjTFFaeE96VFVpOEFCRklVeXo1eTM4N053M2Z2aTV3SGpLa1hLV3gtdU50bmV4N2ZlX3ZvR3JQZEVrYjZlZHhQSE81bE5OSlQzOGUxT3VMVUxyUExxSGpia1ZDQnVJNFJBZWY0TFRyMk1xWW80YzA2R3N3aHNETVlmX0xTSlRrVzFHV0pKb05fZkQ?oc=5)
+
+---
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
+
+### [Early Heart Failure Signs Often Mistaken for Aging - Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
+
+2026-12-22
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
+
+---
+
+### [Dear Doctor: My heart failure medication is causing extreme constipation — can anything help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
+
+2026-12-22
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
+
+---
+
+### [The Global Congestive Heart Failure Treatment Devices Market](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+---
+
+### [Vitamin D Deficiency Linked to Poor Sleep in Hospitalized Heart Failure Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+---
 
 ### [Cardiac troponins in patients with acute heart failure: Clinical characteristics and outcomes](https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZVo0VDVQVzN3WVFGRkNuSjFsZkhra3dyQUZRUS1lMjI2SzhHYWx5YVVjUVA5TlJVaUd4aDdQQ2FwYzZHTGlIRWYtZW5yQVpWZTRYSktXLWtCUHhkN185MV90V1BzVXlISHhNbGhtQUxScWdNbjR1YW5KVlhTQQ?oc=5)
 

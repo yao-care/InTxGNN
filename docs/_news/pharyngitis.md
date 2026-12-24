@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 4 articles, 20 related drugs."
+description: "Health news about sore throat (pharyngitis). 5 articles, 20 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>4 news articles</strong> and 20 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>5 news articles</strong> and 20 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,15 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Honey for Pediatric Cough: Evidence Beyond Tradition](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+2026-12-22
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 

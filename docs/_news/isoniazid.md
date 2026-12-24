@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoniazid. 1 predicted indications."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Isoniazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
+
+---
+
+### [Nigeria Expands AI-Powered Tuberculosis Screening To Improve Early Detection](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUd0TWxsb0c5aVZhOTRmeFN2RElaVGsyZEZsNDdIa3pIWUlsX2lsSEY5V2lUWGJHSUE5cHZIcEFWbGlsMUtvWWVQcHF2cy1XeVBuemJOa21FbFF3eEFWSU5McWNJNXJyLUJVUFFKU1VaRHBPc3BpNG9nYU9YUEs4QXA1bGJmcE1DZ19jOEN2SHFjYmlqVWJBT08zRUU?oc=5)
+
+---
 
 ### [Antibiotic used for tuberculosis and leprosy in ‘limited supply’, DHSC announces - The Pharmacist](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTUVSYm5NcjdBSUlnV01nU1VaMXJmczdjempOT1FObElZRmFlczBFazBfNWQtOGRjVW5sSkJpVjFuZHdObDk2NTRpZG4wUW9zbWRISlRIQXY2b1dtbXdVVmtfeUFzQkJHdFR4R3dUZEJ4SE8yQWgtejFmTWZjbkhRZFRsYm0wYWhzbUdvd2E5SnBIbnNOdkczaWZwNmdheTktSVZvelEwS3c5RVhpTUotTWNtY2VYbDh5MGFsdFpmZHhtLWlKYjNXOTdyZkVobHd4czR1dFpmdUN5WGd5dWtuRw?oc=5)
 

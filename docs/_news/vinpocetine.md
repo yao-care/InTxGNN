@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 coronary artery disease</span></li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myocardial ischemia</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 <li class="indication-matched">lissencephaly<span class="indication-tag">📰 smooth brain</span></li>
 <li class="indication-matched">alexia<span class="indication-tag">📰 alexia</span></li>
@@ -39,7 +39,67 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (17)
+
+### [AVee. (Alexia) (@avee1): "Trump is not even a Republican He is a spinning hellish fire of pure evil."](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+---
+
+### [Queen Máxima and Princesses Amalia, Alexia and Ariane share one fashion detail in glamorous Christmas portrait](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [HOLA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+---
+
+### [Ada Kumru vs Alexia-Shara Iancu Prediction & Odds - Tennis - OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">alexia</span>
+
+<span class="news-basis">Link: “alexia” → predicted indication “alexia” (L5)</span>
+
+Source: [OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+---
+
+### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
+
+---
+
+### [Development of ST-Elevation Myocardial Infarction During the Recovery Phase of Exercise Stress Testing in a Patient With Established Coronary Artery Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
+
+---
+
+### [Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">myocardial ischemia</span>
+
+<span class="news-basis">Link: “myocardial ischemia” → predicted indication “myocardial ischemia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mX1lnZ3ZQOElSOHg0NHhXZW93RlNncmtXOFo4d0FXaGJ4dnZKZmpRM0NMblhMQzFlX3dBTS1yM0JKTkdJaXM3a1hONUU5WGZIWWg2V0RGMHNCUExvNXNz?oc=5)
+
+---
 
 ### [Many of the Cheekz Burgers employees are happy about the restaurant\'s relocation to Sandusky\'s western edge. This would include (from left) Lexi Jordan, Erica Hosko, Alexia Hunter, Jaden Mira-Bick and Ashley Fugitt. - Sandusky Register](https://news.google.com/rss/articles/CBMibEFVX3lxTE85aDdNVmJNTGY3Tl9lM25yeUdNRlB2RkVyX2RkQnR5R1p3aTNxWnF6Nm5VOGJXeWZrUmlyNC1XY3RkYjA5RnRhSUNrYnNraWVxZEp2VHBWX3pDZFk5TXgyamJIeXpxaUt5YWNhbw?oc=5)
 

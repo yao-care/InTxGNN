@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methoxsalen. 8 predicted indications."
 permalink: /news/methoxsalen/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Methoxsalen News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Methoxsalen with the latest 
 </div>
 
 ## Related News (50)
+
+### [Can a Blood Test Spot Leftover Lymphoma or Pancreatic Cancer? - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+---
 
 ### [Mohamad Mohty: Rewriting the Future of Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYXBTVk5iUWNHdXhJN3UzRTRNNGVsT1Q5Mkh5NlBzLXRhOHMwYnZhdjZWRUdmUFdrZ0JwcWxUQk1WMktQd201OTM0am5yT3R4MWpHM2pSUjJBbTdnY0tOeHl6VUhaZHpESkww?oc=5)
 
@@ -529,16 +539,6 @@ Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHND
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWctemhTZTNLT0JUc0gzSTQybVhKTUtRRG02eUlZclJ6RU0yeWZ1czUtRTl0dEdZV01aOTdNWnBZNkM4V0FPa3ozZkllblBDdl9WdHd1dTZsanE4eFZNcHNJdXBHSzNKMjJjMGtMd29ZVm0tYTlScE5IS0NZaDRpd0RvcEFWSjFuc3FXODBXenFrWkxmZmczb2ktSGEyQnhUSVJCUExlT0cwTUliLWdlblRGS3dNVlpQWXFEd2I2cXlhR2gzQk5XTnA0ZTcwemktcXp6UlZ3?oc=5)
-
----
-
-### [Gastric Lymphoma Found During Follow-Up of Localized AL Amyloidosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
-
-2026-12-12 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa05lODdOWkp2b05pYVhmeFNtQWRDQXFTOXBiLXdFNGVuWU5ybkxqUUdnOV9ROVR1TzZyc2hmZUZJWjN5WmlhN3dPclBpWjlDaVQtNDUyNlJkeXdVNm5LdGZ3RklJYVI2SV9UTG9XaG9NSm1YOUp6Zjl3QXQzeXJlYTMyLXV2azhjRmxsdWJpZTlYTXd5Z3Bv?oc=5)
 
 ---
 

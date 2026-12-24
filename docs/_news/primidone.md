@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primidone. 3 predicted indications."
 permalink: /news/primidone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Primidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Primidone?">
-<strong>Primidone</strong> currently has <strong>19 news articles</strong>, with 3 predicted indications.
+<strong>Primidone</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <p><a href="{{ '/drugs/primidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Boy's Missing Tears Went Unreported Until Seizures and Darkening Skin Exposed Rare Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+---
+
+### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 
@@ -44,6 +64,16 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
+
+---
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">seizures</span>
+
+<span class="news-basis">Link: “seizures” → original (approved) indication</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
 
 ---
 
@@ -67,6 +97,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNz
 
 ---
 
+### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+---
+
 ### [Accepting the ‘Suicide Disease’ with love and hope - Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUxfRWczRUpYaDEwVkMxWWhmQW1ONnRkUjh6a0RRelB0YXdpTUNDQVhoTGlTWXIzUmp5QjktSWFBOU5FODZJU09BSVZMbXpZN2JvTnFxVElFWmZZUk81SldORmhVSEFVMGNRYWNoSll4LVB6LUJjakJfZXZWaUNaM005X1l5QQ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">suicide disease</span>
@@ -77,13 +117,13 @@ Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMih
 
 ---
 
-### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5)
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">suicide disease</span>
 
 <span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
 
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5) · [12News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbm5lYlFQWjJKY005blV3QVRUN3NHR3MzNXhLZzJwaXBIZEszMXlBZnFEZGwyRXVpTl94YURCY2ZjMkVRR2drNnRzZVFpZVh5SnlnRDYzN0JhaTBrdExCdzJCVUZMd0JPSEh5U3BKaG9nT0Fjb1hmc3Q1SGRzLW4zbVFsUlp3MkRhNFRSdExMb1JHdVZmZlhWaV81Nm9WbmRlWUdTa2ZMeExqb3pfRWNtU0R5TzJWdGE2S0JNdjdlVTFfaEpIU3RUZGctUnh3R3dWRVczaTF2N1NYNmkyQV9ISXVHTDZQVkc2NlRHVlJoYWNxZw?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFdpVXlkNlZhT0VhOUFpV0pwN2U3LTFvd2wwSWdPSlp1ZkVlZ3BGTFZqZzJqWDhUdUNWUEYxWjk5cU1VSzhHWVhqZnIyVEt6aU0xZ1pDSEthekh0VlMwbzhFTWFaRUtnNmJQVGRUaWFLYzZZb0NGNVYtblVHMVBRQmZhLXdQRVlURGc?oc=5)
+Source: [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
 
 ---
 

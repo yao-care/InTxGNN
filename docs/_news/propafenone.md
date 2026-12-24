@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (22)
+
+### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
+
+---
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+---
 
 ### [Starting Anticoagulation in AFib: Stroke Scores and Modifiable Bleeding Risk - Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
 
@@ -60,6 +80,16 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95c
 
 ---
 
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">angina</span> <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
 ### [AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">atrial fibrillation</span>
@@ -70,6 +100,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 
 ---
 
+### [77-year-old man with ventricular tachycardia transported, Dearborn MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+---
+
 ### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
 
 2026-12-19 <span class="news-indication-tag">atrial fibrillation</span>
@@ -77,6 +117,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pemt4SEZyd1liWGZsWERyY2VzUTlhYnJJSTVrX0JNXzR4RE5IT2w2MC0yNnAwRE5pVGlSMnVEOU1faXRRM0pqMHNiQzFRRGxuMFRVMXhPNTFISm4yWXI0MS1tT0JvQXc4WGdN?oc=5)
+
+---
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 ---
 
@@ -107,6 +157,16 @@ Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxP
 <span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
 
 Source: [McGill University Health Centre](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaURxaEVIaUUwTE1MMk5HRTNKVVBOQzIxR2MzVGlJLUxoWDRNVnViazdXalBuT1NCNHFIQ3NUQk43R25MejdST3hJSU95MXVOWEFlX2dZMzJDMVlzQUtOSm1BN1F4aXhka3IyeGY3eWhCMzVlZXpsSTNmcnhxSVVLN18wYVp1YUlYSVBiRXNDSDQ5NHNHN2tQNmRPT3BmanVDakYw?oc=5)
+
+---
+
+### [Field Medical Enrolls First Patient in VERITAS Scar VT Pivotal Study of FieldForce™ Pulsed Field Ablation System for Ventricular Tachycardia - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
 
 ---
 

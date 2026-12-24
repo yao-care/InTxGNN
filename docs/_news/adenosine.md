@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Adenosine. 1 predicted indications."
 permalink: /news/adenosine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Adenosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Adenosine?">
-<strong>Adenosine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Adenosine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Adenosine with the latest he
 <p><a href="{{ '/drugs/adenosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [77-year-old man with ventricular tachycardia transported, Dearborn MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanV1RVdoNml3VWs3UmdRS1AxalNGVjcwZG1BUmszSFZZLVBZM2NaOUxKaEYyZXBkbk9kSEdtYlB6ampPWlIxWmY0dmEyYUM4ek5rQS1VOXhTYUtwRlU0TDRfSGdtNXNMZEtMbTdldmlDNVBZNXFSbFhtTVRHc1NKNEppYnAzS200NXNSSnppSm05Q2Z3S0NwMmg3eGdvTWJRWElNRlRoR1o1NTBZUFQ5N1padERfU19pNXVLcGZMWktYbFlkM2Z1aHFn?oc=5)
+
+---
 
 ### [Extreme cold to treat complex ventricular tachycardia at the MUHC - McGill University Health Centre](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaURxaEVIaUUwTE1MMk5HRTNKVVBOQzIxR2MzVGlJLUxoWDRNVnViazdXalBuT1NCNHFIQ3NUQk43R25MejdST3hJSU95MXVOWEFlX2dZMzJDMVlzQUtOSm1BN1F4aXhka3IyeGY3eWhCMzVlZXpsSTNmcnhxSVVLN18wYVp1YUlYSVBiRXNDSDQ5NHNHN2tQNmRPT3BmanVDakYw?oc=5)
 
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Adenosine with the latest he
 <span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
 
 Source: [McGill University Health Centre](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaURxaEVIaUUwTE1MMk5HRTNKVVBOQzIxR2MzVGlJLUxoWDRNVnViazdXalBuT1NCNHFIQ3NUQk43R25MejdST3hJSU95MXVOWEFlX2dZMzJDMVlzQUtOSm1BN1F4aXhka3IyeGY3eWhCMzVlZXpsSTNmcnhxSVVLN18wYVp1YUlYSVBiRXNDSDQ5NHNHN2tQNmRPT3BmanVDakYw?oc=5)
+
+---
+
+### [Field Medical Enrolls First Patient in VERITAS Scar VT Pivotal Study of FieldForce™ Pulsed Field Ablation System for Ventricular Tachycardia - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
 
 ---
 

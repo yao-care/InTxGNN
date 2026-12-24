@@ -3,9 +3,9 @@ layout: default
 title: "alexia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alexia. 8 articles, 1 related drugs."
+description: "Health news about alexia. 11 articles, 1 related drugs."
 permalink: /news/alexia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # alexia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about alexia?">
-<strong>alexia</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>alexia</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “alexia” and lists th
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [AVee. (Alexia) (@avee1): "Trump is not even a Republican He is a spinning hellish fire of pure evil."](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+2026-12-23
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
+
+---
+
+### [Queen Máxima and Princesses Amalia, Alexia and Ariane share one fashion detail in glamorous Christmas portrait](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+2026-12-23
+
+Source: [HOLA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQckVPSVFIVUFXUTFjVWQ1WDZXc1htRHZXdy1ob3JWdnZSN2JhM1MyUjI3Y3ZCejRBb0R0bVhtN29xanM3UWNwVG54THpiQ3QtczhEQUhTUjNvU1U4QWxsdXBXOEJVLVlpOTRJRDRlRFRmZ0d2am9vSmY5aXAzWi1xWENVTU5uMWU4aTlCQTVfeXp3ZzcxeDgzQnl6Q0VBODJTYUxNWGxyN0dOTW5UOUItNnB1NE1WLVdrWUxjRQ?oc=5)
+
+---
+
+### [Ada Kumru vs Alexia-Shara Iancu Prediction & Odds - Tennis - OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+2026-12-23
+
+Source: [OG Prediction Markets](https://news.google.com/rss/articles/CBMie0FVX3lxTE52UHlrTm9RZWpubzhRRG9WWEl2UldkcUhYQzBJazZlYjdqeTNSQlQxOWU5eUkzMEZ5VlNLWDhESDltdzFyd05mUXAyaWNXWnJIcTI3ZUdmU040TnhwdzBEYXltY2NJRmEzaFQzNVRjdTBMN2s4dmFwN3Azdw?oc=5)
+
+---
 
 ### [Many of the Cheekz Burgers employees are happy about the restaurant\'s relocation to Sandusky\'s western edge. This would include (from left) Lexi Jordan, Erica Hosko, Alexia Hunter, Jaden Mira-Bick and Ashley Fugitt. - Sandusky Register](https://news.google.com/rss/articles/CBMibEFVX3lxTE85aDdNVmJNTGY3Tl9lM25yeUdNRlB2RkVyX2RkQnR5R1p3aTNxWnF6Nm5VOGJXeWZrUmlyNC1XY3RkYjA5RnRhSUNrYnNraWVxZEp2VHBWX3pDZFk5TXgyamJIeXpxaUt5YWNhbw?oc=5)
 

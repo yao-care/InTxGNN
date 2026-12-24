@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li>atopic eczema</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>dermatitis, atopic</li>
-<li>polyp of vocal cord</li>
+<li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 vocal cord polyp</span></li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Mika Nakashima Pauses Singing Activities After Vocal Cord Polyp Diagnosis, Hopes to Return for Upcoming Festival - 玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
+
+2026-12-22 <span class="news-indication-tag">vocal cord polyp</span>
+
+<span class="news-basis">Link: “vocal cord polyp” → predicted indication “polyp of vocal cord” (L5)</span>
+
+Source: [玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
+
+---
 
 ### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
 

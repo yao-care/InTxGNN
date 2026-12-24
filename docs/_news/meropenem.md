@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+---
 
 ### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
 
@@ -71,6 +81,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1
 
 ---
 
+### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+---
+
 ### [Inside URI's tick lab lyme disease](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUFiZ2V2NmhiSkswNmF4cUtob1htZ29iVm9MR1JxME1FQmFiWjdrLXBsV3Mwa2luMVR1cWt2aFY2bWczM2NGQ0FzWGV4MU9MYnR0UG9Qem9sTUR0Z3ZlUGdKZ21SVkFGU19BNlFuWC13NHp0QU01cHc3OXdKT250Q1NiZ0htdGZ5Mkd2Tkl2WTdLY2xySHRsTHoxV1gxUQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">lyme disease</span>
@@ -98,6 +118,16 @@ Source: [The Trek](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12Wkpr
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRi1rQWE4S3pORDFMbGJqOGZXZUR5Q0J4b2JjSFJabm9Nd0ZLMzR3VlNDMWZ0QkNLeFdFZmdyemlReTdzOEFEVENYRm13VnZxLTVDZUJGX21TVWZ4dXg1ZHA2ajFIc19kRGNnejlpWTQ3Wk82czFHb0V2WWs3eFJYODVXSWlXYnQyTkxzSktYcmNJOXhZeEFZ?oc=5)
+
+---
+
+### [Interpretation notes for the provisional data on diagnoses of syphilis and gonorrhoea in England](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTmxvcjhsTnBuWk01U3hrMkdjNkdUMjJMQUM5T3RVSHRJRmNQQ1BPaDYxUVMxM1luQ3c5WmpINzJ4SkY1OC1fel9XZ3VQZzJWeTd1Z1RFMHhpVHZxOXZ6dnR6UVBiSVQ5NFVHNG1xTDN1NlFwZVRIX19fZWlxSjZkMk0xc1dwOVlZZkZIU0lCaHNKRnluaTZqdDJma00xQTRYZWxIYTZvS1hVREViOE9oS2FpMGFrdXdfRUtLZnRmc05vQlpNUDRaUmJ3dUx0RlFGVXp0T0RFQThVTXk0VFpvT2RMVExaR1owY3JJM2cwRFhyclhYSlIyYjVaSElWeWRLU0JmaWNiaHFwU2V6TWx6WmhhOEFzV3dZMjFMTVc0SDVySGQ5NENONw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTmxvcjhsTnBuWk01U3hrMkdjNkdUMjJMQUM5T3RVSHRJRmNQQ1BPaDYxUVMxM1luQ3c5WmpINzJ4SkY1OC1fel9XZ3VQZzJWeTd1Z1RFMHhpVHZxOXZ6dnR6UVBiSVQ5NFVHNG1xTDN1NlFwZVRIX19fZWlxSjZkMk0xc1dwOVlZZkZIU0lCaHNKRnluaTZqdDJma00xQTRYZWxIYTZvS1hVREViOE9oS2FpMGFrdXdfRUtLZnRmc05vQlpNUDRaUmJ3dUx0RlFGVXp0T0RFQThVTXk0VFpvT2RMVExaR1owY3JJM2cwRFhyclhYSlIyYjVaSElWeWRLU0JmaWNiaHFwU2V6TWx6WmhhOEFzV3dZMjFMTVc0SDVySGQ5NENONw?oc=5)
 
 ---
 

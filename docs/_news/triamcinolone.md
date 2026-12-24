@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Triamcinolone. 8 predicted indications."
 permalink: /news/triamcinolone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-23
 ---
 
 # Triamcinolone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Triamcinolone?">
-<strong>Triamcinolone</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Triamcinolone</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Triamcinolone with the lates
 <p><a href="{{ '/drugs/triamcinolone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Adrenal insufficiency due to painkiller abuse.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
 
 ### [Adrenal Insufficiency: Prednisolone Switch Tied to Benefits](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2RISEhmcUpnNDg0dnl1RHpOaFQ2eU1fNVdWX3hQQ3I5ZmpCdkMyT01qem5adTVVWjBGZTR3WWxvSVF0VFRhWVAyNzRKdXVUT01qRFN1RXNzNWxLTnN2M2ZSRlNhdG44eGR2VmhlNk9HRDhkVU83aFVFUk5aZ3hzeFphVE8xQjlJMkgzUnlFTWF3QVpYdXBPd2RtU1hIMzVGdnBfWE5lZDhBTUU?oc=5)
 

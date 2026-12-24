@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
 
 ### [NADA India teaches schoolchildren the difference between doping and substance abuse at KIYG](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Vanguard News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDV
 
 ---
 
+### [Why is the diagnosis of porphyria for George III disputed by some medical experts?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
+
+---
+
 ### [Ward 44 takes stand against drug abuse through church music festival](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEstOXRlZTRWZWljVGVvUzR0V3NYRnFNcHJSeXRxNG5QWXJFR0o1ZUZUM1Nqc245UnlRN1A4c3dLSms5N3ZmT3l2VWozMG4xUWRTTWNtaE03OVllQ05CcUlOdURKcmZYUS0tTkMzWnRJVG5ON04xMl9wNGd6eS1iak9nY1FEdlhsSEdscXFPcmZqeHdGMUMwbVZPU2pkTWwxQ3c?oc=5)
 
 2026-12-21 <span class="news-indication-tag">drug abuse</span>
@@ -87,6 +97,16 @@ Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEst
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnV1Zk16QUV5cVRiSHFsWjdJdmNuZkZtdk5YMTlSMEt1RVZ3Tm10Q0h3NE84NU1DMDRRYVJHNXhsdFZKQ3lqVmNSRWJWbmVpQXRNN29aTmY2alNWQjBaTXFpbG9saW9DTVhnbVNRSDNCbF8ySl95VkdtR0M3U25FMW1qVXg0R1RwR1c3UlFEZ2xIUQ?oc=5)
+
+---
+
+### [On our anniversary, I’m grateful for my partner’s tender care - Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUExRDJLekNPcjVVenRSNW9yLWlFc2ZWM0l2X1Zvak8tSWdLZ3RhZkd3aFdYSDAxX0tVZktNYi1nOGFQWGNvWjJFMEUtV3dtUUdwdUUzWEJETGl5RWFwS0d4QXNienRteHM5aHZjYUZac0YtM2lJVERMdUYxV1FQOVF3?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sugar (type 2 diabetes mellitus) News"
+title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 42 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 45 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# sugar (type 2 diabetes mellitus) News
+# type 2 diabetes (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>42 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,55 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (42)
+## Related News (45)
+
+### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+---
+
+### [Rethinking Fructose Metabolism in Type 2 Diabetes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
+
+---
+
+### [A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
+
+---
+
+### [Exclusive: Indians Should Not Stop Taking Metformin For GLP-1 Drugs: Top Diabetes Doctors](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
+
+2026-12-23
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
+
+---
+
+### [A New Chapter in Type 2 Diabetes Care - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
+
+2026-12-22
+
+Source: [Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
+
+---
+
+### [Metformin no longer the first choice of diabetes treatment? What new ADA guidelines mean - The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
+
+2026-12-22
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
+
+---
 
 ### [Why people with diabetes need to think beyond blood sugar as they age - The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
 
@@ -347,30 +395,6 @@ Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ
 2026-11-24
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
-
----
-
-### [Type 2 diabetes linked to 53% higher Alzheimer’s risk in study](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
-
-2026-11-24
-
-Source: [Mezha.net](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
-
----
-
-### [Study reveals that type 2 Diabetes may increase the risk of Alzheimer’s disease by 53% - The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
-
-2026-11-23
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMigAJBVV95cUxNN1B5YnJlUks4WFR1R2pORVlHd0FLUjZpNjlMQkZZTnlsX01SOFAyckVMVHBhQ1VHVHFuYmdEak5pYW1LN3ptV3VOTGhrem9ueGdoWU93NXhZSXVhQVUyWmxadGJzVTI5NmcxaWN5TkhiM2p6NFJfR0dLQzBnM2tSdjlfVjNCSWpieHpIa0sydjZWempsLV9KS3FMX0ZTeC1KeWU2eXJkNnZDSjdOMDFfX3dRanpSN2tsZGpnZWRKUWtodlZFeXVGSVBrRlVZR2w4UWMtNW9Rd2VpOHBjRHVNMU5hUEE0YW5nTmp5TjQ2YnZuMnNCLWd2cFNpVUVwVjRH0gGGAkFVX3lxTE5sU0RtekpmR2lrQllUN0FMeF9MYkxvMUtCLV9MTk53UXZLazZyRjlveDZjVDBIVFhlYWJETVBiRkpoYU1uTEg4UmZVZnR5QTlvZUJNTFREaDlZcE5KUFZOQUotZTVTWm5hbmQ2T25EdThzcGN5dHRRVjF5LWktczR5Qkk1blVaSU9xTUpLSUF4X2k0NEkzbW5SRmd6S3hOVnIyY2V5TERNeFNRd2dwb0h0Q3cwN0czZVUtWGY1ajg2X1lyWldvWGw3RnRHYjdWMG1xcm81S3JHXzNYQjA4RzVtaGhiVF94R2RRTzhWRUU3Tzc4dERHRkxWazFmMWoybnhTMWpBSEE?oc=5)
-
----
-
-### [Type 2 Diabetes Linked to Increased Risk for Alzheimer Disease - Psychiatry Advisor](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFp2WktwbjZPakxHcnZiRmhWc0xCZ1REMXVMNlY2OVVBc2xxVUFFQUFjdDJobDRvZU53QkxSOWFSMlhwZ2lBdFF6WjBhOTVJb28yUFVxX1QyckRkMHQ4SW9HVHJVWnA5TUhfeFVybXdtY3BrYWlQVmtoU3l6MkxtbERBTEJBQUNGRzV4OElmVllZVzkxNEZ1anZUNVozS2g2cDdIUg?oc=5)
-
-2026-11-23
-
-Source: [Psychiatry Advisor](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFp2WktwbjZPakxHcnZiRmhWc0xCZ1REMXVMNlY2OVVBc2xxVUFFQUFjdDJobDRvZU53QkxSOWFSMlhwZ2lBdFF6WjBhOTVJb28yUFVxX1QyckRkMHQ4SW9HVHJVWnA5TUhfeFVybXdtY3BrYWlQVmtoU3l6MkxtbERBTEJBQUNGRzV4OElmVllZVzkxNEZ1anZUNVozS2g2cDdIUg?oc=5)
 
 ---
 

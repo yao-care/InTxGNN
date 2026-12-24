@@ -3,9 +3,9 @@ layout: default
 title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 12 articles, 5 related drugs."
+description: "Health news about seizures (epilepsy). 15 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # seizures (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
+<strong>seizures (epilepsy)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Boy's Missing Tears Went Unreported Until Seizures and Darkening Skin Exposed Rare Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+2026-12-23
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
+
+---
+
+### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+2026-12-21
+
+Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+---
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+---
 
 ### [A Working Notebook on Magnesium, From Eclamptic Seizures, Cardiac Arrhythmias to Chelated Capsules Used at Home - Science, Public Health Policy and the Law](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR2ljSEtSNUpyNFV3Ni1meGNzb2pTUFFScndXRFRYS2toNld2dHV6TlhuNklGRU9nVlMwMmtaR200NHVUWFBhdnh5QnMzazg5Szk2WmdTSlBicWtZd3ctcWJidWNWSXZZWXp5N3BTSlBCbUF2MGdnTm0xWGlTZXNCZGd6dnpnRmVVcXc3U1N4V1dhbkhxdGJrc0pYandXYlJSR012N0dGWVVBQmROX2I3OXJ4dGoyOFFjdzg0TDEyZEQ0X3lVTXBCLTUtSld4LU1WNXl3cU5lWHp1TkY2OEZWcUxn?oc=5)
 

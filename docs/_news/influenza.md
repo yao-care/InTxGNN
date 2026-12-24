@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about influenza. 19 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # influenza News
@@ -32,19 +32,19 @@ This page brings together the latest health news about “influenza” and lists
 
 ## Related News (19)
 
+### [Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUldBMU11WHFxSDh1R2RoVDYzOWRURXRlVFJWdFRST0J4TVlUY3Baa1ZFdko0TDd6cDZGUDVaLXZnS3JER0FUV19uQUZ5T2F6Q0g5LUFiUWNFak9fOXVF?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUldBMU11WHFxSDh1R2RoVDYzOWRURXRlVFJWdFRST0J4TVlUY3Baa1ZFdko0TDd6cDZGUDVaLXZnS3JER0FUV19uQUZ5T2F6Q0g5LUFiUWNFak9fOXVF?oc=5)
+
+---
+
 ### [Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
 
 2026-12-21
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
-
----
-
-### [Social ranking may shape these monkeys’ immune response, new study suggests](https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2xyXzc0RFF3ckVnWlZITUNsWXBEUHBrSDJ3ckM0RWZSSzBBN2owa0oyRVVyNmE0dHZXQkg0elpuWWpxSmM3WVdkNV9lWUF3b0NlVXlleU1McDkyVGtYczlTR1U4VGozTUQ3ajBtQlhLaE5zMmlMT29YWEZzYVRkejNLZ0VnZjZkSGx3SERYN2lESGN6X3VtaldvVkt5QW9JTGxkMHUxaktkcW9KSFdxNDZ0RlFnek42S0E?oc=5)
-
-2026-12-21
-
-Source: [NPR](https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2xyXzc0RFF3ckVnWlZITUNsWXBEUHBrSDJ3ckM0RWZSSzBBN2owa0oyRVVyNmE0dHZXQkg0elpuWWpxSmM3WVdkNV9lWUF3b0NlVXlleU1McDkyVGtYczlTR1U4VGozTUQ3ajBtQlhLaE5zMmlMT29YWEZzYVRkejNLZ0VnZjZkSGx3SERYN2lESGN6X3VtaldvVkt5QW9JTGxkMHUxaktkcW9KSFdxNDZ0RlFnek42S0E?oc=5)
 
 ---
 

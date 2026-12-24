@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenticonazole. 4 predicted indications."
 permalink: /news/fenticonazole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
 # Fenticonazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Fenticonazole?">
-<strong>Fenticonazole</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Fenticonazole</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Fenticonazole with the lates
 <p><a href="{{ '/drugs/fenticonazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Genital Herpes Treatment Market to Reach US$2.01 Billion by 2035](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">genital herpes</span>
+
+<span class="news-basis">Link: “genital herpes” → predicted indication “herpetic vulvovaginitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+---
 
 ### [The Genital Herpes Market is Projected to Expand Rapidly, Reaching $3.15 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXVvcENqYVNxX0lILW9SSDQxSkVzUkRSNjFWUFo2UWtFeEkycTVPM2x2MUVQLWhMb3ZfTHpkbU9OdDdXQXdVNzZLa2xINXprTF9BZmMxRVJ4WEVXVHJNSWl1eXc1SEZ1VVk3QnJVUF9LX2Y1MGFRY0pmeU40Sl8xVzlObllzX1BPYW9aZzZzb2p1ZGZGSkcxWkVHZzViWkFlSm44M1BGWUUxc0k5Uk1CSEx4cXJ2N1JCcGIxRjhETmlZV29EeC1J?oc=5)
 
