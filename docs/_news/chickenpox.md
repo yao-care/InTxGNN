@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 11 articles, 1 related drugs."
+description: "Health news about chickenpox. 18 articles, 1 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>chickenpox</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (18)
+
+### [Homeowner Fatally Shoots Intruder | Fake Immigration Attorney | Chickenpox On The Rise: FL News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQelZSQzlSV2Uwb3ZjcDRDVkF0Njk1ZzhpckdhWFp3eGpjT1ZWMWpzSDg2ZVFsYkJ0elFwQUREODN6d3hGckhwOWUwNGpEM2g3ZUdzOVEtMTROcXlBc2Noa0ZCMFdTbEowSWhheWNKdUFUb3EyZmFSWU5OOGFxaGtRd0l5TnVuSWFRcktFZERQSjB5dk42X1E2UFdnQXpYOGlBN2c?oc=5)
+
+2026-12-24
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMiogFBVV95cUxQelZSQzlSV2Uwb3ZjcDRDVkF0Njk1ZzhpckdhWFp3eGpjT1ZWMWpzSDg2ZVFsYkJ0elFwQUREODN6d3hGckhwOWUwNGpEM2g3ZUdzOVEtMTROcXlBc2Noa0ZCMFdTbEowSWhheWNKdUFUb3EyZmFSWU5OOGFxaGtRd0l5TnVuSWFRcktFZERQSjB5dk42X1E2UFdnQXpYOGlBN2c?oc=5) · [Patch](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWpQM0lFdGdhZE9FcW9qRHhnemtNSmxMM0JHUTNfYl9UZjJhWXBzV1U0UzFsRVNVTTlUOW9GVHBBYnNsZkUwelh2QmlKN090RW1WZzBHVXRoTmZNdjZid0poRS1IZzB1VURReTlsQ2p6c1pRaDBQTDYzYjZMLV9mMWZfQXZhUktjWHRRTER2cU1MRzU0ZG5fZWhWdWR2aGdPdGZnSmRwdWw4dTJua01ZSndLdzBRQ2RPcVHSAdQBQVVfeXFMTzBkUnp0WTBKdTRGN1dndFdNcnhSOS0zemtWQkFQZm5SX3h0b3QwMWNRWF9SRzc3SlhlVWpGelpudk56c1B4dEhaeXpkbExNMExCYUZhcU1scnQ2bDFaM0JzOHVGZHhFaWdoRjZ5YXV4aHoxUGdQRGd1U0JnVHFzTDEtYUJ5Qi1HUVZyajBQQS1KOVB3bG9IM3dHd0ZCSENQeW52TXZZdW5GRW4xUWtENHFveDlGY3NzcDBoTUZsWlFiRGN3U094RW9QOEh6ZGVFTUtGa0w?oc=5)
+
+---
+
+### [Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5)
+
+2026-12-24
+
+Source: [Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5) · [CTV News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5)
+
+---
+
+### [Chickenpox cases in Miami-Dade rise by over 50% as Florida seeks to eliminate mandatory vaccinations in schools](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWFMcC12RzlXZkF2YTFuM1I0RVZOWlhUVWpNM2h0OS1PSWQ5VDZYRWdpOGYzUi04TFI2YWRtblg3VEJGQWRBU3ROUEw3dnNCUHZUcUVJU2ZPRDAxVEZ6QjNTbmxwVTdwRENDaFN0UHliWUN2Rks4alhITDg4TU02YzdJT1lJT2h5QkJaRGJCaVpNVDg3LXpEMkQtSHF2dlhNZ01ucmYwVWNCd3hXWEdhYVNjeW9TMXAwRVBn?oc=5)
+
+2026-12-24
+
+Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWFMcC12RzlXZkF2YTFuM1I0RVZOWlhUVWpNM2h0OS1PSWQ5VDZYRWdpOGYzUi04TFI2YWRtblg3VEJGQWRBU3ROUEw3dnNCUHZUcUVJU2ZPRDAxVEZ6QjNTbmxwVTdwRENDaFN0UHliWUN2Rks4alhITDg4TU02YzdJT1lJT2h5QkJaRGJCaVpNVDg3LXpEMkQtSHF2dlhNZ01ucmYwVWNCd3hXWEdhYVNjeW9TMXAwRVBn?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida as state seeks to roll back school vaccine requirements - ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5BajJtUGIzcDdSc3lyMVRLNFV5dWRSb3MtaEVhYWlCeVNhN0hrR2FZNXQ4OW84N3IxYzJWVldXNnFJTFVjcDNFb0RnWFBtLXMtd1YyUzRicUxKcVpaWXY0SjlQLWlLOFRwYkVFb2VkckQ4cU4yZWVBOFlkVS1NcEVUTlFRQ09hUjVaMEV0Zjd2MVI4cnpkSFdEMzJYN3JCN3pxM2x0RVJ5MVVjN3lXSmZwNmlhVHfSAc4BQVVfeXFMTUNXc3J4UElKNjNEc3NhVWJCODk5UV9BanFNVEhmOGlBQ0lyLWtmMGZyVEhhNFg5NEJwbk5idHB4MjhUUDMzMUJQRzE3TGY3X0ZWNEdVSklrRDVjT29rQzZRbnhFdVVTS3BWZnVmWFpXbmZ6Ul92Uk9haGc3V01ZSExiNGU0TTJOdVpjbFlvNW1Idlp0c2JwblQwRXFwZGZldUt1eWJaenJielN6QmZwQXVZZ1NZZVJQU0RwUGkzQ0VZdFBvNTB2cjJJRzdFY2c?oc=5)
+
+2026-12-23
+
+Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5BajJtUGIzcDdSc3lyMVRLNFV5dWRSb3MtaEVhYWlCeVNhN0hrR2FZNXQ4OW84N3IxYzJWVldXNnFJTFVjcDNFb0RnWFBtLXMtd1YyUzRicUxKcVpaWXY0SjlQLWlLOFRwYkVFb2VkckQ4cU4yZWVBOFlkVS1NcEVUTlFRQ09hUjVaMEV0Zjd2MVI4cnpkSFdEMzJYN3JCN3pxM2x0RVJ5MVVjN3lXSmZwNmlhVHfSAc4BQVVfeXFMTUNXc3J4UElKNjNEc3NhVWJCODk5UV9BanFNVEhmOGlBQ0lyLWtmMGZyVEhhNFg5NEJwbk5idHB4MjhUUDMzMUJQRzE3TGY3X0ZWNEdVSklrRDVjT29rQzZRbnhFdVVTS3BWZnVmWFpXbmZ6Ul92Uk9haGc3V01ZSExiNGU0TTJOdVpjbFlvNW1Idlp0c2JwblQwRXFwZGZldUt1eWJaenJielN6QmZwQXVZZ1NZZVJQU0RwUGkzQ0VZdFBvNTB2cjJJRzdFY2c?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjlMeF9hRU4yX0NDS3BMR3E2bmFFUVNPbVdjaXNaZjVlZlAxVG9DcEZfRk9KYWs2QWFQQlNYWEVDM21odkF0Y19PZFpsTFhnZm9vVkZHQ25ES001M2tTUGp0NEYzaTlTbXh4SFEzSlNaUUV3UGJJU3VBYjVudlZFVHVqODZKZGdOdWFkZnR5YjlvQWtZS18tUFpJOUI5eGQ1dWZhQVJYVUxILUxYOTRVR3RJVm1lOW5BUnR1MkNKeGozZw?oc=5)
+
+---
+
+### [Fort Myers residents split on Florida proposal to end school chickenpox vaccine rule as cases rise - Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHBDNlBRLWR6QjJZVXpVQ2FGeTk1dm81bjJ6bmdnY1JvMDlRN2xlQzU1M2E2SURkSzAxNXNjbXFHa2NJV2o0ZzVSbXQybkQ5RUkwVnZ2WFFERFdJbDVkSzR2UUhSX1hsWmt1V294bVVhRl9aaU8ybW5jS2NydjVIeHkwbzd6bmFHbTRpVkVtZUVObjlCYkQzTG1MWUJUeG1m?oc=5)
+
+2026-12-23
+
+Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHBDNlBRLWR6QjJZVXpVQ2FGeTk1dm81bjJ6bmdnY1JvMDlRN2xlQzU1M2E2SURkSzAxNXNjbXFHa2NJV2o0ZzVSbXQybkQ5RUkwVnZ2WFFERFdJbDVkSzR2UUhSX1hsWmt1V294bVVhRl9aaU8ybW5jS2NydjVIeHkwbzd6bmFHbTRpVkVtZUVObjlCYkQzTG1MWUJUeG1m?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
+
+2026-12-23
+
+Source: [yoursun.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
+
+---
 
 ### [Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
 
@@ -53,6 +101,14 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5
 2026-12-21
 
 Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+---
+
+### [Woman with chickenpox has grand mal seizure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
 
 ---
 

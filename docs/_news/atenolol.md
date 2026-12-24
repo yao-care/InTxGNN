@@ -39,6 +39,56 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Malout girl dies of suspected cardiac arrest in Canada - The Tribune](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYb9IBvwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYbw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYb9IBvwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYbw?oc=5)
+
+---
+
+### [Garhshankar Cong leader dies of cardiac arrest in Delhi - The Tribune](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3J6VEhhLWx4bmdLaVk2dUZqYTVabFk4bVhZWEhYWklka1NNeWstNUhoNy10U28wUUh6MkJVTXdBMXY5b0lfTFNYbFExdTVEenJwd0pROE8tRnQzZkl3S3p6WG1Ud2E4Wk83alNwdVd1cnEzb2J5c1NSOTFmSkJVQmc0VVFBSmNyc1dDQU1OM2dSR1RhSHZBSkR2Ty1OTi1WTHfSAaYBQVVfeXFMTzdCbVlZTEtGYm1yWnJiZjEybFdZTWttZTFfeElaZ2ViT2JwdDlTdklXSzBUVHZoaEhlZkRIbURDN1lvWFBiQlJsbWpLRC1QUEd6U2pOU29BOWl1WjU1TUVZZzFRamVNalpFdDZ4N2IxU2NjWjVCTnI1NE1ySHBkZWtLU1EyejdZcm1qM0pnYnZES0FFTWVpZDNqcG1kc1BnQmV5Q1dOUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3J6VEhhLWx4bmdLaVk2dUZqYTVabFk4bVhZWEhYWklka1NNeWstNUhoNy10U28wUUh6MkJVTXdBMXY5b0lfTFNYbFExdTVEenJwd0pROE8tRnQzZkl3S3p6WG1Ud2E4Wk83alNwdVd1cnEzb2J5c1NSOTFmSkJVQmc0VVFBSmNyc1dDQU1OM2dSR1RhSHZBSkR2Ty1OTi1WTHfSAaYBQVVfeXFMTzdCbVlZTEtGYm1yWnJiZjEybFdZTWttZTFfeElaZ2ViT2JwdDlTdklXSzBUVHZoaEhlZkRIbURDN1lvWFBiQlJsbWpLRC1QUEd6U2pOU29BOWl1WjU1TUVZZzFRamVNalpFdDZ4N2IxU2NjWjVCTnI1NE1ySHBkZWtLU1EyejdZcm1qM0pnYnZES0FFTWVpZDNqcG1kc1BnQmV5Q1dOUQ?oc=5)
+
+---
+
+### [Former solicitor general Mohan Parasaran passes away after cardiac arrest - Business Standard](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT1FKYmhYWTZlQU1ta2tFdW9QbHZiYkt1WFBLMVZiUWRDTG9UT0VJTldHRDc4bmlYNWIzRnlmaTdjRVUwSC1XUzlONVk2ejl1LVNvSC1GTHlHd2p5Sjg5cVhVMjhXcElQUmt1dnJfckxKWTNyTFZZcU9DVTl2c1lCRlVKRDN3Zm1jejdyT0xsX2p1VFpMekRLMm1lSk50Vi1QVFBSYzEtSzRYS0JSOXhydV9Mb0RnWEZvb0lRU3NsdUZNVVpSWmtXUkYxSXNzVDYzclZvcdIB2gFBVV95cUxQNUg4TEdvRm5fLV9qNG82T0RvUWNDRHE1WUlYTW1hb1FuSE5MU0NwMTloN0lNaVhRZHhESDJtRnBwZHlJbHNURWFFbktPMGMyTGVnUGU5ZlZYQTRxN1JBY052VUk0em03SkppR1Y3S2U1TEdqXzR0T1g3Q3pJMTgtd1dwRWtCTkVKR0FVMDJoeEMwNXRBNFBjeTlYVG1yQVVOeW9La1A2S1VYYVRJcXJHQkd6bmx5RDBYVEo1WUpGaXc3d1hRa1p2WHY3RHo2cy1pN0dscWczZ3REZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT1FKYmhYWTZlQU1ta2tFdW9QbHZiYkt1WFBLMVZiUWRDTG9UT0VJTldHRDc4bmlYNWIzRnlmaTdjRVUwSC1XUzlONVk2ejl1LVNvSC1GTHlHd2p5Sjg5cVhVMjhXcElQUmt1dnJfckxKWTNyTFZZcU9DVTl2c1lCRlVKRDN3Zm1jejdyT0xsX2p1VFpMekRLMm1lSk50Vi1QVFBSYzEtSzRYS0JSOXhydV9Mb0RnWEZvb0lRU3NsdUZNVVpSWmtXUkYxSXNzVDYzclZvcdIB2gFBVV95cUxQNUg4TEdvRm5fLV9qNG82T0RvUWNDRHE1WUlYTW1hb1FuSE5MU0NwMTloN0lNaVhRZHhESDJtRnBwZHlJbHNURWFFbktPMGMyTGVnUGU5ZlZYQTRxN1JBY052VUk0em03SkppR1Y3S2U1TEdqXzR0T1g3Q3pJMTgtd1dwRWtCTkVKR0FVMDJoeEMwNXRBNFBjeTlYVG1yQVVOeW9La1A2S1VYYVRJcXJHQkd6bmx5RDBYVEo1WUpGaXc3d1hRa1p2WHY3RHo2cy1pN0dscWczZ3REZw?oc=5)
+
+---
+
+### [Octogenarian Crossing Road in Jangsu, North Jeolla Province, Suffers Cardiac Arrest After Being Hit by Car](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Od0hySWlZbTM3TEtFeW5NOVBfbWxDRGV3dTRWSWZvOTVSUkdNeHRHWjVxWm0yc0xjNnRjMG9UTVBZeXBYQ3pvWEpRRnh5VElYa3NfYW5zdnBhSlI3VzJ1VTJsVVh1QzNCUUxpTFNn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Od0hySWlZbTM3TEtFeW5NOVBfbWxDRGV3dTRWSWZvOTVSUkdNeHRHWjVxWm0yc0xjNnRjMG9UTVBZeXBYQ3pvWEpRRnh5VElYa3NfYW5zdnBhSlI3VzJ1VTJsVVh1QzNCUUxpTFNn?oc=5)
+
+---
+
+### [Nationwide defibrillators deployed 302 times as risk of cardiac arrest increases over winter - Your Thurrock](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjdoNGNSOGRwMlFoWmJZN2RnZ29wNElYazlRelhxSTY5MG1uRWdsZFE2VU5PUlA4aEN5RWJRR01QYXdISUlrUlNKVmtyejhPWGRaazdLWW0yS04tTzJnSE1XT3M0V2NkbkR1SzR6OFN6djFacUFqOGJ4bDFKVHhpV3EzTW5tOUJXb1hnWnlVRkNaZ3dJVE5vTUUtUG1KZzJILTdUSUdXbjllTGZxZWRkeFVZelJLbHV3QkhJc1lDWmhPVFdkOWFqTGZaN242dw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Your Thurrock](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjdoNGNSOGRwMlFoWmJZN2RnZ29wNElYazlRelhxSTY5MG1uRWdsZFE2VU5PUlA4aEN5RWJRR01QYXdISUlrUlNKVmtyejhPWGRaazdLWW0yS04tTzJnSE1XT3M0V2NkbkR1SzR6OFN6djFacUFqOGJ4bDFKVHhpV3EzTW5tOUJXb1hnWnlVRkNaZ3dJVE5vTUUtUG1KZzJILTdUSUdXbjllTGZxZWRkeFVZelJLbHV3QkhJc1lDWmhPVFdkOWFqTGZaN242dw?oc=5)
+
+---
+
 ### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -46,6 +96,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [First responders save life after person suffers cardiac arrest at Oxford Casino](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1lpR0hLMGlKbnhFUVM5Nl9XZmFLVGdwRmlTdEhva1RRQmxfb0JEUU9kWlZja1lxYldjNFZjeVB4bkVfSHU5Y0d0c3A5bjNmaHJvR2M0RzQtQmc2VzFlTDU2NTg4Vm5JcG5WNjZIV3I2N19Tckpqc2FrcXgyWmIxd01Iek1TNk04aG92V3JwTlRqSUZybzBnRHJjaGpiazh6NF9KdlA4RlFGNjhoSjBvTjRRTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [fox23maine.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1lpR0hLMGlKbnhFUVM5Nl9XZmFLVGdwRmlTdEhva1RRQmxfb0JEUU9kWlZja1lxYldjNFZjeVB4bkVfSHU5Y0d0c3A5bjNmaHJvR2M0RzQtQmc2VzFlTDU2NTg4Vm5JcG5WNjZIV3I2N19Tckpqc2FrcXgyWmIxd01Iek1TNk04aG92V3JwTlRqSUZybzBnRHJjaGpiazh6NF9KdlA4RlFGNjhoSjBvTjRRTQ?oc=5)
 
 ---
 
@@ -59,6 +119,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa
 
 ---
 
+### [Delivery Worker Suffering Cardiac Arrest at Warehouse Revived via Video Call Guidance](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUEwV3NrVzJQRXZHRmxQX0IyQkh0MEpGUXVBY09WZEwtNm9CRUFCUjlkN05OR0I1UEpGRzh4UW1BdWRVZEQ3S3JnS2l4TzdWY3JLRF9PR3VBeFBLbXE5ZF9EMEhqQnpFQjY2a0o0T0hHXzk4a0gtM3RIRjBmT245R3lrVFdrMXdlNnVVMHM5eF8wc25xQjRCS1V3Zw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [mnews.sbs.co.kr](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUEwV3NrVzJQRXZHRmxQX0IyQkh0MEpGUXVBY09WZEwtNm9CRUFCUjlkN05OR0I1UEpGRzh4UW1BdWRVZEQ3S3JnS2l4TzdWY3JLRF9PR3VBeFBLbXE5ZF9EMEhqQnpFQjY2a0o0T0hHXzk4a0gtM3RIRjBmT245R3lrVFdrMXdlNnVVMHM5eF8wc25xQjRCS1V3Zw?oc=5)
+
+---
+
 ### [Doctors could predict heart attack and stroke risk up to 30 years earlier - Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -66,6 +136,26 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
+
+---
+
+### [Former Rennes footballer suffers cardiac arrest during training](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QOEhwS1VNRVBjcEhLZXQzV2pXam5rMzZlR0x5eG9Pb2s5emQ3YXZQQVJiV0xZRjNkVUhuWWpraE1QQVVjNW9hY091SkhhN3Y0bEFLdlQ3UDRRN3o2dlVnVw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [İdman.Biz](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QOEhwS1VNRVBjcEhLZXQzV2pXam5rMzZlR0x5eG9Pb2s5emQ3YXZQQVJiV0xZRjNkVUhuWWpraE1QQVVjNW9hY091SkhhN3Y0bEFLdlQ3UDRRN3o2dlVnVw?oc=5)
+
+---
+
+### [Delivery Driver Suffers Cardiac Arrest at Logistics Warehouse Before Dawn... Saved by a 119 Video Call [Thank You, Empty Stomach]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ENzdrLWlpTS1zSzF6WXg3TGg1TGUwZmdLTmxRV2V1V1N1cTVhdHN2eGEtaWNEWDJ4Ym1YSFhMVVNBVmxpOEdUSXkxdTc4UkRpcGRDQTU2Ync?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ENzdrLWlpTS1zSzF6WXg3TGg1TGUwZmdLTmxRV2V1V1N1cTVhdHN2eGEtaWNEWDJ4Ym1YSFhMVVNBVmxpOEdUSXkxdTc4UkRpcGRDQTU2Ync?oc=5)
 
 ---
 
@@ -249,6 +339,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTn
 
 ---
 
+### [Woman who suffered cardiac arrest died in hospital after nearly ten hours in waiting area - The Journal](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOURyT0p4bWNzWEJYcWg2N2hGc3RWRElSU0l1eUZEdEwwZm8yS2gxd0F5T21lbzR6ZXo0THpBSTF0SnY1QjRuNElwMkhEUGNxeW0xYkw5Wk1jUG5SSThOaXVSenVXTlh5TE1BSlBEbGRvV1VwdkhBVURsYlRudFNNUFd4bFZCZ0NfbWwwcnFwdzNDMS16QUY3eHd4ZzNobU9zVlZ4SnVodndTb0tBbkViM2JheEMzd3h3X2xCLWRpVUxNS01tVjdKSWc0Zm0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [The Journal](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOURyT0p4bWNzWEJYcWg2N2hGc3RWRElSU0l1eUZEdEwwZm8yS2gxd0F5T21lbzR6ZXo0THpBSTF0SnY1QjRuNElwMkhEUGNxeW0xYkw5Wk1jUG5SSThOaXVSenVXTlh5TE1BSlBEbGRvV1VwdkhBVURsYlRudFNNUFd4bFZCZ0NfbWwwcnFwdzNDMS16QUY3eHd4ZzNobU9zVlZ4SnVodndTb0tBbkViM2JheEMzd3h3X2xCLWRpVUxNS01tVjdKSWc0Zm0?oc=5)
+
+---
+
 ### [Blood test may help predict pulmonary hypertension risk - Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -266,6 +366,16 @@ Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNczR2Vzl3UV8xSHAxMW0ybmxVYy1kS1lUbVZ5ME5yaXktU3RLRDhiZl93SnlXZWtJYXlfZmlLWl9ESWJDczRoSV9oM2xkUmtFOWxaa3RrR2l6UDYxWUpPZzJ5TzRUNFRpVnJ1ZmUzV0tvN1VzLVBUR3UyQy1wQ3VMX2pxc2N5czRpeDhRNUd6MzZkV1F3YkRv?oc=5)
+
+---
+
+### [Stroke Thrombolysis Was Followed by Arrest After a Recent Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
 
 ---
 
@@ -426,116 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQd
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcS1PTW0tenp4QmF3M25pblJpRzBFamNIUjM1NFNiWUxoaFhxUXg3Uk1Rck9PNDR6ek4tdkJ3UXV1MGw4TWxsV3Fya1FJN3NpVTF5ODY0aGRzdlNxTFVtUlZHRkV5cDJSMURFZ2ZRb3JCX2VLT1loaFdmQ0JtMkhpNTd3T1pnQTdsd2VETjdOZ0Judm5hVG1mNzhuOFh0SmNDUldrMzhoWS02ckUtQXBOWkRMTFNGbkxWUi1obGxveVlHR1Frd250T2ltNnc?oc=5)
-
----
-
-### [Indigestion or a Heart Attack? The Christmas Warning Signs Not to Sit Through - Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5) · [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
----
-
-### [Althera Laboratories Expands into Hypertension with Dual- and Triple-Combination Therapies for EU and Emerging Markets - EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQzVsYXc1X2hXa215NVBJcG9uUDdvNFdKVWFKdHRsazI2S0p3S1BjeVNmWXA2VTFCS3JONGl2aXRuZVJDMTBXRGl2NHlHM3FFd0pBTTJfRFdEeWdwVlRZRDd3M3R4LWRwaDBGUkluc1VucHhNeHAySGVUU0o1bzZyMHhUQ0VSVUF0UTF1NFJnaFJCVzI1U29uRmExRl81Ymo2M0hiaW1sa21Hd2lJNDBvWUxITjRqejI3YWh4MWlaZzQyQUE5RGRudkFQSWgxWlZZWDQ1Yi1zZmV5WlVkTHlNMWJnc2dUdjdJSU52S0JOdUZGZF9TRGJZ?oc=5)
-
----
-
-### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Kashmir reports spike in heart attacks amid sub-zero temperatures; doctors explain the risks - The Indian Express](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2pSUFB0M2VxUnlMQXZzcFF3TUROTjl4RWhrVDFNY1JHVW5DZlZhVHd2bUFZQVZDOFJOLTRXZUdtQXZIeWViaUExMG5NMHlGNjNndkhVclBzMVhfTHkxM0s1eEdRZUNIZWdzOUJHR3JhY0l4N29UVjBzOXlKaGJXWWt3bWR6ZGNaNmgwbGtCcFZla0N1ZDEzZ0tLa1lSZkNnaE1qOGJMaUJGd1JyaXNJbkkxTlRySUhFcHJnT1g2MTVkYU9jVWkwdDJaUks4MWZkMHhlcVJHRkhoMHMyM0VxRDk2VE5kQVpQcXfSAfABQVVfeXFMTjloZm4zNkFxUGZ1Yl9DMU9DaDhnWV9oai1CVHAxU3JXSHc0UVM2ek9nVHJCVGZOZWdOUFgyWkVfUjB3cmlwYUdvWHV6SkRUWW9hTzAzZlRaRVM5Ml9ZSlh2YkY4TWstbEp5MWRXMmNMM1paSzBCU0NWdGpxRmdUd1NlNTNCNlFNS3Y5YmFVLUktLUZxLVU3UG9RcUJoMjhNb0JDNDM4UHJuZ3JPNHpZNFVlOTQ3RUlkOUpVT3lUc1k3Ymp1WDVYaTdVMEtXMVFiRVhBVUdHcmhKb2Jpb2wzVlJHWV9kd2JWVks4T0x0SU5T?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2pSUFB0M2VxUnlMQXZzcFF3TUROTjl4RWhrVDFNY1JHVW5DZlZhVHd2bUFZQVZDOFJOLTRXZUdtQXZIeWViaUExMG5NMHlGNjNndkhVclBzMVhfTHkxM0s1eEdRZUNIZWdzOUJHR3JhY0l4N29UVjBzOXlKaGJXWWt3bWR6ZGNaNmgwbGtCcFZla0N1ZDEzZ0tLa1lSZkNnaE1qOGJMaUJGd1JyaXNJbkkxTlRySUhFcHJnT1g2MTVkYU9jVWkwdDJaUks4MWZkMHhlcVJHRkhoMHMyM0VxRDk2VE5kQVpQcXfSAfABQVVfeXFMTjloZm4zNkFxUGZ1Yl9DMU9DaDhnWV9oai1CVHAxU3JXSHc0UVM2ek9nVHJCVGZOZWdOUFgyWkVfUjB3cmlwYUdvWHV6SkRUWW9hTzAzZlRaRVM5Ml9ZSlh2YkY4TWstbEp5MWRXMmNMM1paSzBCU0NWdGpxRmdUd1NlNTNCNlFNS3Y5YmFVLUktLUZxLVU3UG9RcUJoMjhNb0JDNDM4UHJuZ3JPNHpZNFVlOTQ3RUlkOUpVT3lUc1k3Ymp1WDVYaTdVMEtXMVFiRVhBVUdHcmhKb2Jpb2wzVlJHWV9kd2JWVks4T0x0SU5T?oc=5)
-
----
-
-### [Keralam: Kidney Disease Cases On The Rise; Experts Warn Of Diabetes, Hypertension And Painkiller Abuse - ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
-
----
-
-### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
----
-
-### [South Africa: MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care - MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
 
 ---
 

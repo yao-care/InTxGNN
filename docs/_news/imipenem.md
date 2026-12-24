@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Imipenem News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
+
+---
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
@@ -110,6 +120,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 <span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+---
+
+### [Verekitug Shows Promise in Treating Chronic Rhinosinusitis With Nasal Polyps, Finds Study - Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUFyTl9SVUZsa0VjVkluRTJEZXA2Vm81YWxjRm41YVlLTmdqaHlDYjJod3Q2UVBqcGpVNWxHcnF5cDlMdXdUaEtTZmtOTmRNT2p6dHBmcDBhV2tSbGVwVWxQT3RpMmp6cGIzQmdRRUE2eTB4S3Y4R2NvdmREbE5OdXFRQnVMVGtqUXhERU9VTzh3dnVrUWRXQTkzcVBaaXBHWEIyYUcwdFphR3J6MmtKUlUwWlBxX0I4dWNtS0pkT0NpZmw2OEh4V0lJMkHSAdIBQVVfeXFMTzFQa3ZqRlFvUmpsRElTRjdZTk1TYlpYUjZBZTZPa3phWmh5U0NHWWN1SzFIS2ljSnNILVRwY05xRGN2UUVjei1UYUFqMkd5eVBObHhJZUMwMGVRS19GdHgwcXR5ZnM2RWVFM1hxVUVRVWV0WDNPaUFBVVp6blI4STFieHBEWjlPQmRBQ3RMd0VJWlBERk5zTEZqQXozWDktUDVzVnJKY3Z1cjlTT0wxMU9DaHdxZ2F1YTNuTjUyQzdXSWxlMEd4WG1lcmd4U3hoQjRR?oc=5)
 
 ---
 
@@ -530,26 +550,6 @@ Source: [Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYm
 <span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
-
----
-
-### [When surgery unmasks the typhoid fever epidemic in Niger: a multicentre retrospective cohort study of 2,931 ileal perforations (2014–2019)](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">typhoid fever</span>
-
-<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
-
----
-
-### [How Viral Synergy Accelerates Septicemic Salmonellosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG9aYUZSNGpSXzRlR2hSVUNTOHkwVWZJV1VHdlFNZnRwYVR3ZUhDVXF1QXNYdG1RbEFsNjI0a0xlNkpXLWFfaC04bU5XT0tla3dKRVdIaHFyUnRTY1l0dmZCUjBBTlM3QVdvQmk2WkxUcDJPSGU1UGt5RVptT1c0Q0FwYWVJVkY1VVpzVUl1bHVCVlRjVURQVlFGbzJ0N2FaenBzejZPZlFka2JuQWxPR0tITGJoYTZzT3ZlWg?oc=5)
-
-2026-11-24 <span class="news-indication-tag">salmonellosis</span>
-
-<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG9aYUZSNGpSXzRlR2hSVUNTOHkwVWZJV1VHdlFNZnRwYVR3ZUhDVXF1QXNYdG1RbEFsNjI0a0xlNkpXLWFfaC04bU5XT0tla3dKRVdIaHFyUnRTY1l0dmZCUjBBTlM3QVdvQmk2WkxUcDJPSGU1UGt5RVptT1c0Q0FwYWVJVkY1VVpzVUl1bHVCVlRjVURQVlFGbzJ0N2FaenBzejZPZlFka2JuQWxPR0tITGJoYTZzT3ZlWg?oc=5)
 
 ---
 

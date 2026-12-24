@@ -3,7 +3,7 @@ layout: default
 title: "leukemia (monocytic leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia (monocytic leukemia). 5 articles, 17 related drugs."
+description: "Health news about leukemia (monocytic leukemia). 4 articles, 17 related drugs."
 permalink: /news/monocytic-leukemia/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about leukemia (monocytic leukemia)?">
-<strong>leukemia (monocytic leukemia)</strong> currently has <strong>5 news articles</strong> and 17 related drugs.
+<strong>leukemia (monocytic leukemia)</strong> currently has <strong>4 news articles</strong> and 17 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -52,7 +52,7 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 
@@ -83,14 +83,6 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBV
 2026-12-04
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
-
----
-
-### [First mutations on the path to AML may arise by age 20, study finds](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
-
-2026-11-24
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXEyUW1LTDg4SDliVXo2Q1docVRrcVhrZTlwODV4MzFHS1pOOEJNZVA3Z3pLa3ZlQ3kwd2k4Y2Y2WjNHR3h5b2tlcWdvUFFhcmZtMGRxWjlHc1hBR3FSd241VWhjWF9LMUJKeHFZQnNXMHVRTnhTWHNXUjhZbzljUElEaUZJUQ?oc=5)
 
 ---
 

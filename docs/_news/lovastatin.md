@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lovastatin. 1 predicted indications."
 permalink: /news/lovastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Lovastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Lovastatin?">
-<strong>Lovastatin</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Lovastatin</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lovastatin with the latest h
 <p><a href="{{ '/drugs/lovastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Addressing Risk Begins With PREVENT: 2026 Dyslipidemia Guidelines Lead the Way - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">dyslipidemia</span>
+
+<span class="news-basis">Link: “dyslipidemia” → original (approved) indication</span>
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
+
+---
 
 ### [Pharmacist fresh warning to Atorvastatin, Simvastatin, and Lovastatin users over 'strangest' side effect - Wales Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXFnSVNaNlk1YkgwTTdEa1d2R0RjR1BGYVlUWTRrblpobk5mc0h4MVNPYnI2VmxpYmNNZG9NQ0M3MHZuVFEwZHhzeHBGSTVJUmtRZEpOcXpxTl9RaEtEWXRjS01kMzRLcDJYWTltaFlDRFI4UklyUnFkdFd4cWJWMGhiSk4xekd5MzhtNjF5TEVCVzBxYnNOckI2UXphRUVybVHSAacBQVVfeXFMUHZaWU9HZ0did1BmMEF0WkNvbVJCZmRSQXNyZGNpYUNwdUJwem11NjNMc1hPSmtkTm5mcWFQMzVaRzIwOHZYTlk4Q2NiMFVoZjhmNmpSLVRxTTNKSGd5SmlTbzlBVWxqOFRFV29SOFlEbEtIS2JDYnZDei11Y2ktWUZNZ0Q4dnR3ODduSHNHWEduUmdGTEdydThrMGtINkNMNm1IWnVHa1E?oc=5)
 

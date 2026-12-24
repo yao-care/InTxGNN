@@ -35,6 +35,26 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+---
+
+### [Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+---
+
 ### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">atrial fibrillation</span>
@@ -512,26 +532,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRG
 <span class="news-basis">Link: “AFib” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
-
----
-
-### [Malaria gains under pressure as disease changes and progress slows](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg4WEZTM1IwLUZHQUFJa2otcW1zcGV2NFBocXItZVdQNmxXWDBMT1VvZ25XVGt1M2pVam0yRGtoWFRVXzk2OU9DM3UwSjdrVzZ6T3dKSFRMQmU1d1ZQVGIxLW5mXzVPU2sw?oc=5)
-
----
-
-### [India cut its malaria rate by 77%. Why does it still account for half its region’s reported cases? - Open Magazine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3dkRjZ1Y0FIM3p0bHdkTUhDX053V3NjM0h1TGN0dHJjS0l3NkY0X0cxMkJEaE1nRlNwNVFHRlAwdGFqR2J0Q0YzbzJJLWpucU1JNzZ6YzR1VGxFbXFXZ3FfQThQb3gzUkxfZ29pcy1hWFB0QXlkSVE5TUxwX1dNMGhPaFVZd1dzSmx4Y3FCSWdNaVNCOGhRblh2VTNuaUU0c3M1MGdkTnBza084LVRMOTlRVVZkem1YcG5Fb2tKQ3NLWXp3WTVB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Open Magazine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3dkRjZ1Y0FIM3p0bHdkTUhDX053V3NjM0h1TGN0dHJjS0l3NkY0X0cxMkJEaE1nRlNwNVFHRlAwdGFqR2J0Q0YzbzJJLWpucU1JNzZ6YzR1VGxFbXFXZ3FfQThQb3gzUkxfZ29pcy1hWFB0QXlkSVE5TUxwX1dNMGhPaFVZd1dzSmx4Y3FCSWdNaVNCOGhRblh2VTNuaUU0c3M1MGdkTnBza084LVRMOTlRVVZkem1YcG5Fb2tKQ3NLWXp3WTVB?oc=5)
 
 ---
 

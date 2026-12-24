@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxofylline. 10 predicted indications."
 permalink: /news/doxofylline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Doxofylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Doxofylline?">
-<strong>Doxofylline</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Doxofylline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxofylline with the latest 
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
 
@@ -76,7 +76,7 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWx
 
 ### [Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study - The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ttSVVkUFJmVjd1VmJ1SG1WeEZrckR2R2JhQWUxaTkyQ1ZUSk81NC1pSWFEb0M5V1VBdzVNWFJYemc5YTBtVjJmMkJuYmVWaGJuVEJhaFVHdlVyV0QzaGFrdXpuQXR1X3FxX2I2c1Y1alhPVjFKcHYxZWpWZ3hscHYtSUprcnF3V214dUluQVZYMzE5VXdQQk05ZVhGZ3BlUWJObTVIUnZFYkszMUx1YjlJcTBvR0M4S1hNTFlJUGJVM1Mxa1hCR0VqaE5Ud0kxR3JNY1JoUS1oeUpWQzQzejBTeUpReVBQ0gHvAUFVX3lxTE5fNDZzTDBiQWhhZDc4ZDVlbkhxMzFuQ3FVRGNwV1BGTGVIWDRsaDZaOGZya19TRVlNY2VxVHNQdjdBbThzcWZtb21hX01LMWhPazVGcWcyTG9mbnJRQ1Y1RWE4RnJCckZoT0xIclhPek00NGVvOC1EVzNRRWRMcEJkYjNLVF9SMEtYZXA0blBHN3Q5RDZZdEkwYmNnMm9vM2RfZHNEaHlYV3pGN2pzeVV3WlRjMG9TdmVNZFQtYWtVVFpuU3BQenpHVnJobC16VW1NMGQ3N0M0UUVkem5FX01WNHpNX1VFWmpudy0tU1J3?oc=5)
 
-2026-12-19 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">cardiac disease</span>
+2026-12-19 <span class="news-indication-tag">cardiac disease</span> <span class="news-indication-tag">cardiovascular</span>
 
 <span class="news-basis">Link: “cardiac disease” → predicted indication “heart disease” (L4)</span>
 
@@ -111,16 +111,6 @@ Source: [Gulf Coast News and Weather](https://news.google.com/rss/articles/CBMiq
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFp4c2Z4bHhzUUJVVmZNZVRRbHgwNlYwRE9yaGNwSUN5TmU1dmdOLXdnZmQyYWwwUU1QcFhnSXZRQXJpazk0TlNXVDFjUEREbmVnQmViQUkxWEItaFZkdE1tNFBFTTB3SVRONDJKdnhsSmZQS183MkpDZFFwTHNBSlpybG4?oc=5)
-
----
-
-### [Your heart disease risk may start building decades earlier than you think](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
-
-2026-11-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWIxaEFrUGw3V3MtUFV6WDBjNEFtTHA1eWRXaEhRRXVneWs3M2EyMDdLTnJXc1BMWTQ5ckZrSXJ3U0JlMWlObWFaZG9qOTRvc1NrZzM5YzhoUzhGcXd6VE5yWndFRFNvU3ppcFlxRnNLRm9INFhZVGd6NkZvRF90b3pLNk81Wm5paC1IeFNzZWs4ZktiMUVWTW52SjBkbkZwNjJHcWNVdXlXWkdZcGtKVTBUWlZ6eDZDWndrMUx3?oc=5)
 
 ---
 

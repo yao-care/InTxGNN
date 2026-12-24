@@ -3,7 +3,7 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 38 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 35 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (38)
+## Related News (35)
 
 ### [DON’T WAIT FOR SYMPTOMS: FILIPINO MEN URGED TO UNDERGO PROSTATE CANCER SCREENING](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGZvTTNEdzJjT3JJdUR1cExGaExYUlFJMUJxaldKSlFybE5JdG5JbW1NTnZZbnE0S0NWV2xUNl9VS2lyRzdveURyeFBvalhuTm1VTVE4OW5YMVkwcFlfMGFYSkdYaFBNUTQ2TGFZNHZ1aVg3d0xjeUFhY0g3M0xxQTdFbFh6ZndzSjNIMFZZOTVqMms2RS10NHhnUm1aOFUxU1k0TzUydGo0dlN0N1lxNTJjRVJUbG1GOFlSNWlvdWpzTk9XaG9rdkFvUHI0NlBUMmc?oc=5)
 
@@ -309,30 +309,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWR
 2026-11-25
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW9qLTNaRkZYVUdVWUtoNHRKY3ItUE5kWEI1RlVaemlPQVJEdTY0V3BMTmhZUFB2ZVJzN3pWU3k5RXJhR0FURkUzdUsyOEk1cFpQa18td3VWWUR4TVltYmI0UFdkQXdUTjJRT0tDaEN4WFVrZE40X2xPejFMWUJLMXc4V3ZQTjVaSXFUNnRPejlCQlVKVmtHR0RHM0lBSzh5WFR5Zy1OZFVhQQ?oc=5)
-
----
-
-### [PSA Screening at 20 Years: Fewer Deaths, but More Overdiagnosis - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUdMaGZfSXFsOVFaQmZDVWFFYWtLLVlBOGZWVTJCM1ZJSmtNdWp2ZDY3UlVlOUhLaXVWaXJLT1hrdWxqb2pyS2pPNjFPSDg1SlZ5bUVFTk5pckZMUk1uNHlyVmQ2dGowUlo0MTc4bFg0REN5akwxVnlHYkFzREE2QU1EVUpBX0VldU14U2thaVk?oc=5)
-
-2026-11-24
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUdMaGZfSXFsOVFaQmZDVWFFYWtLLVlBOGZWVTJCM1ZJSmtNdWp2ZDY3UlVlOUhLaXVWaXJLT1hrdWxqb2pyS2pPNjFPSDg1SlZ5bUVFTk5pckZMUk1uNHlyVmQ2dGowUlo0MTc4bFg0REN5akwxVnlHYkFzREE2QU1EVUpBX0VldU14U2thaVk?oc=5)
-
----
-
-### [AI risk classification for prostate cancer detection on MRI: Does high sensitivity tell the full story? - Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE13VjBldk1sdEhFSHEyNE9DX3ZYaVFOa2pXYTFBX2gtRGdYV1JqZjhDcHRHd1pVblZkVTRpd3ppR21sVDAyNjdBQ0p4RTJ3RXZEaUM4R3NDYXQybGNRMDlsVkZmMmUwRWpPa095cw?oc=5)
-
-2026-11-24
-
-Source: [Springer Nature Link](https://news.google.com/rss/articles/CBMibEFVX3lxTE13VjBldk1sdEhFSHEyNE9DX3ZYaVFOa2pXYTFBX2gtRGdYV1JqZjhDcHRHd1pVblZkVTRpd3ppR21sVDAyNjdBQ0p4RTJ3RXZEaUM4R3NDYXQybGNRMDlsVkZmMmUwRWpPa095cw?oc=5)
-
----
-
-### [Gut-to-tumour fungal translocation drives prostate cancer progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
-
-2026-11-24
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWTBNb2hpaHBmUENRVHZrR09kUE40d3FJQnlRZnJGQzJXeWtyZ3VtTWp5bXI5ejhiQjloeEFvNmotdGxXMnRqNFVFSmR2VmxSTUE5ZHpuLU1EUVlkSWtV?oc=5)
 
 ---
 

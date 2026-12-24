@@ -3,7 +3,7 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 13 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 15 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+---
+
+### [Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+2026-12-24
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+---
 
 ### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
 

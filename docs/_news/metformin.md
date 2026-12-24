@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [Diabetes treatment moves beyond metformin as doctors adopt personalised approach - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVJFQlpVWEJfM2tNYjhYUzBjTGJPV3JpX1FEUEdQX2EwT1NzVERFZzFUT3hPOWlyanhNWHltTEp1RW5nYkRQS0RoampCRlBBMWcxWjdSeURfYV9tMXFTek14QzNfQjlEZ1I5OXpYREFCQ1ppRUl5RThIRGpJR0FDN0NhaGdYXy1sQUk3Smg2VlB6V0RBaTczRGt6QklFM1lCSEVqTnk0U2pkN0NyZC16MmxHMUZSYWUwemV2M1JrOHh4Njl4ZGdkNW9pQ2c3dUIxdGVObXB0ei3SAd8BQVVfeXFMT0VpLTJBSEM3THEzdmthQ0h3d3VKQ0R5c2hpNXRQeWVQM05nY1RCRW1CTURTTDBlbWNtb0xBUDBKVExSN25wd0JqN1RuMWVoaWNZQkJiT3dRQU5SZWtWcENSQV82Q2w1eXdWZ0MteW5oQmozTVlfTUNiTVdQZ0ZFbE0teENwb1l2VThWbk9lNkZhTnJ5R3dRTkhoejNqdGx1YlNFOWpwN1M5ckhKLXZSTThMdzlWOXJXbXltU1c2RlhZclFpbVRDQ1RyeG1zcFVmMldncVg3bWxKNWE5ckNVNA?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “metformin” → the news mentions this drug; “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVJFQlpVWEJfM2tNYjhYUzBjTGJPV3JpX1FEUEdQX2EwT1NzVERFZzFUT3hPOWlyanhNWHltTEp1RW5nYkRQS0RoampCRlBBMWcxWjdSeURfYV9tMXFTek14QzNfQjlEZ1I5OXpYREFCQ1ppRUl5RThIRGpJR0FDN0NhaGdYXy1sQUk3Smg2VlB6V0RBaTczRGt6QklFM1lCSEVqTnk0U2pkN0NyZC16MmxHMUZSYWUwemV2M1JrOHh4Njl4ZGdkNW9pQ2c3dUIxdGVObXB0ei3SAd8BQVVfeXFMT0VpLTJBSEM3THEzdmthQ0h3d3VKQ0R5c2hpNXRQeWVQM05nY1RCRW1CTURTTDBlbWNtb0xBUDBKVExSN25wd0JqN1RuMWVoaWNZQkJiT3dRQU5SZWtWcENSQV82Q2w1eXdWZ0MteW5oQmozTVlfTUNiTVdQZ0ZFbE0teENwb1l2VThWbk9lNkZhTnJ5R3dRTkhoejNqdGx1YlNFOWpwN1M5ckhKLXZSTThMdzlWOXJXbXltU1c2RlhZclFpbVRDQ1RyeG1zcFVmMldncVg3bWxKNWE5ckNVNA?oc=5)
+
+---
+
 ### [Diabetes Drug Duo Linked to Less Fat Around the Heart](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcC1faDlvVGZKQmxtSVFzQ2pEZDEzUnRjd2lTYXhqSXF3Q1g2S2VsdTRrXzVIYVpsVUpWYkZLSkg2MXQwaEtWUDAwV1RONG1CaUx0RTZFNVhyb2NHY084RklnVWo1bjdGaHo4cFN4bDNyenhRcFNpSmRacTVobTF1eXJlaTdqQmt5VU5JLVZhWlBERDhzcGo4REdnbUs?oc=5)
 
 2026-12-24 <span class="news-indication-tag">diabetes</span>
@@ -46,6 +56,26 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcC1faDlvVGZKQmxtSVFzQ2pEZDEzUnRjd2lTYXhqSXF3Q1g2S2VsdTRrXzVIYVpsVUpWYkZLSkg2MXQwaEtWUDAwV1RONG1CaUx0RTZFNVhyb2NHY084RklnVWo1bjdGaHo4cFN4bDNyenhRcFNpSmRacTVobTF1eXJlaTdqQmt5VU5JLVZhWlBERDhzcGo4REdnbUs?oc=5)
+
+---
+
+### [Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+---
+
+### [Lexicon Pharmaceuticals stock: HCM path follows diabetes setbacks - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
 
 ---
 
@@ -121,9 +151,9 @@ Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9
 
 ### [Exclusive: Indians Should Not Stop Taking Metformin For GLP-1 Drugs: Top Diabetes Doctors](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
 
-2026-12-23 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+2026-12-23 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
 
-<span class="news-basis">Link: “metformin” → the news mentions this drug; “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+<span class="news-basis">Link: “metformin” → the news mentions this drug; “diabetes” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
 
@@ -319,6 +349,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQe
 
 ---
 
+### [Living longer with type 2 diabetes may come at a growing cost](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
+
+---
+
 ### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
 
 2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
@@ -496,46 +536,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “metformin” → the news mentions this drug; “diabetes” → original (approved) indication</span>
 
 Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmJUcURnNnY3QnMxbjJqWl82MldaTTZEX3lWYTZfT2F6SUVVeFRtWk9SOEYtRDJsZVZocHVuNm4xb2NqZUswSlU3OUFpR1R0QzM1V2tRUnQtZFh5UlZMTDd2TXpPMmtJcjBxRVc4RjFyWUo2Ul80WTJIVjZFNWVjeW1DWlMweEtFVm1ZSlFHT1BLYzFUSzBwbHdxLUlJS25ZZ0ViZVRPaElCY0VCZGt3bWVnVnhfLWR3Ui1XbW9FM0ZoeFk5QTBfYktfWURsYkozOE5LUdIB2wFBVV95cUxPekR0M3kwTTdRZ3RId04wdzBSa2U0LTlHTlduN3p4U0Vna2FtXzhMZnROTkYyUHZZQ0c4Q1VhR2xDa3ZtUTZFVmRPeGtwZXZGWWZHMC1RYUVRYVhyMXBIX3NUel9PQlpSbGNwaExVN0VzSDBfT0dfRDR0ODNKZm5qV0dYRkxkallKeWg1WDBPQUVNY3EyYzdTWUJ6a3pTWUtoZE9Sa29rTUtmQ0l0VzY1UmdJa0ZtU1BObzB5Y0NUYjJ3em5XbzhXRmo2VEhlMGUtb2dYY1A5ck9GTXc?oc=5)
-
----
-
-### [Unanswered Questions and Emerging Directions for GLP-1 Research in Neurology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhSNVZwd0lnYk90QThtSkt4SlA0Nko5QVdXVzJ1RFRseU02RzlmOTJZUWR0Y0JYRllvSW5GTWN3V3ZIb0lPOXJpSmlUTHZGaWZsMWNWTnEydUVwM25idWZkU3pWQl93VDNXaUdLSXQzNUYzR0RxYURScm9wd0hxeVNUSVg5TFYzQV84TWNDc09fWG1MSU1LZTNIbHVIQlVwNEppQkd4UQ?oc=5)
-
----
-
-### [DiaVacs - Retraining immunity for diabetes](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ndDZFSGdDcF81d3pqRjhZbVpOb3NSVVlOOXpncUQ2Zk5EY0VOU3BSVEhhMkQ0VUozcFYxdUdvQy0?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [yespress.io](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ndDZFSGdDcF81d3pqRjhZbVpOb3NSVVlOOXpncUQ2Zk5EY0VOU3BSVEhhMkQ0VUozcFYxdUdvQy0?oc=5)
-
----
-
-### [Systematic review of Food Insulin Index studies in people with type 2 diabetes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
-
-2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZXpVcEwtcTdtNzRkclphRXd4RHRoUWRRNHdqZGktYmJSVFJEajJNTV82ZnNEVmxFMzNhMVc1LUdlVDRJR2xKSXJzRmQ4VDNPemQ0cnFQSDBv?oc=5)
-
----
-
-### [Wearables Reveal Daily Glucose Variation in Type 2 Diabetes](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
-
-2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
 
 ---
 

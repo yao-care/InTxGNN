@@ -3,9 +3,9 @@ layout: default
 title: "brain haemorrhage (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain haemorrhage (intracerebral hemorrhage). 21 articles, 3 related drugs."
+description: "Health news about brain haemorrhage (intracerebral hemorrhage). 22 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # brain haemorrhage (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about brain haemorrhage (intracerebral hemorrhage)?">
-<strong>brain haemorrhage (intracerebral hemorrhage)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>brain haemorrhage (intracerebral hemorrhage)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “brain haemorrhage” a
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [MGM Healthcare Saves 44-Year-Old Woman with Brain Haemorrhage Through Minimally Invasive Procedure Under A ...](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+2026-12-22
+
+Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+---
 
 ### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bile duct cancer (bile duct neoplasm) News"
+title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 19 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 25 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-24
 ---
 
-# bile duct cancer (bile duct neoplasm) News
+# cholangiocarcinoma (bile duct neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bile duct cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (19)
+## Related News (25)
+
+### [mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+---
+
+### [Four-Gene Signature Stratifies Cholangiocarcinoma Survival in Dataset Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+---
+
+### [Juan Valle: Registration Open for the 2027 Seattle Cholangiocarcinoma Symposium at Fred Hutch](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+---
+
+### [The ABC Score of Perihilar Cholangiocarcinoma: From Surgical Resectability to Personalized Treatment](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+---
+
+### [Outsmarting Cholangiocarcinoma: Researchers Uncover Genetic Drivers | Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+2026-12-21
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+---
+
+### [ABL Bio Completes Phase 2/3 Trial of 'Tovecimig' for Cholangiocarcinoma, Receives KRW 8 Billion Milestone](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
+
+2026-12-21
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
+
+---
 
 ### [One Patient’s Bile Duct Cancer Was Confirmed After Surgery](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2d4TVN2S0hqYW5aNjJiaVNRMzFJSHYtcEtXUURZZHVoTC1Fd2t3bU9ZZDZNV1d5dFUtOUQ5d3FYMUpyUzVpb214ZmZFbFNuLWRpblNieWw3azlsQ0g0UFJkblB4cVREeUFRRkNIMFM2MnVvTkFWNDNmYllNdFlsZVllVUN2ZkZsc1E?oc=5)
 

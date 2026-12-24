@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ertapenem. 1 predicted indications."
 permalink: /news/ertapenem/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-24
 ---
 
 # Ertapenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ertapenem?">
-<strong>Ertapenem</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Ertapenem</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ertapenem with the latest he
 <p><a href="{{ '/drugs/ertapenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Extended Ertapenem for Hidradenitis Suppurativa Shows Durable Response](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVM4M2ZQSzA2dHYtS0VRcHU0RXNUOG9mRS0yLTVrVm9hV0RGREw2NmE2LXd4RUdWQ0RSeVZ1QTVLdzM2Z0Q2bTZYcDRqSXdlMGQ5ZnRBTEJVTmFlUFRtNEEtMk96dmY1dmYyLVdLSVJBMHduV04wcV9KZW92T2FSN1ZNSWxrLThIcm9VeURaN211aWU5TThxeGQ2elZDQkJuU1pfYUU5YlRNSllZSWtaR2w2RVFKZw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Ertapenem</span>
+
+<span class="news-basis">Link: “ertapenem” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVM4M2ZQSzA2dHYtS0VRcHU0RXNUOG9mRS0yLTVrVm9hV0RGREw2NmE2LXd4RUdWQ0RSeVZ1QTVLdzM2Z0Q2bTZYcDRqSXdlMGQ5ZnRBTEJVTmFlUFRtNEEtMk96dmY1dmYyLVdLSVJBMHduV04wcV9KZW92T2FSN1ZNSWxrLThIcm9VeURaN211aWU5TThxeGQ2elZDQkJuU1pfYUU5YlRNSllZSWtaR2w2RVFKZw?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Maraviroc News
@@ -29,8 +29,8 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>multiple endocrine neoplasia</li>
 <li>acne (disease)</li>
-<li class="indication-matched">primary cutaneous T-cell lymphoma<span class="indication-tag">📰 mycosis fungoides</span></li>
-<li>pediatric systemic lupus erythematosus</li>
+<li>primary cutaneous T-cell lymphoma</li>
+<li class="indication-matched">pediatric systemic lupus erythematosus<span class="indication-tag">📰 pediatric systemic lupus erythematosus</span></li>
 <li>primary cutaneous T-cell non-Hodgkin lymphoma</li>
 <li class="indication-matched">primary cutaneous B-cell lymphoma<span class="indication-tag">📰 lymphoma</span></li>
 <li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 
 ## Related News (50)
 
+### [Men with candidiasis contract it from a woman carrier – Akua Oduraa Nuamah](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">candidiasis</span>
+
+<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2xfTEdOMjF1VGtKVGhueEs2RTVCTkNPV2QzWm91NmdkVHo4SDhFZDI5SmVVZU9yVDk4dGduVnNLa3lGYlVYVjd4Y3BsdmNkR0oyVjk0cWV3MF92S0VwbTM4Rm9ScnhuMEh2T2ZReVBENVR1c0dFOXlCWnd1WWVuanh2UUNHU3h2UWhRamdZSXBaR2lQQ3ZqNkU5VFRnMkd5Z0dtaV8tMnJJZU9tR0l6dEMzcGxHWHlwVWJFV1dMRHN5MzhGSU1WRElnSlJsZlF6ZW1CakRsZWRmQQ?oc=5)
+
+---
+
 ### [Can a Blood Test Spot Leftover Lymphoma or Pancreatic Cancer? - Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+---
+
+### [Pediatric Systemic Lupus Erythematosus: Background, Etiology, Pathophysiology](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pediatric systemic lupus erythematosus</span>
+
+<span class="news-basis">Link: “pediatric systemic lupus erythematosus” → predicted indication “pediatric systemic lupus erythematosus” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VGtHMjVtcTBnRjhZelRUQnFacnQxR05RVnliZlZIRlNOMVdySHJkUXM5bk5KN3Q3YTlqektXMXpnRDdETTlaRXFlUldMTkl3Q2xSMXNPaldfTVlydVhJdGxxT2p5Zw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTVN
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTno0YlliWWlLdW9TWkFZRm8xUGNCQkNLSVQtZjYzWVEzTWF4SmE3NldNZkxlMXBJTUVwVHNIYXVtMF9hV3FoRnpiT1Jid3hsejU3cWFDTzBpYlNSUURnekx4TEFrUzkyU0xLS0N2SXNRU0o4UTBQVnhzaGwteDViQzhCRzk?oc=5)
-
----
-
-### [City of Hope Vaccine Boosts CAR T Cells in Lymphoma Patients, Study Finds - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
-
----
-
-### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">mycosis fungoides</span>
-
-<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
 
 ---
 

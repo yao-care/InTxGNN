@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 41 articles, 4 related drugs."
+description: "Health news about sadness (depression). 42 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>41 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>42 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
+
+---
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 

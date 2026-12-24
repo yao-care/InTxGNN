@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "high cholesterol (hyperlipidemia) News"
+title: "dyslipidemia (hyperlipidemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high cholesterol (hyperlipidemia). 8 articles, 1 related drugs."
+description: "Health news about dyslipidemia (hyperlipidemia). 9 articles, 1 related drugs."
 permalink: /news/hyperlipidemia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
-# high cholesterol (hyperlipidemia) News
+# dyslipidemia (hyperlipidemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about high cholesterol (hyperlipidemia)?">
-<strong>high cholesterol (hyperlipidemia)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dyslipidemia (hyperlipidemia)?">
+<strong>dyslipidemia (hyperlipidemia)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “high cholesterol” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dyslipidemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “high cholesterol” an
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Addressing Risk Begins With PREVENT: 2026 Dyslipidemia Guidelines Lead the Way - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
+
+2026-12-23
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
+
+---
 
 ### [The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
 

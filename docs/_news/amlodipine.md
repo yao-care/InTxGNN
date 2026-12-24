@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [MGM Healthcare Saves 44-Year-Old Woman with Brain Haemorrhage Through Minimally Invasive Procedure Under A ...](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Chennaionline](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU25PQmdGZ1RiR2Y2WURmUzVDamJPNURLVktTS2hSODJQc0Z5YzVPOW1waElxMGNLUm9SYVpEUEh4UUVDSzJRMVdodVpFcVRZNFVsNndNREpzNy1TQ2JjS2dxcVhfUmtmX2VSbkh5dkNhNklfeldkU0dpZk90am5zV3ZZakVtam13UE9VNFE1VTdyR1VsV3RNTGdsRkFFOXBSaUNXOEZKRlIzV1BRVkNud19uT3BGeUpZYjlha0JvMnVuek85UlpUTTlmN25McGNPbkJGT0swZWlfZFdfbnFGQWxXV0VkRUdjWGNXdFlXTjNobmxxUVFsOE5tU0FGOWPSAf8BQVVfeXFMT1NuT0JnRmdUYkdmNllEZlM1Q2piTzVES1ZLU0toUjgyUHNGeWM1TzltcGhJcTBjS1JvUmFaRFBIeFFFQ0syUTFXaHVaRXFUWTRVbDZ3TURKczctU0NiY0tncXFYX1JrZl9lUm5IeXZDYTZJX3pXZFNHaWZPdGpuc1d2WWpFbWptd1BPVTRRNVU3ckdVbFd0TUxnbEZBRTlwUmlDVzhGSkZSM1dQUVZDbndfbk9wRnlKWWI5YWtCbzJ1bnpPOVJaVE05ZjduTHBjT25CRk9LMGVpX2RXX25xRkFsV1dFZEVHY1hjV3RZV04zaG5scVFRbDhObVNBRjlj?oc=5)
+
+---
 
 ### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 

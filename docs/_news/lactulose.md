@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (45)
+
+### [mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
+
+---
+
+### [Four-Gene Signature Stratifies Cholangiocarcinoma Survival in Dataset Study](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQa25LM19UQmVlR29VX2txLTVVUkItTXV6VFpDOXloN1NCTXZwbVJDWE5kU3VieWo0aTFMSXp1cGVYaU96cHdGc3dhUElWenBKMnNfcW9tdm5HS1UxcmtZUnV0c3NSMXpfUTZJUUd0bE9leThmTkNyNERaWmNMWGYxd2xnM2ktNDlHMGtZUlZBUW1GVER2Q2tfQTNlNnFOel83NXc?oc=5)
+
+---
+
+### [Juan Valle: Registration Open for the 2027 Seattle Cholangiocarcinoma Symposium at Fred Hutch](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBORUg5akpqTEdwNkhrVlI0V0ZSZHVRVEdxamZ3cU5BbGxhVWZXdnFmakpfMDJKTktSWG9jd0I1M1dyc0pUTDVzblctNHB2eDZfSzFCUnZMRzJZSEZURVE?oc=5)
+
+---
+
+### [The ABC Score of Perihilar Cholangiocarcinoma: From Surgical Resectability to Personalized Treatment](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaF84Uk0yZW1fM3VmV3VQakVOZlVabTA3QnQ0cDhEX0Z1cVE5QmI0Tk43azhCYldPUlU1UlhqUGNlaUlUVzR4enlOZzZQY1QwQlVya2hDMy1DNjduMW4xZjgyUHJ1U0tzNnFzRHc4QUQ2eHpzQVFWcWt6MTNqd1lFTjZ3?oc=5)
+
+---
 
 ### [Dear Doctor: My heart failure medication is causing extreme constipation — can anything help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
 
@@ -72,6 +112,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE
 
 ---
 
+### [Outsmarting Cholangiocarcinoma: Researchers Uncover Genetic Drivers | Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMingNBVV95cUxPSldTcExEZEdQSTI3aGZQV3A2YzZyMnJGdTdNOFdUUksyT2hwa1V1R21zbm40R0dDRUo3c1NJMVQtWW1Zd0VLOHhhVkFoVllUUGw1d2JJUWEyclRVYllCRHY1bVo0VDFEUmt4SXNCNG9ZWDh4cUs2VHNyVnZULXFIYzc2c004Yndqa0dQWXhMQUtRLWotWDdKUVJZLWJUUi1xWkZGZm5CX0FybWhDQWpVUEYteU5xVmVBelE0bGx1Qkl4MF9mN21iZ0NPTHpYaVh4MFA1Tm9Jb2o1SnFBZnFIVWxrejhKYV9MR25PYXRqZmNWbVMzbkI4LVRkbEtOUVNHelNfZnVBRldTZC1pelVlVUZVZmR2X2NWb2ZYTmFCN1lEZUtjVm9fMmZMajU0aUx6b0VhR1JoZEExZWxITVEtRzFlTFBLaGRzSXhNT3ZaeTZFOS1QS0RDX0owRWZaTEIzbENueXQ1U3N3LVRPZGlSMW82UzVFbjNIUE9DM0dVM19WTlh0dmE2d1RNV0pjVzRVUTRXWDUtbEFIUDZjalHSAZ4DQVVfeXFMT0pXU3BMRGRHUEkyN2hmUFdwNmM2cjJyRnU3TThXVFJLMk9ocGtVdUdtc25uNEdHQ0VKN3NTSTFULVltWXdFSzh4YVZBaFZZVFBsNXdiSVFhMnJUVWJZQkR2NW1aNFQxRFJreElzQjRvWVg4eHFLNlRzclZ2VC1xSGM3NnNNOGJ3amtHUFl4TEFLUS1qLVg3SlFSWS1iVFItcVpGRmZuQl9Bcm1oQ0FqVVBGLXlOcVZlQXpRNGxsdUJJeDBfZjdtYmdDT0x6WGlYeDBQNU5vSW9qNUpxQWZxSFVsa3o4SmFfTEduT2F0amZjVm1TM25COC1UZGxLTlFTR3pTX2Z1QUZXU2QtaXpVZVVGVWZkdl9jVm9mWE5hQjdZRGVLY1ZvXzJmTGo1NGlMem9FYUdSaGRBMWVsSE1RLUcxZUxQS2hkc0l4TU92Wnk2RTktUEtEQ19KMEVmWkxCM2xDbnl0NVNzdy1UT2RpUjFvNlM1RW4zSFBPQzNHVTNfVk5YdHZhNndUTVdKY1c0VVE0V1g1LWxBSFA2Y2pR?oc=5)
+
+---
+
 ### [Man with kidney stone pain transported to Ashburn HealthPlex, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQckgwbFJyWE04bk1pRlFDYVh5WjlPbmhhVzk1V1dBTlEycUN6N2hManVKYUlkWWhRblFIUFJQVXVRdTZfVVBTOVB0c3RaS1prU2luNXU3VG9oR3NCWjdldXZTVlBLbnE5WXBvRzBVWVh0V0ZwZjRnTXVpeE9LODFROTV5OHlCUk95RTlMWjdlM0lMdGxUMUNmODc3YUNFUDBMR1NXaGxYU2VvOXhSVHM4MlJMQnZMV2stZkJaQnEyWGpLd3RGRk1xaVNIMzZudw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">kidney stone</span>
@@ -99,6 +149,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “constipation” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
+
+---
+
+### [ABL Bio Completes Phase 2/3 Trial of 'Tovecimig' for Cholangiocarcinoma, Receives KRW 8 Billion Milestone](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Rkw4Vlh0cUpuN2dSUmkzUmJxNk84cFA0N0NzR3k5b2U1dzdSck5UaWhObGxBZGdPSFMyMVBRZUpxaENYZ2FNeHZJUXBTenZVbVZ6Z0ZmSFljNjJnUkhPaXFBQWk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (27)
+
+### [Image of Viral Structure Provides Insight into How Hepatitis C Evades Immunity](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
+
+---
+
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
+### [Mavyret Weight Loss: Does This Hepatitis C Drug Cause It?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
+
+---
 
 ### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
 
@@ -89,6 +119,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTT
 <span class="news-basis">Link: “hepatitis A” → predicted indication “hepatitis A virus infection” (L5)</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkJhSEppdzdHR0hRZEx0aFFnYnhsQlp0TldLQ2VaVVAxQXh3Zm80WXdILUZxMU8xRU5KcWZSNmZxUVVnOHBSV2FLVUc2dllCZkRDLWx6U2dkSG55bnlrMlpuMnR2V09WNnN6eFA0NUFWQWZRUDlEeWRuS2VobmYwUENHR2RFUEFSOUE?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies - Republic World](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0RkUEZyWnR1anRxakJUbTFoemdfTklxU0hTdjlnZzg0YXlicWVSMWtwTU5saXpEMHdJeUp0OVlqeHVwUVo4NTgycWxpcFFXVDJTLXdGRGV0ckw5VzB1bk5SRTJEak8ta3BLQ0NVOWt5RXk2NkNSelBXeHNEb3pfVHFMaklaLVFpdC1JSFNvOTV4dGo0NkY4VmI0VGJfOHFlTDEwLUVXVG1kTDZIUWxUaUtWX2dDTjY1cUZ3dTNKVUJIOWFkMDBVeVg5WThvNmFtaVlmOXZSV0YwNkVrbk80U2NKQkdlSXRIT01wZVVvWjJhUjhaTU9WcEF30gH_AUFVX3lxTE10dFJRSWtJUVV1d2NaQk9VSnVhZnBzTDlWX2hwank0RGNzb0xYS0d2RTJBZFJ6STRtRWNPX2JVeHpib2JnRkV5TTFnUV8xS1FvcDlNU1c0QzJMQVlDaFZpaDR0aHk4UzNuZmhOV1BzZHBqd1A1S0JPRy1RREFkbXVST0hKRmRnOGFXMTVCQkF3dE5ZOVNCVnZNZ3JuR1l0OEdadGRjN2JLbG1QdXBrT2pIMWduZ0dObzNoWXlHbkhoaGFFRi1xWEU0Y3o4b0tSWUVBeWY4bHZ0a1c1Y2NFWlFLYjZ4dFhVWWlFYjlJWTBqRDZPdWF3SS1ScUtES3A2MA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Republic World](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0RkUEZyWnR1anRxakJUbTFoemdfTklxU0hTdjlnZzg0YXlicWVSMWtwTU5saXpEMHdJeUp0OVlqeHVwUVo4NTgycWxpcFFXVDJTLXdGRGV0ckw5VzB1bk5SRTJEak8ta3BLQ0NVOWt5RXk2NkNSelBXeHNEb3pfVHFMaklaLVFpdC1JSFNvOTV4dGo0NkY4VmI0VGJfOHFlTDEwLUVXVG1kTDZIUWxUaUtWX2dDTjY1cUZ3dTNKVUJIOWFkMDBVeVg5WThvNmFtaVlmOXZSV0YwNkVrbk80U2NKQkdlSXRIT01wZVVvWjJhUjhaTU9WcEF30gH_AUFVX3lxTE10dFJRSWtJUVV1d2NaQk9VSnVhZnBzTDlWX2hwank0RGNzb0xYS0d2RTJBZFJ6STRtRWNPX2JVeHpib2JnRkV5TTFnUV8xS1FvcDlNU1c0QzJMQVlDaFZpaDR0aHk4UzNuZmhOV1BzZHBqd1A1S0JPRy1RREFkbXVST0hKRmRnOGFXMTVCQkF3dE5ZOVNCVnZNZ3JuR1l0OEdadGRjN2JLbG1QdXBrT2pIMWduZ0dObzNoWXlHbkhoaGFFRi1xWEU0Y3o4b0tSWUVBeWY4bHZ0a1c1Y2NFWlFLYjZ4dFhVWWlFYjlJWTBqRDZPdWF3SS1ScUtES3A2MA?oc=5) · [Free Press Journal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmQxRmxSWGUzTTIzenVDSl84Z2Q3ZUlkOU5xaTBIeXpJRGJVVExyT3UzOXA3UXhIWHNfRGpaMmdxVlhfRGpfQVdVdHNvVy1reGxIOGFERTVVYnlldlR5ejdfYVhVZVZnLTNfaFZlMjctbzdmZEVKbE0zRWROV295UnFIVkdOdmEyek5mUmx0WDFBNDRMWUQ3c3BtY2UxV2dYX1FfeGw4VzJHU3ZaQjU2ZUpuamtlbGIweldzUUZ2Vng2VndOb2pZNU5XY0tpY2gzZExsbFRMWWpfOXEzQVV1VWpjNlBPUdIB6wFBVV95cUxPeG9IcDZ0WVJxcy1GRVlfZTV4VnlJSEpiczRLdFZObllrcElsNjJieFhEQ2ZiRnRPVFNiVzBGc0RjaTBSaDRlQ0kwM3BRVmhrTVNoN2lWdW1IZG9RbmhTc3RFWjFkVWxocWgzOFExM1NRNmpCQjM0YkFyT2pGeGZQYnZLNzlqWjRnTWx1WHhaaG9ZSkUta2pMQzBjTXF5UjdWNkxRUmpLTDcxS09TbFlMWXpZNTdHRXhYR1ZJRjN4VjFzZ04wYThiMFNDVVZCLUIxellobl9INmY2d2J0ZURyV19QSzZXd05qMzVN?oc=5)
 
 ---
 

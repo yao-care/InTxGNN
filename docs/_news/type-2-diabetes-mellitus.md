@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "type 2 diabetes (type 2 diabetes mellitus) News"
+title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 45 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 46 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
 
-# type 2 diabetes (type 2 diabetes mellitus) News
+# sugar (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>46 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Diabetes treatment moves beyond metformin as doctors adopt personalised approach - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVJFQlpVWEJfM2tNYjhYUzBjTGJPV3JpX1FEUEdQX2EwT1NzVERFZzFUT3hPOWlyanhNWHltTEp1RW5nYkRQS0RoampCRlBBMWcxWjdSeURfYV9tMXFTek14QzNfQjlEZ1I5OXpYREFCQ1ppRUl5RThIRGpJR0FDN0NhaGdYXy1sQUk3Smg2VlB6V0RBaTczRGt6QklFM1lCSEVqTnk0U2pkN0NyZC16MmxHMUZSYWUwemV2M1JrOHh4Njl4ZGdkNW9pQ2c3dUIxdGVObXB0ei3SAd8BQVVfeXFMT0VpLTJBSEM3THEzdmthQ0h3d3VKQ0R5c2hpNXRQeWVQM05nY1RCRW1CTURTTDBlbWNtb0xBUDBKVExSN25wd0JqN1RuMWVoaWNZQkJiT3dRQU5SZWtWcENSQV82Q2w1eXdWZ0MteW5oQmozTVlfTUNiTVdQZ0ZFbE0teENwb1l2VThWbk9lNkZhTnJ5R3dRTkhoejNqdGx1YlNFOWpwN1M5ckhKLXZSTThMdzlWOXJXbXltU1c2RlhZclFpbVRDQ1RyeG1zcFVmMldncVg3bWxKNWE5ckNVNA?oc=5)
+
+2026-12-24
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVJFQlpVWEJfM2tNYjhYUzBjTGJPV3JpX1FEUEdQX2EwT1NzVERFZzFUT3hPOWlyanhNWHltTEp1RW5nYkRQS0RoampCRlBBMWcxWjdSeURfYV9tMXFTek14QzNfQjlEZ1I5OXpYREFCQ1ppRUl5RThIRGpJR0FDN0NhaGdYXy1sQUk3Smg2VlB6V0RBaTczRGt6QklFM1lCSEVqTnk0U2pkN0NyZC16MmxHMUZSYWUwemV2M1JrOHh4Njl4ZGdkNW9pQ2c3dUIxdGVObXB0ei3SAd8BQVVfeXFMT0VpLTJBSEM3THEzdmthQ0h3d3VKQ0R5c2hpNXRQeWVQM05nY1RCRW1CTURTTDBlbWNtb0xBUDBKVExSN25wd0JqN1RuMWVoaWNZQkJiT3dRQU5SZWtWcENSQV82Q2w1eXdWZ0MteW5oQmozTVlfTUNiTVdQZ0ZFbE0teENwb1l2VThWbk9lNkZhTnJ5R3dRTkhoejNqdGx1YlNFOWpwN1M5ckhKLXZSTThMdzlWOXJXbXltU1c2RlhZclFpbVRDQ1RyeG1zcFVmMldncVg3bWxKNWE5ckNVNA?oc=5)
+
+---
+
+### [Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+2026-12-24
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
+
+---
 
 ### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
 
@@ -62,14 +78,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2cl
 
 ---
 
-### [Exclusive: Indians Should Not Stop Taking Metformin For GLP-1 Drugs: Top Diabetes Doctors](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
-
-2026-12-23
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
-
----
-
 ### [A New Chapter in Type 2 Diabetes Care - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
 
 2026-12-22
@@ -91,6 +99,14 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 2026-12-22
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
+
+---
+
+### [Living longer with type 2 diabetes may come at a growing cost](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
+
+2026-12-21
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
 
 ---
 
@@ -387,14 +403,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhEQnhx
 2026-11-30
 
 Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZzFVeGJsQ2pZU3VvZzBuUW5ELUFZc3d5dUdkSVZlX2FHRXFTT05oaXkzUDFPa2laZGdUUjhPb2J2NDJKTmR3ZVlaZFh6bmh3aVBmWHpRa3o2bHZBa1MzTW41R1A0el90aGJNOGJIdkVramJGTTNkSnBPbWNkYnBKbmc1ZlpvbjJHTU4tVC1QTFdiUXNCUmk3NDZQaTlwekRyTUowTnU2VG91dkRRSFVJMXZ1a0c2ZjJORDVQclo4T1pXOGVOSU1RT3I3RGJ6TFB0aXhTSmwwbmpxaTYtWGR0Z0QycEZQRVFJbkFzMi1PS2g?oc=5)
-
----
-
-### [Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
-
-2026-11-24
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
 
 ---
 
