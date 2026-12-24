@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 
 ## Related News (50)
 
+### [Diabetes Drug Duo Linked to Less Fat Around the Heart](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcC1faDlvVGZKQmxtSVFzQ2pEZDEzUnRjd2lTYXhqSXF3Q1g2S2VsdTRrXzVIYVpsVUpWYkZLSkg2MXQwaEtWUDAwV1RONG1CaUx0RTZFNVhyb2NHY084RklnVWo1bjdGaHo4cFN4bDNyenhRcFNpSmRacTVobTF1eXJlaTdqQmt5VU5JLVZhWlBERDhzcGo4REdnbUs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcC1faDlvVGZKQmxtSVFzQ2pEZDEzUnRjd2lTYXhqSXF3Q1g2S2VsdTRrXzVIYVpsVUpWYkZLSkg2MXQwaEtWUDAwV1RONG1CaUx0RTZFNVhyb2NHY084RklnVWo1bjdGaHo4cFN4bDNyenhRcFNpSmRacTVobTF1eXJlaTdqQmt5VU5JLVZhWlBERDhzcGo4REdnbUs?oc=5)
+
+---
+
 ### [Diabetes Mellitus in 49,XXXXY Syndrome: A Rare Association](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">diabetes mellitus</span>
@@ -529,16 +539,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ldFFfMldxZX
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFUWxGWkpJS25pMWd6U255UEdFODhtZ3lyQXVmY3dMMkFEWlU2Z1ZILWRWTlcwYzh1NV9kbV9NRzFQU0NjMG1OdmpfWFNXOEtyWnZZU3U2bUFCS001d1FEZ0F5OVVUdXp0VVBXcFpHZ25pUGN5RlMwTDNtUHdKakVWY25JQUd2QjJ3SE91bm5qNnVGUUlJcW56ZTRV?oc=5)
-
----
-
-### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
 
 ---
 

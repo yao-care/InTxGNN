@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 27 articles, 7 related drugs."
+description: "Health news about dermatitis. 29 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>27 news articles</strong> and 7 related drugs.
+<strong>dermatitis</strong> currently has <strong>29 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,23 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+---
+
+### [Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
 
 ### [Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5)
 

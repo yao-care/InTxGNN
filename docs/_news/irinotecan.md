@@ -75,6 +75,16 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX
 
 ---
 
+### [NCCN collaborates with Guatemalan group to standardize national cancer care](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
+
+---
+
 ### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -505,6 +515,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 
 ---
 
+### [Nurse Navigators Key to Early Fertility Talks in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2FCQ3l4bkJ5WUp5UzhCR0wycEpXRFNqMGlxa2x6THRuZXB3SDBYcUF0V1BmRllsZjFfLWNEYXNic0NDV1dlUURlU3RkS0tVMjM3RVVWR0Nmc3F3YlRPMm9STVFVRnctYkRaVkFtc1NnUmhhYmw2cVhMWldEYmdCNWo2bGlhWnZUUWE5ZXB4RFE2LWZDTXdPTkdmT2VzNW8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2FCQ3l4bkJ5WUp5UzhCR0wycEpXRFNqMGlxa2x6THRuZXB3SDBYcUF0V1BmRllsZjFfLWNEYXNic0NDV1dlUURlU3RkS0tVMjM3RVVWR0Nmc3F3YlRPMm9STVFVRnctYkRaVkFtc1NnUmhhYmw2cVhMWldEYmdCNWo2bGlhWnZUUWE5ZXB4RFE2LWZDTXdPTkdmT2VzNW8?oc=5)
+
+---
+
 ### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -512,26 +532,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
-
----
-
-### [Dialysis Patient Reaches Breast Cancer Complete Response After Treatment Switch](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
-
----
-
-### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 ---
 

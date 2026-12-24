@@ -63,6 +63,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FL
 
 ---
 
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
 ### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">gout</span>
@@ -110,6 +120,16 @@ Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQ
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDd2bExtNFA2Y2xRLXBFSE1qUnZqd0dRSGo2NzYxanVNOHdkVlBBcUZ5RVFaN0d5RThiZkxsUmN6UkhkLWlSRHNCenRvdnNFYWdwU2NPWTQ3X1lVWU5DY2d1VGt2cnJWYWlWV0dBY0dOOUJtWXdhREszLVlDejAtalJRTmJrN0xrenkyLS1aM3gwZkZlNVNoOVBDamctNzBJc1hwd0lfd0hKdGRBNnlUdWFMTkZRYWdLN2dpVENOSFhFaHp2dVdId0czUDFQRmRaVGtRNmpSUWVBb054VG1MSVkxM1N4TlFaZmc?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDd2bExtNFA2Y2xRLXBFSE1qUnZqd0dRSGo2NzYxanVNOHdkVlBBcUZ5RVFaN0d5RThiZkxsUmN6UkhkLWlSRHNCenRvdnNFYWdwU2NPWTQ3X1lVWU5DY2d1VGt2cnJWYWlWV0dBY0dOOUJtWXdhREszLVlDejAtalJRTmJrN0xrenkyLS1aM3gwZkZlNVNoOVBDamctNzBJc1hwd0lfd0hKdGRBNnlUdWFMTkZRYWdLN2dpVENOSFhFaHp2dVdId0czUDFQRmRaVGtRNmpSUWVBb054VG1MSVkxM1N4TlFaZmc?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFht
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
----
-
-### [What Does the First Patient Enrollment in GEMINI-1 Mean for Monte Rosa Therapeutics' (Nasdaq:GLUE) MRT-8102 Gout Study?](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
 
 ---
 

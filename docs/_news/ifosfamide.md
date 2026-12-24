@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ifosfamide News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 <span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
+
+### [NCCN collaborates with Guatemalan group to standardize national cancer care](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnVUb3dH
 <span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
-
----
-
-### [Director of the Leukemia Center speaks about blood cancer treatment.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
 
 ---
 

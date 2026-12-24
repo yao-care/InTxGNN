@@ -114,6 +114,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSU
 
 ---
 
+### [NCCN collaborates with Guatemalan group to standardize national cancer care](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmhYMl80QVJfQXRwY1VleWxZNXpuZnVUcDdYYjdQY0U0MVJNN0U5SXhQRkp0Nll2ZDRZTjRXNjQxQWg2MExDU3l2OW9lTGtRRVRBMFlRUFZmQmI1V0ZEX05teGFfd0JibGNuR3lsRlBHbHlWNkpHRk5BbzlfM09SM05ZNXk5MVlJeFNkZ0VkOFFzdUxFWVRjMnY1YWpqcmJDa25DcHFCNVZET1VzNzRfb1pFMllsQmRENXBMRXNYV28?oc=5)
+
+---
+
 ### [Scientists Find Drug That May Prevent Triple-Negative Breast Cancer From Spreading](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZreVg1Y3hFZFFLS0NhSGRpOEpXejNXeW1Ycmh3MGJJTlA5S1N1TjZtZ2FLSVhlajR4Skw5T095MUhpNlFYUnZsTU1QaXFfQlVGaGtJUkREbXIyLXM2akV6V25WSF9FbTRXd2FfQWlTSjRvX2pGamRNNmFoZ1BOb3ZVbFFPZ0tLZmN5U1ZOMWJiZjdGcnpjeDNFNDlLODZSYUlaMUhqd2FLVUJvZUE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -531,16 +541,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEQyX0
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Y3BPWG5xb3hEUG1RbGRMd3dZcmVWaG02X1NBck9WTFYzYUpmQVU1d1ZkV29yZTgzWllteTZENWpVUU9ya2xaVF9EdWNCVFhOTFlZTkN4clhZY19QRlNRaVFJZ05FOXM?oc=5)
-
----
-
-### [Breast cancer diagnosis in India sees shift towards advanced imaging, multi-modal testing and early detection](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQalo2Y1pCS0ZYV3BqcnN0b3FVZ2Y4Tm9JNWc1d0VSeEJNQjAyOG9wWlZjYXMtY0FNZEtxRkdNTHdwZ2t2a1ctcHFaUEpJUjlLT1R5dWszeFp6TkJvd2tHeTJ0NEtOenpmbVdGNDJvVjRDYWRKcUlzc2RDUGJYSjR5VWhDVnhuMW85SjFWY1hLX3Z1dURyZDgwdTBSckZ4d3U4bFM0aWYybXJ1Z0swR3hacWYzV09YWGpCVjZVanYtT05yTlpzelp2Z3hnV3lwY3pJMVpXV0V6X1NoYVh4dUdrY1QxNWE5dm8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [www.indiagazette.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQalo2Y1pCS0ZYV3BqcnN0b3FVZ2Y4Tm9JNWc1d0VSeEJNQjAyOG9wWlZjYXMtY0FNZEtxRkdNTHdwZ2t2a1ctcHFaUEpJUjlLT1R5dWszeFp6TkJvd2tHeTJ0NEtOenpmbVdGNDJvVjRDYWRKcUlzc2RDUGJYSjR5VWhDVnhuMW85SjFWY1hLX3Z1dURyZDgwdTBSckZ4d3U4bFM0aWYybXJ1Z0swR3hacWYzV09YWGpCVjZVanYtT05yTlpzelp2Z3hnV3lwY3pJMVpXV0V6X1NoYVh4dUdrY1QxNWE5dm8?oc=5)
 
 ---
 

@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
@@ -60,6 +60,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQl
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+---
+
+### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
 ---
 
@@ -110,6 +120,16 @@ Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQ
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDd2bExtNFA2Y2xRLXBFSE1qUnZqd0dRSGo2NzYxanVNOHdkVlBBcUZ5RVFaN0d5RThiZkxsUmN6UkhkLWlSRHNCenRvdnNFYWdwU2NPWTQ3X1lVWU5DY2d1VGt2cnJWYWlWV0dBY0dOOUJtWXdhREszLVlDejAtalJRTmJrN0xrenkyLS1aM3gwZkZlNVNoOVBDamctNzBJc1hwd0lfd0hKdGRBNnlUdWFMTkZRYWdLN2dpVENOSFhFaHp2dVdId0czUDFQRmRaVGtRNmpSUWVBb054VG1MSVkxM1N4TlFaZmc?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDd2bExtNFA2Y2xRLXBFSE1qUnZqd0dRSGo2NzYxanVNOHdkVlBBcUZ5RVFaN0d5RThiZkxsUmN6UkhkLWlSRHNCenRvdnNFYWdwU2NPWTQ3X1lVWU5DY2d1VGt2cnJWYWlWV0dBY0dOOUJtWXdhREszLVlDejAtalJRTmJrN0xrenkyLS1aM3gwZkZlNVNoOVBDamctNzBJc1hwd0lfd0hKdGRBNnlUdWFMTkZRYWdLN2dpVENOSFhFaHp2dVdId0czUDFQRmRaVGtRNmpSUWVBb054VG1MSVkxM1N4TlFaZmc?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
-
----
-
-### [Meningococcal disease: Early risk recognition and proactive prevention.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF9wc1F6aDV1Z0Jvd2twcWpFMmhMaDR3UTVoNlRNRUNOb05UTExOaTdQTHUxRmhNOV8zdHp3MU1rVlZMSk5KbnZfZU51V0M2MWVtcVR4MjduRE1BckRKZ2E2TXJtc3FXc0NnblNTM2Q4OG12QW9Ibmx1a0lmV1U4XzBDRUNyTmJYVFlYX3Zfdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF9wc1F6aDV1Z0Jvd2twcWpFMmhMaDR3UTVoNlRNRUNOb05UTExOaTdQTHUxRmhNOV8zdHp3MU1rVlZMSk5KbnZfZU51V0M2MWVtcVR4MjduRE1BckRKZ2E2TXJtc3FXc0NnblNTM2Q4OG12QW9Ibmx1a0lmV1U4XzBDRUNyTmJYVFlYX3Zfdw?oc=5)
-
----
-
-### [Proactive vaccination expands the protective shield against meningococcal disease.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
 
 ---
 

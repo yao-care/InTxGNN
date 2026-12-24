@@ -3,7 +3,7 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 46 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 45 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>46 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
 
@@ -395,14 +395,6 @@ Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ
 2026-11-24
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZXZkZS1fUVVodmJrUUVjR1VGTElJY2xid05qdXY3TzVrdW5EejFnTDR1OHAyY3pEeVlUcXB2SGZ0N0V0VFkzNzFaZWp0QzRmYVdpMHhzcklINS0yV3FV?oc=5)
-
----
-
-### [Type 2 diabetes linked to 53% higher Alzheimer’s risk in study](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
-
-2026-11-24
-
-Source: [Mezha.net](https://news.google.com/rss/articles/CBMif0FVX3lxTE1SREVvejVJM1hJY0E1RnlaMkY1b09aY0hKZUJQcll1RFdodlJLalJSendmNWRWUzJMZG1TdV90NzBFQmF3dk1acVY0TW5URTMxaFBwSmNLc0FYSlNCTDhYTDkzcWdlU2h5cE9EdnA5NXZRQ3VjOE05dmZ2R3o2alk?oc=5)
 
 ---
 

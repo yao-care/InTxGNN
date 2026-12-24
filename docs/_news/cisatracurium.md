@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [Why Low-Calcium Pregnancies May Carry Hidden Preeclampsia Risk - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
+
+---
+
+### [Routine blood test could help predict preeclampsia risk - study - FemTech World](https://news.google.com/rss/articles/CBMiowFBVV95cUxON1VRMUZxV2p5WEVEX3lSN1pqX1lCRGJkWVIzOVpMSnRaQy1JRkZPTUFfWkFoV2hKa0c4TG41cVNyTjRaeTFYbERadURKV3ZLV3hhVndDN3lfbEhXcTFiZFZFb3lkcjlwLVRDNm5NNk9hU2RuQ180Q2pjUU1IVWl5aG1mcWZTa19FOHVham5KVlQzMXY4TDZNTUpSZ3VEbzR6X1p3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMiowFBVV95cUxON1VRMUZxV2p5WEVEX3lSN1pqX1lCRGJkWVIzOVpMSnRaQy1JRkZPTUFfWkFoV2hKa0c4TG41cVNyTjRaeTFYbERadURKV3ZLV3hhVndDN3lfbEhXcTFiZFZFb3lkcjlwLVRDNm5NNk9hU2RuQ180Q2pjUU1IVWl5aG1mcWZTa19FOHVham5KVlQzMXY4TDZNTUpSZ3VEbzR6X1p3?oc=5)
+
+---
+
+### [Preeclampsia Clue May Hide in a Routine Blood Test, but Platelet Size Cannot Predict the Condition Alone - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONy1SRm4tNmxsVGFpaUIwVkdhVG9tRVNQMHlJOWo1dkZSY3JjODJrTXJHTnVVTWcyWXc1bTEtT3h0ckRQbjNuMU5LdWNpdm1TaVBfUmFFVnBMQndqb0ZDQmVzZ2VlbW04WGdJUEpZOEprQUlSODl5N3htWUtDbGNIQWlPQnVmOHBHUlNB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONy1SRm4tNmxsVGFpaUIwVkdhVG9tRVNQMHlJOWo1dkZSY3JjODJrTXJHTnVVTWcyWXc1bTEtT3h0ckRQbjNuMU5LdWNpdm1TaVBfUmFFVnBMQndqb0ZDQmVzZ2VlbW04WGdJUEpZOEprQUlSODl5N3htWUtDbGNIQWlPQnVmOHBHUlNB?oc=5)
+
+---
+
+### [Pregnant woman with history of preeclampsia transported, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUC0tSWtWWU9lMFN0Uy1uX2ZkQTlTelpxRGpzeVFjZ0RMbGtKNERZUko2YTVqbEVWSUgxMVp5ZVMtV0c5dHNQVnp2MTY1eHhIRDhtRml0d3RHT1FVUUpYbXg3Q1UtUy1oTU9FVWdsTUZRcUluWlBGbnJ1Z2VURmRIeVlQZjgtT2NjQ095TUh5VER2NTJaTGJ3cHlqSXhIczZkWUE1ekxDYXpFd0U1UHFhVGUtZjd5NTFJajRkeGdyTTBlRUFhVW4xQkw1bVU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUC0tSWtWWU9lMFN0Uy1uX2ZkQTlTelpxRGpzeVFjZ0RMbGtKNERZUko2YTVqbEVWSUgxMVp5ZVMtV0c5dHNQVnp2MTY1eHhIRDhtRml0d3RHT1FVUUpYbXg3Q1UtUy1oTU9FVWdsTUZRcUluWlBGbnJ1Z2VURmRIeVlQZjgtT2NjQ095TUh5VER2NTJaTGJ3cHlqSXhIczZkWUE1ekxDYXpFd0U1UHFhVGUtZjd5NTFJajRkeGdyTTBlRUFhVW4xQkw1bVU?oc=5)
+
+---
 
 ### [Why Bengaluru must not ignore migraines - Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
 
@@ -71,6 +111,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFltV1
 <span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
+
+---
+
+### [Four Plasma Biomarkers Predict Twin Preeclampsia Early - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
 
 ---
 
