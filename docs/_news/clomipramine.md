@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clomipramine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety disorder</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [We Asked a Pharmacist How Long Magnesium Takes To Work for Sleep](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+---
 
 ### [Assessing Emotional Effects of Lisdexamfetamine Therapy in ADHD](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXg5Smg5czhobWt0VVZZbXB0alZaX1NyTFlFSlczeW43Y2cyb1JVbTFqVmRyS05WRkxhRy1zM2dwNDBnTEo4VmZGcHZvNDlyT3pNSEFySURMdjM4ZzhQRkR2T0M5aUwybHVLT2hlR3AtdXY5blRXRzZndFEyQWRGdDdTNURTVVhhUlc5ZG1JbTJDSkR0MXpRZzRjcmllcDkzSVRvZUwwcWFiZw?oc=5)
 
@@ -82,6 +92,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 
 ---
 
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
 ### [This ADHD medication is nicknamed the ‘divorce drug’: Is it really ruining marriages?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkFkMmpJdlloaDZxbS00ZkFvVk1FTTQyVC1nQjBPbWVCUmdBOTBKTEVtYlBXdlBPSmw2NmFNUFp4VFhSSHd4WU5LVWRHV1dHcFl4RWdocjMxUXNWLXZDTkJaMl9wTUdmS3FGd3BERG92TkI4SmJDNDQxUnBBdnJrbUJfWXlWcmppNmphQmxfUkpLQ0xqUk1nUTJjRHAxbWNGQTd1MkF3NXV5MmVhRmVBT092Wk91MGhxUkhiZjU2RkNPaC1JNHk4VlbSAdIBQVVfeXFMTkl6dkxBQzhBMjhDQTdmNk9fcGxaSGY4SGNITnFNcmdQRV82ang0X2RCOXBGMlpNZnd4TnljWXhET0hZdkl4d281Z2tPeXR5MnRYMkhqYkZ5LXplcV9FN1BoMXZHbVlTSXVhbjREcWcxelVDTnk5T0k1M2pyV2k2S0RnT3VnQjM0V1hGTF9qNVhxd3A4VDBnckVQUlNXNTlsN0puTXhnRTlzT0gtUGVFNmtrdnNpUUlWZURMUlNSb19VOGdNekpWbWZudk0tTUJWcmFR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -89,6 +109,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkFkMmpJdlloaDZxbS00ZkFvVk1FTTQyVC1nQjBPbWVCUmdBOTBKTEVtYlBXdlBPSmw2NmFNUFp4VFhSSHd4WU5LVWRHV1dHcFl4RWdocjMxUXNWLXZDTkJaMl9wTUdmS3FGd3BERG92TkI4SmJDNDQxUnBBdnJrbUJfWXlWcmppNmphQmxfUkpLQ0xqUk1nUTJjRHAxbWNGQTd1MkF3NXV5MmVhRmVBT092Wk91MGhxUkhiZjU2RkNPaC1JNHk4VlbSAdIBQVVfeXFMTkl6dkxBQzhBMjhDQTdmNk9fcGxaSGY4SGNITnFNcmdQRV82ang0X2RCOXBGMlpNZnd4TnljWXhET0hZdkl4d281Z2tPeXR5MnRYMkhqYkZ5LXplcV9FN1BoMXZHbVlTSXVhbjREcWcxelVDTnk5T0k1M2pyV2k2S0RnT3VnQjM0V1hGTF9qNVhxd3A4VDBnckVQUlNXNTlsN0puTXhnRTlzT0gtUGVFNmtrdnNpUUlWZURMUlNSb19VOGdNekpWbWZudk0tTUJWcmFR?oc=5)
+
+---
+
+### [Chris Hemsworth Reveals His Battle With Anxiety: Here Is What He Does](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+---
+
+### [Pain and Anxiety Predict Expectations in an Endometriosis Cohort](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Times of Malta](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
-
----
-
-### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
-
----
-
-### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Duloxetine</span> <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L2); “anxiety” → predicted indication “anxiety disorder” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
-
----
-
-### [Nicky Hilton Told 'ADHD Is No Excuse' After Her 'Painful And Embarrassing' Admission Amid Lobster Salad Scandal - The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
-
----
-
-### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
 
 ---
 

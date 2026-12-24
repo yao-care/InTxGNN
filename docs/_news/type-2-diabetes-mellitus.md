@@ -3,9 +3,9 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 45 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 46 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # type 2 diabetes (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>46 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+---
 
 ### [Rethinking Fructose Metabolism in Type 2 Diabetes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
 

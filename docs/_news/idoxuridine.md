@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idoxuridine. 10 predicted indications."
 permalink: /news/idoxuridine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Idoxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Idoxuridine?">
-<strong>Idoxuridine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Idoxuridine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Idoxuridine with the latest 
 <p><a href="{{ '/drugs/idoxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Genital Herpes Treatment Market to Reach US$2.01 Billion by 2035](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">genital herpes</span>
+
+<span class="news-basis">Link: “genital herpes” → predicted indication “herpetic vulvovaginitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FUWDdIajV6ekNnekpoeHZWM0FNZDY1S0ZGaHhyUjltSFVmM3J1ZS1kRFFBalo2eXZZcXRoUkc0NnBWS2R5SUU1WDIxVW1oU2l5cDlmRTBKRHI0TWJGSDVmajU4MGlfVlFldE9mRnNIWEcwS2Fray1qVUp3U3JDUHRNQlYyNElDcHR5eGw2UDlCajBVWTd1WUJRb0FpXzFNanc?oc=5)
+
+---
 
 ### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
 

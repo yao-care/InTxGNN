@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Capreomycin News
@@ -28,9 +28,9 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
-<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
+<li>sclerosing cholangitis</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococcal disease</span></li>
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 
 ## Related News (50)
 
+### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+---
+
+### [Alcohol's Age-Specific Health Risks: Brain Damage in Teens and Older Adults, Gout in 20s and 30s, Chronic Disease in 40s and 50s](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+---
+
+### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+---
+
+### [Young Gout Patients Face Higher Kidney and Bladder Cancer Risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+---
+
 ### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -50,6 +90,26 @@ This page combines the AI-predicted indications for Capreomycin with the latest 
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
+### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
+
+---
+
+### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
 
 ---
 
@@ -70,6 +130,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR
 <span class="news-basis">Link: “joint pain” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
+
+---
+
+### [Gout Spreads to Koreans in Their 20s and 30s - Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTVjeEdzU19YLVdBeWlsODRZVWxOXzQtM2JQQ0JidEVPeEFuc1locVhseFN4RndxTnZTTWVzQWlkekNGR0ptcF9pZGVnMmdQbnRNeEhlS1ZnQ0FHNGI4OXhybFhMNlAxYWJ3cC00WU5NTkdNQUpnSmxGUTZvUDRkc1NySnJSQ212djkxa3NwWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTVjeEdzU19YLVdBeWlsODRZVWxOXzQtM2JQQ0JidEVPeEFuc1locVhseFN4RndxTnZTTWVzQWlkekNGR0ptcF9pZGVnMmdQbnRNeEhlS1ZnQ0FHNGI4OXhybFhMNlAxYWJ3cC00WU5NTkdNQUpnSmxGUTZvUDRkc1NySnJSQ212djkxa3NwWQ?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF9wc1
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZ2dTQxbGJ4OEFTdHdlRFdTM09TdF9NMW1tM3Y5X0xYY3hITGUtREVHaVh1WGxGZERqSDdRMENualBXcEVpZm0yZHNwNUc2RzNUUXY3c05KSjBXUWhlUURjdEJNTDFhSFRKaHhzcnFrNldWUV9XTUdXei04bE9DSFVpMTNiQ1VwbW5uTU5n?oc=5)
-
----
-
-### [Take proactive measures to prevent and protect children from meningococcal disease.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFBRVMwazgtRmVFMnNnamE4VWRTemlVSmFRbkJxTzg0YUhzbDBZS3dvZjAxTXlWZklQa29tbDRlWVBBZmdGc19YdUUtV3R5VV9VczgzNWdpaG1pY0JBNks0cVJodnFNUjlSQl9iemo2bENCZnFRdHQ1MUJJanJhQUw5Rm5ReTdIRXFfcHUwSDlwaEU4LWE5R2c5Wk42eTA?oc=5)
-
----
-
-### [Why do experts warn that 'even one case of meningococcal disease is too many'?](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlmUnA5OXkzYUNBeVBVTnNYWFE4dXU2WEM5SEwxT0hnZGo5SHhlLU1DM2VaWDY2VU1qU0FHZ2twQU9TeFcxZC12Y1B0TW9HeVBzUmVab0hVWTVrU1c2d0tUWks0cFRyZWsyRVBweHVIVk9RNGpXQXFDRzktRmd1czA2ZUFHWUdwaUlES29lOGRmVC0yNFZsdm5n?oc=5)
-
----
-
-### [Meningococcal disease: Do not underestimate the risk of contracting this disease at all ages.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUlpMTRPakwwOUxGbXJHaGtYSXl1bDB5elBnVWlzcDZGT3N2TDRCMmNXNVpEYjRfQ3I4RWxNQkFJS0hMZWdfMGY5VnkyYmU2Qnp2SXJDa0F3Undad21pWU5Kd0ZPWF9qdDBoOXlxY1hNSUpfdjVmWGtvaXdmS2VZdWhaOTdoMjd1bEV3THJyTWM4M2s?oc=5)
-
----
-
-### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
-
-<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
-
----
-
-### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
-
-2026-12-13 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
-
----
-
-### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
----
-
-### [Osteoarthritis Review Maps How Joint Forces Shape Disease](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
 
 ---
 

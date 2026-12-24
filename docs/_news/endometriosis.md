@@ -3,9 +3,9 @@ layout: default
 title: "endometriosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endometriosis. 7 articles, 4 related drugs."
+description: "Health news about endometriosis. 8 articles, 4 related drugs."
 permalink: /news/endometriosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # endometriosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about endometriosis?">
-<strong>endometriosis</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>endometriosis</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “endometriosis” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Pain and Anxiety Predict Expectations in an Endometriosis Cohort](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
+
+---
 
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 

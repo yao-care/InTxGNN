@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Imipramine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 </div>
 
 ## Related News (50)
+
+### [We Asked a Pharmacist How Long Magnesium Takes To Work for Sleep](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+---
 
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
@@ -111,6 +121,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 
 ---
 
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
 ### [This ADHD medication is nicknamed the ‘divorce drug’: Is it really ruining marriages?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkFkMmpJdlloaDZxbS00ZkFvVk1FTTQyVC1nQjBPbWVCUmdBOTBKTEVtYlBXdlBPSmw2NmFNUFp4VFhSSHd4WU5LVWRHV1dHcFl4RWdocjMxUXNWLXZDTkJaMl9wTUdmS3FGd3BERG92TkI4SmJDNDQxUnBBdnJrbUJfWXlWcmppNmphQmxfUkpLQ0xqUk1nUTJjRHAxbWNGQTd1MkF3NXV5MmVhRmVBT092Wk91MGhxUkhiZjU2RkNPaC1JNHk4VlbSAdIBQVVfeXFMTkl6dkxBQzhBMjhDQTdmNk9fcGxaSGY4SGNITnFNcmdQRV82ang0X2RCOXBGMlpNZnd4TnljWXhET0hZdkl4d281Z2tPeXR5MnRYMkhqYkZ5LXplcV9FN1BoMXZHbVlTSXVhbjREcWcxelVDTnk5T0k1M2pyV2k2S0RnT3VnQjM0V1hGTF9qNVhxd3A4VDBnckVQUlNXNTlsN0puTXhnRTlzT0gtUGVFNmtrdnNpUUlWZURMUlNSb19VOGdNekpWbWZudk0tTUJWcmFR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -121,6 +141,16 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkF
 
 ---
 
+### [Chris Hemsworth Reveals His Battle With Anxiety: Here Is What He Does](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
+
+---
+
 ### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">neurosis</span>
@@ -128,6 +158,16 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkF
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
+
+---
+
+### [Pain and Anxiety Predict Expectations in an Endometriosis Cohort](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFda
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandxZ1djUXV0bUZ3LW8xVXVUMzFKbkZWTmhMZ3VaQjNXVEV1SDdKWE1BV3FBYlN1R2tEV3FSOHJ1VlEwaXRiS3ZkeGhqcG03aHRHdDlndnZLNnIxRjRTMkFFWU50ektGZjBnWlAwaTRtcFljNUppMFJ1bXpwWENKOW4xN2Q1VE53bnZjMnlUaW9KM0kxeUdUbUZxbGxIaXV6dGNmTWNOZFlYZTJCMlFfMFpmeEFoWmctZkdQMm5WQTNldXQ4MHd0X2JOdUpqUk1ZZlpqa29R0gHcAUFVX3lxTE9DakM4NXJzV0lkS3lVYU5ranVrbnRkQ05fVFVlSTZTZ2kyMVN1c3pILW1qV2MtRHRzdlhCVHZlX2tXc0k3eFkweW43Nk9CUXltN1BvWEdWR0NTRlNFMTFxTTdUR1BDdE5wanhWM0IwWlVDakpOTTQzTHlpVVl0VDlYelBrQS1JbVJxdkMzWU14QVF2NEl3VmRYMUtwazJ5ay02bFd2VC1NRVRjNlNmUzBuN0ZoYXNDV21BTWNNWFdJcThBa2JoaFpWS1Y0RmxuRTlxRzl0S1ZOY0xjOUo?oc=5)
-
----
-
-### [SHELDON RIKLON, M.D.: Managing stress, anxiety during holidays - Pine Bluff Commercial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlFmbEhQcUFRSHZUQmFLaC1ZMUZzSVNZRDZPb3JiYXNIbXpEWHlfelByamVMZTBnUThHN0dwUXdnUUdDTFJMdGZIV3djOS1CRHk5OTZjdFY2eHoyTU12N2lPSmMzZTVEYTVhYS01MnExZ2poTFd4QmNUQk9KVC1pUUtqR3haVEJ6dmV4Nmc2ODAzQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pine Bluff Commercial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlFmbEhQcUFRSHZUQmFLaC1ZMUZzSVNZRDZPb3JiYXNIbXpEWHlfelByamVMZTBnUThHN0dwUXdnUUdDTFJMdGZIV3djOS1CRHk5OTZjdFY2eHoyTU12N2lPSmMzZTVEYTVhYS01MnExZ2poTFd4QmNUQk9KVC1pUUtqR3haVEJ6dmV4Nmc2ODAzQQ?oc=5)
-
----
-
-### [Alysha Tackles Health Anxiety On Anthemic ‘Hypochondriac’ - Clash Magazine](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ25NQVFNSmE2cFpKRXBpREk3ejN2OEhpdEFzbkhOVVNFbWtKUlFSQXNZOGFIaGc0NlhzS2FTYU1tNll0NlFoWDYxSDJweE9lN1FPYUt4b2NnX205MGlOcVpXcllFbHJUNzJWcUJSQll0aWNlZFNaRVg0QjgwSl9aSXJhMURZdWtFUU9vSFF5Y09IZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Clash Magazine](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ25NQVFNSmE2cFpKRXBpREk3ejN2OEhpdEFzbkhOVVNFbWtKUlFSQXNZOGFIaGc0NlhzS2FTYU1tNll0NlFoWDYxSDJweE9lN1FPYUt4b2NnX205MGlOcVpXcllFbHJUNzJWcUJSQll0aWNlZFNaRVg0QjgwSl9aSXJhMURZdWtFUU9vSFF5Y09IZw?oc=5)
-
----
-
-### [Nipah anxiety spreads across Telangana: People rush for tests, villages shut down - The South First](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3pvdDBFcVhuWUlwbGxhM2tRdlJKaDgyTFR1Zm9panpGWDRjY2hlVTd5YzBQdmpwdTJJZ0R2dFh6V2ZGYmJ5bmMxZmM1d1NxSXlkcU1SSmNaVUQydE9uNkFmaUFTcnI0WWN5SzVDUE16Wml1RU1tVkV0c3IxMDlLdm5jZnotdXQyS24yeVB1d3A4TzFVNHZrUlB3SG9TcXhpbzlyVmd4OVJXTmpudjNFWmJIQWk5eWs?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3pvdDBFcVhuWUlwbGxhM2tRdlJKaDgyTFR1Zm9panpGWDRjY2hlVTd5YzBQdmpwdTJJZ0R2dFh6V2ZGYmJ5bmMxZmM1d1NxSXlkcU1SSmNaVUQydE9uNkFmaUFTcnI0WWN5SzVDUE16Wml1RU1tVkV0c3IxMDlLdm5jZnotdXQyS24yeVB1d3A4TzFVNHZrUlB3SG9TcXhpbzlyVmd4OVJXTmpudjNFWmJIQWk5eWs?oc=5)
-
----
-
-### [1 in 4 Young Americans Diagnosed With Anxiety](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUZvU2NIaDVXZ3BTN2RmZ0xjMVRGVFJYMkU1MGRsMXk5MkxoQlduYVlVVkh2UG0tZDR6a041RnloSms2VmhueDBDMEFEaVlLWUVfcGx3ajF3QThoNldkQ1A4TW1CUVpRS1ctM3d5RG40UGNLa0RpRkxtX3RDYzl2VkdYTWY3T0FMMng0bVczU2ZvdUoyTDVKUGU0aw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Newsmax](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUZvU2NIaDVXZ3BTN2RmZ0xjMVRGVFJYMkU1MGRsMXk5MkxoQlduYVlVVkh2UG0tZDR6a041RnloSms2VmhueDBDMEFEaVlLWUVfcGx3ajF3QThoNldkQ1A4TW1CUVpRS1ctM3d5RG40UGNLa0RpRkxtX3RDYzl2VkdYTWY3T0FMMng0bVczU2ZvdUoyTDVKUGU0aw?oc=5)
 
 ---
 

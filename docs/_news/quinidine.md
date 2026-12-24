@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Quinidine News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
+
+---
 
 ### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE80Qlg
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Open Magazine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3dkRjZ1Y0FIM3p0bHdkTUhDX053V3NjM0h1TGN0dHJjS0l3NkY0X0cxMkJEaE1nRlNwNVFHRlAwdGFqR2J0Q0YzbzJJLWpucU1JNzZ6YzR1VGxFbXFXZ3FfQThQb3gzUkxfZ29pcy1hWFB0QXlkSVE5TUxwX1dNMGhPaFVZd1dzSmx4Y3FCSWdNaVNCOGhRblh2VTNuaUU0c3M1MGdkTnBza084LVRMOTlRVVZkem1YcG5Fb2tKQ3NLWXp3WTVB?oc=5)
-
----
-
-### [Researchers develop new experimental model of relapsing malaria](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWxnVG41aVZ0UWlyTEtBZlNMd2IzQmtxZmtTRFUtVW1XMHVuSC1jTnlJaXNjanByZS1YRmdndTRtenQyWHY5XzlQcFVzbmpOOTVsZGFOTkQ5Vm5NMFFzNWk0VGRudW9aWGlQSzJMZ2l3WnZOZzJBWDIzdWVIU3FuVk5WR0xieHJMV1F4dDAzM1VXYWwtRFktSUxNZVBiMDB4VDd1S05JbGdGMFRId3lSMw?oc=5)
 
 ---
 

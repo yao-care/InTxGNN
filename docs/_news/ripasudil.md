@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ripasudil. 8 predicted indications."
 permalink: /news/ripasudil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Ripasudil News
@@ -41,6 +41,56 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
+
+---
+
+### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
+
+---
+
+### [From Engineer to Luxury Lingerie Founder While Battling Glaucoma | Taquiela Wright on Passion & Faith - FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLejdpMUdaeDhZYVhMQ3Zkd2s5cmNJdFJXMDhybUQ3UEpwNjgzYlJlODNramdQTVZtazNORUF4YUNnVUdKTTNpUmhBd0NmOXFMM283WXRjNkVNb1Z5SlHSAWNBVV95cUxOT21Va1kzc3pfSTRzbnpWR3Jua3dEWXdRVWVySG9SSGFQVWJUUkhNVVlBOTZUY1gyeDQzY0x6NTJPUldFRjR1TGhILWhDT2VycHE5YURFeFp0Vjk3R3QxcnU2eTg?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FsVkJlcVIxdnhONnVCTmxXbmxfRHFuSVp1Q0ZYRjdWaFRzSjlHa2pEajVJOG1UVUZNOTRhTDJPY1A3WTdDWjgzUnVlYjl0SVF5Nmp2MmdyM3RMRkFnUE9BSDJhU01uODBRMVFkM3B3Nml6d0VQenhhQ3ZPSmFHRmhqOHVocWQ3b3pBQ2M3Q2U?oc=5)
+
+---
+
+### [Bausch + Lomb (NYSE:BLCO) Wins FDA Clearance for a Glaucoma Laser and Sharpens Its Vision - Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHZfTEY5M1p3TFpOQXA4dGc4V2wyMjV6TUFVSUIzZjB3LU1WS2xpRWU3LVNnaVEzOTBIdU9GcTlpOUhJcEJYN292QzBOV2Y0OUJ0T2RjWFo2Vzk2ZVN2RXVqaGlmWlBaQWlnOXV5VUl0LUpzTkZTVkNWWWtIVlN3Vk5kbzI4ZmcyQ0Izek93bm1NcVR3NDFidlA2V2hZS2p1UEs3WXhUZmQwWnhzb0plNHVHREQ5ZkZjVVBBOW9wTDZyQTRu?oc=5)
+
+---
+
+### [2026 glaucoma highlights: Top expert videos and stories - Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
 
 ### [AI can use smartwatch signals to detect high blood pressure](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
 
@@ -489,56 +539,6 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiswFBVV95c
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlWVkRoSFY5aE8yNWNKcDVxQTFHYkMwVzFseVRDTkRYN2t4anBZZEc0RVozRjR0UWVUbmMwaURxa1NBbzVYNEdOSnFmeGoxV01wcXcwTlRxX054Q2lyLVh0cXlaNU5zN0dFanpkd0x5YzlQZDRBOXdCVXRTdWJvY2JyWnF1Y3QzXzZKNmZycDB3dG9Fdjhyejdzd1BfS2ZvV29LMTdQQzFmWVJUZUUtVg?oc=5)
-
----
-
-### [Trial finds higher self-management scores with loss-framed hypertension videos](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVJEQ1F0WjdadXBFd3BtVnNqS3FPNWl3SFdINFRnTlh6WmIxMjIydTRCNkh3R1JxR3NLaHRZSzg5NjdGejNOVGs1aG1zeE42ekZNVFIwYWlnOWtKYVY5WXdIOVpCSGFwdzVWYTdfV2Y5eHBWWkJtaTYzTGNrOExuaVNUQXpXb2w2LVQ5ckk5UDQ4R19wdDlJYmtmZzh6Q0QwblBCSGNR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVJEQ1F0WjdadXBFd3BtVnNqS3FPNWl3SFdINFRnTlh6WmIxMjIydTRCNkh3R1JxR3NLaHRZSzg5NjdGejNOVGs1aG1zeE42ekZNVFIwYWlnOWtKYVY5WXdIOVpCSGFwdzVWYTdfV2Y5eHBWWkJtaTYzTGNrOExuaVNUQXpXb2w2LVQ5ckk5UDQ4R19wdDlJYmtmZzh6Q0QwblBCSGNR?oc=5)
-
----
-
-### [Seongdong-gu Expands Hypertension and Diabetes Medical Expense Support to All Ages, Up to KRW 80,000 a Year](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE82d0NKZVNpYjVvcDBEb1hBU2FuYTA5N3lxd0liblI5SUxFUjhIU1ZNTGxWTGFCNXhBZVJVZnBIT1pxODRfbkN1VTFvR0xvNmpLM2VRWHhlWGUzSno4clZDYnVBcmM?oc=5)
-
----
-
-### [Apple Watch Series 11 | 24-hour battery, hypertension alert](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVUNTVHNCb3FVdkRDRTRDeS1fS2licGxqdWE5VGNBb1JtV2U0aW42clhnS0tidGRMclo0SGZ2T0tBSUVBV2VralA4a1k1V253eGRxdnhfcm83VFduRHh0bEk0UQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [AppleInsider](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVUNTVHNCb3FVdkRDRTRDeS1fS2licGxqdWE5VGNBb1JtV2U0aW42clhnS0tidGRMclo0SGZ2T0tBSUVBV2VralA4a1k1V253eGRxdnhfcm83VFduRHh0bEk0UQ?oc=5)
-
----
-
-### [Apple gets the green light for Hypertension Notification feature](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlrRVk1by1kMDJ1V2xkdEpMNERVeTF4TXJCclNRcVRiMHprN0ROT3lIenZrQU1LMjNsMkwtcmhjZ2hBSUlpci1wNUVzRk5LYzJZMDVtQlJPeVU2WFE2TEhaMzRCb0xBWXowLTd1aTFSMXN4M0hDSDhzdw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Mashable](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlrRVk1by1kMDJ1V2xkdEpMNERVeTF4TXJCclNRcVRiMHprN0ROT3lIenZrQU1LMjNsMkwtcmhjZ2hBSUlpci1wNUVzRk5LYzJZMDVtQlJPeVU2WFE2TEhaMzRCb0xBWXowLTd1aTFSMXN4M0hDSDhzdw?oc=5)
-
----
-
-### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
 
 ---
 

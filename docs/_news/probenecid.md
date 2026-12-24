@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Probenecid. 3 predicted indications."
 permalink: /news/probenecid/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Probenecid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Probenecid?">
-<strong>Probenecid</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
+<strong>Probenecid</strong> currently has <strong>37 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ This page combines the AI-predicted indications for Probenecid with the latest h
 <p><a href="{{ '/drugs/probenecid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (37)
+
+### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+---
+
+### [Alcohol's Age-Specific Health Risks: Brain Damage in Teens and Older Adults, Gout in 20s and 30s, Chronic Disease in 40s and 50s](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+---
+
+### [Cold season gout: 7 care tips to help reduce pain and control uric acid](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+---
+
+### [Young Gout Patients Face Higher Kidney and Bladder Cancer Risk](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxQejVJNl83NkNGUDF2dlNMSnd5NkM4WV9nNXNXaUFHWXdmeUs3bkJDR1NtQ3ZyTEZBSzZsdnpxSURUY05ES3NZNGhqQ2liWTI2VXQ2ZFc5NzVpVlZwREtFSmFGQjNMWmxVSGdjdk1hdFY5Z0d6eHJidlFoS0xmenVDNFJUS2VtWWtYR1cxVg?oc=5)
+
+---
+
+### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
+
+---
+
+### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
+
+---
 
 ### [Chinese Study Maps Children’s Uric Acid Across Age and Sex](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
 
@@ -44,6 +104,16 @@ This page combines the AI-predicted indications for Probenecid with the latest h
 <span class="news-basis">Link: “uric acid” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxORmlWZTZfMWs4SF9wVkR6dFhoOU1WNTlKOVN1MUFUcVdLNUJyZ1RhNlBkcV9kcUpTWjJHc3ZvaUNudjNmbmliVnR2bTdqRlRrencxWWJOTS1scjdHVk1SZmNuV0NHRUhOSE83T3JHU1pfV2NPSXdid0FXNjhvUmYySHRaZ3pjRXB3NUE?oc=5)
+
+---
+
+### [Gout Spreads to Koreans in Their 20s and 30s - Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTVjeEdzU19YLVdBeWlsODRZVWxOXzQtM2JQQ0JidEVPeEFuc1locVhseFN4RndxTnZTTWVzQWlkekNGR0ptcF9pZGVnMmdQbnRNeEhlS1ZnQ0FHNGI4OXhybFhMNlAxYWJ3cC00WU5NTkdNQUpnSmxGUTZvUDRkc1NySnJSQ212djkxa3NwWQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTVjeEdzU19YLVdBeWlsODRZVWxOXzQtM2JQQ0JidEVPeEFuc1locVhseFN4RndxTnZTTWVzQWlkekNGR0ptcF9pZGVnMmdQbnRNeEhlS1ZnQ0FHNGI4OXhybFhMNlAxYWJ3cC00WU5NTkdNQUpnSmxGUTZvUDRkc1NySnJSQ212djkxa3NwWQ?oc=5)
 
 ---
 

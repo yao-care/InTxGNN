@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about seizures (epilepsy). 15 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # seizures (epilepsy) News
@@ -44,19 +44,19 @@ Source: [inkl](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9l
 
 ---
 
-### [Individualizing Exercise Prescription For CV Disease Prevention - American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
-
-2026-12-22
-
-Source: [American College of Cardiology](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2JCVWdLd2NxZlhTZmt1V1pteFNhdUFsZG1DeUVCMHZxam1ja1BERmJUV3NGSm9YWnBDUXZScTR1aGJnUW9jR1RZMU9nZ0x3OERjSGlTSnhIdnBqWFgtMFI2bDNhTEdxTURLWkxzVTRXQkxvbjctWFktTDJhZ2U3RXNSRlduQ2luR1pIZ25wU2kydjd3NkpFMmJ6ZWNhM1dXWVZNYzB0V0RoVlREN1hhd05EejFOZ09VdGVMdjF4NTRLOE56Umtkckdn?oc=5)
-
----
-
 ### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
 
 2026-12-21
 
 Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
+
+---
+
+### [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
+
+2026-12-21
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWxyOG9ZTjBlOUhsZ0o2NUw0b0U1MktmaDNuVHZKa0d0elFWcGJiUXZwRzhpeWtlUVNTaFVZMnhRUy1fYWNJOVBfTGdQWmlZVHVfUllWWFQwcThGMURGSWNxbC1hem8zdTdFbmtaclZOcjlnTTN5NjZDakRkYWthSW42d1hFa0Q1MzdxOVNZWk9iR2RzWUhOUGlZQlpmY0lKaTFOMU1VUVpkTkpkbEI2NEN6N1NfREprenM1RUlPcTh2RVU?oc=5)
 
 ---
 

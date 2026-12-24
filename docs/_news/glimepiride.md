@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Glimepiride News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 </div>
 
 ## Related News (50)
+
+### [Diabetes Mellitus in 49,XXXXY Syndrome: A Rare Association](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes mellitus</span>
+
+<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5)
+
+---
+
+### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
+
+---
 
 ### [Common diabetes medications linked to higher risk of phimosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTV9zYXdIcmhCcVNvVjBtYlNuY0x6ZW5EYTdHWXBSM3FXSWt6cDJLN0dFRjh5MFNCRGdRb2praFZnellpeV96NzZrb0k5MTNGV25Xb2FDbk91VlJuay1Uakg2LVNFVTZEemNKTlRQYU1QNTRQYmJ4MHdRT09NZFl0dHZxMC00ZFBMNUNOTENrZHQwWlFfVEg0MTRuZDQyVHdJM1NJMWhvSUowVC0xYkE?oc=5)
 
@@ -520,26 +540,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXZMazM5UzhFU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
-
----
-
-### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
----
-
-### [8 Skin Changes That Can Signal Diabetes, From Dark Patches to Slow-Healing Sores](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGdhWVJKVUxRVzcyTzhYaTA3Tmdna21nZnY3TEw0YnY1NnladjNhMmd0R1o2WnZKMjh0dnpSWTBUdDlpNW1lX2o3RnFQckx6dzhqcGdKR0NjXzJSc2dKU1RlT2d3eVZXaGNqWjBEbXZkN0hHNUZUVGsxOUpPWXJDc1k4LVhRcFFnTGd5a0Y2ZFdNUlVjN0dhNldKS0xxUUxPZmV4ejY5ZlZ6Zm51MmxsUnFjU0FxZUdHNjRMRw?oc=5)
 
 ---
 

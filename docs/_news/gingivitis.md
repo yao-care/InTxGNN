@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (gingivitis). 8 articles, 1 related drugs."
+description: "Health news about gum disease (gingivitis). 10 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # gum disease (gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (gingivitis)?">
-<strong>gum disease (gingivitis)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>gum disease (gingivitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+---
+
+### [Public Data Analysis Finds SLTM-High Plasma Cells in Gingivitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+---
 
 ### [How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health](https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEFYMDZtdS1XbndoS0d4MUFackE1OTJJeDVRaFNXelNTMmxUeTVLd2dHNHRMTEZ4SEpTM0NKZV9OZW42NURIa0c3SEx1eGZPRXNxMlFxVGM2VC1ra2dWMWhpdnhmeGdkWnFVX3lSVk95YjNkSHZMY3MwaGFNWVNndjFvV3BJd25vMkVfeE5TSDY?oc=5)
 

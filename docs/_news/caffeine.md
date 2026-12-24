@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Health & Wellness: Motion is Lotion: When nerve pain brought life to a halt, surgery got things moving again - Up and Coming Weekly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZFVjUTFwd25aQng5YU5ycFBqSzhxY1g3RFQ2cDNOV2tkeUpzeUd0Mnh6d2s3WG9Lck05X19ydHRzeUNSUmFFTF93UEZMZC1GWW9fUFM2WEFLczZJT3h0TVIwc0NlaEpJcTB5V0JHVG9oendabWpvcGVBMFRuRTE0VHh4cG14TzZHX1pORjd3VFdHVTRUZVN5bm11aWJ2OVJFa2VueFdRTEo1eXg5ei01R3AwV3Nxa0JlekQ5T2h5V3YtX3JRYkpDR2NjWEZyUTBwZlc5Rzl3cnlEczRtT1NoZVNQRDhuS2dzTGZodTUtSG8weFE?oc=5)
 
@@ -169,16 +169,6 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUlpTHczUkloTVFGQ19aeG1FOWJaRkV5ZTlyQ1loLWNRMUVycmhMbUotckZ3cnZxYnNXNE9ZZWJ3ZWdqZ014emdXNEI0cTNtTkNDQXRuNmVFbEd5bUpCLTlhVTlLWjlJZE9qQTd3R2xEcDllUmIwWk4tY1VuS096UUUyOFZJdzkzb1hQcU1ScFhYelpEVnBxX04wR2RjUFNX?oc=5)
-
----
-
-### [Not getting enough sleep Here’s how it’s affecting your memory - The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxONnBUTTRKVmZNWm1JWWExU3h1bTAxbjhJd2FHNlpZck10QzhYR21nV1VYZU5VWWVkMFBPRVBpWmNwME50bXFHUXg2djZKa1h0N1lJSE1rSTNRc29TNEhKUUp4dVUzcV83em1aWm1iYl9hYVFGcGFwZUV4V2RUZmxtMEZsR2pjVUZ2ZGR0Ml9BMUhSc3ZUY2owMUU1alZHUkdXbjFub0hkd0FJMW9FdWhYRXFyMDFtZTQ3UnBSUkhzZFA3NktoUlRz0gHMAUFVX3lxTE4yZ1RzV2Znb09tM3UtR3ZUWHYzZUVlU25tQUtfcHA1c09IaVFIY2VNQy1HZE00Y1V6N0NqUzVJSkctUU84clluaE56cmxjSGJ4bFI1Z2w1LWZyNmVNdjVxOXpYdmt6SjdfYWFNYU9YWS1MMGs1bmVhRkVMZjFRb0NvWG12MTFYNi1qODJ3R2FjNDlwZnA2UFdTYUprZTBsVUFEQmFDM1p6YTkwVG9sVnFSd1RPYUpOSmo0aG5KY3VmZ3o2NHJZeDlTNm9QNQ?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Caffeine</span>
-
-<span class="news-basis">Link: “caffeine” → the news mentions this drug</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxONnBUTTRKVmZNWm1JWWExU3h1bTAxbjhJd2FHNlpZck10QzhYR21nV1VYZU5VWWVkMFBPRVBpWmNwME50bXFHUXg2djZKa1h0N1lJSE1rSTNRc29TNEhKUUp4dVUzcV83em1aWm1iYl9hYVFGcGFwZUV4V2RUZmxtMEZsR2pjVUZ2ZGR0Ml9BMUhSc3ZUY2owMUU1alZHUkdXbjFub0hkd0FJMW9FdWhYRXFyMDFtZTQ3UnBSUkhzZFA3NktoUlRz0gHMAUFVX3lxTE4yZ1RzV2Znb09tM3UtR3ZUWHYzZUVlU25tQUtfcHA1c09IaVFIY2VNQy1HZE00Y1V6N0NqUzVJSkctUU84clluaE56cmxjSGJ4bFI1Z2w1LWZyNmVNdjVxOXpYdmt6SjdfYWFNYU9YWS1MMGs1bmVhRkVMZjFRb0NvWG12MTFYNi1qODJ3R2FjNDlwZnA2UFdTYUprZTBsVUFEQmFDM1p6YTkwVG9sVnFSd1RPYUpOSmo0aG5KY3VmZ3o2NHJZeDlTNm9QNQ?oc=5)
 
 ---
 

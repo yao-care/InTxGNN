@@ -3,9 +3,9 @@ layout: default
 title: "influenza News"
 parent: Health News
 nav_exclude: true
-description: "Health news about influenza. 18 articles, 1 related drugs."
+description: "Health news about influenza. 19 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # influenza News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about influenza?">
-<strong>influenza</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>influenza</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “influenza” and lists
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUldBMU11WHFxSDh1R2RoVDYzOWRURXRlVFJWdFRST0J4TVlUY3Baa1ZFdko0TDd6cDZGUDVaLXZnS3JER0FUV19uQUZ5T2F6Q0g5LUFiUWNFak9fOXVF?oc=5)
+
+2026-12-24
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUldBMU11WHFxSDh1R2RoVDYzOWRURXRlVFJWdFRST0J4TVlUY3Baa1ZFdko0TDd6cDZGUDVaLXZnS3JER0FUV19uQUZ5T2F6Q0g5LUFiUWNFak9fOXVF?oc=5)
+
+---
 
 ### [Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 45 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 48 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+2026-12-24
+
+Source: [Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+---
+
+### [What’s New in Heart Failure: Trial Highlights From the 2026 AHA Scientific Sessions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSTBHdEdyOVFnUE5BV2djSWdFdWxRa2NGQzlfUlhCLTdidkdwcXlzdVh5T0Z2Y0k0bW1YOFpDV3k4NkFUZGswSEM1NXJfYm1uWWw1WlJnRlJtamN3NjI2TzRfcURDbXgzcmdlMlJpVXlucFRaRGRrdWhteGt6RTh0M0s0NjhtMlVyTlVwV2Z4NkxrTmppZmJ1TnRpQ3N5RzRrZGRfcklQbFVQRERZVHFUUnlBbS1FRFRiMl9rUUJncXc4RkJibGdaSktLV2hEQy1oQkE?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSTBHdEdyOVFnUE5BV2djSWdFdWxRa2NGQzlfUlhCLTdidkdwcXlzdVh5T0Z2Y0k0bW1YOFpDV3k4NkFUZGswSEM1NXJfYm1uWWw1WlJnRlJtamN3NjI2TzRfcURDbXgzcmdlMlJpVXlucFRaRGRrdWhteGt6RTh0M0s0NjhtMlVyTlVwV2Z4NkxrTmppZmJ1TnRpQ3N5RzRrZGRfcklQbFVQRERZVHFUUnlBbS1FRFRiMl9rUUJncXc4RkJibGdaSktLV2hEQy1oQkE?oc=5)
+
+---
+
+### [Boston City Councilor Henry Santana announces heart failure diagnosis after extended hospitalization over the summer - The Boston Globe](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnVZeS1qUXgxQXJqcldSVmQ0MUh5V2xjTFFaeE96VFVpOEFCRklVeXo1eTM4N053M2Z2aTV3SGpLa1hLV3gtdU50bmV4N2ZlX3ZvR3JQZEVrYjZlZHhQSE81bE5OSlQzOGUxT3VMVUxyUExxSGpia1ZDQnVJNFJBZWY0TFRyMk1xWW80YzA2R3N3aHNETVlmX0xTSlRrVzFHV0pKb05fZkQ?oc=5)
+
+2026-12-23
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnVZeS1qUXgxQXJqcldSVmQ0MUh5V2xjTFFaeE96VFVpOEFCRklVeXo1eTM4N053M2Z2aTV3SGpLa1hLV3gtdU50bmV4N2ZlX3ZvR3JQZEVrYjZlZHhQSE81bE5OSlQzOGUxT3VMVUxyUExxSGpia1ZDQnVJNFJBZWY0TFRyMk1xWW80YzA2R3N3aHNETVlmX0xTSlRrVzFHV0pKb05fZkQ?oc=5)
+
+---
 
 ### [Genetic risk shapes heart failure progression in coronary artery disease patients](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
 
