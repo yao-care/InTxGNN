@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoflurane. 7 predicted indications."
 permalink: /news/isoflurane/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Isoflurane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Isoflurane?">
-<strong>Isoflurane</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Isoflurane</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Isoflurane with the latest h
 <p><a href="{{ '/drugs/isoflurane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 

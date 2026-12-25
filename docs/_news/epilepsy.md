@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "seizures (epilepsy) News"
+title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seizures (epilepsy). 15 articles, 5 related drugs."
+description: "Health news about fits (epilepsy). 16 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# seizures (epilepsy) News
+# fits (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
-<strong>seizures (epilepsy)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
+<strong>fits (epilepsy)</strong> currently has <strong>16 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “seizures” and lists 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Where Sonrotoclax Fits After BTK Inhibitor Progression](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
+
+2026-12-23
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
+
+---
 
 ### [Boy's Missing Tears Went Unreported Until Seizures and Darkening Skin Exposed Rare Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
 

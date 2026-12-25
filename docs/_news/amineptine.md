@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amineptine. 8 predicted indications."
 permalink: /news/amineptine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Amineptine News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Amineptine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
+
+---
 
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
@@ -519,26 +539,6 @@ Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRl
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
----
-
-### ["Neurosis Don't Exist Simply to Entertain People," but They Still Made the Year's Best Metal Album](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
-
----
-
-### [When Anxiety, Depression, and Substance Use Overlap: Understanding Co-Occurring Disorders and the Road to Healing](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 11 articles, 6 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 12 articles, 6 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>12 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “meningococcal disease�
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+2026-12-23
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+---
 
 ### [Meningococcal disease is dangerous because its symptoms, such as fever and headache, are easily overlooked.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWFabHVNcDQ0cndKR2hPbHNQVmRldl92ZDdPbGdwZTJTbWJkRkVVaHpXUm94QnNYSmRzVWk3UEFaZzNrR3AtVHJXcnFpZGREQTR6Q0lLQllJTnBDMms5enAyMmdGa25hTkhEUThsQW1qZGFYekcxNkFheXZzQTdsZ2ZvOUsxcW1DcnlBSzJCdVVTQW5CUlp6ZQ?oc=5)
 

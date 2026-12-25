@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Clopidogrel News
@@ -33,13 +33,23 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+---
 
 ### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
 
@@ -58,6 +68,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQl
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2FLS3Rta3FuVWRMVDJoSDQ2YTlHc0RSTU9RUl90NTZGQjZzQWJIWi14VjJ6T0Y2eHJXQzNrLVg4amJtdGQtd1NSYzNlNmE3dmZ1RlY3cEllTkZtcWl2cjJ5Y1UyclFLbnc4OURLSHJEV1NLc0RYczFwcnN0MmdhSzVrS3hmT2UxMGc?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03ajhvNWx4UGxnZ0FuSE04R3NPR1hLcjdQNWs3TnpfYXpUTldOUnRYcHpyd2dScXhBRUJYYzVocFNYdVhJYlE4Mm41RUt1NXF3YnpsSDBLd1ByMnNZLVBPaDEyNmpubXA0UkhOUmhmbk1IS2ZTMVVvODE4UTd1SWhrVHg2TUp1V19qVDhIa1BuM2wxR1BxZjdnV2RMMDh4NDRrVFZGbUgwNUtn?oc=5)
-
----
-
-### [Cheltenham physiotherapy clinic invests in 'cutting edge' radiofrequency technology to treat muscle and joint pain](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
-
-2026-12-16 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1pmOUwyUjBkdDhONFJUN05FeHFvYzd4c0s4NV9vTURTajM2V0ViaVNBc3I2XzJmcU5XOXBmYzFoX3hiR0FVNzdCQ1Y3MlFiNDNybkZPd2xfN0M0V2YwbHhFcjB4V2Jfc2o4OHl0YS1ObldqOHJPM1dHSkQwRlY1N1VPb0VYRURsWU0zZEU5ay0td0dxVUdnVDM2UWQ3QXVvNzBNaWQ1bGVYdHVsMnFWbzdTdEMxc0RMSmUwNk5tNF8tXzVzSDNZdFBwV0g5RmQzVTVqaXNqbWVzRHNmNE1reG1CSFNtQVVXakxXMC1iY1pv?oc=5)
-
----
-
-### [Persistent joint pain warrants attention - Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
 
 ---
 

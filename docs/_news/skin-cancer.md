@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 25 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 35 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,87 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (35)
+
+### [New Study Reveals How Melanoma Develops Resistance to Immunotherapy - Technology Org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS1QTDlXN3JkUmxJb2ptYS04cDI2YmhUN1FlTTE2ZDVmbDBiVERSM3QwTm1IcmF4N01PaE1HZmQ2SFpWdU9zSVJydV9wdmdpSVk2OWwwUHY1eFdtZVAySnVDd2hVZUtFVnYwOWdrSEpXcU1fUjdJMTNIXzYxcG5pZFp0MjVab2g3bjFZTUllYkV6MDRiMzUtYzBocXV6UFJxS1E5S2QzX2RTUQ?oc=5)
+
+2026-12-25
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS1QTDlXN3JkUmxJb2ptYS04cDI2YmhUN1FlTTE2ZDVmbDBiVERSM3QwTm1IcmF4N01PaE1HZmQ2SFpWdU9zSVJydV9wdmdpSVk2OWwwUHY1eFdtZVAySnVDd2hVZUtFVnYwOWdrSEpXcU1fUjdJMTNIXzYxcG5pZFp0MjVab2g3bjFZTUllYkV6MDRiMzUtYzBocXV6UFJxS1E5S2QzX2RTUQ?oc=5)
+
+---
+
+### [A mysterious black disease was found on catfish in a lake bordering Vermont and Quebec; scientists have n - The Times of India](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOVVlMZWowa3RrZkdJNGJMUUsxSGp5MVM3SkpWNXFWLWd3OWgwRmdiTnJGNVZTdlYtaFZiNmo1WDFhNGFrdTA2Rnh5aEVTRGpyMlJiT09GWXVubEY5aUdoSG1palE3cmE2Z3dncFF6QnBncHJfN2Z0SFNCMGY5Rkx0aTRtbDNDZnZOSVF3WnlWVDdvdTRfdWxMRVVRRXh1X0JtX1N1MElQeE9xNEwxVmxab1JPMHU0ZW5UNTRTV0JRQmVFNVhONm10cmtQX1I0NHF3VHNSVkU0NUJkTU9qRHI4ME1VdGF5Y09yV2o0QkFQM3d1VUw0VEIyUHBTSk5ZZEczQlAxSGxjRGV2MDJXbDhhcjBWWnRoSk9IOGpHZm9SM1hJRmV0SWlqMkJwSl9Rbnp6NmJON1YyQzFPUTNISGdXVkVhZklZaktRTVhIU3FVNWVWTDNQN1VHazRXQ3Y5N0JHcDcyWk1ILWVGaWdy0gHyAkFVX3lxTE1WbF9KblJxSUo3YWtyWVRDQmRBUy1OUmhjVE5weGxFLTBNVVpQSWRObHlmTUZ6TnNfbk1SME4wODlMMGFBUXNnVEZKZEFzV000c3pXc05RWnRhUzFLYW40eFJsVmNtZHpmV1NHMk5idDdIWlhNMmRkZmczTUllNS1fYURuM081MFNoeGc4RE9rUzBmRWtjdTd1YnA1amlSUjBLUHotZHREOUlpMHFhNzJ4NS1RdHJST1IxVlczY1VsX2VDSXc4X0pvTEstSWxsR1JPSk5paVlxM3hIN1VqSG40bnZWUHFFRUExYjU2eVNJeWpXckU3c0lSQWNTcENxS0pPNmFad0E0blhZYk55dkhxWmlFMGFxS290UENkWENpdkdMckZsMUNhQ2tpT3oxY0Jael81cEJVZ05XM0loXzRRbV9BaWpQaGpYLUNnNEZuOS1RWFNBQjZMMEVPaGdQV2xzY0RFNmZjcDZxS0hMTjdzSlE?oc=5)
+
+2026-12-25
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOVVlMZWowa3RrZkdJNGJMUUsxSGp5MVM3SkpWNXFWLWd3OWgwRmdiTnJGNVZTdlYtaFZiNmo1WDFhNGFrdTA2Rnh5aEVTRGpyMlJiT09GWXVubEY5aUdoSG1palE3cmE2Z3dncFF6QnBncHJfN2Z0SFNCMGY5Rkx0aTRtbDNDZnZOSVF3WnlWVDdvdTRfdWxMRVVRRXh1X0JtX1N1MElQeE9xNEwxVmxab1JPMHU0ZW5UNTRTV0JRQmVFNVhONm10cmtQX1I0NHF3VHNSVkU0NUJkTU9qRHI4ME1VdGF5Y09yV2o0QkFQM3d1VUw0VEIyUHBTSk5ZZEczQlAxSGxjRGV2MDJXbDhhcjBWWnRoSk9IOGpHZm9SM1hJRmV0SWlqMkJwSl9Rbnp6NmJON1YyQzFPUTNISGdXVkVhZklZaktRTVhIU3FVNWVWTDNQN1VHazRXQ3Y5N0JHcDcyWk1ILWVGaWdy0gHyAkFVX3lxTE1WbF9KblJxSUo3YWtyWVRDQmRBUy1OUmhjVE5weGxFLTBNVVpQSWRObHlmTUZ6TnNfbk1SME4wODlMMGFBUXNnVEZKZEFzV000c3pXc05RWnRhUzFLYW40eFJsVmNtZHpmV1NHMk5idDdIWlhNMmRkZmczTUllNS1fYURuM081MFNoeGc4RE9rUzBmRWtjdTd1YnA1amlSUjBLUHotZHREOUlpMHFhNzJ4NS1RdHJST1IxVlczY1VsX2VDSXc4X0pvTEstSWxsR1JPSk5paVlxM3hIN1VqSG40bnZWUHFFRUExYjU2eVNJeWpXckU3c0lSQWNTcENxS0pPNmFad0E0blhZYk55dkhxWmlFMGFxS290UENkWENpdkdMckZsMUNhQ2tpT3oxY0Jael81cEJVZ05XM0loXzRRbV9BaWpQaGpYLUNnNEZuOS1RWFNBQjZMMEVPaGdQV2xzY0RFNmZjcDZxS0hMTjdzSlE?oc=5)
+
+---
+
+### ['She's truly amazing': Support grows for Colorado Springs restaurant owner fighting melanoma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzZJeV9EVFNQRHFGUi1tXzdtM3FyU1FaOUR1d25ZQy1OLXNDY29RdUkzX1dxRnNqZGVYT29BYnJRbmZMWVBsV052ZWkwdzRLSWRFWGJmUl9HSHJHRE82NVF0OVNGU3YtZUMxVUhqaFc3bVhZdHFGQ3lNM0hqRndPWjhSNFJQZ051ekkxR2NoeWdxUHhSY3VpSkpDSDlyaXN1MkZ1MnFjUQ?oc=5)
+
+2026-12-24
+
+Source: [KRDO](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzZJeV9EVFNQRHFGUi1tXzdtM3FyU1FaOUR1d25ZQy1OLXNDY29RdUkzX1dxRnNqZGVYT29BYnJRbmZMWVBsV052ZWkwdzRLSWRFWGJmUl9HSHJHRE82NVF0OVNGU3YtZUMxVUhqaFc3bVhZdHFGQ3lNM0hqRndPWjhSNFJQZ051ekkxR2NoeWdxUHhSY3VpSkpDSDlyaXN1MkZ1MnFjUQ?oc=5)
+
+---
+
+### [Children With Uveal Melanoma Had Lower Adjusted Metastasis Hazard](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnB4QU83bm9tR0FfOEh3b0Y3cmh4V3pvWGt3UDcyNjNpbjU1Y1UzM3ZRcVpPdlphWGRGVjJZVnhMQ3BOcG1GY3NZSHE2OTZWSnM3aUxnUHplSWpKM3BoYm8tTUtNckNtV2duLVJBRWxPcFNrTTNiNks4MUpFem1QNGtMNmNyb2xFMW5rODZpdHoweWxD?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnB4QU83bm9tR0FfOEh3b0Y3cmh4V3pvWGt3UDcyNjNpbjU1Y1UzM3ZRcVpPdlphWGRGVjJZVnhMQ3BOcG1GY3NZSHE2OTZWSnM3aUxnUHplSWpKM3BoYm8tTUtNckNtV2duLVJBRWxPcFNrTTNiNks4MUpFem1QNGtMNmNyb2xFMW5rODZpdHoweWxD?oc=5)
+
+---
+
+### [FDA Grants Priority Review to Personalized Melanoma Vaccine - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlB4Mmk4ajFETkZVVkcwUGt3WWQ1TzZVdTFrb0NRdldBMjdSM2hjUlM4RTdKZFI3V0I5SWxvOHRDbWxLbjk3ZlI5SHhsUjh2Z0VEV0hfek1pR1BsNW1uV3ZPOGRMdGVBQ284WUZnakwxTlBSd2EwSFZRbWhsS3pENE01V1R5NVRtd25iNTJQTU1mMmdG?oc=5)
+
+2026-12-24
+
+Source: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlB4Mmk4ajFETkZVVkcwUGt3WWQ1TzZVdTFrb0NRdldBMjdSM2hjUlM4RTdKZFI3V0I5SWxvOHRDbWxLbjk3ZlI5SHhsUjh2Z0VEV0hfek1pR1BsNW1uV3ZPOGRMdGVBQ284WUZnakwxTlBSd2EwSFZRbWhsS3pENE01V1R5NVRtd25iNTJQTU1mMmdG?oc=5)
+
+---
+
+### [FDA Grants Priority Review to Intismeran Melanoma Combo - Voice of Healthcare](https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1RFbEJCSnhNZUNPRzlGQzNJWFBZM0hMVl9HODNqR2NCb1NBR2s3WHFPb3dsSTdYdmQ5U1ppMG9JVzVRRVl3bkpjUFJFaGRfdjFwZUZ3ZEZjcEJpSDk1MVY3NzhoM0hYMFFGRVpYdEUzSXlTdVhXNk41R19uNTdUQkZBQ2wwYWlTQ1Izc1N5TXp1c2N3N1FRWl90eWZ3M3Y4dTBKNC1EcHc5WWFBeEE?oc=5)
+
+2026-12-24
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1RFbEJCSnhNZUNPRzlGQzNJWFBZM0hMVl9HODNqR2NCb1NBR2s3WHFPb3dsSTdYdmQ5U1ppMG9JVzVRRVl3bkpjUFJFaGRfdjFwZUZ3ZEZjcEJpSDk1MVY3NzhoM0hYMFFGRVpYdEUzSXlTdVhXNk41R19uNTdUQkZBQ2wwYWlTQ1Izc1N5TXp1c2N3N1FRWl90eWZ3M3Y4dTBKNC1EcHc5WWFBeEE?oc=5)
+
+---
+
+### [Melanoma Model Predicts Earlier PD-1 Blockade Could Speed Tumor Regression](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnV0OFo4WXdZcExWM2tWVmVzT3lweUpwNjVjNGpfZHNYVl9lQ0E0cUg0ckw5TEtUazBBNVlQVF8xOUZqMnBSY1RxTmFBOXdHVXVLY2Z0amVzZmtpYzNPd0E4RVpwYl8xZlFSLTk1aXNGWXBUa0p1M1Q4cDgwcnZJem96NGdvYmQ0dzJBWEs0QkJmekxBQUhyTklqS3FyX2ow?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnV0OFo4WXdZcExWM2tWVmVzT3lweUpwNjVjNGpfZHNYVl9lQ0E0cUg0ckw5TEtUazBBNVlQVF8xOUZqMnBSY1RxTmFBOXdHVXVLY2Z0amVzZmtpYzNPd0E4RVpwYl8xZlFSLTk1aXNGWXBUa0p1M1Q4cDgwcnZJem96NGdvYmQ0dzJBWEs0QkJmekxBQUhyTklqS3FyX2ow?oc=5)
+
+---
+
+### [Melanoma Study Links Mannose-Related Subtypes to an Eight-Gene Risk Signature](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFMeFpVOEQwTm05S01Vc0xkUEJKdFdzYldYSmlJdTV0eUFzT09HMC1fVGdLOHRxcWVVT1Q3TUd6TWZoR3MzWmJXZk9mdXY5M1htcmtzTTVLN3NKN2NIdGVWdEhHVGh5NjdyU2paSy1RZEFqRzVXb3owbkVOVUNuWjFjNzJBU1FkSnFjQ0xUXzdiX19YUnZNWmIwemdxZjBQWlRUcg?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmFMeFpVOEQwTm05S01Vc0xkUEJKdFdzYldYSmlJdTV0eUFzT09HMC1fVGdLOHRxcWVVT1Q3TUd6TWZoR3MzWmJXZk9mdXY5M1htcmtzTTVLN3NKN2NIdGVWdEhHVGh5NjdyU2paSy1RZEFqRzVXb3owbkVOVUNuWjFjNzJBU1FkSnFjQ0xUXzdiX19YUnZNWmIwemdxZjBQWlRUcg?oc=5)
+
+---
+
+### [Tanning business owner who used sunbeds daily diagnosed with skin cancer at 27 - Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEhQNENhdHliQ0tjT0E0aXJieU9TSC1NdXRrR1VfWnZPenJiUEg5M2FfeEZDV05VUWpobnFrc0JHWGZwOG1najB1NlFMVWlWejlmU2NIRExJSlVFY0p6OURXRTRHQVR4NFhQT1VrNDFfYlFJQ1dtUk1yaDh1V09wZnBaQjQxZTE5WjVBN3NCRG9PZV9FdFFJRDJETjE?oc=5)
+
+2026-12-24
+
+Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEhQNENhdHliQ0tjT0E0aXJieU9TSC1NdXRrR1VfWnZPenJiUEg5M2FfeEZDV05VUWpobnFrc0JHWGZwOG1najB1NlFMVWlWejlmU2NIRExJSlVFY0p6OURXRTRHQVR4NFhQT1VrNDFfYlFJQ1dtUk1yaDh1V09wZnBaQjQxZTE5WjVBN3NCRG9PZV9FdFFJRDJETjE?oc=5)
+
+---
+
+### [Primary Anorectal Malignant Melanoma: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+---
 
 ### [Melanoma Study Flags FAM46C as a Candidate Tumour Suppressor](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBVSklLUUZqdzRwak53NzFuMkZ2Z3JDNUgxRS1iazlpeEtBQ1U2QjlMVjNoY19uTkFfUTFvR0hyUjNaOGx4dk9xMzBIUzlqaXlSN1MwVTNvZldRWGQtc05zR1hyXzJmRVNVXy1MODdRRzAyVk1UV3h5MHJPWXJKOG8wZzR3c1EtUXlmU09n?oc=5)
 

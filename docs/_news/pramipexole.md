@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Pramipexole News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 mental disorder</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
 <li>atypical glycine encephalopathy</li>
 </ul></li>
 </ul>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 </div>
 
 ## Related News (50)
+
+### [One in seven people worldwide has a mental disorder, and most of them never get treated](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tRHBMMGg3czA5a2FmYm03aG5aeEVwbno5c2pKUl9nWFlTWG9kcXA0UzNwMWJ4YzhwYkpWMThJNVdma1VBQ01CWVdJOW53UdIBWEFVX3lxTE1OX1oteVpPM0RDXzFqRkIyTlBmQ1JGdzlyWlg4aEptZ2pHZkluLU1nX2lTS3E4Y1RDX3pLSXlCenA1aXN1XzNFeW0tZVEyRVdkU0hmdjBtWV8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Хабр](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tRHBMMGg3czA5a2FmYm03aG5aeEVwbno5c2pKUl9nWFlTWG9kcXA0UzNwMWJ4YzhwYkpWMThJNVdma1VBQ01CWVdJOW53UdIBWEFVX3lxTE1OX1oteVpPM0RDXzFqRkIyTlBmQ1JGdzlyWlg4aEptZ2pHZkluLU1nX2lTS3E4Y1RDX3pLSXlCenA1aXN1XzNFeW0tZVEyRVdkU0hmdjBtWV8?oc=5)
+
+---
+
+### [🇺🇸 A doctor wants “Trump Derangement Syndrome” made a mental disorder. One commentator sees a bigger story… She claims people who lack purpose in life often latch onto politics, making it their entire identity and its showing up more on the Democratic](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0THNicFd2R0xrYllOUUlOTkw5NFhjd0pLaGxROHhWcXg3VjJ2cEl5b1YxOU80YTllN3BJWGxScnRicG56MFROYVFEU0JQd1RDdi00OTZSWjA0MTBkakZxc2hiSHVWMTg3andCZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [X](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0THNicFd2R0xrYllOUUlOTkw5NFhjd0pLaGxROHhWcXg3VjJ2cEl5b1YxOU80YTllN3BJWGxScnRicG56MFROYVFEU0JQd1RDdi00OTZSWjA0MTBkakZxc2hiSHVWMTg3andCZw?oc=5)
+
+---
 
 ### [mRNA therapy reverses schizophrenia-related behaviours in preclinical study - Drug Target Review](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWtyUGV5eHN1LVZJdlZKWmp1SkNKc2kyX1BLV1dnQnMzSTVRblgyOGQzZGRSY0NveDRpdHFLS2Eyc2k3YVNvVXpkblMxRU5qcGp5VXVqQVFpcUh3b3dOQ2VQRng3QlVxOTZ5MFdnUUVUR1pSUDR4OUJhQUwwM2lLNkh4SUNpZ1AwUng3dXgxV0dMYk1sMlg5cmdfSFVXQnB6dmxSanV0Z2EzMlFzamYzcFNnVllNTlRkTm11SUNCV0Zldw?oc=5)
 
@@ -71,6 +91,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdDhtMl84aW
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXg5Smg5czhobWt0VVZZbXB0alZaX1NyTFlFSlczeW43Y2cyb1JVbTFqVmRyS05WRkxhRy1zM2dwNDBnTEo4VmZGcHZvNDlyT3pNSEFySURMdjM4ZzhQRkR2T0M5aUwybHVLT2hlR3AtdXY5blRXRzZndFEyQWRGdDdTNURTVVhhUlc5ZG1JbTJDSkR0MXpRZzRjcmllcDkzSVRvZUwwcWFiZw?oc=5)
+
+---
+
+### [Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [TMZ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
-
----
-
-### [Wife had disability group III and a mental disorder, but the Military Medical Commission refused the husband a deferment: what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeWR4MFhObXRpT1Nud2ItbkMzSlhmbGp3WlZxUG8ybXVNRlZTbzlaazh2Qy1RbndjN2Y5ZElEQktNYUJsM1dRZXRPX2pvdzM0VkJMNG9wYnBSQ1YydTg1cEN2U3ZSWk9kV1dDUFRJQnp6REdVb2tkcG5Xcm5GYk9uSWVDdTMwS1ZuZUd5Y3NQeVBsOE5Ba2llbmlla2h5WmZzUWZoUUE3a3doVTN6NDRDWXBTVzVQQzdXXzhiTWlkX0dqbDlZMGlxd2hneDFDbU1NanNvUDd6MlFVNmJyUHNUcDZPWVhVZlBTWkhvUW9vVFhSSldEbi1n?oc=5)
-
-2026-12-09 <span class="news-indication-tag">mental disorder</span>
-
-<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeWR4MFhObXRpT1Nud2ItbkMzSlhmbGp3WlZxUG8ybXVNRlZTbzlaazh2Qy1RbndjN2Y5ZElEQktNYUJsM1dRZXRPX2pvdzM0VkJMNG9wYnBSQ1YydTg1cEN2U3ZSWk9kV1dDUFRJQnp6REdVb2tkcG5Xcm5GYk9uSWVDdTMwS1ZuZUd5Y3NQeVBsOE5Ba2llbmlla2h5WmZzUWZoUUE3a3doVTN6NDRDWXBTVzVQQzdXXzhiTWlkX0dqbDlZMGlxd2hneDFDbU1NanNvUDd6MlFVNmJyUHNUcDZPWVhVZlBTWkhvUW9vVFhSSldEbi1n?oc=5)
-
----
-
-### [Sienna Spiro, 'Die on This Hill' singer, reveals how ADHD plays a role in music - USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
-
----
-
-### [FDA Approves Arayhu, Atomoxetine Oral Solution for ADHD - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
 
 ---
 

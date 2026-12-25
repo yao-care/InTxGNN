@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ropinirole News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [One in seven people worldwide has a mental disorder, and most of them never get treated](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tRHBMMGg3czA5a2FmYm03aG5aeEVwbno5c2pKUl9nWFlTWG9kcXA0UzNwMWJ4YzhwYkpWMThJNVdma1VBQ01CWVdJOW53UdIBWEFVX3lxTE1OX1oteVpPM0RDXzFqRkIyTlBmQ1JGdzlyWlg4aEptZ2pHZkluLU1nX2lTS3E4Y1RDX3pLSXlCenA1aXN1XzNFeW0tZVEyRVdkU0hmdjBtWV8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [Хабр](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tRHBMMGg3czA5a2FmYm03aG5aeEVwbno5c2pKUl9nWFlTWG9kcXA0UzNwMWJ4YzhwYkpWMThJNVdma1VBQ01CWVdJOW53UdIBWEFVX3lxTE1OX1oteVpPM0RDXzFqRkIyTlBmQ1JGdzlyWlg4aEptZ2pHZkluLU1nX2lTS3E4Y1RDX3pLSXlCenA1aXN1XzNFeW0tZVEyRVdkU0hmdjBtWV8?oc=5)
+
+---
+
+### [🇺🇸 A doctor wants “Trump Derangement Syndrome” made a mental disorder. One commentator sees a bigger story… She claims people who lack purpose in life often latch onto politics, making it their entire identity and its showing up more on the Democratic](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0THNicFd2R0xrYllOUUlOTkw5NFhjd0pLaGxROHhWcXg3VjJ2cEl5b1YxOU80YTllN3BJWGxScnRicG56MFROYVFEU0JQd1RDdi00OTZSWjA0MTBkakZxc2hiSHVWMTg3andCZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">mental disorder</span>
+
+<span class="news-basis">Link: “mental disorder” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [X](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0THNicFd2R0xrYllOUUlOTkw5NFhjd0pLaGxROHhWcXg3VjJ2cEl5b1YxOU80YTllN3BJWGxScnRicG56MFROYVFEU0JQd1RDdi00OTZSWjA0MTBkakZxc2hiSHVWMTg3andCZw?oc=5)
+
+---
+
 ### [mRNA therapy reverses schizophrenia-related behaviours in preclinical study - Drug Target Review](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWtyUGV5eHN1LVZJdlZKWmp1SkNKc2kyX1BLV1dnQnMzSTVRblgyOGQzZGRSY0NveDRpdHFLS2Eyc2k3YVNvVXpkblMxRU5qcGp5VXVqQVFpcUh3b3dOQ2VQRng3QlVxOTZ5MFdnUUVUR1pSUDR4OUJhQUwwM2lLNkh4SUNpZ1AwUng3dXgxV0dMYk1sMlg5cmdfSFVXQnB6dmxSanV0Z2EzMlFzamYzcFNnVllNTlRkTm11SUNCV0Zldw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">schizophrenia</span>
@@ -71,6 +91,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdDhtMl84aW
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXg5Smg5czhobWt0VVZZbXB0alZaX1NyTFlFSlczeW43Y2cyb1JVbTFqVmRyS05WRkxhRy1zM2dwNDBnTEo4VmZGcHZvNDlyT3pNSEFySURMdjM4ZzhQRkR2T0M5aUwybHVLT2hlR3AtdXY5blRXRzZndFEyQWRGdDdTNURTVVhhUlc5ZG1JbTJDSkR0MXpRZzRjcmllcDkzSVRvZUwwcWFiZw?oc=5)
+
+---
+
+### [Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L4)</span>
+
+Source: [TMZ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOS
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnh3Mm54enFZMlBWMlBwUlFnVmFNaWdzc3oxWk5EellqSVNubnhmY2ZIaFdOMEdlOHRhdVZSRGV1TGxUa3Jhbzgza05QZWFXVzJjZEFrWEdWSWVWeUc0aTVqMk9CdmdrVHpqTVpVRmcwejRXU2lRdWJ3V1I3OVNKU1FncTBGMGoz?oc=5)
-
----
-
-### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [Cost, travel and follow-ups stall ADHD care for families - Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOGxYblZhTWxnc2plS2R5QTNHeVZ0YVFXWjhfR0N3VnR1VjN0bVBpcjBpazBqdldzejdidjRwTnFRN3lxdUxlQ3hpS19ZWVBSazloa2hqVmJpUnJGeW9PZktSUzBfRlJHY05aVFVtbEEwdllBcVVmZlFMT3d2eFZsU25UUjRDZlVzVDN0eGRrVkdnZEhnUFlkQjNYNzZOa0k0OWlUbUVVSlIzVTFMbEtXV3FCTFVhaEkyQVNfQ1FMNnRIVnotOUs1VTZieVduNXRCaHV0eEp5YWZwYnlZOVBiWU5GUi0?oc=5)
-
----
-
-### [Demand for ADHD and autism assessments and support services - UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
 
 ---
 

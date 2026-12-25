@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Quinidine News
@@ -35,6 +35,76 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [Thailand is urging the public to be cautious of malaria, especially those traveling to high-risk areas - Outbreak News Today](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RbWRfN3NtNHhfX3NRTV95S1QyaXduYVFteHNoVjhpTjJLUUozSHBQanZ0MmQ4Rm5VTEplSFpOblUyZUl0ZnY3QWQ0TXZxb3pZU0JDTTI3amF2T2tpczh2eEt0X09PZFp0cW0ycl8wYkdLX0JOWi1JQnhGZXh3dw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Outbreak News Today](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RbWRfN3NtNHhfX3NRTV95S1QyaXduYVFteHNoVjhpTjJLUUozSHBQanZ0MmQ4Rm5VTEplSFpOblUyZUl0ZnY3QWQ0TXZxb3pZU0JDTTI3amF2T2tpczh2eEt0X09PZFp0cW0ycl8wYkdLX0JOWi1JQnhGZXh3dw?oc=5)
+
+---
+
+### [Malaria fight gains at risk—WHO report - Nation Online](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNk0wR0tFV2V3U19YTEVuczdRV0ZmckhJY184djI1aEtnTXZNQk03TjVqUXBYZEcxamNhMmZIWEY1dDN4bkprTDhYc3FKNWViRUlEazI2WFpubVhyRXR2NkVaZHRzXzFWa2pNOQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Nation Online](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNk0wR0tFV2V3U19YTEVuczdRV0ZmckhJY184djI1aEtnTXZNQk03TjVqUXBYZEcxamNhMmZIWEY1dDN4bkprTDhYc3FKNWViRUlEazI2WFpubVhyRXR2NkVaZHRzXzFWa2pNOQ?oc=5)
+
+---
+
+### [Lagos upgrades 27 PHCs, reaches 1.39m residents with malaria interventions - Western Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaElIaWtlYkpsbFcyRkxmV0dRVlphTTJDOXplSXFKUHZkM1hJUmdOdHdhYjhFZmx6a0QxR21SSHFHWXVrRWpQdHBIUEJ1Z2sxZ3JkUmstWWthVXNtMklrU2hacVJoeTVGS0l3ZE8xVXNzTlhMY3VKcGtXVTRxc1pZMnJIQ3AtQXFWc0tUTjNsQmI1TkM3NDVoelFaUlFzN19WdXhj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Western Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaElIaWtlYkpsbFcyRkxmV0dRVlphTTJDOXplSXFKUHZkM1hJUmdOdHdhYjhFZmx6a0QxR21SSHFHWXVrRWpQdHBIUEJ1Z2sxZ3JkUmstWWthVXNtMklrU2hacVJoeTVGS0l3ZE8xVXNzTlhMY3VKcGtXVTRxc1pZMnJIQ3AtQXFWc0tUTjNsQmI1TkM3NDVoelFaUlFzN19WdXhj?oc=5)
+
+---
+
+### [Frankfurt Airport workers die after malaria infection](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5)
+
+---
+
+### [SoBo tops dengue, malaria charts - Mumbai Mirror](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wc3NaNFB3OTZJV29xbmkyY3FFbWtwcFd3YmxpMHBHU2haTW1tOTBWam11akZZMGlYVHlsamtaRTliZjRXcUVyUzV5QlhOTUF0Uk5xOEc3VUR4bDJCZEVDXzRMbk9rbER0RVdxbjBZWjVSc3NkSTd4VVJfMTI5cjg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Mumbai Mirror](https://news.google.com/rss/articles/CBMif0FVX3lxTE8wc3NaNFB3OTZJV29xbmkyY3FFbWtwcFd3YmxpMHBHU2haTW1tOTBWam11akZZMGlYVHlsamtaRTliZjRXcUVyUzV5QlhOTUF0Uk5xOEc3VUR4bDJCZEVDXzRMbk9rbER0RVdxbjBZWjVSc3NkSTd4VVJfMTI5cjg?oc=5)
+
+---
+
+### [India sees nearly 80 pc decline in malaria cases between 2015-2025: Health Ministry - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEp6Q2V1WFBMWUtpM0tOb2toVV9fWGM1WE5SUkFrQmx5YVI1VzloZmY4ZUNFaWdKQXkwb2NTS0ExQlc2eU10aEhqQ2p1Y1FoQ0VXYmtGU3h3a183SGtKNmlocVhiTDJSYlhSRU5pQWVadUU3bl9qVFRQdTJFaG93MFFqOVRyZGVnazUwbkxROERBandYUjlMMzdxTGxaNHEyb3ZNZElHWGp2eWlz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEp6Q2V1WFBMWUtpM0tOb2toVV9fWGM1WE5SUkFrQmx5YVI1VzloZmY4ZUNFaWdKQXkwb2NTS0ExQlc2eU10aEhqQ2p1Y1FoQ0VXYmtGU3h3a183SGtKNmlocVhiTDJSYlhSRU5pQWVadUU3bl9qVFRQdTJFaG93MFFqOVRyZGVnazUwbkxROERBandYUjlMMzdxTGxaNHEyb3ZNZElHWGp2eWlz?oc=5)
+
+---
+
+### [Communities push for continuity of essential HIV, TB and malaria services - KBC Digital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [KBC Digital](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVJsS1N0MnJLU3Itd0VDZ2RGWVE1ZjRRUnA2Ri1UYWEtNkpxYUF2QkZWU25CdnV3VHBteDhXNGZsMlMyanB4VlhOemRGUFVJRjV5VExtOUF5eDVKVDdUemRRN3FyQkFIVndkcHNPVDBEeEtaWWNBX2JIbmxaOVhneV9FRkNYMFFpdVo4TDN6UGQ4M0NKUS1LNi13Yw?oc=5)
+
+---
+
 ### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -62,6 +132,16 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
+
+---
+
+### [Nigeria: Missing the malaria target - The Sun Nigeria](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SUm04ajlNd3ZBV0Y3SW5tUE1XcDI5TU1OUXZFMk41MWZfbndsSklaUEZoWmk2eHFXbTM0S0ZGZlNBWmtlc0ZUWUllRkFmNVNHSlVuN3h1b1R5bGtrREdTQmhxYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SUm04ajlNd3ZBV0Y3SW5tUE1XcDI5TU1OUXZFMk41MWZfbndsSklaUEZoWmk2eHFXbTM0S0ZGZlNBWmtlc0ZUWUllRkFmNVNHSlVuN3h1b1R5bGtrREdTQmhxYw?oc=5)
 
 ---
 
@@ -452,86 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
-
----
-
-### [Two contacts of Sirsa villagers who died test positive for malaria - The Times of India](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGpkMWdPRjhqSWFnVjNnMk5ZSGxxang2NWVycEdscjBReWRzQkdFZG9pUWlWemZEcEZlUEJzMW1BTVd3MHBpQV9vbTU3M2NzVEF1WmpkVlJwSWRlekZFcmNPQThNYWxNMlZic3NBUzFQVXY1RURsN2xqZms4R2x3NWdKbXB0WDloNjczV0tRRWtEdjNnMWZwajJuNDBQYkVLbXJSWU1iYkJaTmZVVnZvdjJlQXFkaFlHXzRLQWNFU0RWNTFvREI5Q1B5WHZPTWZKVGtsSDlZc3XSAd4BQVVfeXFMTWVVdVJNMDktZHNleHlXWVVHOGRtVDE3dlNUU0llQmloS2ZabTVsNVBBV3ktbEN5UkNQX1NMZjZxbzIxTHNoT2NFN0ctM1k2WFBmVmprQ0xsTkgxb0ZUb2VmVllkOC0tZ1ZTRHdWNk5VT0ZDVWhPVGxRb2UxV0VYVHZ5a0psclRERHh2RXVYTjBtTTNQbHVBcVc3dWpJVXd2NGp3enNmNE1sY3AxcVhyOXp5T3VLQVFsMHlEWkpUZGVJMzRmWldpbTJTVGlnMFV1dWVMYTE3M2s0QlZNU3d3?oc=5)
-
----
-
-### [Death rate from malaria, 2024 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXVoS0pWRHVRSG1YazVtMk9iOGJ5ZHNwdUhQME1hbTF3Zmg2bWp5Rmppak16aUlRTGpxOWRuTEI3SkNMaHRjd1JidHNlVXRFRmZuckNMcEQxYTdHeU53TEFkSGZTcWllWTlrenJlekYtY1ZCektYcEdaRzJMQy1MOGRKVEZ5a0dEYkNaZEZZTnN6M0pzWTJxSmxPbDZtU2RDY0VEMFJmdXFxbmVpbG5fcFdVbURnZC1zOXJCOXRhT2cyU05HMDRqXzc4QQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXVoS0pWRHVRSG1YazVtMk9iOGJ5ZHNwdUhQME1hbTF3Zmg2bWp5Rmppak16aUlRTGpxOWRuTEI3SkNMaHRjd1JidHNlVXRFRmZuckNMcEQxYTdHeU53TEFkSGZTcWllWTlrenJlekYtY1ZCektYcEdaRzJMQy1MOGRKVEZ5a0dEYkNaZEZZTnN6M0pzWTJxSmxPbDZtU2RDY0VEMFJmdXFxbmVpbG5fcFdVbURnZC1zOXJCOXRhT2cyU05HMDRqXzc4QQ?oc=5)
-
----
-
-### [World Health Organization’s Report on Global Malaria Disease - Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Modern Diplomacy](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlJnYXQ4cGJWR3FKanA4ZVRzMnZwUVRlMzdPVU8yUEE5TF9rMndSSVhYcjZDdnFaXzhlNldqOVAwNTl0UWRvN1NLWE9IQVNVUlRyc1NCOWFBWkpFUmtTeVpSVEJIT0UzMV9OakQ5ZUF1OGQ0MmNXQXpwaUpjZlVscXZHVjlOM1pCX0c3eDVGYjRfVTV3UFdJU0RjVnNraVU?oc=5)
-
----
-
-### [Non-cerebral Malaria: A Case of Severe Anaemia and Acute Neurological Symptoms in Pregnancy](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anaemia</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlkzdzk3a0FJb0JyLTJ0b2tDVmpSTU55ZjJyNmFIUlc5anAyVEUzd0xaalg5SjBCR1dJdjJsNzNZX21IMF9SWDdDVDFKVDVJeE45b3F0UUlvZVlOUjFUcW92bEtuaUpBY1lLb1gtTk5MT1dmQjlQZzZ5T0hHVFFESXh5bUVuR2l1a0RxTW5ONVhBdXRLeFRyS2pld2YyNnNwMzhBX0h1a0Q5cnhXMmpsYkJ1RUt1ZTVqUGw2UkdDdHhZQlRhWjhzYg?oc=5)
-
----
-
-### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
-
-2026-12-12 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">falciparum malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
-
----
-
-### [Insecticide resistance profiles of malaria vectors: Evidence to inform vector control in eight endemic states of India](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMif0FVX3lxTE4wQnBiYmU3dkpiMUdTb3ljQkFNQTNBWG1vSkxNRDNheGpKQnBVYnBVSFdyNjZTdFFMWXdWeTFIWDVwbXFud0FtRGVQWGlwaXdDaUZRTWJfQkxFTG9aUUk3VjJsUkFITUZEcEZpdFpZMS1mdjBOYTFkN2hwanJ2UWc?oc=5)
-
----
-
-### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
-
-2026-12-11 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Potassium Iodide</span> <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNN2VmRm5iRGZhclVlOFB1WExXangwYjBCQkVZdXhNNVZVM0w2aEhCZjFpaGdFb2pFYk1LUlNpemlfTzE4Nzh2VGtfUVNvU2dub0F0bDJyMzBKRE1VTzdBWDhadDdZMkk0Mk1RcUZhSUZOcjlrNks1bkVzQVN2T0d4cmhlNHcxZlFGa3h5bHJodWFUNG9OekpNcjZDNzZkX1phOS03dW1ZYWtUWEo0MnA1amtOaFBtaXh2cDZQREZ0MFFhX293dVFXT3ptYWRJbEw2cW5ONjhCeUFWMm0wekNRbENJRmtGTXdoMlNvNTFoUVlMcmhNdUNrWEZBLVktRkNob0xaV1loSjRJeFRZdUtJNGs1UkdBbmdSTEpNaHpEakZ0TEJlX0h5TERYRQ?oc=5)
-
----
-
-### [Supplemental Breast MRI Cuts Early Detection Failure in AI-Flagged Women](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">AFib</span>
-
-<span class="news-basis">Link: “AFib” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmZNT05MdDh2SlpwaGVocVNHaUhpV0o2Zml1ODRJenBsbF9IdWRhQVZBbkVUcWs1Wmo0VG82c2gxd2V2djRpT3VLRnFweGp3SElyM0t4akRESk9MVVh2RDktaWVVOFdGU1c0eEl2TzlyVFZiRE0xTHQ2ZFM5dWk1RXVtbDVfa09oZXZHVWRkOXRTVkx3OEVXeDQ5dVZZRm1IbldR?oc=5)
 
 ---
 

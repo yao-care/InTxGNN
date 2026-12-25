@@ -3,9 +3,9 @@ layout: default
 title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 46 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 47 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>46 news articles</strong> and 9 related drugs.
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>47 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [GLP-1 replaces metformin as first-choice diabetes drug in US guidelines; should Indian patients follow? - The South First](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZkp2U1IybHczZ1E3dTNUQXNvZ1h3bXRvck9ScE1qWXZvX2IwUllEbGJXbVhKbnZuX0x2bXRoRXF3dThvUTJQc0pvTFhjZE1OektUM1loeE8yU29GRE5XUW55bmROeDVxVE41S0tEYmhYRE5DQXc?oc=5)
+
+2026-12-25
+
+Source: [The South First](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZkp2U1IybHczZ1E3dTNUQXNvZ1h3bXRvck9ScE1qWXZvX2IwUllEbGJXbVhKbnZuX0x2bXRoRXF3dThvUTJQc0pvTFhjZE1OektUM1loeE8yU29GRE5XUW55bmROeDVxVE41S0tEYmhYRE5DQXc?oc=5)
+
+---
 
 ### [Diabetes treatment moves beyond metformin as doctors adopt personalised approach - The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVJFQlpVWEJfM2tNYjhYUzBjTGJPV3JpX1FEUEdQX2EwT1NzVERFZzFUT3hPOWlyanhNWHltTEp1RW5nYkRQS0RoampCRlBBMWcxWjdSeURfYV9tMXFTek14QzNfQjlEZ1I5OXpYREFCQ1ppRUl5RThIRGpJR0FDN0NhaGdYXy1sQUk3Smg2VlB6V0RBaTczRGt6QklFM1lCSEVqTnk0U2pkN0NyZC16MmxHMUZSYWUwemV2M1JrOHh4Njl4ZGdkNW9pQ2c3dUIxdGVObXB0ei3SAd8BQVVfeXFMT0VpLTJBSEM3THEzdmthQ0h3d3VKQ0R5c2hpNXRQeWVQM05nY1RCRW1CTURTTDBlbWNtb0xBUDBKVExSN25wd0JqN1RuMWVoaWNZQkJiT3dRQU5SZWtWcENSQV82Q2w1eXdWZ0MteW5oQmozTVlfTUNiTVdQZ0ZFbE0teENwb1l2VThWbk9lNkZhTnJ5R3dRTkhoejNqdGx1YlNFOWpwN1M5ckhKLXZSTThMdzlWOXJXbXltU1c2RlhZclFpbVRDQ1RyeG1zcFVmMldncVg3bWxKNWE5ckNVNA?oc=5)
 

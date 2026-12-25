@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tranylcypromine. 7 predicted indications."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Tranylcypromine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 
 ## Related News (50)
 
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">neurosis</span>
@@ -68,6 +78,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPW
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
+
+### [Bipolar Depression Clinical Trial Pipeline Analysis: 8+ Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBaERqVDdTWDJMMGo0V2NDWE1NTC1LZ0lvSHMyYkJkR0tBZVdaUkVjUjBfaHZfektJeTVXaDVLZXJsYkExT1RfMmhURWxEUEs0NXozQjY1MjNUc01oeHlhbC1ud3lzeHVCQXBoOTJnRUVYMVQ4RlRlS2ZYSVJ2M1VxWko0cFprWEE5Vm5xZEZzOXpHOWRGNA?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxO
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
----
-
-### [BrainsWay Announces FDA Clearance Expanding Deep TMS Indications to Treat Major Depression and Comorbid PTSD Symptoms - The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
-
----
-
-### [Household Air Pollution and Depression Among Middle-Aged and Older Adults in Developing Countries: A Harmonized Analysis of China and India](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlVsbms2SFBRX1oxRS16dnNGYkU0NUtPTTdwcUhlR3ZEZUh0Vmx5MFk5cHlCSTB1bks0cWdSeVFtbHoway0waHlKLVlSUkRsdTkwYnBlbkhXZUI1b3lHUlBwWTY3M0FQSk5zcS1kZ1Y0NVhxd1RkWklIZ3hqN2hrdmRNQnpqSG9odFA1anAzOWNhSTJTSnVpVENYREFvMDE5RzBCdGdseWV0Q2NkT3d4OVRCYjZfckRkUDlQVElqQmU1cEJ4LVdvYUxxalE5cGhvQjQ1bGFVbGZLWjNVRkpZbklsSnhHUlMzcjVfUk5TNmZpY2ZUUVVESlhkVzlva2hsVjg5a1ZQUXI?oc=5)
 
 ---
 

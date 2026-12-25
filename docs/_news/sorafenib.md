@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sorafenib News
@@ -67,6 +67,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3V
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
+
+---
+
+### [Stage 4 breast cancer survivor turns personal battle into a mission to advocate for patients](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [IOL](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXkzS1NCQ0gyMDJnODJUVmF5eXNSeURhR05nRW9YaUZuOWdMWXdrSFZNanFwSHliaGVnVi0wOTdycU95VkRaRHZoLW9fQTNaWHUtZEEyaVhvOW04MkNNWUNFaEdLTGVaRDlhTEh5eXVaMnB6MDZjb0FfY2RoT2kwOGRVa3JuVS1DamtFQjZFT296TFNERXBick5WUVJ1YzF1Uzg4ZWdKTDRhVzJ4aXZhRnlhWWoyZnJjX0FIbGdhUi1ucHQ5ZDdOeG1EZ0sxMjhCa0IyVGFzWW0xQQ?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGhWa
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
-
----
-
-### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 ---
 

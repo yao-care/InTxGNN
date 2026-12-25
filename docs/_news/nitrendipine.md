@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrendipine. 3 predicted indications."
 permalink: /news/nitrendipine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nitrendipine News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Nitrendipine with the latest
 
 ## Related News (50)
 
+### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+---
+
 ### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -44,6 +54,16 @@ This page combines the AI-predicted indications for Nitrendipine with the latest
 <span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [Elderly female with migraines at airport requests transport, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGdxLUFmemMwc1luMVg5MHQzem9Fbi1adWtVNnE2TDdsLXhvcjNnQUdGZzBOTmZFNlBSeXBzSVJtclRhM3k2NkZlMGVOREVLdzJXREhKSkJuVlppUnpPelJTYnJ5RGpMVVBXNWFuZVIzNllDdkxneDNMOHkyQjNaY3lmVVVnMF9ySWdtbGMtTTNmcnloSWhhNFNkOXlrdWdEN1BVZW4ySXoweDJXYnl2dThPNVc4RTFvSUNCM09DNU9EaU1GWk92RDNyU0hUNXNPTG1QZWVEdw?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDFaa0h1YXdGeE94T0J1cDJ0dGRJUGxycTYtbHpyQnpnTnUzMUU5YVlFTkI4SzZGa3RnR0VDUEthWE9abjdYX24yMl8wQkVMWmUxZ1NDazZwZHBBbXdwZXpYNVNYYUJ6MTk5SWxITktUSGs0UDV0RUtFT3dBWGJ2U01pUzIyd0hEekpZYWNmUkFBenBJa1lOMXpOVWw3aUpmSFRROXVVSWxBS1VTT3VMSjludktTNkQydWxfR3BVUjlUMzVHZGs3WG13?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Daily Express](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcm85Qmp0SnFHSVk0YTQ5ZkV0OVpPOXU4TngwNkxZRFNVTk9DWElab1ZFSGdwdGdtd09kWlRuYlh6U3FONVJ2cTJKbWlxQTdnMjZwWHREUXFWUHF0VkU3V29pODBfRnYxb21MdEhhTlZESzZnMWttLV9nbFpQLVJ5MC1DdElYcHIzVC15VWVkVkFjSnlzaVNvMXB0Z0phTHVldXfSAacBQVVfeXFMTXVZNjgzcWIyV1FPY0RFX3RvZjBTQy03cXZuNTloaE9RZXFpMU1KOURnRGdTY3poMUpUbVRRNGVydDRDMTlkSE92WGlYM2dYcnlpT3NmN1JrSFVVc0xpa3lUSEpLaWZleGJKTjFpdV9hZ2VTa25BWDBoYnktT2FXQ0FKeWJCdDNaUV9qT3luMEc2OXhhVHpBVDlMbjRpMFlZZDYxc1J6STg?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Preconception TyG-BMI Linked to Pregnancy Hypertension After Frozen Embryo Transfer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRE9CWW9XZHUtTGw0aXE0WEV4aVJyNndsTVF2TDBfLWdnLUxYZzR6RldweWdBbE5FV0NiRTdNV3ZBS1NOM3JBSEVtbVpoN2F3WGxwRkp5SHFpazV1cWdxcGdqNy1XbXFkdlFWTDNEdUdOeVBLZUNQdXhJUWpTa0xsNFhld2ZiZzM0b2dnRzhGeE12UkFQNmlpUGYwNnp2blBrdEZySkUwV0VZM2RJ?oc=5)
 
 ---
 

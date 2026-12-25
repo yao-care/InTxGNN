@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about prostate cancer (prostate carcinoma). 35 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -77,6 +77,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSW
 2026-12-21
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMW8yYTVJU1YtMG5WOFRkQmxnbkNDZkFTSDlxWkhZZURZQ2dSdXpFS0xJWGNTYzdOSkpzQXFYLWhUbVpPaUFxbER3eWdYWGJJdWJuMUhERkNVUnVCTGtBTS15NjR3cVozWjEySTRNSkpkRmtDQ0ZvUV9TekxtWTE3d3pWVVh1T2V1T1F3RA?oc=5)
+
+---
+
+### [Presumed Gum Metastasis Regressed During Combination Treatment in Prostate Cancer Case](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTdFLUdmUFNGc0Q4Y1FMdFhxZWhLWXI3akVHRnQxRGpnTjEwcUZTT2RucXpOUk8wUDJtQUl6Qm96LWRzV2MyalZEcmR3Z2F4RmJXSEdSc1ZZT0dTS09yZ3BQa1lOU1lVSnJzMWFxdlZqUHZLZjNtOC03b1JFUmZpRkZ6cTI5Ym1KZEZEOVM2d3hib1hmRDZiZkYySHFKRmFtYnVUbjQyZzl4ZjBYM0l3cw?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTdFLUdmUFNGc0Q4Y1FMdFhxZWhLWXI3akVHRnQxRGpnTjEwcUZTT2RucXpOUk8wUDJtQUl6Qm96LWRzV2MyalZEcmR3Z2F4RmJXSEdSc1ZZT0dTS09yZ3BQa1lOU1lVSnJzMWFxdlZqUHZLZjNtOC03b1JFUmZpRkZ6cTI5Ym1KZEZEOVM2d3hib1hmRDZiZkYySHFKRmFtYnVUbjQyZzl4ZjBYM0l3cw?oc=5)
 
 ---
 
@@ -301,14 +309,6 @@ Source: [ETV Bharat](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEhYM3
 2026-11-25
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
-
----
-
-### [Review Questions Cancer Society’s Early PSA Guidance](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW9qLTNaRkZYVUdVWUtoNHRKY3ItUE5kWEI1RlVaemlPQVJEdTY0V3BMTmhZUFB2ZVJzN3pWU3k5RXJhR0FURkUzdUsyOEk1cFpQa18td3VWWUR4TVltYmI0UFdkQXdUTjJRT0tDaEN4WFVrZE40X2xPejFMWUJLMXc4V3ZQTjVaSXFUNnRPejlCQlVKVmtHR0RHM0lBSzh5WFR5Zy1OZFVhQQ?oc=5)
-
-2026-11-25
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW9qLTNaRkZYVUdVWUtoNHRKY3ItUE5kWEI1RlVaemlPQVJEdTY0V3BMTmhZUFB2ZVJzN3pWU3k5RXJhR0FURkUzdUsyOEk1cFpQa18td3VWWUR4TVltYmI0UFdkQXdUTjJRT0tDaEN4WFVrZE40X2xPejFMWUJLMXc4V3ZQTjVaSXFUNnRPejlCQlVKVmtHR0RHM0lBSzh5WFR5Zy1OZFVhQQ?oc=5)
 
 ---
 

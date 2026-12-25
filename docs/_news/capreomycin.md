@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capreomycin. 9 predicted indications."
 permalink: /news/capreomycin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Capreomycin News
@@ -80,6 +80,16 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE0
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkJpRElaVGRFT0VxTTZhSTZhZV9CVjRvRjhwYkFLRVVzci00N3JvTmNhcWFSaV80Qy1JMV9xQUFpalFUYW40d2FmdFBhTG5oSmpLTEVtd050S0UxdFRGVDZrVm1JVUw4T1JFNXJZQ1JjTEdXZ0dndzU2ajBhSlNyQVhOM0FLQUc1RjUyZ05wOHRYXzNvSU0xZHhOMnp0bWFJZmZnWU1qQWpvMnJQZjIybjhOejRJQzFHc1laYlY1MA?oc=5)
+
+---
+
+### [Vaccinations, Tafuri: "Teens Are at Risk from Meningococcal Disease—It's Essential to Get Them Vaccinated" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">meningococcal disease</span>
+
+<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUZCRFpTZmd0dV9uS1hTdHZtS282eDktc1FWdURZeGV2T1B3eWRkVms4SVNwbl8yMnpaS0ZHUlA4dmtZZHp2TGpXNVRGcVhLeUQzVk5TYUk1TGtFZWtfanZKZGZrdURnZWUtelduMlE0TlNvZWxSX1N3NXpDX0Z4UUU2Nl8?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1
 <span class="news-basis">Link: “joint pain” → predicted indication “gout” (L5), predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
-
----
-
-### [Proactively protect children from the risk of meningococcal disease.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
 
 ---
 

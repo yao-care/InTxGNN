@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Mitoxantrone News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 
 ## Related News (50)
 
+### [The State of Lung Cancer: Brown Health doctors talk about early detection, advancements in treatment and research](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT19jeDdlWXA4ZWpHLWhCaEJhQk52LURoUGhZZHVYM1pzR2ItcTBkYU53NUdEcjJDRk91bHRMNl9ybVJ5Q2pKWV80cmhuWTRrblFyaEZTZm1zLVAyNUtVSzFGYmMwT0NpbUFaUFRUY3pHU05ONS00dDBidTFzdl9Jenl4UnJtbUdLWXM4NTBZeUZvUFV3VFZHYlJwaUlQUzBJSllOcW5oS3RENUdxbnpzY3B2LTJwblpIbHFxOVFjS3pSTlltUGFOcG1KWTNsVmJOM0VVVlpSaUhpZ9IB3wFBVV95cUxPeU9VQ1BiM25TN2J3aE1MR3U2Q09QMW9HV0daYXI2M3RabHRGdS1DOF9BaXo1TDhBWV9NbXVhZlUwOEdzb0lmSzFta0pWRFF1YWo1eUVLckNTRm1DY0tNaml1MHNjbUVKV3FoWFc4QVZYbWhTVkxlSzdxVjRrSTRiM3NNZGpVcjNNUnEzSkZfTDY4WlZNZ1BKQ2VNOEdyLTJ6X0UtbmJYUEp1R0x5SU9fV2huY0tNOTdjbjlNMzBZMXBpM2xHNEJZS2xtU0Ywak1PT20xV01TZ0JuUUN5anVn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [WPRI.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT19jeDdlWXA4ZWpHLWhCaEJhQk52LURoUGhZZHVYM1pzR2ItcTBkYU53NUdEcjJDRk91bHRMNl9ybVJ5Q2pKWV80cmhuWTRrblFyaEZTZm1zLVAyNUtVSzFGYmMwT0NpbUFaUFRUY3pHU05ONS00dDBidTFzdl9Jenl4UnJtbUdLWXM4NTBZeUZvUFV3VFZHYlJwaUlQUzBJSllOcW5oS3RENUdxbnpzY3B2LTJwblpIbHFxOVFjS3pSTlltUGFOcG1KWTNsVmJOM0VVVlpSaUhpZ9IB3wFBVV95cUxPeU9VQ1BiM25TN2J3aE1MR3U2Q09QMW9HV0daYXI2M3RabHRGdS1DOF9BaXo1TDhBWV9NbXVhZlUwOEdzb0lmSzFta0pWRFF1YWo1eUVLckNTRm1DY0tNaml1MHNjbUVKV3FoWFc4QVZYbWhTVkxlSzdxVjRrSTRiM3NNZGpVcjNNUnEzSkZfTDY4WlZNZ1BKQ2VNOEdyLTJ6X0UtbmJYUEp1R0x5SU9fV2huY0tNOTdjbjlNMzBZMXBpM2xHNEJZS2xtU0Ywak1PT20xV01TZ0JuUUN5anVn?oc=5)
+
+---
+
+### [MedStar Health Receives $5 Million to Advance Lung Cancer Research and Clinical Trials](https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNW5ucEx4SHRNMHREdjE1UFVyYnpjZmNhMm5oNW9uR0w2OGpVQ3VfaDlIaVY5b1FWYXVsaXd0Vm0wbmQwZlhoanJPMXh5ZUh6cFNIczA5eG45ZTEyZVR2V2ZuTzNsZHEyeEo5WUpqUXRPWnZDcXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNW5ucEx4SHRNMHREdjE1UFVyYnpjZmNhMm5oNW9uR0w2OGpVQ3VfaDlIaVY5b1FWYXVsaXd0Vm0wbmQwZlhoanJPMXh5ZUh6cFNIczA5eG45ZTEyZVR2V2ZuTzNsZHEyeEo5WUpqUXRPWnZDcXc?oc=5)
+
+---
+
 ### [Q&A: The challenge of developing oral cancer vaccines - Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
@@ -48,6 +68,86 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+---
+
+### [Read News and Stories about 10th National Lung Cancer Roundtable Annual Meeting](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0haTktMZmtVTTJKOU4zNl9mSS1VbmtVZzAtWWF0UVhITW54STZBQmZvZEtDa2prWEVkeEFkNDE4d0ozSzZyc2xoWWRWU1IzVVhkUTR5RFJydTE1dmJaWlFUb1gycEhmUFY4QlVWOXRFckVOWmN4V0hCUnRWbTdDNVVXMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0haTktMZmtVTTJKOU4zNl9mSS1VbmtVZzAtWWF0UVhITW54STZBQmZvZEtDa2prWEVkeEFkNDE4d0ozSzZyc2xoWWRWU1IzVVhkUTR5RFJydTE1dmJaWlFUb1gycEhmUFY4QlVWOXRFckVOWmN4V0hCUnRWbTdDNVVXMA?oc=5)
+
+---
+
+### ['Lung Cancer No Longer Just A Smoker's Disease': Nearly 50% Of Patients Non-Smokers, Warns Expert](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzJFd2NtTW5ERkN3SEF5ZUp1dWloVk9rNERPekFsWU0zc1I2M0VmYk1KNWtEYU05bzNqSWVYaHZXUkFEZTFsUjVLSU9FZV91eUpiSXlrR25SVlduV3pHWWlEMnJFZllmQTh0c0lQcVhqcGNuSWtPcm94RXZPc2RBX044eC1hT0xNaTVjek9ObUJLZ0gwNXNoWGM5TUtPVGdvcTZuTWVYdjN2aEVXOS1kbVV0RlNFX1gyY0RBemFaT1E2UDcyNlZz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzJFd2NtTW5ERkN3SEF5ZUp1dWloVk9rNERPekFsWU0zc1I2M0VmYk1KNWtEYU05bzNqSWVYaHZXUkFEZTFsUjVLSU9FZV91eUpiSXlrR25SVlduV3pHWWlEMnJFZllmQTh0c0lQcVhqcGNuSWtPcm94RXZPc2RBX044eC1hT0xNaTVjek9ObUJLZ0gwNXNoWGM5TUtPVGdvcTZuTWVYdjN2aEVXOS1kbVV0RlNFX1gyY0RBemFaT1E2UDcyNlZz?oc=5)
+
+---
+
+### [Smoking Alters Lung Cancer Development by Influencing Which Mutations Drive Tumour Growth - The Indian Practitioner](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTJqd2lsNkhMUE5BVG5jQktMQml3WE9LY05UbkNjS0t1TU9aVnJycjg4QjZhS0JMQndPTHB0OWVzbThlME5zak5KX0NoYlA0cnF3cU1sMWJrcDFHekVnVVVlSUFqVnowS2ltSTdwZkV0OEtYMTBBQS1sX0lRZWh0eG92TFVPb1JIWGI5RjFUTDFuWldmM1BjQW1XZlprTTFFRWVzQjl0TmpnN0k1dHJNVlFFQ085UDhlR3FVeHZWOWxXZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTJqd2lsNkhMUE5BVG5jQktMQml3WE9LY05UbkNjS0t1TU9aVnJycjg4QjZhS0JMQndPTHB0OWVzbThlME5zak5KX0NoYlA0cnF3cU1sMWJrcDFHekVnVVVlSUFqVnowS2ltSTdwZkV0OEtYMTBBQS1sX0lRZWh0eG92TFVPb1JIWGI5RjFUTDFuWldmM1BjQW1XZlprTTFFRWVzQjl0TmpnN0k1dHJNVlFFQ085UDhlR3FVeHZWOWxXZw?oc=5)
+
+---
+
+### [Rajat Thawani: New Options and Safety Questions in EGFR-Mutant Lung Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
+
+---
+
+### [Nehemias Guevara Rodriguez: Recognizing Lung Cancer Risk Beyond Age and Tobacco Exposure](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
+
+---
+
+### [Lung Cancer at the ESMO Congress 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG81UW5VdEk2Y1hnbThRV0hxZWgtZmlqOW1ndFR4bWdyb0N4TXRhb3VyY1g5SnVUQWRHSUYzRXplWkZBOVVJU0tsWGlMSTJaTUFmMlRLLVB1RXdubWVyajQ2UHlMREs5eDNSRW5OVnNraEh2c0FHMk5RLXhzQzV6dXR4SElFUU1kcVlRVXZNS2VXNEtvWlNQMXk0WWQyVmdKemRld3FZcUtBMWVheDBB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG81UW5VdEk2Y1hnbThRV0hxZWgtZmlqOW1ndFR4bWdyb0N4TXRhb3VyY1g5SnVUQWRHSUYzRXplWkZBOVVJU0tsWGlMSTJaTUFmMlRLLVB1RXdubWVyajQ2UHlMREs5eDNSRW5OVnNraEh2c0FHMk5RLXhzQzV6dXR4SElFUU1kcVlRVXZNS2VXNEtvWlNQMXk0WWQyVmdKemRld3FZcUtBMWVheDBB?oc=5)
+
+---
+
+### [Two Blood Markers Track Survival in Advanced Lung Cancer Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJiRU9YYmlOWE1wc19ZVXhqYjd4OWU4eFRNRUg5Q1hwM3JoZW5YWE4yQVpHVDhkczN5Q002VU54aUQ2eWxZN1VzR0V5QU5BNUM1ZjBBcUFtQ3NzM3lPNF85d3lLUGJCck1PZXNWTWFTckFsOXBydGJHaGE4NTZNS0YtTjNaamZJUlRfalBRdWpNSTBQa3c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJiRU9YYmlOWE1wc19ZVXhqYjd4OWU4eFRNRUg5Q1hwM3JoZW5YWE4yQVpHVDhkczN5Q002VU54aUQ2eWxZN1VzR0V5QU5BNUM1ZjBBcUFtQ3NzM3lPNF85d3lLUGJCck1PZXNWTWFTckFsOXBydGJHaGE4NTZNS0YtTjNaamZJUlRfalBRdWpNSTBQa3c?oc=5)
+
+---
+
+### [Taking on the challenge of developing oral cancer vaccines](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
+
+<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
 
 ---
 
@@ -438,106 +538,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxPUVo2LUQ0U
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
----
-
-### [E. Anders Kolb։ Reflecting on Blood Cancer United’s Research and Initiatives at ASH 2026](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
----
-
-### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">small cell lung cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5); “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
-
----
-
-### [Telisotuzumab Adizutecan Active in Pretreated Nonsquamous NSCLC - Targeted Onc](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmdVUXQ5a3BUdGc2YzZTZUdlQkFTSWJjNTVBYTA4UC1tWndKcDJVNHFWMm41eGtyLUtKOFZ6MjhhQ2pYVGJaQ0FxeUtyR2R0QnBjREFvZEpTMUMyeUUwcW1lVktsaTU0Q3Z1djlIYkVWZnZpdTdHR29xZGVpQlJ3M2NjSng5OXF6T0kyREVVaWxpaWsxMkE1YXh5Zw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Targeted Onc](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmdVUXQ5a3BUdGc2YzZTZUdlQkFTSWJjNTVBYTA4UC1tWndKcDJVNHFWMm41eGtyLUtKOFZ6MjhhQ2pYVGJaQ0FxeUtyR2R0QnBjREFvZEpTMUMyeUUwcW1lVktsaTU0Q3Z1djlIYkVWZnZpdTdHR29xZGVpQlJ3M2NjSng5OXF6T0kyREVVaWxpaWsxMkE1YXh5Zw?oc=5)
-
----
-
-### [CEL-SCI study shows Multikine boosts 5-year survival to 73.4% in oral cancer](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTNldzZleXEzSG9yU3JUeER3TWJ2Q05PWGtWRU1FTlFOTTNpbmRjMjlYbFNsSnBuVjJ4dDNUU2NCRU5LeW1TeDVPN2J1UlpRRXYxYUFIcUVmRUVtNnFFbUdnSm85ekVyeHplWGdXR1owclVKX2t0OEloU1FIVkZaWi03VlJ1WXVkeDIxM3ZJOGVLa3BBd1pncThZcUVWOGttNlhxQ2ZhTUdnSVdlZ0EtZXZvQUJzVjJFeHR4NDAxcGN5TWdoM1lZQk42OGw?oc=5)
-
----
-
-### [Advanced NSCLC Care Time Varies by Up to 25 Days Across Institutions - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb292amJyNTU2dC1yT3ZnWW9zaFpxWVk4b29YRHJGZjNOQVdtV0tpLWJxLVNDclItSzdOemMtZGl4bk9fRkJSNS1TTGVQYXUxU0lmT2p1RFBwdTlUa3hwdjZ2bzgwaFFrYTRScFNqa3pTNnhTMkRHYlZlNTc5bS1yS0hOY1ItcVBxa2h1anQwMnBXRWxCTEx3WnhR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb292amJyNTU2dC1yT3ZnWW9zaFpxWVk4b29YRHJGZjNOQVdtV0tpLWJxLVNDclItSzdOemMtZGl4bk9fRkJSNS1TTGVQYXUxU0lmT2p1RFBwdTlUa3hwdjZ2bzgwaFFrYTRScFNqa3pTNnhTMkRHYlZlNTc5bS1yS0hOY1ItcVBxa2h1anQwMnBXRWxCTEx3WnhR?oc=5)
-
----
-
-### [Smoking history shapes which mutations drive lung cancer growth](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzlJRE9rS2VocTNjOHBid01jeTB3bmFnVUJ4RjlLWDR0d3NaYVNiNDc2OUVPV0cwS1J2LVFfaXR5VVJPSWR5bFozeUczaU92cjZMa0pncHI2OFpBTnVER3Y4aHYtdWRLbXdCOWJYTFJRc0lEeXlXa1diQTlXczg4N0pzTlhPTjM4d2RwaEFDV3Z5SzNxLWxYNlh4UWxqZ2xWYzdrVFBjczM4X1ZPVG1GUA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzlJRE9rS2VocTNjOHBid01jeTB3bmFnVUJ4RjlLWDR0d3NaYVNiNDc2OUVPV0cwS1J2LVFfaXR5VVJPSWR5bFozeUczaU92cjZMa0pncHI2OFpBTnVER3Y4aHYtdWRLbXdCOWJYTFJRc0lEeXlXa1diQTlXczg4N0pzTlhPTjM4d2RwaEFDV3Z5SzNxLWxYNlh4UWxqZ2xWYzdrVFBjczM4X1ZPVG1GUA?oc=5)
-
----
-
-### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
----
-
-### [Arecoline-Linked Methylation Reshapes Lipid Metabolism in Oral Cancer Models](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGRpanRVN3Uyd0VqaHlza1RRYU1qUFVyVWpfQjloRlhRUGpMUVl5bWRSQ0VzbDZRVWdtek1HdURYYlZSSFNONlkwZjVVTlR6MmNvLUNNZDNTY0NwOGxTczlzMmxsVXhNbnhuQWd6RnVQUDd0bEE0SUVJREpTaUJqLTNfRmpoZ19tZW10aGZaSDZCaFpacktEUVFDdmR4OS1LN1Vz?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGRpanRVN3Uyd0VqaHlza1RRYU1qUFVyVWpfQjloRlhRUGpMUVl5bWRSQ0VzbDZRVWdtek1HdURYYlZSSFNONlkwZjVVTlR6MmNvLUNNZDNTY0NwOGxTczlzMmxsVXhNbnhuQWd6RnVQUDd0bEE0SUVJREpTaUJqLTNfRmpoZ19tZW10aGZaSDZCaFpacktEUVFDdmR4OS1LN1Vz?oc=5)
-
----
-
-### [IISc AI Oral Cancer Screening Tool Crosses 80,000 People - eHealth Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DSDFWZGQxeTVqYzRMZ2pHek5sSHJVUHRqaV91bGVSYWIzeDdJTFk3M1gtQkFqUy1aWjR3cEg4ZS1uVFBRd2hLWHFvcmVLcS1xQ2Q4U0Vwdl9fYkU5RXphSjFvdUdKNS1SdFFtbDFuSEdrTTVWdW1rdHVZMmVpUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [eHealth Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DSDFWZGQxeTVqYzRMZ2pHek5sSHJVUHRqaV91bGVSYWIzeDdJTFk3M1gtQkFqUy1aWjR3cEg4ZS1uVFBRd2hLWHFvcmVLcS1xQ2Q4U0Vwdl9fYkU5RXphSjFvdUdKNS1SdFFtbDFuSEdrTTVWdW1rdHVZMmVpUQ?oc=5)
-
----
-
-### [Radiotherapy Showed No Significant Survival Association in 89 Oral Cancer Cases](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRYR3VlSlF3WmstRkNvU1BqRm41eTRTOFJyemh1bnNLdzNWdnVHclFyZUlUSFJ6ZGo3RXFxdUNWekJlUmlaT2JNdVlRakU1Rmlub0ZuUzV2QjdpVnNVcjhPVGdOZzhkbTZKcHNiWTc3Nk15U2V3MTVuWmlqSjZsam5hSHNuZngxRDZvemF2cGFFMlVQNWVmVEh6RjZrTnZGWGpvcUc5VQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">oral cancer</span>
-
-<span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRYR3VlSlF3WmstRkNvU1BqRm41eTRTOFJyemh1bnNLdzNWdnVHclFyZUlUSFJ6ZGo3RXFxdUNWekJlUmlaT2JNdVlRakU1Rmlub0ZuUzV2QjdpVnNVcjhPVGdOZzhkbTZKcHNiWTc3Nk15U2V3MTVuWmlqSjZsam5hSHNuZngxRDZvemF2cGFFMlVQNWVmVEh6RjZrTnZGWGpvcUc5VQ?oc=5)
 
 ---
 

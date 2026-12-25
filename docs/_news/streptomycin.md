@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Patient with COPD and Lyme disease transported to North Little Rock, Little Rock AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+---
 
 ### [Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
 

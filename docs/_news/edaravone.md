@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Aster Prime Hospital Neuro Spine Surgeon Advises Caution And Take Necessary Precautions During Winter - Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → original (approved) indication</span>
+
+Source: [Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
+
+---
 
 ### [Mumbai: Family alleges police mistreatment left 70-year-old man with brain stroke](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUEhKUUZwZlh0Wk1VSktFN1FVaGNxU3dOaGtxcXFCQ2s4d2JNN0cyUkh5bzUxT3BTRnZMcVdsQmVfV1pHbFBrMTFOS3pyMDVIdDc3RFF6MEVsQWV0dGFTclpxWVFWcFBGaHRTV2tKRG1JZWZYaE9YUFo1Q2pqOGtMdWNtQXZ2djhQcnlQVDVHbS1IbjB4YTI4SnNOZ3BKMGo2Q01JS21SeTRmZ0RnZjlQMS1VQjV6MWFSMkNmQnhMOXByeTZaV2xIb2JtYXFXM1YwSkVaMGlBeDJmZTJnaHdhSnBrTGVrdEpyaVE4b0tmRlZtXzg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about overweight (obesity). 50 articles, 3 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # overweight (obesity) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “overweight” and list
 </div>
 
 ## Related News (50)
+
+### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+2026-12-25
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+---
 
 ### [How obesity affects breathing even when you’re not exercising: Signs of OHS - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2kyOS1RNmRJU1R0VHRzY0ZkLWNTRXdDTGZYbmwtTG4zUUpoNHRILWN1T3VQTFpneTVKRXBvbklHVzFNcGdpdi1FTVZRNmlhSl9EZHh0aWNhWXFwT05xeHBFcFNLUmVrWWFWQTBqa3dIRjdTU0ZIYXhOSXFzSzNTdFdLRmE3UVNpazhIakIzT0ZfWEluYlB3RlBjM3JaYTF3a200ajNTc3VXSjZQcFFxUUk1MktWeDBhVG03cTlHZHZiUkdJR1JNS2N6NXhOaFXSAdYBQVVfeXFMT2ZpQUdBZjBoX1JlOVlaUHlVU3A3TkdpSFJnZXdkUV9va25IUEpKUWZETjNQaXluUlZDRjk3cjJzaGdXNVJuNkJZRUZPNjd0U3JoNENsdU5sMldIMVJPbmM5elM1LXRsQmV4T1Ata3lna2RzeHZhd0doSF9rUmRoeURMYTIwWE5FUGlNazdzb0tKbUxRS3F4UFlNaXppelJ3aXZyaGtFTkRvQXpzWm1pb1o2UDduOVgyWkFKdDlzX2VqMExTNC0wUDJrTnRTTHp5TnM1bTdlUQ?oc=5)
 
@@ -63,6 +71,14 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTklRM
 2026-12-23
 
 Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGdxai1aeWNYbHdCUkJKMFY3V2hsaUtnMFNUQk9nbEViUHNTV2U4WnVjVVNFbmZYbHpoWHZUNlFfVEtMNURoX1ZQV3U4ZDhocnpES3dFU3huYk9EalJhQ1dCSGZsV0E2MXd5WFV6RmZ1dE4zR2Q1X0dqVDNSVFVYRGVaOUI3eWROTVM2THU1WmdrM29Xd182SVZHb0tTcllSa29NbjNvaXFyVkxuVGE4emVhRWc1UVNpY1dKTUkzUzljMG5NSkZ0WE1VNWhwdzYtLUtYR282cTBjaXc?oc=5)
+
+---
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
 ---
 
@@ -127,6 +143,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLURXT1gwcj
 2026-12-21
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
+
+### [Increasing body size raises risk for gastric cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWdrRXFxMURwOGo5NEl4aDBHUi1XYk52c0JiX3dEVHh0S0tXeERLQjFObE9GUWcwcmFsTEkyOEdySl9Uc1lFelJyZklpUG9Xd2lWeEtqMEVPUng2ZmtTSFVsa1lUcDR6RVU0bjJpYm5JcDZnRWZlQzVleGZCaVdQdWdpY184UWZVM2xBYjh2YzR2UVdQeVd4QTdmemVMMnpoOEg5ME9odDk3YUNtUzBmV3lyVWprMDQ?oc=5)
+
+2026-12-20
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWdrRXFxMURwOGo5NEl4aDBHUi1XYk52c0JiX3dEVHh0S0tXeERLQjFObE9GUWcwcmFsTEkyOEdySl9Uc1lFelJyZklpUG9Xd2lWeEtqMEVPUng2ZmtTSFVsa1lUcDR6RVU0bjJpYm5JcDZnRWZlQzVleGZCaVdQdWdpY184UWZVM2xBYjh2YzR2UVdQeVd4QTdmemVMMnpoOEg5ME9odDk3YUNtUzBmV3lyVWprMDQ?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFU
 2026-12-04
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
-
----
-
-### [Flagship starts first-in-human trial of MC4R agonist for obesity](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
-
-2026-12-04
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2lyM3IzdmVkWlpqekFseU13UGR5YnN2QkMwUVBIdm8zZ3Ztc2RBcHpJV3ZlZGdOY1BpWjhZRHhpLWtGeWw5TldGRkoyNWRMTlpvYy02VThET1RWOXFfN0t0cERqOHc2bXFzVzlqbXlSRmEzOW5GQVRlUU1zOHJvRnQ1Y0Z1b1dsaE5SOUZB?oc=5)
-
----
-
-### [Why do communitarians support some public campaigns against smoking and obesity?](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
-
-2026-12-04
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHVsUjdHdzNUZlk2WE1RX21VRzNOU3lxNVIyOW5WZmhmeDZINDhWRWZCc3lrVGhHZGZTdHRqc19tSFowY3dFa2lEbER3UFpaNW1fUGVseGZSWk5fam41eGFxR0NYUmlIaVlvNG5OVGhnNzdiSFhMNFpxWFBYUXJ4cDhIS05pRnJFd2F6MThuS3BUSW5LQndlZG55QUpqLXRGS1I0NUtvOU4tNVpLekVNVERR?oc=5)
-
----
-
-### [Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
-2026-12-04
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
 
 ---
 

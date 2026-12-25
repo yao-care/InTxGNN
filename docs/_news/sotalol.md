@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotalol. 6 predicted indications."
 permalink: /news/sotalol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Sotalol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Aster Prime Hospital Neuro Spine Surgeon Advises Caution And Take Necessary Precautions During Winter - Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → predicted indication “stroke disorder” (L5)</span>
+
+Source: [Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
+
+---
 
 ### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
 

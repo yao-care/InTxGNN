@@ -3,9 +3,9 @@ layout: default
 title: "lyme disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lyme disease. 7 articles, 3 related drugs."
+description: "Health news about lyme disease. 8 articles, 3 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # lyme disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about lyme disease?">
-<strong>lyme disease</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>lyme disease</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “lyme disease” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Patient with COPD and Lyme disease transported to North Little Rock, Little Rock AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+---
 
 ### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
 

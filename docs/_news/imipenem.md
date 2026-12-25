@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Imipenem News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonellosis</span></li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
-<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic sinusitis</span></li>
+<li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid fever</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
@@ -70,6 +70,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [51-year-old man with possible lung infection at residence, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lung infection</span>
+
+<span class="news-basis">Link: “lung infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
 
 ---
 
@@ -540,16 +550,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24y
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmRaWGRWNndsMVFtS1ZKeWd4RUZuT21EYXYwM2p0V1A3YkxaT0EzbjVQWFNhbVFYVDdlNEtiTEtVa2JMYmJ0cFlPZnh3V0haY09J?oc=5)
-
----
-
-### [Chronic sinusitis linked to higher risk of multiple inflammatory diseases: Study](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
-
-2026-11-28 <span class="news-indication-tag">chronic sinusitis</span> <span class="news-indication-tag">sinusitis</span>
-
-<span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
-
-Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Patient with COPD and Lyme disease transported to North Little Rock, Little Rock AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
+
+---
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 

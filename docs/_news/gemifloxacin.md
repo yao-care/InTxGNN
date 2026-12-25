@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemifloxacin. 10 predicted indications."
 permalink: /news/gemifloxacin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Gemifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Gemifloxacin?">
-<strong>Gemifloxacin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Gemifloxacin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Gemifloxacin with the latest
 <p><a href="{{ '/drugs/gemifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [51-year-old man with possible lung infection at residence, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lung infection</span>
+
+<span class="news-basis">Link: “lung infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
 
 ---
 

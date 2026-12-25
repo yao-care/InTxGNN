@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (3)
 
 ### [Scientists Engineer Tobacco Plants to Produce Key Chemotherapy Drug Paclitaxel - The Indian Practitioner](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjdsc0d0d0J6TGVXUk8xLU9XdUlBLVpkT1lOc2owRFI4UkxfUkRiUjFpQTVkM2p6R2JBMXNxQ19aaEF0TEJncThzb015cDRVUW5WRWF4LXY3Vkd1dm5MeE5MdjRhcGp1S0lIMFBQYnFfM0NqT2VlNGw0UzVUbDh6eHJQTW52QnhJRjRQREpZSDlHN2hKTGxBcFBHSEJ2LU9nSjZzdUx5dFEtc2R6MG5rU0NhOA?oc=5)
 
@@ -63,36 +63,6 @@ Source: [GK Today](https://news.google.com/rss/articles/CBMifEFVX3lxTE11eFF1UGNn
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLTFGbGZpVVVmaS1fVW95NTliOGxZcUJRWVFENFVqS0dlbTF2Mk5PeVQ3REc3WndFVklIcWJ1cVZwSG5wb0p1MDYydGJIS0E3dmFybHhDTHQ2cjUyOGp3eU8xVGFzX3diMXdKVFZfb3BJNDVRY1UyVGowQ2xUVGNmb25RYms3bVVDUVA0a244dUlfcENNaGwybEpraEU4SGw1UlRkLVJmRjJVQ0NydzdKTGYzb1BicG1adTlUNkRIMHNEc1FkQ2ZNS1p5RQ?oc=5)
-
----
-
-### [Scientists produced the chemotherapy drug Taxol in tobacco plants—but it is still years from reaching patients - Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFNPVFJGc0FQRTBNTEMxLXFsckJOSzFISUpCMW1lMWxqTzUwczFZTTJNUGl0WHhvdXc1bWZvRmo5NmhGaXBNU01kaG85WVJTVFE3UXJ0bW5UT2NPOERzLXVaVXZFc2tBd0REX3FVRGZiMkNkSHFCbnhsMTV6TElhM0NJX0ktVF9mRU1RNXNxWVM?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFNPVFJGc0FQRTBNTEMxLXFsckJOSzFISUpCMW1lMWxqTzUwczFZTTJNUGl0WHhvdXc1bWZvRmo5NmhGaXBNU01kaG85WVJTVFE3UXJ0bW5UT2NPOERzLXVaVXZFc2tBd0REX3FVRGZiMkNkSHFCbnhsMTV6TElhM0NJX0ktVF9mRU1RNXNxWVM?oc=5)
-
----
-
-### [Can tobacco plants help produce cancer drugs? Scientists achieve 500-fold jump in Taxol](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYzdOWlN2OXdkQmszQ2ZNUnM5OWlNSXNKMXNtV29wTFlTTW9LRW5oM3g2SF9VRTRDNFJvYV9GSW83RjFKak9yaVFlRGYtSGZtREpCdGNkcTFxSEhXTUhjU29lVl9YMHN1aFNPZUJTZW9QZmFtMF83TjVPa3UwM2NNZXozN0dYZEg1RW9ySkFYZFFOa3dpRVBMcFBxWGJJS0tKdjFxblFPNG1mT1FCTk5Fck9UbkZTajdaUWowNjZLRFJleFliZ1hTNWIxX2VsaG1hNnpOb2xvc09UY2xVWkHSAeMBQVVfeXFMUHhOUm5qSk1IQnpJVVBmQlVTZFlWWHlWeEZ5a0dQSVpRT2JBY3AwZUFaeDBtNmMzekZrNS1FNEpMc2szRWRrTzRJUVUwZlFxZnFBdmJrblNpZDk3OENVLXVRTS1neWh0N3pnclplcVdBTF8yZGQtdUw2UUJhVzI0NE9BX2NDVGJ1M2hZNnlESGVkNDN2ckk0aFdGRUE3U0swMVpYVzU5dWlxLTM1cklQYTZVeFNMYnFxcFBnTTVqTXd5eFVEclRycXBzQU9sUUdPQ0hTcmxwVVg5RTRYcnRJdS0wbjg?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYzdOWlN2OXdkQmszQ2ZNUnM5OWlNSXNKMXNtV29wTFlTTW9LRW5oM3g2SF9VRTRDNFJvYV9GSW83RjFKak9yaVFlRGYtSGZtREpCdGNkcTFxSEhXTUhjU29lVl9YMHN1aFNPZUJTZW9QZmFtMF83TjVPa3UwM2NNZXozN0dYZEg1RW9ySkFYZFFOa3dpRVBMcFBxWGJJS0tKdjFxblFPNG1mT1FCTk5Fck9UbkZTajdaUWowNjZLRFJleFliZ1hTNWIxX2VsaG1hNnpOb2xvc09UY2xVWkHSAeMBQVVfeXFMUHhOUm5qSk1IQnpJVVBmQlVTZFlWWHlWeEZ5a0dQSVpRT2JBY3AwZUFaeDBtNmMzekZrNS1FNEpMc2szRWRrTzRJUVUwZlFxZnFBdmJrblNpZDk3OENVLXVRTS1neWh0N3pnclplcVdBTF8yZGQtdUw2UUJhVzI0NE9BX2NDVGJ1M2hZNnlESGVkNDN2ckk0aFdGRUE3U0swMVpYVzU5dWlxLTM1cklQYTZVeFNMYnFxcFBnTTVqTXd5eFVEclRycXBzQU9sUUdPQ0hTcmxwVVg5RTRYcnRJdS0wbjg?oc=5)
-
----
-
-### [New biosynthetic blueprint could make cancer drug taxol cheaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxOck0wXzJ2N1p6bVNPR25WUUpyZWp1RGFreUdjdHFFZ2VsSzRlWG1wbG95a3NMVmN4MG1ORVhjd3JLbkVkM3c3alUxVnFzZTlUOHlmTWctNElyTTdjWnlJUWlFdzE5akxpZVQ1a3dpSnkzcDZNY2x0X0Rac1lHWXQxSmlrRW9FLVJSN0xydk82MVdWQmJxdTRsWV83R2hjdlFLRTduS01tcEl1V2ZHUkVuTQ?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOck0wXzJ2N1p6bVNPR25WUUpyZWp1RGFreUdjdHFFZ2VsSzRlWG1wbG95a3NMVmN4MG1ORVhjd3JLbkVkM3c3alUxVnFzZTlUOHlmTWctNElyTTdjWnlJUWlFdzE5akxpZVQ1a3dpSnkzcDZNY2x0X0Rac1lHWXQxSmlrRW9FLVJSN0xydk82MVdWQmJxdTRsWV83R2hjdlFLRTduS01tcEl1V2ZHUkVuTQ?oc=5)
 
 ---
 

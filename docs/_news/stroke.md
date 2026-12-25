@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # paralysis (stroke) News
@@ -53,6 +53,14 @@ Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJG
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTF9pemxRdXBvdGtrSlJmV2YzYXBkYTFRRHowRDlXcGxWeFl4TEZEZWVHUlFzWDJFVEdKXzdhSXgyNkRDakR5MWZUOEd2eGhRV3ZlMlBWX3RwR0xJTF9kQklRNV9HTjM5RUthZ1hvREdyb2RUX0xHaUdiRTV0WUgxQ09fQjZTUQ?oc=5)
+
+---
+
+### [Aster Prime Hospital Neuro Spine Surgeon Advises Caution And Take Necessary Precautions During Winter - Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
+
+2026-12-24
+
+Source: [Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
 
 ---
 
@@ -427,14 +435,6 @@ Source: [www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB
 2026-12-18
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxONURYeEt1NVplOEQxRnBac1VaV0xwNXN3NHNjYVRXRnlQY3hHNUhGRWM4N3ozUVJ4Z2dTczZMeDBheHZWT25lYjZwTkNBVkxpckZpQlZtVzgxZ0hrOGFsNHdOeDNvZm12Tzk5cXRreDR0b1V4WkVtZ3FvdmJsbVZoNXUwSDE?oc=5)
-
----
-
-### [After suffering a stroke in the cold weather, the man stayed home for 3 days and rubbed menthol balm on himself.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVQ1YXVqRzN3X2RtMGhUTEZYMm1TbmdURWg1Q0t2LXZqVXVqeDluSEp6LVRaem9qbmd3WW9tazFiTmVMcmdKMVpYU0ZodUJtVDFTNS1xVm9OV1JUVGFhRU1HN3FWNW9XcU9wSHVjbWNwdmJGaU1KU1ZtdDFuMy1zUTRtVUhTMDdWSEFGS0k1MTkyZw?oc=5)
-
-2026-12-18
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVQ1YXVqRzN3X2RtMGhUTEZYMm1TbmdURWg1Q0t2LXZqVXVqeDluSEp6LVRaem9qbmd3WW9tazFiTmVMcmdKMVpYU0ZodUJtVDFTNS1xVm9OV1JUVGFhRU1HN3FWNW9XcU9wSHVjbWNwdmJGaU1KU1ZtdDFuMy1zUTRtVUhTMDdWSEFGS0k1MTkyZw?oc=5)
 
 ---
 

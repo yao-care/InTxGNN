@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desoximetasone. 10 predicted indications."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Desoximetasone News
@@ -44,6 +44,76 @@ This page combines the AI-predicted indications for Desoximetasone with the late
 
 ## Related News (50)
 
+### [Chest Mass Looked Like Lymphoma or a Fungus, but Her Leg Rash Pointed to a Rare Disease - Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTU5qSDRtUzZZX0Frb2xlT1dxZlpsMkNpdVpRdXVUYmhSRTkxQmJaa1Z5Ylh0Q0FOUlEydVphUHI4TGFOZ1VMcVhhdmFjOTFJdXM3aG1TOFRaU2tPR2VWWklVWHNNRlpieWdQQnY5dHRKa25paHRYSGxfNU5GclJtRXNvcmRFR1NBVEEzaA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTU5qSDRtUzZZX0Frb2xlT1dxZlpsMkNpdVpRdXVUYmhSRTkxQmJaa1Z5Ylh0Q0FOUlEydVphUHI4TGFOZ1VMcVhhdmFjOTFJdXM3aG1TOFRaU2tPR2VWWklVWHNNRlpieWdQQnY5dHRKa25paHRYSGxfNU5GclJtRXNvcmRFR1NBVEEzaA?oc=5)
+
+---
+
+### [An AI read dog lymphoma from phone photos. How far does it reach?](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzNiRTJCVEVqYS0zZHlqd18wSWlxUGxmU1M0S3hmVDhmbktJYjIwU182NE00cGtFTnFCWlI2djZEcTBleEstZFN5cGdadWRqMU9qeFZIOVM4RTBkWHBxQXVveFVwQkJVRmdySFlONkNzWU42ZnB4MkhST3dYZzVIVGlORkNjOGZSNEFTdlUxMXlDNUZ6RUNsTXpLZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Buttondown](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzNiRTJCVEVqYS0zZHlqd18wSWlxUGxmU1M0S3hmVDhmbktJYjIwU182NE00cGtFTnFCWlI2djZEcTBleEstZFN5cGdadWRqMU9qeFZIOVM4RTBkWHBxQXVveFVwQkJVRmdySFlONkNzWU42ZnB4MkhST3dYZzVIVGlORkNjOGZSNEFTdlUxMXlDNUZ6RUNsTXpLZw?oc=5)
+
+---
+
+### [How a Lymphoma Case Study Is Lifting Cellectar Biosciences (NASDAQ:CLRB) Ahead of the Open](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV04yNzlwSTFuS29TWnVGZ0RDQkVhMGN4UGwwRE5xTGF0OWZXdEVGZGZ6NUVHRkFObk9tU09Cdzd3cUpxZWZaLUEwQW1TUHNkbVR5bDFnRkktR1F4RUhsS0ZhOVIwaGhubW83M3l5NWpiT0JrSmRqOWI2SmZ5UC1yZ0RyVFVaUXRuRGNDelZoVkZoeFMwR2NyOHdBeDdIVXEzZnZvQTNRUDF3dUJzaWpxNVZwOFBYOWlpZlRrZTBQTzU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV04yNzlwSTFuS29TWnVGZ0RDQkVhMGN4UGwwRE5xTGF0OWZXdEVGZGZ6NUVHRkFObk9tU09Cdzd3cUpxZWZaLUEwQW1TUHNkbVR5bDFnRkktR1F4RUhsS0ZhOVIwaGhubW83M3l5NWpiT0JrSmRqOWI2SmZ5UC1yZ0RyVFVaUXRuRGNDelZoVkZoeFMwR2NyOHdBeDdIVXEzZnZvQTNRUDF3dUJzaWpxNVZwOFBYOWlpZlRrZTBQTzU?oc=5)
+
+---
+
+### [CLRB Stock Jumps 60% Premarket After Cellectar Reports a Complete Response in Brain Lymphoma](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdm9DcUFuWXc3VEFCNDlaWGJ6WVpkRVVWNHBfWnZrb1hrX1YtYldFQXhCcmRrSGVjRS1xMFBzZFkwOVotVUUyc0luUjJZVWxTSzh2ZEI3bGdQTC1LUWJBTDdmdVV5WnNiTkNWeXowemF1bXNmQlpHYzh3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [FinanceFeeds](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdm9DcUFuWXc3VEFCNDlaWGJ6WVpkRVVWNHBfWnZrb1hrX1YtYldFQXhCcmRrSGVjRS1xMFBzZFkwOVotVUUyc0luUjJZVWxTSzh2ZEI3bGdQTC1LUWJBTDdmdVV5WnNiTkNWeXowemF1bXNmQlpHYzh3?oc=5)
+
+---
+
+### [A Presumptive RDD Diagnosis Preceded T-Cell Lymphoma Recognition](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXV2YnhhWDV6b3E4NURYeUF4U3Raemg3NTBpWV83eURBc1g0LWJsaHQ5a20tdnhEQm5xLW5CWTFvUXpyMjFnTlJzUklzblkyUjRBUFJZdEJ4SURPd3pmenM4QlliT2dubHAwemFIczA0RlBlUU9hdVdRS3k1MU9CZkJYTldTbzkxSDIyeTZrYVVGSjg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXV2YnhhWDV6b3E4NURYeUF4U3Raemg3NTBpWV83eURBc1g0LWJsaHQ5a20tdnhEQm5xLW5CWTFvUXpyMjFnTlJzUklzblkyUjRBUFJZdEJ4SURPd3pmenM4QlliT2dubHAwemFIczA0RlBlUU9hdVdRS3k1MU9CZkJYTldTbzkxSDIyeTZrYVVGSjg?oc=5)
+
+---
+
+### [Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
+
+---
+
+### [CRISPR-Engineered CAR T Cells Show Promise Against Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+---
+
 ### [Nektar initiates Phase III trial of rezpegaldesleukin for alopecia areata - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTN3SWRVNzBPdEpFWG55TDJ5MjE0dU9lYUJRSUU5d1Q4d1NFYnhMWWsyQURqUnJiM0FCaGVweURENjVJalZzU002MVJZRXFycThLaDBYNDhHOHJZdlBrbWpyXzRhYVZvVnYzLXpkM1hSamh5LXgyZUM3bV9Fa2wxZnRUc0hnZGE4a1E?oc=5)
 
 2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -64,6 +134,26 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 
 ---
 
+### [Eight-Patient Review Shows Pulmonary MALT Lymphoma Can Mimic Cancer](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">malt lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQal91LTZSYVBnS2YzM0Z0QlFvMWdFV0Jka3VyMkpETThBRVF5Y3o1YzlDUnhZTmJPUVprR0ZnUmsxQkJmNmVKOW81NkxqVU1YZDlacnBQQ2c0VHBVSGl3eFJBS0FUaElwOFR6a3dZSWZaWVFMMHBfS005SXRabC01eFBoX0pwS3VPZVhBNmlnRG1tYTdKRW9z?oc=5)
+
+---
+
+### [Mantle Cell Lymphoma Market to Reach USD 4.53 Billion by 2035 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmlXMThDYzVWYlJFNXZkNGs2aFZTUTUzX0xWbGI4c1EzQklUSlFIdXdSVjFBcVVqcmVRelotaHZuR1Y3ODB5ck9KV3l5c2plc1Z0cF9PdkwzNUE0bjBwZXc3QXFVQnlxRDUySVRjc2F5OGdmNnNRYTl4YjdJZTY3X01KcHdJUk5hdzduUGtKei01eWZZZGtOUm94QmlQT21xeUE?oc=5)
+
+---
+
 ### [Nektar Launches Pivotal Phase 3 Trial of Rezpegaldesleukin in Severe Alopecia Areata - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -71,6 +161,26 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
 
 Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
+
+---
+
+### [Nirav N. Shah, MD, on Relapsed/Refractory Mantle Cell Lymphoma: Tandem CD20/CD19-Directed CAR T-Cell Therapy - The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNiZXg5Z0lrc1ZDSzc1ZzdDaEZWYjRDSElpbUloeHRGYy1QUlYwLVVWSzdMekRHbmFmY1BLdVVkem1LUnZrMzFCZGhXYzBjNDdkMGo4UFQ5REM1ZmxUZlFBd2xqd0VWa1R5NVhhRmhrMFNUbHlSckt1eHRlaE44eTNySzZMU2VqME8yT3ppcjJ0Ukw0S1NmRlJiRURVNFU5SDZCMkE0ZEN1UVRHSDduRHJCc1AyeWVfdUc5bDVRWDBSQ21UWUtCRElmcW9nb09wdUk2QTQtbHN6LVU?oc=5)
+
+---
+
+### [Yucai Wang, MD, PhD, on Previously Untreated Mantle Cell Lymphoma: Pirtobrutinib, Venetoclax, and Rituximab - The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXpHSWpGR3VwVWhaUWlHU0pTak9rbmQtT2Rlei1oYWFteTdrUmdaUURXVG1tajY5d01UT0lvNEdtM1VEcE93SnBNVDlyX0FFUGdvVVZZUjRfMzg5SXREQlRYS0pWR0dxRTZRV1hVNTJCUl9pZ0ZmSC1CWVgwaXM3b3UtRkNkVE9SeGFzMl9oSGZCTjYyWEhvMldoSndSQ0RPbHY4c0JaYTFVWEtneUZnZktmZ1M3cXdCckI4bkRVaW55OGtzRVBmcThPbEl6WmZNUG5hYlNVUQ?oc=5)
 
 ---
 
@@ -91,6 +201,16 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcD
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJjWVVMak5nZ3pHUjNJaGdTQ0t3Y3BPOUJxbUk1RGNVVmZ2Wl95OEpOaGZ6VUpPSzlUUE5lQ0JsOVZfMUVybTdSZGxfUGFURGUtWUxrTjFMTWNHUFJ0TzJxOHV0bmk3a2xKVnhFRU1ZbU51d0wxMzJmN0dDRjVVaUphOGRIVXZYRWdNM2xOWnBEWXl3REE?oc=5)
+
+---
+
+### [Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5)
 
 ---
 
@@ -421,126 +541,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHp
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
-
----
-
-### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
----
-
-### [Hodgkin Lymphoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNb2JrSk1RRDdzSFVTa21XWDVpamVDZzBFWGJQMDFBbms0RmlCTko1V3BTN3pIS1p5ZUZNOFd2bnN3VjladnV6NE56Q3IxLUJPeS1uYlQtc3RwUWN4VGJ6X2I5d0N1SVV1dTBEcFB3MU92ZkNEanVaWDJQd2NydmFfTWxVQXJQTGIxVVo3TVVobw?oc=5)
-
----
-
-### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
-
----
-
-### [Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
-
----
-
-### [Miguel Bronchud on Chemotherapy-Free Treatment for Newly Diagnosed Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
-
----
-
-### [Clémentine Sarkozy, MD, PhD, on High-Risk Mantle Cell Lymphoma: Glofitamab-Based Regimens - The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
-
----
-
-### [The Mantle Cell Lymphoma Therapeutics Market Is Projected to Grow Rapidly at an 8.1% CAGR Until 2030 - EIN News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBOMzRRaXB4ME5jRVB5STAwNXZka3VEZ3Q4T2o2WWtOamxKVzdMSTBRQXRNWEpYWG44VkN2bGJvU1RSWjFzRW1Kbi1nZEJ1dmpJOThNOGZzcDI2MkJNOWI4SEphcGV3ZXhNMjU0Y09ndXBocGtXUDZpb1RrRnVoMmRJaC1ObnROWFBGSDNuZ0tJYlg4T1ZMWnpvYUZkMWNKYWpZWklZWHd0QTdvbUNYcUhDS19VY0dhWlhwNGJIbXVPX0VhZ1BsdXNuSG9ReHZjRnZvUHYwcUY?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlBOMzRRaXB4ME5jRVB5STAwNXZka3VEZ3Q4T2o2WWtOamxKVzdMSTBRQXRNWEpYWG44VkN2bGJvU1RSWjFzRW1Kbi1nZEJ1dmpJOThNOGZzcDI2MkJNOWI4SEphcGV3ZXhNMjU0Y09ndXBocGtXUDZpb1RrRnVoMmRJaC1ObnROWFBGSDNuZ0tJYlg4T1ZMWnpvYUZkMWNKYWpZWklZWHd0QTdvbUNYcUhDS19VY0dhWlhwNGJIbXVPX0VhZ1BsdXNuSG9ReHZjRnZvUHYwcUY?oc=5)
-
----
-
-### [Atrazine Lawsuit Links Decades of Weed Killer Exposure to Non-Hodgkin’s Lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUZoSUdXTC1GanlvbG1ZV2RSUnlObUQzWWtRQXRHUFJ5dG1sZ21XczZzUXphdVVyZzNCRHB2UjhiMTN6c2dRRXdXUjg1NElYZjJsVGVFUE51RnZha2xKbFFnWUF3Z2JRN1p3TmZ6TlRweWVIV0h3eVAzc3NfS0tUSV9lQ3RaU1V0TWxnV0U4SXpCLWMzS1VjUU1GTjdaUndqZ0hnVE1TR2x6NUFQN2Z6bjQ5RVQ4dw?oc=5)
-
----
-
-### [Roche Reports Lunsumio Combo Trial Results in Lymphoma](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [StockTitan](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZVUHZDUk1ROEhKZ2tPS0ZScnB3Q1llTzZQVmM0djQxbHZHWE10aVI0MjNYUmo4LVdSWFJwMEhPdTZoWkV1dnViSDBNcGtwMVlsUTlXU0lmMjFrS2NqZzUyWm5Jd0FaV082M3JQZ29lay16XzdNMGYwQk9UVHhYbDJDTm93TWxxMVh5ZVJBZGhzYmVjckxFZ3NmU2Q3cmRCaFkzd1JkZzZDQUQ5Wm5YT0ZJR19wbUNmamFXS3ptZw?oc=5)
-
----
-
-### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
-
----
-
-### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
----
-
-### [ASH 2026: Brukinsa plus rituximab challenges chemotherapy in frontline mantle cell lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTRNMnVCVEI0YXFpNERKNTNGYUI1TkhFOHdlSWQxR1o1QURXQlJHU0ZKNFZybU5JeXc3OXVjY3BfUXRxc1VQTTJkUGhGTmVVV3Y1MW9tWVJnbkk1emJ3Q2FLYU9Dam5JV3FzZ0VORURyeE9nWWo0bUQ5cDJCcnNKTGdNR0lfRTRndmk2Qkt5MkZPTnpHM2MybmFVUnd2Y0IzZEZHOG5BZEtKb0Q1Y29HVi0weFNsN3hLamJrbHRrQm1wLVB5bzhneXhQS3pncUVib3BzOEJ1MTRWTmc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTRNMnVCVEI0YXFpNERKNTNGYUI1TkhFOHdlSWQxR1o1QURXQlJHU0ZKNFZybU5JeXc3OXVjY3BfUXRxc1VQTTJkUGhGTmVVV3Y1MW9tWVJnbkk1emJ3Q2FLYU9Dam5JV3FzZ0VORURyeE9nWWo0bUQ5cDJCcnNKTGdNR0lfRTRndmk2Qkt5MkZPTnpHM2MybmFVUnd2Y0IzZEZHOG5BZEtKb0Q1Y29HVi0weFNsN3hLamJrbHRrQm1wLVB5bzhneXhQS3pncUVib3BzOEJ1MTRWTmc?oc=5)
 
 ---
 

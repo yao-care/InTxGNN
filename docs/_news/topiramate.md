@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topiramate. 1 predicted indications."
 permalink: /news/topiramate/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Topiramate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Topiramate?">
-<strong>Topiramate</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Topiramate</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Topiramate with the latest h
 <p><a href="{{ '/drugs/topiramate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Where Sonrotoclax Fits After BTK Inhibitor Progression](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">fits</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
+
+---
 
 ### [Boy's Missing Tears Went Unreported Until Seizures and Darkening Skin Exposed Rare Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFRmNUR0aV9lc05jMVdxZGJrRy0tVEFTYXNSYWRvNm1lZUljbmNwUjVQMmFxOTQxQkdVTFA1UnY0TEJVYXpMOXVxMEdZb3Y0RFpCbk0tYlpua3NrUHZhdFZEMWdRd3lna1BUdkZwbGtvbjlaOVVlMkgzd0NLNDlzdkd1N09QcVVsMkRmRnhzRVFjRnZ5UVdmcnl2Vk53Z3lvNU9JaW95RUF4TnBKOFRtNV82MktIQQ?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pneumonia News"
+title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 23 articles, 8 related drugs."
+description: "Health news about lung infection (pneumonia). 24 articles, 8 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# pneumonia News
+# lung infection (pneumonia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>23 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
+<strong>lung infection (pneumonia)</strong> currently has <strong>24 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pneumonia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung infection” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
@@ -67,6 +67,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaG
 2026-12-23
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
+
+---
+
+### [51-year-old man with possible lung infection at residence, Ashburn VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
 
 ---
 
