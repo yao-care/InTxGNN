@@ -96,6 +96,31 @@ One caution: the larger trials listed below support the SSRI class and combined 
 
 ---
 
+<!-- review:begin in-lt-20261225-citalopram-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Citalopram is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00893256](https://clinicaltrials.gov/study/NCT00893256) | Effect of Add-on Citalopram to Risperidone on Negative Symptoms in Schizophrenia | Phase 4 | Completed | 48 | National Institute of Mental Health and Neurosciences (NIMHANS) | 2004-12 – 2007-09 |
+| [NCT00432614](https://clinicaltrials.gov/study/NCT00432614) | Efficacy and Safety of SR58611A co-Administered With Escitalopram in Adults With Major Depressive Disorder | Phase 3 | Completed | 510 | Sanofi-Aventis Administrative Office | 2007-01 – 2008-02 |
+| [NCT01111552](https://clinicaltrials.gov/study/NCT01111552) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 237 | Tirupati · Vijayawada · Manipal and 4 more | 2010-07-29 – 2011-09-27 |
+| [NCT01111539](https://clinicaltrials.gov/study/NCT01111539) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 211 | Study Site 1 · Study Site 2 · Mangalore and 3 more | 2010-07-13 – 2011-09-20 |
+| [NCT01111565](https://clinicaltrials.gov/study/NCT01111565) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 137 | Hyderabad · Visakhapatnam · Mumbai | 2010-10-04 – 2011-09-01 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+| [NCT00692445](https://clinicaltrials.gov/study/NCT00692445) | TC-5214 as add-on the Treatment of Major Depressive Disorder | Phase 2 | Completed | 574 | Sravani Poly Clinic and Mental Health · Asha Hospital · Brain Mind Behaviour Neuroscience Research Institute and 21 more | 2008-06 – 2009-07 |
+| [NCT06705478](https://clinicaltrials.gov/study/NCT06705478) | Pramipexole Versus Escitalopram to Treat Major Depressive Disorder (MDD) and Comorbid MDD With Mild Neurocognitive Disorder (MND) in Persons With HIV | Phase 2 | Suspended | 186 | Byramjee Jeejeebhoy Medical College (BJMC) CRS | 2026-04-23 – 2028-11-17 |
+| [NCT07645807](https://clinicaltrials.gov/study/NCT07645807) | Study to Evaluate the Adjunctive Effect of CreNeuroS™ CNS Fish Oil Plus Softgels in Patients With Major Depressive Disorder Receiving Escitalopram. | N/A | Not Yet Recruiting | 80 | Jupiter Hospital and Research Centre | 2026-06-11 – 2027-01 |
+| [NCT00939835](https://clinicaltrials.gov/study/NCT00939835) | Study Comparing Citalopram Hydrobromide Tablets 40 mg (Torrent Pharmaceuticals Ltd) and RLD Tablets 40 mg (Manufactured By Forest Pharmaceuticals Inc,… | Phase 1 | Completed | – | Accutest Research Laboratories Pvt. Ltd. | – |
+| [NCT00940238](https://clinicaltrials.gov/study/NCT00940238) | Study Comparing Citalopram Hydrobromide Tablets 40 mg (Torrent Pharmaceuticals Ltd) and RLD Tablets 40 mg (Manufactured By Forest Pharmaceuticals Inc,… | Phase 1 | Completed | – | Accutest Research Laboratories Pvt. Ltd. | – |
+| [NCT01996462](https://clinicaltrials.gov/study/NCT01996462) | Bioequivalence Study of Torrent Pharmaceutical Ltd.'s of Escitalopram Oxalate Tablets Under Fasting Condition | Phase 1 | Completed | – | Bio Evaluation Centre, Torrent Pharmaceuticals Ltd. | – |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-citalopram-1 -->
+
 ## India Market Information
 
 Citalopram has 20 valid single-ingredient registrations in India (the list may be partial). Approved indication text is not recorded for these licences.
@@ -133,6 +158,24 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 ---
 
+<!-- review:begin in-lf-20261225-citalopram-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Citalopram the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 20 |
+| Strength (first ingredient only, as recorded) | Citalopram (10mg) | 9 |
+| Strength (first ingredient only, as recorded) | Citalopram (20mg) | 5 |
+| Strength (first ingredient only, as recorded) | Citalopram (40mg) | 5 |
+| Strength (first ingredient only, as recorded) | Citalopram (5mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-citalopram-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions** (from drug-disease records, not label text): long QT syndrome (including familial), torsades de pointes, epilepsy, bipolar disorder, major affective disorder, liver disease, gallbladder disease, potassium deficiency, blood coagulation disease, heart disease, cardiovascular disease, neuroleptic malignant syndrome, syndrome of inappropriate ADH secretion, and serotonin syndrome.
@@ -159,11 +202,13 @@ Citalopram has been tested directly in obsessive-compulsive disorder, but only i
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

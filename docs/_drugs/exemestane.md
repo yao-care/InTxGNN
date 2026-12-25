@@ -84,6 +84,31 @@ For the second-ranked prediction (amenorrhea), five indirect publications were r
 | [31379370](https://pubmed.ncbi.nlm.nih.gov/31379370/) | 2019 | Review | Recenti Progressi in Medicina | Current role of LHRH analogues in premenopausal breast cancer |
 | [28118723](https://pubmed.ncbi.nlm.nih.gov/28118723/) | 2016 | Review | Klinicka Onkologie | Aromatase inhibitor treatment in postmenopausal breast cancer and management of side effects |
 
+<!-- review:begin in-lt-20261225-exemestane-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Exemestane is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Hemato Oncology Clinic · KD Hospital · Medstar Speciality Hospital and 15 more | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00066703](https://clinicaltrials.gov/study/NCT00066703) | Triptorelin With Either Exemestane or Tamoxifen in Treating Premenopausal Women With Hormone-Responsive Breast Cancer | Phase 3 | Completed | 2672 | Tata Memorial Hospital | 2003-11-03 – 2024-10-23 |
+| [NCT05827081](https://clinicaltrials.gov/study/NCT05827081) | Phase IIIb Study of Ribociclib + ET in Early Breast Cancer | Phase 3 | Active Not Recruiting | 1466 | Novartis Investigative Site | 2024-02-28 – 2030-09-20 |
+| [NCT04975308](https://clinicaltrials.gov/study/NCT04975308) | A Study of Imlunestrant, Investigator's Choice of Endocrine Therapy, and Imlunestrant Plus Abemaciclib in Participants With ER+, HER2- Advanced Breast… | Phase 3 | Active Not Recruiting | 874 | Medstar Speciality Hospital · Regional Cancer Centre - Thiruvananthapuram · HCG Cancer Centre and 6 more | 2021-10-04 – 2027-08 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT07062965](https://clinicaltrials.gov/study/NCT07062965) | A Study to Learn About the Study Medicine Called PF-07248144 in Combination With Fulvestrant in People With HR-positive, HER2-negative Advanced or Met… | Phase 3 | Recruiting | 400 | Nirmal Hospital Pvt Ltd. · Artemis hospital · Spandana Oncology Centre (SOC) and 7 more | 2025-08-05 – 2030-11-04 |
+| [NCT04906395](https://clinicaltrials.gov/study/NCT04906395) | Ovarian Suppression Evaluating Subcutaneous Leuprolide Acetate in Breast Cancer | Phase 3 | Active Not Recruiting | 250 | HCG City Cancer Centre · Apollo Hospitals · HCG Cancer Centre and 11 more | 2021-07-01 – 2027-01-30 |
+| [NCT05645536](https://clinicaltrials.gov/study/NCT05645536) | Safety Extension Study for Subjects With HR+, HER2- Breast Cancer for Subjects Who Have Completed the OVELIA Study | Phase 3 | Enrolling By Invitation | 250 | Unique Hospital Multispecialty & Research Institute · SRV AGADI Hospital and Research Centre · Oncoville Cancer Hospital and Research Centre and 5 more | 2022-12-28 – 2030-03 |
+| [NCT03176238](https://clinicaltrials.gov/study/NCT03176238) | Study in Post-menopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 235 | Novartis Investigative Site | 2013-03-29 – 2019-01-29 |
+| [NCT06105632](https://clinicaltrials.gov/study/NCT06105632) | A Study to Learn About the Study Medicine Called PF-07220060 in Combination With Fulvestrant in People With HR-positive, HER2-negative Advanced or Met… | Phase 2 | Active Not Recruiting | 333 | Sahyadri Super Speciality Hospital · Rajiv Gandhi Cancer Institute And Research Centre | 2024-01-09 – 2028-01-21 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-exemestane-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -109,6 +134,24 @@ In the Indian Medicine Dataset, exemestane is recorded as oral tablets. The Quic
 > **Review correction (2026-12-01)**: Originally stated: "Two further valid single-ingredient licences (76776 Exetraz, Alkem; 244202 Xmalon, Celon) are not shown. All 7 registrations are valid." Revised: the sentence referred to the earlier table on this page, which showed only some of the products, and described other products as additional, further, remaining or not shown. The product table under India Market Information now lists every product held in the data, so that relative wording and the hard-coded counts were dropped; current figures are in the Quick Overview and that table. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261124b-exemestane-1 -->
+
+<!-- review:begin in-lf-20261225-exemestane-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Exemestane the data hold 7 product entries; entries not marked as discontinued: 7; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 4 |
+| Pack and dosage form | bottle of 30 tablets | 1 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Pack and dosage form | strip of 5 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Exemestane (25mg) | 7 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 7 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-exemestane-1 -->
 
 ## Cytotoxicity
 
@@ -150,6 +193,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
 | 2026-12-01 | Revised: wording about the earlier partial table and hard-coded counts | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 7 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

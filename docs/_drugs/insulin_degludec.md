@@ -93,6 +93,31 @@ The data include 40 trials. The most relevant are listed below, with completed P
 | [35147781](https://pubmed.ncbi.nlm.nih.gov/35147781/) | 2022 | Real-world study | Acta Diabetol | Pregnancy outcomes in women with type 1 diabetes using degludec vs other long-acting analogues |
 | [23620200](https://pubmed.ncbi.nlm.nih.gov/23620200/) | 2013 | Review | Drugs | Review of degludec and degludec/aspart: flat, stable profile with lower day-to-day variability than glargine |
 
+<!-- review:begin in-lt-20261225-insulin_degludec-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Insulin Degludec is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT07599891](https://clinicaltrials.gov/study/NCT07599891) | Comparing the Safety and Efficacy of Insulin GLARGINE and DEGLUDEC in Glucocorticoid Induced HYPERGLYCEMIA in Hospitalized Patients". | Phase 4 | Completed | 79 | Max Institute of Medical Education | 2023-09-01 – 2025-03-31 |
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT01336023](https://clinicaltrials.gov/study/NCT01336023) | Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin… | Phase 3 | Completed | 1663 | Novo Nordisk Investigational Site | 2011-05-23 – 2012-11-22 |
+| [NCT03214367](https://clinicaltrials.gov/study/NCT03214367) | A Study of LY900014 in Participants With Type 1 Diabetes | Phase 3 | Completed | 1392 | For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. · For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2017-07-17 – 2019-08-22 |
+| [NCT02500706](https://clinicaltrials.gov/study/NCT02500706) | Efficacy and Safety of Faster-acting Insulin Aspart Compared to NovoRapid® Both in Combination With Insulin Degludec in Adults With Type 1 Diabetes | Phase 3 | Completed | 1108 | Novo Nordisk Investigational Site | 2016-05-04 – 2017-08-16 |
+| [NCT02501161](https://clinicaltrials.gov/study/NCT02501161) | A 104 Week Clinical Trial Comparing Long Term Glycaemic Control of Insulin Degludec/Liraglutide (IDegLira) Versus Insulin Glargine Therapy in Subjects… | Phase 3 | Completed | 1012 | Novo Nordisk Investigational Site | 2016-01-31 – 2018-10-03 |
+| [NCT03214380](https://clinicaltrials.gov/study/NCT03214380) | A Study of LY900014 Compared to Insulin Lispro in Participants With Type 2 Diabetes | Phase 3 | Completed | 933 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. · For additional information regarding investigative sites for this trial, contact 1-888-545-5972 Mon - Fri, 9 AM to 4 PM or 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri, 9 AM to 5 PM Eastern Time or speak with your personal physician. | 2017-07-14 – 2019-03-13 |
+| [NCT02670915](https://clinicaltrials.gov/study/NCT02670915) | Efficacy and Safety of Faster-acting Insulin Aspart Compared to NovoRapid® Both in Combination With Insulin Degludec in Children and Adolescents With… | Phase 3 | Completed | 834 | Novo Nordisk Investigational Site | 2016-05-04 – 2018-03-03 |
+| [NCT01006291](https://clinicaltrials.gov/study/NCT01006291) | Comparison of NN1250 With Insulin Glargine in Type 2 Diabetes | Phase 3 | Completed | 687 | Novo Nordisk Investigational Site | 2009-11 – 2010-09 |
+| [NCT04848480](https://clinicaltrials.gov/study/NCT04848480) | A Research Study to Compare a New Weekly Insulin, Insulin Icodec, and an Available Daily Insulin, Insulin Degludec, Both in Combination With Mealtime… | Phase 3 | Completed | 582 | Diacare diabetes Hormonal Clinic · Calicut Medical College · All India Institute of Medical Sciences and 5 more | 2021-04-30 – 2022-12-02 |
+| [NCT02906917](https://clinicaltrials.gov/study/NCT02906917) | A 38 Week Trial Comparing Effect and Safety of Insulin Degludec/Insulin Aspart vs. Insulin Glargine Plus Insulin Aspart in Subjects With Type 2 Diabet… | Phase 3 | Completed | 532 | Novo Nordisk Investigational Site | 2016-09-20 – 2017-12-24 |
+| [NCT01045707](https://clinicaltrials.gov/study/NCT01045707) | Comparison of NN5401 Versus Insulin Glargine, Both Combined With Metformin Treatment, in Subjects With Type 2 Diabetes | Phase 3 | Completed | 530 | Novo Nordisk Investigational Site | 2010-01 – 2010-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 23 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-insulin_degludec-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +140,25 @@ In the Indian Medicine Dataset, insulin degludec is recorded as Tresiba and Ryzo
 > **Review correction (2026-12-01)**: Originally stated: "All four registrations are valid, single-ingredient products from Novo Nordisk India Pvt Ltd." Removed: it described the products as single-ingredient or combination products in a way that did not match the Indian medicine data (the Indian Medicine Dataset as of 2026-11-06). Revised 2026-11-24: the hard-coded number of records and the wording about the old table were dropped; the Quick Overview and the product table under India Market Information show the current figures. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261106-insulin_degludec-1 -->
+
+<!-- review:begin in-lf-20261225-insulin_degludec-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Insulin Degludec the data hold 4 product entries; entries not marked as discontinued: 4; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | pre-filled pen of 3 ml Solution for Injection | 2 |
+| Pack and dosage form | penfill of 3 ml Solution for Injection | 2 |
+| Strength (first ingredient only, as recorded) | Insulin Degludec (2.56mg) | 1 |
+| Strength (first ingredient only, as recorded) | Insulin Degludec (100IU) | 1 |
+| Strength (first ingredient only, as recorded) | Insulin Degludec (100IU/ml) | 1 |
+| Strength (first ingredient only, as recorded) | Insulin Degludec (2.56mg/1ml) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 4 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-insulin_degludec-1 -->
 
 ## Safety Considerations
 
@@ -149,6 +193,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | Registration facts for India (counted over 4 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

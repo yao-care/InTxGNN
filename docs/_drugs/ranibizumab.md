@@ -75,6 +75,31 @@ Currently no related clinical trials registered for mature cataract.
 | [40790176](https://pubmed.ncbi.nlm.nih.gov/40790176/) | 2025 | Cohort | BMC Ophthalmology | Compared combined cataract surgery with intravitreal ranibizumab injection against surgery alone in 39 eyes with diabetic macular edema and obscured fundus due to advanced cataract. The ranibizumab addresses the macular edema, not the cataract. |
 | [30606142](https://pubmed.ncbi.nlm.nih.gov/30606142/) | 2019 | Case report | BMC Ophthalmology | Reports rapid progression of cataract to the mature stage after a dexamethasone implant (not ranibizumab) for macular edema. Not evidence of benefit. |
 
+<!-- review:begin in-lt-20261225-ranibizumab-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Ranibizumab is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Ahemedabad - 4 · Wadala, Mumbai · Chennai and 11 more | 2008-04 – 2011-08 |
+| [NCT04757610](https://clinicaltrials.gov/study/NCT04757610) | OPT-302 With Ranibizumab in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 986 | ShORe Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT03150589](https://clinicaltrials.gov/study/NCT03150589) | A Study to Compare SB11 (Proposed Ranibizumab Biosimilar) to Lucentis in Subjects With Neovascular Age-related Macular Degeneration (AMD) | Phase 3 | Completed | 705 | Medilink Hospital · PGIMER · Shankara Netralaya and 3 more | 2018-03-14 – 2019-12-09 |
+| [NCT01948830](https://clinicaltrials.gov/study/NCT01948830) | Randomized Study for Efficacy and Safety of Ranibizumab 0.5mg in Treat-extend and Monthly Regimens in Patients With nAMD | Phase 3 | Completed | 650 | Novartis Investigative Site | 2013-12-17 – 2015-11-19 |
+| [NCT04690556](https://clinicaltrials.gov/study/NCT04690556) | Study to Compare Efficacy, Safety, and Immunogenicity of LUBT010 (Proposed Ranibizumab Biosimilar) and Lucentis® in Patients With Neovascular AMD | Phase 3 | Completed | 600 | The Eye Care Center · Drishtipunj Eye Hospital Pvt Ltd · Advance Retina Care and 37 more | 2020-09-14 – 2024-05-31 |
+| [NCT03805100](https://clinicaltrials.gov/study/NCT03805100) | Comparing the Efficacy and Safety of Biosimilar Candidate Xlucane Versus Lucentis® in Patients With nAMD | Phase 3 | Completed | 582 | Rising Retina Clinic | 2019-04-19 – 2021-11-11 |
+| [NCT01922102](https://clinicaltrials.gov/study/NCT01922102) | Efficacy and Safety of Ranibizumab 0.5 vs Verteporfin PDT in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Patholog… | Phase 3 | Completed | 457 | Novartis Investigative Site | 2013-09-11 – 2016-09-14 |
+| [NCT01217944](https://clinicaltrials.gov/study/NCT01217944) | Efficacy and Safety of Ranibizumab in Patients With Visual Impairment Due to Choroidal Neovascularization Secondary to Pathologic Myopia | Phase 3 | Completed | 277 | Novartis Investigative Site | 2010-10 – 2012-08 |
+| [NCT01976312](https://clinicaltrials.gov/study/NCT01976312) | Ranibizumab Intravitreal Injections Versus Sham Control in Patients With Central Retinal Vein Occlusion (CRVO) | Phase 3 | Completed | 252 | Novartis Investigative Site | 2013-11-12 – 2016-03-14 |
+| [NCT02375971](https://clinicaltrials.gov/study/NCT02375971) | RAINBOW Study: RAnibizumab Compared With Laser Therapy for the Treatment of INfants BOrn Prematurely With Retinopathy of Prematurity | Phase 3 | Completed | 224 | Novartis Investigative Site | 2015-12-30 – 2017-12-14 |
+| [NCT02623426](https://clinicaltrials.gov/study/NCT02623426) | Macular Edema Ranibizumab v. Intravitreal Anti-inflammatory Therapy Trial | Phase 3 | Completed | 194 | LV Prasad Eye Institute - Bhubaneswar · Medical and Vision Research Foundation · LV Prasad Eye Institute - Hyderabad and 1 more | 2017-03-09 – 2022-02-02 |
+| [NCT02640664](https://clinicaltrials.gov/study/NCT02640664) | Rainbow Extension Study | Phase 3 | Completed | 180 | Novartis Investigative Site | 2016-06-16 – 2022-04-21 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-ranibizumab-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -95,6 +120,23 @@ In the Indian Medicine Dataset, ranibizumab is recorded as injectable products (
 > **Review correction (2026-12-01)**: Originally stated: "Both licences are valid, single-ingredient products." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201s-ranibizumab-1 -->
+
+<!-- review:begin in-lf-20261225-ranibizumab-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Ranibizumab the data hold 2 product entries; entries not marked as discontinued: 2; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 ml Injection | 1 |
+| Pack and dosage form | vial of 1 Injection | 1 |
+| Strength (first ingredient only, as recorded) | Ranibizumab (0.5mg) | 1 |
+| Strength (first ingredient only, as recorded) | Ranibizumab (2.3mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 2 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-ranibizumab-1 -->
 
 ## Safety Considerations
 
@@ -127,6 +169,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
 | 2026-12-01 | "Both licences are valid, single-ingredient products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 2 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -104,6 +104,31 @@ No literature directly shows efficacy of budesonide in atopic eczema. The most r
 
 ---
 
+<!-- review:begin in-lt-20261225-budesonide-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Budesonide is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00939341](https://clinicaltrials.gov/study/NCT00939341) | Study to Investigate Real Life Effectiveness of Symbicort Maintenance and Reliever Therapy in Asthma Patients Across Asia | Phase 4 | Completed | 862 | Research Site | 2009-07 – 2010-08 |
+| [NCT06676384](https://clinicaltrials.gov/study/NCT06676384) | Which of the Commonly Available and Approved Drugs in Addition to Standard of Care Can Significantly Improve the Slope of Estimated Glomerular Filtrat… | Phase 4 | Recruiting | 585 | Muljibhai Patel Urological Hospital · JSS Medical College · Kasturba Medical College, Manipal and 9 more | 2025-02-15 – 2029-08 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT01444430](https://clinicaltrials.gov/study/NCT01444430) | A 6 Month Safety Study Comparing Symbicort With Inhaled Corticosteroid Only in Asthmatic Adults and Adolescents | Phase 3 | Completed | 12460 | Research Site | 2011-12 – 2015-10 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT01069289](https://clinicaltrials.gov/study/NCT01069289) | Efficacy and Safety Study of Symbicort® Turbuhaler® Versus Oxis® Turbuhaler® in Chronic Obstructive Pulmonary Disease (COPD) Patients | Phase 3 | Completed | 1293 | Research Site | 2010-01 – 2011-03 |
+| [NCT00679432](https://clinicaltrials.gov/study/NCT00679432) | (CB-01-02/01) Randomized Placebo Controlled Trial of Budesonide-multi-matrix System (MMX™) 6 mg and 9 mg in Patients With Ulcerative Colitis | Phase 3 | Completed | 510 | Santarus Clinical Investigational Site 9001 · Santarus Clinical Investigational Site 9009 · Santarus Clinical Investigational Site 9012 and 15 more | 2008-06 – 2010-06 |
+| [NCT01100112](https://clinicaltrials.gov/study/NCT01100112) | (CB-01-02/06) Oral Budesonide-Multi-Matrix System (MMX) 9mg Extended Release Tablets | Phase 3 | Completed | 61 | Santarus Clinical Investigational Site 9001 · Santarus Clinical Investigational Site 9009 · Santarus Clinical Investigational Site 9012 and 12 more | 2010-02 – 2010-08 |
+| [NCT01857479](https://clinicaltrials.gov/study/NCT01857479) | A Randomized Controlled Trial of Inhaled Amphotericin B for Maintaining Remission in Allergic Bronchopulmonary Aspergillosis | Phase 2/3 | Completed | 21 | Chest Clinic, PGIMER | 2013-05 – 2015-06 |
+| [NCT05519514](https://clinicaltrials.gov/study/NCT05519514) | Bio-Equivalence Study of Budesonide Prolonged-release Tablets 9 Mg In Healthy Human Adult Subjects | Phase 1 | Completed | 56 | Study Site | 2021-07-12 – 2021-11-15 |
+| [NCT01055041](https://clinicaltrials.gov/study/NCT01055041) | Controller Medications in the Management of Bronchial Asthma | N/A | Completed | 50 | Sir Takthasinhji General Hospital Bhavnagar, Gujarat, India | 2008-12 – 2009-07 |
+| [NCT04080713](https://clinicaltrials.gov/study/NCT04080713) | Cortiment® MMX Pharmacokinetic Study | Phase 1 | Completed | 24 | Lambda Therapeutic Research Ltd | 2019-09-16 – 2019-09-25 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-budesonide-1 -->
+
 ## India Market Information
 
 No approved indication text is on record for the recorded products. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
@@ -149,6 +174,35 @@ The registered products are inhalation and nebulised forms plus oral controlled-
 
 ---
 
+<!-- review:begin in-lf-20261225-budesonide-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Budesonide the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | packet of 5 respules | 3 |
+| Pack and dosage form | packet of 30 rotacaps | 2 |
+| Pack and dosage form | bottle of 30 transcaps | 2 |
+| Pack and dosage form | packet of 1 Inhaler | 1 |
+| Pack and dosage form | strip of 10 capsule cr | 1 |
+| Pack and dosage form | packet of 2 ml Transpules | 1 |
+| Pack and dosage form | packet of 5 transpules | 1 |
+| Pack and dosage form | strip of 2 ml Respules | 1 |
+| Pack and dosage form | Other items: 8 | 8 |
+| Strength (first ingredient only, as recorded) | Budesonide (0.5mg) | 7 |
+| Strength (first ingredient only, as recorded) | Budesonide (200mcg) | 4 |
+| Strength (first ingredient only, as recorded) | Budesonide (1mg) | 4 |
+| Strength (first ingredient only, as recorded) | Budesonide (100mcg) | 2 |
+| Strength (first ingredient only, as recorded) | Budesonide (3mg) | 1 |
+| Strength (first ingredient only, as recorded) | Budesonide (9mg) | 1 |
+| Strength (first ingredient only, as recorded) | Other items: 1 | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-budesonide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (not label text)**: hypertension, epilepsy, liver disease, gallbladder disease, hyperglycaemia, congestive heart failure, measles, herpes simplex keratitis, and several pituitary deficiency conditions (e.g. hypopituitarism, growth hormone deficiency, hypogonadotropic hypogonadism).
@@ -184,6 +238,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-12-01 | "Twenty valid single-ingredient registrations were found, and none has approved indication " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -100,6 +100,31 @@ No randomized controlled trials specific to peritoneal mesothelioma were found. 
 
 ---
 
+<!-- review:begin in-lt-20261225-pemetrexed-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Pemetrexed is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00087711](https://clinicaltrials.gov/study/NCT00087711) | A Randomized Phase 3 Trial of Pemetrexed and Cisplatin Versus Gemcitabine and Cisplatin in Patients With Locally Advanced or Metastatic Non Small Cell… | Phase 3 | Completed | 1713 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday-Friday from 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2004-07 – 2008-03 |
+| [NCT05687266](https://clinicaltrials.gov/study/NCT05687266) | Phase III, Open-label, First-line Study of Dato-DXd in Combination With Durvalumab and Carboplatin for Advanced NSCLC Without Actionable Genomic Alter… | Phase 3 | Active Not Recruiting | 1350 | Research Site | 2022-12-29 – 2027-11-01 |
+| [NCT06119581](https://clinicaltrials.gov/study/NCT06119581) | A Study of First-Line Olomorasib (LY3537982) and Pembrolizumab With or Without Chemotherapy in Patients With Advanced KRAS G12C-Mutant Non-small Cell… | Phase 3 | Recruiting | 1264 | Hemato Oncology Clinic · KLES Dr. Prabhakar Kore Hospital & M.R.C · SRV Hospitals and 15 more | 2023-12-21 – 2031-01 |
+| [NCT06627647](https://clinicaltrials.gov/study/NCT06627647) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous N… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-27 – 2030-11-18 |
+| [NCT06561386](https://clinicaltrials.gov/study/NCT06561386) | A Study to Compare the Efficacy of Nivolumab and Relatlimab Plus Chemotherapy vs Pembrolizumab Plus Chemotherapy for Stage IV/Recurrent Non-squamous N… | Phase 3 | Recruiting | 1000 | Local Institution - 0474 · Manipal Hospitals · Regional Cancer Centre - Thiruvananthapuram and 10 more | 2024-10-07 – 2032-08-04 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT00789373](https://clinicaltrials.gov/study/NCT00789373) | A Study of Induction and Maintenance Treatment of Advanced Non-squamous Non-Small Cell Lung Cancer | Phase 3 | Completed | 939 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-11 – 2017-11 |
+| [NCT00363415](https://clinicaltrials.gov/study/NCT00363415) | Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 908 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-06 |
+| [NCT05984277](https://clinicaltrials.gov/study/NCT05984277) | A Global Study of Volrustomig (MEDI5752) Plus Chemotherapy Versus Pembrolizumab Plus Chemotherapy for Participants With Metastatic Non-small Cell Lung… | Phase 3 | Active Not Recruiting | 895 | Research Site | 2023-10-24 – 2027-11-12 |
+| [NCT07680790](https://clinicaltrials.gov/study/NCT07680790) | Study of Izalontamab Brengitecan (BMS-986507) in Combination With Osimertinib Versus Osimertinib Monotherapy or Osimertinib in Combination With Platin… | Phase 3 | Recruiting | 850 | Local Institution - 0225 · Local Institution - 0444 · Local Institution - 0337 and 4 more | 2026-09-08 – 2031-12-30 |
+| [NCT03800134](https://clinicaltrials.gov/study/NCT03800134) | A Study of Neoadjuvant/Adjuvant Durvalumab for the Treatment of Patients With Resectable Non-small Cell Lung Cancer | Phase 3 | Active Not Recruiting | 825 | Research Site | 2018-12-06 – 2028-09-11 |
+| [NCT00415194](https://clinicaltrials.gov/study/NCT00415194) | A Study for Patients With Head and Neck Cancer | Phase 3 | Completed | 795 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-12 – 2010-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 35 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-pemetrexed-1 -->
+
 ## India Market Information
 
 The recorded pemetrexed products are injectables. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
@@ -142,6 +167,25 @@ Only part of the licence list is held in the data; the list may be incomplete.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin in-lf-20261225-pemetrexed-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Pemetrexed the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 15 |
+| Pack and dosage form | vial of 1 Powder for Injection | 3 |
+| Pack and dosage form | vial of 10 ml Injection | 1 |
+| Pack and dosage form | bottle of 50 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Pemetrexed (500mg) | 11 |
+| Strength (first ingredient only, as recorded) | Pemetrexed (100mg) | 9 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-pemetrexed-1 -->
 
 ## Cytotoxicity
 
@@ -198,6 +242,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description reflects the established pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-01 | "Pemetrexed has 20 valid single-ingredient injectable registrations in India and none cance" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

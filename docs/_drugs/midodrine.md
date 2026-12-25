@@ -77,6 +77,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin in-lt-20261225-midodrine-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Midodrine is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02173288](https://clinicaltrials.gov/study/NCT02173288) | Role of Midodrine and Tolvaptan in Patients With Cirrhosis With Refractory or Recurrent Ascites | Phase 2/3 | Completed | 50 | Dept. of Hepatology, PGIMER, Chandigarh | 2013-07 – 2016-03 |
+| [NCT05240391](https://clinicaltrials.gov/study/NCT05240391) | Midodrine Versus Albumin for Prevention of Paracentesis Induced Circulatory Disturbance | Phase 3 | Completed | 50 | Asian Institute of Gastroenterology | 2021-02-20 – 2022-05-05 |
+| [NCT05060523](https://clinicaltrials.gov/study/NCT05060523) | To Study Effect of the Combination of Midodrine and Tolvaptan Versus Tolvaptan Alone in Patients With Severe Hyponatremia in Cirrhosis(TOLMINA Trial) | N/A | Unknown | 220 | Institute of Liver & Biliary Sciences | 2021-09-19 – 2022-09-30 |
+| [NCT07465471](https://clinicaltrials.gov/study/NCT07465471) | Carvedilol and Midodrine Versus Carvedilol Alone in Preventing Early Rebleed in Patients With Cirrhosis. | N/A | Not Yet Recruiting | 210 | Institute of Liver and Biliary Sciences | 2026-03-01 – 2027-09-30 |
+| [NCT03144713](https://clinicaltrials.gov/study/NCT03144713) | Efficacy and Safety of Terlipressin With Albumin Versus Midodrine With Albumin Versus Albumin Alone in Prevention of Paracentesis Induced Circulatory… | N/A | Completed | 150 | Institute of Liver and Biliary Sciences | 2017-05-28 – 2018-04-30 |
+| [NCT04474262](https://clinicaltrials.gov/study/NCT04474262) | Efficacy of Albumin Plus Midodrine v/s Albumin Alone in Reducing Incidence of Paracentesis Induced Circulatory Dysfunctions in ACLF Patients. | N/A | Unknown | 150 | Institute of Liver & Biliary Sciences | 2020-07-15 – 2021-03-31 |
+| [NCT04208776](https://clinicaltrials.gov/study/NCT04208776) | Efficacy of Combination of Midodrine With Propranolol in Preventing First Bleed in Decompensated Cirrhotics With Severe Ascites. | N/A | Completed | 140 | Institute of Liver and Biliary Sciences | 2020-02-04 – 2021-12-31 |
+| [NCT07422948](https://clinicaltrials.gov/study/NCT07422948) | Efficacy and Safety of Early Initiation of Midodrine for Control and Prevention of Ascites and Its Related Complications in Acute-on-chronic Liver Fai… | N/A | Not Yet Recruiting | 113 | Institute of Liver and Biliary Sciences | 2026-02-05 – 2027-08-30 |
+| [NCT04816240](https://clinicaltrials.gov/study/NCT04816240) | Evaluation of Albumin and Midodrine Versus Albumin Alone in Outcome of Refractory Ascites in Patients With Decompensated Cirrhosis. | N/A | Completed | 112 | Institute of Liver & Biliary Sciences | 2021-05-15 – 2022-11-30 |
+| [NCT06245590](https://clinicaltrials.gov/study/NCT06245590) | Evaluation of Low-dose Albumin and Midodrine Versus Midodrine Alone in Outcome of Recurrent Ascites in Patients With Decompensated Cirrhosis. | N/A | Unknown | 100 | Asian Institute of Gastroenterology · Institute of Liver & Biliary Sciences | 2024-02-10 – 2025-01-31 |
+| [NCT06091345](https://clinicaltrials.gov/study/NCT06091345) | Midodrine Plus Albumin Versus Midodrine Alone to Prevent Cirrhosis Related Complications in Children With Cirrhosis and Ascites | N/A | Completed | 61 | Institute of Liver & Biliary Sciences (ILBS) | 2023-12-22 – 2025-12-31 |
+| [NCT04455464](https://clinicaltrials.gov/study/NCT04455464) | Effect of Midodrine on HVPG in Advanced Chronic Liver Disease | N/A | Completed | 60 | Institute of Liver & Biliary Sciences | 2020-07-11 – 2021-12-13 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-midodrine-1 -->
+
 ## India Market Information
 
 The recorded midodrine products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The registration records contain no approved-indication text.
@@ -120,6 +145,28 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 ---
 
+<!-- review:begin in-lf-20261225-midodrine-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Midodrine the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 8 |
+| Pack and dosage form | strip of 20 tablets | 7 |
+| Pack and dosage form | strip of 30 tablets | 2 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Pack and dosage form | bottle of 60 tablets | 1 |
+| Pack and dosage form | bottle of 100 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Midodrine (2.5mg) | 15 |
+| Strength (first ingredient only, as recorded) | Midodrine (5mg) | 4 |
+| Strength (first ingredient only, as recorded) | Midodrine (10mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-midodrine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease contraindication edges, not label text): adrenal gland pheochromocytoma, phaeochromocytoma, sympathetic paraganglioma, adrenal gland cancer, duodenum cancer, small intestine cancer, heart cancer, thyrotoxicosis, hyperthyroidism, Graves disease.
@@ -157,6 +204,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6705af-bb72-4edb-863a-93a351bd6dba) |
 | 2026-12-01 | "Midodrine has 20 valid single-ingredient registrations, all oral tablets, and none is canc" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

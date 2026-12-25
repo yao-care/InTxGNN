@@ -67,6 +67,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-carboplatin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Carboplatin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02419742](https://clinicaltrials.gov/study/NCT02419742) | Safety and Efficacy of Trastuzumab as Part of Breast Cancer Treatment Regimen | Phase 4 | Completed | 110 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 3 more | 2015-08-18 – 2021-06-24 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Tata Memorial Hospital [M] ( Site 1400) · Apollo Hospital ( Site 1404) · Ruby Hall Clinic ( Site 1402) and 2 more | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Active Surveillance, Bleomycin, Etoposide, Carboplatin or Cisplatin in Treating Pediatric and Adult Patients With Germ Cell Tumors | Phase 3 | Recruiting | 1780 | Tata Memorial Hospital | 2017-05-25 – 2027-06-30 |
+| [NCT05687266](https://clinicaltrials.gov/study/NCT05687266) | Phase III, Open-label, First-line Study of Dato-DXd in Combination With Durvalumab and Carboplatin for Advanced NSCLC Without Actionable Genomic Alter… | Phase 3 | Active Not Recruiting | 1350 | Research Site | 2022-12-29 – 2027-11-01 |
+| [NCT06119581](https://clinicaltrials.gov/study/NCT06119581) | A Study of First-Line Olomorasib (LY3537982) and Pembrolizumab With or Without Chemotherapy in Patients With Advanced KRAS G12C-Mutant Non-small Cell… | Phase 3 | Recruiting | 1264 | Hemato Oncology Clinic · KLES Dr. Prabhakar Kore Hospital & M.R.C · SRV Hospitals and 15 more | 2023-12-21 – 2031-01 |
+| [NCT03682068](https://clinicaltrials.gov/study/NCT03682068) | Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unr… | Phase 3 | Active Not Recruiting | 1246 | Research Site | 2018-09-27 – 2027-06-01 |
+| [NCT06627647](https://clinicaltrials.gov/study/NCT06627647) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous N… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-27 – 2030-11-18 |
+| [NCT06692738](https://clinicaltrials.gov/study/NCT06692738) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Squamous Non-s… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-18 – 2030-07-01 |
+| [NCT00849667](https://clinicaltrials.gov/study/NCT00849667) | Efficacy and Safety of Farletuzumab (MORAb-003) in Combination With Carboplatin and Taxane in Participants With Platinum-sensitive Ovarian Cancer in F… | Phase 3 | Terminated | 1100 | Apollo Hospitals International Limited · Kidwai Memorial Institute of Oncology · Jawaharlal Nehru Cancer Hospital & Research Centre and 15 more | 2009-04-16 – 2013-04-12 |
+| [NCT07216703](https://clinicaltrials.gov/study/NCT07216703) | A Clinical Study of Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) as First-line Maintenance Treatment of Cervical Canc… | Phase 3 | Recruiting | 1023 | Mahatma Gandhi Cancer Hospital and Research Institute ( Site 1714) · KLES Prabhakar Kore Hospital & Medical Research Centre [M] ( Site 1705) · Tata Memorial Hospital ( Site 1703) and 1 more | 2026-01-19 – 2031-10-29 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 72 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-carboplatin-1 -->
+
 ## India Market Information
 
 Carboplatin is marketed in India. The recorded products are injectable or infusion products. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no approved-indication text, so the approved indication is not recorded in the local data. The record set may be partial.
@@ -113,6 +138,27 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-carboplatin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Carboplatin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 15 ml Injection | 8 |
+| Pack and dosage form | vial of 1 Injection | 5 |
+| Pack and dosage form | vial of 45 ml Injection | 5 |
+| Pack and dosage form | vial of 1 ml Injection | 1 |
+| Pack and dosage form | bottle of 50 ml Infusion | 1 |
+| Strength (first ingredient only, as recorded) | Carboplatin (150mg) | 11 |
+| Strength (first ingredient only, as recorded) | Carboplatin (450mg) | 8 |
+| Strength (first ingredient only, as recorded) | Carboplatin (10mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-carboplatin-1 -->
 
 ## Cytotoxicity
 
@@ -162,6 +208,8 @@ Below is the review log for this page: statements checked against the Indian med
 | 2026-11-19 | "Detailed mechanism-of-action data are not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-11-24 | Revised: wording about the earlier partial table and hard-coded counts | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "All 20 licences found are valid single-ingredient injectable or infusion products, and non" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

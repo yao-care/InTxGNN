@@ -80,6 +80,31 @@ Currently no related literature available for feline acquired immunodeficiency s
 
 ---
 
+<!-- review:begin in-lt-20261225-ritonavir-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Ritonavir is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | CART CRS, VHS Hospital | 2017-11-23 – 2023-10-31 |
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Institute of Infectious Diseases · YRG Care | 2009-09 – 2013-08 |
+| [NCT01513122](https://clinicaltrials.gov/study/NCT01513122) | Bone and Body Comp: A Sub Study of the SECOND-LINE Study | Phase 4 | Completed | 210 | YRGCare Medical Centre | 2010-02 – 2013-08 |
+| [NCT03675815](https://clinicaltrials.gov/study/NCT03675815) | Body Composition Sub-study of the D2EFT Trial | Phase 4 | Completed | 155 | Chennai Antiviral Research aznd Treatment (CART) Clinical Research Site | 2019-12-05 – 2024-01-15 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Indian Council of Medical Research, Division of Epidemiology and Communicable Diseases | 2020-03-19 – 2038-09-30 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Apollo Main Hospital · Apollo First Med Hospital · Apollo Vanagaram Hospital and 1 more | 2016-04-11 – 2029-02 |
+| [NCT01061151](https://clinicaltrials.gov/study/NCT01061151) | Evaluating Strategies to Reduce Mother-to-Child Transmission of HIV Infection in Resource-Limited Countries | Phase 3 | Completed | 3747 | Byramjee Jeejeebhoy Medical College (BJMC) CRS | 2011-03-01 – 2016-09-30 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | NARI Clinic at Gadikhana Dr. Kotnis Municipal Dispensary CRS · NARI Clinic at NIV CRS · NARI Pune CRS and 1 more | 2005-02 – 2015-05 |
+| [NCT04960202](https://clinicaltrials.gov/study/NCT04960202) | EPIC-HR: Study of Oral PF-07321332/Ritonavir Compared With Placebo in Nonhospitalized High Risk Adults With COVID-19 | Phase 2/3 | Completed | 2091 | AIIMS Raipur · Jupiter Hospital · BGS Global Institute of Medical Sciences and Hospital and 9 more | 2021-07-16 – 2022-04-25 |
+| [NCT01352715](https://clinicaltrials.gov/study/NCT01352715) | Study of Options for Second-Line Effective Combination Therapy (SELECT) | Phase 3 | Completed | 515 | BJ Medical College CRS (31441) · NARI Pune CRS · Y.R.G Ctr, for AIDS Research and Education (11701) | 2012-03-13 – 2014-10-29 |
+| [NCT00099632](https://clinicaltrials.gov/study/NCT00099632) | Comparison of Three Anti-HIV Regimens to Prevent Nevirapine Resistance in Women Who Take Nevirapine During Pregnancy | Phase 2 | Completed | 484 | Byramjee Jeejeebhoy Government Medical College CRS · Chennai Antiviral Research and Treatment (CART) CRS | 2006-03 – 2011-11 |
+| [NCT00307151](https://clinicaltrials.gov/study/NCT00307151) | Antiviral Responses to NNRTI-Based vs. PI-Based ARV Therapy in HIV Infected Infants Who Have or Have Not Received Single Dose NVP for Prevention of Mo… | Phase 2 | Completed | 452 | BJ Medical College CRS | 2005-12 – 2016-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-ritonavir-1 -->
+
 ## India Market Information
 
 Ritonavir is listed in the Indian Medicine Dataset. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved indication text.
@@ -120,6 +145,29 @@ All products are oral formulations (capsules and tablets). No veterinary product
 
 ---
 
+<!-- review:begin in-lf-20261225-ritonavir-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Ritonavir the data hold 17 product entries; entries not marked as discontinued: 17; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 60 tablets | 7 |
+| Pack and dosage form | strip of 30 tablets | 4 |
+| Pack and dosage form | strip of 30 capsules | 2 |
+| Pack and dosage form | box of 60 capsules | 2 |
+| Pack and dosage form | box of 90 capsules | 1 |
+| Pack and dosage form | bottle of 120 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Ritonavir (50mg) | 8 |
+| Strength (first ingredient only, as recorded) | Ritonavir (100mg) | 6 |
+| Strength (first ingredient only, as recorded) | Ritonavir (33.3mg) | 2 |
+| Strength (first ingredient only, as recorded) | Ritonavir (25mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 17 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-ritonavir-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication relations** (these are graph relations, not label text) include:
@@ -159,6 +207,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-25 | Registration facts for India (counted over 17 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

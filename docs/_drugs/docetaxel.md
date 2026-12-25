@@ -98,6 +98,31 @@ An important caveat is that the studies mostly involve combination regimens in m
 
 ---
 
+<!-- review:begin in-lt-20261225-docetaxel-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Docetaxel is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02419742](https://clinicaltrials.gov/study/NCT02419742) | Safety and Efficacy of Trastuzumab as Part of Breast Cancer Treatment Regimen | Phase 4 | Completed | 110 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 3 more | 2015-08-18 – 2021-06-24 |
+| [NCT02445586](https://clinicaltrials.gov/study/NCT02445586) | Safety Study of Pertuzumab (in Combination With Trastuzumab and Docetaxel) in Indian Participants With Breast Cancer | Phase 4 | Completed | 52 | Tata Memorial Hospital; Dept of Medical Oncology · Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 6 more | 2015-08-17 – 2018-09-26 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT00312377](https://clinicaltrials.gov/study/NCT00312377) | ZACTIMA (an Anti-EGFR / Anti-VEGF Agent) Combined With Docetaxel Compared to Docetaxel in Non-small Cell Lung Cancer | Phase 3 | Completed | 1690 | Research Site | 2006-05 – 2014-03 |
+| [NCT00617669](https://clinicaltrials.gov/study/NCT00617669) | A Phase III Trial of ZD4054 (Zibotentan) (Endothelin A Antagonist) and Docetaxel in Metastatic Hormone Resistant Prostate Cancer | Phase 3 | Completed | 1494 | Research Site | 2008-01 – 2011-07 |
+| [NCT00805194](https://clinicaltrials.gov/study/NCT00805194) | LUME-Lung 1: BIBF 1120 Plus Docetaxel as Compared to Placebo Plus Docetaxel in 2nd Line Non Small Cell Lung Cancer | Phase 3 | Completed | 1314 | Vedanta Institute of Medical Sciences · KIDWAI memoraial Institute of oncology · Rajalakshmi Multispeciality Hospital and 16 more | 2008-12-03 – 2017-11-13 |
+| [NCT01168973](https://clinicaltrials.gov/study/NCT01168973) | A Study of Chemotherapy and Ramucirumab Versus Chemotherapy Alone in Second Line Non-Small Cell Lung Cancer (NSCLC) Participants Who Received Prior Fi… | Phase 3 | Completed | 1253 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2016-08 |
+| [NCT05348577](https://clinicaltrials.gov/study/NCT05348577) | Study of Capivasertib + Docetaxel vs Placebo + Docetaxel as Treatment for Metastatic Castration Resistant Prostate Cancer (mCRPC) | Phase 3 | Active Not Recruiting | 1035 | Research Site | 2022-03-25 – 2026-03-04 |
+| [NCT05296798](https://clinicaltrials.gov/study/NCT05296798) | A Study to Evaluate the Efficacy and Safety of Giredestrant in Combination With Phesgo (Pertuzumab, Trastuzumab, and Hyaluronidase-zzxf) Versus Phesgo… | Phase 3 | Active Not Recruiting | 922 | Manipal Hospital · Tata Memorial Hospital · Sahyadri Super Specialty Hospital Hadapsar and 4 more | 2022-07-18 – 2030-12-31 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT03761225](https://clinicaltrials.gov/study/NCT03761225) | Masitinib Plus Docetaxel in Metastatic Castration-resistant Prostate Cancer | Phase 3 | Completed | 714 | Sanjay Gandhi Post Graduate Institute of Medical Sciences | 2014-09 – 2020-12-15 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 36 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-docetaxel-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -134,6 +159,27 @@ Only part of the licence list is held in the data; the list may be incomplete.
 At least 20 valid single-ingredient licences are recorded, and the list may be partial.
 
 ---
+
+<!-- review:begin in-lf-20261225-docetaxel-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Docetaxel the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 10 |
+| Pack and dosage form | vial of 2 ml Injection | 4 |
+| Pack and dosage form | vial of 1 ml Injection | 3 |
+| Pack and dosage form | vial of 3 ml Injection | 2 |
+| Pack and dosage form | vial of 0.5 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Docetaxel (80mg) | 9 |
+| Strength (first ingredient only, as recorded) | Docetaxel (20mg) | 6 |
+| Strength (first ingredient only, as recorded) | Docetaxel (120mg) | 5 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-docetaxel-1 -->
 
 ## Cytotoxicity
 
@@ -176,11 +222,13 @@ Several completed phase 2 trials and phase 1/2 publications address Ewing sarcom
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for docetaxel is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

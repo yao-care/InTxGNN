@@ -71,6 +71,31 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [22078471](https://pubmed.ncbi.nlm.nih.gov/22078471/) | 2012 | Cohort | The Journal of Allergy and Clinical Immunology | Matched related donor stem cell transplantation is a successful treatment for CGD; this study examines the safety and efficacy of transplantation from sibling and unrelated donors (title: excellent survival after sibling or unrelated donor transplantation). Cyclosporine is not evaluated directly. |
 
+<!-- review:begin in-lt-20261225-cyclosporine-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Cyclosporine is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT00256750](https://clinicaltrials.gov/study/NCT00256750) | Belatacept Evaluation of Nephroprotection and Efficacy as First-line Immunosuppression (BENEFIT) | Phase 3 | Completed | 738 | Local Institution | 2005-03 – 2015-04 |
+| [NCT00884585](https://clinicaltrials.gov/study/NCT00884585) | Efficacy and Safety Study of Cyclosporine 0.010% to Treat Atopic Keratoconjunctivitis | Phase 3 | Completed | 176 | Bangalore | 2009-05 – 2011-07 |
+| [NCT01751126](https://clinicaltrials.gov/study/NCT01751126) | Double-Masked Trial of NOVA22007 (1mg/mL Ciclosporin/Cyclosporine) Versus Vehicle in Pediatric Patients With Active Severe Vernal Keratoconjunctivitis | Phase 3 | Completed | 169 | Visakhapatnam, Andhra Pradesh, IN · New Delhi, National Capitol Territory, IN · Chennai, Tamil Nadu, IN and 1 more | 2013-04-29 – 2016-02 |
+| [NCT06658002](https://clinicaltrials.gov/study/NCT06658002) | Fungal Ulcer Treatment Augmented With Natamycin and Cyclosporine A | Phase 3 | Recruiting | 150 | Aravind Eye Institute | 2025-09-01 – 2027-09-01 |
+| [NCT00402168](https://clinicaltrials.gov/study/NCT00402168) | A Study of BMS-224818 (Belatacept) in Patients Who Have Undergone a Kidney Transplant and Are Currently on Stable Cyclosporine or Tacrolimus Regimen W… | Phase 2 | Completed | 173 | Local Institution | 2007-01 – 2013-06 |
+| [NCT00110110](https://clinicaltrials.gov/study/NCT00110110) | Combination Chemotherapy and Cyclosporine Followed by Focal Therapy for Bilateral Retinoblastoma | Phase 2 | Unknown | 71 | Sankara Nethralaya Super Specialty Clinic | 2004-06 – 2024-12-31 |
+| [NCT03250143](https://clinicaltrials.gov/study/NCT03250143) | To Assess and Compare the Efficacy of Cyclosporine Versus Azathioprine in the Treatment of Chronic Refractory Urticaria | Phase 1/2 | Completed | 56 | PGIMER | 2016-12-06 – 2017-11 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+| [NCT02206789](https://clinicaltrials.gov/study/NCT02206789) | Evaluation of the Efficacy of 2% Cyclosporine in Preventing Graft Rejection | N/A | Unknown | 200 | Dr.Anita Raghavan | 2012-02 – 2017-12 |
+| [NCT01080560](https://clinicaltrials.gov/study/NCT01080560) | Bioequivalence Study of Cyclosporine 100mg Capsule Under Fasting Condition | N/A | Completed | 36 | Accutest Research Laboratories (I) Pvt Ltd. | 2007-08 – 2007-10 |
+| [NCT01080586](https://clinicaltrials.gov/study/NCT01080586) | Bioequivalence Study of Cyclosporine 100mg Capsule Under Fed Condition | N/A | Completed | 36 | Accutest Research Laboratories (I) Pvt Ltd. | 2007-09 – 2007-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-cyclosporine-1 -->
+
 ## India Market Information
 
 Cyclosporine is marketed in India. All 20 licence records in the data compiled for this report are valid, and the list may be partial. The records carry no approved-indication text.
@@ -108,6 +133,31 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 Available routes include oral, ophthalmic and injectable forms.
 
+<!-- review:begin in-lf-20261225-cyclosporine-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Cyclosporine the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 5 capsules | 11 |
+| Pack and dosage form | strip of 5 soft gelatin capsules | 2 |
+| Pack and dosage form | strip of 6 capsules | 2 |
+| Pack and dosage form | bottle of 50 ml Oral Solution | 1 |
+| Pack and dosage form | bottle of 3 ml Eye Drop | 1 |
+| Pack and dosage form | strip of 10 tablets | 1 |
+| Pack and dosage form | strip of 10 capsules | 1 |
+| Pack and dosage form | ampoule of 1 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Ciclosporin (50mg) | 8 |
+| Strength (first ingredient only, as recorded) | Ciclosporin (100mg) | 6 |
+| Strength (first ingredient only, as recorded) | Ciclosporin (25mg) | 5 |
+| Strength (first ingredient only, as recorded) | Ciclosporin (0.5mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-cyclosporine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 823 interactions were found in the data compiled for this report. Examples include:
@@ -135,11 +185,13 @@ The prediction score is high (0.9968), but it is supported by a single transplan
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

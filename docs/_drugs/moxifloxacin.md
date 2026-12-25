@@ -87,6 +87,31 @@ For the closest-to-label alternative (bubonic plague), the following preclinical
 | [21486959](https://pubmed.ncbi.nlm.nih.gov/21486959/) | 2011 | In vitro model | Antimicrob Agents Chemother | Comparative efficacy of candidate antibiotics against Y. pestis |
 | [29623187](https://pubmed.ncbi.nlm.nih.gov/29623187/) | 2018 | Case report | Ther Adv Drug Saf | Moxifloxacin-induced tinnitus in an older adult (safety report) |
 
+<!-- review:begin in-lt-20261225-moxifloxacin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Moxifloxacin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02016157](https://clinicaltrials.gov/study/NCT02016157) | Moxifloxacin in Situ Gel to Treat Periodontal Pocket. | Phase 4 | Completed | 5 | Sri Hasanamba Dental College & Hospital | 2011-09 – 2012-11 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Apollo Main Hospital · Apollo First Med Hospital · Apollo Vanagaram Hospital and 1 more | 2016-04-11 – 2029-02 |
+| [NCT02410772](https://clinicaltrials.gov/study/NCT02410772) | TBTC Study 31: Rifapentine-containing Tuberculosis Treatment Shortening Regimens | Phase 3 | Completed | 2516 | TBTC Site 43/ ACTG Site 31441 BJ Medical College · TBTC Site 44/ ACTG Site 11701 CART CRS, YRGCARE Medical Centre VHS | 2016-01-25 – 2021-05 |
+| [NCT00864383](https://clinicaltrials.gov/study/NCT00864383) | Controlled Comparison of Two Moxifloxacin Containing Treatment Shortening Regimens in Pulmonary Tuberculosis | Phase 3 | Completed | 1931 | Nirmal Kumar Jain · Mahatma Gandhi Medical College& Hospital · Ram-Tej Hospital, and 27 more | 2008-01 – 2014-02 |
+| [NCT06253715](https://clinicaltrials.gov/study/NCT06253715) | Shortened Regimen for Drug-susceptible TB in Children | Phase 3 | Recruiting | 860 | Indian Council of Medical Research - National Institute for Research in Tuberculosis · Dr. D.Y. Patil Medical College, Hospital and Research Center | 2025-01-15 – 2027-09-30 |
+| [NCT02754765](https://clinicaltrials.gov/study/NCT02754765) | Evaluating Newly Approved Drugs for Multidrug-resistant TB | Phase 3 | Completed | 754 | Aundh Chest Hospital | 2016-12 – 2023-06 |
+| [NCT02409290](https://clinicaltrials.gov/study/NCT02409290) | The Evaluation of a Standard Treatment Regimen of Anti-tuberculosis Drugs for Patients With MDR-TB | Phase 3 | Completed | 588 | BJ Medical College Civil Hospital · The National Institute for Research in Tuberculosis · Rajan Babu Institute for Pulmonary Medicine and Tuberculosis | 2016-03 – 2023-05-02 |
+| [NCT07209761](https://clinicaltrials.gov/study/NCT07209761) | A Study of Quabodepistat-containing Regimens for the Treatment of Drug-resistant Pulmonary Tuberculosis | Phase 3 | Recruiting | 532 | P.D. Hinduja Hospital & Medical Research Centre - MAHIM · Rajan Babu Institute of Pulmonary Medicine and Tuberculosis (RBIPMT) - RBTB Hospital · National Institute of Tuberculosis and Respiratory Diseases Hospital (NITRD) and 1 more | 2025-10-16 – 2028-09-29 |
+| [NCT05917340](https://clinicaltrials.gov/study/NCT05917340) | Intensified Short Course Regimen for TBM in Adults | Phase 3 | Not Yet Recruiting | 372 | ICMR- National Institute for Research in Tuberculosis | 2024-03 – 2027-09 |
+| [NCT05110001](https://clinicaltrials.gov/study/NCT05110001) | Rose Bengal Electromagnetic Activation With Green Light for Infection Reduction | Phase 3 | Completed | 330 | Aravind Eye Care System | 2022-08-03 – 2025-06-30 |
+| [NCT04097730](https://clinicaltrials.gov/study/NCT04097730) | Steroids and Cross-linking for Ulcer Treatment | Phase 3 | Completed | 280 | Aravind Eye Care System | 2020-09-24 – 2024-09-18 |
+| [NCT01154959](https://clinicaltrials.gov/study/NCT01154959) | Latency in Pulmonary Tuberculosis | Phase 3 | Completed | 120 | Tuberculosis Research Centre | 2010-02 – 2016-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-moxifloxacin-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not available in the records.
@@ -130,6 +155,29 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 Available routes: oral (tablets, capsules), injectable (infusion) and ophthalmic (eye drops, eye ointment).
 
+<!-- review:begin in-lf-20261225-moxifloxacin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Moxifloxacin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 5 tablets | 7 |
+| Pack and dosage form | strip of 10 tablets | 6 |
+| Pack and dosage form | bottle of 100 ml Infusion | 3 |
+| Pack and dosage form | strip of 10 capsules | 1 |
+| Pack and dosage form | bottle of 250 ml Infusion | 1 |
+| Pack and dosage form | tube of 5 gm Eye Ointment | 1 |
+| Pack and dosage form | packet of 5 ml Eye Drop | 1 |
+| Strength (first ingredient only, as recorded) | Moxifloxacin (400mg) | 17 |
+| Strength (first ingredient only, as recorded) | Moxifloxacin (NA) | 2 |
+| Strength (first ingredient only, as recorded) | Moxifloxacin (250mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-moxifloxacin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text):** long QT syndrome, familial long QT syndrome, torsades de pointes, heart conduction disease, sudden cardiac arrest, myocardial ischemia, coronary artery disease, epilepsy, cirrhosis of the liver, drug-induced liver injury, potassium deficiency, tendinitis, peripheral neuropathy and peripheral nervous system disease, myasthenia gravis and neuromuscular junction disease, *Clostridium difficile* colitis, and necrotizing enterocolitis.
@@ -159,6 +207,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

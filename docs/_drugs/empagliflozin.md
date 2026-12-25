@@ -71,6 +71,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-empagliflozin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Empagliflozin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT07322237](https://clinicaltrials.gov/study/NCT07322237) | DICE Study- Diastolic Improvement With Carvedilol & Empagliflozin in Patients With Cirrhosis | Phase 4 | Recruiting | 400 | PGIMER Chandigarh | 2026-04-01 – 2029-06-30 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Indian Council of Medical Research, Division of Epidemiology and Communicable Diseases | 2020-03-19 – 2038-09-30 |
+| [NCT07064473](https://clinicaltrials.gov/study/NCT07064473) | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Card… | Phase 3 | Recruiting | 11800 | Gujarat Endocrine Centre · Bangalore Medical College · SP medical college and associated group of hospitals and 14 more | 2025-07-22 – 2029-12-21 |
+| [NCT06531824](https://clinicaltrials.gov/study/NCT06531824) | EASi-KIDNEY™ (The Studies of Heart & Kidney Protection With BI 690517 in Combination With Empagliflozin) | Phase 3 | Active Not Recruiting | 8371 | Manipal Hospitals, Old Airport Road · St John's Medical College · Apollo Hospital - Bangalore and 50 more | 2024-08-30 – 2026-12-31 |
+| [NCT01131676](https://clinicaltrials.gov/study/NCT01131676) | BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME). | Phase 3 | Completed | 7064 | 1245.25.91307 Boehringer Ingelheim Investigational Site · 1245.25.91302 Boehringer Ingelheim Investigational Site · 1245.25.91317 Boehringer Ingelheim Investigational Site and 15 more | 2010-07 – 2015-04 |
+| [NCT06424288](https://clinicaltrials.gov/study/NCT06424288) | A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure | Phase 3 | Recruiting | 6712 | Narayana Institute of Cardiac Sciences · Bangalore Medical college · S.P. Medical College & Associated Group of Hospitals and 11 more | 2024-06-17 – 2028-05-22 |
+| [NCT04509674](https://clinicaltrials.gov/study/NCT04509674) | EMPACT-MI: A Study to Test Whether Empagliflozin Can Lower the Risk of Heart Failure and Death in People Who Had a Heart Attack (Myocardial Infarction… | Phase 3 | Completed | 6522 | Sri Jayadeva Institute of Cardiovascular Sciences & Research · Narayana Institute of Cardiac Sciences · KLES Dr.Prabhakar Kore Hospital and Medical Research Centre and 10 more | 2020-12-16 – 2023-11-05 |
+| [NCT03057951](https://clinicaltrials.gov/study/NCT03057951) | EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Preserved Ejection Fraction (EMPEROR-Preserved) | Phase 3 | Completed | 5988 | Doctor Jivraj Mehta Smarak Health Foundation · Narayana Institute of Cardiac Sciences · Rajarajeswari Medical College and 12 more | 2017-03-02 – 2021-04-26 |
+| [NCT06935370](https://clinicaltrials.gov/study/NCT06935370) | A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the L… | Phase 3 | Recruiting | 4200 | Narayana Institute of Cardiac Sciences · S.P. Medical College & Associated Group of Hospitals · Tamil Nadu Government Multi Super Speciality Hospital TNGMSSH and 11 more | 2025-05-20 – 2029-02-22 |
+| [NCT03057977](https://clinicaltrials.gov/study/NCT03057977) | EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Reduced Ejection Fraction (EMPEROR-Reduced) | Phase 3 | Completed | 3730 | Doctor Jivraj Mehta Smarak Health Foundation · Narayana Institute of Cardiac Sciences · Rajarajeswari Medical College and 11 more | 2017-03-06 – 2020-05-28 |
+| [NCT01289990](https://clinicaltrials.gov/study/NCT01289990) | Safety and Efficacy of Empagliflozin (BI 10773) and Sitagliptin Versus Placebo Over 76 Weeks in Patients With Type 2 Diabetes | Phase 3 | Completed | 2705 | 1245.31.91005 Boehringer Ingelheim Investigational Site · 1245.31.91006 Boehringer Ingelheim Investigational Site · 1245.31.91008 Boehringer Ingelheim Investigational Site and 14 more | 2011-02 – 2013-05 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.91206 Boehringer Ingelheim Investigational Site · 1245.28.91202 Boehringer Ingelheim Investigational Site · 1245.28.91204 Boehringer Ingelheim Investigational Site and 10 more | 2010-08 – 2015-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 31 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-empagliflozin-1 -->
+
 ## India Market Information
 
 Empagliflozin is marketed in India. The records contain no approved-indication text.
@@ -104,6 +129,24 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-empagliflozin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Empagliflozin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 20 |
+| Strength (first ingredient only, as recorded) | Empagliflozin (25mg) | 8 |
+| Strength (first ingredient only, as recorded) | Empagliflozin (10mg) | 7 |
+| Strength (first ingredient only, as recorded) | Empagliflozin (12.5mg) | 4 |
+| Strength (first ingredient only, as recorded) | Empagliflozin (5mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-empagliflozin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 369 interactions are recorded. Most of those listed are of moderate severity, for example phenylephrine, acebutolol, acetazolamide, formoterol, pseudoephedrine, nifedipine, epinephrine, ethinylestradiol, hydrocortisone, salbutamol, ethanol, furosemide and fosinopril. Hydrocortisone (topical) and alclometasone (topical) are minor.
@@ -127,11 +170,13 @@ No clinical trial or publication studies empagliflozin in focal stiff limb syndr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

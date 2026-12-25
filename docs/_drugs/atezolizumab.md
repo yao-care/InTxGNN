@@ -94,6 +94,29 @@ The other predictions (adenoid cystic carcinoma of the cervix uteri, uterine lig
 
 ---
 
+<!-- review:begin in-lt-20261225-atezolizumab-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Atezolizumab is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT06921785](https://clinicaltrials.gov/study/NCT06921785) | Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma | Phase 3 | Recruiting | 1220 | Research Site | 2025-05-06 – 2030-09-30 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | Hemato Oncology Clinic Ahmedabad Pvt Ltd · Manipal Hospital · Tata Memorial Hospital and 6 more | 2021-05-04 – 2034-10-02 |
+| [NCT02928406](https://clinicaltrials.gov/study/NCT02928406) | A Study of Atezolizumab in Locally Advanced or Metastatic Urothelial or Non-Urothelial Carcinoma of the Urinary Tract | Phase 3 | Completed | 1004 | HealthCare Global Cancer Centre; Medical Oncology · Artemis Health Institute · Max Super Speciality Hospital and 1 more | 2016-11-30 – 2022-12-12 |
+| [NCT03125902](https://clinicaltrials.gov/study/NCT03125902) | A Study of Atezolizumab and Paclitaxel Versus Placebo and Paclitaxel in Participants With Previously Untreated Locally Advanced or Metastatic Triple N… | Phase 3 | Completed | 653 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Tata Memorial Hospital; Dept of Medical Oncology and 9 more | 2017-08-25 – 2023-01-17 |
+| [NCT07625644](https://clinicaltrials.gov/study/NCT07625644) | BL-M14D1 Plus Atezolizumab vs Standard of Care in First-Line Extensive-Stage Small Cell Lung Cancer (BrenDeLL-Lung01) | Phase 3 | Recruiting | 550 | Fortis Hospital Bangalore · Erode Cancer Center · Sarvodaya Hospital and Research Institute and 6 more | 2026-08-04 – 2031-06 |
+| [NCT06646276](https://clinicaltrials.gov/study/NCT06646276) | A Study to Compare the Efficacy and Safety of BMS-986489 (Atigotatug+ Nivolumab Fixed Dose Combination) in Combination With Carboplatin Plus Etoposide… | Phase 3 | Recruiting | 530 | Local Institution - 0274 · Local Institution - 0278 · Local Institution - 0271 and 2 more | 2025-02-25 – 2031-07-14 |
+| [NCT03191786](https://clinicaltrials.gov/study/NCT03191786) | A Study of Atezolizumab Compared With a Single-Agent Chemotherapy in Treatment Naïve Participants With Locally Advanced or Recurrent or Metastatic Non… | Phase 3 | Completed | 453 | HealthCare Global Cancer Centre; Medical Oncology · Kailash Cancer Hospital and Research Center · P.D. Hinduja Nat. Hospital & Med. Research Centre and 10 more | 2017-09-11 – 2023-10-25 |
+| [NCT03452137](https://clinicaltrials.gov/study/NCT03452137) | A Study of Atezolizumab (Anti-PD-L1 Antibody) as Adjuvant Therapy After Definitive Local Therapy in Patients With High-Risk Locally Advanced Squamous… | Phase 3 | Terminated | 406 | Medanta-The Medicity · Tata Memorial Hospital; Dept of Medical Oncology | 2018-04-03 – 2024-03-06 |
+| [NCT04177108](https://clinicaltrials.gov/study/NCT04177108) | A Study of Ipatasertib in Combination With Atezolizumab and Paclitaxel as a Treatment for Participants With Locally Advanced or Metastatic Triple-Nega… | Phase 3 | Completed | 242 | Sahyadri Super Specialty Hospital Hadapsar | 2019-11-25 – 2023-02-28 |
+| [NCT05878691](https://clinicaltrials.gov/study/NCT05878691) | A Study of GRC 54276 in Participants With Advanced Solid Tumors and Lymphomas. | Phase 1 | Active Not Recruiting | 320 | Hcg City Cancer Centre · Mahatma Gandhi Cancer Hospital and Research Institute · Artemis Hospital and 13 more | 2022-06-28 – 2027-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-atezolizumab-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -116,6 +139,23 @@ In the Indian Medicine Dataset, atezolizumab is recorded as Tecentriq injectable
 <!-- review:end in-lic-20261201s-atezolizumab-1 -->
 
 ---
+
+<!-- review:begin in-lf-20261225-atezolizumab-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Atezolizumab the data hold 2 product entries; entries not marked as discontinued: 2; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 14 ml Injection | 1 |
+| Pack and dosage form | vial of 20 ml Solution for Infusion | 1 |
+| Strength (first ingredient only, as recorded) | Atezolizumab (840mg) | 1 |
+| Strength (first ingredient only, as recorded) | Atezolizumab (60mg/ml) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 2 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-atezolizumab-1 -->
 
 ## Cytotoxicity
 
@@ -163,6 +203,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | "Both licences are valid single-ingredient products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 2 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

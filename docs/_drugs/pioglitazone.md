@@ -79,6 +79,31 @@ No literature directly addresses opsismodysplasia. The seven publications retrie
 | [12149047](https://pubmed.ncbi.nlm.nih.gov/12149047/) | 2002 | Review | Drugs | Rosiglitazone use in type 2 diabetes (related thiazolidinedione) |
 | [15832493](https://pubmed.ncbi.nlm.nih.gov/15832493/) | 2002 | Review | Treat Endocrinol | Rosiglitazone profile in type 2 diabetes (related thiazolidinedione) |
 
+<!-- review:begin in-lt-20261225-pioglitazone-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Pioglitazone is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00879970](https://clinicaltrials.gov/study/NCT00879970) | Thiazolidinedione Intervention With Vitamin D Evaluation | Phase 4 | Terminated | 1332 | GSK Investigational Site | 2009-05 – 2010-11 |
+| [NCT00926341](https://clinicaltrials.gov/study/NCT00926341) | The Effects of Peroxisome Proliferators Activated Receptor-Gamma (PPAR-γ) Agonists on Certain Biochemical and Inflammatory Markers in Metabolic Syndro… | Phase 4 | Completed | 110 | Department of Medicine, J.N.Medical,College, AMU,Aligarh | 2006-10 – 2008-09 |
+| [NCT00399204](https://clinicaltrials.gov/study/NCT00399204) | Comparison of Cardiovascular Outcomes of Pioglitazone and Metformin in Type 2 Diabetes Patients | Phase 4 | Withdrawn | 0 | PGIMER | 2006-01 – 2012-12 |
+| [NCT00736099](https://clinicaltrials.gov/study/NCT00736099) | Safety and Efficacy of Linagliptin (BI 1356) as Monotherapy or in Combination in Type 2 DM | Phase 3 | Completed | 2122 | 1218.40.91010 Boehringer Ingelheim Investigational Site · 1218.40.91002 Boehringer Ingelheim Investigational Site · 1218.40.91005 Boehringer Ingelheim Investigational Site and 11 more | 2008-08 |
+| [NCT00484198](https://clinicaltrials.gov/study/NCT00484198) | Study of Rivoglitazone in Type 2 Diabetes Mellitus | Phase 3 | Completed | 1912 | Hyderabad · Vijayawada · Visakhapatnam and 18 more | 2007-04-23 – 2009-02-12 |
+| [NCT00328627](https://clinicaltrials.gov/study/NCT00328627) | Efficacy and Safety of Alogliptin Combined With Pioglitazone in Treating Subjects With Type 2 Diabetes Mellitus. | Phase 3 | Completed | 1554 | Multiple Cities | 2006-05 – 2008-03 |
+| [NCT01095666](https://clinicaltrials.gov/study/NCT01095666) | A Phase III Study of BMS-512148 (Dapagliflozin) in Asian Patients With Type 2 Diabetes Who Are Not Well Controlled on Metformin Alone | Phase 3 | Completed | 1484 | Local Institution | 2010-06 – 2013-03 |
+| [NCT00106808](https://clinicaltrials.gov/study/NCT00106808) | Study of Muraglitazar Versus Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1440 | Local Institution | 2005-08 – 2006-08 |
+| [NCT00327015](https://clinicaltrials.gov/study/NCT00327015) | A Phase 3 Study of BMS-477118 in Combination With Metformin in Subjects With Type 2 Diabetes Who Are Not Controlled With Diet and Exercise | Phase 3 | Completed | 1306 | Local Institution | 2006-05 – 2008-12 |
+| [NCT00683878](https://clinicaltrials.gov/study/NCT00683878) | Add-on to Thiazolidinedione (TZD) Failures | Phase 3 | Completed | 972 | Local Institution | 2008-07 – 2010-06 |
+| [NCT00676338](https://clinicaltrials.gov/study/NCT00676338) | Safety and Efficacy of Exenatide Once Weekly Injection Versus Metformin, Dipeptidyl Peptidase-4 Inhibitor, or Thiazolidinedione as Monotherapy in Drug… | Phase 3 | Completed | 820 | Research Site | 2008-11 – 2011-01 |
+| [NCT00839527](https://clinicaltrials.gov/study/NCT00839527) | A Study to Determine the Safety and Efficacy of Albiglutide in Subjects With Type 2 Diabetes | Phase 3 | Completed | 685 | GSK Investigational Site | 2009-02 – 2013-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 26 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-pioglitazone-1 -->
+
 ## India Market Information
 
 Pioglitazone has valid registrations in India (the compiled data hold only part of the list; see the Quick Overview and the table below), including fixed-dose combinations with metformin or glimepiride-type partners. All are oral tablets. Approved indication text is not available in the registration records.
@@ -120,6 +145,26 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-pioglitazone-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Pioglitazone the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 16 |
+| Pack and dosage form | strip of 10 tablet er | 2 |
+| Pack and dosage form | strip of 10 tablet sr | 1 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Pioglitazone (15mg) | 10 |
+| Strength (first ingredient only, as recorded) | Pioglitazone (30mg) | 6 |
+| Strength (first ingredient only, as recorded) | Pioglitazone (7.5mg) | 4 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-pioglitazone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** kidney disease, liver disease, gallbladder disease, congestive heart failure, adrenocortical insufficiency/Addison disease, thymus gland disease, infectious disease, and a large group of pituitary deficiency and hypogonadotropic hypogonadism conditions (including Kallmann syndrome and Sheehan syndrome).
@@ -151,6 +196,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-11-24 | Revised: the single-ingredient classification | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

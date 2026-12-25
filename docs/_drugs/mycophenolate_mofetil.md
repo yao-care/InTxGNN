@@ -83,6 +83,31 @@ The rationale has a serious caveat: immunosuppression in an already immunocompro
 | [20840478](https://pubmed.ncbi.nlm.nih.gov/20840478/) | 2010 | Retrospective study | Am J Transplant | Kidney transplantation in 27 HIV-infected patients, with mycophenolate as part of long-term immunosuppression |
 | [39396546](https://pubmed.ncbi.nlm.nih.gov/39396546/) | 2025 | Case report | Tropical Doctor | Steroid plus mycophenolate gave complete renal response in IgA vasculitis in an HIV patient |
 
+<!-- review:begin in-lt-20261225-mycophenolate_mofetil-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Mycophenolate Mofetil is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT06676384](https://clinicaltrials.gov/study/NCT06676384) | Which of the Commonly Available and Approved Drugs in Addition to Standard of Care Can Significantly Improve the Slope of Estimated Glomerular Filtrat… | Phase 4 | Recruiting | 585 | Muljibhai Patel Urological Hospital · JSS Medical College · Kasturba Medical College, Manipal and 9 more | 2025-02-15 – 2029-08 |
+| [NCT05626387](https://clinicaltrials.gov/study/NCT05626387) | An RCT of Mycophenolate Mofetil (MMF) in Fibrotic Hypersensitivity Pneumonitis | Phase 4 | Active Not Recruiting | 144 | Postgraduate Institute of Medical Education and Research · Yashoda Hospitals Hyderabad · Rajasthan Hospital Jaipur and 6 more | 2022-11-23 – 2026-10-23 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Local Institution | 2013-01-22 – 2018-05-30 |
+| [NCT00430677](https://clinicaltrials.gov/study/NCT00430677) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 2/3 | Terminated | 423 | Local Institution | 2007-06 – 2011-08 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT01829295](https://clinicaltrials.gov/study/NCT01829295) | Methotrexate and Mycophenolate Mofetil for UVEITIS | Phase 3 | Completed | 216 | Aravind Eye Hospital | 2013-08 – 2018-08-09 |
+| [NCT00683969](https://clinicaltrials.gov/study/NCT00683969) | A Study to Assess the Effect of CellCept (Mycophenolate Mofetil) and Reduced Corticosteroids in Controlling Symptoms of Myasthenia Gravis | Phase 3 | Completed | 136 | Hyderabad · Mumbai · New Delhi | 2004-08 – 2007-05 |
+| [NCT03899103](https://clinicaltrials.gov/study/NCT03899103) | Compare Efficacy and Safety of Repeated Courses of Rituximab to That of Maintenance Mycophenolate Mofetil Following Single Course of Rituximab Among C… | Phase 3 | Completed | 100 | Nilratan Sircar Medical College and Hospital | 2019-05-15 – 2023-12-24 |
+| [NCT01232920](https://clinicaltrials.gov/study/NCT01232920) | First-line Antimetabolites as Steroid-sparing Treatment Uveitis Pilot Trial | Phase 3 | Completed | 80 | Aravind Eye Hospital | 2010-10 – 2012-06 |
+| [NCT02896205](https://clinicaltrials.gov/study/NCT02896205) | Study to Compare the Efficacy of Mycophenolate Mofetil in Systemic Sclerosis Related Early Interstitial Lung Disease | Phase 3 | Completed | 41 | PGIMER | 2016-10 – 2017-07-01 |
+| [NCT01283867](https://clinicaltrials.gov/study/NCT01283867) | Bioequivalence Study of Mycophenolate Mofetil 500 mg Tablets of Dr.Reddy's Laboratories Limited Under Non-Fasting Conditions | Phase 1 | Completed | 92 | Lambda Therapeutic Research Ltd | 2007-11 – 2007-12 |
+| [NCT01080417](https://clinicaltrials.gov/study/NCT01080417) | Bioequivalence Study of Mycophenolate Mofetil 250 mg Capsule Under Fed Condition | N/A | Completed | 84 | Lambda Therapeutic Research Ltd. | 2008-06 – 2008-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -124,6 +149,24 @@ The recorded products are oral (tablets and capsules). The Quick Overview and th
 
 <!-- review:end in-lic-20261201p-mycophenolate_mofetil-1 -->
 
+<!-- review:begin in-lf-20261225-mycophenolate_mofetil-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Mycophenolate Mofetil the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 18 |
+| Pack and dosage form | strip of 10 capsules | 2 |
+| Strength (first ingredient only, as recorded) | Mycophenolate mofetil (500mg) | 15 |
+| Strength (first ingredient only, as recorded) | Mycophenolate mofetil (250mg) | 3 |
+| Strength (first ingredient only, as recorded) | Mycophenolate mofetil (750mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-mycophenolate_mofetil-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged by the knowledge graph** (these are graph-derived associations, not label text): neutropenia, agranulocytosis, aplastic anemia and related inherited marrow-failure syndromes (e.g. Fanconi anemia, Diamond-Blackfan anemia), cancer including lymphoma and skin cancer, active peptic ulcer disease, liver disease, gallbladder disease, and serious infections such as cytomegalovirus infection, herpes simplex, herpes zoster and progressive multifocal leukoencephalopathy.
@@ -163,6 +206,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-12-01 | "There are 20 valid single-ingredient registrations in total, all oral (tablets and capsule" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

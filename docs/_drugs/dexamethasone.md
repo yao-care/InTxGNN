@@ -79,6 +79,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin in-lt-20261225-dexamethasone-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Dexamethasone is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT05004753](https://clinicaltrials.gov/study/NCT05004753) | A Study to Evaluate the Safety and Efficacy of Artemisinin- a Herbal Supplement on COVID-19 Subjects | Phase 4 | Completed | 120 | Government Medical College & Government General Hospital, Srikakulam · Rajarshi Chhatrapati Shahu Maharaj Government Medical college and Chhatrapati Pramila Raje Hospital · Seven Star Hospital | 2020-09-30 – 2021-04-30 |
+| [NCT03934684](https://clinicaltrials.gov/study/NCT03934684) | Study to Evaluate Safety Tolerability & Efficacy of Kyprolis (Carfilzomib) in Relapsed or Refractory Multiple Myeloma | Phase 4 | Completed | 101 | Yashoda Hospital · Apollo Hospital · M S Ramaiah Memorial Hospital and 14 more | 2019-09-16 – 2025-06-27 |
+| [NCT02803788](https://clinicaltrials.gov/study/NCT02803788) | Post-operative Nausea Vomiting in Laparoscopic Cholecystectomy | Phase 4 | Unknown | 100 | GMC Haldwani | 2015-07 – 2016-07 |
+| [NCT03833947](https://clinicaltrials.gov/study/NCT03833947) | Dexamethasone vs Bicarbonate to Intracuff Lignocaine 2% in General Anaesthesia | Phase 4 | Completed | 100 | Jawaharlal Nehru Medical College | 2019-03-15 – 2019-12-30 |
+| [NCT01546402](https://clinicaltrials.gov/study/NCT01546402) | Intraoperative Dexamethasone Implant Improves Outcome of Cataract Surgery With Diabetic Macular Edema | Phase 4 | Completed | 20 | Postgraduate Institute of Medical Education and Research | 2011-05 – 2012-11 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Indian Council of Medical Research, Division of Epidemiology and Communicable Diseases | 2020-03-19 – 2038-09-30 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Apollo Main Hospital · Apollo First Med Hospital · Apollo Vanagaram Hospital and 1 more | 2016-04-11 – 2029-02 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT01339260](https://clinicaltrials.gov/study/NCT01339260) | An Efficacy and Safety Study of Oral Netupitant and Palonosetron for the Prevention of Nausea and Vomiting | Phase 3 | Completed | 1455 | HCG - Multy Speciality Hospital · Hemato-Oncology Clinic Ahmedabad Pvt Ltd · Sujan Surgical Cancer Hospital and Amracvati Cancer Foundation and 10 more | 2011-04 |
+| [NCT04509973](https://clinicaltrials.gov/study/NCT04509973) | Higher vs. Lower Doses of Dexamethasone for COVID-19 and Severe Hypoxia | Phase 3 | Completed | 1000 | Jawahar Lal Nehru Medical Collega, AMU · Apollo Hospital · Amrita Institute of Medical Sciences and 13 more | 2020-08-27 – 2022-02-01 |
+| [NCT04975997](https://clinicaltrials.gov/study/NCT04975997) | Open-label Study Comparing Iberdomide, Daratumumab and Dexamethasone (IberDd) Versus Daratumumab, Bortezomib, and Dexamethasone (DVd) in Participants… | Phase 3 | Active Not Recruiting | 939 | Local Institution - 932 · Local Institution - 930 · Local Institution - 934 and 3 more | 2022-06-23 – 2032-06-25 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 45 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-dexamethasone-1 -->
+
 ## India Market Information
 
 Dexamethasone is marketed in India. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
@@ -128,6 +153,33 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 ---
 
+<!-- review:begin in-lf-20261225-dexamethasone-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Dexamethasone the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 2 ml Injection | 6 |
+| Pack and dosage form | strip of 10 tablets | 3 |
+| Pack and dosage form | vial of 10 ml Injection | 3 |
+| Pack and dosage form | packet of 5 ml Eye Drop | 3 |
+| Pack and dosage form | vial of 20 ml Injection | 2 |
+| Pack and dosage form | strip of 30 tablets | 1 |
+| Pack and dosage form | vial of 8 injections | 1 |
+| Pack and dosage form | strip of 8 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (4mg) | 10 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (8mg) | 4 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (0.5mg) | 2 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (0.1%) | 2 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (NA) | 1 |
+| Strength (first ingredient only, as recorded) | Dexamethasone (0.10%) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-dexamethasone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction database lists 913 interacting drugs for dexamethasone. Examples:
@@ -164,6 +216,8 @@ Below is the review log for this page: statements checked against the Indian med
 | 2026-11-19 | "Detailed mechanism-of-action data for dexamethasone are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Removed: the single-ingredient claim | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "All licences in the local records are valid and none are cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for malignant hypertensive renal disease.
 
+<!-- review:begin in-lt-20261225-carvedilol-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Carvedilol is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT07322237](https://clinicaltrials.gov/study/NCT07322237) | DICE Study- Diastolic Improvement With Carvedilol & Empagliflozin in Patients With Cirrhosis | Phase 4 | Recruiting | 400 | PGIMER Chandigarh | 2026-04-01 – 2029-06-30 |
+| [NCT03069339](https://clinicaltrials.gov/study/NCT03069339) | Carvedilol, Endoscopic Variceal Ligation or Combination of Both for Prevention of First Variceal Bleed in Child's B & C Cirrhosis | N/A | Unknown | 330 | Institute of liver and Biliary Sciences | 2017-03-15 – 2020-11-30 |
+| [NCT06431919](https://clinicaltrials.gov/study/NCT06431919) | Carvedilol + Simvastatin vs. Carvedilol Alone for Cirrhosis and Cirrhotic Cardiomyopathy and Impact on Hepatic Decompensation and Survival | N/A | Recruiting | 260 | PGIMER, Department of Hepatology | 2025-06-10 – 2028-02 |
+| [NCT02465645](https://clinicaltrials.gov/study/NCT02465645) | To Compare the Efficacy and Safety of Carvedilol With or Without Simvastatin in Patients With Portal Hypertension and Esophageal Varices. | N/A | Completed | 220 | Institute of Liver and Biliary Sciences | 2015-06-01 – 2017-01-31 |
+| [NCT07465471](https://clinicaltrials.gov/study/NCT07465471) | Carvedilol and Midodrine Versus Carvedilol Alone in Preventing Early Rebleed in Patients With Cirrhosis. | N/A | Not Yet Recruiting | 210 | Institute of Liver and Biliary Sciences | 2026-03-01 – 2027-09-30 |
+| [NCT02294292](https://clinicaltrials.gov/study/NCT02294292) | Therapeutic Approach to Diastolic Dysfunction in Chronic Liver Disease Patients and Its Impact on Morbidity and Mortality | N/A | Completed | 189 | Institute of Liver & Biliary Sciences | 2014-07-01 – 2016-08-31 |
+| [NCT06041932](https://clinicaltrials.gov/study/NCT06041932) | Pentoxifylline Plus Carvedilol vs Carvedilol Monotherapy in Preventing New Decompensation in Stable Cirrhotic Patients With Prior Decompensation | N/A | Unknown | 180 | Institute of Liver & Biliary Sciences. | 2023-11-01 – 2024-08-31 |
+| [NCT01196507](https://clinicaltrials.gov/study/NCT01196507) | Early Primary Prophylaxis of Esophageal Varices | N/A | Completed | 140 | Institute of Liver & Biliary Sciences (ILBS) | 2010-11 – 2014-04 |
+| [NCT02583698](https://clinicaltrials.gov/study/NCT02583698) | Efficacy of Nonselective Beta Blocker vs Placebo in Patients With Acute-on-chronic Liver Failure With Small/ no Esophageal Varices | N/A | Completed | 136 | Institute of liver and Biliary Sciences | 2015-10-01 – 2017-07-01 |
+| [NCT01212250](https://clinicaltrials.gov/study/NCT01212250) | Carvedilol for Pre-primary Prophylaxis of Esophageal Varices in Cirrhosis | N/A | Recruiting | 132 | Institute of Liver & Biliary Sciences (ILBS) | 2010-09-01 – 2026-12-31 |
+| [NCT05057572](https://clinicaltrials.gov/study/NCT05057572) | Efficacy and Safety of Carvedilol in Cirrhosis Patients With Uncomplicated Ascites Without High Risk Esophageal Varices | N/A | Completed | 104 | Institute of Liver & Biliary Sciences | 2021-10-01 – 2023-12-31 |
+| [NCT05699824](https://clinicaltrials.gov/study/NCT05699824) | To Study the Hemodynamic Response of Early Addition of Carvedilol to Terlipressin in Acute Variceal Bleed in Child's B and C Cirrhosis | N/A | Unknown | 100 | Institute of Liver & Biliary Sciences | 2023-07-01 – 2024-06-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 19 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-carvedilol-1 -->
+
 ## India Market Information
 
 Carvedilol is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text was not available for these products.
@@ -113,6 +138,31 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 All products are oral tablets (immediate-release, controlled-release, and extended-release).
 
+<!-- review:begin in-lf-20261225-carvedilol-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Carvedilol the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 13 |
+| Pack and dosage form | strip of 15 tablets | 3 |
+| Pack and dosage form | strip of 10 tablet ir | 1 |
+| Pack and dosage form | strip of 10 tablet cr | 1 |
+| Pack and dosage form | strip of 14 tablets | 1 |
+| Pack and dosage form | strip of 10 tablet er | 1 |
+| Strength (first ingredient only, as recorded) | Carvedilol (6.25mg) | 7 |
+| Strength (first ingredient only, as recorded) | Carvedilol (3.125mg) | 5 |
+| Strength (first ingredient only, as recorded) | Carvedilol (25mg) | 3 |
+| Strength (first ingredient only, as recorded) | Carvedilol (12.5mg) | 3 |
+| Strength (first ingredient only, as recorded) | Carvedilol (10mg) | 1 |
+| Strength (first ingredient only, as recorded) | Carvedilol (40mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-carvedilol-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (not label text):** liver failure, asthma (including intrinsic and allergic), bronchitis, pulmonary emphysema and other bronchial disease, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, peripheral vascular disease (including intermittent claudication and peripheral arterial disease), atrioventricular block, sick sinus syndrome (including the familial form), Prinzmetal angina, anaphylaxis, intraoperative floppy iris syndrome.
@@ -145,6 +195,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

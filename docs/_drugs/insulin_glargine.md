@@ -71,6 +71,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for autoimmune oophoritis.
 
+<!-- review:begin in-lt-20261225-insulin_glargine-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Insulin Glargine is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00279201](https://clinicaltrials.gov/study/NCT00279201) | The DURABLE Trial: Evaluating the Durability of Starter Insulin Regimens in Patients With Type 2 Diabetes (IOOV) | Phase 4 | Completed | 2091 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-12 – 2009-11 |
+| [NCT00191282](https://clinicaltrials.gov/study/NCT00191282) | Hyperglycemia and Cardiovascular Outcomes With Type 2 Diabetes | Phase 4 | Completed | 1116 | For additional information regarding investigative sites for this trial, please call 1-877-CTLILLY (1-877-285-4559, 1-317-651-4559), Monday-Friday, 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician | 2002-10 – 2007-10 |
+| [NCT00405418](https://clinicaltrials.gov/study/NCT00405418) | Lantus Versus Levemir Treat-To-Target | Phase 4 | Completed | 973 | Sanofi-Aventis | 2006-11 |
+| [NCT01121835](https://clinicaltrials.gov/study/NCT01121835) | Insulins Glargine and gluLisine strAtegy Versus Premixed Insulin strAteGy: a cOmparative Study | Phase 4 | Completed | 934 | Investigational Site Number 356008 · Investigational Site Number 356003 · Investigational Site Number 356007 and 4 more | 2010-02 – 2012-03 |
+| [NCT01169818](https://clinicaltrials.gov/study/NCT01169818) | Evaluation of the Effectiveness and Safety of Physician Versus Patient-led of Insulin Glargine Initiation and Titration in Type 2 Diabetes Mellitus | Phase 4 | Completed | 555 | Administrative office | 2010-08 – 2012-06 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01175824](https://clinicaltrials.gov/study/NCT01175824) | Comparison of the Efficacy and Safety of Two Insulin Intensification Strategies | Phase 4 | Completed | 478 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-04 – 2012-11 |
+| [NCT00909480](https://clinicaltrials.gov/study/NCT00909480) | Effect of Insulin Detemir and Insulin Glargine on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 4 | Completed | 457 | Novo Nordisk Investigational Site | 2009-05 – 2010-06 |
+| [NCT00548808](https://clinicaltrials.gov/study/NCT00548808) | A Study for Type 2 Diabetic Patients | Phase 4 | Completed | 426 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-11 – 2009-08 |
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | investigational site INDIA | 2018-12-18 – 2020-09-23 |
+| [NCT00664534](https://clinicaltrials.gov/study/NCT00664534) | Pre-Mix Insulin Lispro Treatment for Type 2 Diabetes Patients Who Consume a Light Breakfast | Phase 4 | Completed | 344 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-04 – 2010-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 58 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-insulin_glargine-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,33 @@ The Quick Overview and the product table under India Market Information show the
 
 <!-- review:end in-lic-20261201p-insulin_glargine-1 -->
 
+<!-- review:begin in-lf-20261225-insulin_glargine-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Insulin Glargine the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | cartridge of 3 ml Solution for Injection | 3 |
+| Pack and dosage form | pre-filled pen of 3 ml Injection | 3 |
+| Pack and dosage form | vial of 10 ml Injection | 2 |
+| Pack and dosage form | packet of 3 cartriges | 2 |
+| Pack and dosage form | cartridge of 3 ml Injection | 2 |
+| Pack and dosage form | vial of 10 ml Solution for Injection | 1 |
+| Pack and dosage form | prefilled syringe of 3 ml Injection | 1 |
+| Pack and dosage form | packet of 3 ml Injection | 1 |
+| Pack and dosage form | Other items: 5 | 5 |
+| Strength (first ingredient only, as recorded) | Insulin Glargine (100IU) | 9 |
+| Strength (first ingredient only, as recorded) | Insulin Glargine (100IU/ml) | 7 |
+| Strength (first ingredient only, as recorded) | Insulin Glargine (300u/ml) | 2 |
+| Strength (first ingredient only, as recorded) | Insulin Glargine (40IU) | 1 |
+| Strength (first ingredient only, as recorded) | Insulin Glargine (3.64IU/ml) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-insulin_glargine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available for this report. Please refer to the package insert for safety information.
@@ -146,6 +198,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
 | 2026-12-01 | "There are 20 valid single-ingredient registrations in total, held by Sanofi India, Wockhar" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

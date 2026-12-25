@@ -92,6 +92,31 @@ Related literature for other predicted indications:
 | [36719525](https://pubmed.ncbi.nlm.nih.gov/36719525/) | 2023 | Preclinical (animal) | Sleep & Breathing | Sacubitril/valsartan mitigated intermittent-hypoxia-related gut microbiota changes and aortic injury |
 | [39210725](https://pubmed.ncbi.nlm.nih.gov/39210725/) | 2024 | Post hoc RCT analysis | JAMA Cardiology | Sacubitril/valsartan and all-cause hospitalizations in heart failure (indirect relevance) |
 
+<!-- review:begin in-lt-20261225-valsartan-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Valsartan is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT02924727](https://clinicaltrials.gov/study/NCT02924727) | Prospective ARNI vs ACE Inhibitor Trial to DetermIne Superiority in Reducing Heart Failure Events After MI | Phase 3 | Completed | 5669 | Novartis Investigative Site | 2016-12-09 – 2021-02-26 |
+| [NCT01920711](https://clinicaltrials.gov/study/NCT01920711) | Efficacy and Safety of LCZ696 Compared to Valsartan, on Morbidity and Mortality in Heart Failure Patients With Preserved Ejection Fraction | Phase 3 | Completed | 4822 | Novartis Investigative Site | 2014-07-18 – 2019-06-07 |
+| [NCT03066804](https://clinicaltrials.gov/study/NCT03066804) | A Randomized, Double-blind Controlled Study Comparing LCZ696 to Medical Therapy for Comorbidities in HFpEF Patients | Phase 3 | Completed | 2572 | Novartis Investigative Site | 2017-08-22 – 2019-10-28 |
+| [NCT05056727](https://clinicaltrials.gov/study/NCT05056727) | A Study to Evaluate the Effect of Sodium Zirconium Cyclosilicate on Chronic Kidney Disease (CKD) Progression in Participants With CKD and Hyperkalaemi… | Phase 3 | Terminated | 1112 | Research Site | 2021-09-30 – 2024-02-07 |
+| [NCT00433836](https://clinicaltrials.gov/study/NCT00433836) | Effect of Valsartan Compared to Enalapril on Sitting Systolic Blood Pressure in Children With High Blood Pressure | Phase 3 | Completed | 300 | Sites in India | 2007-01 – 2009-02 |
+| [NCT00446511](https://clinicaltrials.gov/study/NCT00446511) | Extension Study to Assess Long Term Safety, Tolerability, and Efficacy of Valsartan and Enalapril Combined and Alone in Children With Hypertension | Phase 3 | Completed | 250 | Sites in India | 2007-06 – 2009-06 |
+| [NCT03785405](https://clinicaltrials.gov/study/NCT03785405) | Open-label Extension Study to Evaluate Long-term Safety of Sacubitril/Valsartan in Pediatric Patients With HF | Phase 3 | Completed | 216 | Novartis Investigative Site | 2019-05-02 – 2023-12-29 |
+| [NCT00548067](https://clinicaltrials.gov/study/NCT00548067) | Pharmacokinetic Drug Interaction Study Following Co-administration of Valsartan, Hydrochlorothiazide and Amlodipine in Patients With Hypertension | Phase 3 | Completed | 111 | Novartis Investigative Site | 2007-09 – 2008-03 |
+| [NCT00435162](https://clinicaltrials.gov/study/NCT00435162) | Dose Response of Valsartan on Sitting Systolic Blood Pressure in Children 6 Months - 5 Years of Age With High Blood Pressure | Phase 3 | Completed | 74 | Sites in India | 2007-03 – 2009-01 |
+| [NCT00457626](https://clinicaltrials.gov/study/NCT00457626) | A Study to Evaluate the Long-term Use of Valsartan in Children 6 Months to 5 Years Old With Hypertension | Phase 3 | Completed | 66 | Novartis Investigative Site | 2007-04-09 – 2009-05-25 |
+| [NCT01281306](https://clinicaltrials.gov/study/NCT01281306) | An 8-week Study to Evaluate the Dose Response of AHU377 in Combination With Valsartan 320 mg in Patients With Mild-to-moderate Systolic Hypertension | Phase 2 | Completed | 910 | Novartis Investigative Site | 2011-01 – 2011-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 18 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-valsartan-1 -->
+
 ## India Market Information
 
 Valsartan is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not available in the data compiled for this report.
@@ -133,6 +158,27 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-valsartan-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Valsartan the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 14 |
+| Pack and dosage form | strip of 14 tablets | 3 |
+| Pack and dosage form | strip of 10 capsules | 1 |
+| Pack and dosage form | strip of 28 tablets | 1 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Valsartan (80mg) | 11 |
+| Strength (first ingredient only, as recorded) | Valsartan (160mg) | 6 |
+| Strength (first ingredient only, as recorded) | Valsartan (40mg) | 3 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-valsartan-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for full safety information.
@@ -164,6 +210,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,31 @@ This rationale is plausible but so far rests on a single-arm Phase 2 trial with 
 
 ---
 
+<!-- review:begin in-lt-20261225-everolimus-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Everolimus is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00402272](https://clinicaltrials.gov/study/NCT00402272) | SPIRIT V: Post-marketing Evaluation of the XIENCE V® Everolimus Eluting Coronary Stent System in Europe | Phase 4 | Completed | 2700 | Krishna Heart Institute · Apollo Hospital · Institute of Cardiovascular Disease M.M.M. and 5 more | 2006-11 – 2010-06 |
+| [NCT00917163](https://clinicaltrials.gov/study/NCT00917163) | SERIES III RUN-IN Clinical Trial: A Comparison of the Supralimus® Stent With the Xience V™ Stent | Phase 4 | Terminated | 13 | Life Care Institute · Shri.Jayadeva Institute of Cardiology · P.R.S Hospital and 11 more | 2009-07 – 2010-05 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT07062965](https://clinicaltrials.gov/study/NCT07062965) | A Study to Learn About the Study Medicine Called PF-07248144 in Combination With Fulvestrant in People With HR-positive, HER2-negative Advanced or Met… | Phase 3 | Recruiting | 400 | Nirmal Hospital Pvt Ltd. · Artemis hospital · Spandana Oncology Centre (SOC) and 7 more | 2025-08-05 – 2030-11-04 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT00180310](https://clinicaltrials.gov/study/NCT00180310) | SPIRIT II: A Clinical Evaluation of the XIENCE V® Everolimus Eluting Coronary Stent System | Phase 3 | Completed | 300 | Max Devki Devi Heart & Vascular Institute | 2005-07 – 2011-02 |
+| [NCT01888432](https://clinicaltrials.gov/study/NCT01888432) | Efficacy and Safety of Everolimus in Liver Transplant Recipients of Living Donor Liver Transplants | Phase 3 | Completed | 285 | Novartis Investigative Site | 2013-09-25 – 2018-04-21 |
+| [NCT04919226](https://clinicaltrials.gov/study/NCT04919226) | Lutetium 177Lu-Edotreotide Versus Best Standard of Care in Well-differentiated Aggressive Grade-2 and Grade-3 GastroEnteroPancreatic NeuroEndocrine Tu… | Phase 3 | Active Not Recruiting | 259 | HCG Cancer Centre, Medical Oncology · All India Institute Of Medical Sciences, Nuclear Medicine · Tata Memorial Hospital, Nuclear Medicine & Molecular Imaging | 2021-12-21 – 2027-09 |
+| [NCT03176238](https://clinicaltrials.gov/study/NCT03176238) | Study in Post-menopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 235 | Novartis Investigative Site | 2013-03-29 – 2019-01-29 |
+| [NCT05833815](https://clinicaltrials.gov/study/NCT05833815) | Addition of Everolimus to Standard of Care in Carcinoma Gallbladder | Phase 2/3 | Unknown | 56 | Banaras Hindu University | 2022-11-01 – 2024-12-30 |
+| [NCT06105632](https://clinicaltrials.gov/study/NCT06105632) | A Study to Learn About the Study Medicine Called PF-07220060 in Combination With Fulvestrant in People With HR-positive, HER2-negative Advanced or Met… | Phase 2 | Active Not Recruiting | 333 | Sahyadri Super Speciality Hospital · Rajiv Gandhi Cancer Institute And Research Centre | 2024-01-09 – 2028-01-21 |
+| [NCT01783444](https://clinicaltrials.gov/study/NCT01783444) | A Phase II Study of Everolimus in Combination With Exemestane Versus Everolimus Alone Versus Capecitabine in Advance Breast Cancer. | Phase 2 | Completed | 309 | Novartis Investigative Site | 2013-02-26 – 2018-07-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 14 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-everolimus-1 -->
+
 ## India Market Information
 
 The recorded products are oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not available for any of them.
@@ -155,6 +180,24 @@ The following information comes from a knowledge graph and drug interaction data
 
 ---
 
+<!-- review:begin in-lf-20261225-everolimus-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Everolimus the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 20 |
+| Strength (first ingredient only, as recorded) | Everolimus (5mg) | 8 |
+| Strength (first ingredient only, as recorded) | Everolimus (10mg) | 7 |
+| Strength (first ingredient only, as recorded) | Everolimus (0.25mg) | 3 |
+| Strength (first ingredient only, as recorded) | Everolimus (0.5mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-everolimus-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -190,6 +233,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | "There are 20 valid single-ingredient registrations, all oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

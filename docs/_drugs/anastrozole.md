@@ -66,6 +66,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-anastrozole-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Anastrozole is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Hemato Oncology Clinic · KD Hospital · Medstar Speciality Hospital and 15 more | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT04711252](https://clinicaltrials.gov/study/NCT04711252) | A Comparative Study of AZD9833 Plus Palbociclib Versus Anastrozole Plus Palbociclib in Patients With ER-Positive HER2 Negative Breast Cancer Who Have… | Phase 3 | Active Not Recruiting | 1371 | Research Site | 2021-01-28 – 2029-02-01 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT02763566](https://clinicaltrials.gov/study/NCT02763566) | A Study of Abemaciclib (LY2835219) in Participants With Breast Cancer | Phase 3 | Active Not Recruiting | 463 | The Gujarat Cancer & Research Institute (GCRI) · Healthcare Global Enterprises Limited (HCG) · M S Ramaiah Medical College Hospitals and 5 more | 2016-12-05 – 2028-03 |
+| [NCT04906395](https://clinicaltrials.gov/study/NCT04906395) | Ovarian Suppression Evaluating Subcutaneous Leuprolide Acetate in Breast Cancer | Phase 3 | Active Not Recruiting | 250 | HCG City Cancer Centre · Apollo Hospitals · HCG Cancer Centre and 11 more | 2021-07-01 – 2027-01-30 |
+| [NCT05645536](https://clinicaltrials.gov/study/NCT05645536) | Safety Extension Study for Subjects With HR+, HER2- Breast Cancer for Subjects Who Have Completed the OVELIA Study | Phase 3 | Enrolling By Invitation | 250 | Unique Hospital Multispecialty & Research Institute · SRV AGADI Hospital and Research Centre · Oncoville Cancer Hospital and Research Centre and 5 more | 2022-12-28 – 2030-03 |
+| [NCT00022672](https://clinicaltrials.gov/study/NCT00022672) | A Study to Evaluate the Efficacy and Safety of Herceptin® (Trastuzumab) in Combination With Arimidex® (Anastrozole) an Aromatase Inhibitor Compared to… | Phase 3 | Completed | 208 | Ahmedabad · Bangalore · Chennai and 4 more | 2001-01 – 2009-10 |
+| [NCT01151215](https://clinicaltrials.gov/study/NCT01151215) | Study of Anastrozole +/- AZD8931 in Postmenopausal Women With Endocrine Therapy Naive Breast Cancer | Phase 2 | Terminated | 482 | Research Site | 2010-06 – 2013-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-anastrozole-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -106,6 +131,26 @@ The list shows 5 of the licences compiled for this report and may be partial. Th
 > **Review correction (2026-12-01)**: Originally stated: "All the licences listed are valid single-ingredient products." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201p-anastrozole-1 -->
+
+<!-- review:begin in-lf-20261225-anastrozole-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Anastrozole the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 11 |
+| Pack and dosage form | strip of 14 tablets | 4 |
+| Pack and dosage form | strip of 5 tablets | 2 |
+| Pack and dosage form | box of 28 tablets | 1 |
+| Pack and dosage form | strip of 1 Tablet | 1 |
+| Pack and dosage form | strip of 30 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Anastrozole (1mg) | 20 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-anastrozole-1 -->
 
 ## Cytotoxicity
 
@@ -148,6 +193,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
 | 2026-12-01 | "All the licences listed are valid single-ingredient products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

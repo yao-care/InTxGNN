@@ -108,6 +108,31 @@ Context from the related thrombophilia prediction:
 
 ---
 
+<!-- review:begin in-lt-20261225-warfarin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Warfarin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00781391](https://clinicaltrials.gov/study/NCT00781391) | Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrill… | Phase 3 | Completed | 21105 | Hyderabad · Vijayawada · Angamaly and 34 more | 2008-11 – 2013-05 |
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1056 Boehringer Ingelheim Investigational Site · 1160.26.1057 Boehringer Ingelheim Investigational Site · 1160.26.1064 Boehringer Ingelheim Investigational Site and 17 more | 2005-12 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Ahmedabad · Bangalore · Bikaner and 15 more | 2006-12 – 2010-09 |
+| [NCT00986154](https://clinicaltrials.gov/study/NCT00986154) | Comparative Investigation of Low Molecular Weight (LMW) Heparin/Edoxaban Tosylate (DU176b) Versus (LMW) Heparin/Warfarin in the Treatment of Symptomat… | Phase 3 | Completed | 8292 | Ahmedabad · Andhra Pradesh · Investigational Site 4402 and 34 more | 2009-10 – 2013-04 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00580216](https://clinicaltrials.gov/study/NCT00580216) | Evaluation of Weekly Idrabiotaparinux Sodium Versus Oral Adjusted-dose Warfarin to Prevent Stroke and Systemic Thromboembolic Events in Patients With… | Phase 3 | Terminated | 3773 | Sanofi-Aventis Investigational Site Number 356001 · Sanofi-Aventis Investigational Site Number 356010 · Sanofi-Aventis Investigational Site Number 356015 and 14 more | 2007-12 – 2010-10 |
+| [NCT00345618](https://clinicaltrials.gov/study/NCT00345618) | Clinical Study Assessing Idrabiotaparinux Sodium Injections Once-weekly in Pulmonary Embolism Therapeutic Approach | Phase 3 | Completed | 3202 | Sanofi-Aventis Administrative Office | 2006-06 – 2010-10 |
+| [NCT00329238](https://clinicaltrials.gov/study/NCT00329238) | Secondary Prevention of Venous Thrombo Embolism (VTE). | Phase 3 | Completed | 2867 | 1160.47.91002 Boehringer Ingelheim Investigational Site · 1160.47.91011 Boehringer Ingelheim Investigational Site · 1160.47.91015 Boehringer Ingelheim Investigational Site and 12 more | 2006-05 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Care Institute Of Medical Sciences · Medanta- The Medicity · Nizam's Institute of Medical Sciences and 6 more | 2014-07-22 – 2017-06-05 |
+| [NCT00680186](https://clinicaltrials.gov/study/NCT00680186) | Phase III Study Testing Efficacy & Safety of Oral Dabigatran Etexilate vs Warfarin for 6 m Treatment for Acute Symp Venous Thromboembolism (VTE) | Phase 3 | Completed | 2589 | 1160.46.91006 Boehringer Ingelheim Investigational Site · 1160.46.91010 Boehringer Ingelheim Investigational Site · 1160.46.91002 Boehringer Ingelheim Investigational Site and 11 more | 2008-04 |
+| [NCT00291330](https://clinicaltrials.gov/study/NCT00291330) | Efficacy and Safety of Dabigatran Compared to Warfarin for 6 Month Treatment of Acute Symptomatic Venous Thromboembolism | Phase 3 | Completed | 2564 | 1160.53.91011 Boehringer Ingelheim Investigational Site · 1160.53.91012 Boehringer Ingelheim Investigational Site · 1160.53.91019 Boehringer Ingelheim Investigational Site and 10 more | 2006-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-warfarin-1 -->
+
 ## India Market Information
 
 In the Indian Medicine Dataset, warfarin is recorded as oral tablets. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved-indication text.
@@ -149,6 +174,28 @@ All products are oral tablets.
 
 ---
 
+<!-- review:begin in-lf-20261225-warfarin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Warfarin the data hold 18 product entries; entries not marked as discontinued: 18; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 12 |
+| Pack and dosage form | strip of 30 tablets | 4 |
+| Pack and dosage form | strip of 15 tablets | 2 |
+| Strength (first ingredient only, as recorded) | Warfarin (5mg) | 6 |
+| Strength (first ingredient only, as recorded) | Warfarin (2mg) | 5 |
+| Strength (first ingredient only, as recorded) | Warfarin (1mg) | 3 |
+| Strength (first ingredient only, as recorded) | Warfarin (3mg) | 2 |
+| Strength (first ingredient only, as recorded) | Warfarin (10mg) | 1 |
+| Strength (first ingredient only, as recorded) | Warfarin (4mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 18 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-warfarin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text):** hypertension, liver failure and liver disease, cholestasis, congestive heart failure, hypothyroidism, nephrotic syndrome, impaired renal function, blood coagulation disease, anaemia, hyperlipidaemia, psychotic and other mental disorders, substance abuse or dependence, connective tissue and bone disease, gallbladder disease, and chronic diarrhoeal disease.
@@ -185,6 +232,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-01 | "18 valid single-ingredient registrations exist." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 18 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

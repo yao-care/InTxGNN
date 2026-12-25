@@ -78,6 +78,31 @@ Mammary Paget disease is usually associated with underlying ductal carcinoma in 
 | [16277886](https://pubmed.ncbi.nlm.nih.gov/16277886/) | 2005 | Case report | Clin Breast Cancer | Paget's disease of the nipple as local recurrence after breast-conservation treatment |
 | [8955252](https://pubmed.ncbi.nlm.nih.gov/8955252/) | 1996 | Case report | Am Surg | Paget's disease of the male breast; review of 32 reported cases |
 
+<!-- review:begin in-lt-20261225-tamoxifen-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tamoxifen is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00999921](https://clinicaltrials.gov/study/NCT00999921) | Effects of Tamoxifen in Premenopausal Women With Benign Breast Disease Not at High-Risk of Developing Breast Cancer | Phase 4 | Completed | 256 | Department of Surgery, Medical College, Kolkata | 2008-01 – 2015-01 |
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05514054](https://clinicaltrials.gov/study/NCT05514054) | A Study of Imlunestrant Versus Standard Endocrine Therapy in Participants With Early Breast Cancer | Phase 3 | Active Not Recruiting | 8000 | Hemato Oncology Clinic · KD Hospital · Medstar Speciality Hospital and 15 more | 2022-10-04 – 2032-03 |
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT00066703](https://clinicaltrials.gov/study/NCT00066703) | Triptorelin With Either Exemestane or Tamoxifen in Treating Premenopausal Women With Hormone-Responsive Breast Cancer | Phase 3 | Completed | 2672 | Tata Memorial Hospital | 2003-11-03 – 2024-10-23 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT01758146](https://clinicaltrials.gov/study/NCT01758146) | Impact of Obesity on the Efficacy of Endocrine Therapy With Aromatase Inhibitors | Phase 3 | Unknown | 412 | Department of Radiotherapy, Post Graduate Institute of Medical Education & Research | 2012-01 – 2020-06 |
+| [NCT00896155](https://clinicaltrials.gov/study/NCT00896155) | Trial of Concurrent Versus Sequential Tamoxifen With Radiotherapy in Breast Cancer Patients | Phase 3 | Unknown | 260 | Tata Memorial Center | 2008-12 – 2013-12 |
+| [NCT04906395](https://clinicaltrials.gov/study/NCT04906395) | Ovarian Suppression Evaluating Subcutaneous Leuprolide Acetate in Breast Cancer | Phase 3 | Active Not Recruiting | 250 | HCG City Cancer Centre · Apollo Hospitals · HCG Cancer Centre and 11 more | 2021-07-01 – 2027-01-30 |
+| [NCT05645536](https://clinicaltrials.gov/study/NCT05645536) | Safety Extension Study for Subjects With HR+, HER2- Breast Cancer for Subjects Who Have Completed the OVELIA Study | Phase 3 | Enrolling By Invitation | 250 | Unique Hospital Multispecialty & Research Institute · SRV AGADI Hospital and Research Centre · Oncoville Cancer Hospital and Research Centre and 5 more | 2022-12-28 – 2030-03 |
+| [NCT00293540](https://clinicaltrials.gov/study/NCT00293540) | Luteal vs Follicular Surgical Oophorectomy and Tamoxifen in Premenopausal Women With Metastatic Hormone Receptor Positive Breast Cancer | Phase 3 | Completed | 249 | Nizam's Institute | 2006-02 – 2015-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-tamoxifen-1 -->
+
 ## India Market Information
 
 The data compiled for this report list oral tablets (strips of 10 tablets, 10 mg and 20 mg strengths); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text is not available for any of them.
@@ -118,6 +143,22 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-tamoxifen-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Tamoxifen the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 20 |
+| Strength (first ingredient only, as recorded) | Tamoxifen (20mg) | 11 |
+| Strength (first ingredient only, as recorded) | Tamoxifen (10mg) | 9 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-tamoxifen-1 -->
 
 ## Cytotoxicity
 
@@ -166,6 +207,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
 | 2026-12-01 | "The data compiled for this report list 20 valid single-ingredient oral tablet registration" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

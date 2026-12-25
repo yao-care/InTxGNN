@@ -69,6 +69,29 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-aflibercept-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Aflibercept is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT05511038](https://clinicaltrials.gov/study/NCT05511038) | A Study to Learn How Safe the Study Drug Intravitreal (Given by an Injection Into the Eye) Aflibercept is in Participants in India With Diabetic Macul… | Phase 4 | Completed | 100 | L.V. Prasad Eye Institute · M & J Western Regional Institute of Ophthalmology · Raghudeep Eye Hospital and 7 more | 2022-08-26 – 2024-04-16 |
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Ahemedabad - 4 · Wadala, Mumbai · Chennai and 11 more | 2008-04 – 2011-08 |
+| [NCT04757636](https://clinicaltrials.gov/study/NCT04757636) | OPT-302 With Aflibercept in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 998 | COAST Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT04480463](https://clinicaltrials.gov/study/NCT04480463) | A Study to Comparing SCD411 and Eylea® in Subjects With Wet Age-related Macular Degeneration (AMD) | Phase 3 | Completed | 576 | SCD Research Site | 2020-08-13 – 2022-09-08 |
+| [NCT00574275](https://clinicaltrials.gov/study/NCT00574275) | Aflibercept Compared to Placebo in Term of Efficacy in Patients Treated With Gemcitabine for Metastatic Pancreatic Cancer | Phase 3 | Terminated | 546 | Sanofi-Aventis Administrative Office | 2007-12 – 2010-11 |
+| [NCT02980874](https://clinicaltrials.gov/study/NCT02980874) | Suprachoroidal Injection of Triamcinolone Acetonide With IVT Aflibercept in Subjects With Macular Edema Following RVO | Phase 3 | Terminated | 460 | M&J Western Regional Institute of Ophthalmology · T.N. Medical College and B.Y.L. Nair Charitable Hospital · Department of Medical Ophthalmology, Retina & Uvea and 3 more | 2017-01-31 – 2018-12-10 |
+| [NCT06683742](https://clinicaltrials.gov/study/NCT06683742) | A 2-year Study of EYP-1901 in Subjects With Wet Age Related Macular Degeneration (wAMD) (LUCIA) Primary Efficacy Will be Determined at Week 56 | Phase 3 | Active Not Recruiting | 400 | Rising Retina Clinic · Netralayam VIP · Shanti Saroj Netralay and 3 more | 2024-11-27 – 2027-03 |
+| [NCT03481660](https://clinicaltrials.gov/study/NCT03481660) | A Study of the Efficacy and Safety of Brolucizumab vs. Aflibercept in Patients With Visual Impairment Due to Diabetic Macular Edema | Phase 3 | Completed | 360 | Novartis Investigative Site | 2018-07-27 – 2021-06-08 |
+| [NCT00327444](https://clinicaltrials.gov/study/NCT00327444) | Study of the Effect of Intravenous AVE0005 (VEGF Trap) in Advanced Ovarian Cancer Patients With Recurrent Symptomatic Malignant Ascites | Phase 2/3 | Completed | 58 | Sanofi-Aventis Administrative Office | 2006-07 – 2009-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-aflibercept-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -88,6 +111,21 @@ Aflibercept is listed in the Indian Medicine Dataset (Eylea 40mg/ml Injection). 
 > **Review correction (2026-12-01)**: Originally stated: "Aflibercept is marketed in India with one valid single-ingredient licence (manufacturer: Bayer Zydus Pharma Pvt Ltd)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201s-aflibercept-1 -->
+
+<!-- review:begin in-lf-20261225-aflibercept-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Aflibercept the data hold 1 product entries; entries not marked as discontinued: 1; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Aflibercept (40mg/ml) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 1 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-aflibercept-1 -->
 
 ## Safety Considerations
 
@@ -118,6 +156,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description is based on general knowledge of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-01 | "Aflibercept is marketed in India with one valid single-ingredient licence (manufacturer: B" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 1 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

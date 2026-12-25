@@ -71,6 +71,31 @@ Currently no related clinical trials registered.
 |------|-----|------|------|---------|
 | [34180023](https://pubmed.ncbi.nlm.nih.gov/34180023/) | 2021 | Cohort | Annals of Hematology | In allogeneic stem cell transplant recipients given rifaximin prophylaxis, use of rifaximin favoured micafungin-resistant Candida infections. This is a harm signal, not a benefit. |
 
+<!-- review:begin in-lt-20261225-rifaximin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Rifaximin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT06538077](https://clinicaltrials.gov/study/NCT06538077) | BCAA vs. Rifaximin in Patients With Cirrhosis for Secondary Prophylaxis of HE | Phase 4 | Recruiting | 336 | PGIMER | 2025-02-01 – 2027-08 |
+| [NCT05297448](https://clinicaltrials.gov/study/NCT05297448) | Evaluation of Rifaximin SSD for Delaying Encephalopathy Decompensation in Patients With Cirrhosis | Phase 3 | Completed | 517 | Bausch Site 352 · Bausch Site 350 · Bausch Site 356 and 3 more | 2022-08-03 – 2026-02-24 |
+| [NCT06058572](https://clinicaltrials.gov/study/NCT06058572) | Effect of Rifaximin on Gut Bacterial Flora Post Stem Cell Transplant in Patients With Acute Leukemia | Phase 2 | Recruiting | 166 | Actrec Tmc | 2024-08-02 – 2027-08-02 |
+| [NCT04302402](https://clinicaltrials.gov/study/NCT04302402) | Multi-dimensional Clinical and Pathophysiological Profiles of Patients With Functional Dyspepsia and Effect of Gut Microbiota Manipulation Using Rifax… | Phase 2 | Unknown | 132 | Department of Critical Care Medicine, SGPGIMS · Sanjay Gandhi Postgraduate Institute of Medical Sciences (SGPGIMS) | 2020-03 – 2023-03 |
+| [NCT06199843](https://clinicaltrials.gov/study/NCT06199843) | Efficacy of Rifaximin vs Norfloxacin for Secondary Prophylaxis of SBP (NORRIF Trial) | N/A | Unknown | 280 | Dr Jaya Benjamin | 2024-01-05 – 2024-12-31 |
+| [NCT01218568](https://clinicaltrials.gov/study/NCT01218568) | Rifaximin Plus Lactulose Versus Lactulose Alone for the Treatment of Hepatic Encephalopathy: a Double Blind Randomized Trial | N/A | Completed | 120 | Institute of Liver & Biliary Sciences (ILBS) | 2010-10 – 2012-10 |
+| [NCT04910815](https://clinicaltrials.gov/study/NCT04910815) | Feasibility of a New Diagnostic Device to Assess Small Intestinal Dysbiosis in Routine Clinical Setting. | N/A | Completed | 110 | Sanjay Gandhi Postgraduate Institute of Medical Sciences | 2021-07-14 – 2025-08-01 |
+| [NCT06743464](https://clinicaltrials.gov/study/NCT06743464) | Effect of Perioperative Oral Rifaximin on Early Graft Dysfunction in Adult Living Donor Liver Transplant | N/A | Unknown | 100 | Insitute of Liver and Biliary Sciences | 2024-12-01 – 2025-12-31 |
+| [NCT06808009](https://clinicaltrials.gov/study/NCT06808009) | Goal Directed Ammonia Lowering Therapy in Hyperammonemic ACLF Patients With no Overt HE to Reduce Major Adverse Liver Related Outcomes (GOAL Trial) | N/A | Not Yet Recruiting | 90 | Institute of Liver & Biliary Sciences (ILBS) | 2025-02-05 – 2026-02-28 |
+| [NCT01676597](https://clinicaltrials.gov/study/NCT01676597) | Efficacy of Pentoxifylline and Rifaximin Combination in Pentoxifylline Refractory Clinical and Subclinical Hepatopulmonary Syndrome | N/A | Unknown | 80 | Institute of Liver and Biliary Sciences | 2012-09 – 2014-09 |
+| [NCT02321371](https://clinicaltrials.gov/study/NCT02321371) | Effect of Goal Directed Ammonia Lowering Therapy in Acute on Chronic Liver Failure Patients With Hepatic Encephalopathy. | N/A | Completed | 73 | Institute of Liver & Biliary Sciences | 2014-10-19 – 2016-01-31 |
+| [NCT02265484](https://clinicaltrials.gov/study/NCT02265484) | To Study the Efficacy of Bromocriptine in Patients With Hepatic/Cirrhosis Related Parkinsonism | N/A | Completed | 50 | Institute of Liver & Biliary Sciences | 2013-11 – 2015-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-rifaximin-1 -->
+
 ## India Market Information
 
 All are oral tablets. The data compiled for this report contains no approved indication text for any of them.
@@ -106,6 +131,23 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-rifaximin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Rifaximin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 20 |
+| Strength (first ingredient only, as recorded) | Rifaximin (400mg) | 10 |
+| Strength (first ingredient only, as recorded) | Rifaximin (200mg) | 6 |
+| Strength (first ingredient only, as recorded) | Rifaximin (550mg) | 4 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-rifaximin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from drug-disease graph edges, not label text): *Clostridium difficile* colitis; perinatal necrotizing enterocolitis.
@@ -134,11 +176,13 @@ The prediction rests on a high model score, but the only supporting literature s
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xifaxan (rifaximin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7afafa63-3236-4212-9589-045db6b01c0b) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

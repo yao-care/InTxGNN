@@ -73,6 +73,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-olanzapine-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Olanzapine is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT03304457](https://clinicaltrials.gov/study/NCT03304457) | Lurasidone Vs Olanzapine on Neurotrophic Biomarkers and Cardiometabolic Parameters in Unmedicated Schizophrenia | Phase 4 | Completed | 100 | AIIMS | 2017-08-25 – 2018-03-25 |
+| [NCT04876521](https://clinicaltrials.gov/study/NCT04876521) | Low Dose Amisulpride Vs Olanzapine-Fluoxetine Combination in Post-Schizophrenic Depression | Phase 4 | Completed | 60 | All India Institute of Medical Sciences | 2019-10-14 – 2021-06-30 |
+| [NCT01149577](https://clinicaltrials.gov/study/NCT01149577) | Effect of Olanzapine on Sleep Electroencephalogram (EEG) in Schizophrenia Patients | Phase 4 | Completed | 25 | Central Institute of Psychiatry | 2007-08 – 2009-04 |
+| [NCT00958568](https://clinicaltrials.gov/study/NCT00958568) | A Study in Relapse Prevention of Treatment-Resistant Depression | Phase 3 | Completed | 892 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-08 – 2012-03 |
+| [NCT00490971](https://clinicaltrials.gov/study/NCT00490971) | A Study to Evaluate the Effectiveness and Safety of Extended-Release (ER) Paliperidone Compared With Placebo in Delaying the Recurrence of Symptoms in… | Phase 3 | Completed | 768 | Bangalore · Calicut · Coimbatore and 4 more | 2006-05 – 2010-04 |
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Ahmedabad · Bangalore · Chennai and 7 more | 2006-11 – 2009-04 |
+| [NCT00615433](https://clinicaltrials.gov/study/NCT00615433) | Lurasidone HCl A Phase 3 Study of Patients With Acute Schizophrenia | Phase 3 | Completed | 478 | Vijayawada Institute of Mental Health and Neurosciences · Government Hospital for Mental Care · Hospital for Mental Health - Dept of Psychiatry and 11 more | 2008-01 – 2010-01 |
+| [NCT03219710](https://clinicaltrials.gov/study/NCT03219710) | "Olanzapine for Prevention of Chemotherapy Induced Nausea and Vomiting in Children and Adolescents Receiving Highly Emetogenic Chemotherapy (HEC)" | Phase 3 | Completed | 240 | Dr Bra Irch, Aiims, New Delhi | 2017-07-01 – 2019-07-31 |
+| [NCT00259870](https://clinicaltrials.gov/study/NCT00259870) | SB-773812 Administered In Adults With Schizophrenia | Phase 2 | Completed | 338 | GSK Investigational Site | 2005-09 – 2007-08 |
+| [NCT00483964](https://clinicaltrials.gov/study/NCT00483964) | A Safety and Efficacy Study of Bacopa Monnieri and Nardostachys Jatamansi to Treat Schizophrenia | Phase 2 | Completed | 200 | Q.Mundewadi Ayurvedic Research & Charitable Trust | 2005-09 – 2007-09 |
+| [NCT03118986](https://clinicaltrials.gov/study/NCT03118986) | RCT of Olanzapine for Control of CIV in Children Receiving Highly Emetogenic Chemotherapy | Phase 2 | Completed | 161 | All India Institute of Medical Sciences | 2017-08-10 – 2026-06-12 |
+| [NCT00534183](https://clinicaltrials.gov/study/NCT00534183) | Metabolic Profile and Anthropometric Changes in Schizophrenia | N/A | Completed | 2006 | Central Institute of Psychiatry | 2006-06 – 2006-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 18 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-olanzapine-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is blank in the data compiled for this report.
@@ -116,6 +141,28 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 All registered products are oral tablets.
 
+<!-- review:begin in-lf-20261225-olanzapine-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Olanzapine the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 16 |
+| Pack and dosage form | strip of 10 tablet md | 3 |
+| Pack and dosage form | strip of 30 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Olanzapine (5mg) | 6 |
+| Strength (first ingredient only, as recorded) | Olanzapine (20mg) | 5 |
+| Strength (first ingredient only, as recorded) | Olanzapine (10mg) | 4 |
+| Strength (first ingredient only, as recorded) | Olanzapine (15mg) | 2 |
+| Strength (first ingredient only, as recorded) | Olanzapine (2.5mg) | 2 |
+| Strength (first ingredient only, as recorded) | Olanzapine (7.5mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-olanzapine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for label safety information.
@@ -158,6 +205,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
 | 2026-12-01 | "Twenty valid single-ingredient registrations are on record (no cancelled licences)." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -105,6 +105,29 @@ No clinical trials are registered for heart fibrosarcoma. The trials below were 
 
 ---
 
+<!-- review:begin in-lt-20261225-imatinib-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Imatinib is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Apollo Main Hospital · Apollo First Med Hospital · Apollo Vanagaram Hospital and 1 more | 2016-04-11 – 2029-02 |
+| [NCT07585266](https://clinicaltrials.gov/study/NCT07585266) | A Study to Investigate Velzatinib Compared With Imatinib in Adult Participants With Previously Untreated Metastatic and/or Unresectable Gastrointestin… | Phase 3 | Recruiting | 800 | GSK Investigational Site | 2026-07-27 – 2032-09-28 |
+| [NCT00481247](https://clinicaltrials.gov/study/NCT00481247) | A Phase III Study of Dasatinib vs Imatinib in Patients With Newly Diagnosed Chronic Phase Chronic Myeloid Leukemia | Phase 3 | Completed | 547 | Local Institution | 2007-09 – 2015-12 |
+| [NCT00574873](https://clinicaltrials.gov/study/NCT00574873) | Compare Bosutinib To Imatinib In Subjects With Newly Diagnosed Chronic Phase Philadelphia Chromosome Positive CML | Phase 3 | Completed | 502 | Tata Memorial Center, Tata Memorial Hospital · Advanced Centre for Treatment, Research and Education in Cancer · Jehangir Clinical Development Centre, and 2 more | 2008-02-05 – 2015-05-27 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT00802841](https://clinicaltrials.gov/study/NCT00802841) | Randomized Phase Lll Study of Imatinib Dose Optimization vs Nilotinib in CML Patients With Suboptimal Response to Imatinib | Phase 3 | Completed | 191 | Novartis Investigative Site | 2009-05 – 2014-07 |
+| [NCT02103322](https://clinicaltrials.gov/study/NCT02103322) | Comparative Bioequivalence Study in Adult Patients Suffering From Chronic Myeloid Leukemia & Gastrointestinal Stromal Tumor Under Fed Conditions | Phase 2/3 | Completed | 48 | Kailash Cancer Hospital & Research Centre · Srinivasam Cancer Care Hospitals India Pvt. · Karnataka Caner Hospital and 2 more | 2014-02 – 2014-06 |
+| [NCT01172548](https://clinicaltrials.gov/study/NCT01172548) | Safety and Efficacy Evaluation of Two Year Imatinib Treatment in Adjuvant Gastrointestinal Stromal Tumor (GIST) | Phase 2 | Completed | 132 | Novartis Investigative Site | 2008-08 – 2014-03 |
+| [NCT04953052](https://clinicaltrials.gov/study/NCT04953052) | A Randomized Study to Investigate the Effect of Intravenous Imatinib on the Amount of Oxygen in the Lungs and Blood of Adults With COVID-19 Needing Me… | Phase 2 | Withdrawn | 0 | Sir Sayajirao General Hospital (SSG Hospital), Medical College Baroda, Jail Road Indira Avenue)Anandpura · St George's Hospital, P D Mello Road, Fort Road, CST Terminal, · Government Medical College and Hospital and 5 more | 2021-10-14 – 2022-11-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-imatinib-1 -->
+
 ## India Market Information
 
 Imatinib is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not recorded in the licence data.
@@ -149,6 +172,25 @@ Only part of the licence list is held in the data; the list may be incomplete.
 All products are oral (tablets or capsules).
 
 ---
+
+<!-- review:begin in-lf-20261225-imatinib-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Imatinib the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 17 |
+| Pack and dosage form | bottle of 10 capsules | 1 |
+| Pack and dosage form | strip of 10 capsules | 1 |
+| Pack and dosage form | bottle of 60 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Imatinib mesylate (400mg) | 11 |
+| Strength (first ingredient only, as recorded) | Imatinib mesylate (100mg) | 9 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-imatinib-1 -->
 
 ## Cytotoxicity
 
@@ -195,6 +237,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
 | 2026-12-01 | "Imatinib is marketed in India with 20 valid single-ingredient registrations." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

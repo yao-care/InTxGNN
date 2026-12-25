@@ -67,6 +67,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-risperidone-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Risperidone is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00061802](https://clinicaltrials.gov/study/NCT00061802) | Efficacy and Safety of Two Atypical Antipsychotics vs. Placebo in Patients With an Acute Exacerbation of Either Schizophrenia or Schizoaffective Disor… | Phase 4 | Completed | 225 | Chhatrapati Sambhajinagar · New Delhi · Orange and 1 more | 2003-06 – 2004-02 |
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Ahmedabad · Calicut · Chhatrapati Sambhajinagar and 6 more | 2009-06 – 2010-03 |
+| [NCT03075657](https://clinicaltrials.gov/study/NCT03075657) | Study of add-on Ramelteon Therapy on Sleep and Circadian Rhythm Disruption in Patients With Schizophrenia | Phase 4 | Completed | 120 | All India Institute of Medical Sciences (AIIMS) | 2017-05-01 – 2018-08-31 |
+| [NCT06236451](https://clinicaltrials.gov/study/NCT06236451) | Atypical Antipsychotic-induced Mitochondrial Dysfunction in Patients With Schizophrenia | Phase 4 | Completed | 60 | All India Institute of Medical Sciences (AIIMS) | 2024-04-05 – 2025-11-12 |
+| [NCT00893256](https://clinicaltrials.gov/study/NCT00893256) | Effect of Add-on Citalopram to Risperidone on Negative Symptoms in Schizophrenia | Phase 4 | Completed | 48 | National Institute of Mental Health and Neurosciences (NIMHANS) | 2004-12 – 2007-09 |
+| [NCT00589914](https://clinicaltrials.gov/study/NCT00589914) | Comparison of Paliperidone Palmitate and RISPERDAL CONSTA in Patients With Schizophrenia | Phase 3 | Completed | 1221 | Bangalore · Chandigarh · Chhatrapati Sambhajinagar and 3 more | 2007-03 – 2009-06 |
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Ahmedabad · Bangalore · Chennai and 7 more | 2006-11 – 2009-04 |
+| [NCT00132678](https://clinicaltrials.gov/study/NCT00132678) | A Study of the Safety and Efficacy of Injectable Risperidone in the Prevention of Bipolar Mood Episodes | Phase 3 | Completed | 559 | Bangalore · Hyderabad · Manipal | 2005-02 – 2007-12 |
+| [NCT01363349](https://clinicaltrials.gov/study/NCT01363349) | Phase IIb-III Study of BL-1020 Small Molecule for Schizophrenia | Phase 2/3 | Terminated | 269 | Department of Psychiatry, Sheath VS General Hospital, Sheath KM School of Post Graduate Medicine & Research · Spandana Nursing Home · KHM Hospital and 15 more | 2011-05 – 2013-04 |
+| [NCT00694707](https://clinicaltrials.gov/study/NCT00694707) | Safety and Efficacy of Cariprazine (RGH-188) in the Acute Exacerbation of Schizophrenia | Phase 2 | Completed | 732 | Forest Investigative Site | 2008-06-30 – 2009-08-31 |
+| [NCT00534183](https://clinicaltrials.gov/study/NCT00534183) | Metabolic Profile and Anthropometric Changes in Schizophrenia | N/A | Completed | 2006 | Central Institute of Psychiatry | 2006-06 – 2006-12 |
+| [NCT00698022](https://clinicaltrials.gov/study/NCT00698022) | A 4-week Study of Mifepristone in the Prevention of Risperidone-induced Weight Gain in Healthy Male Volunteers | Phase 1 | Completed | 76 | Dhirubhai Ambani Life Sciences Centre | 2008-11 – 2009-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 16 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-risperidone-1 -->
+
 ## India Market Information
 
 Risperidone is currently marketed in India. The list may be partial; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records carry no indication text.
@@ -108,6 +133,26 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-risperidone-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Risperidone the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 15 |
+| Pack and dosage form | strip of 10 tablet md | 4 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Risperidone (3mg) | 7 |
+| Strength (first ingredient only, as recorded) | Risperidone (4mg) | 6 |
+| Strength (first ingredient only, as recorded) | Risperidone (2mg) | 5 |
+| Strength (first ingredient only, as recorded) | Risperidone (1mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-risperidone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 362 interactions are recorded. Major-level interactions include **bupropion** and **morphine**. Many moderate-level interactions are also listed, including acarbose, metformin, famotidine, epinephrine, hydrocortisone, amphotericin B, atropine and loperamide.
@@ -136,6 +181,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,29 @@ Currently no related clinical trials registered for this indication.
 | [39133776](https://pubmed.ncbi.nlm.nih.gov/39133776/) | 2024 | Preclinical (in vitro) | Am J Physiol Regul Integr Comp Physiol | Tests angiotensin release from brain slices; indirect relevance |
 | [26502369](https://pubmed.ncbi.nlm.nih.gov/26502369/) | 2016 | Preclinical (mechanistic) | Transplantation | Calcineurin inhibitors upregulate local renal renin and VEGF; indirect relevance |
 
+<!-- review:begin in-lt-20261225-aliskiren-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Aliskiren is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00631917](https://clinicaltrials.gov/study/NCT00631917) | A Study Evaluating the Gastrointestinal (GI) Safety and Tolerability of Aliskiren Compared to Ramipril in Essential Hypertension | Phase 4 | Completed | 774 | Investigative Site | 2008-02 – 2009-09 |
+| [NCT00549757](https://clinicaltrials.gov/study/NCT00549757) | Aliskiren Trial in Type 2 Diabetes Using Cardiovascular and Renal Disease Endpoints (Core and Extension Phases) | Phase 3 | Terminated | 8606 | Novartis Investigative Site | 2007-10 – 2013-02 |
+| [NCT00853658](https://clinicaltrials.gov/study/NCT00853658) | Efficacy and Safety of Aliskiren and Aliskiren/Enalapril Combination on Morbidity-mortality in Patients With Chronic Heart Failure | Phase 3 | Completed | 7064 | Novartis Investigative Site | 2009-03 – 2015-10 |
+| [NCT01259297](https://clinicaltrials.gov/study/NCT01259297) | A Randomized Controlled Trial of Aliskiren in the Prevention of Major Cardiovascular Events in Elderly People | Phase 3 | Terminated | 2336 | Novartis Investigative Site | 2011-01 – 2012-11 |
+| [NCT00894387](https://clinicaltrials.gov/study/NCT00894387) | Six Months Efficacy and Safety of Aliskiren Therapy on Top of Standard Therapy, on Morbidity and Mortality in Patients With Acute Decompensated Heart… | Phase 3 | Completed | 1639 | Novartis Investigative Site | 2009-05 – 2012-08 |
+| [NCT00529451](https://clinicaltrials.gov/study/NCT00529451) | Safety and Efficacy of Aliskiren 300 mg, 150 mg and 75 mg in Patients With Essential Hypertension Compared to Ramipril 5 mg | Phase 3 | Completed | 1613 | Novartis Investigative Sites | 2007-09 – 2008-07 |
+| [NCT00414609](https://clinicaltrials.gov/study/NCT00414609) | Safety and Efficacy of Aliskiren in Post Myocardial Infarction Patients (ASPIRE) | Phase 3 | Completed | 820 | Novartis Healthcare Private Limited | 2006-12 – 2011-07 |
+| [NCT00777946](https://clinicaltrials.gov/study/NCT00777946) | Study to Evaluate the Efficacy and Safety of Combination Aliskiren/Amlodipine in Patients Not Adequately Responding to Aliskiren Alone | Phase 3 | Completed | 818 | Investigative Site | 2008-10 – 2009-05 |
+| [NCT00402103](https://clinicaltrials.gov/study/NCT00402103) | An Assessment of Long Term Safety of the Combination of Aliskiren / Amlodipine in Patients With High Blood Pressure | Phase 3 | Completed | 556 | Investigative Site | 2006-11 – 2008-04 |
+| [NCT00933920](https://clinicaltrials.gov/study/NCT00933920) | Effect of Light Meal on Pharmacokinetic and Pharmacodynamics of Aliskiren in Patients With Mild to Moderate Hypertension | Phase 1 | Completed | 124 | Novartis Investigator Site · Novartis Investigative Site | 2009-06 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-aliskiren-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +120,22 @@ In the Indian Medicine Dataset, aliskiren is recorded as oral tablets (Rasilez).
 > **Review correction (2026-12-01)**: Originally stated: "Both licences are valid single-ingredient products from Novartis India Ltd (oral tablets)." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201s-aliskiren-1 -->
+
+<!-- review:begin in-lf-20261225-aliskiren-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Aliskiren the data hold 2 product entries; entries not marked as discontinued: 2; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 7 Tablet FC | 2 |
+| Strength (first ingredient only, as recorded) | Aliskiren (300mg) | 1 |
+| Strength (first ingredient only, as recorded) | Aliskiren (150mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 2 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-aliskiren-1 -->
 
 ## Safety Considerations
 
@@ -153,6 +192,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description reflects the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: aliskiren prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3fd2503-25ef-4660-a29a-f62c491e28fb) |
 | 2026-12-01 | "Both licences are valid single-ingredient products from Novartis India Ltd (oral tablets)." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 2 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

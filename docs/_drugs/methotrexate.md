@@ -141,6 +141,31 @@ Note that several papers describe methotrexate as a cause of lymphoproliferative
 
 ---
 
+<!-- review:begin in-lt-20261225-methotrexate-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Methotrexate is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Bangalore · Hyderabaad · New Delhi | 2007-06 – 2009-03 |
+| [NCT02644499](https://clinicaltrials.gov/study/NCT02644499) | Comparison of Combination Disease Modifying Antirheumatic Drugs With Methotrexate Therapy in Early Rheumatoid Arthritis | Phase 4 | Completed | 186 | Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER) | 2015-12-31 – 2017-09-15 |
+| [NCT01187264](https://clinicaltrials.gov/study/NCT01187264) | Dose Ranging Study to Compare the Efficacy and Safety of Methotrexate in Plaque Type Psoriasis | Phase 4 | Completed | 100 | Postgraduate Institute of Medical Education and Research | 2008-08 – 2009-09 |
+| [NCT01404429](https://clinicaltrials.gov/study/NCT01404429) | Study of Two Different Starting Doses of Methotrexate When Starting Treatment in Rheumatoid Arthritis | Phase 4 | Completed | 100 | New OPD Block, Rheumatology Clinic, Level 3 | 2011-05 – 2012-07 |
+| [NCT06260904](https://clinicaltrials.gov/study/NCT06260904) | Efficacy and Safety of add-on Apremilast Versus add-on Methotrexate in Patients With Oral Lichen Planus | Phase 4 | Completed | 64 | AIIMS Bhubaneswar | 2024-01-26 – 2025-10-30 |
+| [NCT05984381](https://clinicaltrials.gov/study/NCT05984381) | Efficacy and Safety of add-on Dapsone Versus add-on Methotrexate in Patients With Bullous Pemphigoid | Phase 4 | Completed | 62 | AIIMS Bhubaneswar | 2023-08-01 – 2025-04-01 |
+| [NCT02248792](https://clinicaltrials.gov/study/NCT02248792) | Quality of Life of Patients With Psoriasis Treated With Methotrexate: Prospective, Randomized, Double-blind, Parallel Group Study. | Phase 4 | Unknown | 50 | Narayana Med College and Hospital | 2013-11 |
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 356015 · Investigational Site Number 356007 · Investigational Site Number 356003 and 9 more | 2010-03 – 2013-10 |
+| [NCT01198002](https://clinicaltrials.gov/study/NCT01198002) | A Rheumatoid Arthritis Study in Participants on a Background Treatment of Methotrexate | Phase 3 | Terminated | 1041 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2014-01 |
+| [NCT00264537](https://clinicaltrials.gov/study/NCT00264537) | A Study of the Safety and Efficacy of Golimumab in Subjects With Rheumatoid Arthritis That Are Methotrexate-naive | Phase 3 | Completed | 637 | Bangalore · Lucknow Gpo · Secunderabad | 2005-12 – 2012-06 |
+| [NCT01711359](https://clinicaltrials.gov/study/NCT01711359) | A Study in Participants With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 588 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-11 – 2015-08 |
+| [NCT00206219](https://clinicaltrials.gov/study/NCT00206219) | Head and Neck Phase III Iressa Versus Methotrexate Refractory: Iressa Versus Methotrexate (IMEX) | Phase 3 | Completed | 477 | Research Site | 2003-11 – 2007-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 28 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-methotrexate-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved-indication text is not available in the data compiled for this report.
@@ -185,6 +210,30 @@ Only part of the licence list is held in the data; the list may be incomplete.
 Both oral tablets (2.5–15 mg) and injectables (15 mg to 1000 mg vials) are marketed, which covers low-dose and high-dose use.
 
 ---
+
+<!-- review:begin in-lf-20261225-methotrexate-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Methotrexate the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 16 |
+| Pack and dosage form | strip of 4 tablets | 1 |
+| Pack and dosage form | vial of 5 ml Injection | 1 |
+| Pack and dosage form | vial of 1 ml Injection | 1 |
+| Pack and dosage form | vial of 10 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Methotrexate (7.5mg) | 5 |
+| Strength (first ingredient only, as recorded) | Methotrexate (2.5mg) | 5 |
+| Strength (first ingredient only, as recorded) | Methotrexate (15mg) | 5 |
+| Strength (first ingredient only, as recorded) | Methotrexate (5mg) | 3 |
+| Strength (first ingredient only, as recorded) | Methotrexate (500mg) | 1 |
+| Strength (first ingredient only, as recorded) | Methotrexate (1000mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-methotrexate-1 -->
 
 ## Cytotoxicity
 
@@ -233,6 +282,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-12-01 | "There are 20 valid licenses, all for single-ingredient products." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

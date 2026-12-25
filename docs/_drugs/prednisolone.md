@@ -81,6 +81,31 @@ Currently no related clinical trials registered.
 | [41243342](https://pubmed.ncbi.nlm.nih.gov/41243342/) | 2025 | Case report | J Dermatol Treat | Durable remission with dexamethasone oral mini-pulse when JAK inhibitors were unsuitable |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Mechanistic study | J Cosmet Dermatol | Changes in TNF-α levels as a possible mechanism of oral pulse steroids |
 
+<!-- review:begin in-lt-20261225-prednisolone-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Prednisolone is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT06676384](https://clinicaltrials.gov/study/NCT06676384) | Which of the Commonly Available and Approved Drugs in Addition to Standard of Care Can Significantly Improve the Slope of Estimated Glomerular Filtrat… | Phase 4 | Recruiting | 585 | Muljibhai Patel Urological Hospital · JSS Medical College · Kasturba Medical College, Manipal and 9 more | 2025-02-15 – 2029-08 |
+| [NCT02644499](https://clinicaltrials.gov/study/NCT02644499) | Comparison of Combination Disease Modifying Antirheumatic Drugs With Methotrexate Therapy in Early Rheumatoid Arthritis | Phase 4 | Completed | 186 | Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER) | 2015-12-31 – 2017-09-15 |
+| [NCT05626387](https://clinicaltrials.gov/study/NCT05626387) | An RCT of Mycophenolate Mofetil (MMF) in Fibrotic Hypersensitivity Pneumonitis | Phase 4 | Active Not Recruiting | 144 | Postgraduate Institute of Medical Education and Research · Yashoda Hospitals Hyderabad · Rajasthan Hospital Jaipur and 6 more | 2022-11-23 – 2026-10-23 |
+| [NCT06654934](https://clinicaltrials.gov/study/NCT06654934) | Prednisolone for 12 Versus 6 Months to Treat Pulmonary Sarcoidosis | Phase 4 | Not Yet Recruiting | 100 | Post Graduate Institute of Medical Education and Research | 2024-11 – 2026-12 |
+| [NCT03265405](https://clinicaltrials.gov/study/NCT03265405) | Efficacy and Safety of Two Glucocorticoid Regimens in the Treatment of Sarcoidosis | Phase 4 | Completed | 86 | Postgraduate Institute of Medical Education and Research | 2017-04-01 – 2022-10-31 |
+| [NCT02645565](https://clinicaltrials.gov/study/NCT02645565) | Comparison of Low Dose Versus High Dose Cyclophosphamide as Induction Therapy in the Treatment of Lupus Nephritis | Phase 4 | Completed | 75 | Department of Clinical Immunology , Jawaharlal Institute of Post graduate Medical Educationa and Research | 2015-12 – 2016-12 |
+| [NCT06260904](https://clinicaltrials.gov/study/NCT06260904) | Efficacy and Safety of add-on Apremilast Versus add-on Methotrexate in Patients With Oral Lichen Planus | Phase 4 | Completed | 64 | AIIMS Bhubaneswar | 2024-01-26 – 2025-10-30 |
+| [NCT05984381](https://clinicaltrials.gov/study/NCT05984381) | Efficacy and Safety of add-on Dapsone Versus add-on Methotrexate in Patients With Bullous Pemphigoid | Phase 4 | Completed | 62 | AIIMS Bhubaneswar | 2023-08-01 – 2025-04-01 |
+| [NCT02115997](https://clinicaltrials.gov/study/NCT02115997) | A Study Evaluating the Safety and Efficacy of Rituximab in Combination With Glucocorticoids in Participants With Wegener's Granulomatosis or Microscop… | Phase 4 | Completed | 30 | Yashoda Hospital · MULJIBHAI PATEL UROLOGICAL HOSPITAL; Nephrology · Medanta-The Medicity and 7 more | 2015-07-06 – 2022-06-07 |
+| [NCT02074137](https://clinicaltrials.gov/study/NCT02074137) | Evaluation of Safety of Cabazitaxel (Jevtana) in Patients With Metastatic Hormone Refractory Prostate Cancer | Phase 4 | Completed | 10 | Investigational Site Number 356005 · Investigational Site Number 356003 · Investigational Site Number 356002 | 2014-07 – 2016-03 |
+| [NCT01939691](https://clinicaltrials.gov/study/NCT01939691) | Macular Edema Nepafenac vs. Difluprednate Uveitis Trial | Phase 4 | Terminated | 9 | Aravind Eye Hospital | 2018-09-12 – 2020-03-31 |
+| [NCT06952803](https://clinicaltrials.gov/study/NCT06952803) | A Study of Metastases Free Survival With Saruparib vs Placebo Added to a Standard RT/ADT in Men With High-risk Prostate Cancer With a BRCA Mutation | Phase 3 | Active Not Recruiting | 700 | Research Site | 2025-08-06 – 2036-04-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 37 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-prednisolone-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -122,6 +147,30 @@ The recorded products are mostly oral tablets, plus eye and ear/other drops. The
 
 <!-- review:end in-lic-20261201p-prednisolone-1 -->
 
+<!-- review:begin in-lf-20261225-prednisolone-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Prednisolone the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 15 |
+| Pack and dosage form | packet of 10 ml Drop | 1 |
+| Pack and dosage form | strip of 10 tablet dt | 1 |
+| Pack and dosage form | strip of 20 tablets | 1 |
+| Pack and dosage form | bottle of 5 ml Eye Drop | 1 |
+| Pack and dosage form | packet of 5 ml Eye Drop | 1 |
+| Strength (first ingredient only, as recorded) | Prednisolone (5mg) | 9 |
+| Strength (first ingredient only, as recorded) | Prednisolone (10mg) | 6 |
+| Strength (first ingredient only, as recorded) | Prednisolone (NA) | 2 |
+| Strength (first ingredient only, as recorded) | Prednisolone (30mg) | 2 |
+| Strength (first ingredient only, as recorded) | Prednisolone (4mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-prednisolone-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The data compiled for this report list 753 interacting drugs. Examples:
@@ -157,6 +206,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-01 | "There are 20 valid single-ingredient licences in total, mostly oral tablets, plus eye and " → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,30 @@ The link to the predicted condition is indirect. Respiratory malformation is a s
 | [20703071](https://pubmed.ncbi.nlm.nih.gov/20703071/) | 2010 | Case report | Arerugi | Primary ciliary dyskinesia in a patient previously treated as asthma. |
 | [37327273](https://pubmed.ncbi.nlm.nih.gov/37327273/) | 2023 | Case report | Medicine | Pulmonary aspergillosis treated with omalizumab. |
 
+<!-- review:begin in-lt-20261225-salmeterol-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Salmeterol is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02516592](https://clinicaltrials.gov/study/NCT02516592) | Assessment of Switching From Salmeterol/Fluticasone to Indacaterol/Glycopyrronium in a symtomaticCOPD Patient Cohort | Phase 4 | Completed | 500 | Novartis Investigative Site | 2015-10-13 – 2017-05-04 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT02571777](https://clinicaltrials.gov/study/NCT02571777) | Study to Compare the Efficacy and Safety of QVM149 With QMF149 in Patients With Asthma | Phase 3 | Completed | 3092 | Novartis Investigative Site | 2015-12-08 – 2019-06-14 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT03158311](https://clinicaltrials.gov/study/NCT03158311) | Study to Compare QVM149 and Free Triple Combination of Salmeterol/Fluticasone + Tiotropium | Phase 3 | Completed | 1426 | Novartis Investigative Site | 2018-02-05 – 2019-07-19 |
+| [NCT00821093](https://clinicaltrials.gov/study/NCT00821093) | Safety and Efficacy of Indacaterol Once Daily Versus Salmeterol Twice Daily in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 1123 | Novartis Investigator Site | 2009-01 – 2009-10 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.91008 Boehringer Ingelheim Investigational Site · 205.418.91005 Boehringer Ingelheim Investigational Site · 205.418.91004 Boehringer Ingelheim Investigational Site and 6 more | 2010-08 – 2012-11 |
+| [NCT01172821](https://clinicaltrials.gov/study/NCT01172821) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1032 | 205.419.91057 Boehringer Ingelheim Investigational Site · 205.419.91056 Boehringer Ingelheim Investigational Site · 205.419.91055 Boehringer Ingelheim Investigational Site and 5 more | 2010-08 – 2012-11 |
+| [NCT00567996](https://clinicaltrials.gov/study/NCT00567996) | Efficacy and Safety of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) Using Salmeterol as Active Control | Phase 3 | Completed | 1002 | Novartis Investigator Site | 2007-11 |
+| [NCT01860066](https://clinicaltrials.gov/study/NCT01860066) | A 12 Week Study of QVA149 Compared to Fluticasone/Salmeterol (Advair) for Treatment of COPD | Phase 3 | Withdrawn | 0 | Novartis Investigative Site | 2013-12 – 2014-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 11 trials found, 11 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-salmeterol-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -113,6 +137,30 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 The data list 20 valid licences, and the records may be partial.
 
+<!-- review:begin in-lf-20261225-salmeterol-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Salmeterol the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 30 capsules | 5 |
+| Pack and dosage form | packet of 120 MDI Inhaler | 3 |
+| Pack and dosage form | box of 120 MDI Inhaler | 2 |
+| Pack and dosage form | packet of 120 MDI Transhaler | 2 |
+| Pack and dosage form | box of 30 capsules | 1 |
+| Pack and dosage form | bottle of 30 instacaps | 1 |
+| Pack and dosage form | packet of 30 rotacaps | 1 |
+| Pack and dosage form | bottle of 30 capsules | 1 |
+| Pack and dosage form | Other items: 4 | 4 |
+| Strength (first ingredient only, as recorded) | Salmeterol (50mcg) | 11 |
+| Strength (first ingredient only, as recorded) | Salmeterol (25mcg) | 9 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-salmeterol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the data compiled for this report; please refer to the package insert.
@@ -139,11 +187,13 @@ No retrieved trial or publication directly studies respiratory malformation, so 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 11 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

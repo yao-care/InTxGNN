@@ -83,6 +83,31 @@ Currently no related clinical trials registered for atopic eczema.
 | [19571596](https://pubmed.ncbi.nlm.nih.gov/19571596/) | 2009 | Review | Neuroimmunomodulation | Reviews adrenal suppression with intranasal corticosteroids in allergic rhinitis, which often coexists with asthma and atopic dermatitis. This is a safety topic and does not test the drug in eczema |
 | [40066386](https://pubmed.ncbi.nlm.nih.gov/40066386/) | 2025 | Case report | Indian J Otolaryngol Head Neck Surg | Allergen immunotherapy in a patient with autoimmune disease. It does not test fluticasone furoate in eczema |
 
+<!-- review:begin in-lt-20261225-fluticasone_furoate-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Fluticasone Furoate is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02516592](https://clinicaltrials.gov/study/NCT02516592) | Assessment of Switching From Salmeterol/Fluticasone to Indacaterol/Glycopyrronium in a symtomaticCOPD Patient Cohort | Phase 4 | Completed | 500 | Novartis Investigative Site | 2015-10-13 – 2017-05-04 |
+| [NCT00542880](https://clinicaltrials.gov/study/NCT00542880) | Evaluation of Onset of Effect in Patients With Severe Chronic Obstructive Pulmonary Disease (COPD) Treated With Symbicort® Compared to Seretide® | Phase 4 | Completed | 442 | Research Site | 2007-09 – 2008-08 |
+| [NCT01313676](https://clinicaltrials.gov/study/NCT01313676) | Study to Evaluate the Effect of Fluticasone Furoate/Vilanterol on Survival in Subjects With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 16568 | GSK Investigational Site | 2011-01-25 – 2015-07-15 |
+| [NCT02571777](https://clinicaltrials.gov/study/NCT02571777) | Study to Compare the Efficacy and Safety of QVM149 With QMF149 in Patients With Asthma | Phase 3 | Completed | 3092 | Novartis Investigative Site | 2015-12-08 – 2019-06-14 |
+| [NCT02554786](https://clinicaltrials.gov/study/NCT02554786) | A Multicenter Randomized 52 Week Treatment Double-blind, Triple Dummy Parallel Group Study to Assess the Efficacy and Safety of QMF149 Compared to Mom… | Phase 3 | Completed | 2216 | Novartis Investigative Site | 2015-12-29 – 2019-06-28 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT03158311](https://clinicaltrials.gov/study/NCT03158311) | Study to Compare QVM149 and Free Triple Combination of Salmeterol/Fluticasone + Tiotropium | Phase 3 | Completed | 1426 | Novartis Investigative Site | 2018-02-05 – 2019-07-19 |
+| [NCT05363202](https://clinicaltrials.gov/study/NCT05363202) | To Study Generic Fluticasone Propionate Inhalation Aerosol for the Treatment of Bronchial Asthma | Phase 3 | Unknown | 790 | Investigational Site 9 · Investigational Site 2 · Investigational Site 6 and 8 more | 2022-04-15 – 2024-08-30 |
+| [NCT01511367](https://clinicaltrials.gov/study/NCT01511367) | Comparison of Flutiform, Fluticasone and Seretide in Treatment of Moderate to Severe Asthma in Paediatric Patients | Phase 3 | Completed | 498 | New Dehli | 2012-03 – 2013-11 |
+| [NCT01860066](https://clinicaltrials.gov/study/NCT01860066) | A 12 Week Study of QVA149 Compared to Fluticasone/Salmeterol (Advair) for Treatment of COPD | Phase 3 | Withdrawn | 0 | Novartis Investigative Site | 2013-12 – 2014-09 |
+| [NCT01836471](https://clinicaltrials.gov/study/NCT01836471) | A Study to Assess the Effect of QAW039 in Non-atopic Asthmatic Patients | Phase 2 | Completed | 345 | Novartis Investigative Site | 2013-05 – 2016-02 |
+| [NCT00814216](https://clinicaltrials.gov/study/NCT00814216) | Efficacy, Safety and Pharmacokinetics of QAV680 in Asthma Patients | Phase 2 | Completed | 37 | Novartis Investigative Site | 2008-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-fluticasone_furoate-1 -->
+
 ## India Market Information
 
 The recorded products are nasal sprays; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report do not include approved indication text.
@@ -130,6 +155,31 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-fluticasone_furoate-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Fluticasone Furoate the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 120 MDI Nasal Spray | 6 |
+| Pack and dosage form | bottle of 6 gm Nasal Spray | 5 |
+| Pack and dosage form | bottle of 10 ml Nasal Spray | 2 |
+| Pack and dosage form | bottle of 1 Nasal Spray | 1 |
+| Pack and dosage form | pump bottle of 120 MDI Nasal Spray | 1 |
+| Pack and dosage form | packet of 7 ml Nasal Spray | 1 |
+| Pack and dosage form | bottle of 100 MDI Nasal Spray | 1 |
+| Pack and dosage form | pump bottle of 70 MDI Nasal Spray | 1 |
+| Pack and dosage form | Other items: 2 | 2 |
+| Strength (first ingredient only, as recorded) | Fluticasone Furoate (27.5mcg) | 17 |
+| Strength (first ingredient only, as recorded) | Fluticasone Furoate (50mcg) | 2 |
+| Strength (first ingredient only, as recorded) | Fluticasone Furoate (27.50mcg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-fluticasone_furoate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text)**: measles, herpes simplex virus keratitis, adrenocortical insufficiency, Addison disease, varicella zoster infection, fungal infectious disease, dermatophytosis, pulmonary tuberculosis, ocular hypertension, glaucoma, parasitic infection, infectious disease, lower respiratory tract disease, paranasal sinus disease, nasal cavity disease, upper respiratory tract disease, adrenal gland hyperfunction, Cushing syndrome.
@@ -162,6 +212,8 @@ Below is the review log for this page: statements checked against the Indian med
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluticasone Furoate Ellipta (fluticasone furoate) prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3e797fc-2636-49a0-b89e-5246b18ee440) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "none are cancelled." → points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

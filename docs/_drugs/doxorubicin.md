@@ -94,6 +94,31 @@ Most of these trials test doxorubicin as part of a multi-drug regimen, so they s
 | [1833556](https://pubmed.ncbi.nlm.nih.gov/1833556/) | 1991 | Dose-intensity analysis | J Natl Cancer Inst | Influence of doxorubicin dose intensity on response and outcome in osteogenic and Ewing sarcoma |
 | [30231396](https://pubmed.ncbi.nlm.nih.gov/30231396/) | 2018 | Review | ASCO Educ Book | Anthracyclines form the backbone of childhood Ewing sarcoma regimens; cardiotoxicity can be predicted and prevented |
 
+<!-- review:begin in-lt-20261225-doxorubicin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Doxorubicin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT06831370](https://clinicaltrials.gov/study/NCT06831370) | A Study of Brentuximab Vedotin With Doxorubicin, Vinblastine and Dacarbazine in Adults With Hodgkin Lymphoma in India | Phase 4 | Recruiting | 124 | HCG City Cancer Centre · Gauhati Medical college and Hospital · Unique Hospital Multispeciality and Research Institute and 8 more | 2024-08-28 – 2028-03-31 |
+| [NCT02419742](https://clinicaltrials.gov/study/NCT02419742) | Safety and Efficacy of Trastuzumab as Part of Breast Cancer Treatment Regimen | Phase 4 | Completed | 110 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 3 more | 2015-08-18 – 2021-06-24 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Tata Memorial Hospital [M] ( Site 1400) · Apollo Hospital ( Site 1404) · Ruby Hall Clinic ( Site 1402) and 2 more | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Tata Memorial Hospital-Medical Oncology ( Site 2053) · Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute-Centre for cancer ( Site 2056) · All India Institute of Medical Sciences ( Site 2051) and 1 more | 2024-04-14 – 2032-06-11 |
+| [NCT07218809](https://clinicaltrials.gov/study/NCT07218809) | AZD5335 vs. Mirvetuximab Soravtansine in FRα-high and AZD5335 vs. Chemotherapy in FRα-low Platinum-resistant Ovarian Cancer | Phase 3 | Recruiting | 1100 | Research Site | 2025-12-29 – 2029-12-27 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0411 · Local Institution - 0430 · Local Institution - 0154 and 4 more | 2024-06-19 – 2029-06-26 |
+| [NCT04529772](https://clinicaltrials.gov/study/NCT04529772) | A Combination of Acalabrutinib With R-CHOP in Subjects With Previously Untreated Non-GCB DLBCL (ACE-LY-312) | Phase 3 | Active Not Recruiting | 611 | Research Site | 2020-10-08 – 2027-02-22 |
+| [NCT00722137](https://clinicaltrials.gov/study/NCT00722137) | Study of the Combination of Rituximab, Cyclophosphamide, Doxorubicin, VELCADE, and Prednisone or Rituximab, Cyclophosphamide, Doxorubicin, Vincristine… | Phase 3 | Completed | 487 | Apollo Hospital and Research Foundation, Apollo Hospitals · Kidwai Memorial Institute of Oncology · Regional Cancer Centre, Medical Oncology and 4 more | 2008-05-01 – 2017-06-17 |
+| [NCT01168791](https://clinicaltrials.gov/study/NCT01168791) | Study of Palifosfamide-tris in Combination With Doxorubicin in Patients With Front-line Metastatic Soft Tissue Sarcoma | Phase 3 | Terminated | 447 | Jaipur · Mumbai · Nashik and 2 more | 2010-08-16 – 2013-03-13 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 22 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-doxorubicin-1 -->
+
 ## India Market Information
 
 At least 20 valid single-ingredient doxorubicin injection registrations are recorded, and the list may be partial. Approved indication text is not recorded in the local data.
@@ -128,6 +153,29 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-doxorubicin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Doxorubicin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 13 |
+| Pack and dosage form | vial of 25 ml Injection | 4 |
+| Pack and dosage form | vial of 10 ml Injection | 2 |
+| Pack and dosage form | vial of 5 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Plain) (10mg) | 6 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Plain) (50mg) | 5 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Liposomal) (20mg) | 4 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Liposomal) (50mg) | 3 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Plain) (20mg) | 1 |
+| Strength (first ingredient only, as recorded) | Doxorubicin (Liposomal) (10mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-doxorubicin-1 -->
 
 ## Cytotoxicity
 
@@ -165,11 +213,13 @@ Doxorubicin is already part of the standard multi-agent regimens tested in sever
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "The data compiled for this report do not include a separate formal mechanism-of-action record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

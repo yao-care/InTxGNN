@@ -78,6 +78,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-metformin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Metformin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01438814](https://clinicaltrials.gov/study/NCT01438814) | Linagliptin in Combination With Metformin in Treatment Naive Patients With Type 2 Diabetes Mellitus and Insufficient Glycaemic Control | Phase 4 | Completed | 689 | 1218.60.91010 Boehringer Ingelheim Investigational Site · 1218.60.91004 Boehringer Ingelheim Investigational Site · 1218.60.91005 Boehringer Ingelheim Investigational Site and 5 more | 2011-11 – 2013-03 |
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01341717](https://clinicaltrials.gov/study/NCT01341717) | Effects of Sitagliptin on Type 2 Diabetes Mellitus Patients on Treatment With Metformin and Insulin | Phase 4 | Completed | 440 | Jothydev's Diabetes and Research Center | 2012-02 – 2014-05 |
+| [NCT01917656](https://clinicaltrials.gov/study/NCT01917656) | Efficacy and Safety of Liraglutide Versus Sulphonylurea Both in Combination With Metformin During Ramadan in Subjects With Type 2 Diabetes | Phase 4 | Completed | 343 | Novo Nordisk Investigational Site | 2014-01-09 – 2014-09-04 |
+| [NCT00191464](https://clinicaltrials.gov/study/NCT00191464) | Long-Term Effects of Insulin Plus Metformin Regimens on the Overall and Postprandial Glycemic Control of Patients With Type 2 Diabetes | Phase 4 | Completed | 320 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon-Fri from 9AM to 5PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2003-12 – 2005-09 |
+| [NCT01512979](https://clinicaltrials.gov/study/NCT01512979) | Linagliptin and Metformin Versus Linagliptin in Newly Diagnosed, Untreated Type 2 Diabetes | Phase 4 | Completed | 316 | 1218.83.91003 Boehringer Ingelheim Investigational Site · 1218.83.91005 Boehringer Ingelheim Investigational Site · 1218.83.91001 Boehringer Ingelheim Investigational Site | 2012-01 – 2013-04 |
+| [NCT04288778](https://clinicaltrials.gov/study/NCT04288778) | A Study to Assess Safety of Canagliflozin and Metformin Hydrochloride Combination Given as a Supplement to Diet and Exercise to Improve Blood Sugar Le… | Phase 4 | Completed | 276 | Lifecare Hospital and Research Centre · Post Graduate Institute of Medical Education And Research PGIMER · Kovai Diabetes Specialty Centre & Hospital and 7 more | 2020-11-25 – 2022-07-26 |
+| [NCT02060383](https://clinicaltrials.gov/study/NCT02060383) | Study of Management of Pasireotide-induced Hyperglycemia in Adult Patients With Cushing's Disease or Acromegaly | Phase 4 | Completed | 249 | Novartis Investigative Site | 2014-05-23 – 2018-03-26 |
+| [NCT02853630](https://clinicaltrials.gov/study/NCT02853630) | A Clinical Trial to Study the Effects of Two Drugs, Vildagliptin and Metformin in Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 203 | Jnana Sanjeevini Medical Centre · Vikas Pai Research Foundation · Singhvi Health Centre and 3 more | 2013-12 – 2018-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 99 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-metformin-1 -->
+
 ## India Market Information
 
 At least 20 valid licences are recorded for metformin-containing products, and the list may be partial. None of the licence records includes approved indication text.
@@ -115,6 +140,29 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 All listed forms are oral.
 
+<!-- review:begin in-lf-20261225-metformin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Metformin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablet sr | 8 |
+| Pack and dosage form | strip of 10 tablets | 6 |
+| Pack and dosage form | strip of 15 tablets | 2 |
+| Pack and dosage form | strip of 10 tablet er | 1 |
+| Pack and dosage form | strip of 15 tablet sr | 1 |
+| Pack and dosage form | strip of 10 tablet xr | 1 |
+| Pack and dosage form | strip of 10 Tablet pr | 1 |
+| Strength (first ingredient only, as recorded) | Metformin (500mg) | 10 |
+| Strength (first ingredient only, as recorded) | Metformin (1000mg) | 9 |
+| Strength (first ingredient only, as recorded) | Metformin (850mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-metformin-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** Contraindication relations are recorded for liver failure, liver disease, kidney disease, pancreatitis, gallbladder disease, congestive heart failure, adrenocortical insufficiency, thymus gland disease, pyoureter, and a range of pituitary hormone deficiency and hypogonadotropic hypogonadism conditions (including Kallmann syndrome and Sheehan syndrome). These come from the graph, not from the package insert, and should be confirmed against the label.
@@ -138,11 +186,13 @@ The prediction rests on a TxGNN model (deep learning) score alone. No trial or p
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

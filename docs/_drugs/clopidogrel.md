@@ -77,6 +77,31 @@ Currently no related clinical trials registered for migraine with brainstem aura
 | [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | Case series | J Interv Cardiol | Severe migraine after atrial septal defect closure relieved by clopidogrel 300 mg |
 | [22992406](https://pubmed.ncbi.nlm.nih.gov/22992406/) | 2012 | Case report | Cephalalgia | Post-closure migraine in which ticlopidine, an analogue, was effective |
 
+<!-- review:begin in-lt-20261225-clopidogrel-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Clopidogrel is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2605 Boehringer Ingelheim Investigational Site · 9.159.2603 Boehringer Ingelheim Investigational Site · 9.159.2620 Boehringer Ingelheim Investigational Site and 27 more | 2003-08 |
+| [NCT00335452](https://clinicaltrials.gov/study/NCT00335452) | Clopidogrel Optimal Loading Dose Usage to Reduce Recurrent EveNTs/Optimal Antiplatelet Strategy for InterventionS | Phase 3 | Completed | 25086 | Sanofi-Aventis Administrative Office | 2006-06 – 2009-09 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Care Institute Of Medical Sciences · Medanta- The Medicity · Nizam's Institute of Medical Sciences and 6 more | 2014-07-22 – 2017-06-05 |
+| [NCT00396877](https://clinicaltrials.gov/study/NCT00396877) | Efficacy And Safety Of Clopidogrel In Neonates /Infants With Systemic To Pulmonary Artery Shunt Palliation | Phase 3 | Completed | 906 | Sanofi-Aventis Administrative Office | 2006-11 – 2010-02 |
+| [NCT00833703](https://clinicaltrials.gov/study/NCT00833703) | Long Term Safety of Clopidogrel in Neonates/Infants With Systemic to Pulmonary Artery Shunt Palliation | Phase 3 | Completed | 49 | Sanofi-Aventis Administrative Office | 2009-01 – 2010-07 |
+| [NCT01115738](https://clinicaltrials.gov/study/NCT01115738) | Clopidogrel to Prasugrel in Acute Coronary Syndrome (ACS) Patients | Phase 2 | Completed | 282 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-05 – 2011-11 |
+| [NCT00781573](https://clinicaltrials.gov/study/NCT00781573) | Study of Optimal Clopidogrel Duration in Patients Receiving Drug Eluting Stents (SCORE Trial) | N/A | Completed | 167 | Escorts Health Institute & Research Centre Ltd | 2008-09-11 – 2014-03-03 |
+| [NCT01621750](https://clinicaltrials.gov/study/NCT01621750) | Bioequivalence Study of Clopidogrel Tablets 300 mg Under Fasting Conditions | Phase 1 | Completed | 68 | Lambda Therapeutic Research Ltd | 2008-08 – 2008-09 |
+| [NCT01621763](https://clinicaltrials.gov/study/NCT01621763) | Bioequivalence Study of Clopidogrel Tablets 300 mg Under Fed Conditions | Phase 1 | Completed | 68 | Lambda Therapeutic Research Ltd | 2008-09 – 2008-09 |
+| [NCT01630642](https://clinicaltrials.gov/study/NCT01630642) | Bioequivalence Study of Torrent Pharmaceuticals Ltd's Clopidogrel Tablets Under Fasting Conditions | Phase 1 | Completed | – | Bio Evaluation Centre, Torrent Pharmaceuticals Ltd., | – |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-clopidogrel-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -112,6 +137,23 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 The list shows only some of the records and may be partial.
 
+<!-- review:begin in-lf-20261225-clopidogrel-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Clopidogrel the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 18 |
+| Pack and dosage form | strip of 15 tablets | 2 |
+| Strength (first ingredient only, as recorded) | Clopidogrel (75mg) | 17 |
+| Strength (first ingredient only, as recorded) | Clopidogrel (150mg) | 3 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-clopidogrel-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type conditions (recorded in the model's reference data, not label text)**: acute liver failure, hepatitis, blood coagulation disease, injury, thrombocytopenic purpura, active peptic ulcer disease, intracranial hemorrhage.
@@ -137,11 +179,13 @@ No study cited here directly addresses migraine with brainstem aura. The support
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

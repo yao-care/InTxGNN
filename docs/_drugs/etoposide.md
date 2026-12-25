@@ -118,6 +118,31 @@ The table lists the most relevant of the 33 trials registered for Ewing sarcoma,
 
 ---
 
+<!-- review:begin in-lt-20261225-etoposide-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Etoposide is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Active Surveillance, Bleomycin, Etoposide, Carboplatin or Cisplatin in Treating Pediatric and Adult Patients With Germ Cell Tumors | Phase 3 | Recruiting | 1780 | Tata Memorial Hospital | 2017-05-25 – 2027-06-30 |
+| [NCT00363415](https://clinicaltrials.gov/study/NCT00363415) | Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer | Phase 3 | Completed | 908 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2006-08 – 2008-06 |
+| [NCT00686959](https://clinicaltrials.gov/study/NCT00686959) | Chemotherapy and Radiation in Treating Participants With Stage 3 Non-Small Cell Lung Cancer | Phase 3 | Completed | 598 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-09 – 2014-11 |
+| [NCT07625644](https://clinicaltrials.gov/study/NCT07625644) | BL-M14D1 Plus Atezolizumab vs Standard of Care in First-Line Extensive-Stage Small Cell Lung Cancer (BrenDeLL-Lung01) | Phase 3 | Recruiting | 550 | Fortis Hospital Bangalore · Erode Cancer Center · Sarvodaya Hospital and Research Institute and 6 more | 2026-08-04 – 2031-06 |
+| [NCT06646276](https://clinicaltrials.gov/study/NCT06646276) | A Study to Compare the Efficacy and Safety of BMS-986489 (Atigotatug+ Nivolumab Fixed Dose Combination) in Combination With Carboplatin Plus Etoposide… | Phase 3 | Recruiting | 530 | Local Institution - 0274 · Local Institution - 0278 · Local Institution - 0271 and 2 more | 2025-02-25 – 2031-07-14 |
+| [NCT00335738](https://clinicaltrials.gov/study/NCT00335738) | Vincristine, Carboplatin, and Etoposide or Observation Only in Treating Patients Who Have Undergone Surgery for Newly Diagnosed Retinoblastoma | Phase 3 | Completed | 331 | L V Prasad Eye Institute | 2005-12 – 2020-09-30 |
+| [NCT03519971](https://clinicaltrials.gov/study/NCT03519971) | Study of Durvalumab Given With Chemoradiation Therapy in Patients With Unresectable Non-small Cell Lung Cancer | Phase 3 | Completed | 328 | Research Site | 2018-03-29 – 2026-03-09 |
+| [NCT04638790](https://clinicaltrials.gov/study/NCT04638790) | First Line Chemotherapy for Classical Hodgkin Lymphoma in Russia (HL-Russia-1) | Phase 3 | Recruiting | 300 | Tata Memorial Hospital | 2020-02-01 – 2026-12-31 |
+| [NCT00088530](https://clinicaltrials.gov/study/NCT00088530) | BBR 2778 for Relapsed, Aggressive Non-Hodgkin's Lymphoma (NHL) | Phase 3 | Completed | 140 | Indo-American Cancer Institute & Research Center · Nizam's Institute of Medical Sciences · Manipal Hospital and 5 more | 2004-07 – 2010-07 |
+| [NCT01947062](https://clinicaltrials.gov/study/NCT01947062) | Metronomic Cyclophosphamide in Combination With Standard Chemotherapy for Squamous Cell Lung Carcinoma | Phase 3 | Unknown | 60 | Swami Rama Cancer Hospital & Research Institute | 2013-10 – 2014-10 |
+| [NCT00682981](https://clinicaltrials.gov/study/NCT00682981) | A Phase I/II Study of Carboplatin and Etoposide With or Without Obatoclax in Extensive-stage Small Cell Lung Cancer (ES-SCLC) | Phase 1/2 | Completed | 218 | Vedanta Institute of Medical Sciences · Kailash Cancer Hospital and Research Centre · Jawaharlal Nehru Cancer Hospital and Research Centre and 5 more | 2008-05 – 2011-11 |
+| [NCT00110110](https://clinicaltrials.gov/study/NCT00110110) | Combination Chemotherapy and Cyclosporine Followed by Focal Therapy for Bilateral Retinoblastoma | Phase 2 | Unknown | 71 | Sankara Nethralaya Super Specialty Clinic | 2004-06 – 2024-12-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-etoposide-1 -->
+
 ## India Market Information
 
 Etoposide is listed in the Indian Medicine Dataset (injection and oral capsule); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Approved indication text was not available for any of them.
@@ -160,6 +185,26 @@ Only part of the licence list is held in the data; the list may be incomplete.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin in-lf-20261225-etoposide-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Etoposide the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 5 ml Injection | 12 |
+| Pack and dosage form | vial of 1 Injection | 3 |
+| Pack and dosage form | strip of 8 capsules | 2 |
+| Pack and dosage form | strip of 4 capsules | 2 |
+| Pack and dosage form | strip of 12 capsules | 1 |
+| Strength (first ingredient only, as recorded) | Etoposide (100mg) | 17 |
+| Strength (first ingredient only, as recorded) | Etoposide (50mg) | 3 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-etoposide-1 -->
 
 ## Cytotoxicity
 
@@ -207,6 +252,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-12-01 | "Etoposide is marketed in India with 20 valid single-ingredient registrations (injection an" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

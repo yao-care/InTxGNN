@@ -79,6 +79,31 @@ Currently no related literature available for classic stiff person syndrome.
 
 ---
 
+<!-- review:begin in-lt-20261225-glimepiride-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Glimepiride is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01341717](https://clinicaltrials.gov/study/NCT01341717) | Effects of Sitagliptin on Type 2 Diabetes Mellitus Patients on Treatment With Metformin and Insulin | Phase 4 | Completed | 440 | Jothydev's Diabetes and Research Center | 2012-02 – 2014-05 |
+| [NCT01243424](https://clinicaltrials.gov/study/NCT01243424) | CAROLINA: Cardiovascular Outcome Study of Linagliptin Versus Glimepiride in Patients With Type 2 Diabetes | Phase 3 | Completed | 6103 | Shree Krishna Hospital and Heart Care Centre, Ahmedabad · Diabetes care and research centre · Manipal Hospital and 21 more | 2010-11-11 – 2018-08-21 |
+| [NCT00622284](https://clinicaltrials.gov/study/NCT00622284) | Efficacy and Safety of BI 1356 in Combination With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1560 | 1218.20.91022 Boehringer Ingelheim Investigational Site · 1218.20.91024 Boehringer Ingelheim Investigational Site · 1218.20.91025 Boehringer Ingelheim Investigational Site and 5 more | 2008-02 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.91206 Boehringer Ingelheim Investigational Site · 1245.28.91202 Boehringer Ingelheim Investigational Site · 1245.28.91204 Boehringer Ingelheim Investigational Site and 10 more | 2010-08 – 2015-08 |
+| [NCT00968812](https://clinicaltrials.gov/study/NCT00968812) | CANagliflozin Treatment And Trial Analysis-Sulfonylurea (CANTATA-SU) SGLT2 Add-on to Metformin Versus Glimepiride | Phase 3 | Completed | 1452 | Bangalore · Chennai · Coimbatore and 4 more | 2009-09 – 2013-01 |
+| [NCT00318461](https://clinicaltrials.gov/study/NCT00318461) | To Compare the Effect of Liraglutide When Given Together With Metformin With the Effect of Metformin Given Alone and With the Effect of Glimepiride an… | Phase 3 | Completed | 1091 | Novo Nordisk Investigational Site | 2006-05 – 2008-11 |
+| [NCT00318422](https://clinicaltrials.gov/study/NCT00318422) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 1041 | Novo Nordisk Investigational Site | 2006-05 – 2007-05 |
+| [NCT00614120](https://clinicaltrials.gov/study/NCT00614120) | Effect of Liraglutide or Glimepiride Added to Metformin on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 929 | Novo Nordisk Investigational Site | 2008-01 – 2009-02 |
+| [NCT01075282](https://clinicaltrials.gov/study/NCT01075282) | A Study in Participants With Type 2 Diabetes Mellitus (AWARD-2) | Phase 3 | Completed | 810 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-02 – 2012-11 |
+| [NCT00839527](https://clinicaltrials.gov/study/NCT00839527) | A Study to Determine the Safety and Efficacy of Albiglutide in Subjects With Type 2 Diabetes | Phase 3 | Completed | 685 | GSK Investigational Site | 2009-02 – 2013-04 |
+| [NCT00331851](https://clinicaltrials.gov/study/NCT00331851) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 584 | Novo Nordisk Investigational Site | 2006-05 – 2007-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-glimepiride-1 -->
+
 ## India Market Information
 
 At least 20 licences were found, and the list may be partial. The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved indication text.
@@ -122,6 +147,27 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 ---
 
+<!-- review:begin in-lf-20261225-glimepiride-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Glimepiride the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 14 |
+| Pack and dosage form | strip of 10 tablet sr | 3 |
+| Pack and dosage form | strip of 15 tablets | 2 |
+| Pack and dosage form | strip of 15 Tablet pr | 1 |
+| Strength (first ingredient only, as recorded) | Glimepiride (2mg) | 9 |
+| Strength (first ingredient only, as recorded) | Glimepiride (1mg) | 8 |
+| Strength (first ingredient only, as recorded) | Glimepiride (4mg) | 2 |
+| Strength (first ingredient only, as recorded) | Glimepiride (3mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-glimepiride-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** Contraindication links exist for kidney disease, liver disease, gallbladder disease, congestive heart failure, hypopituitarism and other pituitary hormone deficiencies, hypogonadotropic hypogonadism (including Kallmann syndrome), thymus gland disease, osteoporosis, postmenopausal osteoporosis and infectious disease.
@@ -154,6 +200,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
 | 2026-12-01 | "All listed products are valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -100,6 +100,31 @@ The strongest rationale is therefore cardiovascular and metabolic risk reduction
 
 ---
 
+<!-- review:begin in-lt-20261225-atorvastatin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Atorvastatin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT03906539](https://clinicaltrials.gov/study/NCT03906539) | Effect of Virgin Coconut Oil (VCO) on Cardiometabolic Parameters in Patients With Dyslipidemia | Phase 4 | Completed | 150 | AIIMS, Bhubaneswar | 2019-05-22 – 2021-12-31 |
+| [NCT05072054](https://clinicaltrials.gov/study/NCT05072054) | Comparison of Effects of Atorvastatin Versus Rosuvastatin on Cardiac Function in Heart Failure Patients | Phase 4 | Unknown | 80 | Postgraduate Institute of Medical Education and Research, Chandigarh | 2019-10-16 – 2022-08-31 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT00249249](https://clinicaltrials.gov/study/NCT00249249) | Study to Compare the Efficacy of Pitavastatin With That of Atorvastatin in Lowering Cholesterol Levels | Phase 3 | Completed | 830 | Apollo Hospital · Care Hospital · School of Diabetology, Nizam Institute of Medical Sciences and 16 more | 2005-10 – 2006-11 |
+| [NCT02715726](https://clinicaltrials.gov/study/NCT02715726) | Evaluation of Alirocumab Versus Ezetimibe on Top of Statin in Asia in High Cardiovascular Risk Patients With Hypercholesterolemia | Phase 3 | Completed | 615 | Investigational Site Number 3560017 · Investigational Site Number 3560001 · Investigational Site Number 3560003 and 14 more | 2016-07-27 – 2018-08-06 |
+| [NCT00309751](https://clinicaltrials.gov/study/NCT00309751) | Study Comparing Pitavastatin and Atorvastatin in Patients With Type II Diabetes Mellitus and Combined Dyslipidemia | Phase 3 | Completed | 418 | Bhagwan Mahaveer Jain Heart Centre · Sri Ramachandra Medical College Hospital · Apollo Hospitals and 2 more | 2005-12 – 2007-06 |
+| [NCT00344370](https://clinicaltrials.gov/study/NCT00344370) | Follow-On Study of Pitavastatin Versus Atorvastatin in Patients With Type II Diabetes Mellitus and Combined Dyslipidemia | Phase 3 | Completed | 214 | Bhagwan Mahaveer Jain Heart Centre · Sri Ramachandra Medical College Hospital · Apollo Hospitals and 2 more | 2006-08 – 2008-04 |
+| [NCT03745300](https://clinicaltrials.gov/study/NCT03745300) | Comparative Evaluation Of 1.2% Atorvastatin and 1.2% Simvastatin Gel Local Drug Delivery And Redelivery In Chronic Periodontitis Subjects With Diabete… | Phase 2/3 | Completed | 120 | Department of Periodontics, GDCRI Bangalore | 2017-03-03 – 2017-12-22 |
+| [NCT02800902](https://clinicaltrials.gov/study/NCT02800902) | Locally Delivered Atorvastatin & Rosuvastatin for Treatment of Furcation Defects in Chronic Periodontitis | Phase 2/3 | Completed | 90 | Government Dental College and Research Institute | 2015-05 – 2016-02 |
+| [NCT02612792](https://clinicaltrials.gov/study/NCT02612792) | Platelet Rich Fibrin+1.2% Atorvastatin in Treatment of Mandibular Degree II Furcation Defects | Phase 2/3 | Completed | 82 | Government Dental College and Research Institute | 2014-12 – 2015-08 |
+| [NCT00902967](https://clinicaltrials.gov/study/NCT00902967) | Study To Check The Analgesic And Anti-Inflammatory Effects Of Atorvastatin In Patients Undergoing Abdominal Surgery | Phase 3 | Unknown | 40 | Department of Pharmacology, Sassoon General Hospitals | 2009-07 – 2010-02 |
+| [NCT01332747](https://clinicaltrials.gov/study/NCT01332747) | Clinical Study to Evaluate Antihyperlipidemic Effect of a Classical Unani Antiobesity Formulation | Phase 2 | Completed | 128 | Majeedia Hospital | 2010-05 – 2011-05 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 19 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-atorvastatin-1 -->
+
 ## India Market Information
 
 Atorvastatin is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not recorded in the local data.
@@ -143,6 +168,25 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 ---
 
+<!-- review:begin in-lf-20261225-atorvastatin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Atorvastatin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 18 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Pack and dosage form | strip of 14 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Atorvastatin (10mg) | 11 |
+| Strength (first ingredient only, as recorded) | Atorvastatin (20mg) | 7 |
+| Strength (first ingredient only, as recorded) | Atorvastatin (40mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-atorvastatin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data list 301 recorded interactions.
@@ -178,6 +222,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

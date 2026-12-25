@@ -71,6 +71,31 @@ Currently no related clinical trials registered for HIV infectious disease.
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | Preclinical in vitro mechanistic study | JCI Insight | Examined the effect of estrogen, fulvestrant and HIV latency-reversing agents on ERα in CD4+ T cells; ER signalling may influence HIV latency |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | Cross-omics cohort analysis | Research Square | Concerns HTLV-1-associated myelopathy (a different retrovirus), not HIV; only tangentially relevant |
 
+<!-- review:begin in-lt-20261225-fulvestrant-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Fulvestrant is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT04707196](https://clinicaltrials.gov/study/NCT04707196) | A Study of Abemaciclib in Indian Women With Advanced Breast Cancer | Phase 4 | Completed | 200 | MNJ Institute of Oncology · Indira Gandhi Institute of Medical Sciences · Nirmal Hospital Pvt Ltd. and 12 more | 2021-02-22 – 2023-01-09 |
+| [NCT05161195](https://clinicaltrials.gov/study/NCT05161195) | Roll-over Study to Allow Continued Access to Ribociclib | Phase 4 | Active Not Recruiting | 134 | Novartis Investigative Site | 2022-07-07 – 2030-08-14 |
+| [NCT05631795](https://clinicaltrials.gov/study/NCT05631795) | Study to Assess the Safety of Alpelisib Plus Fulvestrant, in Men and Post-menopausal Women With HR-positive, HER2-negative, Advanced Breast Cancer (aB… | Phase 4 | Completed | 40 | Novartis Investigative Site | 2022-08-09 – 2025-06-12 |
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | HealthCare Global Enterprises Limited · MVR Cancer Centre and Research Institute · Regional Cancer Centre and 4 more | 2023-12-11 – 2029-02-12 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT04975308](https://clinicaltrials.gov/study/NCT04975308) | A Study of Imlunestrant, Investigator's Choice of Endocrine Therapy, and Imlunestrant Plus Abemaciclib in Participants With ER+, HER2- Advanced Breast… | Phase 3 | Active Not Recruiting | 874 | Medstar Speciality Hospital · Regional Cancer Centre - Thiruvananthapuram · HCG Cancer Centre and 6 more | 2021-10-04 – 2027-08 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT00099437](https://clinicaltrials.gov/study/NCT00099437) | Comparison of Fulvestrant (FASLODEX™) 250 mg and 500 mg in Postmenopausal Women With Oestrogen Receptor Positive Advanced Breast Cancer Progressing or… | Phase 3 | Active Not Recruiting | 736 | Research Site | 2005-02-13 – 2026-12-31 |
+| [NCT05501886](https://clinicaltrials.gov/study/NCT05501886) | Gedatolisib Plus Fulvestrant With or Without Palbociclib vs Standard-of-Care for the Treatment of Patients With Advanced or Metastatic HR+/HER2- Breas… | Phase 3 | Active Not Recruiting | 701 | Shri Ram Cancer Centre, Mahatma Gandhi Medical College & Hospital · HCG Cancer Centre · Postgraduate Institute of Medical Education and Research (PGIMER) and 3 more | 2022-12-08 – 2026-12-31 |
+| [NCT05654623](https://clinicaltrials.gov/study/NCT05654623) | A Study to Learn About a New Medicine Called Vepdegestrant (ARV-471, PF-07850327) in People Who Have Advanced Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 624 | Artemis hospital · Tata Memorial Hospital · HCG Manavata Cancer Centre and 5 more | 2023-03-03 – 2028-05-15 |
+| [NCT02437318](https://clinicaltrials.gov/study/NCT02437318) | Study Assessing the Efficacy and Safety of Alpelisib Plus Fulvestrant in Men and Postmenopausal Women With Advanced Breast Cancer Which Progressed on… | Phase 3 | Completed | 572 | Novartis Investigative Site | 2015-07-23 – 2023-06-09 |
+| [NCT02763566](https://clinicaltrials.gov/study/NCT02763566) | A Study of Abemaciclib (LY2835219) in Participants With Breast Cancer | Phase 3 | Active Not Recruiting | 463 | The Gujarat Cancer & Research Institute (GCRI) · Healthcare Global Enterprises Limited (HCG) · M S Ramaiah Medical College Hospitals and 5 more | 2016-12-05 – 2028-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-fulvestrant-1 -->
+
 ## India Market Information
 
 The licence records compiled for this report contain no approved-indication text. In the Indian Medicine Dataset, fulvestrant is recorded as injectable products. The Quick Overview and the product table under India Market Information show the current number and status of the product records.
@@ -116,6 +141,28 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 
 <!-- review:end in-lic-20261201s-fulvestrant-2 -->
 
+<!-- review:begin in-lf-20261225-fulvestrant-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Fulvestrant the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | prefilled syringe of 5 ml Injection | 9 |
+| Pack and dosage form | vial of 5 ml Injection | 7 |
+| Pack and dosage form | vial of 1 Injection | 2 |
+| Pack and dosage form | vial of 10 ml Injection | 1 |
+| Pack and dosage form | vial of 1 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Fulvestrant (250mg) | 17 |
+| Strength (first ingredient only, as recorded) | Fulvestrant (500mg) | 1 |
+| Strength (first ingredient only, as recorded) | Fulvestrant (120mg) | 1 |
+| Strength (first ingredient only, as recorded) | Fulvestrant (250mg/5ml) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-fulvestrant-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,6 +205,8 @@ Below is the review log for this page: statements checked against the Indian med
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-01 | "Five of the 20 valid single-ingredient injectable registrations are listed below." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "All 20 registrations are valid single-ingredient injectables; none are cancelled or combin" → deleted (current state in the overview and the table) | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

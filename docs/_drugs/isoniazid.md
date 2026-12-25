@@ -81,6 +81,31 @@ The publications most relevant to TB-related eye disease are listed below. All a
 | [10084171](https://pubmed.ncbi.nlm.nih.gov/10084171/) | 1999 | Case report | Rev Rhum (Engl Ed) | Isoniazid used for refractory arthropathy after intravesical BCG therapy; not an eye indication |
 | [1363080](https://pubmed.ncbi.nlm.nih.gov/1363080/) | 1992 | Review | Optom Clin | Ocular side effects of systemic drugs, including drug-associated conjunctivitis; not evidence of benefit |
 
+<!-- review:begin in-lt-20261225-isoniazid-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Isoniazid is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT05118490](https://clinicaltrials.gov/study/NCT05118490) | Comparing Treatment Completion Of Daily Rifapentine & Isoniazid For One Month (1HP) To Weekly High Dose Rifapentine & Isoniazid For 3 Months (3HP) In… | Phase 4 | Active Not Recruiting | 1000 | The Byramjee Jeejeebhoy Medical Centre (BJGMC-JHU) CRS | 2023-07-19 – 2025-12-31 |
+| [NCT01494038](https://clinicaltrials.gov/study/NCT01494038) | Evaluating the Safety of Immediate Versus Deferred Isoniazid Preventive Therapy Among HIV-Infected Pregnant Women | Phase 4 | Completed | 956 | Byramjee Jeejeebhoy Medical College (BJMC) CRS | 2014-08-19 – 2017-09-06 |
+| [NCT01380080](https://clinicaltrials.gov/study/NCT01380080) | REMEMBER: Reducing Early Mortality & Morbidity by Empiric Tuberculosis (TB) Treatment | Phase 4 | Completed | 851 | YRG CARE Medical Ctr., VHS Chennai CRS · BJ Medical College CRS | 2011-10 – 2016-04 |
+| [NCT03568383](https://clinicaltrials.gov/study/NCT03568383) | Protecting Households On Exposure to Newly Diagnosed Index Multidrug-Resistant Tuberculosis Patients | Phase 3 | Completed | 5832 | Byramjee Jeejeebhoy Government Medical College (BJGMC) CRS · YRGCARE CRS [Site ID: 32075] | 2019-06-13 – 2026-11-17 |
+| [NCT00864383](https://clinicaltrials.gov/study/NCT00864383) | Controlled Comparison of Two Moxifloxacin Containing Treatment Shortening Regimens in Pulmonary Tuberculosis | Phase 3 | Completed | 1931 | Nirmal Kumar Jain · Mahatma Gandhi Medical College& Hospital · Ram-Tej Hospital, and 27 more | 2008-01 – 2014-02 |
+| [NCT06253715](https://clinicaltrials.gov/study/NCT06253715) | Shortened Regimen for Drug-susceptible TB in Children | Phase 3 | Recruiting | 860 | Indian Council of Medical Research - National Institute for Research in Tuberculosis · Dr. D.Y. Patil Medical College, Hospital and Research Center | 2025-01-15 – 2027-09-30 |
+| [NCT00351702](https://clinicaltrials.gov/study/NCT00351702) | Preventive Therapy for Tuberculosis in HIV Infected Persons | Phase 3 | Completed | 683 | Tuberculosis Research Centre | 2001-02 – 2011-06 |
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | National Institute of TB and Respiratory Diseases | 2018-03-21 – 2022-01-20 |
+| [NCT02409290](https://clinicaltrials.gov/study/NCT02409290) | The Evaluation of a Standard Treatment Regimen of Anti-tuberculosis Drugs for Patients With MDR-TB | Phase 3 | Completed | 588 | BJ Medical College Civil Hospital · The National Institute for Research in Tuberculosis · Rajan Babu Institute for Pulmonary Medicine and Tuberculosis | 2016-03 – 2023-05-02 |
+| [NCT05917340](https://clinicaltrials.gov/study/NCT05917340) | Intensified Short Course Regimen for TBM in Adults | Phase 3 | Not Yet Recruiting | 372 | ICMR- National Institute for Research in Tuberculosis | 2024-03 – 2027-09 |
+| [NCT00376012](https://clinicaltrials.gov/study/NCT00376012) | Short Course Intermittent Regimens for the Treatment of HIV-Associated Tuberculosis | Phase 3 | Unknown | 300 | Tuberculosis Research Centre | 2001-02 – 2008-09 |
+| [NCT01154959](https://clinicaltrials.gov/study/NCT01154959) | Latency in Pulmonary Tuberculosis | Phase 3 | Completed | 120 | Tuberculosis Research Centre | 2010-02 – 2016-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 18 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-isoniazid-1 -->
+
 ## India Market Information
 
 Isoniazid is listed in the Indian Medicine Dataset, mostly in fixed-dose combination anti-tubercular products; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report contain no approved indication text.
@@ -124,6 +149,35 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 All marketed forms are oral tablets, capsules, or kits. No ophthalmic formulation is registered, so the route needed for conjunctivitis is not currently available.
 
+<!-- review:begin in-lf-20261225-isoniazid-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Isoniazid the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 12 |
+| Pack and dosage form | packet of 1 Kit | 1 |
+| Pack and dosage form | strip of 6 tablets | 1 |
+| Pack and dosage form | packet of 4 kit | 1 |
+| Pack and dosage form | strip of 10 capsules | 1 |
+| Pack and dosage form | strip of 3 tablets | 1 |
+| Pack and dosage form | strip of 10 tablet dt | 1 |
+| Pack and dosage form | strip of 4 tablets | 1 |
+| Pack and dosage form | Other items: 1 | 1 |
+| Strength (first ingredient only, as recorded) | Isoniazid (150mg) | 7 |
+| Strength (first ingredient only, as recorded) | Isoniazid (100mg) | 4 |
+| Strength (first ingredient only, as recorded) | Isoniazid (300mg) | 3 |
+| Strength (first ingredient only, as recorded) | Isoniazid (NA) | 2 |
+| Strength (first ingredient only, as recorded) | Isoniazid (225mg) | 1 |
+| Strength (first ingredient only, as recorded) | Isoniazid (450mg) | 1 |
+| Strength (first ingredient only, as recorded) | Other items: 2 | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-isoniazid-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (from the knowledge graph, not label text):** liver failure, acute liver failure, liver disease, hepatitis, porphyria (including inherited porphyria and porphyrin metabolism disease), gallbladder disease, diabetes mellitus, diabetic ketoacidosis, gout, peripheral neuropathy and other peripheral nervous system disease, substance abuse/dependence, and slow acetylator status.
@@ -155,6 +209,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
 | 2026-12-01 | "Isoniazid is marketed in India with 20 valid registrations, all as single-entry records (m" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

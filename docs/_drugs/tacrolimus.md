@@ -84,6 +84,31 @@ Note on the evidence level: the completed Phase 3 trial supports the topical oin
 | [11770914](https://pubmed.ncbi.nlm.nih.gov/11770914/) | 2001 | Review | Seminars in Cutaneous Medicine and Surgery | Future directions for topical tacrolimus and pimecrolimus, including seborrheic dermatitis |
 | [39219446](https://pubmed.ncbi.nlm.nih.gov/39219446/) | 2024 | Systematic Review / Network Meta-analysis | Clinical and Experimental Allergy | Cochrane review of topical anti-inflammatory treatments for eczema (indirect for this indication) |
 
+<!-- review:begin in-lt-20261225-tacrolimus-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tacrolimus is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02382575](https://clinicaltrials.gov/study/NCT02382575) | Efficacy and Safety of Rituximab to That of Calcineurin Inhibitors in Children With Steroid Resistant Nephrotic Syndrome | Phase 4 | Unknown | 120 | NRS Medical College & Hospital | 2015-03-15 – 2023-12 |
+| [NCT05252754](https://clinicaltrials.gov/study/NCT05252754) | Rectal Indomethacin and Oral Tacrolimus Versus Combination to Prevent Post-ERCP Pancreatitis | Phase 3 | Recruiting | 4874 | Asian Institute of Gastroenterology · Apollo Multispecialty Hospitals, · Post Graduate Institute of Medical Education and Research | 2023-01-18 – 2028-12 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT01888432](https://clinicaltrials.gov/study/NCT01888432) | Efficacy and Safety of Everolimus in Liver Transplant Recipients of Living Donor Liver Transplants | Phase 3 | Completed | 285 | Novartis Investigative Site | 2013-09-25 – 2018-04-21 |
+| [NCT06962800](https://clinicaltrials.gov/study/NCT06962800) | A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Primary Membranous Nephropathy (PMN) | Phase 3 | Recruiting | 180 | Osmania General Hospital · Nizams Institute of Medical Sciences · Manipal Hospital Bangalore and 9 more | 2025-05-22 – 2031-01-17 |
+| [NCT02438982](https://clinicaltrials.gov/study/NCT02438982) | Efficacy and Safety of Rituximab to That of Calcineurin Inhibitors in Children With Steroid Dependent Nephrotic Syndrome | Phase 3 | Completed | 120 | NRS Medical College & Hospital | 2015-05-08 – 2016-09 |
+| [NCT00402168](https://clinicaltrials.gov/study/NCT00402168) | A Study of BMS-224818 (Belatacept) in Patients Who Have Undergone a Kidney Transplant and Are Currently on Stable Cyclosporine or Tacrolimus Regimen W… | Phase 2 | Completed | 173 | Local Institution | 2007-01 – 2013-06 |
+| [NCT01131988](https://clinicaltrials.gov/study/NCT01131988) | Bioavailability Study of Tacrolimus Capsules, 5 mg of Dr. Reddy's Under Fasting Conditions | Phase 1 | Completed | 40 | BA Research India Limited | 2008-01 – 2008-03 |
+| [NCT01132027](https://clinicaltrials.gov/study/NCT01132027) | Bioavailability Study of Tacrolimus Capsules, 5 mg of Dr. Reddys's Laboratories Limited Under Non-Fasting Conditions | Phase 1 | Completed | 40 | BA Research India Limited | 2008-01 – 2008-03 |
+| [NCT01080456](https://clinicaltrials.gov/study/NCT01080456) | Bioequivalence Study of Tacrolimus 1 mg Capsule Under Fasting Condition | N/A | Completed | 36 | Accutest Research Laboratories (I) Pvt. Ltd. | 2007-09 – 2007-10 |
+| [NCT01080469](https://clinicaltrials.gov/study/NCT01080469) | Bioequivalence Study of Tacrolimus 1 mg Capsule Under Fed Condition | N/A | Completed | 36 | Accutest Research Laboratories (I) Pvt. Ltd. | 2007-09 – 2007-10 |
+| [NCT01080482](https://clinicaltrials.gov/study/NCT01080482) | Bioequivalence Study of Tacrolimus 5 mg Capsule Under Fasting Condition | N/A | Completed | 36 | Accutest Research Laboratories (I) Pvt. Ltd. | 2007-09 – 2007-10 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-tacrolimus-1 -->
+
 ## India Market Information
 
 The approved indication text is not recorded for these licences. The recorded products are mostly oral capsules, plus an ointment (Tames Forte) and a prolonged-release capsule (Advagraf); the Quick Overview and the product table under India Market Information show the current number and status of the product records.
@@ -127,6 +152,28 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 Only one topical product (Tames Forte Ointment) is registered, and the other registrations are oral capsules. The predicted indication relies on topical use, so the topical supply and its approved labelling need to be confirmed.
 
+<!-- review:begin in-lf-20261225-tacrolimus-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Tacrolimus the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 capsules | 18 |
+| Pack and dosage form | tube of 10 gm Ointment | 1 |
+| Pack and dosage form | strip of 10 capsule pr | 1 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (1mg) | 7 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (0.5mg) | 6 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (0.25mg) | 2 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (5mg) | 2 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (2mg) | 2 |
+| Strength (first ingredient only, as recorded) | Tacrolimus (NA) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-tacrolimus-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / disease associations (from the knowledge graph, not label text):** hypertension, long QT syndrome, torsades de pointes, liver failure, kidney disease, epilepsy, diabetes mellitus, hyperglycaemia, diabetic ketoacidosis, active infections (including herpes simplex and herpes zoster), cancer, lymphoma, progressive multifocal leukoencephalopathy and posterior leukoencephalopathy syndrome. Many of these relate to systemic immunosuppressive use and may apply less to topical use.
@@ -157,6 +204,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-01 | "The 20 valid single-ingredient licences are mostly oral capsules, plus one ointment (Tames" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

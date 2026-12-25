@@ -62,6 +62,31 @@ DFSP is typically driven by the COL1A1-PDGFB fusion, which causes constitutive P
 
 The prediction should therefore be treated as a hypothesis, requiring preclinical validation before any clinical consideration.
 
+<!-- review:begin in-lt-20261225-lapatinib-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Lapatinib is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT00374322](https://clinicaltrials.gov/study/NCT00374322) | Tykerb Evaluation After Chemotherapy (TEACH): Lapatinib Versus Placebo In Women With Early-Stage Breast Cancer | Phase 3 | Completed | 3166 | GSK Investigational Site | 2006-08 – 2013-07 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Bangalore · Gurgaon · Kolkata and 2 more | 2009-02 – 2015-09 |
+| [NCT00424255](https://clinicaltrials.gov/study/NCT00424255) | Study Of Adjuvant Lapatinib In High-Risk Head And Neck Cancer Subjects After Surgery | Phase 3 | Completed | 688 | GSK Investigational Site | 2006-12 – 2013-11 |
+| [NCT00667251](https://clinicaltrials.gov/study/NCT00667251) | Chemotherapy and Lapatinib or Trastuzumab in Treating Women With HER2/Neu-Positive Metastatic Breast Cancer | Phase 3 | Completed | 652 | Novartis Investigative Site | 2008-10-07 – 2022-07-27 |
+| [NCT00680901](https://clinicaltrials.gov/study/NCT00680901) | LOGiC - Lapatinib Optimization Study in ErbB2 (HER2) Positive Gastric Cancer: A Phase III Global, Blinded Study Designed to Evaluate Clinical Endpoint… | Phase 3 | Completed | 545 | Novartis Investigative Site | 2008-06-04 – 2024-10-03 |
+| [NCT00553358](https://clinicaltrials.gov/study/NCT00553358) | Neo ALTTO (Neoadjuvant Lapatinib and/or Trastuzumab Treatment Optimisation) Study | Phase 3 | Completed | 455 | Novartis Investigative Site | 2008-01-05 – 2019-12-23 |
+| [NCT01160211](https://clinicaltrials.gov/study/NCT01160211) | A Study to Compare the Safety and Efficacy of an Aromatase Inhibitor in Combination With Lapatinib, Trastuzumab or Both for the Treatment of Hormone R… | Phase 3 | Completed | 369 | Novartis Investigative Site | 2011-05-05 – 2022-06-06 |
+| [NCT00263588](https://clinicaltrials.gov/study/NCT00263588) | Lapatinib for Brain Metastases In ErbB2-Positive Breast Cancer | Phase 2 | Completed | 242 | Novartis Investigative Site | 2005-12-02 – 2018-03-15 |
+| [NCT00430781](https://clinicaltrials.gov/study/NCT00430781) | Pazopanib Plus Lapatinib Compared to Lapatinib Alone and Pazopanib Alone In Subjects With Metastatic Cervical Cancer | Phase 2 | Completed | 228 | GSK Investigational Site | 2006-11 – 2011-07 |
+| [NCT00347919](https://clinicaltrials.gov/study/NCT00347919) | Pazopanib Plus Lapatinib Compared To Lapatinib Alone In Subjects With Advanced Or Metastatic Breast Cancer | Phase 2 | Completed | 189 | GSK Investigational Site | 2006-07 – 2015-03 |
+| [NCT00089999](https://clinicaltrials.gov/study/NCT00089999) | Lapatinib In Chemotherapy-Naive Or Metastatic Breast Cancer | Phase 2 | Completed | 138 | GSK Investigational Site | 2004-06 – 2008-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 14 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-lapatinib-1 -->
+
 ## India Market Information
 
 Lapatinib is marketed in India as single-ingredient oral tablets. The approved indication text is not available for these registrations.
@@ -85,6 +110,21 @@ Lapatinib is marketed in India as single-ingredient oral tablets. The approved i
 Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub), a third-party compilation of Indian medicine prices; dataset ID, product name and pack size as recorded in the dataset. CDSCO approval status is not included in this data.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-lapatinib-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Lapatinib the data hold 11 product entries; entries not marked as discontinued: 11; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 30 tablets | 11 |
+| Strength (first ingredient only, as recorded) | Lapatinib (250mg) | 11 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 11 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-lapatinib-1 -->
 
 ## Cytotoxicity
 
@@ -125,11 +165,13 @@ The prediction rests only on a high TxGNN score. There are no clinical trials or
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against the Indian medicine data used by this site (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | Registration facts for India (counted over 11 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

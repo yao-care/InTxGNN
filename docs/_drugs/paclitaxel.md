@@ -93,6 +93,31 @@ Ten of the most relevant trials are listed below, prioritising those graded as m
 | [20665703](https://pubmed.ncbi.nlm.nih.gov/20665703/) | 2011 | Preclinical | Journal of Cellular Physiology | ZD6474 enhances paclitaxel's antiproliferative and apoptotic effects in breast carcinoma cells |
 | [34848473](https://pubmed.ncbi.nlm.nih.gov/34848473/) | 2021 | Case report | Anticancer Research | Rare matrix-producing triple-negative breast carcinoma; patient-derived xenograft drug response correlated with patient response |
 
+<!-- review:begin in-lt-20261225-paclitaxel-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Paclitaxel is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02419742](https://clinicaltrials.gov/study/NCT02419742) | Safety and Efficacy of Trastuzumab as Part of Breast Cancer Treatment Regimen | Phase 4 | Completed | 110 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 3 more | 2015-08-18 – 2021-06-24 |
+| [NCT00936780](https://clinicaltrials.gov/study/NCT00936780) | Infinnium-Core™ Registry for the Treatment of Patients With De Novo Coronary Lesions | Phase 4 | Terminated | 67 | Bankers Heart Institute · Baroda Heart Institute & Research Center · CHL Apollo Hospitals, and 4 more | 2008-07 – 2011-03 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Tata Memorial Hospital [M] ( Site 1400) · Apollo Hospital ( Site 1404) · Ruby Hall Clinic ( Site 1402) and 2 more | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT05687266](https://clinicaltrials.gov/study/NCT05687266) | Phase III, Open-label, First-line Study of Dato-DXd in Combination With Durvalumab and Carboplatin for Advanced NSCLC Without Actionable Genomic Alter… | Phase 3 | Active Not Recruiting | 1350 | Research Site | 2022-12-29 – 2027-11-01 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Tata Memorial Hospital-Medical Oncology ( Site 2053) · Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute-Centre for cancer ( Site 2056) · All India Institute of Medical Sciences ( Site 2051) and 1 more | 2024-04-14 – 2032-06-11 |
+| [NCT06692738](https://clinicaltrials.gov/study/NCT06692738) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Squamous Non-s… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-18 – 2030-07-01 |
+| [NCT07218809](https://clinicaltrials.gov/study/NCT07218809) | AZD5335 vs. Mirvetuximab Soravtansine in FRα-high and AZD5335 vs. Chemotherapy in FRα-low Platinum-resistant Ovarian Cancer | Phase 3 | Recruiting | 1100 | Research Site | 2025-12-29 – 2029-12-27 |
+| [NCT07216703](https://clinicaltrials.gov/study/NCT07216703) | A Clinical Study of Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) as First-line Maintenance Treatment of Cervical Canc… | Phase 3 | Recruiting | 1023 | Mahatma Gandhi Cancer Hospital and Research Institute ( Site 1714) · KLES Prabhakar Kore Hospital & Medical Research Centre [M] ( Site 1705) · Tata Memorial Hospital ( Site 1703) and 1 more | 2026-01-19 – 2031-10-29 |
+| [NCT01239732](https://clinicaltrials.gov/study/NCT01239732) | A Study of the Addition of Avastin (Bevacizumab) to Carboplatin and Paclitaxel Therapy in Patients With Ovarian Cancer | Phase 3 | Completed | 1021 | Bangalore · Hyderabad · Jaipur and 3 more | 2010-12 – 2015-03 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 78 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-paclitaxel-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. All are injectable or infusion products. The approved-indication text is blank in the registration records.
@@ -133,6 +158,32 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-paclitaxel-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Paclitaxel the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 9 |
+| Pack and dosage form | vial of 1 ml Injection | 3 |
+| Pack and dosage form | vial of 43.4 ml Injection | 2 |
+| Pack and dosage form | vial of 43.34 ml Injection | 1 |
+| Pack and dosage form | vial of 16.67 ml Injection | 1 |
+| Pack and dosage form | bottle of 50 ml Infusion | 1 |
+| Pack and dosage form | vial of 17 ml Injection | 1 |
+| Pack and dosage form | vial of 16.7 ml Injection | 1 |
+| Pack and dosage form | Other items: 1 | 1 |
+| Strength (first ingredient only, as recorded) | Paclitaxel (100mg) | 8 |
+| Strength (first ingredient only, as recorded) | Paclitaxel (260mg) | 7 |
+| Strength (first ingredient only, as recorded) | Paclitaxel (30mg) | 3 |
+| Strength (first ingredient only, as recorded) | Paclitaxel (300mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-paclitaxel-1 -->
 
 ## Cytotoxicity
 
@@ -176,6 +227,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paclitaxel Protein-Bound Particles For Injectable Suspension (Albumin-Bound) (paclitaxel) prescribing information, NorthStar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -101,6 +101,31 @@ Further trials in related ulcer settings were found under the duodenal ulcer pre
 
 Duodenal ulcer literature also includes several older comparative trials, including [7569755](https://pubmed.ncbi.nlm.nih.gov/7569755/) (pantoprazole vs ranitidine, RCT, 1995) and [8180294](https://pubmed.ncbi.nlm.nih.gov/8180294/) (pooled analysis showing significantly better duodenal ulcer healing with pantoprazole 40 mg than ranitidine 300 mg at 2 and 4 weeks).
 
+<!-- review:begin in-lt-20261225-pantoprazole-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Pantoprazole is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01214408](https://clinicaltrials.gov/study/NCT01214408) | Effect of Digene Total (Buffered Pantoprazole) on 24 Hour Gastric Potential Hydrogen (pH) in Patients From Acid Peptic Disorder After Single and Repea… | Phase 4 | Completed | 47 | Site Reference ID/Investigator# 42043 | 2011-03 – 2011-07 |
+| [NCT00312806](https://clinicaltrials.gov/study/NCT00312806) | Effect of Pantoprazole on the Symptoms of Acid Reflux Disease in Adult Patients (BY1023/M3-341) | Phase 3 | Completed | 2000 | Altana Pharma/Nycomed | 2006-05 – 2007-07 |
+| [NCT04821310](https://clinicaltrials.gov/study/NCT04821310) | Protonix Treatment of Maintenance of Healing in Pediatric Participants Aged 1-11 Years and 12-17 Years | Phase 2 | Terminated | 43 | SR Kalla Memorial Gastro & General Hospital · Medical college and Hospital | 2022-01-13 – 2025-12-16 |
+| [NCT04697641](https://clinicaltrials.gov/study/NCT04697641) | Helicobacter Pylori Eradication in Functional Dyspepsia | N/A | Completed | 202 | Department of Gastroenterology & Hepatology, Sir Ganga Ram Hospital | 2017-09-01 – 2019-05-31 |
+| [NCT01654705](https://clinicaltrials.gov/study/NCT01654705) | Bioequivalence Study of Pantoprazole Sodium 40 mg Delayed Release Tablets Fasting Study | N/A | Completed | 80 | Clinical Pharmacology Unit, Ranbaxy Laboratories Limited | 2009-09 – 2009-12 |
+| [NCT01283932](https://clinicaltrials.gov/study/NCT01283932) | Bioequivalence Study of Pantoprazole Sodium DR Tablets 40 mg of Dr. Reddy's Laboratories Limited Under Fed Condition | Phase 1 | Completed | 52 | VimtaLabsLtd. | 2004-10 – 2004-12 |
+| [NCT01283919](https://clinicaltrials.gov/study/NCT01283919) | Bioequivalence Study of Pantoprazole Sodium DR Tablets 40 mg of Dr. Reddy's Laboratories Limited Under Fasting Condition | Phase 1 | Completed | 42 | VimtaLabsLtd. | 2004-10 – 2004-12 |
+| [NCT01654718](https://clinicaltrials.gov/study/NCT01654718) | Bioequivalence Study of Pantoprazole Sodium 40 mg Delayed Release Tablets Fed Study | N/A | Completed | 40 | Clinical Pharmacology Unit, Ranbaxy Laboratories Limited | 2008-10 – 2009-11 |
+| [NCT01847404](https://clinicaltrials.gov/study/NCT01847404) | Comparative Bioavailability Study of Two Test Products of Fixed Dose Combination Capsule of ASA (Acetylsalicylic Acid) and Pantoprazole (Each Capsule… | Phase 1 | Completed | 24 | GSK Investigational Site | 2013-05-14 – 2013-06-28 |
+| [NCT01847417](https://clinicaltrials.gov/study/NCT01847417) | Comparative Bioavailability Study of Two Test Products of Fixed Dose Combination Capsule of Acetylsalicylic Acid (ASA) and Pantoprazole (Each Capsule… | Phase 1 | Completed | 24 | GSK Investigational Site | 2013-05-16 – 2013-07-01 |
+| [NCT01418417](https://clinicaltrials.gov/study/NCT01418417) | Bioequivalence Study of Torrent Pharmaceutical Limited's Pantoprazole Sodium 40 mg Delayed Release Tablets Under Fasting Conditions | Phase 1 | Completed | – | Lotus Labs Pvt. Ltd. | – |
+| [NCT01418443](https://clinicaltrials.gov/study/NCT01418443) | Bioequivalence Study of Torrent Pharmaceutical Limited's Pantoprazole Sodium 40 mg Delayed Release Tablets Under Fed Conditions | Phase 1 | Completed | – | Lotus Labs Pvt. Ltd. | – |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-pantoprazole-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -142,6 +167,24 @@ The Quick Overview and the product table under India Market Information show the
 
 <!-- review:end in-lic-20261201p-pantoprazole-1 -->
 
+<!-- review:begin in-lf-20261225-pantoprazole-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Pantoprazole the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 10 |
+| Pack and dosage form | strip of 10 tablets | 9 |
+| Pack and dosage form | strip of 15 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Pantoprazole (40mg) | 19 |
+| Strength (first ingredient only, as recorded) | Pantoprazole (80mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-pantoprazole-1 -->
+
 ## Safety Considerations
 
 - **Drug interactions:** 597 interactions were identified. Examples:
@@ -175,6 +218,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report. This description therefore draws on general pharmacology and the cited reviews" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
 | 2026-12-01 | "All 20 licences are valid single-ingredient products, and none are cancelled." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -88,6 +88,31 @@ The most relevant publications are listed below. All are preclinical or review a
 | [14557287](https://pubmed.ncbi.nlm.nih.gov/14557287/) | 2003 | Review | Clin Microbiol Rev | Acyclic nucleoside phosphonates (cidofovir, adefovir, tenofovir) are active against DNA viruses and retroviruses |
 | [20874040](https://pubmed.ncbi.nlm.nih.gov/20874040/) | 2010 | Review | Pharmacotherapy | Overview of systemic pre-exposure prophylaxis for HIV |
 
+<!-- review:begin in-lt-20261225-tenofovir_disoproxil-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tenofovir Disoproxil is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | YRG CARE Medical Ctr., VHS Chennai CRS · NARI Pune CRS · NARI Clinic at NIV CRS and 1 more | 2005-05 – 2010-05 |
+| [NCT01641367](https://clinicaltrials.gov/study/NCT01641367) | A5288/MULTI-OCTAVE: Management Using Latest Technologies to Optimize Combination Therapy After Viral Failure | Phase 4 | Completed | 545 | BJ Medical College CRS (31441) · Chennai Antiviral Research and Treatment (CART) CRS (11701) | 2013-02-22 – 2018-12-31 |
+| [NCT01694017](https://clinicaltrials.gov/study/NCT01694017) | Economic, Clinical and Quality of Life Assessment in Patients on Antiretroviral Therapy | Phase 4 | Completed | 68 | Christian Medical College | 2012-11 – 2014-08 |
+| [NCT01074645](https://clinicaltrials.gov/study/NCT01074645) | Randomized Controlled Trial of Tenofovir in Patients of Reactivation of Hepatitis B Presenting as Acute on Chronic Liver Failure | Phase 4 | Completed | 27 | Department of Gastroenterology, GB Pant Hospital, | 2007-11 – 2009-10 |
+| [NCT01061151](https://clinicaltrials.gov/study/NCT01061151) | Evaluating Strategies to Reduce Mother-to-Child Transmission of HIV Infection in Resource-Limited Countries | Phase 3 | Completed | 3747 | Byramjee Jeejeebhoy Medical College (BJMC) CRS | 2011-03-01 – 2016-09-30 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | NARI Clinic at Gadikhana Dr. Kotnis Municipal Dispensary CRS · NARI Clinic at NIV CRS · NARI Pune CRS and 1 more | 2005-02 – 2015-05 |
+| [NCT02670772](https://clinicaltrials.gov/study/NCT02670772) | Dose Optimisation of Stavudine for the Treatment of HIV Infection | Phase 3 | Completed | 1077 | VHS-YRG Care Medical Centre | 2012-07 – 2015-12 |
+| [NCT00410072](https://clinicaltrials.gov/study/NCT00410072) | Entecavir Plus Tenofovir Combination Therapy Versus Entecavir Monotherapy in Naive Subjects With Chronic Hepatitis B | Phase 3 | Completed | 669 | Local Institution | 2007-04 – 2010-10 |
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | Byramjee Jeejeebhoy Medical College (BJMC) CRS | 2018-01-19 – 2020-10-03 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT01352715](https://clinicaltrials.gov/study/NCT01352715) | Study of Options for Second-Line Effective Combination Therapy (SELECT) | Phase 3 | Completed | 515 | BJ Medical College CRS (31441) · NARI Pune CRS · Y.R.G Ctr, for AIDS Research and Education (11701) | 2012-03-13 – 2014-10-29 |
+| [NCT01651403](https://clinicaltrials.gov/study/NCT01651403) | Study to Evaluate the Antiviral Efficacy, Safety and Tolerability of Tenofovir Disoproxil Fumarate Versus Placebo in Pediatric Participants With Chron… | Phase 3 | Active Not Recruiting | 90 | Nirmal Hospital Private Limited · Medanta -The Medicity · Colors Children Hospital and 3 more | 2012-12-06 – 2027-07 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 24 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-tenofovir_disoproxil-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved-indication text.
@@ -129,6 +154,25 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-tenofovir_disoproxil-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Tenofovir Disoproxil the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 30 tablets | 11 |
+| Pack and dosage form | strip of 10 tablets | 3 |
+| Pack and dosage form | packet of 1 Kit | 3 |
+| Pack and dosage form | strip of 30 tablets | 2 |
+| Pack and dosage form | strip of 2 kit | 1 |
+| Strength (first ingredient only, as recorded) | Tenofovir disoproxil fumarate (300mg) | 20 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-tenofovir_disoproxil-1 -->
+
 ## Safety Considerations
 
 The data compiled for this report contain no package-insert warnings, contraindications or drug-interaction records. Please refer to the package insert for safety information.
@@ -164,6 +208,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

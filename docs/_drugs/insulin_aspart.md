@@ -91,6 +91,31 @@ The data include 30 registered trials. The most relevant ones are listed below.
 | [12215068](https://pubmed.ncbi.nlm.nih.gov/12215068/) | 2002 | Review | Drugs | Aspart lowered HbA1c more than regular human insulin in T1D |
 | [29978361](https://pubmed.ncbi.nlm.nih.gov/29978361/) | 2019 | Review | Clin Pharmacokinet | Faster aspart as a new bolus option, with greater early glucose lowering |
 
+<!-- review:begin in-lt-20261225-insulin_aspart-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Insulin Aspart is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT02582242](https://clinicaltrials.gov/study/NCT02582242) | Comparing Efficacy and Safety of Thrice Daily Versus Twice Daily NovoMix® 30 (Biphasic Insulin Aspart 30) in Subjects With Type 2 Diabetes Inadequatel… | Phase 4 | Completed | 437 | Novo Nordisk Investigational Site | 2015-10-19 – 2017-04-18 |
+| [NCT01427920](https://clinicaltrials.gov/study/NCT01427920) | Comparison of Biphasic Insulin Aspart 30 Individually Adjusted by the Subject and the Trial Physician, Both Combined With Metformin in Subjects With T… | Phase 4 | Completed | 348 | Novo Nordisk Investigational Site | 2011-09 – 2012-07 |
+| [NCT02453685](https://clinicaltrials.gov/study/NCT02453685) | A Study to Compare Insulin Intensification of Biphasic Insulin Aspart 30 and Insulin Analogues (Insulin Glargine and Insulin Aspart) in Insulin naïve… | Phase 4 | Completed | 335 | Novo Nordisk Investigational Site | 2015-08-31 – 2016-09-20 |
+| [NCT03689374](https://clinicaltrials.gov/study/NCT03689374) | A Research Study to Compare Semaglutide to Insulin Aspart, When Taken Together With Metformin and Insulin Glargine, in People With Type 2 Diabetes | Phase 3 | Completed | 2274 | Novo Nordisk Investigational Site | 2018-10-01 – 2021-02-22 |
+| [NCT02500706](https://clinicaltrials.gov/study/NCT02500706) | Efficacy and Safety of Faster-acting Insulin Aspart Compared to NovoRapid® Both in Combination With Insulin Degludec in Adults With Type 1 Diabetes | Phase 3 | Completed | 1108 | Novo Nordisk Investigational Site | 2016-05-04 – 2017-08-16 |
+| [NCT01819129](https://clinicaltrials.gov/study/NCT01819129) | Efficacy and Safety of FIAsp Compared to Insulin Aspart in Combination With Insulin Glargine and Metformin in Adults With Type 2 Diabetes | Phase 3 | Completed | 881 | Novo Nordisk Investigational Site | 2013-09-09 – 2015-01-22 |
+| [NCT02670915](https://clinicaltrials.gov/study/NCT02670915) | Efficacy and Safety of Faster-acting Insulin Aspart Compared to NovoRapid® Both in Combination With Insulin Degludec in Children and Adolescents With… | Phase 3 | Completed | 834 | Novo Nordisk Investigational Site | 2016-05-04 – 2018-03-03 |
+| [NCT05013229](https://clinicaltrials.gov/study/NCT05013229) | A Research Study to See How Well the New Weekly Medicine IcoSema, Which is a Combination of Insulin Icodec and Semaglutide, Controls Blood Sugar Level… | Phase 3 | Completed | 679 | Apollo Hospital, Ahmedabad · Swasthya Diabetes Care · Apollo Hospital International Ltd and 15 more | 2021-11-30 – 2023-11-14 |
+| [NCT04848480](https://clinicaltrials.gov/study/NCT04848480) | A Research Study to Compare a New Weekly Insulin, Insulin Icodec, and an Available Daily Insulin, Insulin Degludec, Both in Combination With Mealtime… | Phase 3 | Completed | 582 | Diacare diabetes Hormonal Clinic · Calicut Medical College · All India Institute of Medical Sciences and 5 more | 2021-04-30 – 2022-12-02 |
+| [NCT04880850](https://clinicaltrials.gov/study/NCT04880850) | A Research Study to Compare Two Types of Insulin, a New Weekly Insulin, Insulin Icodec and an Available Daily Insulin, Insulin Glargine, Both in Combi… | Phase 3 | Completed | 582 | Kurnool Medical Collage · Medanta - The Medicity Multi-Speciality Hospital, Gurugram · St.John's Hospital and 14 more | 2021-05-14 – 2022-06-16 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 24 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-insulin_aspart-1 -->
+
 ## India Market Information
 
 Approved indication text is not available for these licences.
@@ -124,6 +149,32 @@ In the Indian Medicine Dataset, insulin aspart is recorded as Fiasp, Novorapid a
 
 <!-- review:end in-lic-20261106-insulin_aspart-1 -->
 
+<!-- review:begin in-lf-20261225-insulin_aspart-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Insulin Aspart the data hold 12 product entries; entries not marked as discontinued: 12; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | flexpen of 3 ml Suspension for Injection | 2 |
+| Pack and dosage form | penfill of 3 ml Suspension for Injection | 2 |
+| Pack and dosage form | pre-filled pen of 3 ml Solution for Injection | 2 |
+| Pack and dosage form | penfill of 3 ml Solution for Injection | 1 |
+| Pack and dosage form | packet of 5 Solution for Injection | 1 |
+| Pack and dosage form | packet of 5 suspension for injection | 1 |
+| Pack and dosage form | vial of 10 ml Injection | 1 |
+| Pack and dosage form | vial of 10 ml Solution for Injection | 1 |
+| Pack and dosage form | Other items: 1 | 1 |
+| Strength (first ingredient only, as recorded) | Insulin Aspart (100IU/ml) | 4 |
+| Strength (first ingredient only, as recorded) | Insulin Aspart (100IU) | 3 |
+| Strength (first ingredient only, as recorded) | Insulin Aspart (30%) | 3 |
+| Strength (first ingredient only, as recorded) | Insulin Aspart (50%) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 12 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-insulin_aspart-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -154,6 +205,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-20 | "Currently, detailed mechanism of action data is not available in the data compiled for this report, so this description rests on the known pharmacology of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
+| 2026-12-25 | Registration facts for India (counted over 12 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

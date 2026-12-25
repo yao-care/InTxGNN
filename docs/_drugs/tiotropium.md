@@ -84,6 +84,31 @@ None of these publications directly studies tiotropium in respiratory malformati
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | Preclinical | Chemico-biological Interactions | Mechanisms of ventilatory dysfunction in mice exposed to an organophosphorus nerve agent, a cholinergic-pathway model |
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Case report | Rev Fac Cienc Med (Córdoba) | COVID-19 in a young patient with pectus excavatum, a chest-wall deformity |
 
+<!-- review:begin in-lt-20261225-tiotropium-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tiotropium is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.91017 Boehringer Ingelheim Investigational Site · 205.452.91018 Boehringer Ingelheim Investigational Site · 205.452.91001 Boehringer Ingelheim Investigational Site and 12 more | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.91016 Boehringer Ingelheim Investigational Site · 1237.19.91013 Boehringer Ingelheim Investigational Site · 1237.19.91040 Boehringer Ingelheim Investigational Site and 25 more | 2015-01-13 – 2017-03-29 |
+| [NCT00387088](https://clinicaltrials.gov/study/NCT00387088) | Tiotropium / Respimat One Year Study in COPD. | Phase 3 | Completed | 3991 | 205.372.91005 Boehringer Ingelheim Investigational Site · 205.372.91016 Boehringer Ingelheim Investigational Site · 205.372.91003 Boehringer Ingelheim Investigational Site and 14 more | 2006-09 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01431274](https://clinicaltrials.gov/study/NCT01431274) | Tiotropium+Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2624 | 1237.5.91010 Boehringer Ingelheim Investigational Site · 1237.5.91002 Boehringer Ingelheim Investigational Site · 1237.5.91007 Boehringer Ingelheim Investigational Site and 6 more | 2011-09 – 2013-09 |
+| [NCT01431287](https://clinicaltrials.gov/study/NCT01431287) | Tiotropium +Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2539 | 1237.6.91003 Boehringer Ingelheim Investigational Site · 1237.6.91011 Boehringer Ingelheim Investigational Site · 1237.6.91004 Boehringer Ingelheim Investigational Site and 5 more | 2011-09 – 2013-11 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT00463567](https://clinicaltrials.gov/study/NCT00463567) | 26 Week Efficacy, Safety and Tolerability Study of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) | Phase 2/3 | Completed | 2059 | Novartis Investigator Site | 2007-04 – 2008-08 |
+| [NCT03158311](https://clinicaltrials.gov/study/NCT03158311) | Study to Compare QVM149 and Free Triple Combination of Salmeterol/Fluticasone + Tiotropium | Phase 3 | Completed | 1426 | Novartis Investigative Site | 2018-02-05 – 2019-07-19 |
+| [NCT01610037](https://clinicaltrials.gov/study/NCT01610037) | Comparison of Long-term Safety of the Combination Product QVA149A Against Placebo and Standard of Care Treatment in Chronic Obstructive Pulmonary Dise… | Phase 3 | Completed | 1215 | Novartis Investigative Site | 2012-10 – 2015-02 |
+| [NCT00877383](https://clinicaltrials.gov/study/NCT00877383) | Efficacy and Safety of Indacaterol Plus Tiotropium Versus Tiotropium Alone in Patients With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1142 | Novartis Investigator Site · Novartis Investigative Site | 2009-04 – 2010-02 |
+| [NCT01172808](https://clinicaltrials.gov/study/NCT01172808) | Evaluation of Tiotropium 2.5 and 5 mcg Once Daily Delivered Via the Respimat® Inhaler Compared to Placebo and Salmeterol HydroFluoroAlkane (HFA) Meter… | Phase 3 | Completed | 1071 | 205.418.91008 Boehringer Ingelheim Investigational Site · 205.418.91005 Boehringer Ingelheim Investigational Site · 205.418.91004 Boehringer Ingelheim Investigational Site and 6 more | 2010-08 – 2012-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 18 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-tiotropium-1 -->
+
 ## India Market Information
 
 Tiotropium is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The list below may be partial, and the approved indication text is not recorded in the local data.
@@ -124,6 +149,30 @@ Source: Indian Medicine Dataset (junioralive/Indian-Medicine-Dataset on GitHub),
 Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
+
+<!-- review:begin in-lf-20261225-tiotropium-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Tiotropium the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | packet of 120 MDI Inhaler | 3 |
+| Pack and dosage form | packet of 200 MDI Inhaler | 2 |
+| Pack and dosage form | bottle of 120 MDI Inhaler | 2 |
+| Pack and dosage form | packet of 15 rotacaps | 1 |
+| Pack and dosage form | bottle of 30 rotacaps | 1 |
+| Pack and dosage form | box of 120 MDI Inhaler | 1 |
+| Pack and dosage form | packet of 180 MDI Transhaler | 1 |
+| Pack and dosage form | bottle of 15 transcaps | 1 |
+| Pack and dosage form | Other items: 8 | 8 |
+| Strength (first ingredient only, as recorded) | Tiotropium (9mcg) | 11 |
+| Strength (first ingredient only, as recorded) | Tiotropium (18mcg) | 9 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-tiotropium-1 -->
 
 ## Safety Considerations
 
@@ -166,6 +215,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
 | 2026-12-01 | "Tiotropium is marketed in India as a single-ingredient product, and all licences in the co" → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

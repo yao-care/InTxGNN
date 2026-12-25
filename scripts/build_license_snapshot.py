@@ -47,6 +47,11 @@ def bundle_for(page):
     return None, None
 
 
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、怎麼算「現行」都在那支薄殼。
+BLFT = _load("in_blft", ROOT / "scripts" / "build_local_facts_table.py")
+
+
 def build(ws, tag=""):
     p = Path(ws) / ".claude/cache/license_facts" / f"{SITE}.json"
     if not p.exists():
@@ -68,7 +73,7 @@ def build(ws, tag=""):
         own = sorted({ck.mv2.norm_id(str(r.get("license_id") or "")) for r in tf.get("records") or []
                       if str(r.get("license_id") or "").strip()} |
                      {ck.mv2.norm_id(k) for k in ((fc or {}).get("licenses") or {})})
-        e = {"bundle": key, "facts": fc, "own": own}
+        e = {"bundle": key, "facts": fc, "own": own, "local": BLFT.local(tf.get("records") or [])}
         if S is not None and hasattr(S, "program_rows"):
             e["rows"], e["show"] = S.program_rows(tf, fc)
         drugs[page.stem] = e
@@ -109,8 +114,10 @@ if __name__ == "__main__":
     # 跟著依新快照改寫（--no-rewrite 不跑）。母目錄每週排程在 checker 前就會跑這支，改到的正文行只能是張數句。
     if "--no-rewrite" not in a:
         import subprocess
-        for _s in ("sync_license_tables.py", "rewrite_license_counts.py"):
-            _r = subprocess.run([sys.executable, str(ROOT / "scripts" / _s)])
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        for _s, _args in (("sync_license_tables.py", []), ("rewrite_license_counts.py", []),
+                          ("build_local_facts_table.py", ["--refresh"])):
+            _r = subprocess.run([sys.executable, str(ROOT / "scripts" / _s)] + _args)
             if _r.returncode:
                 print(f"  ✗ scripts/{_s} 失敗（exit {_r.returncode}）", file=sys.stderr)
                 sys.exit(1)

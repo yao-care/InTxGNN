@@ -90,6 +90,29 @@ The high TxGNN score is a computational prediction only. Irinotecan-specific cli
 | [28558150](https://pubmed.ncbi.nlm.nih.gov/28558150/) | 2017 | Safety/PK analysis | Cancer | Safety and pharmacokinetics of sacituzumab govitecan across epithelial cancers |
 | [40818326](https://pubmed.ncbi.nlm.nih.gov/40818326/) | 2026 | Preclinical | Biomaterials | Copper-irinotecan nanodrug-bacteria biohybrid for breast cancer immunotherapy |
 
+<!-- review:begin in-lt-20261225-irinotecan-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Irinotecan is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01183780](https://clinicaltrials.gov/study/NCT01183780) | A Study in Second Line Metastatic Colorectal Cancer | Phase 3 | Completed | 1072 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12-02 – 2016-06-20 |
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Rajiv Gandhi Cancer Institute and Research Centre · B P Poddar Hospital and Medical research Limited · Tata Memorial Hospital and 2 more | 2024-10-18 – 2032-01-20 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | Tata Memorial Hospital · Deenanath Mangeshkar Hospital & Research Centre · Sahyadri Speciality Hospital and 3 more | 2020-12-21 – 2027-07-29 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Rajiv Gandhi Cancer Institute and Research Centre · Asian Institute Of Gastroenterology · B P Poddar Hospital and Medical research Limited and 5 more | 2024-12-12 – 2029-04-13 |
+| [NCT06346392](https://clinicaltrials.gov/study/NCT06346392) | AZD0901 Compared With Investigator's Choice of Therapy in Participants With Second- or Later-line Advanced or Metastatic Gastric or Gastroesophageal J… | Phase 3 | Active Not Recruiting | 594 | Research Site | 2024-03-04 – 2026-10-14 |
+| [NCT03098030](https://clinicaltrials.gov/study/NCT03098030) | Dinutuximab and Irinotecan Versus Irinotecan to Treat Subjects With Relapsed or Refractory Small Cell Lung Cancer | Phase 2/3 | Completed | 483 | Sri Venkateshwara Hospitals · KLES Dr Prabhakar Kore Hospital & MRC · Jaslok Hospital & Research Center and 5 more | 2017-06-01 – 2020-03-26 |
+| [NCT04861558](https://clinicaltrials.gov/study/NCT04861558) | Efficacy of Hyperthermic Intraperitoneal Chemotherapy | Phase 3 | Recruiting | 213 | INDEPSO | 2021-05-01 – 2029-12 |
+| [NCT03709680](https://clinicaltrials.gov/study/NCT03709680) | Study Of Palbociclib Combined With Chemotherapy In Pediatric Patients With Recurrent/Refractory Solid Tumors | Phase 2 | Completed | 128 | Artemis hospital · All India Institute of Medical Sciences · Rajiv Gandhi Cancer Institute And Research Centre | 2019-05-24 – 2025-08-06 |
+| [NCT00856375](https://clinicaltrials.gov/study/NCT00856375) | NKTR-102 Versus Irinotecan in Patients With Second-Line, Irinotecan-Naïve, KRAS Mutant, Colorectal Cancer | Phase 2 | Completed | 83 | Investigator Site - Hyderabad · Investigator Site - Ahmedabad · Investigator Site - Bangalore and 3 more | 2008-12 – 2014-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-irinotecan-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -130,6 +153,26 @@ The Quick Overview and the product table under India Market Information show the
 > **Review correction (2026-12-01)**: Originally stated: "Twenty valid single-ingredient registrations exist in total." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201p-irinotecan-1 -->
+
+<!-- review:begin in-lf-20261225-irinotecan-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Irinotecan the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 10 |
+| Pack and dosage form | vial of 5 ml Injection | 5 |
+| Pack and dosage form | vial of 2 ml Injection | 3 |
+| Pack and dosage form | vial of 1 ml Injection | 2 |
+| Strength (first ingredient only, as recorded) | Irinotecan (100mg) | 11 |
+| Strength (first ingredient only, as recorded) | Irinotecan (40mg) | 7 |
+| Strength (first ingredient only, as recorded) | Irinotecan (20mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-irinotecan-1 -->
 
 ## Cytotoxicity
 
@@ -176,6 +219,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
 | 2026-12-01 | "Twenty valid single-ingredient registrations exist in total." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -102,6 +102,28 @@ Further registered trials (for example NCT00949884, NCT01216878, NCT05947448 and
 | [25398734](https://pubmed.ncbi.nlm.nih.gov/25398734/) | 2014 | Review | Adv Nutr | Sodium-to-potassium ratio and blood pressure, hypertension and related factors |
 | [39543422](https://pubmed.ncbi.nlm.nih.gov/39543422/) | 2025 | Commentary | Hypertens Res | How antihypertensive combinations affect potassium balance |
 
+<!-- review:begin in-lt-20261225-potassium-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Potassium is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00610324](https://clinicaltrials.gov/study/NCT00610324) | Effect of Oral Decontamination Using Chlorhexidine or Potassium Permanganate in ICU Patients | Phase 4 | Completed | 512 | Medical-Neuro Intensive Care Unit, K E M Hospital, Parel | 2004-05 – 2007-12 |
+| [NCT04026438](https://clinicaltrials.gov/study/NCT04026438) | Randomized Controlled Trial to Study the Outcome of Intravenous Phosphate Supplementation in Live Donors Undergoing Hepatectomy for Living Donor Liver… | Phase 4 | Completed | 130 | Institute of Liver and Biliary Sciences | 2019-01-21 – 2021-02-24 |
+| [NCT03738514](https://clinicaltrials.gov/study/NCT03738514) | Comparison of Efficacy of 5% Fluorocalcium Phosphosilicate Dentifrice and Potassium Nitrate Dentifrice on Dentinal Hypersensitivity | Phase 2 | Completed | 120 | Department of Periodontics, GDCRI Bangalore | 2017-12-22 – 2018-02-22 |
+| [NCT02738541](https://clinicaltrials.gov/study/NCT02738541) | Anti-calculus Efficacy of a Dentrifice Containing Sodium Pyrophosphate and Potassium Pyrophosphate in Heavy Calculus Formers | Phase 2 | Completed | 60 | Government Dental College and Research Institute | 2015-08 – 2016-02 |
+| [NCT02546804](https://clinicaltrials.gov/study/NCT02546804) | A Clinical Trial to Study the Effects of Two Home Made Mouthwashes in Patients With Gum Diseases | N/A | Completed | 90 | Agrima Singh | 2015-06 – 2015-12 |
+| [NCT03459911](https://clinicaltrials.gov/study/NCT03459911) | A Bioequivalence Study of Losartan Potassium Tablets (Containing Losartan Potassium 100 mg) in Normal, Healthy, Adults Under Fasting Conditions | Phase 1 | Completed | 66 | Clinical Unit, Reliance Life Sciences Pvt. Ltd. | 2018-02-16 – 2018-03-16 |
+| [NCT01218022](https://clinicaltrials.gov/study/NCT01218022) | Bioequivalence Study of Losartan Potassium (100 mg Tablet) [Test Formulation, Torrent Pharmaceuticals Ltd., India] Versus Cozaar® (100 mg Tablet) [Ref… | Phase 1 | Completed | – | Torrent BE Centre | – |
+| [NCT01218698](https://clinicaltrials.gov/study/NCT01218698) | Bioequivalence Study of Losartan Potassium (100 mg Tablet) [Test Formulation, Torrent Pharmaceuticals Ltd., India] Versus Cozaar® (100 mg Tablet) [Ref… | Phase 1 | Completed | – | Torrent BE Centre | – |
+| [NCT01218724](https://clinicaltrials.gov/study/NCT01218724) | Bioequivalence Study of Losartan Potassium and Hydrochlorothiazide (100 mg / 25 mg Tablet) [Test Formulation, Torrent Pharmaceuticals Ltd., India] Ver… | Phase 1 | Completed | – | Torrent BE Centre | – |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 9 trials found, 9 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-potassium-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -123,6 +145,22 @@ The Quick Overview and the product table under India Market Information show the
 > **Review correction (2026-12-01)**: Originally stated: "All three are valid single-ingredient registrations." Removed: it described the products as single-ingredient or combination products in a way that did not match the Indian medicine data (the Indian Medicine Dataset as of 2026-11-06). Revised 2026-11-24: the hard-coded number of records and the wording about the old table were dropped; the Quick Overview and the product table under India Market Information show the current figures. Updated 2026-12-01: fixed licence counts and status removed; the current figures are in the Quick Overview and the product table under India Market Information. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261106-potassium-1 -->
+
+<!-- review:begin in-lf-20261225-potassium-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Potassium the data hold 3 product entries; entries not marked as discontinued: 3; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 2 |
+| Pack and dosage form | bottle of 200 ml Oral Solution | 1 |
+| Strength (first ingredient only, as recorded) | Potassium Magnesium Citrate (978mg) | 3 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 3 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-potassium-1 -->
 
 ## Safety Considerations
 
@@ -157,6 +195,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-12-01 | "Detailed mechanism of action data is not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+| 2026-12-25 | Registration facts for India (counted over 3 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 9 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

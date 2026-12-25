@@ -86,6 +86,31 @@ For the other predictions, evidence is weaker. Tendinitis, myositis fibrosa, idi
 | [30001248](https://pubmed.ncbi.nlm.nih.gov/30001248/) | 2018 | Review (adverse effects) | Clin Neuropharmacol | Sexual dysfunction reported with pregabalin, mostly dose related |
 | [28223480](https://pubmed.ncbi.nlm.nih.gov/28223480/) | 2017 | Preclinical | PNAS | Pregabalin inhibits cortical spreading depression in vivo |
 
+<!-- review:begin in-lt-20261225-pregabalin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Pregabalin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00624780](https://clinicaltrials.gov/study/NCT00624780) | Safety and Efficacy Evaluation Of Pregabalin (Lyrica) With Patients With Generalized Anxiety Disorder | Phase 4 | Completed | 615 | Pfizer Investigational Site | 2009-05 – 2012-04 |
+| [NCT00313820](https://clinicaltrials.gov/study/NCT00313820) | Efficacy Of Pregabalin In Subjects With Post-Stroke Central Neuropathic Pain | Phase 4 | Completed | 220 | Pfizer Investigational Site | 2006-08 – 2008-09 |
+| [NCT00351611](https://clinicaltrials.gov/study/NCT00351611) | Vision Testing in Patients With Partial Seizures Receiving Either Lyrica or Placebo | Phase 4 | Completed | 187 | Netra Diagnostics (P) Ltd · Krishna Institute of Medical Sciences Ltd. · King George Hospital and 14 more | 2006-07-26 – 2020-02-04 |
+| [NCT01020474](https://clinicaltrials.gov/study/NCT01020474) | Adolescent Fibromyalgia Study | Phase 4 | Completed | 107 | Krishna Institute of Medical Sciences Ltd · Mallikatta Neuro Centre · Sushrut Hospital, Research Centre & Post Graduate Institute of Orthopaedics and 1 more | 2010-05 – 2014-12 |
+| [NCT03604354](https://clinicaltrials.gov/study/NCT03604354) | Safety and Efficacy of Pre-emptive Tapentadol vs Pregabalin in Post Operative Pain Following Surgery | Phase 4 | Completed | 95 | All India Institute of Medical Sciences | 2018-08-01 – 2020-05-19 |
+| [NCT01020526](https://clinicaltrials.gov/study/NCT01020526) | Pregabalin In Adolescent Patients With Fibromyalgia | Phase 4 | Completed | 63 | Krishna Institute of Medical Sciences Ltd · Mallikatta Neuro Center · Sushrut Hospital, Research Centre & Post Graduate Institute of Orthopaedics and 1 more | 2010-09 – 2015-06 |
+| [NCT06790537](https://clinicaltrials.gov/study/NCT06790537) | Efficacy of Pregabalin for Diabetic Pruritus - A Randomized Controlled Study. | Phase 4 | Recruiting | 46 | Department of Endocrinology , PGIMER, Chandigarh | 2025-04-17 – 2026-06-30 |
+| [NCT02187159](https://clinicaltrials.gov/study/NCT02187159) | Treatment of Pain Associated With Fibromyalgia | Phase 3 | Completed | 1270 | Ahmedabad · Surat · Bangalore and 4 more | 2014-11 – 2016-07-07 |
+| [NCT01270828](https://clinicaltrials.gov/study/NCT01270828) | Safety And Efficacy Study Of Once Daily Controlled Release Pregabalin In The Treatment Of Patients With Postherpetic Neuralgia | Phase 3 | Completed | 806 | Medanta Institute of Neurosciences · Manipal Hospital · M. S. Ramaiah Medical College and Hospitals and 2 more | 2011-03 – 2014-11 |
+| [NCT00333866](https://clinicaltrials.gov/study/NCT00333866) | Randomized, Double-Blind, Placebo-Controlled Trial Of Pregabalin In Patients With Fibromyalgia. | Phase 3 | Completed | 747 | Pfizer Investigational Site | 2006-07 – 2007-11 |
+| [NCT00280059](https://clinicaltrials.gov/study/NCT00280059) | Study Of The Safety And Efficacy Of Lyrica In The Treatment Of Newly Diagnosed Partial Epilepsy | Phase 3 | Completed | 660 | Pfizer Investigational Site | 2006-08 – 2010-04 |
+| [NCT01463306](https://clinicaltrials.gov/study/NCT01463306) | A 12-Month Study To Evaluate The Safety And Tolerability Of Pregabalin As Add-On Therapy In Pediatric Subjects 1 Month To 16 Years Of Age With Partial… | Phase 3 | Completed | 605 | Mangala Hospital & Mangala Kidney Foundation · Getwell Hospital and Research Institute · KEM Hospital Research Centre | 2012-02-21 – 2019-08-22 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 25 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-pregabalin-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The licence records contain no approved indication text.
@@ -135,6 +160,25 @@ All products are oral (tablets, SR tablets and capsules). Many of the registered
 
 <!-- review:end in-lic-20261124b-pregabalin-1 -->
 
+<!-- review:begin in-lf-20261225-pregabalin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Pregabalin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 13 |
+| Pack and dosage form | strip of 10 tablet sr | 5 |
+| Pack and dosage form | strip of 10 capsules | 2 |
+| Strength (first ingredient only, as recorded) | Pregabalin (75mg) | 16 |
+| Strength (first ingredient only, as recorded) | Pregabalin (150mg) | 3 |
+| Strength (first ingredient only, as recorded) | Pregabalin (50mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-pregabalin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** anxiety and neurotic disorders, dysthymic disorder, thrombocytopenia, angioedema (including hereditary and ACE-inhibitor-type), myopathy and rhabdomyolysis, impaired renal function, and atrioventricular block. These should be verified against the product label.
@@ -175,6 +219,8 @@ Below is the review log for this page: statements checked against the Indian med
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
 | 2026-11-24 | Revised: the single-ingredient classification | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

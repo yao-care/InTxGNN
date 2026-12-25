@@ -68,6 +68,31 @@ Currently no related clinical trials registered for epiglottis neoplasm.
 
 Currently no related literature available for epiglottis neoplasm.
 
+<!-- review:begin in-lt-20261225-bevacizumab-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Bevacizumab is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT01932125](https://clinicaltrials.gov/study/NCT01932125) | An Interventional Study of Avastin (Bevacizumab) in Patients With Advanced/Metastatic Epithelial Ovarian Cancer, Fallopian Tube Cancer or Primary Peri… | Phase 4 | Completed | 100 | Manipal Hospital · HealthCare Global Enterprises Limited · Marthwada Regional Cancer Center & Research Institute and 10 more | 2018-12-05 – 2025-06-18 |
+| [NCT00468429](https://clinicaltrials.gov/study/NCT00468429) | Subconjunctival Bevacizumab to Prevent Bleb Failure After Glaucoma Filtration Surgery | Phase 4 | Unknown | 40 | Grewal Eye Institute | 2007-05 – 2007-12 |
+| [NCT00384176](https://clinicaltrials.gov/study/NCT00384176) | First Line Metastatic Colorectal Cancer Therapy in Combination With FOLFOX | Phase 2/3 | Completed | 1814 | Research Site | 2006-08-30 – 2015-08-19 |
+| [NCT06921785](https://clinicaltrials.gov/study/NCT06921785) | Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma | Phase 3 | Recruiting | 1220 | Research Site | 2025-05-06 – 2030-09-30 |
+| [NCT07216703](https://clinicaltrials.gov/study/NCT07216703) | A Clinical Study of Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) as First-line Maintenance Treatment of Cervical Canc… | Phase 3 | Recruiting | 1023 | Mahatma Gandhi Cancer Hospital and Research Institute ( Site 1714) · KLES Prabhakar Kore Hospital & Medical Research Centre [M] ( Site 1705) · Tata Memorial Hospital ( Site 1703) and 1 more | 2026-01-19 – 2031-10-29 |
+| [NCT01239732](https://clinicaltrials.gov/study/NCT01239732) | A Study of the Addition of Avastin (Bevacizumab) to Carboplatin and Paclitaxel Therapy in Patients With Ovarian Cancer | Phase 3 | Completed | 1021 | Bangalore · Hyderabad · Jaipur and 3 more | 2010-12 – 2015-03 |
+| [NCT07221357](https://clinicaltrials.gov/study/NCT07221357) | A Study to Evaluate the Safety and Efficacy of Pumitamig in Combination With Chemotherapy Versus Bevacizumab in Combination With Chemotherapy in Parti… | Phase 2/3 | Recruiting | 990 | Local Institution - 0010 · Local Institution - 0654 · Local Institution - 0036 and 4 more | 2025-12-31 – 2034-03-11 |
+| [NCT07851025](https://clinicaltrials.gov/study/NCT07851025) | Torvutatug Samrotecan Plus Bevacizumab as First-line Maintenance in Non-Homologous Recombination Deficiency (Non-HRD) Positive Advanced Epithelial Ova… | Phase 3 | Recruiting | 950 | Research Site | 2026-09-16 – 2033-08-29 |
+| [NCT03847428](https://clinicaltrials.gov/study/NCT03847428) | Assess Efficacy and Safety of Durvalumab Alone or Combined With Bevacizumab in High Risk of Recurrence HCC Patients After Curative Treatment | Phase 3 | Completed | 908 | Research Site | 2019-04-29 – 2026-07-27 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | Tata Memorial Hospital · Deenanath Mangeshkar Hospital & Research Centre · Sahyadri Speciality Hospital and 3 more | 2020-12-21 – 2027-07-29 |
+| [NCT07222800](https://clinicaltrials.gov/study/NCT07222800) | Symbiotic-GI-03: A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Adult Participants With Metastatic C… | Phase 3 | Recruiting | 800 | Nirmal Hospital Pvt Ltd. · Radhakrishna Multispecialty Hospital & IVF Centre · HCG Manavata Cancer Centre and 1 more | 2025-12-11 – 2031-08-17 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | Vedanta Institute of Medical Sciences · Healthcare Global Enterprises Limited · Lakeshore Hospital & Research Center Limited and 7 more | 2008-04 – 2015-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 28 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-bevacizumab-1 -->
+
 ## India Market Information
 
 The licence list may be partial. The table below lists the valid single-ingredient registrations held in the data; no indication text is recorded for them.
@@ -109,6 +134,29 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-bevacizumab-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Bevacizumab the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 4 ml Injection | 7 |
+| Pack and dosage form | vial of 16 ml Injection | 5 |
+| Pack and dosage form | vial of 16 ml Solution for Infusion | 2 |
+| Pack and dosage form | vial of 1 Injection | 2 |
+| Pack and dosage form | vial of 4 ml Solution for Infusion | 2 |
+| Pack and dosage form | vial of 16 ml Solution for Injection | 1 |
+| Pack and dosage form | vial of 12 ml Injection | 1 |
+| Strength (first ingredient only, as recorded) | Bevacizumab (100mg) | 10 |
+| Strength (first ingredient only, as recorded) | Bevacizumab (400mg) | 9 |
+| Strength (first ingredient only, as recorded) | Bevacizumab (300mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-bevacizumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +196,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-11-24 | Revised: wording about the earlier partial table and hard-coded counts | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

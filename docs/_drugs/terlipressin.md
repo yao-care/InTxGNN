@@ -80,6 +80,31 @@ Publications relevant to pulmonary hypertension:
 | [30971593](https://pubmed.ncbi.nlm.nih.gov/30971593/) | 2019 | Comparative study | Ann Card Anaesth | Terlipressin versus norepinephrine to prevent milrinone-induced systemic hypotension in cardiac surgery patients with pulmonary hypertension, hypothesised to avoid raising pulmonary pressures |
 | [34179513](https://pubmed.ncbi.nlm.nih.gov/34179513/) | 2021 | Systematic review protocol | BMJ Paediatr Open | Protocol to review efficacy and safety of vasopressin and terlipressin in preterm neonates |
 
+<!-- review:begin in-lt-20261225-terlipressin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Terlipressin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT03584087](https://clinicaltrials.gov/study/NCT03584087) | Efficacy of Terlipressin Therapy in Acute Variceal Haemorrhage After EVL | Phase 4 | Completed | 74 | Post Graduate Institute of Medical Education and Research | 2018-05-07 – 2019-07-31 |
+| [NCT06027970](https://clinicaltrials.gov/study/NCT06027970) | Efficacy of Continuous Terlipressin Therapy After Endoscopic Variceal Ligation | Phase 3 | Unknown | 165 | Department of Internal Medicine, Post Graduate Institute of Medical Education and Research, | 2023-09 – 2024-12 |
+| [NCT03822091](https://clinicaltrials.gov/study/NCT03822091) | Terlipressin Infusion Alone Vs Terlipressin With Noradrenaline Infusion In The Treatment of Hepatorenal Syndrome Type 1 | Phase 3 | Completed | 60 | Post Graduate Institute of Medical Education and Research | 2019-01-28 – 2020-01-30 |
+| [NCT06815770](https://clinicaltrials.gov/study/NCT06815770) | Efficacy and Safety of Continuous Infusion of Terlipressin vs Bolus Terlipressin in ACLF Patients With Acute Esophageal Variceal Bleed | Phase 2/3 | Not Yet Recruiting | 60 | Institute of Liver & Biliary Sciences (ILBS) | 2025-02-10 – 2026-02-28 |
+| [NCT01637454](https://clinicaltrials.gov/study/NCT01637454) | TYPE 2 HEPATORENAL SYNDROME | Phase 3 | Completed | 46 | Postgraduate Institute of Medical Education and Research Chandigarh | 2009-01 – 2011-12 |
+| [NCT06256432](https://clinicaltrials.gov/study/NCT06256432) | Endothelin Receptor Antagonism With Ambrisentan to Treat Hepatorenal Syndrome | Phase 2 | Terminated | 24 | Aster CMI Hospital · Sir HN Reliance Hospital Foundation · All India Institute of Medical Sciences and 3 more | 2024-04-17 – 2026-08-27 |
+| [NCT04819568](https://clinicaltrials.gov/study/NCT04819568) | Comparison of Bolus Versus Continuous Infusion of Terlipressin Cirrhotic Patients With Septic Shock. | N/A | Unknown | 310 | Institute of Liver & Biliary Sciences | 2021-06-25 – 2022-03-19 |
+| [NCT02468063](https://clinicaltrials.gov/study/NCT02468063) | To Assess the Efficacy of Early Introduction of a Combination of Low Dose Vasopressin Analogue in Addition to Noradrenaline as a Vasopressor in Patien… | N/A | Completed | 184 | Institute of Liver and Biliary Sciences | 2015-05-01 – 2017-05-31 |
+| [NCT03144713](https://clinicaltrials.gov/study/NCT03144713) | Efficacy and Safety of Terlipressin With Albumin Versus Midodrine With Albumin Versus Albumin Alone in Prevention of Paracentesis Induced Circulatory… | N/A | Completed | 150 | Institute of Liver and Biliary Sciences | 2017-05-28 – 2018-04-30 |
+| [NCT06556472](https://clinicaltrials.gov/study/NCT06556472) | Safety and Efficacy of Continuous Infusion of Terlipressin With Norepinephrine Versus Norepinephrine Alone in Improving Outcomes of Acute Kidney Injur… | N/A | Unknown | 126 | Institute of Liver & Biliary Sciences (ILBS) | 2024-08-15 – 2025-08-31 |
+| [NCT02573727](https://clinicaltrials.gov/study/NCT02573727) | To Compare the Response Rate of Noradrenaline vs. Terlipressin in Hepatorenal Syndrome in Patients With Acute on Chronic Liver Failure | N/A | Completed | 120 | Institute of liver and Biliary Sciences | 2015-10 – 2017-01 |
+| [NCT02695862](https://clinicaltrials.gov/study/NCT02695862) | To Assess Safety and Efficacy of Bolus Versus Continuous Infusion of Terlipressin in Acute Variceal Bleeding | N/A | Completed | 110 | Institute of liver and Biliary Sciences | 2016-05-05 – 2018-01-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-terlipressin-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -121,6 +146,25 @@ The recorded products are injectables. The Quick Overview and the product table 
 
 <!-- review:end in-lic-20261201p-terlipressin-1 -->
 
+<!-- review:begin in-lf-20261225-terlipressin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Terlipressin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 10 ml Injection | 12 |
+| Pack and dosage form | vial of 1 Injection | 4 |
+| Pack and dosage form | ampoule of 10 ml Injection | 4 |
+| Strength (first ingredient only, as recorded) | Terlipressin (1mg) | 18 |
+| Strength (first ingredient only, as recorded) | Terlipressin (0.1mg) | 1 |
+| Strength (first ingredient only, as recorded) | Terlipressin (100mcg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-terlipressin-1 -->
+
 ## Safety Considerations
 
 - **Respiratory failure and ischaemic events** are known terlipressin concerns and are particularly relevant for any pulmonary or cardiovascular use.
@@ -153,6 +197,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Terlivaz (terlipressin) prescribing information, Keenova Hospital Products Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354) |
 | 2026-12-01 | "There are 20 valid single-ingredient licences in total, all injectable." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

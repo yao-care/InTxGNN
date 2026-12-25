@@ -97,6 +97,31 @@ For reference, the strongest items under the other predictions are:
 | [12698575](https://pubmed.ncbi.nlm.nih.gov/12698575/) | 2002 | Preclinical (animal) | Antibiot Khimioter | Azithromycin was highly active in experimental brucellosis |
 | [26408070](https://pubmed.ncbi.nlm.nih.gov/26408070/) | 2015 | Systematic review (Cochrane) | Cochrane Database Syst Rev | Antibiotics for preventing lower respiratory tract infections in high-risk children; indirect relevance |
 
+<!-- review:begin in-lt-20261225-azithromycin-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Azithromycin is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT07436104](https://clinicaltrials.gov/study/NCT07436104) | Mortality Control Program for Economically Productive Age Group in Tribal Area of Melghat. | Phase 4 | Completed | 72564 | Mahatma Gandhi Tribal Hospital Karmgram Utavali Dharni Amaravati | 2004-01-01 – 2023-08-31 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Indian Council of Medical Research, Division of Epidemiology and Communicable Diseases | 2020-03-19 – 2038-09-30 |
+| [NCT03871491](https://clinicaltrials.gov/study/NCT03871491) | Azithromycin-Prevention in Labor Use Study (A-PLUS) | Phase 3 | Completed | 58747 | Jawaharlal Nehru Medical College · Lata Medical Research Foundation | 2020-09-01 – 2022-09-30 |
+| [NCT03130114](https://clinicaltrials.gov/study/NCT03130114) | Antibiotics for Children With Severe Diarrhoea | Phase 3 | Completed | 8268 | Centre for Public Health Kinetics | 2017-05-13 – 2020-01-15 |
+| [NCT00643149](https://clinicaltrials.gov/study/NCT00643149) | A Multicenter, Randomized, Double-Blind, Double-Dummy Study Of Azithromycin SR Versus Amoxicillin For The Treatment Of Strep Throat In Children | Phase 3 | Completed | 693 | Pfizer Investigational Site | 2003-05 – 2004-03 |
+| [NCT00644293](https://clinicaltrials.gov/study/NCT00644293) | A Multicenter, Randomized, Double-Blind, Double-Dummy Comparative Trial of Azithromycin Sustained Release Versus 3-Day Azithromycin for the Treatment… | Phase 3 | Completed | 598 | Pfizer Investigational Site | 2003-01 – 2004-04 |
+| [NCT00644449](https://clinicaltrials.gov/study/NCT00644449) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Levofloxacin for the Treatment of Acute Symptoms of Chron… | Phase 3 | Completed | 551 | Pfizer Investigational Site | 2003-01 – 2004-03 |
+| [NCT00643409](https://clinicaltrials.gov/study/NCT00643409) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Levofloxacin for the Treatment of Sinus Infections in Adu… | Phase 3 | Completed | 541 | Pfizer Investigational Site | 2003-01 – 2004-02 |
+| [NCT00643227](https://clinicaltrials.gov/study/NCT00643227) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Clarithromycin Extended Release for the Treatment of Pneu… | Phase 3 | Completed | 504 | Pfizer Investigational Site | 2003-01 – 2004-03 |
+| [NCT00643734](https://clinicaltrials.gov/study/NCT00643734) | A Multicenter, Randomized, Double-Blind, Double-Dummy Trial of Azithromycin SR Compared With Levofloxacin for the Treatment of Mild to Moderate Pneumo… | Phase 3 | Completed | 468 | Pfizer Investigational Site | 2003-04 – 2004-04 |
+| [NCT00074841](https://clinicaltrials.gov/study/NCT00074841) | Trial of Azithromycin Plus Chloroquine Versus Sulfadoxine-Pyrimethamine Plus Chloroquine for the Treatment of Uncomplicated Malaria in India | Phase 2/3 | Completed | 230 | Pfizer Investigational Site | 2003-09 – 2005-01 |
+| [NCT00282919](https://clinicaltrials.gov/study/NCT00282919) | A Three Day Trial of Azithromycin Plus Chloroquine for the Treatment of Uncomplicated Plasmodium Falciparum Malaria | Phase 2 | Completed | 110 | Pfizer Investigational Site | 2006-03 – 2008-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-azithromycin-1 -->
+
 ## India Market Information
 
 Azithromycin is listed in the Indian Medicine Dataset; the Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is not recorded on these licences.
@@ -138,6 +163,30 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 <!-- licenses:end -->
 
+<!-- review:begin in-lf-20261225-azithromycin-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Azithromycin the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 6 tablets | 8 |
+| Pack and dosage form | strip of 3 tablets | 7 |
+| Pack and dosage form | strip of 3 capsules | 1 |
+| Pack and dosage form | strip of 3 tablet xl | 1 |
+| Pack and dosage form | bottle of 15 ml Syrup | 1 |
+| Pack and dosage form | strip of 1 Tablet | 1 |
+| Pack and dosage form | strip of 10 tablet dt | 1 |
+| Strength (first ingredient only, as recorded) | Azithromycin (500mg) | 11 |
+| Strength (first ingredient only, as recorded) | Azithromycin (250mg) | 7 |
+| Strength (first ingredient only, as recorded) | Azithromycin (200mg) | 1 |
+| Strength (first ingredient only, as recorded) | Azithromycin (100mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-azithromycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and disease associations (from the knowledge graph, not label text)**: long QT syndrome, familial long QT syndrome, torsades de pointes, liver disease, gallbladder disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, myasthenia gravis, neuromuscular junction disease, hearing disorder, and auditory system disease.
@@ -172,6 +221,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
 | 2026-12-01 | "Azithromycin is marketed in India with 20 valid single-ingredient registrations." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,31 @@ Note: NCT00053339, a Phase 3 trial of trastuzumab with or without tamoxifen, was
 
 ---
 
+<!-- review:begin in-lt-20261225-trastuzumab-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Trastuzumab is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02419742](https://clinicaltrials.gov/study/NCT02419742) | Safety and Efficacy of Trastuzumab as Part of Breast Cancer Treatment Regimen | Phase 4 | Completed | 110 | Yashoda Hospital · Manipal Hospital; Department of Oncology · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 3 more | 2015-08-18 – 2021-06-24 |
+| [NCT06429761](https://clinicaltrials.gov/study/NCT06429761) | Phase 4 Study to Assess the Safety of Trastuzumab Deruxtecan, in Indian Patients | Phase 4 | Active Not Recruiting | 100 | Research Site | 2025-01-02 – 2026-10-31 |
+| [NCT02658734](https://clinicaltrials.gov/study/NCT02658734) | A Study of Trastuzumab Emtansine in Indian Patients With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Unresectable Locally Advanced or Met… | Phase 4 | Completed | 70 | Apollo Hospitals International Limited · Manipal Hospital; Department of Oncology · Tata Memorial Hospital; Dept of Medical Oncology and 10 more | 2016-11-01 – 2019-12-14 |
+| [NCT02445586](https://clinicaltrials.gov/study/NCT02445586) | Safety Study of Pertuzumab (in Combination With Trastuzumab and Docetaxel) in Indian Participants With Breast Cancer | Phase 4 | Completed | 52 | Tata Memorial Hospital; Dept of Medical Oncology · Kokilaben Dhirubhai Ambani Hospital & Medical Research Institute · Jehangir Clinical Development Centre Pvt. Ltd; Cancer Research Room and 6 more | 2015-08-17 – 2018-09-26 |
+| [NCT01260194](https://clinicaltrials.gov/study/NCT01260194) | A Study of Herceptin (Trastuzumab) in Combination With Standard Chemotherapy in Patients With HER Positive Metastatic Gastric Cancer | Phase 4 | Terminated | 4 | Bangalore · New Delhi · Nagpur and 2 more | 2011-06 – 2015-01 |
+| [NCT00490139](https://clinicaltrials.gov/study/NCT00490139) | ALTTO (Adjuvant Lapatinib And/Or Trastuzumab Treatment Optimisation) Study; BIG 2-06/N063D | Phase 3 | Completed | 8381 | Novartis Investigative Site | 2007-05-16 – 2021-07-01 |
+| [NCT04873362](https://clinicaltrials.gov/study/NCT04873362) | A Study Evaluating the Efficacy and Safety of Adjuvant Atezolizumab or Placebo and Trastuzumab Emtansine for Participants With HER2-Positive Breast Ca… | Phase 3 | Active Not Recruiting | 1188 | Hemato Oncology Clinic Ahmedabad Pvt Ltd · Manipal Hospital · Tata Memorial Hospital and 6 more | 2021-05-04 – 2034-10-02 |
+| [NCT04784715](https://clinicaltrials.gov/study/NCT04784715) | Trastuzumab Deruxtecan (T-DXd) With or Without Pertuzumab Versus Taxane, Trastuzumab and Pertuzumab in HER2-positive Metastatic Breast Cancer (DESTINY… | Phase 3 | Active Not Recruiting | 1157 | Research Site | 2021-04-26 – 2029-12-31 |
+| [NCT01785420](https://clinicaltrials.gov/study/NCT01785420) | Pre Operative Trastuzumab in Operable Breast Cancer | Phase 3 | Terminated | 1100 | Tata Memorial Centre | 2013-05-08 – 2026-09-11 |
+| [NCT00829166](https://clinicaltrials.gov/study/NCT00829166) | A Study of Trastuzumab Emtansine Versus Capecitabine + Lapatinib in Participants With HER2-positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 991 | Bangalore · Gurgaon · Kolkata and 2 more | 2009-02 – 2015-09 |
+| [NCT05113251](https://clinicaltrials.gov/study/NCT05113251) | Trastuzumab Deruxtecan (T-DXd) Alone or in Sequence With THP, Versus Standard Treatment (ddAC-THP), in HER2-positive Early Breast Cancer | Phase 3 | Active Not Recruiting | 927 | Research Site | 2021-10-25 – 2027-04-30 |
+| [NCT05152147](https://clinicaltrials.gov/study/NCT05152147) | A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and E… | Phase 3 | Active Not Recruiting | 920 | All India Institute of Medical Sciences, Bhubaneswar · Artemis Hospital · MNJ Institute of Oncology and Regional Cancer Centre and 3 more | 2021-12-02 – 2027-09-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 40 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-trastuzumab-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The data compiled for this report did not include approved indication text for any of them.
@@ -145,6 +170,26 @@ Only part of the licence list is held in the data; the list may be incomplete.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin in-lf-20261225-trastuzumab-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Trastuzumab the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | vial of 1 Injection | 17 |
+| Pack and dosage form | vial of 1 Powder for infusion | 1 |
+| Pack and dosage form | vial of 20 ml Injection | 1 |
+| Pack and dosage form | vial of 1 Solution for Infusion | 1 |
+| Strength (first ingredient only, as recorded) | Trastuzumab (440mg) | 13 |
+| Strength (first ingredient only, as recorded) | Trastuzumab (150mg) | 6 |
+| Strength (first ingredient only, as recorded) | Trastuzumab (100mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-trastuzumab-1 -->
 
 ## Cytotoxicity
 
@@ -194,6 +239,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
 | 2026-12-01 | "Trastuzumab has 20 valid single-ingredient registrations in India and no cancelled ones." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

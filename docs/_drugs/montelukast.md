@@ -93,6 +93,31 @@ The 10 most relevant trials (of 17 identified) are listed below.
 | [30038355](https://pubmed.ncbi.nlm.nih.gov/30038355/) | 2019 | Review | Bone Marrow Transplant | Diagnostic and therapeutic challenges in BOS after transplantation |
 | [14766663](https://pubmed.ncbi.nlm.nih.gov/14766663/) | 2004 | Commentary | Am J Respir Crit Care Med | Montelukast in RSV bronchiolitis |
 
+<!-- review:begin in-lt-20261225-montelukast-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Montelukast is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02014532](https://clinicaltrials.gov/study/NCT02014532) | Role of Leukotriene Receptor Antagonists in Treatment of Chronic Periodontitis | Phase 4 | Completed | 60 | Tatyasaheb Kore Dental College and Research Centre, New Pargaon | 2012-03 – 2013-10 |
+| [NCT00565955](https://clinicaltrials.gov/study/NCT00565955) | Effect of Addition of Oral Montelukast to Standard Treatment in Acute Moderate to Severe Asthma in Children | Phase 3 | Completed | 116 | All India Institute of Medical Sciences | 2007-03 – 2008-10 |
+| [NCT01437735](https://clinicaltrials.gov/study/NCT01437735) | Dose Finding Study for QAW039 in Asthma | Phase 2 | Completed | 1043 | Novartis Investigative Site | 2011-08 – 2013-11 |
+| [NCT01674504](https://clinicaltrials.gov/study/NCT01674504) | Bioequivalence Study of Montelukast Sodium Chewable Tablets 4mg and 5mg Under Fasting Condition | Phase 1 | Completed | 63 | Bioserve Clinical Research Private Limited | 2010-01 – 2010-01 |
+| [NCT01055041](https://clinicaltrials.gov/study/NCT01055041) | Controller Medications in the Management of Bronchial Asthma | N/A | Completed | 50 | Sir Takthasinhji General Hospital Bhavnagar, Gujarat, India | 2008-12 – 2009-07 |
+| [NCT01691456](https://clinicaltrials.gov/study/NCT01691456) | Bioequivalence Study of Montelukast Sodium Oral Granules 4mg Under Fasting Condition | Phase 1 | Completed | 45 | AXIS Clinicals Limited, | 2011-01 – 2011-02 |
+| [NCT01671722](https://clinicaltrials.gov/study/NCT01671722) | Bioequivalence Study of Montelukast Sodium Tablets 10mg Under Fed Condition | Phase 1 | Completed | 43 | Bioserve Clinical Research Private Limited | 2010-02 – 2010-03 |
+| [NCT01671709](https://clinicaltrials.gov/study/NCT01671709) | Bioequivalence Study of Montelukast Sodium Tablets 10mg Under Fasting Condition | Phase 1 | Completed | 41 | Bioserve Clinical Research Private Limited | 2010-02 – 2010-03 |
+| [NCT01674517](https://clinicaltrials.gov/study/NCT01674517) | Bioequivalence Study of Montelukast Sodium Chewable Tablets 4mg and 5mg Under Fed Condition | Phase 1 | Completed | 35 | Bioserve Clinical Research Private Limited | 2010-02 – 2010-02 |
+| [NCT02658422](https://clinicaltrials.gov/study/NCT02658422) | Bioequivalence of GW483100 10 Milligram (mg) Tablets in Healthy Subjects Under Fasting Conditions | Phase 1 | Completed | 32 | GSK Investigational Site | 2015-08-18 – 2015-09-21 |
+| [NCT01691469](https://clinicaltrials.gov/study/NCT01691469) | Bioequivalence Study of Montelukast Sodium Oral Granules 4mg Under Fed Condition | Phase 1 | Completed | 31 | AXIS Clinicals Limited, | 2011-01 – 2011-02 |
+| [NCT02322671](https://clinicaltrials.gov/study/NCT02322671) | Relative Bioavailability Study of Two Montelukast Sodium (GW483100) 5 Milligrams (mg) Chewable Tablets and One Reference Montelukast Sodium 5 mg Chewa… | Phase 1 | Completed | 18 | GSK Investigational Site | 2015-02-23 – 2015-04-20 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 16 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-montelukast-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The records contain no approved-indication text.
@@ -136,6 +161,28 @@ Only part of the licence list is held in the data; the list may be incomplete.
 
 Many other registrations are fixed-dose combinations containing fexofenadine (for example Fexoreg M and Montecas FX) or other combinations. Oral suspension and prolonged-release tablet forms are also registered.
 
+<!-- review:begin in-lf-20261225-montelukast-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Montelukast the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 15 |
+| Pack and dosage form | bottle of 60 ml Oral Suspension | 1 |
+| Pack and dosage form | box of 10 disintegrating strips | 1 |
+| Pack and dosage form | strip of 10 tablet dt | 1 |
+| Pack and dosage form | strip of 10 Tablet pr | 1 |
+| Pack and dosage form | strip of 10 Chewable Tablets | 1 |
+| Strength (first ingredient only, as recorded) | Montelukast (10mg) | 14 |
+| Strength (first ingredient only, as recorded) | Montelukast (4mg) | 4 |
+| Strength (first ingredient only, as recorded) | Montelukast (5mg) | 2 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-montelukast-1 -->
+
 ## Safety Considerations
 
 - **Neuropsychiatric events**: Systematic review and cohort data (PMIDs 37758273, 36948487, 39836401) examine neuropsychiatric adverse events with montelukast. The US FDA added a boxed warning on these risks in 2020. Risk communication and monitoring are needed, particularly in children.
@@ -171,6 +218,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Singulair (montelukast sodium) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

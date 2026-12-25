@@ -93,6 +93,31 @@ No randomized trials or studies directly testing folic acid in biotin metabolic 
 
 ---
 
+<!-- review:begin in-lt-20261225-folic_acid-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Folic Acid is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT02644499](https://clinicaltrials.gov/study/NCT02644499) | Comparison of Combination Disease Modifying Antirheumatic Drugs With Methotrexate Therapy in Early Rheumatoid Arthritis | Phase 4 | Completed | 186 | Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER) | 2015-12-31 – 2017-09-15 |
+| [NCT01583959](https://clinicaltrials.gov/study/NCT01583959) | Study of Different Doses of Folic Acid in Combination With Methotrexate in Rheumatoid Arthritis | Phase 4 | Completed | 100 | New OPD, #3035, Level 3, Rheumatology Clinic, Tuesday and Friday | 2012-04 – 2013-12 |
+| [NCT05590260](https://clinicaltrials.gov/study/NCT05590260) | Prevention of Iron Deficiency Anemia Post-delivery | Phase 3 | Completed | 4857 | Lata Medical Research Foundation · KLE Society's Jawaharlal Nehru Medical College | 2023-05-30 – 2025-07-28 |
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 356015 · Investigational Site Number 356007 · Investigational Site Number 356003 and 9 more | 2010-03 – 2013-10 |
+| [NCT01711359](https://clinicaltrials.gov/study/NCT01711359) | A Study in Participants With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 588 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-11 – 2015-08 |
+| [NCT02762838](https://clinicaltrials.gov/study/NCT02762838) | Comparative Clinical Trial of Efficacy and Safety of BCD-055 and Remicade® in Combination With Methotrexate in Patients With Active Rheumatoid Arthrit… | Phase 3 | Completed | 426 | Shalby Hospital · Sapthagiri Institute of Medical Sciences and Research Centre · S.P Medical College & A.G. of Hospitals and 3 more | 2016-01 – 2018-07 |
+| [NCT02930343](https://clinicaltrials.gov/study/NCT02930343) | Comparison of Disease Modifying Antirheumatic Drugs Therapy in Patients With RA Failing Methotrexate Monotherapy | Phase 3 | Terminated | 136 | Department of Clinical Immunology , Jawaharlal Institute of Post graduate Medical Educationa and Research | 2016-09 – 2018-08 |
+| [NCT00781196](https://clinicaltrials.gov/study/NCT00781196) | Folic Acid Supplementation in Phenytoin Induced Gingival Overgrowth | Phase 3 | Completed | 120 | All India Institute of Medical Sciences | 2008-05 – 2009-07 |
+| [NCT02786823](https://clinicaltrials.gov/study/NCT02786823) | Effect of Folic Acid and Vitamin B12 Supplementation in Subjects With Type 2 Diabetes | Phase 2/3 | Completed | 80 | All India Institute of Medical Sciences, Bhubaneswar | 2017-05-01 – 2017-09-15 |
+| [NCT02318446](https://clinicaltrials.gov/study/NCT02318446) | Efficacy Study of Folic Acid Supplementation in Adolescent Epileptics | Phase 3 | Unknown | 36 | Smt. Kashibai Navale Medical College and General Hospital | 2015-03 – 2016-05 |
+| [NCT00717730](https://clinicaltrials.gov/study/NCT00717730) | Folic Acid and Vitamin B12 in Young Indian Children | Phase 2 | Completed | 1000 | Society for Essential Health Action and Training | 2010-01 – 2011-09 |
+| [NCT01490944](https://clinicaltrials.gov/study/NCT01490944) | Impact of Vitamin B12 Supplementation With Iron and Folic Acid on Adolescent Girls | Phase 2 | Unknown | 360 | Kirti Nagar Slums | 2012-01 – 2013-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-folic_acid-1 -->
+
 ## India Market Information
 
 The Quick Overview and the product table under India Market Information show the current number and status of the product records. The approved indication text is blank in the data compiled for this report.
@@ -138,6 +163,32 @@ Both oral (tablets, soft gelatin capsules) and injectable forms are marketed.
 
 ---
 
+<!-- review:begin in-lf-20261225-folic_acid-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Folic Acid the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 8 |
+| Pack and dosage form | vial of 1 Injection | 5 |
+| Pack and dosage form | strip of 30 tablets | 1 |
+| Pack and dosage form | strip of 15 soft gelatin capsules | 1 |
+| Pack and dosage form | strip of 10 soft gelatin capsules | 1 |
+| Pack and dosage form | vial of 2 ml Injection | 1 |
+| Pack and dosage form | ampoule of 1 ml Injection | 1 |
+| Pack and dosage form | vial of 10 ml Injection | 1 |
+| Pack and dosage form | Other items: 1 | 1 |
+| Strength (first ingredient only, as recorded) | Folic Acid (5mg) | 10 |
+| Strength (first ingredient only, as recorded) | Folic Acid (0.7mg) | 8 |
+| Strength (first ingredient only, as recorded) | Folic Acid (1.5mg) | 1 |
+| Strength (first ingredient only, as recorded) | Folic Acid (15mcg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-folic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 430 interactions were recorded. Most are of unknown severity. The only graded ones are Pancrelipase (Moderate) and Sulfasalazine (Minor). Other listed agents include metformin, omeprazole, pantoprazole, lansoprazole, glimepiride, prednisone, simvastatin and mesalazine, all of unknown severity.
@@ -171,6 +222,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
 | 2026-12-01 | Removed: the single-ingredient claim | Corrected (revised 2026-12-01; earlier version kept in the record) | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

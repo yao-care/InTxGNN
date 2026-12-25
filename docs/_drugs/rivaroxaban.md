@@ -85,6 +85,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin in-lt-20261225-rivaroxaban-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Rivaroxaban is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Ahmedabad · Allahābād · Bangalore and 26 more | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Ahmedabad · Bangalore · Bikaner and 15 more | 2006-12 – 2010-09 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Ahmedabad · Bangalore · Calicut and 9 more | 2007-12 – 2010-11 |
+| [NCT04324463](https://clinicaltrials.gov/study/NCT04324463) | Anti-Coronavirus Therapies to Prevent Progression of Coronavirus Disease 2019 (COVID-19) Trial | Phase 3 | Completed | 6667 | St. John's Medical College and Hospital · Bharathi Hospital and Research Center · Sanjeevan Hospital and 4 more | 2020-04-21 – 2022-12-30 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Kochi · Hyderabad · New Delhi and 1 more | 2007-03 – 2011-12 |
+| [NCT02832544](https://clinicaltrials.gov/study/NCT02832544) | INVestIgation of rheumatiC AF Treatment Using Vitamin K Antagonists, Rivaroxaban or Aspirin Studies, Non-Inferiority | Phase 3 | Completed | 4565 | Sri Jayadev Institute of Cardiovascular Sciences and Research · Dr. Ram Manohar Lohia Hospital @ PGIMER · Govind Ballabh Pant Hospital (GIPMER) and 4 more | 2016-08-22 – 2022-08-18 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Kochi · Mumbai · Hyderabad and 3 more | 2007-03 – 2010-04 |
+| [NCT00362232](https://clinicaltrials.gov/study/NCT00362232) | Regulation of Coagulation in Orthopedic Surgery to Prevent Deep Vein Thromboembolism (DVT) and Pulmonary Embolism (PE). A Study of BAY59-7939 in the P… | Phase 3 | Completed | 3148 | Hyderabad · Secunderabad · Secundrabad and 7 more | 2006-06 – 2008-01 |
+| [NCT00332020](https://clinicaltrials.gov/study/NCT00332020) | Regulation of Coagulation in Orthopedic Surgery to Prevent DVT and PE, a Controlled, Double-blind, Randomized Study of BAY 59-7939 in the Extended Pre… | Phase 3 | Completed | 2457 | Hyderabad · Secundrabad · Bangalore and 2 more | 2006-02 – 2007-06 |
+| [NCT03969953](https://clinicaltrials.gov/study/NCT03969953) | Treatment of Cardiovascular Disease With Low Dose Rivaroxaban in Advanced Chronic Kidney Disease | Phase 3 | Completed | 1753 | All India Institute Of Medical Sciences, Raipur · Muljibhai Patel Urological Hospital · Noble Annex Hospital and 17 more | 2021-01-18 – 2025-10-30 |
+| [NCT00439725](https://clinicaltrials.gov/study/NCT00439725) | Once - Daily Oral Direct Factor Xa Inhibitor Rivaroxaban In The Long-Term Prevention Of Recurrent Symptomatic Venous Thromboembolism In Patients With… | Phase 3 | Completed | 1197 | Kochi · Vellore · Mumbai and 4 more | 2007-02 – 2009-09 |
+| [NCT03148457](https://clinicaltrials.gov/study/NCT03148457) | Early Versus Late Initiation of Direct Oral Anticoagulants in Post-ischaemic Stroke Patients With Atrial fibrillatioN (ELAN): an International, Multic… | N/A | Completed | 2013 | Lalitha Super Speciality Hospitals · Narayana Hrudayalaya Bangalore · Amrita Institute of Medical Sciences and 4 more | 2017-11-06 – 2023-05-24 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-rivaroxaban-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -127,6 +152,28 @@ The Quick Overview and the product table under India Market Information show the
 <!-- review:end in-lic-20261201p-rivaroxaban-1 -->
 
 ---
+
+<!-- review:begin in-lf-20261225-rivaroxaban-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Rivaroxaban the data hold 20 product entries; entries not marked as discontinued: 20; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | strip of 10 tablets | 7 |
+| Pack and dosage form | strip of 14 tablets | 7 |
+| Pack and dosage form | strip of 15 tablets | 4 |
+| Pack and dosage form | box of 98 tablets | 1 |
+| Pack and dosage form | strip of 7 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Rivaroxaban (20mg) | 6 |
+| Strength (first ingredient only, as recorded) | Rivaroxaban (15mg) | 5 |
+| Strength (first ingredient only, as recorded) | Rivaroxaban (10mg) | 5 |
+| Strength (first ingredient only, as recorded) | Rivaroxaban (2.5mg) | 4 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 20 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -180,6 +227,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-01 | "The data list 20 valid single-ingredient registrations in total." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 20 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

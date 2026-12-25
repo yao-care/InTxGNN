@@ -70,6 +70,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin in-lt-20261225-baricitinib-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Baricitinib is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Indian Council of Medical Research, Division of Epidemiology and Communicable Diseases | 2020-03-19 – 2038-09-30 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Apollo Main Hospital · Apollo First Med Hospital · Apollo Vanagaram Hospital and 1 more | 2016-04-11 – 2029-02 |
+| [NCT01885078](https://clinicaltrials.gov/study/NCT01885078) | An Extension Study in Participants With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 2877 | Sumana Hospital · Shalby Hospital · Medanta-The Medicity and 13 more | 2013-06-27 – 2020-11-12 |
+| [NCT03334435](https://clinicaltrials.gov/study/NCT03334435) | A Study of Long-term Baricitinib (LY3009104) Therapy in Atopic Dermatitis | Phase 3 | Completed | 1645 | King George Hospital · Panchshil Hospital · Byramjee Jeejeebhoy Medical College & Civil Hospital and 5 more | 2018-03-28 – 2023-07-12 |
+| [NCT04421027](https://clinicaltrials.gov/study/NCT04421027) | A Study of Baricitinib (LY3009104) in Participants With COVID-19 | Phase 3 | Completed | 1525 | Unity Hospital · Medanta-The Medicity · Government Medical College (GMC) Aurangabad and 5 more | 2020-06-12 – 2021-06-10 |
+| [NCT03843125](https://clinicaltrials.gov/study/NCT03843125) | A Study of Baricitinib in Participants With Systemic Lupus Erythematosus (SLE) | Phase 3 | Terminated | 1147 | Panchshil hospital · CIMS Hospital Private Limited · Shree Giriraj Hospital and 10 more | 2019-09-09 – 2022-04-01 |
+| [NCT03616964](https://clinicaltrials.gov/study/NCT03616964) | A Study of Baricitinib in Participants With Systemic Lupus Erythematosus (SLE-BRAVE II) | Phase 3 | Completed | 778 | Krishna Institute of Medical Science · Panchshil Hospital · CIMS Hospital Private Limited and 11 more | 2018-08-02 – 2021-10-20 |
+| [NCT01721057](https://clinicaltrials.gov/study/NCT01721057) | A Study in Moderate to Severe Rheumatoid Arthritis Participants | Phase 3 | Completed | 684 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-12 – 2014-12 |
+| [NCT03334396](https://clinicaltrials.gov/study/NCT03334396) | A Study of Baricitinib (LY3009104) in Patients With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 660 | King George Hospital · Panchshil Hospital · Byramjee Jeejeebhoy Medical College & Civil Hospital and 9 more | 2017-11-23 – 2019-08-16 |
+| [NCT01711359](https://clinicaltrials.gov/study/NCT01711359) | A Study in Participants With Moderate to Severe Rheumatoid Arthritis | Phase 3 | Completed | 588 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-11 – 2015-08 |
+| [NCT03952559](https://clinicaltrials.gov/study/NCT03952559) | A Study of Baricitinib (LY3009104) in Children and Adolescents With Atopic Dermatitis | Phase 3 | Completed | 516 | B. J. Medical College & Civil Hospital · Aakash Healthcare: Super Speciality Hospital -Dwarka · Sir Ganga Ram Hospital | 2019-05-24 – 2026-05-22 |
+| [NCT03773978](https://clinicaltrials.gov/study/NCT03773978) | A Study of Baricitinib in Participants From 2 Years to Less Than 18 Years Old With Juvenile Idiopathic Arthritis | Phase 3 | Completed | 220 | Sri Ramachandra MedicaL College & Research Institute · Sir Ganga Ram Hospital · Christian Medical College Vellore | 2018-12-17 – 2022-01-26 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-baricitinib-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -98,6 +123,25 @@ In the Indian Medicine Dataset, baricitinib is recorded as oral tablets. The Qui
 > **Review correction (2026-12-01)**: Originally stated: "There are 10 valid single-ingredient registrations in total, all oral tablets." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201s-baricitinib-1 -->
+
+<!-- review:begin in-lf-20261225-baricitinib-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Baricitinib the data hold 10 product entries; entries not marked as discontinued: 10; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 14 tablets | 7 |
+| Pack and dosage form | strip of 7 tablets | 2 |
+| Pack and dosage form | bottle of 10 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Baricitinib (4mg) | 7 |
+| Strength (first ingredient only, as recorded) | Baricitinib (2mg) | 2 |
+| Strength (first ingredient only, as recorded) | Baricitinib (1mg) | 1 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 10 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-baricitinib-1 -->
 
 ## Safety Considerations
 
@@ -133,6 +177,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
 | 2026-12-01 | "There are 10 valid single-ingredient registrations in total, all oral tablets." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 10 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

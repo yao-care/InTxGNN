@@ -77,6 +77,29 @@ The fit is only partial. Liposarcoma is typically driven by MDM2/CDK4 amplificat
 | [18413802](https://pubmed.ncbi.nlm.nih.gov/18413802/) | 2008 | Preclinical | Mol Cancer Ther | Sorafenib inhibited growth and MAPK signaling in nerve sheath tumor cells and dedifferentiated liposarcoma cell lines |
 | [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) | 2013 | Preclinical | Am J Pathol | Dedifferentiated liposarcoma xenograft models; response to PI3K pathway inhibition (not sorafenib) |
 
+<!-- review:begin in-lt-20261225-sorafenib-1 -->
+
+## Registered Clinical Trials in India
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Sorafenib is an intervention and at least one trial site is in India. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in India? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in India | Period |
+|------|------|------|------|------|------|------|
+| [NCT00858871](https://clinicaltrials.gov/study/NCT00858871) | First Line Hepato Cellular Carcinoma (HCC) | Phase 3 | Completed | 1714 | Local Institution | 2009-05 – 2013-09 |
+| [NCT03298451](https://clinicaltrials.gov/study/NCT03298451) | Study of Durvalumab and Tremelimumab as First-line Treatment in Patients With Advanced Hepatocellular Carcinoma | Phase 3 | Active Not Recruiting | 1324 | Research Site | 2017-10-11 – 2027-12-31 |
+| [NCT00678392](https://clinicaltrials.gov/study/NCT00678392) | Axitinib (AG 013736) As Second Line Therapy For Metastatic Renal Cell Cancer | Phase 3 | Completed | 723 | Fortis Memorial Research Institute · Amrita Institute of Medical Sciences · Dept. of Medical Oncology, Tata Memorial Hospital and 2 more | 2008-09-03 – 2016-02-25 |
+| [NCT00863746](https://clinicaltrials.gov/study/NCT00863746) | A 3rd/4th Line Placebo-controlled Trial of Sorafenib in Patients With Predominantly Non Squamous Non-Small Cell Lung Cancer (NSCLC). | Phase 3 | Completed | 703 | Mumbai · Pune · Kerala | 2009-04 – 2013-04 |
+| [NCT01030783](https://clinicaltrials.gov/study/NCT01030783) | A Study to Compare Tivozanib (AV-951) to Sorafenib in Subjects With Advanced Renal Cell Carcinoma | Phase 3 | Completed | 517 | Site 157 · Site 190 · Site 156 and 9 more | 2009-12 – 2013-06 |
+| [NCT00920816](https://clinicaltrials.gov/study/NCT00920816) | Axitinib (AG-013736) For the Treatment of Metastatic Renal Cell Cancer | Phase 3 | Completed | 492 | BIBI General Hospital and Cancer Centre, · Chinmaya Mission Hospital · Sri Venkateshwara Hospital and 7 more | 2009-08-25 – 2021-04-29 |
+| [NCT01076010](https://clinicaltrials.gov/study/NCT01076010) | An Extension Treatment Protocol for Subjects Who Have Participated in a Study of Tivozanib Versus Sorafenib in Kidney Carcinoma (Protocol AV-951-09-30… | Phase 3 | Completed | 277 | Site 156 · Site 151 · Site 153 and 5 more | 2010-03 – 2014-07 |
+| [NCT00558636](https://clinicaltrials.gov/study/NCT00558636) | A Trial Comparing Safety and Efficacy of Carboplatin and Paclitaxel Plus or Minus Sorafenib (BAY43-9006) in Chemonaive Patients With Stage IIIB-IV Non… | Phase 3 | Terminated | 91 | Mumbai · New Delhi | 2007-09 – 2008-05 |
+| [NCT02794337](https://clinicaltrials.gov/study/NCT02794337) | TACE vs TACE+SBRT for Unresectable Hepatocellular Cancer | Phase 2/3 | Unknown | 67 | Advanced Centre for Treatment, Research and Education in Cancer, Tata Memorial Centre · Advanced Centre of Treatment Research and Education In Cancer,Tata Memorial Centre | 2014-12 – 2024-01 |
+| [NCT02259647](https://clinicaltrials.gov/study/NCT02259647) | Sorafenib Plus Vitamin K1 Versus Sorafenib in Advanced Hepatocellular Carcinoma | N/A | Completed | 60 | Institute of Liver & Biliary Sciences | 2014-10-01 – 2015-10-31 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]India AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end in-lt-20261225-sorafenib-1 -->
+
 ## India Market Information
 
 <!-- licenses:begin -->
@@ -102,6 +125,24 @@ In the Indian Medicine Dataset, sorafenib is recorded as oral tablets. The Quick
 > **Review correction (2026-12-01)**: Originally stated: "Seven single-ingredient licences are recorded, all valid." Fixed licence counts and status removed (review 2026-12-01) because they change with the weekly updates of the Indian medicine data (the Indian Medicine Dataset, a third-party compilation of Indian medicine prices); the Quick Overview and the product table under India Market Information show the current number and status of the product records. Source: [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset).
 
 <!-- review:end in-lic-20261201s-sorafenib-1 -->
+
+<!-- review:begin in-lf-20261225-sorafenib-1 -->
+
+## India Registration Facts
+
+This table is generated by programme from the Indian medicine data used in this report (a third-party compilation of Indian medicine prices, not a CDSCO register). For Sorafenib the data hold 7 product entries; entries not marked as discontinued: 7; marked as discontinued: 0. The counts below cover the entries that are not discontinued, and the text in the Item column is copied from the source data without rewriting; for combination products the data record only the first ingredient and its strength.
+
+| Category | Item (as recorded in the data) | Products |
+|------|------|------|
+| Pack and dosage form | bottle of 30 tablets | 3 |
+| Pack and dosage form | bottle of 120 tablets | 2 |
+| Pack and dosage form | bottle of 60 tablets | 1 |
+| Pack and dosage form | strip of 30 tablets | 1 |
+| Strength (first ingredient only, as recorded) | Sorafenib (200mg) | 7 |
+
+Source: the Indian medicine data used in this report (Indian Medicine Dataset), counted over 7 product entries. The programme recounts this table whenever the data change. Accessed 2026-12-25.
+
+<!-- review:end in-lf-20261225-sorafenib-1 -->
 
 ## Cytotoxicity
 
@@ -143,6 +184,8 @@ Below is the review log for this page: statements checked against the Indian med
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-01 | "Seven single-ingredient licences are recorded, all valid." → no fixed status/count; points to the overview and the table | Corrected | [Indian Medicine Dataset](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registration facts for India (counted over 7 product entries) | Added a sourced section | [Indian Medicine Dataset (third-party compilation of Indian medicine prices)](https://github.com/junioralive/Indian-Medicine-Dataset) |
+| 2026-12-25 | Registered clinical trials in India: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
