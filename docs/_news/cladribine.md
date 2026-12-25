@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cladribine News
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 
 ## Related News (50)
 
+### [With increased opportunities for treating leukemia, young people need to pay attention to early signs.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWdPVzBIN0VuYzFVNG9rZTZyQnFOSUNGU2lWaUJxSEE3ZURNT3VWVHZLVGJib2FQc3dYLVVNVWdJcWhZOVV6dEdiREZsMEFsWEllTVd1RlBWbjgzb3pLNmd4aUtWa2VWNzE4al9kVTV0X1FaaUEyY3lTVU1IR0k5RTlKSm4yVHB0M1FMQ0VWOFRtM1Nuamc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWdPVzBIN0VuYzFVNG9rZTZyQnFOSUNGU2lWaUJxSEE3ZURNT3VWVHZLVGJib2FQc3dYLVVNVWdJcWhZOVV6dEdiREZsMEFsWEllTVd1RlBWbjgzb3pLNmd4aUtWa2VWNzE4al9kVTV0X1FaaUEyY3lTVU1IR0k5RTlKSm4yVHB0M1FMQ0VWOFRtM1Nuamc?oc=5)
+
+---
+
+### [Severe Fatigue and Night Sweats Mistaken for Menopause Revealed as Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFBTVDFaQkhpVXlkUVFzRThJdXp6Q3pxZEFxZ2FXYTB6TTJwOVpzMVoyNnA2WFFYVU85Z3g0SnJyYk1tcm9RbWhwaGVCdGVsU0NITHRJcEJFUjdWc3o2TlAyZlI3aHNxNG8tX2tCRE13TUEyQTRkVndmdGEwTkRaR1BKV0cyRExRcEE?oc=5)
+
+---
+
+### [Supercharging leukemia cells could offer a new treatment strategy](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGdXUWNSenVkODlyY0ptVVZIS01SeGVVT0h6dHRPY05DMFdhc2RVZm9aWTNqSDRDT0pEUERpYXhHeC1mSktwTmNzanlWNkZYN2xSQ081YzhIWnVBS1d5ZC1ra3VicUNMdGpXbkVLU0FDLWZlX1VodWhfR0YteFRST0JRRl9jOW5iakxiX2FFaWc5b3U2Y3FaZXJ5WkNjQmh3TDBQSGVwR2d0Rkk0V21wV1dEcw?oc=5)
+
+---
+
 ### [Liver cancer prevention must look beyond viral infections](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
@@ -48,6 +78,46 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
+
+---
+
+### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+---
+
+### [Easily missed liver cancer symptoms as Angie Best shares heartbreaking Christmas Eve update - Irish Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWNGZDNQN1dQc1l5eUdoYWE5NjF4V3dWeWJ1UEZZRXR1U1BsdjVqLUNPSlBISUxEVFBNT1JOTkI3NmU3Qlg2U2lnaDFUVUxveHpoQUF1V185MnlYTzdjc3VpLUczS1BuSkhKdlo5aC1aZjdmeXRVRFFacWw2TXdHei1pSDNKVEVuZ1FXZUVvN0J3UdIBlwFBVV95cUxNUXJqdG5yXzlCZDd0bWxqU19zTVhvbjFocUpBejBNZTA1VFo0Z0ZFZ3FVeUJvQjFyTHRtN0N0SEFRY2xXZjl0SkFxdWJVNzBBemt5Y3ZjZEc3aXpDdDR3ZGVtSXpiWFBvOHNFaTNTekw4d1MyU2p0RnFORm56UnJya0MwNXBaM213UklWWWVWQTNZSFNNZEhn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWNGZDNQN1dQc1l5eUdoYWE5NjF4V3dWeWJ1UEZZRXR1U1BsdjVqLUNPSlBISUxEVFBNT1JOTkI3NmU3Qlg2U2lnaDFUVUxveHpoQUF1V185MnlYTzdjc3VpLUczS1BuSkhKdlo5aC1aZjdmeXRVRFFacWw2TXdHei1pSDNKVEVuZ1FXZUVvN0J3UdIBlwFBVV95cUxNUXJqdG5yXzlCZDd0bWxqU19zTVhvbjFocUpBejBNZTA1VFo0Z0ZFZ3FVeUJvQjFyTHRtN0N0SEFRY2xXZjl0SkFxdWJVNzBBemt5Y3ZjZEc3aXpDdDR3ZGVtSXpiWFBvOHNFaTNTekw4d1MyU2p0RnFORm56UnJya0MwNXBaM213UklWWWVWQTNZSFNNZEhn?oc=5)
+
+---
+
+### [Kang Dong-hoon discloses blood cancer battle after Asian Games gold - Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+---
+
+### [A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
 
 ---
 
@@ -218,6 +288,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
+
+---
+
+### [7 signs that may indicate leukemia and require immediate medical attention.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
 
 ---
 
@@ -458,86 +538,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6S
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
-
----
-
-### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
-
----
-
-### [Elevated cases of blood cancer found near Aliso Canyon - Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
-
----
-
-### [GLP-1 Drugs Linked to 39% Lower Second Cancer Risk in Chronic Lymphocytic Leukemia Patients](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
-
----
-
-### [Single Genetic Test Could Replace Multiple Tests for Leukemia - The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
-
-2026-12-10 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
-
----
-
-### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
----
-
-### [A U.K. Mom Says Her 2-Year-Old Was Sent Home With Antihistamines, Then Bruises Showed Up Around His Eyes. Less Than a Week Later, Blood Tests Led Doctors to Suspect Leukemia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
-
----
-
-### [Tip Sheet: New funding for critical breast cancer research, studying liver cancer in veterans — and confirmed efficacy in RSV treatment - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMizAFBVV95cUxNanM0T0pFN2t2LUlvQXF1azh1T0RkcmRwaG9fdkNpX1I3Tm1MY2lETEs1cUlKSkRqejdTb0NLc0tBaGF5LUlKWHhIR19LcEFxUHo3ZnJodmIzY0JNZlpzQkNDUE41Z1JVdG0yb2wwNF95TW8tNG1jTEI1dVRWOGwySVM2WkpaTno5VjdGcTVqNnB5QkxWX1RXWjJZWEhnYk5CdlNDRDA3bkkwN3IzRl9pTWJhMENTaFRiZDVSWXJ1ZjJhR0dSWTBLdXlhbHg?oc=5)
-
----
-
-### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
 
 ---
 

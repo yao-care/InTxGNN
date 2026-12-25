@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 
 ## Related News (50)
 
+### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+---
+
 ### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
 
 2026-12-24 <span class="news-indication-tag">depression</span>
@@ -528,16 +538,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxa9IBywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxaw?oc=5)
-
----
-
-### [Repeated Depression Remission With Improvement in Anxiety- and Trauma-Related Symptoms Following Sequential Intermittent Theta Burst Stimulation Courses: A Case Report](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
 
 ---
 

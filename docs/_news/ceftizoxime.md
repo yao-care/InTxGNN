@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftizoxime?">
-<strong>Ceftizoxime</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Ceftizoxime</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ceftizoxime with the latest 
 <p><a href="{{ '/drugs/ceftizoxime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
@@ -86,6 +86,16 @@ Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5m
 <span class="news-basis">Link: “lung infection” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxORlFwb09GZjVNZXRnM2hwbU1uZGpTWXNrblNiQzhUeDdPRUg4dWV1WEdiZmItZUNVb2Q3NnVQS2xCSDlsMmpwcVFkRmRabVpyYmdxZmlLTWk1dU5XVHBrVTBJeWtiZVJEbXRVeUI3YVY1UDdDdGNCWHcyS0M2YkVZR3ZadG1OQnQ4RGRWby1lczRpbUcxS1pMVV9lZENLb0FqYVBnRVJHekdac1hCbmFkbUNrQXBtYy1tRG1NSDNiV205NVRPTWIzU3dn?oc=5)
+
+---
+
+### [Periprosthetic Joint Infection Following Coronavirus Disease 2019 Pneumonia: A Case Report](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
 
 ---
 

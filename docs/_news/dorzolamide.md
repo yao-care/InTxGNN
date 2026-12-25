@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
@@ -148,6 +158,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ2
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE15?oc=5)
-
----
-
-### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
----
-
-### [Palliative Care Rose in High-Risk Heart Failure, but Stayed Uncommon](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXBVR2tCMWdZSU9NMWFza0FNZHNxbG5QZU1BYmVKb2hPQkN5eENDVkFzQ0s0d0pvbWt3MnQ3V2tyWVVycXpVbWk5SjBaY3VCaUNDd2JYakxlclBseXZpakVkZ1JsTUFvT3lpOVAxVzlXVDAyM2dkZXg1bWc3dEU3LTdBa0R3bFpvVEhlTUdRRi1VSW93Vi1B?oc=5)
 
 ---
 

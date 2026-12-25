@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sirolimus. 6 predicted indications."
 permalink: /news/sirolimus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Sirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sirolimus?">
-<strong>Sirolimus</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Sirolimus</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <p><a href="{{ '/drugs/sirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [One Patient’s Two Retroperitoneal Tumors Had Different Liposarcoma Subtypes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
 
@@ -47,16 +47,6 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
-
----
-
-### [Topical Sirolimus Shows Promise in Darier Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxNelBFQVFsR0JqMU9YY3FmdTcyU01WanA3MElvcUVxSkE3QzRiUW5BaTA1ZllwSUNpZ0lVaDkzN3NLQ2lzNDJWdmlwOHpDb0dvVzRYTXRwMUZvTEE2ek0xWjVtcUIwa05GRlNIOWtZd3V3OTJsV2MtWHhmV3I1eXgySUktY2pwbV94MFVmeFRaTEVNTjBqZnNtZ2pR?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Sirolimus</span>
-
-<span class="news-basis">Link: “sirolimus” → the news mentions this drug</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMimgFBVV95cUxNelBFQVFsR0JqMU9YY3FmdTcyU01WanA3MElvcUVxSkE3QzRiUW5BaTA1ZllwSUNpZ0lVaDkzN3NLQ2lzNDJWdmlwOHpDb0dvVzRYTXRwMUZvTEE2ek0xWjVtcUIwa05GRlNIOWtZd3V3OTJsV2MtWHhmV3I1eXgySUktY2pwbV94MFVmeFRaTEVNTjBqZnNtZ2pR?oc=5)
 
 ---
 

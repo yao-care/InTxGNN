@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colon cancer (colonic neoplasm) News"
+title: "bowel cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colonic neoplasm). 44 articles, 8 related drugs."
+description: "Health news about bowel cancer (colonic neoplasm). 45 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-25
 ---
 
-# colon cancer (colonic neoplasm) News
+# bowel cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colon cancer (colonic neoplasm)?">
-<strong>colon cancer (colonic neoplasm)</strong> currently has <strong>44 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about bowel cancer (colonic neoplasm)?">
+<strong>bowel cancer (colonic neoplasm)</strong> currently has <strong>45 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colon cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bowel cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Bowel cancer at age 32: Survivor urges people to use screening kits - NZ Herald](https://news.google.com/rss/articles/CBMiggJBVV95cUxQSEFFM0t1dzFwUmY5UzZSNHdhLVdPSGh6OUh6NkVpZmtKT1ZCRzZ4al9OQlRWVnpCemV1QmktTXlrSERsSW40VkhYNDB2a25NdG1fWDRzMTNYbWc4aU5hbVlnMnQwZTJISmNjRkw0Q1VnTl9pT2ZFVEZpU0xISllQX1VpRXhWaTMwUEU3LV9HMGMzd3BEUElNR0Y3R0VzT3NDQnFycDJjblJfYWVJZ1U3WjFoWTVuRVoyTXRaTEFic3dwN0ZvYUZVV2xzcHlTay11M3FldVFRU2NZNTU3dWtJOUh3RlJ6aEs3UGRyWGRvbW5VT0F3VFhndnRzZWFoY3dMZkE?oc=5)
+
+2026-12-25
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMiggJBVV95cUxQSEFFM0t1dzFwUmY5UzZSNHdhLVdPSGh6OUh6NkVpZmtKT1ZCRzZ4al9OQlRWVnpCemV1QmktTXlrSERsSW40VkhYNDB2a25NdG1fWDRzMTNYbWc4aU5hbVlnMnQwZTJISmNjRkw0Q1VnTl9pT2ZFVEZpU0xISllQX1VpRXhWaTMwUEU3LV9HMGMzd3BEUElNR0Y3R0VzT3NDQnFycDJjblJfYWVJZ1U3WjFoWTVuRVoyTXRaTEFic3dwN0ZvYUZVV2xzcHlTay11M3FldVFRU2NZNTU3dWtJOUh3RlJ6aEs3UGRyWGRvbW5VT0F3VFhndnRzZWFoY3dMZkE?oc=5)
+
+---
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 

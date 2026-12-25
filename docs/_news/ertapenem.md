@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ertapenem. 1 predicted indications."
 permalink: /news/ertapenem/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ertapenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Ertapenem?">
-<strong>Ertapenem</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Ertapenem</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ertapenem with the latest he
 <p><a href="{{ '/drugs/ertapenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Extended Ertapenem for Hidradenitis Suppurativa Shows Durable Response](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVM4M2ZQSzA2dHYtS0VRcHU0RXNUOG9mRS0yLTVrVm9hV0RGREw2NmE2LXd4RUdWQ0RSeVZ1QTVLdzM2Z0Q2bTZYcDRqSXdlMGQ5ZnRBTEJVTmFlUFRtNEEtMk96dmY1dmYyLVdLSVJBMHduV04wcV9KZW92T2FSN1ZNSWxrLThIcm9VeURaN211aWU5TThxeGQ2elZDQkJuU1pfYUU5YlRNSllZSWtaR2w2RVFKZw?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ertapenem with the latest he
 <span class="news-basis">Link: “ertapenem” → the news mentions this drug</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVM4M2ZQSzA2dHYtS0VRcHU0RXNUOG9mRS0yLTVrVm9hV0RGREw2NmE2LXd4RUdWQ0RSeVZ1QTVLdzM2Z0Q2bTZYcDRqSXdlMGQ5ZnRBTEJVTmFlUFRtNEEtMk96dmY1dmYyLVdLSVJBMHduV04wcV9KZW92T2FSN1ZNSWxrLThIcm9VeURaN211aWU5TThxeGQ2elZDQkJuU1pfYUU5YlRNSllZSWtaR2w2RVFKZw?oc=5)
+
+---
+
+### [Extended Ertapenem Therapy Shows Durable Benefits in Recalcitrant Hidradenitis Suppurativa: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbHRtTUoyZ0RCRnYwUElwZDBCZk1KR1RhT3paYUdOUGRTckpkd2dpQnNJRzlVd0xIUmtfdzlqc2ZpZWRaaXFtM29EWkNnSTBfNVdZVVNDd1NMS0Z6UEhXVi1JRTQteGNkNTIxUTNXUXo0MUk3QXNUTm9rUHVYdTdiS01FRXVhbW5CSjJJSGlBLTlQWUFpSjVBTW1SSTJlb2tGZ01Fa2kxMW5Ibl8zZU1namd1cGdOMFpLZkY2cmlTX3hjZ0VfUWZZOFd4clZoV3FNWjFwZmhhc2xfcU82T1VZTtIB5gFBVV95cUxNM2dqMlF1TkZEZi1JekdpTXhKNXpqZkJOYldUd0FrQUlweG42QkdZTEZFQm81cGVsR085SlVLajFaQzVwRkJJSjh4dWJiMldMOHNNVlFvLXJxbVp1bm9CLTY2WHFLS1FldFlEYWRXMHFyZ0p4eTZNMU1Eczl1NVJvSVV4RGdvcXZQT3V6bUJqUktqZUhSTVEwVkx1QTM0M2gxUFhqcVJxZ29Fc3dtUFg0N2x1T0tER1dTeWxkYV81bmhEXy1EN2MtSUdlWU1Hc1hkQjJtcGswLU8xTzJac0ptNVVfSExMZw?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Ertapenem</span>
+
+<span class="news-basis">Link: “ertapenem” → the news mentions this drug</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbHRtTUoyZ0RCRnYwUElwZDBCZk1KR1RhT3paYUdOUGRTckpkd2dpQnNJRzlVd0xIUmtfdzlqc2ZpZWRaaXFtM29EWkNnSTBfNVdZVVNDd1NMS0Z6UEhXVi1JRTQteGNkNTIxUTNXUXo0MUk3QXNUTm9rUHVYdTdiS01FRXVhbW5CSjJJSGlBLTlQWUFpSjVBTW1SSTJlb2tGZ01Fa2kxMW5Ibl8zZU1namd1cGdOMFpLZkY2cmlTX3hjZ0VfUWZZOFd4clZoV3FNWjFwZmhhc2xfcU82T1VZTtIB5gFBVV95cUxNM2dqMlF1TkZEZi1JekdpTXhKNXpqZkJOYldUd0FrQUlweG42QkdZTEZFQm81cGVsR085SlVLajFaQzVwRkJJSjh4dWJiMldMOHNNVlFvLXJxbVp1bm9CLTY2WHFLS1FldFlEYWRXMHFyZ0p4eTZNMU1Eczl1NVJvSVV4RGdvcXZQT3V6bUJqUktqZUhSTVEwVkx1QTM0M2gxUFhqcVJxZ29Fc3dtUFg0N2x1T0tER1dTeWxkYV81bmhEXy1EN2MtSUdlWU1Hc1hkQjJtcGswLU8xTzJac0ptNVVfSExMZw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
@@ -111,6 +111,16 @@ She directed coun](https://news.google.com/rss/articles/CBMiiglBVV95cUxOMGZadzVO
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMiiglBVV95cUxOMGZadzVONEUyX3FHYWJLTTZQejBKVEtldHk1aWlaYlkyajFtekVWQXduZlY3dVVSWDE1Q0tjNkYzQVl5QTFjN01Pa1VDZUlfZnpqbTRzZ1c5NW04TmM2VERDLS1USzVKSXVYeDZzQ3d3MDRCR3p4eEZFakQwUUU1LVpzVDdnSGlnRU1NVmVwQ3RiSmRjRWVmdUZFb1JsZUxJLXU5OURPcTNydFF0R0lza0ZCckloMGNrdzdjdDRpRXllVk92UkJ5LU52SnVRVVBiU19maE5QWDV4S1hLME81VVpMSjUzbGd4U2J6bi0xMENZa0dHWV9TemZIUGUwaWlfUmNiTjJwZVRnRy1NSnlfQ3NHNGJnckZ1bXFIUmlVWXlhSElFYWwyWFB1SkIyRi1DRF9YSDI0czh4NmFKZUV6cUpTSnlUR0IzVVhPcGhHSGVmT3hmY3lLTU9Kb0ZWMlVYTnhCSnRjdmc0S0RhRF96RnI3enZfMzc1MW5JZ2U4b3AtX2hyRXd4QjhlbDRCNUlVUmlJaXIzUTlaYzNlTHlOU2t4Yl9nSVl3bEF6WUN0T1pZaXc1amI0ZFFHNlVTZXFlOHl1ZjhsT0pXcW1CME1QOERDNkJHQW9XRHZGUUUtX2VYX1J4cXBTZjUzS1Q2enpRWTV2TnZ6Q0RndXNWU1FZdWJGOU9mallod3JiUzlaVmY0Mmd0MExaajdmOVQ0X2NCYlNtNU02OHBjSURyUE5uOEM3bEh4RHF5SVRva1RraHNYYVlaU0NRenRMU2xEbFNhUFdsS3lFTUlXQ2MxQnZqTWRsbXMzMFhrdlV6ZDNMWXlZaGJRXzM3bUlES2FGVVVwNVhBWmdManV1dUJ3RmhsRkF6aXpvYjdrRHZJZXVKVDFoa1NFSXYwMFpfcGVOSXRCVVNJbmpSbmkwWmkyM094LThoQU9TWEpBd2djaFZtY3poeW9VZ1EzQWtzdHdLMzdEOUF6c0h0dTlEMFJtQVhlUDlzYW41LWJxWWtZNldyNGJFeHhCS2lkQ2xyOXJTYy1Db25zaHVfbHlKNG1wMXV1RWtvR3hxc2ZTa3B5TFZCSlFSVHhUaEpaaXo2WENhRTgxa3RhcTNLODJZb3FlNlpmM3lhS1F0elM0c25ITnE2MHRSeThaM0s1clEtc3ZkRmZELWlfSWI0ZHBFb2NHcW1aV3hrY0dGcEV1WHMweTdXLWtTTHRGMGlCZGtydlNxU183VDdnbDQ1Ny1fNGI0bkpnLVJkWHAydm1ZVThROWdKMnVXNXhnTUFaVGNIYUJUMUtvR3dhcWJFWFBnN3Ztd1RLZkxHTnA1MmQxdnRNalFpdUVPems5RC1INk52Nm9KWUFiUERIUVl0TFYtdnlESkxsUG55bWJraXpnQ0YyYzU1Qlo3YS1KdzdSTTZCQzVRSUgxT1hfc3JqQ1lvdVhHbkZBWGVlUl9kX0JoM21TTGNxTUNsREptOVQ2NEk0QTJPR1MxX2ZLYmhMd2ZNTGVrT0FFbVo5eThqc1hBN3Z6QUhYMmxpUVpEa2pjSVd3?oc=5)
+
+---
+
+### [Periprosthetic Joint Infection Following Coronavirus Disease 2019 Pneumonia: A Case Report](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVDE4Qk93Uk8xdTF6Vkg3d3RWY29GeXNDUl83czBfQ1hEN0djbVVUOHJ3UmZ5YTJqV3VvTnFydUFRb3ktVVI5eVlhMjFtaFdaeC1qQjcyWS1JMTRVcml3d1EzdDQybWZpbjlWeW5ieThuZjBwYjdBbjJQSnJnY0UxWkFoMFV6cnRwZFNsWDk4dzRWY19QekJ0VURzZ2gzYXVrMmlmM0JmWE94MTRfZXNSQ1RkSkxqMlZIN2h5WWkxRXhj?oc=5)
 
 ---
 

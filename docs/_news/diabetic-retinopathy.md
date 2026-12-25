@@ -3,9 +3,9 @@ layout: default
 title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic eye disease (diabetic retinopathy). 11 articles, 7 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 10 articles, 7 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # diabetic eye disease (diabetic retinopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
-<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>11 news articles</strong> and 7 related drugs.
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>10 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about â€œdiabetic eye diseaseâ€
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Diabetic Retinopathy Drugs in Development 2026: Pipeline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5)
 
@@ -119,14 +119,6 @@ Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMitwFBVV9
 2026-12-07
 
 Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
----
-
-### [Evidential deep learning for reliable diabetic retinopathy screening under domain shift](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
-
-2026-11-25
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia0hiZk5jV0xNQXhjLXBpR3FDZzZBbWxjREpBSXYxTmw1WkNUalBiemJYbU9HLUhpLTdINkxKOHZ5djhmREJVQzZVaUlTTF9xamJyQzFoNWF5UFA3dFFv?oc=5)
 
 ---
 

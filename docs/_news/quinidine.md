@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria - Good News Network](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWEwZzJqSzJaNjdYQXJHcVBwMF9IT1V5SFBNSUtpNEp5WDRDcmdyaDFzbEMyZ012N2xKWF9BTDNmbnpuak1yVVZzOXE3MlRfRlhmY1RVQmc0XzJjSEwyYll4Rk5MQ2owb2dXNUUxRFlZNmNadWczcl81WEJ2ODh0ckpjLWZhUmZqSnYwOXh0UEJTcFhr?oc=5)
+
+2026-12-25 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Good News Network](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWEwZzJqSzJaNjdYQXJHcVBwMF9IT1V5SFBNSUtpNEp5WDRDcmdyaDFzbEMyZ012N2xKWF9BTDNmbnpuak1yVVZzOXE3MlRfRlhmY1RVQmc0XzJjSEwyYll4Rk5MQ2owb2dXNUUxRFlZNmNadWczcl81WEJ2ODh0ckpjLWZhUmZqSnYwOXh0UEJTcFhr?oc=5)
+
+---
+
 ### [Thailand is urging the public to be cautious of malaria, especially those traveling to high-risk areas - Outbreak News Today](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RbWRfN3NtNHhfX3NRTV95S1QyaXduYVFteHNoVjhpTjJLUUozSHBQanZ0MmQ4Rm5VTEplSFpOblUyZUl0ZnY3QWQ0TXZxb3pZU0JDTTI3amF2T2tpczh2eEt0X09PZFp0cW0ycl8wYkdLX0JOWi1JQnhGZXh3dw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">malaria</span>
@@ -522,16 +532,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMikAFBVV95cUxNblc5UGZf
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
-
----
-
-### [Malaria](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJWFlXNXpWRlE4elN5c0V2WnpIWE1FMnpGdThZd2R3X2c1OUFTRzkxUV9xeWpTN0d3b01hZVdhTkVET1hRX3ZLbjhoNHU1UFZCcGw2TA?oc=5)
 
 ---
 

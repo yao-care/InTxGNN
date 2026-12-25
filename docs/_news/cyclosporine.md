@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Wockhardt Hospitals, Nagpur Treats Complex Brain Aneurysm with Advanced WEB Device, a First in Central India - The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+---
 
 ### [Hyperelastic modeling reveals mechanical markers that differentiate stable and unstable cerebral aneurysm tissue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
 

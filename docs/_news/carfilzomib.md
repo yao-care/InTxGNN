@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Northside helps advance CAR T-cell therapy for myeloma - Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
+
+---
 
 ### [Frailty and Quadruplet Therapy in Transplant-Ineligible Multiple Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXZwNmgtMkFLMVdTTlh2VUE0WEJLQU5KTFdpNDU1bnZPQ2ZsNmN2LTNKNzNmemxqRGxBZU9lazlIYmJZVGpEeFdiaENROUJUUHJoU28wbmN6QVRoWUJGc3BCMGFfRzFFU0R6VEw0bG5EdjlvbjR1azBZYXBmd3VhOUJpUmE1Vy15dFViLThLMUpvNzNrTTZsMWg2c0I4TFlNa2RPemk0LUt1RzA?oc=5)
 

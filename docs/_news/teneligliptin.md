@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 
 ## Related News (50)
 
+### [Diabetes Remission Models Overestimate Long-Term Outcomes](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5)
+
+---
+
+### [Metformin to remain a mainstay in India despite ADA's shift: Experts - ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUpVM3NLZ3E2LUpSN0VTSVNVbS1tZFItT0FXcl9GWnBPU2VzcW5KZHMtUnJEQlR3cElVSmxPdGYxQnVOZkVTUU9UTVI2b2hpRGY0dG5lN2pBYWEyLTZJa3BzQnRlVVF0QmZSTW1VUjNsdWdWN0I5dEh2SUMxOG1kVkVBeS1fU1hld2xLLVZjSDYxclYtbnZ2Zl9yM2w2bTBkdl80WDhoTVU1d0Q3V3dNY2JiOVNrZjQ3NDBaSmNsNWQtcUttd1NDZTBnX040WTjSAdQBQVVfeXFMUGstVm41dFhvcmR3c2tHZnZJajBZZTZWNXlPMVhWTHAyaGl2UjRJNC1nclFhVHdORGQydkJWMVZyUEd4TndrMTA2Qzd4aTgtYmd0N1NVczB3ckpKNXRoVXpVcHFQSFdhTVpsakFSMGZ1RzRudGNpdURQU0Y2eWRqM2pPb0JBWEpUZERsZi1HbURnWWNwSDYwYmQwRk9ydlAwYkJyWUtwNHBuTjQxSUlfam9UVTJYXzk2RktuTnFIdDZNeEI1OFZFck40Xzc0QVVORUVpOG0?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUpVM3NLZ3E2LUpSN0VTSVNVbS1tZFItT0FXcl9GWnBPU2VzcW5KZHMtUnJEQlR3cElVSmxPdGYxQnVOZkVTUU9UTVI2b2hpRGY0dG5lN2pBYWEyLTZJa3BzQnRlVVF0QmZSTW1VUjNsdWdWN0I5dEh2SUMxOG1kVkVBeS1fU1hld2xLLVZjSDYxclYtbnZ2Zl9yM2w2bTBkdl80WDhoTVU1d0Q3V3dNY2JiOVNrZjQ3NDBaSmNsNWQtcUttd1NDZTBnX040WTjSAdQBQVVfeXFMUGstVm41dFhvcmR3c2tHZnZJajBZZTZWNXlPMVhWTHAyaGl2UjRJNC1nclFhVHdORGQydkJWMVZyUEd4TndrMTA2Qzd4aTgtYmd0N1NVczB3ckpKNXRoVXpVcHFQSFdhTVpsakFSMGZ1RzRudGNpdURQU0Y2eWRqM2pPb0JBWEpUZERsZi1HbURnWWNwSDYwYmQwRk9ydlAwYkJyWUtwNHBuTjQxSUlfam9UVTJYXzk2RktuTnFIdDZNeEI1OFZFck40Xzc0QVVORUVpOG0?oc=5)
+
+---
+
+### [Walking After Dinner Enhances Digestive Health and Regulates Blood Sugar Levels - The CSR Journal](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNtaVROcEJsVjc2ZHFnTnhWaTZpUXFEVy16MnM0THdRY2xkY1RURXhGOS1Jald4SHhYVnM4cFVfTXZuY3VCTHFrcFgwN093NXFDbWVzOEp5aHpUS2RrQWRMaTljVzV2V2xRV2JjUXk3OUM0WXVwQ3BtWWVZTUtNSTVIQll1Z29nQUxXbkZBRThrQ2JxclRqQVZmazJIdEJVWkZFa2hCQ19WOGdYRVJtbEY2UWZhelc4cnJ5NGF4RXFPQnhNcmlfMTdDRUQ4NldneXN6OVEzdFIzYVdYR0FhLTk3SUFfdG0zUWJEcUZhdktsb1pvS1RlNEZNNEM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSnNtaVROcEJsVjc2ZHFnTnhWaTZpUXFEVy16MnM0THdRY2xkY1RURXhGOS1Jald4SHhYVnM4cFVfTXZuY3VCTHFrcFgwN093NXFDbWVzOEp5aHpUS2RrQWRMaTljVzV2V2xRV2JjUXk3OUM0WXVwQ3BtWWVZTUtNSTVIQll1Z29nQUxXbkZBRThrQ2JxclRqQVZmazJIdEJVWkZFa2hCQ19WOGdYRVJtbEY2UWZhelc4cnJ5NGF4RXFPQnhNcmlfMTdDRUQ4NldneXN6OVEzdFIzYVdYR0FhLTk3SUFfdG0zUWJEcUZhdktsb1pvS1RlNEZNNEM?oc=5)
+
+---
+
 ### [GLP-1 replaces metformin as first-choice diabetes drug in US guidelines; should Indian patients follow? - The South First](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZkp2U1IybHczZ1E3dTNUQXNvZ1h3bXRvck9ScE1qWXZvX2IwUllEbGJXbVhKbnZuX0x2bXRoRXF3dThvUTJQc0pvTFhjZE1OektUM1loeE8yU29GRE5XUW55bmROeDVxVE41S0tEYmhYRE5DQXc?oc=5)
 
 2026-12-25 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
@@ -509,36 +539,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3Q3d3NrTU90aUpqNTFRLXVpZFo3WW53UmVIZ2lkWElGV0xpcnZtT1hXa0o1cTdYTE5LM1AtWFZmZnJVd1M2a0hCSHZWT0lPTWR3WmR0ZUtlZnp3Y19FR1pGMmp6UzdIMXhKekEybkxIZFluSWRUSnFvMjd3TnpNcmxSSWczQklNS2tkeDBnX0txNzJpMDEwaGtJOTFudE5QZnp1MWNnT0jSAbABQVVfeXFMTy1ZTEtQSUJyNEFMTEF3YmUwQTFaVmhwZVN4UmJiRUplMndCcWktQXZmVUFiaVdlV3ZFY2RsS3ZWSFhsQ2pFNTE4c0RsUFB4Y0NBZEF6cGJLZFVoN1M0SXU5c1gzSXZSNUEtTV9SUzVUNzE5T1hlWVlmSW1uLWhJeDJCQ09MRGxib0RMX0JqV1ZaUGRMUzZJZHRhT19EV25JNjczLTYwdExIMUExQW1tT20?oc=5)
-
----
-
-### [Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
-
----
-
-### [First patient gets gene therapy that could help muscle cells regulate blood sugar](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
-
----
-
-### [A man with diabetes and kyphoscoliosis was recognized fit for military service, but the Military Medical Commission did not prove the legality of its decision - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE0tSE9FRkdHRzlBcWhCbTJ5Z2N3d1lWcEdsY01YZzFRZTVxYS1KLWNNczhNOVc1cmRpc2puMUZaVHdZLUFvNi1OY2w4NXZkUWtHYUx1NkFnRjJkS3JTNnJXSTJIdDNKQzRGaTBySW9JS25rSXJvakxKcTBxMEVjdndHM0xveVRadnk5T3M3dUdiSFRJYjJyVnBEM01BWDUxaUU4d0hIdUJlM1pBZVpyM3JZQ0lZeFVZX1dBZlBKRV9xRFpZQ2c4a2kweUZKaEIxZV95R29zR2l3cVdWWXpIbWRjZngzNkhDb3ZiVi1ON0t4a0x1bzN1M3Z3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSE0tSE9FRkdHRzlBcWhCbTJ5Z2N3d1lWcEdsY01YZzFRZTVxYS1KLWNNczhNOVc1cmRpc2puMUZaVHdZLUFvNi1OY2w4NXZkUWtHYUx1NkFnRjJkS3JTNnJXSTJIdDNKQzRGaTBySW9JS25rSXJvakxKcTBxMEVjdndHM0xveVRadnk5T3M3dUdiSFRJYjJyVnBEM01BWDUxaUU4d0hIdUJlM1pBZVpyM3JZQ0lZeFVZX1dBZlBKRV9xRFpZQ2c4a2kweUZKaEIxZV95R29zR2l3cVdWWXpIbWRjZngzNkhDb3ZiVi1ON0t4a0x1bzN1M3Z3?oc=5)
 
 ---
 

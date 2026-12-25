@@ -3,9 +3,9 @@ layout: default
 title: "cerebral aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral aneurysm (brain aneurysm). 11 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 12 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # cerebral aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
-<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cerebral aneurysm” a
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Wockhardt Hospitals, Nagpur Treats Complex Brain Aneurysm with Advanced WEB Device, a First in Central India - The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+2026-12-24
+
+Source: [The Live Nagpur](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVDBtOWFUb1hpbzVpVWU5ZS1HM3hKdy13eXlvT3ZFNUhpZWNNVVNsMVRmTGlyWXAzSVpSRkd4NEZha0pJYlAwZGdLSkhVNGpTWElReTBxSG14RkZOMENGemxOU0dteWNGbmdyVWRqcS1WSjRfeV81cmtTT0syWE1XZGVSc1hLeGgtenpRRDhadFphdTd2bHZFaEdfWngxTDFNQWNCU1JrV1pHY0VuTExrcGlNbW9hcWFHTlZfMDU1dGNzdmJVVXRlVE1IeGppUmVoZ1lnaFdCbDNfbkhT?oc=5)
+
+---
 
 ### [Hyperelastic modeling reveals mechanical markers that differentiate stable and unstable cerebral aneurysm tissue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
 

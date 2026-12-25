@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [HPA warns of heart risk from cold snap - Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUlZMVG02aFhCWWk0T3ozdDFWS0J3QklqdElhcHlmVDZLTld5bk1pRnRMa3I2b2JpRU95TUViUG5STmxzZU9CcU1KVDhqSWQwWnF2aG56LTAydjdUVHg2WjgtLTFra1djNGhCLUkyTWVsSEZRNl9WMzRB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUlZMVG02aFhCWWk0T3ozdDFWS0J3QklqdElhcHlmVDZLTld5bk1pRnRMa3I2b2JpRU95TUViUG5STmxzZU9CcU1KVDhqSWQwWnF2aG56LTAydjdUVHg2WjgtLTFra1djNGhCLUkyTWVsSEZRNl9WMzRB?oc=5)
+
+---
+
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">obesity</span>
@@ -299,6 +309,16 @@ Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95c
 
 ---
 
+### [Building the Fence: Rethinking CVD Primary Prevention in Primary Care - Patient Care Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmtBMFNobXpBc1FaLTVlWXZFR3dTVmJMTWEtUl95Rm85eUhKTFZubzY2amtsY2drbVFLYm5haW42Q1RZN0daLTlMYUN2MC1Tay0zVzJYS1gxcncwQzBPcG95Z3Q2cEJ6U09zdTVyQTAwQVdVUjZPaDMwUVlIcXkxUVo3UE0yN2lKUi1PMmRwaUVYSXVmNGczTG5nbzFMX29BRnEwZ180V1A1cEU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmtBMFNobXpBc1FaLTVlWXZFR3dTVmJMTWEtUl95Rm85eUhKTFZubzY2amtsY2drbVFLYm5haW42Q1RZN0daLTlMYUN2MC1Tay0zVzJYS1gxcncwQzBPcG95Z3Q2cEJ6U09zdTVyQTAwQVdVUjZPaDMwUVlIcXkxUVo3UE0yN2lKUi1PMmRwaUVYSXVmNGczTG5nbzFMX29BRnEwZ180V1A1cEU?oc=5)
+
+---
+
 ### [Why does cold weather increase the risk of heart problems? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
@@ -516,26 +536,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYza
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
----
-
-### [Beyond Routine Blood Tests: New Biomarkers Offer Clues to Cancer, Alzheimer’s and Heart Disease - The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5)
-
----
-
-### [Male Infertility Warning: Men face higher risk of cancer, heart disease and early death, study finds](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Indiablooms](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjV1UmtZTzRfanBiUE1jN0hwSS0xdklER21KbFBUdVNMQ2tIbTA1R01RX0FzMUFKM1htekQwb0VQcE5UWGhJQjV6U1NOcjZ0M0dXQWRSVTVlaDhXNXZ5VmtaMGhYWkY2QXB6dnRpTFpPc2NLTzU3d0toc1A1WTFLdmw0SElzbXFNU1hEZllXNHptQjhRaDdndFZfQzZLc1QtWUljRDMwTlhSbUtaYWVPYjFjd3o2ZWR1VVVhMHUxRHMwSXdKUUZPMktLM2M2M2V0RmpNZXQ1aw?oc=5)
 
 ---
 

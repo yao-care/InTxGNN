@@ -45,6 +45,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUx
 
 ---
 
+### [Human brain atlas reveals targets for safer obesity drugs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm1UUnItVWdLR3NFemJyUnNuSmh0dVdQeDZSMG5YUlhKeUx6bFFnSGFCMHNYMW1UTW9TeGlZR0hPcjByUVBJUWRJM1ZPZEhmTUsyZVRUU3dqZzVHQmxIa2psUTF1TDRvMFBYcVNiSjdFbE1GMC16Z0toaDZkdFNsVmlMUUE3SUNRQXJUaUFsZ2xuUGVPLUM1ZXZVV3JpNm44cWdfV1ZtelQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm1UUnItVWdLR3NFemJyUnNuSmh0dVdQeDZSMG5YUlhKeUx6bFFnSGFCMHNYMW1UTW9TeGlZR0hPcjByUVBJUWRJM1ZPZEhmTUsyZVRUU3dqZzVHQmxIa2psUTF1TDRvMFBYcVNiSjdFbE1GMC16Z0toaDZkdFNsVmlMUUE3SUNRQXJUaUFsZ2xuUGVPLUM1ZXZVV3JpNm44cWdfV1ZtelQ?oc=5)
+
+---
+
 ### [How obesity affects breathing even when you’re not exercising: Signs of OHS - The Indian Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2kyOS1RNmRJU1R0VHRzY0ZkLWNTRXdDTGZYbmwtTG4zUUpoNHRILWN1T3VQTFpneTVKRXBvbklHVzFNcGdpdi1FTVZRNmlhSl9EZHh0aWNhWXFwT05xeHBFcFNLUmVrWWFWQTBqa3dIRjdTU0ZIYXhOSXFzSzNTdFdLRmE3UVNpazhIakIzT0ZfWEluYlB3RlBjM3JaYTF3a200ajNTc3VXSjZQcFFxUUk1MktWeDBhVG03cTlHZHZiUkdJR1JNS2N6NXhOaFXSAdYBQVVfeXFMT2ZpQUdBZjBoX1JlOVlaUHlVU3A3TkdpSFJnZXdkUV9va25IUEpKUWZETjNQaXluUlZDRjk3cjJzaGdXNVJuNkJZRUZPNjd0U3JoNENsdU5sMldIMVJPbmM5elM1LXRsQmV4T1Ata3lna2RzeHZhd0doSF9rUmRoeURMYTIwWE5FUGlNazdzb0tKbUxRS3F4UFlNaXppelJ3aXZyaGtFTkRvQXpzWm1pb1o2UDduOVgyWkFKdDlzX2VqMExTNC0wUDJrTnRTTHp5TnM1bTdlUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">obesity</span>
@@ -522,16 +532,6 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMingFBVV95cU
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
-
----
-
-### [Resalis’ next-gen anti-obesity drug selectively cuts excessive fat by metabolically increasing energy consumption - The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUEttejYzOUdiY2g2dHlqdjc3bWUxeGdtSndZTDA3UmUwTHZNZ21IWWNVSnNjc3M2TlZVRVZ4Q2NkLWhrSkdjanVsYTd2aUpzWUQxaFNJcHBKWl9Majl5bVNwcWpJMWxZLUVUOV9hcEhVN3pfLTN1UVFBQ1JOeTM5LUhralBMdjlST2xCU19ZcEJHTmZnSy1OR0p5R2pBTUJGeXktT0E0MDJ5el9EcGNIQXlVbmxyekF5STFGYUd6YUtZdTlfU0ZNRzRRZlg3UnA0UEhmaF8zRUNYV2tBYzJQTUZHdUdENmhzNC1WMVhR?oc=5)
 
 ---
 

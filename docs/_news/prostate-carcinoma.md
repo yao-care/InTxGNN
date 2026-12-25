@@ -3,7 +3,7 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 35 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 34 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [DON’T WAIT FOR SYMPTOMS: FILIPINO MEN URGED TO UNDERGO PROSTATE CANCER SCREENING](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGZvTTNEdzJjT3JJdUR1cExGaExYUlFJMUJxaldKSlFybE5JdG5JbW1NTnZZbnE0S0NWV2xUNl9VS2lyRzdveURyeFBvalhuTm1VTVE4OW5YMVkwcFlfMGFYSkdYaFBNUTQ2TGFZNHZ1aVg3d0xjeUFhY0g3M0xxQTdFbFh6ZndzSjNIMFZZOTVqMms2RS10NHhnUm1aOFUxU1k0TzUydGo0dlN0N1lxNTJjRVJUbG1GOFlSNWlvdWpzTk9XaG9rdkFvUHI0NlBUMmc?oc=5)
 
@@ -85,6 +85,14 @@ Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMijAFB
 2026-12-21
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTdFLUdmUFNGc0Q4Y1FMdFhxZWhLWXI3akVHRnQxRGpnTjEwcUZTT2RucXpOUk8wUDJtQUl6Qm96LWRzV2MyalZEcmR3Z2F4RmJXSEdSc1ZZT0dTS09yZ3BQa1lOU1lVSnJzMWFxdlZqUHZLZjNtOC03b1JFUmZpRkZ6cTI5Ym1KZEZEOVM2d3hib1hmRDZiZkYySHFKRmFtYnVUbjQyZzl4ZjBYM0l3cw?oc=5)
+
+---
+
+### [A dual-channel deep learning model for rapid diagnosis and Gleason grading of prostate cancer | Scientific Reports](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Q21XbjlpZGlLdDV6cGsxc01jTDBlSW12Ul9uZ09UR2FOS2dEd0dUNFpqTWxadUxzNm5mcUt1bEkyalZNYlZxWXVpQV80WmsyXy1naDVrMERqamlTWGFv?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Q21XbjlpZGlLdDV6cGsxc01jTDBlSW12Ul9uZ09UR2FOS2dEd0dUNFpqTWxadUxzNm5mcUt1bEkyalZNYlZxWXVpQV80WmsyXy1naDVrMERqamlTWGFv?oc=5)
 
 ---
 
@@ -293,22 +301,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VF
 2026-11-28
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
-
----
-
-### [High PSA Score Does Not Always Indicate Prostate Cancer, Experts Advise Against Panic - ETV Bharat](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEhYM3V4LVhXZ1EydnlKOXdpeFVrOFpnTXJZeHdrYWU4NnRrb1JNYk52TjE3T09WTGZWVTI4S2hBTG93MXRqbkIxMnJTQzFlM0kyYmVaOHBqdWszQzQtdmF0MzBRY210Q3FQMlpSYUY2TDF4OVJTNkZKN1dvTEpfX0NfUm0zYWVkcG1UZGdGUTJUU2JNakZ6YTdPVGRWZi1aMEE3cjRmWDhNRFctUDRLOUkzNm9NdG9sRG8tQ3RWMGF5a3lvdEFCTTJfTnpMY0nSAdQBQVVfeXFMTWt0LVF6Zk9DNHF2cTk1UzhuTGNnZ3ZHbWhzamowNE9pV0R3SkxQZDZGWEFxQ1ZFU0xtS3ZzVGRLQ21RWUlFLTZqS0ZsME5DY2FwNGJRdlI4M2xxS212ck0yV0JpdXAwcGdOM1UxX25QNzg4UHlTN2I2d3BaaDJiTmJvR01fNmw2d0ZOMXNHa1Z3Q0lZbDJ1bURob2k2cTBia2V3M0wtckplYU9BaDBMNHAyNFJRZlR5azItRlNjaVlSLUIxMjNRUVIwQ0ZoWWRKeXJxV04?oc=5)
-
-2026-11-25
-
-Source: [ETV Bharat](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSEhYM3V4LVhXZ1EydnlKOXdpeFVrOFpnTXJZeHdrYWU4NnRrb1JNYk52TjE3T09WTGZWVTI4S2hBTG93MXRqbkIxMnJTQzFlM0kyYmVaOHBqdWszQzQtdmF0MzBRY210Q3FQMlpSYUY2TDF4OVJTNkZKN1dvTEpfX0NfUm0zYWVkcG1UZGdGUTJUU2JNakZ6YTdPVGRWZi1aMEE3cjRmWDhNRFctUDRLOUkzNm9NdG9sRG8tQ3RWMGF5a3lvdEFCTTJfTnpMY0nSAdQBQVVfeXFMTWt0LVF6Zk9DNHF2cTk1UzhuTGNnZ3ZHbWhzamowNE9pV0R3SkxQZDZGWEFxQ1ZFU0xtS3ZzVGRLQ21RWUlFLTZqS0ZsME5DY2FwNGJRdlI4M2xxS212ck0yV0JpdXAwcGdOM1UxX25QNzg4UHlTN2I2d3BaaDJiTmJvR01fNmw2d0ZOMXNHa1Z3Q0lZbDJ1bURob2k2cTBia2V3M0wtckplYU9BaDBMNHAyNFJRZlR5azItRlNjaVlSLUIxMjNRUVIwQ0ZoWWRKeXJxV04?oc=5)
-
----
-
-### [PACE-NODES Trial: Early Safety of Prostate and Pelvic Nodal SBRT in High-Risk Prostate Cancer](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
-
-2026-11-25
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sNEE0MWRVU1BOcEZKdVpsMWxJZ2V1U1dwM2N1UHFrVUNMejFDLThOa0cwbGZQaTVKMTBHc1czallRRllrTUhWMzMwSUdEZ01keC1LRHpXeldoWUhaRFlYLUw2LWFvQQ?oc=5)
 
 ---
 
