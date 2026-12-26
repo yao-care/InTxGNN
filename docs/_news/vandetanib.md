@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
@@ -181,16 +181,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUU
 <span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c1NOaHA3WjA0NjJqcm1XSTV3RG1yLXdRRXZOdll3dkdfa1pSeWJUcFRWNFBDN0JYX3hRRHQ2cWVJVHZfekNiT0UzeW91c2ktOGRmYl9Ka0plM1k5LUZj?oc=5)
-
----
-
-### [Miguel Bronchud: Has Survival Improved in Renal Cell Carcinoma With Brain Metastases?](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UXY4UFh4OFBvYWJMM2FkUW5WVnd3TEhfakc5TUxDWGZOMzJDOGFTYXAtYzJ1MkNTTDNRalRtNi1GbXplSFVkai16clU0cGZDaFpDMUN0amp0WDFrZFNLTVctalJkMG5mSWNreA?oc=5)
-
-2026-11-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UXY4UFh4OFBvYWJMM2FkUW5WVnd3TEhfakc5TUxDWGZOMzJDOGFTYXAtYzJ1MkNTTDNRalRtNi1GbXplSFVkai16clU0cGZDaFpDMUN0amp0WDFrZFNLTVctalJkMG5mSWNreA?oc=5)
 
 ---
 

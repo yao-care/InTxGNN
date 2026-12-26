@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # aids News
@@ -48,6 +48,30 @@ This page brings together the latest health news about “aids” and lists the 
 </div>
 
 ## Related News (50)
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-25
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
+### [World AIDS Day: HIV stigma and barriers to care persist in Canada - NOW Toronto](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUFNWTGxQRmhvallhTVJTMmR1bnBZLXdwanR1ZElMUUdvSng5M0tNSkNyNnpmdnlkTWhPUWZEd2RyU1RiYUd0WEJndUY2dDFuOXNyazRQTUZjeWJHTG9mcHFJek85VU1PbVgxeXJBQjFCM2JCamNiX1pZTQ?oc=5)
+
+2026-12-25
+
+Source: [NOW Toronto](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUFNWTGxQRmhvallhTVJTMmR1bnBZLXdwanR1ZElMUUdvSng5M0tNSkNyNnpmdnlkTWhPUWZEd2RyU1RiYUd0WEJndUY2dDFuOXNyazRQTUZjeWJHTG9mcHFJek85VU1PbVgxeXJBQjFCM2JCamNiX1pZTQ?oc=5)
+
+---
+
+### [About 23,000 people are living with HIV in Western Region - Ghana AIDS Commission](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlZ0ZDVlYklRNFVIMm5Sc3UzS2NIQXhkWVRKZTlXTVh4V2RTY1l3VzNUeGE0V2k1Z0dQcnFORG96ZWRod0x6bmRjRmtqRl8xZXQ5Ry1NeEhYYUwzYXlncjA1VzRjZnZxX212bjR3TUZRTDBVRV9pMFl4TmpWZG9yeW9SWWlvMVhaeENwRExRcTlxcGJuRi1LUjVQOURNdl9xRjZmSnJKeEt4eHpHUl9uX3hOZWk5bndrOXBLOFM0QlpCUS1NRHMzcE54amRRa29Tbm1yV055STRHV3haRUdFYzdn?oc=5)
+
+2026-12-25
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlZ0ZDVlYklRNFVIMm5Sc3UzS2NIQXhkWVRKZTlXTVh4V2RTY1l3VzNUeGE0V2k1Z0dQcnFORG96ZWRod0x6bmRjRmtqRl8xZXQ5Ry1NeEhYYUwzYXlncjA1VzRjZnZxX212bjR3TUZRTDBVRV9pMFl4TmpWZG9yeW9SWWlvMVhaeENwRExRcTlxcGJuRi1LUjVQOURNdl9xRjZmSnJKeEt4eHpHUl9uX3hOZWk5bndrOXBLOFM0QlpCUS1NRHMzcE54amRRa29Tbm1yV055STRHV3haRUdFYzdn?oc=5)
+
+---
 
 ### [Meet the Next President and CEO of AIDS Foundation Chicago](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUZmblMycUx5Nl9Ea2JWQWRVdVZpVExRWE5PV1NyNUpNNUVSaS04NDVUOG1rMlJIbUdIbmpvaVRkMzB6QU9GeWxvNTRVQUwwY0RjUHVqNWRMNlVmRUVaa0c0NXJxeVZ3TmgwQ1lFUHBScWhNbUw5aWVleEVPSmo2Q2x2Z2xDTXVUY0RZOW9ocXZCTHh5NEowUmNEY0ZwbXZQLVE?oc=5)
 
@@ -422,30 +446,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 2026-12-03
 
 Source: [E-Pao.net](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBb0ozTUUwMndybVZrYkZrWWFxQzRaM2YwSko2V1JudkF4LXpsRFNLT25ETjR3RExTTk5jdWN3bkg3ME5ScmFIdkpMb3U3ZFpqNW9mT3RRX3dCdTdIU3VJ?oc=5)
-
----
-
-### [Funding cuts threaten to reverse decades of HIV, gender equality gains](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z2Q1UGJIdlFXaTZZM0NSWmE0M2NEREgyWjdSa0dQSldMRjJHOU5ZV3kxUG10UUEwLXMySDBYTnZNX1RseFdTMGJJX3FoQzNOcE05eGE0VkJMTnRYN2dGbjZ2UG1xZHRtZy1xWVZ1d3lIZC1uVmlzUmpyTk1Bdw?oc=5)
-
-2026-12-02
-
-Source: [Counterview](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z2Q1UGJIdlFXaTZZM0NSWmE0M2NEREgyWjdSa0dQSldMRjJHOU5ZV3kxUG10UUEwLXMySDBYTnZNX1RseFdTMGJJX3FoQzNOcE05eGE0VkJMTnRYN2dGbjZ2UG1xZHRtZy1xWVZ1d3lIZC1uVmlzUmpyTk1Bdw?oc=5)
-
----
-
-### [World AIDS Day observed in Longleng and Kiphire - Nagaland Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2NhLWFpMFVEaDhPOExKNHowRWNXSjFkZGp0elY2Sm00aUJVYzVHZTNDYl9Ga1o0N2JHMWJWMlFEV2R3UXNCcl9kWGVGa3ROZkNfQXFocUlXVjJtNDE3UnJHMERzdWxYYXlFSHdJNmlSZWtnWHFxWTJ6Zk1LVGRIcA?oc=5)
-
-2026-12-02
-
-Source: [Nagaland Tribune](https://news.google.com/rss/articles/CBMigAFBVV95cUxOV2NhLWFpMFVEaDhPOExKNHowRWNXSjFkZGp0elY2Sm00aUJVYzVHZTNDYl9Ga1o0N2JHMWJWMlFEV2R3UXNCcl9kWGVGa3ROZkNfQXFocUlXVjJtNDE3UnJHMERzdWxYYXlFSHdJNmlSZWtnWHFxWTJ6Zk1LVGRIcA?oc=5)
-
----
-
-### [Government College of Education Srinagar organises Canvas Poster- Making Competition to observe World Aids Day 2026 - JK MONITOR](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMHdaWVBKdHRaZzNRZTBVX0lnSC14bUc0dk1hMXA0cTdnS2tYdG1jaVMxTl94NmNOTFZFdEExMjQtM1ZSU3RCU29tWTBLNUlrYS1BWXlrYWNzVWU4cHM1cmN4LTQwazZvNjY2U3E1UVkyUlBxZnFOWEVSOHVkN1g1bmxsTHJwN1VCVVgtSTRaRDljb2U0a1NHOXZaS19mbzRRN2VGdm5nZ2ZnU1VtSDl4NkVIT2pBWXJhVmFEMHZMMWVRNzJBUDBReDVuVGVzM2FfRW9yWXNQcnVrU1VnUmdYUXFHczg?oc=5)
-
-2026-12-02
-
-Source: [JK MONITOR](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMHdaWVBKdHRaZzNRZTBVX0lnSC14bUc0dk1hMXA0cTdnS2tYdG1jaVMxTl94NmNOTFZFdEExMjQtM1ZSU3RCU29tWTBLNUlrYS1BWXlrYWNzVWU4cHM1cmN4LTQwazZvNjY2U3E1UVkyUlBxZnFOWEVSOHVkN1g1bmxsTHJwN1VCVVgtSTRaRDljb2U0a1NHOXZaS19mbzRRN2VGdm5nZ2ZnU1VtSDl4NkVIT2pBWXJhVmFEMHZMMWVRNzJBUDBReDVuVGVzM2FfRW9yWXNQcnVrU1VnUmdYUXFHczg?oc=5)
 
 ---
 

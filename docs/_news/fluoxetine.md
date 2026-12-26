@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Fluoxetine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Stanford Study Identifies 3 Brain Types Linked to ADHD and Anxiety in Children: What Parents Should Know - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlIMFltY25sV0ViN1pzLUhQdUVLX2FTaGw0V3gwT3dZekVQejZHbGg1LXpkb3A3YjlBbFFtV29GWlFrSFJmcVRyaDIxOXJuUGlFSmVXSk1BTjdZUkZpZ2ktb3JqbTNOemZwWU1DM2p1NXlxMkhaSmc5dVdNZVB5enVUV1JubndMRXJPYTZ5QUxhNUVuampjSERGUUFwU2hYNmEtMXB2dXBCRTVma1JQTlRR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlIMFltY25sV0ViN1pzLUhQdUVLX2FTaGw0V3gwT3dZekVQejZHbGg1LXpkb3A3YjlBbFFtV29GWlFrSFJmcVRyaDIxOXJuUGlFSmVXSk1BTjdZUkZpZ2ktb3JqbTNOemZwWU1DM2p1NXlxMkhaSmc5dVdNZVB5enVUV1JubndMRXJPYTZ5QUxhNUVuampjSERGUUFwU2hYNmEtMXB2dXBCRTVma1JQTlRR?oc=5)
+
+---
 
 ### [Is magnesium deficiency affecting your sleep?: Know its symptoms, causes, and 8 foods to add to your diet - Bhaskar English](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnBMck50MEJBcm1reXhxWHItdlhhRGxUaFV2T09oejRpbUlLYjFvdnRfbXBUYlhWbDlRTXRVRWtYNmNwNzRWRGp1TllERDllVTBqc1RtVjVnR1gzRjJxSUwxRmZaNlc5OEdDVzdIMVBjX2NaNTVrUTFSb1VJdV9qVFBhNWd5V3F4UEluR1cwOVFZNmtrWVZFN2JYLVdPWVNyQUk2YXpUaHVxai1FdUlBdVluWFoxV0piZGkzZGRlbXhxcTRld19IeXVIb1pwUE9JaXZN0gHYAUFVX3lxTE1xTUZnNmoxeGV2bjU4NnNWR051TFBkamFBcU5mN2YyZUlYazdFQVk5LW1Zd2hwQndVUmIwYUJkd21ZOVp4dzZ2ZHpkV0kweUhWc3dSeGo2Qy1JLUlhdXN0RFUwTGtyZ3JkdHh5NXNPckQzS2pSbllxZWh1V3lVQ191OFRmTjUwdEcycmlKNF90a2JiMmctLXMwWllNVG44VUpWNFdMbW1rQjk4NkZ5X3h4N3VpQzFkbUthMHVQZERkaktfT2l5SkZ0Zk11X2VhaWh1c3VlZnY3Uw?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
-
----
-
-### [Forecast Report on the Generalized Anxiety Disorder Market Including Segment Analysis and Strategic Industry Insights - EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1RVb2VqdGZvUi1TQ2k4TE9mNkFqQlRmLUh1MGxuSUhySVpZdmd6UGlmYk5LcWpRbGpSeVo1ZGxIT3QxYWNwV1hkeVJwMG1zVEYydk5fTjVVc0FPVTJpcWItVExRbThfR09PWHVRMjZTN1VHTUx4V2tHbDQ5ZmxIQURuT3hhcTVxZEFkSVZ2Q1hiQmIzQ2dsOGxGb3RyNW9sN3VjTUFMcmtKTW5WaWJJcmQ5eVdxVTE3cWZiam93dEw4WXpVSlV2b3Y5aUdCRkdJS0hZX3VkV2hPeWR4b2xGN2ZhTjZzUFFtWXo3TnNBT3I?oc=5)
 
 ---
 

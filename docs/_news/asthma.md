@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 29 articles, 2 related drugs."
+description: "Health news about asthma. 28 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Don't let allergies and asthma ruin your holiday celebrations](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
 
@@ -253,14 +253,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEEx
 2026-12-10
 
 Source: [Termedia](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbi11Zk1Ycm5LUlduTWx2V1VnTk13dnktSE1rTnR0ZUdySnp5bmhtZjVyRGNkUERfLVFyckdjbm5JTWpwbDBNckFIcVNSUFNjOXhadElVdVF1RTlTc2FuN3FaeGE3eVZCSTZoZVJvOXNPMDFpSkFUQlAxMS1RYlJneUMzcmtPNlZTbFl0dExvRVJtQ2hhbG1lX0x0c1ZMY05fME40cXNQam96Wld0SmFfTFd0Y3F6RnhnUElYNi1yT1l5bG1PTDBXNWMxWXVpZHZ2V3F4Z2I5a3NZWXU2VXhfdWc4MU8zVGQxTVVIb2Y2bHZpNE0wem5aRlF1bkxod3Y4MTdlYTNfMGhPUktUdlVjT0lfbWJPZ3NvWjQ2WExGYjc0cXpicV9UZFFwc1lFQ1dSU3BTcnZ6QXNCeEVaVTFEU1pWT3dvTjlqcVJ0d0wwM0thQ3ZxOUFvT3NsdWV3VjJh?oc=5)
-
----
-
-### [Childhood Asthma and Air Pollution: Social Differences](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
-
-2026-11-26
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkNnX2QyZjY3V21fVmJKbHJiWkE2bnZLQTQ5bE9NRExJcVdKYWNvZTVDV0tXRUdoYmc3NW1jWHBQODJDbmxaMDQ2TFl4M095ellxSUFrX19fVFdlOTNGcGdFVEdKRXV3UVNJTHNEcDRWQ256ZUV5ZG1rb2UwOUJCcFFkRm1xb0t2dVdIMDNZS3dEVW5HZFVJQUNQTUVsc0pxMDM5ckdn?oc=5)
 
 ---
 

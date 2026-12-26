@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+---
+
+### [New heart disease guidelines change how doctors calculate risk — and how you can lower it - Yahoo News Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDN4UG9WUFJSN3J4a2JoNDkzZTdfTFBiNk5EaFJnWUYtcFZPN3llY3AtME1YNndWUUYtbktKMzlGc2loVXlnZ0NDRktMLUo2bEhKQnA3SENqbkttMUQxWGJ2Y0R1b1FFMjdJT3ZZQkExRGhlejBJOFRFdUR3dGlSNFFyUjZFV1E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDN4UG9WUFJSN3J4a2JoNDkzZTdfTFBiNk5EaFJnWUYtcFZPN3llY3AtME1YNndWUUYtbktKMzlGc2loVXlnZ0NDRktMLUo2bEhKQnA3SENqbkttMUQxWGJ2Y0R1b1FFMjdJT3ZZQkExRGhlejBJOFRFdUR3dGlSNFFyUjZFV1E?oc=5)
+
+---
+
 ### [HPA warns of heart risk from cold snap - Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUlZMVG02aFhCWWk0T3ozdDFWS0J3QklqdElhcHlmVDZLTld5bk1pRnRMa3I2b2JpRU95TUViUG5STmxzZU9CcU1KVDhqSWQwWnF2aG56LTAydjdUVHg2WjgtLTFra1djNGhCLUkyTWVsSEZRNl9WMzRB?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cardiovascular</span>
@@ -49,9 +69,19 @@ Source: [Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUlZM
 
 ---
 
+### [University of Hong Kong: Prof. Eric Wan on Statins for High-Risk Adults Under 40](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGEtSEtUb2dldkVMUDNaOU55d0QtU0xMNUVIV3hQeXJSYWVYdzdLQTFRRVVsWXJkbU1DTHdfN3o0cGRyT3Q5Rk5aRWtNUXhxaUJPV2Z6dDBPWUs0dGRtMXBSRmpDaEpvMEIwNnR3dEV4Q2RJem5MS0RoQnBMSElLaHdGVFZkdnByNVdzd1YyaUdjZ28xX2ZBcTY3S2cxTzJPME5QY2FIVTBUY0k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">cardiac disease</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “cardiac disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGEtSEtUb2dldkVMUDNaOU55d0QtU0xMNUVIV3hQeXJSYWVYdzdLQTFRRVVsWXJkbU1DTHdfN3o0cGRyT3Q5Rk5aRWtNUXhxaUJPV2Z6dDBPWUs0dGRtMXBSRmpDaEpvMEIwNnR3dEV4Q2RJem5MS0RoQnBMSElLaHdGVFZkdnByNVdzd1YyaUdjZ28xX2ZBcTY3S2cxTzJPME5QY2FIVTBUY0k?oc=5)
+
+---
+
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -506,36 +536,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDV2SU5LWUZTa
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtua1VRNTRZYk16XzRzZVJiSXlHMUphQVdIR0ZoVTUxUDZ0dm9ncFk5RHpSY3BBV0p2MW1faktMdzhPOWQ5R3RxcVg2Q3pNWS02cm5yWWJidHZJdUNaazl2OFhpd0c0NVloWXB3dlRjN2hpWk94NFZ2RzlEbURFbHhnbklOdlNhMGdJZUMxelVUSXFZeTNDX1Y5TWxIVml3NnByaVpyOA?oc=5)
-
----
-
-### [Geographical and sociodemographic differences in the prevalence of cardiovascular disease in pregnancy: A Swedish registry-based study covering 2012–2019 | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTHg4N05STWRpaDVVUkJta3VmYWJtenNyQnVwamU0VmlVUC16NFQ3aVowN1hiLUdLOWdJQW9LM2dlMl9SN2x6S3NRdDZwemtmQTNxN1E1NUZwalFVczVUQ284M0xyTnIwbHhkc0hXZHZGOF9TX05adTNkbFpZdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTHg4N05STWRpaDVVUkJta3VmYWJtenNyQnVwamU0VmlVUC16NFQ3aVowN1hiLUdLOWdJQW9LM2dlMl9SN2x6S3NRdDZwemtmQTNxN1E1NUZwalFVczVUQ284M0xyTnIwbHhkc0hXZHZGOF9TX05adTNkbFpZdw?oc=5)
-
----
-
-### [Linagliptin Shows Similar Rates of Recurrent Cardiovascular Events](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYzaG5lNXVIM1FTaXZXendqOHdvMFY1eUpLcV9tQTFiQ2dyY21odWtkMWM1ODI0YzQ1ajVYcEh2UDFqc192YUtiU1paVnUtU2dTZnI0LUIzamRNMG9FSHFDVXJKcE1DMXVaOHNOZUs1cS1TZVcxczJFU21jQU9INmI4bkRKd1I3TWxnWWU2MHh2VXA0UGJRbjBNbUI1REtpQ1VfTDhF?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPai1wQkY4bGYzaG5lNXVIM1FTaXZXendqOHdvMFY1eUpLcV9tQTFiQ2dyY21odWtkMWM1ODI0YzQ1ajVYcEh2UDFqc192YUtiU1paVnUtU2dTZnI0LUIzamRNMG9FSHFDVXJKcE1DMXVaOHNOZUs1cS1TZVcxczJFU21jQU9INmI4bkRKd1I3TWxnWWU2MHh2VXA0UGJRbjBNbUI1REtpQ1VfTDhF?oc=5)
-
----
-
-### [Study of 2 Million Adults Finds Obesity Is Linked to a Small Rise in Non-Cardia Stomach Cancer Risk - Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2hjUnYwb0xxb3dBOWNnS08tbUYxa3lQSVhzN3QyNTZabnl4Q0F2VloxdzlwN0w5R1k4QkRFTUh1c1d4OFhFbUp0dVZzcGlfMklTYlJsbDdnQ0I1M3hramZuaVloajNLcUFBOTFsbEcwM2psRmJJTGFHRWdsdzhzc293?oc=5)
 
 ---
 

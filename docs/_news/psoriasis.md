@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 40 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 39 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>40 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>39 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Elephant trunk for treating psoriasis and safety notes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVhMVF9tMmZHZDJwZ011NVVoa0FWelVzSzdFZkY5WmZmblpuLXlGUTFGc2RLMmg1NDZRZXY3NlZ5TVd2bzV0SjJrTzY1enRZY2FyRHpVQXJYV3N0OTVYcUNDcVNWNjNFa3o0c21WNjVILVUtQlFzNjdwUS03UE8yX0xRRGhGcnpETmVsQVM5NFdVbGZLVUZUV0RqSQ?oc=5)
 
@@ -341,14 +341,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5Zk
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
----
-
-### [Tildrakizumab Sustains Psoriasis Clearance for 5 Years in Real-World Study](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTJYVGNKNHJlekcxNE1kckJ2eVZUbnE5TFpSWWJYR09CSmNISnBHMmRVVENnbkVhSlhieVZBVnhkdF9yUnRCNGxKVTJmSW4yMHNTNjhsT2tJcUVXZjMwSk9OSHkwYkRxR25Zazk0TUJaVHB1NDM1eHh4Z1dFZmlVdkhiX253VVpqdWRiVTlPblVSdlBFMlhGa1RidFF3Q3NZRm5WTlViU1I?oc=5)
-
-2026-11-26
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTJYVGNKNHJlekcxNE1kckJ2eVZUbnE5TFpSWWJYR09CSmNISnBHMmRVVENnbkVhSlhieVZBVnhkdF9yUnRCNGxKVTJmSW4yMHNTNjhsT2tJcUVXZjMwSk9OSHkwYkRxR25Zazk0TUJaVHB1NDM1eHh4Z1dFZmlVdkhiX253VVpqdWRiVTlPblVSdlBFMlhGa1RidFF3Q3NZRm5WTlViU1I?oc=5)
 
 ---
 

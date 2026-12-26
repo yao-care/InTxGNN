@@ -3,9 +3,9 @@ layout: default
 title: "sugar (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 47 articles, 9 related drugs."
+description: "Health news about sugar (type 2 diabetes mellitus). 48 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>47 news articles</strong> and 9 related drugs.
+<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>48 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Vildagliptin-Associated Bullous Pemphigoid in a Patient With Type 2 Diabetes Mellitus: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
+
+---
 
 ### [GLP-1 replaces metformin as first-choice diabetes drug in US guidelines; should Indian patients follow? - The South First](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZkp2U1IybHczZ1E3dTNUQXNvZ1h3bXRvck9ScE1qWXZvX2IwUllEbGJXbVhKbnZuX0x2bXRoRXF3dThvUTJQc0pvTFhjZE1OektUM1loeE8yU29GRE5XUW55bmROeDVxVE41S0tEYmhYRE5DQXc?oc=5)
 

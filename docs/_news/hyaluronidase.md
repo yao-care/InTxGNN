@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Hyaluronidase?">
-<strong>Hyaluronidase</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Hyaluronidase</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Hyaluronidase with the lates
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+---
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 

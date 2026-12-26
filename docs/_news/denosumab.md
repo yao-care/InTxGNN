@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+---
 
 ### [Unrecognized Bone Fragility and Gaps in Osteoporosis Management: A National Health and Nutrition Examination Survey Analysis](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5)
 

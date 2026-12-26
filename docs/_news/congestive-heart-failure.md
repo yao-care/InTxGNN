@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 47 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 48 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
@@ -117,6 +117,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTU
 2026-12-20
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
+
+---
+
+### [Refractory Right-Sided Heart Failure Associated With Persistent Bradycardia in Transthyretin Cardiac Amyloidosis: Rapid Decongestion After Permanent Pacing](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
 
 ---
 

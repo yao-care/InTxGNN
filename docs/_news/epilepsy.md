@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "fits (epilepsy) News"
+title: "seizures (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 16 articles, 5 related drugs."
+description: "Health news about seizures (epilepsy). 17 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# fits (epilepsy) News
+# seizures (epilepsy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>16 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about seizures (epilepsy)?">
+<strong>seizures (epilepsy)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “fits” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seizures” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Beyond Triglyceride Reduction: Severe Hypertriglyceridemic Pancreatitis Complicated by Acute Respiratory Distress Syndrome and Recurrent Seizures](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
+
+---
 
 ### [Where Sonrotoclax Fits After BTK Inhibitor Progression](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0lkNE9tbjBDSVhlQWYzVmtfd01qZEE4N1h2b2NKaHNhdHZOZG1sVERFN21oY2xTWlA1RExVUVRZSDlQSE42ek02UmlOZ24wc0xUV1g0QkxMLXlPN2x3V21fS1plTUZKS2tkRFFtN3pPcm9LUmdmc3ZuZE1NM0wtRzFsR29ONkc5bjlmeVdFMFR5bmc?oc=5)
 

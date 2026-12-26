@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>43 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Elephant trunk for treating psoriasis and safety notes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVhMVF9tMmZHZDJwZ011NVVoa0FWelVzSzdFZkY5WmZmblpuLXlGUTFGc2RLMmg1NDZRZXY3NlZ5TVd2bzV0SjJrTzY1enRZY2FyRHpVQXJYV3N0OTVYcUNDcVNWNjNFa3o0c21WNjVILVUtQlFzNjdwUS03UE8yX0xRRGhGcnpETmVsQVM5NFdVbGZLVUZUV0RqSQ?oc=5)
 
@@ -466,16 +466,6 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5Zk
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
----
-
-### [Tildrakizumab Sustains Psoriasis Clearance for 5 Years in Real-World Study](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTJYVGNKNHJlekcxNE1kckJ2eVZUbnE5TFpSWWJYR09CSmNISnBHMmRVVENnbkVhSlhieVZBVnhkdF9yUnRCNGxKVTJmSW4yMHNTNjhsT2tJcUVXZjMwSk9OSHkwYkRxR25Zazk0TUJaVHB1NDM1eHh4Z1dFZmlVdkhiX253VVpqdWRiVTlPblVSdlBFMlhGa1RidFF3Q3NZRm5WTlViU1I?oc=5)
-
-2026-11-26 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTJYVGNKNHJlekcxNE1kckJ2eVZUbnE5TFpSWWJYR09CSmNISnBHMmRVVENnbkVhSlhieVZBVnhkdF9yUnRCNGxKVTJmSW4yMHNTNjhsT2tJcUVXZjMwSk9OSHkwYkRxR25Zazk0TUJaVHB1NDM1eHh4Z1dFZmlVdkhiX253VVpqdWRiVTlPblVSdlBFMlhGa1RidFF3Q3NZRm5WTlViU1I?oc=5)
 
 ---
 

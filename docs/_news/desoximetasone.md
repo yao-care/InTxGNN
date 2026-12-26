@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desoximetasone. 10 predicted indications."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Desoximetasone News
@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Desoximetasone with the late
 
 ## Related News (50)
 
+### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [Excess Mortality in Adult Hodgkin Lymphoma Survivors - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
+
+### [Early Mantle Cell Lymphoma Patients Given Chemotherapy…](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhEYXU1dmtDSUc4c2hjbFJzc3NtV1EwNkdtMlFRZXF2MTJBTmdKN241c2w3WmRYSHFVODAwd2VBOTJkNTRDS1lGUElldEdoOVdmeFpBTjhuZ2NzR3ZkLUxNTnBXdlZOc0VrOUJhVHhzTWlZdkxQMUI1OUZ4MVdCZ3N5TzBHdGg5a0VjX1BuR1hhX1ZmQkJjRUxXb1JpV2dhc1lxcVgxeUJFMDZhaEdDVktBN0ZWX3ptQ0JaNjdpMlZtUmc0Q05rajduMG9JRHR3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhEYXU1dmtDSUc4c2hjbFJzc3NtV1EwNkdtMlFRZXF2MTJBTmdKN241c2w3WmRYSHFVODAwd2VBOTJkNTRDS1lGUElldEdoOVdmeFpBTjhuZ2NzR3ZkLUxNTnBXdlZOc0VrOUJhVHhzTWlZdkxQMUI1OUZ4MVdCZ3N5TzBHdGg5a0VjX1BuR1hhX1ZmQkJjRUxXb1JpV2dhc1lxcVgxeUJFMDZhaEdDVktBN0ZWX3ptQ0JaNjdpMlZtUmc0Q05rajduMG9JRHR3?oc=5)
+
+---
+
 ### [Chest Mass Looked Like Lymphoma or a Fungus, but Her Leg Rash Pointed to a Rare Disease - Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTU5qSDRtUzZZX0Frb2xlT1dxZlpsMkNpdVpRdXVUYmhSRTkxQmJaa1Z5Ylh0Q0FOUlEydVphUHI4TGFOZ1VMcVhhdmFjOTFJdXM3aG1TOFRaU2tPR2VWWklVWHNNRlpieWdQQnY5dHRKa25paHRYSGxfNU5GclJtRXNvcmRFR1NBVEEzaA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">lymphoma</span>
@@ -71,6 +101,16 @@ Source: [Buttondown](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzNiRT
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [kalkine.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV04yNzlwSTFuS29TWnVGZ0RDQkVhMGN4UGwwRE5xTGF0OWZXdEVGZGZ6NUVHRkFObk9tU09Cdzd3cUpxZWZaLUEwQW1TUHNkbVR5bDFnRkktR1F4RUhsS0ZhOVIwaGhubW83M3l5NWpiT0JrSmRqOWI2SmZ5UC1yZ0RyVFVaUXRuRGNDelZoVkZoeFMwR2NyOHdBeDdIVXEzZnZvQTNRUDF3dUJzaWpxNVZwOFBYOWlpZlRrZTBQTzU?oc=5)
+
+---
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYk
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
-
----
-
-### [Bridging Strategies to Help Patients With CNS Lymphoma Reach CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0xNajZ4OEdBclpWa1NCZWV4WHJzcDRhTkNHNDBjanZ2dGNndGhwSXJaa2dFa1EzcGVMWk84bGlSWXpNM0p6dDU1REp2ZkZLS3BCU2wycVd3c2NYbU1WZjB5LVppVVc3eDliNDNjOEtmY3BYaDUyVzBjX3hkYm93VUs1ZU9QVURyMmFCaS02ZnBreTI0SEdaZWNUdG1PMUhtTF8xMlp0RW9FelQxUHZJN0h3TFc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0xNajZ4OEdBclpWa1NCZWV4WHJzcDRhTkNHNDBjanZ2dGNndGhwSXJaa2dFa1EzcGVMWk84bGlSWXpNM0p6dDU1REp2ZkZLS3BCU2wycVd3c2NYbU1WZjB5LVppVVc3eDliNDNjOEtmY3BYaDUyVzBjX3hkYm93VUs1ZU9QVURyMmFCaS02ZnBreTI0SEdaZWNUdG1PMUhtTF8xMlp0RW9FelQxUHZJN0h3TFc?oc=5)
-
----
-
-### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
-
----
-
-### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
-
----
-
-### [Roche’s CD20xCD3 bispecific cuts progression risk by 30% in follicular lymphoma](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
 
 ---
 

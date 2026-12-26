@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lung cancer (small cell lung carcinoma). 50 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # lung cancer (small cell lung carcinoma) News
@@ -117,6 +117,14 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG8
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJiRU9YYmlOWE1wc19ZVXhqYjd4OWU4eFRNRUg5Q1hwM3JoZW5YWE4yQVpHVDhkczN5Q002VU54aUQ2eWxZN1VzR0V5QU5BNUM1ZjBBcUFtQ3NzM3lPNF85d3lLUGJCck1PZXNWTWFTckFsOXBydGJHaGE4NTZNS0YtTjNaamZJUlRfalBRdWpNSTBQa3c?oc=5)
+
+---
+
+### [Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXU0dm1zTDNtN2g0UzU3WHA5RGJVRVFrdG1DeEtCS3Q1T0NQQm5oSXZLeFFjX19BU1BZME1sUmJXMTJRZlZmLTFzT2hCNGh5cEpPZHJ5djdSOUdZdENzMG9pM3Y4aVF0T2pEdko1REZ5R2xTM2NtWTFvOXAweUtXZUVJRWg4UQ?oc=5)
+
+2026-12-23
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXU0dm1zTDNtN2g0UzU3WHA5RGJVRVFrdG1DeEtCS3Q1T0NQQm5oSXZLeFFjX19BU1BZME1sUmJXMTJRZlZmLTFzT2hCNGh5cEpPZHJ5djdSOUdZdENzMG9pM3Y4aVF0T2pEdko1REZ5R2xTM2NtWTFvOXAweUtXZUVJRWg4UQ?oc=5)
 
 ---
 
@@ -437,14 +445,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxY
 2026-12-09
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
-
----
-
-### [फेफड़ों के कैंसर के शुरुआती लक्षण, जांच और सही इलाज | Lung cancer | Dr. Bhuvan Chugh |](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkJkQnNUdndvT0t6bnFJTGdUYW5INHN6R1VwZXVBSnZNM3g3YUpNbExBSU5oc2FTUERwdkRCakhycHR5Ny05VXRtZ0lWTDFMeUdwNklqX3ZycFR2S1htN3J3eUtqUHRKdkI0ajJLak5XY0pCSThPQVYxY3pxWEI3WmZzRDlhdEFhbk1nX3ZfZzQtUlp5NDFkdFYtUGhsaFBQWFRFUkp5V1NzNGhWX1pPWXQzSVZfT0ZYODZ0QnNhRi1RMTcxLVp1aUVR0gHKAUFVX3lxTE1mQmRCc1R2d29PS3pucUlMZ1Rhbkg0c3pHVXBldUFKdk0zeDdhSk1sTEFJTmhzYVNQRHB2REJqSHJwdHk3LTlVdG1nSVZMMUx5R3A2SWpfdnJwVHZLWG03cnd5S2pQdEp2QjRqMktqTldjSkJJOE9BVjFjenFYQjdaZnNEOWF0QWFuTWdfdl9nNC1SWnk0MWR0Vi1QaGxoUFBYVEVSSnlXU3M0aFZfWk9ZdDNJVl9PRlg4NnRCc2FGLVExNzEtWnVpRVE?oc=5)
-
-2026-12-09
-
-Source: [Grehlakshmi](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkJkQnNUdndvT0t6bnFJTGdUYW5INHN6R1VwZXVBSnZNM3g3YUpNbExBSU5oc2FTUERwdkRCakhycHR5Ny05VXRtZ0lWTDFMeUdwNklqX3ZycFR2S1htN3J3eUtqUHRKdkI0ajJLak5XY0pCSThPQVYxY3pxWEI3WmZzRDlhdEFhbk1nX3ZfZzQtUlp5NDFkdFYtUGhsaFBQWFRFUkp5V1NzNGhWX1pPWXQzSVZfT0ZYODZ0QnNhRi1RMTcxLVp1aUVR0gHKAUFVX3lxTE1mQmRCc1R2d29PS3pucUlMZ1Rhbkg0c3pHVXBldUFKdk0zeDdhSk1sTEFJTmhzYVNQRHB2REJqSHJwdHk3LTlVdG1nSVZMMUx5R3A2SWpfdnJwVHZLWG03cnd5S2pQdEp2QjRqMktqTldjSkJJOE9BVjFjenFYQjdaZnNEOWF0QWFuTWdfdl9nNC1SWnk0MWR0Vi1QaGxoUFBYVEVSSnlXU3M0aFZfWk9ZdDNJVl9PRlg4NnRCc2FGLVExNzEtWnVpRVE?oc=5)
 
 ---
 

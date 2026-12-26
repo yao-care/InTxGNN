@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 
 ## Related News (50)
 
+### [Low CSF Glucose Linked to Shorter Survival in Breast Cancer LMD](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
+
+---
+
+### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
 ### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -150,7 +170,7 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnp
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
@@ -188,6 +208,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi7AJBVV95cU
 
 ---
 
+### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+---
+
 ### [Scientists Uncover Promising New Target for Treating Aggressive Breast Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWUxJbjg4dHlFTDhfb0xlRzB1SHpjeUJKeXo1OFJvb1pFSnVHcFZ0YUhibEk2ZDJlVkd3WW9zUkpvZlVuZk85d3ZxOXBmbmR5OS1fUWVnaFVvS1M1bG1hWEJ1anlvczR6endlTkJOWXNaSDRZTlpzVWhDYUJWS3FZcWNvZlFyRkwxN2NPQ1VKRmpxdkZ2OFYtSElLRVZlS2hqRUxtejNndnRTZnFfbEFTV2FRWERad1NJS2dKYnJHUVFpTktfQ2FaTVpRTnRCQdIB0wFBVV95cUxQaXVFN0NweGQ2YXVUSE1VazlWSEdIUFdiYkVXMHhrYmVidlVtMC1aR0xtV0dSeVRMN3pwTW5BdXVYVFVrRFoxLXNKdWRvS0NfbUQyTzdxVkJBSjZLSWVCV3pLWG1ZQl9VenBlMHdxWUtob0puR0VnVjJMNjRtVk5YTElza2t4M0ZiMURzV2pLRGJ1ekpYVGNpekJPajZlTDhQaEdvX0w0RlhpUFUxZ19jTklmTHVacFh0b2pIWmU1ankxUWZEVUVIcEg5Y1NrZDMyUkNr?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -215,6 +245,16 @@ Source: [WPRI.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT19jeDdl
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
+
+---
+
+### [FDA approves first treatment specifically for rare form of brain cancer - Gulf Coast Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUF5QWFUVzdYLUJnVHRjMHdCQWlKcHQ4b096aktaX2hLdnJuVG0yV3FrcXpiQk5EM0F3NFVWMnRYaklYVVJsWHRpM1B3SGIwbGlDWWhqTG5IX2xMemlDY1YzN2ZkeFM4UjFRSUduM2ZRLUVsY3Q4MEpUV2cwZzZ6NU5vMVVNdlJ2bjZuQmVSa0RFS2d6a2ZZWE9MNzNMWE1qdGt6ZDdUTWZiSlFlbXBsal9XMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [Gulf Coast Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUF5QWFUVzdYLUJnVHRjMHdCQWlKcHQ4b096aktaX2hLdnJuVG0yV3FrcXpiQk5EM0F3NFVWMnRYaklYVVJsWHRpM1B3SGIwbGlDWWhqTG5IX2xMemlDY1YzN2ZkeFM4UjFRSUduM2ZRLUVsY3Q4MEpUV2cwZzZ6NU5vMVVNdlJ2bjZuQmVSa0RFS2d6a2ZZWE9MNzNMWE1qdGt6ZDdUTWZiSlFlbXBsal9XMA?oc=5)
 
 ---
 
@@ -358,6 +398,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMn
 
 ---
 
+### [Bayer’s $7.25 billion Roundup settlement faces appeals from US cancer patients](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
+
+Source: [WTVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzFJMGVCOWtVNkE2STEyUDdRTWp6NVpEcUdpUURzSW9uV3NaMnIzQ1JJdjJkV3hZc1pNT3l2MVg1Z0VKbGl0WTZHdncxaVNKdXpJZ1NtRHRkVl9GWGR5eGhPX0ZHRDdGZ0UyRjMtSEc3RXMxSmRwcTFSWEV6TEVBMkdfdmVfT1FXMVNMcFl4TTY5QmJINXh3UjRKbWlJaTVVamNTVHFDNHVtZUU?oc=5)
+
+---
+
 ### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -485,56 +535,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTJqd2lsNkhMUE5BVG5jQktMQml3WE9LY05UbkNjS0t1TU9aVnJycjg4QjZhS0JMQndPTHB0OWVzbThlME5zak5KX0NoYlA0cnF3cU1sMWJrcDFHekVnVVVlSUFqVnowS2ltSTdwZkV0OEtYMTBBQS1sX0lRZWh0eG92TFVPb1JIWGI5RjFUTDFuWldmM1BjQW1XZlprTTFFRWVzQjl0TmpnN0k1dHJNVlFFQ085UDhlR3FVeHZWOWxXZw?oc=5)
-
----
-
-### [Rajat Thawani: New Options and Safety Questions in EGFR-Mutant Lung Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
-
----
-
-### [Nehemias Guevara Rodriguez: Recognizing Lung Cancer Risk Beyond Age and Tobacco Exposure](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
-
----
-
-### [Rajya Sabha Debates Gold Adulteration, Cancer Care, Air Pollution and Drought Relief During Zero Hour - Hindusthan Samachar English](https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVRiazJGQ0U4ZXJ3NThYc3ZlQTBobmF3anoxVGkzWGZQZ3hMUGtwazFURGs4dEFPbjVwYzF1X2pTNVV2dnJ6ZWVGMmxSTTFoTDRabGp2eWoxNG84SS05Nk43b2tZZG80RWgtbWpJSWRLVEtxR3hvUkhIVllHZzg4eF8waDkxQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Hindusthan Samachar English](https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVRiazJGQ0U4ZXJ3NThYc3ZlQTBobmF3anoxVGkzWGZQZ3hMUGtwazFURGs4dEFPbjVwYzF1X2pTNVV2dnJ6ZWVGMmxSTTFoTDRabGp2eWoxNG84SS05Nk43b2tZZG80RWgtbWpJSWRLVEtxR3hvUkhIVllHZzg4eF8waDkxQQ?oc=5)
-
----
-
-### [Yakup Ergün: PHERGain Explores PET-Guided Chemotherapy De-Escalation in Early Breast Cancer](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kXy1GdXJpaS1jNHJtTk4tRmhwNVRKMkNKZ1FlVnZzTDFsaVBUQW5BaHhtRDRQQ244VVJJZnNwdDJPMk5lYnM4ZlZwbW9meWRaeDJvNU94aE1NXzFuSHE5MWRBeXFKSHhLWXlUX1hkcw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kXy1GdXJpaS1jNHJtTk4tRmhwNVRKMkNKZ1FlVnZzTDFsaVBUQW5BaHhtRDRQQ244VVJJZnNwdDJPMk5lYnM4ZlZwbW9meWRaeDJvNU94aE1NXzFuSHE5MWRBeXFKSHhLWXlUX1hkcw?oc=5)
-
----
-
-### [From cancer to the cosmos, 11 ways AI changed science in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDFTbW9lMHNnYU9TZkJKTDJweE9UbUFDMDBfMzhrTTd6aF9NYnQ3ZVlocnZMeWt5ajVQRmxlck9GQzQ2OF9SQUlLR05iN1B3VldickxEN182TFAxS0RmbGYzUUhlZlVEM1FaU0hhcmRfUHBULUttTTdLY2NRUkI2bkl3RGt3ajlBRFFYXzBJVlhjQVAycFo2VHpyZW1DX0sx?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L4)</span>
-
-Source: [Invezz](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDFTbW9lMHNnYU9TZkJKTDJweE9UbUFDMDBfMzhrTTd6aF9NYnQ3ZVlocnZMeWt5ajVQRmxlck9GQzQ2OF9SQUlLR05iN1B3VldickxEN182TFAxS0RmbGYzUUhlZlVEM1FaU0hhcmRfUHBULUttTTdLY2NRUkI2bkl3RGt3ajlBRFFYXzBJVlhjQVAycFo2VHpyZW1DX0sx?oc=5)
 
 ---
 

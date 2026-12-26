@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dorzolamide News
@@ -381,6 +381,16 @@ Source: [The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95c
 
 ---
 
+### [Refractory Right-Sided Heart Failure Associated With Persistent Bradycardia in Transthyretin Cardiac Amyloidosis: Rapid Decongestion After Permanent Pacing](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
+
+---
+
 ### [Warning: RSV virus causes pneumonia and severe respiratory failure: Over 80% of children are susceptible.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjFINEV6MEYyOHZtS1lPTEZUT2E5d1NDNDRDb2JueUlicWNFVUc2b3hVdXpxcmdWVDVsMHlycTFSTXNWcXVHUGdfbHJfbGw0cGpyR2Q1YllkQmZLVzBpYVZfX0xTb1FpU3BESWxmLTRfTmF6RGJVZWsyZll1SUJITWxwZkRjWXlKNUh6eFRkcXdGMU1PaVJV?oc=5)
 
 2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
@@ -528,16 +538,6 @@ Source: [News9live](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3d
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE150gHuAUFVX3lxTE91Rms3MHNETkZiSmV2cFFKVzl6TXlJR2ltanA0c1dIb2JMbGdpRm9BSFJMOVhqbHNRaDdHY19oZ0kwUV9IQUdnZHFWa3FxLVNRYUxYaFQ5bW96d2xsM1BvamMzbHRpNE5abUwtUGRidG05OU1sWG16Mlp6bzJ4bG11eWRiSjBveEk4T3dONmExQy1iSHNrWU95cE9Nb3V0clk3SzlPSEd2N3g1UkR6SVU2eXEwLVNncXU0WHZaTnFXQnpFWlRLbk04bFBJUDNMMUl4YjhpdzE3ZGhiZWEwUXJWOG1Rd2tIanlsbXFzdHc?oc=5)
-
----
-
-### [Eating more ultra-processed food linked to eight major health risks, study of 8.8 million people finds](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE15?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdjdQZFBlZ21OZUhxT2tzWnY5U216em1DejkwYk1DV21MYmZsUU8ySXZ0U05aS1dXejRTaW43R0pfbkFjUEI3ME4zdHZyeVdIRFBHUVRGR2hqV1FCRVZPZzUyOFY1eWVDdExPZ1JmdFNybFBpa0ctcFhGR2N0cGFVanQ4OW9PbUJqdElvckRWZEtNTXJ4VTFmUUJsT3h1Y0pub25JUS15Qlk4X0JVN3EtNHpRZ3daWkU1UzVkS3BPa25Gay1vWDd5RmkzdlYxenlCd1c0Zk1lY2g1VFRCQlR1N1E1cjRtVE15?oc=5)
 
 ---
 

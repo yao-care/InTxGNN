@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 23 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 32 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (23)
+## Related News (32)
+
+### [Kshitij Kaul fires 63 to take two-shot lead at TATA Open - The Meghalayan Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTF3WXI5RVdua0RRWEhZZktMbFFOczU2aGFRREFlMm1WRnZoMlBwSW1nY01fVTVvd3lRQ2pPS3ZZdnpiNTU1Wk1iNjJOU0lMTFYzcXc1MnhNZHQ0endjQ1AwcGhxSE5IeDBpdzRfRjF6ek9vVmJ4bnlfTG8zQXpaOUZEM1lQcEZPMURqc1pRRGloS0dU?oc=5)
+
+2026-12-26
+
+Source: [The Meghalayan Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTF3WXI5RVdua0RRWEhZZktMbFFOczU2aGFRREFlMm1WRnZoMlBwSW1nY01fVTVvd3lRQ2pPS3ZZdnpiNTU1Wk1iNjJOU0lMTFYzcXc1MnhNZHQ0endjQ1AwcGhxSE5IeDBpdzRfRjF6ek9vVmJ4bnlfTG8zQXpaOUZEM1lQcEZPMURqc1pRRGloS0dU?oc=5)
+
+---
+
+### [Gujarat 2026 Year Ender: Hooch In A Dry State, Fires, Floods And Ignored Warnings - Gujarat Samachar](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR2pPVEhiYmtWbVVMSDJyYWVNd1NmQVg1NVRlbmNBVV9VMVlaaE4ySW9kSXVEOFBBQnVoeHI5NmF3dXdNTDljNmEtNE94dkdIVnN6UFJiSzJaSUlSSHZ5cU5HZ2dpY3BxcjUyXzl4bkY0NUFiMEpHVTJNYXlldm96ZHF2dGtUOEo3RE9vUWZVY1MzZ1h2RmhSdzA2eGxmWWNRWVZRek55dkNTMHFRVzdjaUJkZUNXZGxhd2NZZ2o3VE8yeEZxcVdBbGxrc0xjTG5COXlULV9R?oc=5)
+
+2026-12-26
+
+Source: [Gujarat Samachar](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR2pPVEhiYmtWbVVMSDJyYWVNd1NmQVg1NVRlbmNBVV9VMVlaaE4ySW9kSXVEOFBBQnVoeHI5NmF3dXdNTDljNmEtNE94dkdIVnN6UFJiSzJaSUlSSHZ5cU5HZ2dpY3BxcjUyXzl4bkY0NUFiMEpHVTJNYXlldm96ZHF2dGtUOEo3RE9vUWZVY1MzZ1h2RmhSdzA2eGxmWWNRWVZRek55dkNTMHFRVzdjaUJkZUNXZGxhd2NZZ2o3VE8yeEZxcVdBbGxrc0xjTG5COXlULV9R?oc=5)
+
+---
+
+### [Ukraine War, Day 1,766: Russia Fires Missiles On Kyiv Immediately After End of Christmas Ceasefire - EA WorldView](https://news.google.com/rss/articles/CBMingFBVV95cUxQdnlqQm1SUFhzaEt5QkR2WWUzSWRkNmExdDJuODNXc3FEZGppYXd6RVROUEhZQUpMSy15TlQ5b19zREJUT2NNbmgtUXJvTnIwS3JQbjdwOWphVzRJLU5CZjRiZC1xamM5aFdtMERTVEoxWXdGV3FFZlZXVkJiRnRJN21iSnVjdjBraDlPbUVKb3NtRl9MVG43Q1VaOGEtQQ?oc=5)
+
+2026-12-26
+
+Source: [EA WorldView](https://news.google.com/rss/articles/CBMingFBVV95cUxQdnlqQm1SUFhzaEt5QkR2WWUzSWRkNmExdDJuODNXc3FEZGppYXd6RVROUEhZQUpMSy15TlQ5b19zREJUT2NNbmgtUXJvTnIwS3JQbjdwOWphVzRJLU5CZjRiZC1xamM5aFdtMERTVEoxWXdGV3FFZlZXVkJiRnRJN21iSnVjdjBraDlPbUVKb3NtRl9MVG43Q1VaOGEtQQ?oc=5)
+
+---
+
+### [Careless smoking behind half of Telangana’s fires in 2026, 62 dead - The Siasat Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVGQ1RldFOWZSRGMzOU5Vak93V2Q4eG5VX09jS21Ob25BSTQ3MzN1S25CbGJmejdlOU5XSlMyLXlxUVNCTG1LZ2J0VExMSWxiVWdKVGdDU0R4WFY0Zm1jcE81cHZTcU1ndnNVS1pjcXRyNGVqYlN1cXhMcW9ERlBVc0pZWDE4NHBnNEFxR21FMmlXYkJQWmZlOGNjenrSAaIBQVVfeXFMTTc5UVdJajQtelZBRDhOMVhheVg4M1BFQ3RmVEFvSVVHZXFPc3RKcl80OXIwLXpDX0VQeXh4UGJOOUxDbU5ZMlNYY3diZU1KNWxiSlRhMnE1QTZTMVdUMHl0OGNDOVdNYkYxNHo1c2FTUjIzbjIyRTJFLTg1SmJWN0E4YzBOWDdfak92Z0liQ1ZXTU5xS3FyQXVXMy0xblBMazJn?oc=5)
+
+2026-12-26
+
+Source: [The Siasat Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVGQ1RldFOWZSRGMzOU5Vak93V2Q4eG5VX09jS21Ob25BSTQ3MzN1S25CbGJmejdlOU5XSlMyLXlxUVNCTG1LZ2J0VExMSWxiVWdKVGdDU0R4WFY0Zm1jcE81cHZTcU1ndnNVS1pjcXRyNGVqYlN1cXhMcW9ERlBVc0pZWDE4NHBnNEFxR21FMmlXYkJQWmZlOGNjenrSAaIBQVVfeXFMTTc5UVdJajQtelZBRDhOMVhheVg4M1BFQ3RmVEFvSVVHZXFPc3RKcl80OXIwLXpDX0VQeXh4UGJOOUxDbU5ZMlNYY3diZU1KNWxiSlRhMnE1QTZTMVdUMHl0OGNDOVdNYkYxNHo1c2FTUjIzbjIyRTJFLTg1SmJWN0E4YzBOWDdfak92Z0liQ1ZXTU5xS3FyQXVXMy0xblBMazJn?oc=5)
+
+---
+
+### [Epstein files showdown: DOJ fires back at Democrats over millions of missing documents](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZTlHVW8tWHZjRUdfTHN5T3ZaMF8xdVRjNWd3ZGI5dUliSFFNRVdvOVlmQklBTnhLeWVUTVVNNE92M1dybFRIdlZsTFV6VzNDeFVTRmFKaHVxMG9hYUtSYVR1TVc3SmsxZ3RiLS1KQUF6VmhBS1hDZS1IQ1BEZW1LS2JVYlFnUWUtTXJ0cUFyYjlQa3NEVC1MNDJsSGhPbl9sNTZSTnpCMWtsUnpqT0Vsd1pCNmR1V21NWnl5NFl1U2lITTRNdUVOQ9IBzgFBVV95cUxNRE8zSnM2WkhvZFVudkduQVlhcmdfSzFiTVRHR3l0Sjk0cFNlVzE0RGpPempKWU5sbVhEWGdRb0h1QzVPZmdfSmEtOFY1LTFGOHBNbGUzel91MDg4bFdNOEhCcVUxRzl1ZmJiU2REM3ptdEc1MUFSZ0VGdTdRODZXbWtYcWlzYzBkVUpuYWRSQjM4bE1SU21EeC1HMzBaVDJSd3ZSQ3pSQnJJckQxU2E4cU12TXJQZEJaRWF5ZUt0a29IZjhDSko0aWlkUnZtQQ?oc=5)
+
+2026-12-26
+
+Source: [WION](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZTlHVW8tWHZjRUdfTHN5T3ZaMF8xdVRjNWd3ZGI5dUliSFFNRVdvOVlmQklBTnhLeWVUTVVNNE92M1dybFRIdlZsTFV6VzNDeFVTRmFKaHVxMG9hYUtSYVR1TVc3SmsxZ3RiLS1KQUF6VmhBS1hDZS1IQ1BEZW1LS2JVYlFnUWUtTXJ0cUFyYjlQa3NEVC1MNDJsSGhPbl9sNTZSTnpCMWtsUnpqT0Vsd1pCNmR1V21NWnl5NFl1U2lITTRNdUVOQ9IBzgFBVV95cUxNRE8zSnM2WkhvZFVudkduQVlhcmdfSzFiTVRHR3l0Sjk0cFNlVzE0RGpPempKWU5sbVhEWGdRb0h1QzVPZmdfSmEtOFY1LTFGOHBNbGUzel91MDg4bFdNOEhCcVUxRzl1ZmJiU2REM3ptdEc1MUFSZ0VGdTdRODZXbWtYcWlzYzBkVUpuYWRSQjM4bE1SU21EeC1HMzBaVDJSd3ZSQ3pSQnJJckQxU2E4cU12TXJQZEJaRWF5ZUt0a29IZjhDSko0aWlkUnZtQQ?oc=5)
+
+---
+
+### [New Zealand fires raze homes, displace hundreds on South Island](https://news.google.com/rss/articles/CBMingFBVV95cUxOb3JEU2szZTJ3T05ETER0TTR2eDJYTjc5WkdBUE92LWdVSGhrYUtLcXNqQ3Z2SVhWRk4weGtiRnFydC12aHhFdUNvTjBZdzcxSzNuVlNra0tQZmZyRUFaeEpiSG5TMDZlSjNnU2FKbDAzWXJtT1lGcm5pckhGZEo1Ym5NQ0JtckVla3YzMXo5UHZ0eUpvTjhsQXFwMHhEQdIBowFBVV95cUxNZFIyaG4xRVl6eTlUZ2VQeWxSZ2ZWMmEyUGUwN3pqZVR1R3U1X0dxWXRCTTFIeml5NWsxMFdBdEJMRGZmeHBwNjViSGM0b3NsbW1sZGxuMDBoXzJYcU9lSVdUcFRkaWdoX3F0Smg4Sk1LM0FiUDlkbjJFVjRWLTNCbmRMazVZcGFQTmI4b2o4WG45M3FYVFVaM3NTVFFzZGZfVVRF?oc=5)
+
+2026-12-26
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMingFBVV95cUxOb3JEU2szZTJ3T05ETER0TTR2eDJYTjc5WkdBUE92LWdVSGhrYUtLcXNqQ3Z2SVhWRk4weGtiRnFydC12aHhFdUNvTjBZdzcxSzNuVlNra0tQZmZyRUFaeEpiSG5TMDZlSjNnU2FKbDAzWXJtT1lGcm5pckhGZEo1Ym5NQ0JtckVla3YzMXo5UHZ0eUpvTjhsQXFwMHhEQdIBowFBVV95cUxNZFIyaG4xRVl6eTlUZ2VQeWxSZ2ZWMmEyUGUwN3pqZVR1R3U1X0dxWXRCTTFIeml5NWsxMFdBdEJMRGZmeHBwNjViSGM0b3NsbW1sZGxuMDBoXzJYcU9lSVdUcFRkaWdoX3F0Smg4Sk1LM0FiUDlkbjJFVjRWLTNCbmRMazVZcGFQTmI4b2o4WG45M3FYVFVaM3NTVFFzZGZfVVRF?oc=5) · [Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnFYNVBEYkpLZ2oxbEVGR29zVGtWRUlrWXNmOGt1Z3p2eS1hMGNjVGhKa0VrQ2VIN0NFM1hTUjMyTXpFRzNZdDdVM2hhTlc2X2h3cU43YkFNeGM4b2tOaHhWWXB4M2VmY2MxVi10SGIxbGxLSXM3UUpCTkFGZkhIdTJmXzR1a3Q1QzRvU1NWc2xTZzBqaWZ1NjIzQkRSd0VaMkNaQndXcUlmVTI2VFVuZkdzSQ?oc=5)
+
+---
+
+### [Shubhankar Sharma fires 64 to take four-shot lead at TATA Open 2026 | The Pioneer Bhubaneswar - newspaper](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkZsWUN5R3hzQzVwRldQSmdpa2pCd0l0cWdUNk5Tdlh6Z3p0bXhvd3JtVC1LT1BCS20tbWw1WnVwZkdIZGxqNHJCcFBCazdOYnNjeV8wZFdmSUhGcjRRMGQtX21zUEY5RVhhYkZOWWVRVEV6bExPNXBVOEZxWGd0dXZIMlVfcjJsVUkzc0JUdEI2Sndxa0dxMFhBdXhOeUhSc1MwcVR1M1AwUnNMdDd4Qm5DMEtzVnpMcXlzelRIemJBSUdROXNoWm5jQTE?oc=5)
+
+2026-12-26
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkZsWUN5R3hzQzVwRldQSmdpa2pCd0l0cWdUNk5Tdlh6Z3p0bXhvd3JtVC1LT1BCS20tbWw1WnVwZkdIZGxqNHJCcFBCazdOYnNjeV8wZFdmSUhGcjRRMGQtX21zUEY5RVhhYkZOWWVRVEV6bExPNXBVOEZxWGd0dXZIMlVfcjJsVUkzc0JUdEI2Sndxa0dxMFhBdXhOeUhSc1MwcVR1M1AwUnNMdDd4Qm5DMEtzVnpMcXlzelRIemJBSUdROXNoWm5jQTE?oc=5)
+
+---
+
+### [Russia fires missiles at Kyiv an hour after Christmas truce expires, Klitschko says infrastructure hit - Goa Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDhSYVZqb1MwM2RmdlFGVHdqNmdoXzY3dlFlelNCamtiY2lHLUt3ZG1GUG9YMnZKUFk2TXAyTWQ4ZkttV3c5SF9oQkhsSVNtMGxDNTc5ekVXRGZGM2c5V1BQY0RPS1l5VUItV1BZWHlRMlE0OGV4QWpCY2t0NHZwRndKc1ZORk9WMlJUeUpybzBaNXRVYVJFcm9rc19BRWtKN3lZSHg5WmxxbGp3NGpvQWRIem01VER0c1ZfMkxPcUkxdkdremc?oc=5)
+
+2026-12-26
+
+Source: [Goa Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDhSYVZqb1MwM2RmdlFGVHdqNmdoXzY3dlFlelNCamtiY2lHLUt3ZG1GUG9YMnZKUFk2TXAyTWQ4ZkttV3c5SF9oQkhsSVNtMGxDNTc5ekVXRGZGM2c5V1BQY0RPS1l5VUItV1BZWHlRMlE0OGV4QWpCY2t0NHZwRndKc1ZORk9WMlJUeUpybzBaNXRVYVJFcm9rc19BRWtKN3lZSHg5WmxxbGp3NGpvQWRIem01VER0c1ZfMkxPcUkxdkdremc?oc=5)
+
+---
+
+### [Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xveDl3SFVRcnNiQS1yd1Z0NnJ6eDk0MHpTS3dMa3hfSmNkQnhrTjFfWjFJUFA1TGJrMUFGSGhzWXhoc1cxNkZkS1NyUWR4a043TUpGZWpKNXk5LWFRYXpkLXhfTlFycGl5dEpmX3lTV3NhaW1LdElRTkl0MzFvUWt5TQ?oc=5)
+
+2026-12-25
+
+Source: [شفق نيوز](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xveDl3SFVRcnNiQS1yd1Z0NnJ6eDk0MHpTS3dMa3hfSmNkQnhrTjFfWjFJUFA1TGJrMUFGSGhzWXhoc1cxNkZkS1NyUWR4a043TUpGZWpKNXk5LWFRYXpkLXhfTlFycGl5dEpmX3lTV3NhaW1LdElRTkl0MzFvUWt5TQ?oc=5)
+
+---
 
 ### [Satellites Reveal Doubling of CO₂ in 2026 Due to El Niño, Droughts, and Fires in Indonesia, According to Caltech Study - Noticias Ambientales](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY0ZPX1BCdzdGeVY5Z1o1MExiR0xyMVg5RU5HeDFsQlAxdW1zckYtR25VZF9wZjBTVk5fTE05QUxZdXhITnpsWjA5ZnE1ak0yMmhPc3NaXzd0VDlrWHRYclBFZjFtZUR1MXFkSWRNWEcyZFJBMjZPQVJOUFBlMU9sczR3RFB2dW81YUQ1LUo0RE1pOERnWnpUT2RJV3RoWHJCeHlIS1cxOXF3ckhQbmQzQTRheEtYNnV1b0RtVXJZUUFBVE5xVjhxRFVkQzQ3ME9CQldCbU9rclZmNWRKTnBrbUQzU1FKR0R1Vk5sdnp0c3ZDOHd4RTRN0gH8AUFVX3lxTE1UWDRNblR2X2pKNlNOYkhmb2RlN1Rtc21OaWZDSGJDMkpHdkhzckFvY054RFUyYlBuNnVaZnlVQUxaOVpHS1N4dzI3bmk0V0VCRFVOSWRqYjYwZ0VGb1MxQmRoNjVrcDd5dVliQ00tVnpYbXh3QzhJTDU1N3Y5Tkc0eTlHOWRja2J6WmtoRGh1Sl84M2VsWDdxMFZLOHpJNFlUR1Zudnl3ekdQYWFKMUJNRFdZeEFxMGlleW5NS21ROG5xT2VMcTljNXVuZ1JYdjdFYzItZldDaHl1Y2NGNVAyWXBWTWpibGJRVW90Nml3bm16NDhGYTNLWkl0Mw?oc=5)
 

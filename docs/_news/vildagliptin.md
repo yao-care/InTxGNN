@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Vildagliptin with the latest
 
 ## Related News (50)
 
+### [Sleep: Irregular Schedule, Duration Shapes Your Heart Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
+
+---
+
+### [Vildagliptin-Associated Bullous Pemphigoid in a Patient With Type 2 Diabetes Mellitus: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Vildagliptin</span> <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
+
+<span class="news-basis">Link: “vildagliptin” → the news mentions this drug; “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
+
+---
+
 ### [Diabetes Remission Models Overestimate Long-Term Outcomes](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5)
 
 2026-12-25 <span class="news-indication-tag">diabetes</span>
@@ -520,26 +540,6 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXp3ellEanJfcTBqSEFvYWhyN0U5VTBzazBjTFcteFhlaE5DNWtqSDM5c2V0RU9zaWNyQVdvZV83TGx1YzY2X0FoY3dsRzZsM0xwQzJSMEltSmoxb3JzS0VlVE9zREcyMUtwdFU4LW02VWlZaExsRGQ2OFlqczM3YnNON2h6b1UtWHZrZDFZWENEbVpvQlpjSnFXaHA1R252MWJ3?oc=5)
-
----
-
-### [Romeo Miller Gets Candid About His Daughter’s Type 1 Diabetes Diagnosis and the Fitness Goal He’s Set for 2027](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2p2YkU4cXVaaWMwS245U0hGRERfbmpHN0dma3BnZWRBbUJXUl9FbW1PX0J5enFrM0x0c2Y0Q3BYYXdHdHYzbTlWY0FCSERPSjdpWmNsQXFZaGE1Vl8xQWpKX0FfM05FaFkxY3ZTWXNZdEtIYzdrZWlQT3F0WEtaZlg0MTcxRV9XX3EtbW90TjBMOWpad2F5bnBZa050cGZMdjRlc244ek91VmgyNEJ1UzFFZHg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2p2YkU4cXVaaWMwS245U0hGRERfbmpHN0dma3BnZWRBbUJXUl9FbW1PX0J5enFrM0x0c2Y0Q3BYYXdHdHYzbTlWY0FCSERPSjdpWmNsQXFZaGE1Vl8xQWpKX0FfM05FaFkxY3ZTWXNZdEtIYzdrZWlQT3F0WEtaZlg0MTcxRV9XX3EtbW90TjBMOWpad2F5bnBZa050cGZMdjRlc244ek91VmgyNEJ1UzFFZHg?oc=5)
-
----
-
-### [Diabetes Management Self-Efficacy Among Caregivers of Children and Adolescents With Type 1 Diabetes: Findings From a Tertiary Care Center in North India](https://news.google.com/rss/articles/CBMimgJBVV95cUxNY3BpZlVPMEVXNDU3MTNRR3M3Sm1vdHBWckRfY2FfMUpqXzFtQWp1ekkxczNlWGk1REx0dEZIQ0hMU0VxeHNiNGIxazAzbmFzNnUzSU93XzdfTUpKLWRZTExCOUhkenJqYjVsRnNDTFowLTYzUVFaZFlpaG1NLVd0VThSMTBCVWdFenBvUlk1NzMtT3pWYjJyWXRzV29HODNxY1RBdWpSa2ZONkE0bHFONlpjVndXWWFpdEdaaTFsQmM1cWFfVF9SSWluVk9MbmhhSEN1SThpeWNzQjh5X1ZUOWlwQlVaZmlZenYwWEtyVHV5QnFFNlliWXpXNmlpcnVPMC1MSk43enBkWVRCSTV3cUdMbGswSzRGUkE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxNY3BpZlVPMEVXNDU3MTNRR3M3Sm1vdHBWckRfY2FfMUpqXzFtQWp1ekkxczNlWGk1REx0dEZIQ0hMU0VxeHNiNGIxazAzbmFzNnUzSU93XzdfTUpKLWRZTExCOUhkenJqYjVsRnNDTFowLTYzUVFaZFlpaG1NLVd0VThSMTBCVWdFenBvUlk1NzMtT3pWYjJyWXRzV29HODNxY1RBdWpSa2ZONkE0bHFONlpjVndXWWFpdEdaaTFsQmM1cWFfVF9SSWluVk9MbmhhSEN1SThpeWNzQjh5X1ZUOWlwQlVaZmlZenYwWEtyVHV5QnFFNlliWXpXNmlpcnVPMC1MSk43enBkWVRCSTV3cUdMbGswSzRGUkE?oc=5)
 
 ---
 

@@ -109,6 +109,16 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5z
 
 ---
 
+### [Gimhae National Museum: Why the iron changes](https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5)
+
+---
+
 ### [ALIVE 2026 Dr. Firas Kreidieh - Iron Deficiency - MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aM0tqSVRlX29jQ0VHaVlYM3pIZ01jTlRvS0RVQ0VPbEJEeU5GamVvRUV4U19MVjkyNEJoSkFBRGsyWGR4UTZONHRaQXcxcnJzWGZtUmNtcTBXRmRRQjEweA?oc=5)
 
 2026-12-21 <span class="news-drug-tag">Iron</span>
@@ -526,16 +536,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMkY
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMipAFBVV95cUxQblVoOHo3V1VYTmVTa2RkS2pUdjljWGVyUExSaFoxQW10WFJGR2tDYTRxclZkU1pKdHRyR0xfRHVHSHBmT1lrYWd3NFo3SFJYZlJXUXFfVkxjRktUUk5qaUlCVTY1S1pOOUZiWDVZck02LS1zckVBYlRrc0F6Q1BwQWhTOUFMNmZIbkthLWd2Tmg0d3k4UUVXZjdFRnZFeGFPeW4xMA?oc=5)
-
----
-
-### [Study supports routine testing for iron deficiency during pregnancy](https://news.google.com/rss/articles/CBMitgFBVV95cUxQT25SQzAzWnk5dU9GTEtaR2hSald0OU5QX2wzeDRKWUYzeFJLWWN1bEI0MFpnZWkwUzNjSnFfZlJxXzJKWk5TcUc1QnlXSEFEd2dpS0YzekM3WFJYSjBrenB4alRyb0JNa0x1cG5BUjBrcWlMV0FxVDJfQ3lhU3RkWnFfSmVsZ0ZORTN0RE5OXzBUQnk4ZGV3aE9qUjRmNkxzRVpxeWwyVXNuNnNVVHFnbXdhdGNpQQ?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQT25SQzAzWnk5dU9GTEtaR2hSald0OU5QX2wzeDRKWUYzeFJLWWN1bEI0MFpnZWkwUzNjSnFfZlJxXzJKWk5TcUc1QnlXSEFEd2dpS0YzekM3WFJYSjBrenB4alRyb0JNa0x1cG5BUjBrcWlMV0FxVDJfQ3lhU3RkWnFfSmVsZ0ZORTN0RE5OXzBUQnk4ZGV3aE9qUjRmNkxzRVpxeWwyVXNuNnNVVHFnbXdhdGNpQQ?oc=5)
 
 ---
 

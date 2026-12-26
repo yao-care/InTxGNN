@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (clear cell renal carcinoma). 15 articles, 2 related drugs."
+description: "Health news about kidney cancer (clear cell renal carcinoma). 14 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # kidney cancer (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (clear cell renal carcinoma)?">
-<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
@@ -142,14 +142,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUU
 2026-11-27
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c1NOaHA3WjA0NjJqcm1XSTV3RG1yLXdRRXZOdll3dkdfa1pSeWJUcFRWNFBDN0JYX3hRRHQ2cWVJVHZfekNiT0UzeW91c2ktOGRmYl9Ka0plM1k5LUZj?oc=5)
-
----
-
-### [Miguel Bronchud: Has Survival Improved in Renal Cell Carcinoma With Brain Metastases?](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UXY4UFh4OFBvYWJMM2FkUW5WVnd3TEhfakc5TUxDWGZOMzJDOGFTYXAtYzJ1MkNTTDNRalRtNi1GbXplSFVkai16clU0cGZDaFpDMUN0amp0WDFrZFNLTVctalJkMG5mSWNreA?oc=5)
-
-2026-11-26
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5UXY4UFh4OFBvYWJMM2FkUW5WVnd3TEhfakc5TUxDWGZOMzJDOGFTYXAtYzJ1MkNTTDNRalRtNi1GbXplSFVkai16clU0cGZDaFpDMUN0amp0WDFrZFNLTVctalJkMG5mSWNreA?oc=5)
 
 ---
 
