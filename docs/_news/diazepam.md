@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 
 ## Related News (50)
 
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">insomnia</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
+
 ### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
-
----
-
-### [Sienna Spiro, 'Die on This Hill' singer, reveals how ADHD plays a role in music - USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVlFkZ2xEdEF5NkhBREI1b3F6TTZod0g0Ml9yRHl6b01DTFVqNjYwUUkyME0yVVB1LXdKY1E2aFZwazBOc2FBX01FeERacUVZZDFKWF9KYm9rZEp1eDZBREJ1eHZIXzkycUw3SUxOYlFQSWFsNXlZX1JVSXBXb3h3VjR4ZGlfTWFYdE9KWFlkVFVKY1hUR09JbzM1RTdScGZHbzU0Y0NQbkdTRER3WmJqcnBwUGh6T3lIZHFubnNBWlJrUlBqR2VpZnRDVlJEbjU3SmVGM0tR?oc=5)
 
 ---
 

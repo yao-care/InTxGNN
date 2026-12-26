@@ -3,9 +3,9 @@ layout: default
 title: "severe headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe headache (migraine). 27 articles, 1 related drugs."
+description: "Health news about severe headache (migraine). 28 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # severe headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about severe headache (migraine)?">
-<strong>severe headache (migraine)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>severe headache (migraine)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “severe headache” and
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Longer Smartphone Use Linked to Severe Headache and Back Pain](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTdTb2xBaDNtQ1I2dUZBVXY4UXJva2NBTnU1ekdQUFdjNTVTWk5TOHpLaURhLS1XQWxtRldRZUFhVXJmSzh1RWdQQ0xKRHNUZV9rYVRjWTJUb29QMjMtd2w2cHpaTWZSU1RYWGlDejl3TDRZa2tlN1ItbjNDbmNnd3I1Tm14d0pwczFyWENVNXpjX3pjYzNmQkZEcW9vVzVEQW5jQnFXbw?oc=5)
 
@@ -85,6 +85,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-22
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
+
+---
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 ---
 

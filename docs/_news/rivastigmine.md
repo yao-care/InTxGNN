@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [In Small Study, Serum NfL and GFAP Correlated With Glaucoma Severity](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
+
+---
 
 ### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
 

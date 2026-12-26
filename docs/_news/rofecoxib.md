@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rofecoxib News
@@ -170,6 +170,16 @@ Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
+
+---
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGNUM
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWNoaVJfZ2FwMTIwYmozQ2ZiLXF6ajZrRUU0NWpCSDdTRzQ0cVI3TS1WelNmWmRlY2NaUjFfazRLSERDTUxpNmRmUmtIanROcHdqYkFERmlfVkY1aFVrY09KN3lnRzdTenhiSG9qZm9tNGstc0N4S0VlSTl4M1VzcVNvbVpPa3ZRWGZ6Y2dVbExJaDFVWEI4ZFVieUMyN2M3SXgta1FuWV9vaUJHQ0E?oc=5)
-
----
-
-### [Genetic and population evidence links migraine to gynecological disorders across the female reproductive life course, with a shared signal at NGF](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzhXbi1lZVFtbUpCRW4xS0tqVmY0TnNidjR3NUt4WmI4UnVGbTViZE5sb3BsamR3RlpFaTNvRG10SGk5azVhdDh1VHk3anJheHhnZGxQa3BsbDRFQmgtLVcwZktqSFNmVUV3Z2xyNWxZMGxvQlBXWGtsNWJwNnJkZGJqVWJSZE13cWNVNFpITGZFQk5NV2kwS3hTd1RXVVBYeWY5V0hUamU0QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzhXbi1lZVFtbUpCRW4xS0tqVmY0TnNidjR3NUt4WmI4UnVGbTViZE5sb3BsamR3RlpFaTNvRG10SGk5azVhdDh1VHk3anJheHhnZGxQa3BsbDRFQmgtLVcwZktqSFNmVUV3Z2xyNWxZMGxvQlBXWGtsNWJwNnJkZGJqVWJSZE13cWNVNFpITGZFQk5NV2kwS3hTd1RXVVBYeWY5V0hUamU0QQ?oc=5)
 
 ---
 

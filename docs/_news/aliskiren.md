@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 
 ## Related News (50)
 
+### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
+
+---
+
 ### [University of Hong Kong: Prof. Eric Wan on Statins for High-Risk Adults Under 40](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGEtSEtUb2dldkVMUDNaOU55d0QtU0xMNUVIV3hQeXJSYWVYdzdLQTFRRVVsWXJkbU1DTHdfN3o0cGRyT3Q5Rk5aRWtNUXhxaUJPV2Z6dDBPWUs0dGRtMXBSRmpDaEpvMEIwNnR3dEV4Q2RJem5MS0RoQnBMSElLaHdGVFZkdnByNVdzd1YyaUdjZ28xX2ZBcTY3S2cxTzJPME5QY2FIVTBUY0k?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">cardiac disease</span>
@@ -57,6 +67,16 @@ Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMiqwFBVV95c
 <span class="news-basis">Link: “cardiac disease” → predicted indication “chronic pulmonary heart disease” (L4)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhfZVVEcEhBSUtKRVp3TzI5OVVHa0RCQ3RXMG1SQUQzN2toSTFRN29BbGhUc1RyaDYzSm1tZW1POVBOellrOVdZclRDQjJ4LUx0eGw2Z3BRRHF4TzRZejJWNF9Sb0djSkkweU1nRjAtMF9BQ1lvMHRnOVpEY0hYM1BDZlpUbWdiTzVzYzZad05BMlVDeWREclQ1bXh3X3I3XzE5Y2F6cEJLbjFwMXFQY0Jpdm9CSl94c1loOXdZandGRi1JaEZoZ2laenhVR3hq?oc=5)
+
+---
+
+### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [AppleInsider](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oVUNT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Mashable](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY0lxTDlrRVk1by1kMDJ1V2xkdEpMNERVeTF4TXJCclNRcVRiMHprN0ROT3lIenZrQU1LMjNsMkwtcmhjZ2hBSUlpci1wNUVzRk5LYzJZMDVtQlJPeVU2WFE2TEhaMzRCb0xBWXowLTd1aTFSMXN4M0hDSDhzdw?oc=5)
-
----
-
-### [Dr. Chandramani Poudel shares winter precautions for patients with high blood pressure and heart disease](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Nepalnews.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUJPUU5feG9oTWpPcFZxTFdYX3JuREdnY3RFdmdwYk5Yc1lPSTNRc2dxSGtNaHR5MzljZzVaMlUyRWZQSElUdW1SamxqM0FGWkljUGFQbkg2bkJQRS1YN2xCbEsyeER1VWp6NmplNElIbHdydWs2d1I3MEpkSlBxMzJUakpaclB5eFgwUkJrNnZodWZYREpoaHlrajljT3dQbU9rMlF3el8yYXJLMnRwWXVNZmhmMm1udlZHbmpIUjVpWFQ5ZUM1NjlYLTRuQUhPZFVlN19NcVo0TU0?oc=5)
-
----
-
-### [Mobilized at 56 years old, later diagnosed with hypertension and heart defect: veteran with disability group II appealed to court - Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUk50WU5oOHpyUW9zN1o2d25kbVRxdVFUckhmN0N2N21POWdtQTR5azhjMFpBcy1hTlVzX0VGZ0VIX2JLekhRdUYxMnJsN1cwQ0pHYWdQdGJkMjRRZ0tGVjdjaGFSV0Iyb0p4ZUxFclJseEhKczhhS2lHd0NTNWhpQkY2NUY2NVBDbFJlQ0FaYXJLZ0M2R29VRkc5Z3c5YmxzaWY4TWsyLVdQdWNwTHlqQmFqSzFyb2FNUHRDdndoRXBBWlFnYlVVTC1NUXJjQkVZRmpKdkdnTW8xR2RkWk1jNURvZjF2ZmF1WWZXN01uNDBxWld4YnFaZlhSLWxVZw?oc=5)
 
 ---
 

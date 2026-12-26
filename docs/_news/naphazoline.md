@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Naphazoline. 10 predicted indications."
 permalink: /news/naphazoline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Naphazoline News
@@ -30,11 +30,11 @@ This page combines the AI-predicted indications for Naphazoline with the latest 
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>primary hereditary glaucoma</li>
 <li>hypertrichosis (disease)</li>
 <li>Ambras type hypertrichosis universalis congenita</li>
-<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
+<li>open-angle glaucoma</li>
 <li>malformation syndrome with odontal and/or periodontal component</li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 </ul></li>
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Naphazoline with the latest 
 </div>
 
 ## Related News (50)
+
+### [Executive Insights: Prolactin Beyond Hair Loss, From Acne to Autoimmunity - Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1N2MkEzdzV3SGFyZHZKbFJuUHg1UzAwejd1Z29XM2RSZHp2LTZfT2toV2tBREU0Wk42YjZSR19RVVlKRXprc0pJTEJLWDkzUm1yWjlhOVBHOWNwY2t2OTdJTjk1aW5YWS13TXJhUkFVblZqMEd6TDExalpiTDVMeU1pai1seGxBX2E2bHBITTB3ZElDMzJYbzJSdlpPS2pyQjctWnhRX1VKQQ?oc=5)
+
+---
+
+### [Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5)
+
+---
+
+### [Anthony Carrigan, Turning Hair Loss Into a Journey of Self-Acceptance](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjQzZjZZR3UyenZRMHdveldMNTB6bzFJNDJVRjBScl9EU0owVTk0S2lnZEV1cUVuRUlLdkFlYVVtRDFVVHhsWS1NUWVnektvRFR6MmMzc0w3azRVRDhoaXN1NUIydk5DUUtKbldSUjlkVW1hRVN3aUl1WEVyT2JHaTZsaW56TF8xOWVRZ2JpNUk2Y3FwbFlUUDhDRDZLWkZ0ZnBjbzdFbkZmU3Y3Z3F5Z1lCTnk5QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjQzZjZZR3UyenZRMHdveldMNTB6bzFJNDJVRjBScl9EU0owVTk0S2lnZEV1cUVuRUlLdkFlYVVtRDFVVHhsWS1NUWVnektvRFR6MmMzc0w3azRVRDhoaXN1NUIydk5DUUtKbldSUjlkVW1hRVN3aUl1WEVyT2JHaTZsaW56TF8xOWVRZ2JpNUk2Y3FwbFlUUDhDRDZLWkZ0ZnBjbzdFbkZmU3Y3Z3F5Z1lCTnk5QQ?oc=5)
+
+---
+
+### [‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
+
+---
+
+### [Androgenetic alopecia linked to male hormones and metabolic health](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld1dsSHhhdzZTWmR2SHV4UWROSl8zMlBkalYzQzRCMGw0TmhjSmtHc1JUdVRyNzVKdjBzX29YSjIxUUtXbUl3bWJ1VHprSUw2ejZFbUJtY3E0VlRlSTdvdXpuaG9HNWpJb2hpTEIwZVZjdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld1dsSHhhdzZTWmR2SHV4UWROSl8zMlBkalYzQzRCMGw0TmhjSmtHc1JUdVRyNzVKdjBzX29YSjIxUUtXbUl3bWJ1VHprSUw2ejZFbUJtY3E0VlRlSTdvdXpuaG9HNWpJb2hpTEIwZVZjdw?oc=5)
+
+---
+
+### [Kim Jin-oh's Hair Loss Escape: Can Hair Be Donated?](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdnAxSEpnRHhqQnMtbFMwaVJkUHIxUHUzVnl2T1IxcVlUeXRGSDFMd1YyNWI0N3dxODItZ1ozd3MyZDY4QmVJRFI0RExwWDVlVnBxNkNoTFA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdnAxSEpnRHhqQnMtbFMwaVJkUHIxUHUzVnl2T1IxcVlUeXRGSDFMd1YyNWI0N3dxODItZ1ozd3MyZDY4QmVJRFI0RExwWDVlVnBxNkNoTFA?oc=5)
+
+---
 
 ### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
 
@@ -266,7 +326,7 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 
 ### [Vitamin D in winter: Why sun through a window won't help - The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
 
-2026-12-20 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">vitamin D deficiency</span>
+2026-12-20 <span class="news-indication-tag">hair loss</span>
 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
@@ -481,66 +541,6 @@ Source: [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [MadameNoire](https://news.google.com/rss/articles/CBMihwFBVV95cUxOczBDWi1XQTM4TzZ0eUI1ZlVabHFiWGVlQ01MNExVeUlvWWVLX2gwUjQxMlZHMlAtaDZ0bmJlcTAtWDBTd3Vfa01MMFVyYWdjb3l1cktmNXl5Y0o4NG0xTzc1NVIwc0JPRW9GQ0Q4QmhTbFdpc3RsenhheTRIU2lPeVA5d3lTN2M?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
----
-
-### [Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
-
----
-
-### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
-2026-12-09 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
----
-
-### [ViaLase reports 5-year data on incision-free FLIGHT procedure for open-angle glaucoma - Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
-
-<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNDclZJMUxqUkxWSjczRndiOVBOci1kazUwb29BUGJpUmlnTFA5TVBjSFN2N1F3cTZoM0xyN3FmWWZKVTRYREdneVA4bVRxSGt1TmNVc3ZsSHgwUG9CdjB1VUl1ak4zbFM2UTAyQTlLMGN0QkRYLXBJTXYwamhULTVDUVhKTjFFcF9pLUFmbXBnWUh2TzhBeTVmeDI2ejhSUkI0eURSaEc2Z2t5QjQ4Mk9fVm9EOFlzZ211QURkbUN2WE0?oc=5)
-
----
-
-### [Alopecia Treatment Market Gains Momentum with Advanced Therapies and Growing Demand for Hair Restoration](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
-2026-12-09 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTV3T3dhNDVJVjJHSEktYXh5YndsS3FoSjRqMDVobnZleXdrVGRzdkNrdjR2cGVwOFFCb25XcjhPQ2xhYktfMWpubnJkSnlEOWdLNGNBcnhXZjUwSE5vVUQzWkZRSEJkbk1ZVVp0NVNDM0tPNHRnVFB6WUVYRlQ5UWprTUluMXB4cFlGYkUxdFk5dWZP?oc=5)
-
----
-
-### [Baldness Creates Canvas For Second Face At Art Exhibition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5)
 
 ---
 

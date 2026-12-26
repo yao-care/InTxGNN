@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capmatinib. 2 predicted indications."
 permalink: /news/capmatinib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Capmatinib News
@@ -35,6 +35,46 @@ This page combines the AI-predicted indications for Capmatinib with the latest h
 </div>
 
 ## Related News (50)
+
+### [A favorite dish during Tet (Lunar New Year) can easily trigger gout attacks in people with the condition.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+---
+
+### [Experts guide eating oatmeal for people with high blood fat and uric acid](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">uric acid</span>
+
+<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
+
+### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+---
 
 ### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
 
@@ -493,46 +533,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE11WlR
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Olympics](https://news.google.com/rss/articles/CBMidkFVX3lxTFA1RWhoSFhtX3FIUXhEaF9wd3cyRjRHaG9sMHFYRTJ4cElwTXh0RXNyWnU4el9oUl95VllhSS1KejlvWTFPSHpSRDR0Wk41d2V3c21Mb3ZPZGNVSE1MWDVIRG8zXzRiVlNnLWFPLTZtMG1DSGdUdXc?oc=5)
-
----
-
-### [Monte Rosa Therapeutics stock backed by H.C. Wainwright on gout trial progress - Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjg4b1BoSWZFSk80bGd5ZUlVdGFXZmlzUkRLNXFZT0pxR0RYazlRMWU0cjIwUGNKb09fSzNlWHZYQ19GXzRPdjJ2TkoxU2c0TGlFV2pZc3JJWmNnM0F6SWlROVdhWG5aV09TcEZaWEpLNkppMGN4ZkdRSnR6THZMWVNwUThvZTdPWHljVHJDVGlndVhLZWdPMnppMXZ4YWFKNWpiUzI1WTV4VDlvdmZwWkc4T050SElSWEdiWlloNjdwbkdUZDN6QktBb0poa2V5S0lN?oc=5)
-
----
-
-### [Does Coexisting Gout Worsen RA Disease Activity?](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2VKY0Z6UVpsTmx2TjdRdi1KQlhrbG1idkpqUzRWcldHSXcxaGxsV2Y2akZWMGhhdmpPa2xZM3VuaFZzV0tKYlZfS0QzM05BSFNlZjhPZmVUS0paZk1uUnQzT0FWdkFnX2o1d25oM2RoeGpDTFF2cVpZZFA3a01ORU5rRTlJVHI1Q1FWTnoxT1ZpVW9JYWJmajRZTDVnQQ?oc=5)
-
----
-
-### [What Does the First Patient Enrollment in GEMINI-1 Mean for Monte Rosa Therapeutics' (Nasdaq:GLUE) MRT-8102 Gout Study?](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2lUQmt1TFA0Z3FoQjFIdzVGVWtPVnd2SVAtS0NPYlFYWkdJcmFtaFhjSW9TcWpMZG5fTGdSci0xQ3FwekZwNm9fTm52aFo3NV9SQnFBN0llc05kMVB5RXVHLW5mRXZwbjk5NXJ6N1VsOUNiT0pQMHdxcU5OSXJydDVUajlqSlFFV3JhWU1NUlcyMzZ0b0Zzemx1eUVjYXplQzRlSjNsWVRtRXc2bHFSRTNFY1ltTDVlUGd3bnJCdzZjdG1WcmtKa3VQdExITWVwWFdEcTMzX0xYY1B2d0VRQ0hDTFNFNnMx?oc=5)
-
----
-
-### [Everardo Gout, the Mexican director who took his voice into other people’s franchises - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6cXUza2FkWEFIWHp5UjdzVWlPdU9adFVGdG8xYmhxaDBUNmlYRnVRTXV4S3FlWHBvZ1dtYUs2TklGcmRlZnptVndaX2lwblpaQWFVZXQ2SWkyRDg?oc=5)
 
 ---
 

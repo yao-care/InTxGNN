@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [3 Long Haircuts That Look Gorgeous On Older Women With Gray & Silver Hair](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeE5RUTd3ZWxfWmdlNE9MUktDLVEwMmgtaldkX2l1a0RtdENmRGxhXzJPb3VETTdzM0dYNFBucHFBaHRxek1RNEs2b1ZCS1dKTl9oS3ZkMkI3b0swc2NSbUZnRERGR2dRRERTWVVVSEZsUzRWcUd4SU43UTMwYTk0ZzltcS1DQ0FTbUVvX2JlQUxnUDRfN3RFWQ?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Silver</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [Glam](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeE5RUTd3ZWxfWmdlNE9MUktDLVEwMmgtaldkX2l1a0RtdENmRGxhXzJPb3VETTdzM0dYNFBucHFBaHRxek1RNEs2b1ZCS1dKTl9oS3ZkMkI3b0swc2NSbUZnRERGR2dRRERTWVVVSEZsUzRWcUd4SU43UTMwYTk0ZzltcS1DQ0FTbUVvX2JlQUxnUDRfN3RFWQ?oc=5)
+
+---
 
 ### [Bacterium-Made Silver Composite Inhibits Hepatitis A Effects in Cell Tests](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjY0NFEzREI5OGNUdk42UUtpeHp4VF9sZEFpMzV2cUtNREQ5ODNkV3hxVVNza0IwWS05Nld1SmhMODN2TmplYlZaZ1pVMXZEZ1lmS2xkdWdJUF9zM1lIMERhdndOTWg1Ql90NGc1MzZ0bTZlUm9DX0lpNkpickVFUkxZcDFyNFdMYWZITVBob1BxeTZYNmpNbDFtNUl5VHF4?oc=5)
 

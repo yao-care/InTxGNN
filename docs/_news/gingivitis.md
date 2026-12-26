@@ -3,9 +3,9 @@ layout: default
 title: "gum disease (gingivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gum disease (gingivitis). 10 articles, 1 related drugs."
+description: "Health news about gum disease (gingivitis). 12 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # gum disease (gingivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about gum disease (gingivitis)?">
-<strong>gum disease (gingivitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>gum disease (gingivitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “gum disease” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0lWb05IOVBBU2U3b1FGRDJKWmNJUS04a0JIODNmVVpBcW02SFUydXJwWW51bzVxNXc4RHRaNHMzRFozc0hoeGZPRVh4NUpjWERfN0huWkdYZ09tZWNzSGpoRkFzQl9ISml4bmtDV3V1RnJTMWFLTUY1dDFtOV9ZcjB3?oc=5)
+
+2026-12-24
+
+Source: [AOL.ca](https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0lWb05IOVBBU2U3b1FGRDJKWmNJUS04a0JIODNmVVpBcW02SFUydXJwWW51bzVxNXc4RHRaNHMzRFozc0hoeGZPRVh4NUpjWERfN0huWkdYZ09tZWNzSGpoRkFzQl9ISml4bmtDV3V1RnJTMWFLTUY1dDFtOV9ZcjB3?oc=5)
+
+---
+
+### [gum disease erectile dysfunction reddit: What the Community Actually Says vs. Medical Reality - View 5mcDGT1xH](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFZ0NnhxVnJHT2xOSi1NSjhQNzBCQ0hJZDVGaVZkblRDNXJVWnBBT0dMcGE3NkpnbkVOc0tKaEN4OGhYbGpuTDJYUXJtS2pZdG04N1FOZEpvN2c1V0podW1CREdwX0NoczhfZ19ub2czTm5KMlB1aHgwN19Yc1N6clljOHBEdk44Smh1d21PZFNPc1Y4VTRB?oc=5)
+
+---
 
 ### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
 

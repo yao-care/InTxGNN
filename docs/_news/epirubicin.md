@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 
 ## Related News (50)
 
+### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
+### [Scientists develop $60 blood test that detects lung cancer with remarkable accuracy - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
+
+---
+
 ### [With increased opportunities for treating leukemia, young people need to pay attention to early signs.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWdPVzBIN0VuYzFVNG9rZTZyQnFOSUNGU2lWaUJxSEE3ZURNT3VWVHZLVGJib2FQc3dYLVVNVWdJcWhZOVV6dEdiREZsMEFsWEllTVd1RlBWbjgzb3pLNmd4aUtWa2VWNzE4al9kVTV0X1FaaUEyY3lTVU1IR0k5RTlKSm4yVHB0M1FMQ0VWOFRtM1Nuamc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">leukemia</span>
@@ -518,26 +538,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbTh
 <span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZakRIZHNDN1U5bEJSeVA3QU54RHhwMXRjU3Fnc1M0M0ZBdmtDYTFsWGUyRElfa296VjhmbW5IMEVKUXl3TXhZWTluUWNmZXE3dDc3QWtSV1BoQnUyX2xZREpQWG1VRUdSa3E4TkY5d0dpblZOR2U3dmVR?oc=5)
-
----
-
-### [Gilberto Lopes: Fifteen Lung Cancer Trials to Follow in 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
-
----
-
-### [HER2-Mutant NSCLC: Oral TKI Access and Financial Barriers](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
-
-2026-12-19 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
 
 ---
 

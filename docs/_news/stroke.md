@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # paralysis (stroke) News
@@ -32,6 +32,30 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+2026-12-26
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+---
+
+### [More Young M’sians Are Suffering From Stroke, With Work Stress & Insufficient Sleep Among Risk Factors | WeirdKaya](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T2xYcnk3c1Z1ZWV0MGtUR1JtbjVGMXlUUkpFeGxMZkVPZEMwSFFycE9YYzB1MXZ3bWgzV1BBQ3AtSnotdGlPS2FjT0NvWkZGZjB0WnJtaVBfZ01QbkFaRzc5Z1d5TjNoVHhta1EtTjRtNEctblo3MWRKOS0tM0tGWTFBbzNfMEhwbGZmMnNRUFFvYjZJZllQUVRPaGRIeWtXRmNiQlBCY2FQUWRtZDlyZw?oc=5)
+
+2026-12-26
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T2xYcnk3c1Z1ZWV0MGtUR1JtbjVGMXlUUkpFeGxMZkVPZEMwSFFycE9YYzB1MXZ3bWgzV1BBQ3AtSnotdGlPS2FjT0NvWkZGZjB0WnJtaVBfZ01QbkFaRzc5Z1d5TjNoVHhta1EtTjRtNEctblo3MWRKOS0tM0tGWTFBbzNfMEhwbGZmMnNRUFFvYjZJZllQUVRPaGRIeWtXRmNiQlBCY2FQUWRtZDlyZw?oc=5)
+
+---
+
+### [Many Young M’sians Are at Risk of a Stroke Due to Work Stress & Lack of Sleep, Doctor Warns](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVUlliZVJ4M2pOajdNZngtaG0ySjVVYUx2WE96RHlRX25jQjJfR1VINDZIVlBWMEljVGhLMmxPamJXZGpnMVltelExV1YtU3VkVExjZnF0RVNtbU4xdDl2MVRnY2otSzNpSlhSaC1MZXZhQXQyUnFDQXc5RmhKTFhtT3Y4YW1ENDhHUVJpUkZkYllpajdZZ01MMDYzdk5OVDVabzhLcldjR2lHaHpMa2U4dTA?oc=5)
+
+2026-12-25
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVUlliZVJ4M2pOajdNZngtaG0ySjVVYUx2WE96RHlRX25jQjJfR1VINDZIVlBWMEljVGhLMmxPamJXZGpnMVltelExV1YtU3VkVExjZnF0RVNtbU4xdDl2MVRnY2otSzNpSlhSaC1MZXZhQXQyUnFDQXc5RmhKTFhtT3Y4YW1ENDhHUVJpUkZkYllpajdZZ01MMDYzdk5OVDVabzhLcldjR2lHaHpMa2U4dTA?oc=5)
+
+---
+
 ### [71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
 
 2026-12-24
@@ -53,6 +77,14 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTc1X052
 2026-12-24
 
 Source: [The Week](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLXBFYVJGNXRMcWdXZXR3YVpKYkhRMEVmMnREbGIxM1gzbGdpTHZNM3dNcXl4NXE0TGFZZUU4Y2pwLXdUcDBNN0RsUU1PUjA5bmFhb2M2ZDVTdldEZl9pVVBfaGtwbXpRYkc1VklhM2lRbmFXamhLYTI3Z0pJeDNEY0Z1czlva3RjNGd6YmlsUGFCcldMUVFYZVdpbGZ4amEtWXpSd1RiZDNya28yZGk2bEZXdzc2U2hVLXhtcklJSXQ3REdZSVV30gHMAUFVX3lxTE5RSEJlS2duQnFiT3lGVEg4eFpLdXRycDNWN1NFazhreEszUEpRSllOLWJuR2FmZzluYXUtaTNGR0xqZGdjM0tpZ2wwd0FzSEpoMTFsRTdzVTQ1NVFGVnVPbERaenJYam93cjVhQ1RsbFBEVmFMajk2N0F3UzlGMlI4VENBVngyVF84cU9JX01WeXJ4OHNJeVlFMzd4ODJDUUR5VFBQU3dxenpQUDlZaFpwcFhjMm5ONHdsYTVfM3g0ZmE4TkZvd1NDTVNCbg?oc=5)
+
+---
+
+### [Graded Stroke Rehabilitation Linked to Better Three-Month Function](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZHIyYXZDaHVvcW1fT3pRYWlsSWN1dy1uQTNlUjgxMTg3V2FaRm1zZ1BibF83am5kdWNYenIxcnBoaFFRYzlHYzBKOEt6SmxPa3I0VlVKVG5wMEtKN0NTSEIyV2ZaM19lbmlud08zc3FMZmRqZ3lrV1E4M1FIQ1dhRE01Rkd5QkNPS2ZzRmVfZHM5UFpIR3c?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZHIyYXZDaHVvcW1fT3pRYWlsSWN1dy1uQTNlUjgxMTg3V2FaRm1zZ1BibF83am5kdWNYenIxcnBoaFFRYzlHYzBKOEt6SmxPa3I0VlVKVG5wMEtKN0NTSEIyV2ZaM19lbmlud08zc3FMZmRqZ3lrV1E4M1FIQ1dhRE01Rkd5QkNPS2ZzRmVfZHM5UFpIR3c?oc=5)
 
 ---
 
@@ -85,6 +117,14 @@ Source: [ABP Live English](https://news.google.com/rss/articles/CBMixgFBVV95cUxQ
 2026-12-24
 
 Source: [Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
+
+---
+
+### [‘I was in ICU, paralysed down my left side with significant vision loss, which is now permanent’: Newry woman shares story of having a life-changing stroke at just 20 years old - The Irish News](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYnFUeThLVWNKVDkxaHYxNzl3UzZQdWpOUTV4STZ3MFRxb0lSZUhYNW1MT3k4TU5KRWJzeEN0bWpPX0RhYVlXMEVhVktla2pzTmFsOUtVVDRTWk1RYnhDeHdUNzRUeEZkSDhSTHc1VVFzaUdDWmc5QlZkVGMwYXJIOTJWY0pXR0U0VUZLNjUzT1c2NDN1V3Y1NHBSaXZGeURQcTBtZU5oNW5RSkZScGNKaHVadG8xZjFIZXlfTUlQanlVY2ZVcVhVR3pXMHZwLVNQNUY1Zm1HaWlqV1RnU0JuVUxjUXJjYTBxT0NPU2lmenJJNmQ3WnBaNXhOVmhWVlN6S3NiV29CdF9SZWFnczNzbWJZSW54eDNnQ1RTWENiYktJamZ3ekVpYTV6bWhKa0J5dHNvRk54MWl2czFlbVhXX1Q2d2JKby1ZQkEwUVFhWXBlSVduSFVJWg?oc=5)
+
+2026-12-24
+
+Source: [The Irish News](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYnFUeThLVWNKVDkxaHYxNzl3UzZQdWpOUTV4STZ3MFRxb0lSZUhYNW1MT3k4TU5KRWJzeEN0bWpPX0RhYVlXMEVhVktla2pzTmFsOUtVVDRTWk1RYnhDeHdUNzRUeEZkSDhSTHc1VVFzaUdDWmc5QlZkVGMwYXJIOTJWY0pXR0U0VUZLNjUzT1c2NDN1V3Y1NHBSaXZGeURQcTBtZU5oNW5RSkZScGNKaHVadG8xZjFIZXlfTUlQanlVY2ZVcVhVR3pXMHZwLVNQNUY1Zm1HaWlqV1RnU0JuVUxjUXJjYTBxT0NPU2lmenJJNmQ3WnBaNXhOVmhWVlN6S3NiV29CdF9SZWFnczNzbWJZSW54eDNnQ1RTWENiYktJamZ3ekVpYTV6bWhKa0J5dHNvRk54MWl2czFlbVhXX1Q2d2JKby1ZQkEwUVFhWXBlSVduSFVJWg?oc=5)
 
 ---
 
@@ -395,46 +435,6 @@ Source: [The Hans India](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQV
 2026-12-18
 
 Source: [Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
-
----
-
-### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
----
-
-### [After Two Years of Paralysis, Dennis Prager Just Gave AmericaFest a Moment to Remember](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGY3OVh3S251QTZwUjhvUlNOZnBoWjc2QTNlakNCYi01S1NTSmhYRW04VlM1OFhGeTlJQ0M1N1NneUV5RXo3YUhzeFI2U2otU0VRcWE3OHI0eXFmOXpJZnhTSm1RczJmM2dvellxdXBIVGNMUy1vQ2hCOEZHUlNvU2dVd3I4bUhzanM2VktiUHVCaFNwQUpNYlNCOVBDdjdfRkpNUHkxQXdrTUdvbkI1ZXlwdGhZY21JNWU5cHliNzJaQmhRVW94M3IyMDFzS3NYbjFUUg?oc=5)
-
-2026-12-18
-
-Source: [Townhall](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGY3OVh3S251QTZwUjhvUlNOZnBoWjc2QTNlakNCYi01S1NTSmhYRW04VlM1OFhGeTlJQ0M1N1NneUV5RXo3YUhzeFI2U2otU0VRcWE3OHI0eXFmOXpJZnhTSm1RczJmM2dvellxdXBIVGNMUy1vQ2hCOEZHUlNvU2dVd3I4bUhzanM2VktiUHVCaFNwQUpNYlNCOVBDdjdfRkpNUHkxQXdrTUdvbkI1ZXlwdGhZY21JNWU5cHliNzJaQmhRVW94M3IyMDFzS3NYbjFUUg?oc=5)
-
----
-
-### [Opinion | Naftali Bennett only ever offered Israel paralysis](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEVFZ1Y1R2lQdGZNQnp3a3RXalVETVBVYmpFWlpYMGRrajBhd2x1VGQyaW9qYlNmUUhhQjRZRl90dE1sMDhZc2l3YTRhSm5hWHIyeVFram52OENSVUdlN1Z6NGswZFpLc3hmcUZ1TzU1UklBeGhpU0xyMXBiZEcyZGowNmNKakZvV25GV05Db2kwbkhzV3h3NldSLVRRQk1vNU52Uk9naHlzcV9FbDVpRnlXTzlHd2J6cTlBTi05aThBWjlnV3NmTHViVzEwc0RJOGJ1aHpRMF9MMHMzUmNsb0p1ZWtBZl94SHBYMmthYw?oc=5)
-
-2026-12-18
-
-Source: [Haaretz](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEVFZ1Y1R2lQdGZNQnp3a3RXalVETVBVYmpFWlpYMGRrajBhd2x1VGQyaW9qYlNmUUhhQjRZRl90dE1sMDhZc2l3YTRhSm5hWHIyeVFram52OENSVUdlN1Z6NGswZFpLc3hmcUZ1TzU1UklBeGhpU0xyMXBiZEcyZGowNmNKakZvV25GV05Db2kwbkhzV3h3NldSLVRRQk1vNU52Uk9naHlzcV9FbDVpRnlXTzlHd2J6cTlBTi05aThBWjlnV3NmTHViVzEwc0RJOGJ1aHpRMF9MMHMzUmNsb0p1ZWtBZl94SHBYMmthYw?oc=5)
-
----
-
-### [Shanghai doctor rewrites US and European stroke treatment guidelines - China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
-
-2026-12-18
-
-Source: [China Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VeXRuUUM0UUkxR0V1bjJ6WEFuM2dCdkhobHl4dF9ibDlKRmpFaFlXRUUxalYzUXVPa21ZUUY5NkhvSFJsM3RnU19pbXJZR3FReEljMnpiaTJlOTRUVThMalhLZmFHMHdSSGNiNVZoUDY1by1IZnN4TGs3UWphZw?oc=5)
-
----
-
-### [Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
 
 ---
 

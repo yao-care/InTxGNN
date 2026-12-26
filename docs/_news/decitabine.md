@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Decitabine. 1 predicted indications."
 permalink: /news/decitabine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Decitabine News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Decitabine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
 
 ### [With increased opportunities for treating leukemia, young people need to pay attention to early signs.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWdPVzBIN0VuYzFVNG9rZTZyQnFOSUNGU2lWaUJxSEE3ZURNT3VWVHZLVGJib2FQc3dYLVVNVWdJcWhZOVV6dEdiREZsMEFsWEllTVd1RlBWbjgzb3pLNmd4aUtWa2VWNzE4al9kVTV0X1FaaUEyY3lTVU1IR0k5RTlKSm4yVHB0M1FMQ0VWOFRtM1Nuamc?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Renfrewshire 24 News](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZlZnQVk2WTBaNTNPdGg5QmE5TnA2cXlmMWpaRmhnS01zM214TEFGWDBXeGNhaXp2SVRPYk9qX0lpaGFvV3llY3N1WEdOR2tkZ29SQm8zMnBMMEhOMVk1alRiSTJTcGw4TW1PeA?oc=5)
-
----
-
-### [Jin Sung recalls wife's mountain accident during his battle with blood cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE9RNnVtOXpaeUhkZG5pWkh4RGJwVjNKNjBMWHV4bGRQN2NVUV9iX0liaEM1MzVfc2FfQmczdW1XZllDRzFDTG5mZG5rSWhsdi1QUmtfSWUwZTdxMndlWVR3c1hISk1URkNETWdYOExpVDNJQ0JZOWdJ?oc=5)
 
 ---
 

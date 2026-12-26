@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glucagon. 1 predicted indications."
 permalink: /news/glucagon/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Glucagon News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Glucagon?">
-<strong>Glucagon</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Glucagon</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Glucagon with the latest hea
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
 
@@ -72,16 +72,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcXpKWmk5Z09FR
 <span class="news-basis">Link: “glucagon” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWEZWME5QZms0QjNkX1FXR3hXNVZPUmE1cG45U2owRHZ5Ymo3Z1lCc3VBSUpmeTU2TGMyUUZzTE1BY0FTT1FPNl9GV19Td2h3MHNXQTJleFNLWFN5cVdCbDVxdUl5UlR5dFNKVk5YZEZSSjdSUDEtT05ubEpIY1lPdS1FM2RnQ19fTTRqLWpkellyRVAzR0RqcGVoTzdFa3RoVDBxYWV3UWs2YUlMSjhrWlRmd1cwZ1hwbnp1ZkljWGpsQ2xKT0VOcGgzZko0V3VmVTdwZHJ6Z1hSZkRPM0NtZHZUZ2NZMHB2Y1JGeUJqX09jOTlwQ2NiU05wVVpVTkU?oc=5)
-
----
-
-### [Glucagon-Like Peptide-1 Receptor Agonists and Pancreatic Cancer: Epidemiological Associations and Potential Host-Mediated Pathways](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbmhxUWpTeWlGVlREZjE3ZHN2RE1FUFV3aWRXa185U1pqMkxxZ1lBcjZzbnR2YTBLUEx4X3MtekE4LVBTVENzOFFPM0xlYmo4TFFCak5EUGFRQXNvQmp6d0FqMUQ5Rm9sNDB1bmRpNTZjX2d5YnBVbldqYW5LdzVCamJiNHN0R2dXczRLTHNEN1JZTEduTDhPRUlNclRMVGZXNW1LMTRMTHJGdE1qVDFHNWlYNGM2Zm5Ib1ZhRmJYQWpWSUNNN3AtQnhkV2tzYmR2Y1dEN0J6eVRLQm9DSHBxZGcxRmktQjVlRDNZc3J0N3JoRDNkakhsNW9MU0g?oc=5)
-
-2026-11-26 <span class="news-drug-tag">Glucagon</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “glucagon” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbmhxUWpTeWlGVlREZjE3ZHN2RE1FUFV3aWRXa185U1pqMkxxZ1lBcjZzbnR2YTBLUEx4X3MtekE4LVBTVENzOFFPM0xlYmo4TFFCak5EUGFRQXNvQmp6d0FqMUQ5Rm9sNDB1bmRpNTZjX2d5YnBVbldqYW5LdzVCamJiNHN0R2dXczRLTHNEN1JZTEduTDhPRUlNclRMVGZXNW1LMTRMTHJGdE1qVDFHNWlYNGM2Zm5Ib1ZhRmJYQWpWSUNNN3AtQnhkV2tzYmR2Y1dEN0J6eVRLQm9DSHBxZGcxRmktQjVlRDNZc3J0N3JoRDNkakhsNW9MU0g?oc=5)
 
 ---
 

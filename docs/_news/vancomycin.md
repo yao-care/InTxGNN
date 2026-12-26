@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -261,16 +261,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbF
 <span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
-
----
-
-### [When surgery unmasks the typhoid fever epidemic in Niger: a multicentre retrospective cohort study of 2,931 ileal perforations (2014–2019)](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
-
-2026-11-26 <span class="news-indication-tag">typhoid fever</span>
-
-<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
-
-Source: [springermedizin.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxORWRPWWJTQmhKSUhTaDRhZmpHVUl6X2xFeUMycUVGSV9rUVQ1LTdyZ1UyQzJ1eTFuY3hyT3RNZGJFM0ZDQ2VxcDZ3RlppUGVlWGY3TWlSemdubXB0YVN0V29nd1ZWV1pQbDIwc1haOGZlNmY0TWFNeTZFaERlOGxGV0JTb2pQejBZQk9WYmZZWU9KNWZiQWMxcEpDOUQ4QUN3TXBlR0dwaw?oc=5)
 
 ---
 

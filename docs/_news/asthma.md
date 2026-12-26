@@ -3,7 +3,7 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 28 articles, 2 related drugs."
+description: "Health news about asthma. 29 articles, 2 related drugs."
 permalink: /news/asthma/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Don't let allergies and asthma ruin your holiday celebrations](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
 
@@ -53,6 +53,14 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3
 2026-12-23
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1XRHV1V0lxdW9hQkdTSDU0MmdITC1MVXNJV2dreU94NkF2ZHBqNUJCVktLU2FqdXA0bUU3cUQxRlUzUVNyZmlVVUhmb1EtTTRVVkZ0Tk1YV2hVZ0VqV2lSb2lxamxVSmFMb2pjSm5GdzZRVklyMDVvZjUxQkpud29JM0xnMV83Y0VXRzFEekREak11OXltT2NXX18?oc=5)
+
+---
+
+### [Tobacco smoke residue may enter through skin, study suggests](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTEhWNUJoZDItUFRiZUtYREFmbWRJTnhfeGkzaERjcHAwdGs3TjE4MWtpQVFaX2lvSHRHV0t3dDA0YUl2OTVWeGd6RVZTR2pFMmtVV29RVmxIM1ZL?oc=5)
+
+2026-12-22
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTEhWNUJoZDItUFRiZUtYREFmbWRJTnhfeGkzaERjcHAwdGs3TjE4MWtpQVFaX2lvSHRHV0t3dDA0YUl2OTVWeGd6RVZTR2pFMmtVV29RVmxIM1ZL?oc=5)
 
 ---
 

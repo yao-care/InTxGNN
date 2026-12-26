@@ -64,12 +64,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Acetylcysteine News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pharyngitis/",
@@ -266,7 +266,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -274,7 +274,7 @@
     {
       "url": "/news/amikacin/",
       "title": "Amikacin News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/pneumonia/",
@@ -284,7 +284,7 @@
     {
       "url": "/news/typhoid-fever/",
       "title": "enteric fever (typhoid fever) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -370,7 +370,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -450,12 +450,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/gingivitis/",
       "title": "gum disease (gingivitis) News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -603,17 +603,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
@@ -709,7 +709,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -863,7 +863,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1011,7 +1011,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -1065,7 +1065,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1199,7 +1199,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1221,12 +1221,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/glaucoma/",
       "title": "eye pressure (glaucoma) News",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/cabozantinib/": [
@@ -1279,12 +1279,12 @@
     {
       "url": "/news/calcitriol/",
       "title": "Calcitriol News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/camphor/": [
@@ -1317,7 +1317,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -1357,7 +1357,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1374,7 +1374,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1423,7 +1423,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1513,7 +1513,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1530,7 +1530,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1567,7 +1567,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1771,7 +1771,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -1846,7 +1846,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1868,12 +1868,12 @@
     {
       "url": "/news/cholecalciferol/",
       "title": "Cholecalciferol News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/ciclesonide/": [
@@ -2153,7 +2153,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2300,7 +2300,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2405,13 +2405,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "lung cancer (small cell lung carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "lung cancer (small cell lung carcinoma) News",
       "count": 50
     },
     {
@@ -2534,12 +2534,12 @@
     {
       "url": "/news/dapsone/",
       "title": "Dapsone News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/leprosy/",
@@ -2561,7 +2561,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2620,13 +2620,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "lung cancer (small cell lung carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "lung cancer (small cell lung carcinoma) News",
       "count": 50
     },
     {
@@ -2782,7 +2782,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2860,7 +2860,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2882,7 +2882,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/diazoxide/": [
@@ -2893,7 +2893,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -2930,16 +2930,16 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 5
-    },
-    {
-      "url": "/news/primary-ovarian-failure/",
-      "title": "early menopause (primary ovarian failure) News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
       "title": "growth hormone deficiency (isolated growth hormone deficiency) News",
+      "count": 3
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "early menopause (primary ovarian failure) News",
       "count": 2
     },
     {
@@ -3036,7 +3036,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -3121,13 +3121,13 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/respiratory-failure/",
@@ -3488,13 +3488,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "lung cancer (small cell lung carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "lung cancer (small cell lung carcinoma) News",
       "count": 50
     },
     {
@@ -3534,7 +3534,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3914,7 +3914,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4017,7 +4017,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4227,7 +4227,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4283,7 +4283,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4351,7 +4351,7 @@
     {
       "url": "/news/glucagon/",
       "title": "Glucagon News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -4367,7 +4367,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -4419,12 +4419,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -4524,12 +4524,12 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "Hyaluronidase News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -4607,7 +4607,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4644,13 +4644,13 @@
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
@@ -4697,7 +4697,7 @@
     {
       "url": "/news/typhoid-fever/",
       "title": "enteric fever (typhoid fever) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -4835,13 +4835,13 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5064,12 +5064,12 @@
     {
       "url": "/news/l-glutamine/",
       "title": "L-Glutamine News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/hemorrhagic-disease-of-newborn/",
@@ -5300,7 +5300,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5409,17 +5409,17 @@
     {
       "url": "/news/lomefloxacin/",
       "title": "Lomefloxacin News",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/heart-valve-disease/",
       "title": "heart valve disease News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/heart-conduction-disease/",
       "title": "heart block (heart conduction disease) News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/heart-neoplasm/",
@@ -5534,7 +5534,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -5701,13 +5701,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "lung cancer (small cell lung carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "lung cancer (small cell lung carcinoma) News",
       "count": 50
     },
     {
@@ -5767,7 +5767,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5789,7 +5789,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -5845,12 +5845,12 @@
     {
       "url": "/news/methdilazine/",
       "title": "Methdilazine News",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/rhinitis/",
@@ -6107,7 +6107,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6134,7 +6134,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6179,13 +6179,13 @@
       "count": 50
     },
     {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "lung cancer (small cell lung carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "lung cancer (small cell lung carcinoma) News",
       "count": 50
     },
     {
@@ -6334,7 +6334,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -6365,7 +6365,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6378,12 +6378,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/psoriasis/",
       "title": "skin disease (psoriasis) News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/bronchitis/",
@@ -6481,7 +6481,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6584,7 +6584,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -6627,7 +6627,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6753,7 +6753,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -6793,12 +6793,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Omalizumab News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/bronchitis/",
@@ -7001,7 +7001,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -7127,17 +7127,17 @@
     {
       "url": "/news/pefloxacin/",
       "title": "Pefloxacin News",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/heart-valve-disease/",
       "title": "heart valve disease News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/heart-conduction-disease/",
       "title": "heart block (heart conduction disease) News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/heart-neoplasm/",
@@ -7330,7 +7330,7 @@
     {
       "url": "/news/pimecrolimus/",
       "title": "Pimecrolimus News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/eczema/",
@@ -7340,7 +7340,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -7401,7 +7401,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -7537,7 +7537,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -7588,7 +7588,7 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
@@ -7671,12 +7671,12 @@
     {
       "url": "/news/probenecid/",
       "title": "Probenecid News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     }
   ],
   "/drugs/procarbazine/": [
@@ -8188,7 +8188,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/tuberculosis/",
@@ -8261,7 +8261,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "eye pressure (glaucoma) News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -8307,7 +8307,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -8319,12 +8319,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/glaucoma/",
       "title": "eye pressure (glaucoma) News",
-      "count": 44
+      "count": 45
     }
   ],
   "/drugs/rocuronium/": [
@@ -8358,7 +8358,7 @@
     {
       "url": "/news/migraine/",
       "title": "severe headache (migraine) News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -8460,7 +8460,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -8528,7 +8528,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -8604,7 +8604,7 @@
     {
       "url": "/news/silver/",
       "title": "Silver News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/simvastatin/": [
@@ -8854,7 +8854,7 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/eczema/",
@@ -8864,7 +8864,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/seborrheic-dermatitis/",
@@ -8892,7 +8892,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     }
   ],
@@ -8991,7 +8991,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -9008,7 +9008,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -9074,12 +9074,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/asthma/",
       "title": "asthma News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/pharyngitis/",
@@ -9298,12 +9298,12 @@
     {
       "url": "/news/topiroxostat/",
       "title": "Topiroxostat News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     }
   ],
   "/drugs/topotecan/": [
@@ -9412,7 +9412,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "eye pressure (glaucoma) News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/vascular-disease/",
@@ -9643,12 +9643,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "enteric fever (typhoid fever) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -9686,7 +9686,7 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "baldness (alopecia) News",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
@@ -9860,7 +9860,7 @@
     {
       "url": "/news/gout/",
       "title": "uric acid (gout) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",

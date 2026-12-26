@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+---
 
 ### [Punjab rejects BPEd, BPES as equivalent qualifications for primary PTI posts - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
 

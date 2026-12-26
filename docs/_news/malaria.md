@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about malaria. 50 articles, 4 related drugs."
 permalink: /news/malaria/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # malaria News
@@ -41,6 +41,14 @@ This page brings together the latest health news about “malaria” and lists t
 </div>
 
 ## Related News (50)
+
+### [Malaria in Africa: children continue to bear the brunt, doctor tells RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5)
+
+2026-12-26
+
+Source: [RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5)
+
+---
 
 ### [Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria - Good News Network](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWEwZzJqSzJaNjdYQXJHcVBwMF9IT1V5SFBNSUtpNEp5WDRDcmdyaDFzbEMyZ012N2xKWF9BTDNmbnpuak1yVVZzOXE3MlRfRlhmY1RVQmc0XzJjSEwyYll4Rk5MQ2owb2dXNUUxRFlZNmNadWczcl81WEJ2ODh0ckpjLWZhUmZqSnYwOXh0UEJTcFhr?oc=5)
 
@@ -431,14 +439,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRll
 2026-12-10
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlJfRTNMV0VxbVBvMTNSY3RrRVhOdHNrdUNCRFZBWkJzY25mY3RSZEE2NjVWdGhqTTJDZWF4U056N3YtRXhZNF9HQWpNM3hFUkE4bElESTRvclNHbDVpYUR1bzl3V1laWVo4MzdJbm12NnhQeThUdHhMbFllQzNyTy1nc0daaHpNTmNzYmpkZ24ta3pjU0VuOG1GUWgwNWZGSzlMNlltSWdHUlpabkU0MXZmWWNJMTMyaFE?oc=5)
-
----
-
-### [NR-7h Shows Potential Against Malaria and Kala-Azar - GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
-
-2026-12-10
-
-Source: [GK Today](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHc1eG13WkxhdnlPcGJxeE5CckNGMmRQd0dubnlNSjVKOU5wN0hZTHlOZXhEWF9GNFVtazdkNUFqTlhJNWVuZzVpRk1ZY0E0bVNCRmowWFBvQ0VNZG1pWVFpMU9PR1A3TDF0TW1OYzg0SXV0a09DZGI0enpwVGp5bQ?oc=5)
 
 ---
 

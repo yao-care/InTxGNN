@@ -48,6 +48,14 @@ This page brings together the latest health news about “lung cancer” and lis
 
 ## Related News (50)
 
+### [Scientists develop $60 blood test that detects lung cancer with remarkable accuracy - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
+
+2026-12-26
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
+
+---
+
 ### [The State of Lung Cancer: Brown Health doctors talk about early detection, advancements in treatment and research](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT19jeDdlWXA4ZWpHLWhCaEJhQk52LURoUGhZZHVYM1pzR2ItcTBkYU53NUdEcjJDRk91bHRMNl9ybVJ5Q2pKWV80cmhuWTRrblFyaEZTZm1zLVAyNUtVSzFGYmMwT0NpbUFaUFRUY3pHU05ONS00dDBidTFzdl9Jenl4UnJtbUdLWXM4NTBZeUZvUFV3VFZHYlJwaUlQUzBJSllOcW5oS3RENUdxbnpzY3B2LTJwblpIbHFxOVFjS3pSTlltUGFOcG1KWTNsVmJOM0VVVlpSaUhpZ9IB3wFBVV95cUxPeU9VQ1BiM25TN2J3aE1MR3U2Q09QMW9HV0daYXI2M3RabHRGdS1DOF9BaXo1TDhBWV9NbXVhZlUwOEdzb0lmSzFta0pWRFF1YWo1eUVLckNTRm1DY0tNaml1MHNjbUVKV3FoWFc4QVZYbWhTVkxlSzdxVjRrSTRiM3NNZGpVcjNNUnEzSkZfTDY4WlZNZ1BKQ2VNOEdyLTJ6X0UtbmJYUEp1R0x5SU9fV2huY0tNOTdjbjlNMzBZMXBpM2xHNEJZS2xtU0Ywak1PT20xV01TZ0JuUUN5anVn?oc=5)
 
 2026-12-25
@@ -437,14 +445,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 2026-12-09
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxYZWVkRklLNG5Cb2VQREF0QWZlYmpKalg2NktWZHRGVm9FY1ZWbkM3YU53V09McTJZSHBfY1F0aGhfSmY2WGNFUU9QZ3Q0d0dWSTlTQS0wNkZZY3BSTnViMXpJQ1o1TVhxMEpfTFdUeEY5b1JuUVlJVnBqOTRBNXRiY2tWcjNTNXotWTRSQmdKRlVZa3dQODFpTGZpN05NbmpB?oc=5)
-
----
-
-### [COVID-19 mRNA Vaccine Improves Lung Cancer Survival Chances: Study Finds 18% Lower Risk Of Death - Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
-
-2026-12-09
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1NHWU9BMDVMLXUzUzVHQVliUk1icm1OMWtKakZpNWgyU0JCNEk4NFliN1dWLWZJbzlETWNmTlNzUWI2cE95cG1fTUNCd1lWSzAzZW4yUzBFYzhVX1BDVzNoNUJjZTcwdmJ6VnJOZkNVd1Y0QTVPWEVNTndZazZtTnBaSk9odlR3bzNlb1JfcFpYUXhmWms5emJub2ZEa3ZZcmdrRHc2QlRFQW55Z3FieXJoZFd4V3BPNGlVT3l4a0p5Y0JfLUl1SXI1OFhUajd6S2RwSFJKQjJCYnR4TDBpb1hvUkJBUXhNSzNRcQ?oc=5)
 
 ---
 

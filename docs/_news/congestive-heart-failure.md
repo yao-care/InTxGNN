@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 48 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 49 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
+
+### [GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors - Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+2026-12-26
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+---
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
@@ -405,14 +421,6 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAx
 2026-11-28
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGVMRFFhbTdjRkRzOXNhamtocE1SZHpsaUJKeHRzaWxBc0hEUHZ4aTF1bHlLREdEenZPR3AxOGFIOEU4T0RMdFNGX3h3a1RkSktnREdreDVMOWdVMVA1dU1VMDF6TFdqRW9HNkZfMkNTTWNDQVRPdHh3M2plaEFsMnZpOGpqcE44WWFlS0QtR2kwSEFmNng1eWhzTXAzSUw1ZkFpRmhYRQ?oc=5)
-
----
-
-### [Pregabalin-Associated Refractory Edema Mimicking Heart Failure in an Elderly Patient With Chronic Kidney Disease: A Case Report](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUUZyNzdjZXJxTUdac01TVzFGdVlqZDhjZDU4NHFzTUgtU0FuTlZ6WUJHN2d2YTBMRFhaSVA5YUw0TjBZZnYxdW5JTlltcFd0bkdRR2RxTGtaUno1Qm96TnZBb1k4NDBwWDRqZ3RVd01vWlIxSmxZUHFxeE85dXNwNjBSRVZ1U3pyUHZrYl9iR3V2QnZMMFp4MzNPNkQzUk41QW5OU2lrVm5xRmFtQVFKYWRoV0dDd3NUc1Q2ZHpnMkVka2JJeUt1T2RsNzdIVzJMeXRqb1NRd2p2eWVRTnR3bEpiU3IyMkpnRll6dTZzdmtqNVQzYWE4MA?oc=5)
-
-2026-11-26
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUUZyNzdjZXJxTUdac01TVzFGdVlqZDhjZDU4NHFzTUgtU0FuTlZ6WUJHN2d2YTBMRFhaSVA5YUw0TjBZZnYxdW5JTlltcFd0bkdRR2RxTGtaUno1Qm96TnZBb1k4NDBwWDRqZ3RVd01vWlIxSmxZUHFxeE85dXNwNjBSRVZ1U3pyUHZrYl9iR3V2QnZMMFp4MzNPNkQzUk41QW5OU2lrVm5xRmFtQVFKYWRoV0dDd3NUc1Q2ZHpnMkVka2JJeUt1T2RsNzdIVzJMeXRqb1NRd2p2eWVRTnR3bEpiU3IyMkpnRll6dTZzdmtqNVQzYWE4MA?oc=5)
 
 ---
 

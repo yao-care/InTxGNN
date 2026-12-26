@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [60 seconds, one simple move: This post-meal activity may keep blood sugar in check - The Indian Express](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzgwZlBQalhPV21Uc2N1U2lEMW1Ua1RtV19DY3ZwLV9QdGtQOGRyQW5XOFRpRXd0QTNSdlN4Yno2OFFJNU1ueVVtaGNCN05QUmxyaU5wY2xILUltX1M5dTdpWVBPZVEyYTYxaUZGSnZMT3dkWWJ4dDktYU9SM19GcGtEVjZaamZmRW5BT010eEJjV2Z3QUUzZWVwZTVIdmJOZEp0WEstamhHV2NPZWVlRU9Mb2xNNFFUS1dZYVNnVWJUSmpZRmRsWHpoT2NVai1pczREV05BYlrSAd8BQVVfeXFMT1Nfcy1QdmRwbnlZV29uUE9DTHRXOHBsTFZGMF82OHplSUQ2UEJBaXV0VTJaSkRvVm14dDZicHVma2J3YXg1V2N2RW11a3FRS0RrMDFnTTM4WHdDYXVkcXlnWWtyQXFwdmJCWjNVVldEVFVnWmFkNnc5VHNFOTlmOVgxT01DaWRXZHN3Q2NUN0Nacmt3T3c0V2l5RHJlQkpSR2FEcm1RaTZNYmpVWlVGNlBIZVN4dHV0cTY5b2E3Q0QzVTlUQ0d2akJVa1hiUWE3T0hTUF9VMjZWY2wtV1duWQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzgwZlBQalhPV21Uc2N1U2lEMW1Ua1RtV19DY3ZwLV9QdGtQOGRyQW5XOFRpRXd0QTNSdlN4Yno2OFFJNU1ueVVtaGNCN05QUmxyaU5wY2xILUltX1M5dTdpWVBPZVEyYTYxaUZGSnZMT3dkWWJ4dDktYU9SM19GcGtEVjZaamZmRW5BT010eEJjV2Z3QUUzZWVwZTVIdmJOZEp0WEstamhHV2NPZWVlRU9Mb2xNNFFUS1dZYVNnVWJUSmpZRmRsWHpoT2NVai1pczREV05BYlrSAd8BQVVfeXFMT1Nfcy1QdmRwbnlZV29uUE9DTHRXOHBsTFZGMF82OHplSUQ2UEJBaXV0VTJaSkRvVm14dDZicHVma2J3YXg1V2N2RW11a3FRS0RrMDFnTTM4WHdDYXVkcXlnWWtyQXFwdmJCWjNVVldEVFVnWmFkNnc5VHNFOTlmOVgxT01DaWRXZHN3Q2NUN0Nacmt3T3c0V2l5RHJlQkpSR2FEcm1RaTZNYmpVWlVGNlBIZVN4dHV0cTY5b2E3Q0QzVTlUQ0d2akJVa1hiUWE3T0hTUF9VMjZWY2wtV1duWQ?oc=5)
+
+---
+
+### [GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors - Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+---
+
 ### [Sleep: Irregular Schedule, Duration Shapes Your Heart Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">sugar</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
+
+---
+
+### [From sugar swaps to patient parenting: 13 wellness hacks that changed our lives in 2026 - The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkxvd25JY1k3YWo0LU9XZ3hkek5kaEhVVWlqYjI1a3M3MmFYWTBqU2VKWE8xUnhZY3IzWHZLNFBCbHdmZTRUaXduVm5zbmloVEFSX0o4eEJhZ3NXdDRyMkhMSE5pVTVVU2xaNzkyaDAtbTF2V09IdEFmOGtocGM3anJ1TmFtam5mdHc2TGhzUlZfMU9GYlhSc2lB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkxvd25JY1k3YWo0LU9XZ3hkek5kaEhVVWlqYjI1a3M3MmFYWTBqU2VKWE8xUnhZY3IzWHZLNFBCbHdmZTRUaXduVm5zbmloVEFSX0o4eEJhZ3NXdDRyMkhMSE5pVTVVU2xaNzkyaDAtbTF2V09IdEFmOGtocGM3anJ1TmFtam5mdHc2TGhzUlZfMU9GYlhSc2lB?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
 
 Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
-
----
-
-### [Metformin Faces a Prescription Shift as ADA 2027 Guidelines Favour Newer Diabetes Therapies](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ChemAnalyst](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
-
----
-
-### [Healthy Diets Cut Heart, Diabetes Risks Regardless of Processing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTHhydDJqbmF1TUNxQllJdUd5Z0hMMGxpWS1qaGdYODQ0cXBUaV9nOFdSamc2ODNULXJYd3lWT25Xa0Z1d1oydXNYeUpwOWNSc2hINU9tVHRJY2lTLVBSZWdKVjNzN3lpeWF1YmZEYkNqVzI5MzcyRVUwR3dmSnBMUXNuVW15ZnMzanJyTVBnRmZT?oc=5)
-
----
-
-### [Monash spinout Lorikeet raises $1.3M to develop type 1 diabetes drug](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXp3ellEanJfcTBqSEFvYWhyN0U5VTBzazBjTFcteFhlaE5DNWtqSDM5c2V0RU9zaWNyQVdvZV83TGx1YzY2X0FoY3dsRzZsM0xwQzJSMEltSmoxb3JzS0VlVE9zREcyMUtwdFU4LW02VWlZaExsRGQ2OFlqczM3YnNON2h6b1UtWHZrZDFZWENEbVpvQlpjSnFXaHA1R252MWJ3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXp3ellEanJfcTBqSEFvYWhyN0U5VTBzazBjTFcteFhlaE5DNWtqSDM5c2V0RU9zaWNyQVdvZV83TGx1YzY2X0FoY3dsRzZsM0xwQzJSMEltSmoxb3JzS0VlVE9zREcyMUtwdFU4LW02VWlZaExsRGQ2OFlqczM3YnNON2h6b1UtWHZrZDFZWENEbVpvQlpjSnFXaHA1R252MWJ3?oc=5)
 
 ---
 

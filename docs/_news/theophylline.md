@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>34 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Don't let allergies and asthma ruin your holiday celebrations](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
 
@@ -67,6 +67,16 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1XRHV1V0lxdW9hQkdTSDU0MmdITC1MVXNJV2dreU94NkF2ZHBqNUJCVktLU2FqdXA0bUU3cUQxRlUzUVNyZmlVVUhmb1EtTTRVVkZ0Tk1YV2hVZ0VqV2lSb2lxamxVSmFMb2pjSm5GdzZRVklyMDVvZjUxQkpud29JM0xnMV83Y0VXRzFEekREak11OXltT2NXX18?oc=5)
+
+---
+
+### [Tobacco smoke residue may enter through skin, study suggests](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTEhWNUJoZDItUFRiZUtYREFmbWRJTnhfeGkzaERjcHAwdGs3TjE4MWtpQVFaX2lvSHRHV0t3dDA0YUl2OTVWeGd6RVZTR2pFMmtVV29RVmxIM1ZL?oc=5)
+
+2026-12-22 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTEhWNUJoZDItUFRiZUtYREFmbWRJTnhfeGkzaERjcHAwdGs3TjE4MWtpQVFaX2lvSHRHV0t3dDA0YUl2OTVWeGd6RVZTR2pFMmtVV29RVmxIM1ZL?oc=5)
 
 ---
 

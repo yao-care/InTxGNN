@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pefloxacin. 10 predicted indications."
 permalink: /news/pefloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Pefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Pefloxacin?">
-<strong>Pefloxacin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Pefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Pefloxacin with the latest h
 <p><a href="{{ '/drugs/pefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Elderly female with heart block and CHF transferred, Anna IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFJKMnJsLXV2M1NZVTdnS3FmVXRVdmpQU1d0b1k2QXBtd1JxMHNnd3VFUEdRM1pTaE8zbkdYcWhuc1prZ2U4R19nSHo1QnRtYnhXRmM1REtfYzJwbUEzVTRCY0lKSUwwM29zNUtmTjJLWVc2ZmJiaUQ1MlJNZldCdW80b054cjFJdW9Ra1MzeXdWZ2xTeHYzakVRaTJfcXdraXJxUlozZjJjM3poU0pwN3dXYUFtNkZj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">heart block</span>
+
+<span class="news-basis">Link: “heart block” → predicted indication “heart conduction disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFJKMnJsLXV2M1NZVTdnS3FmVXRVdmpQU1d0b1k2QXBtd1JxMHNnd3VFUEdRM1pTaE8zbkdYcWhuc1prZ2U4R19nSHo1QnRtYnhXRmM1REtfYzJwbUEzVTRCY0lKSUwwM29zNUtmTjJLWVc2ZmJiaUQ1MlJNZldCdW80b054cjFJdW9Ra1MzeXdWZ2xTeHYzakVRaTJfcXdraXJxUlozZjJjM3poU0pwN3dXYUFtNkZj?oc=5)
+
+---
+
+### [Jersey Shore Medical Center providing game-changing treatment for heart valve disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFF2bTkySnhYSHdOSm40T0RabUROUFdpeHdVVVBoaDBtYlBMYnhCaThwQW5yQTh5VF9sdlMxcVY0VTFUcWJnZW9VSFFvLThJSENzYTlrbC15S0dheXpiYUtiRWFWZjBwUUxtbm5HYzVjWm54TWIxNmpPcXA1c3BxRlpzNnNwS2JJam1XYUw4aE5kbUhqNGFmVFg0a3dUcHRrMm9RdjlGX1NtVXBsX1FDM0wzQWRLUm1OLXk3TElwSVZJZEdGSVRZSFh1M1BHR25jNzZN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">heart valve disease</span>
+
+<span class="news-basis">Link: “heart valve disease” → predicted indication “heart valve disease” (L5)</span>
+
+Source: [https://themonmouthjournalcentral.com/](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFF2bTkySnhYSHdOSm40T0RabUROUFdpeHdVVVBoaDBtYlBMYnhCaThwQW5yQTh5VF9sdlMxcVY0VTFUcWJnZW9VSFFvLThJSENzYTlrbC15S0dheXpiYUtiRWFWZjBwUUxtbm5HYzVjWm54TWIxNmpPcXA1c3BxRlpzNnNwS2JJam1XYUw4aE5kbUhqNGFmVFg0a3dUcHRrMm9RdjlGX1NtVXBsX1FDM0wzQWRLUm1OLXk3TElwSVZJZEdGSVRZSFh1M1BHR25jNzZN?oc=5)
+
+---
+
+### [86-year-old male transported for second-degree heart block, Lebanon TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0EtRXNNN3NCUTBpajVEcW51QjBsZXg3cVpVMkNpZFNDVkNUdENFeFAtQzNNMGswbU05dGNZS3BUelBCdUc0ZlRraExFVk81YjI5NU1TLTdUdERPSnhOVnd4S2gxN2oxaTdvMmFMdUt0T2t5Zlo5OS1QWTdYWHYwb0hyX1hQVDJ5RmlicVBKRmY2VDVxYklidURFSXV4QWR5NktVWlZSMUxNZ19UcVB4NDlLU1h6R2ZhSzRUUzRHaUxCb2p1V29vVGU3UTI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">heart block</span>
+
+<span class="news-basis">Link: “heart block” → predicted indication “heart conduction disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0EtRXNNN3NCUTBpajVEcW51QjBsZXg3cVpVMkNpZFNDVkNUdENFeFAtQzNNMGswbU05dGNZS3BUelBCdUc0ZlRraExFVk81YjI5NU1TLTdUdERPSnhOVnd4S2gxN2oxaTdvMmFMdUt0T2t5Zlo5OS1QWTdYWHYwb0hyX1hQVDJ5RmlicVBKRmY2VDVxYklidURFSXV4QWR5NktVWlZSMUxNZ19UcVB4NDlLU1h6R2ZhSzRUUzRHaUxCb2p1V29vVGU3UTI?oc=5)
+
+---
 
 ### [Hackensack Meridian Jersey Shore University Medical Center Now Providing Game-Changing Treatment for the Most Common Heart Valve Disease - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
 

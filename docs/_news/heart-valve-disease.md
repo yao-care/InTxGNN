@@ -3,9 +3,9 @@ layout: default
 title: "heart valve disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart valve disease. 5 articles, 2 related drugs."
+description: "Health news about heart valve disease. 6 articles, 2 related drugs."
 permalink: /news/heart-valve-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # heart valve disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about heart valve disease?">
-<strong>heart valve disease</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>heart valve disease</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart valve disease”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Jersey Shore Medical Center providing game-changing treatment for heart valve disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFF2bTkySnhYSHdOSm40T0RabUROUFdpeHdVVVBoaDBtYlBMYnhCaThwQW5yQTh5VF9sdlMxcVY0VTFUcWJnZW9VSFFvLThJSENzYTlrbC15S0dheXpiYUtiRWFWZjBwUUxtbm5HYzVjWm54TWIxNmpPcXA1c3BxRlpzNnNwS2JJam1XYUw4aE5kbUhqNGFmVFg0a3dUcHRrMm9RdjlGX1NtVXBsX1FDM0wzQWRLUm1OLXk3TElwSVZJZEdGSVRZSFh1M1BHR25jNzZN?oc=5)
+
+2026-12-25
+
+Source: [https://themonmouthjournalcentral.com/](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFF2bTkySnhYSHdOSm40T0RabUROUFdpeHdVVVBoaDBtYlBMYnhCaThwQW5yQTh5VF9sdlMxcVY0VTFUcWJnZW9VSFFvLThJSENzYTlrbC15S0dheXpiYUtiRWFWZjBwUUxtbm5HYzVjWm54TWIxNmpPcXA1c3BxRlpzNnNwS2JJam1XYUw4aE5kbUhqNGFmVFg0a3dUcHRrMm9RdjlGX1NtVXBsX1FDM0wzQWRLUm1OLXk3TElwSVZJZEdGSVRZSFh1M1BHR25jNzZN?oc=5)
+
+---
 
 ### [Hackensack Meridian Jersey Shore University Medical Center Now Providing Game-Changing Treatment for the Most Common Heart Valve Disease - Hackensack Meridian Health](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGgwS0p0OTA3eXY1UjV5MzYwQ0RCejVSNklWSFJzb0N4SjZHSkxsa0t6dUF0cy1SWHFtSHE4d01VV3NKdENKX2NvNF9STXZ6ZXN2UTQwVU1WNWt4cGhvMzE1WDFOUThlbGhDMk9DNGZDZHR4RksyejF2dmpCR2ZxS0piUEVCbll5V1hTazJKSE0tNmMyX0FIU3ZfeGJFZ1dQQWcwYkpsRHRwODJabGZqQnZvMkVscl9TMlJ3UnNTTU5QVVlNUVpUNTZOaGdPdG5tbWY3U0pxeWFCaDZSRUwzZw?oc=5)
 
