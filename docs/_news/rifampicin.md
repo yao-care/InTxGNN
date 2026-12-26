@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Rifampicin News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <li>conjunctivitis (disease)</li>
 <li>HIV infectious disease</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>acute contagious conjunctivitis</li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Persistent back pain that doesn't go away should raise awareness about spinal tuberculosis in the elderly.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+---
 
 ### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
-
----
-
-### [Toxic air can worsen lupus and rheumatoid arthritis, doctors warn - India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTNhaUNuM2RHOHdqVmN6NVBIMU5TOEVVQjR3dGU0RllIU3dkblh1RDZ5NzdHRl8ySWlJN3ItS2pxdWU4eWplWmJaeG1zRWsyRUpESk1vWkY1M0hnd2M0cHF5WnlCZlJERWJsSkF0UGJxS1JxZDd1QjR1dWFiZlhIX1pncE90ampNa09URTBNQjI2VEJjOXg3MUNKUmdFd3I5REpBWnhZVEI?oc=5)
 
 ---
 

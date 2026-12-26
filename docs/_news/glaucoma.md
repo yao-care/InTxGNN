@@ -3,9 +3,9 @@ layout: default
 title: "eye pressure (glaucoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye pressure (glaucoma). 40 articles, 4 related drugs."
+description: "Health news about eye pressure (glaucoma). 44 articles, 4 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # eye pressure (glaucoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about eye pressure (glaucoma)?">
-<strong>eye pressure (glaucoma)</strong> currently has <strong>40 news articles</strong> and 4 related drugs.
+<strong>eye pressure (glaucoma)</strong> currently has <strong>44 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “eye pressure” and li
 </ul>
 </div>
 
-## Related News (40)
+## Related News (44)
 
 ### [Nova Eye Medical (ASX:EYE): How Are Glaucoma Device Sales Progressing?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM282Tl9hUnVzZkJSaXQtNkFWR21aNVV2eFAzNERhY0hhdXFfbVM4cHR0aFRiX3ZvZEVXRkRSYU5UVHNEZWZucFYyUEF5czJFd0oxd040Ql9PRktYZHIxVVBCVkxUR3dNTTNlNVU5cG54anhhRlZGbWFoMjhweDBIX1J1MTl0UUY3NVBpbDRpX3lfUEtKR1N5X1dOc3dYd0szZTg0Yi1iRlJPSGs?oc=5)
 
@@ -82,6 +82,14 @@ Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ
 
 ---
 
+### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+2026-12-23
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+---
+
 ### [Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5)
 
 2026-12-22
@@ -90,11 +98,35 @@ Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgF
 
 ---
 
+### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+2026-12-22
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
+
+### [FDA clears ELIOS, Bausch + Lomb's excimer laser for glaucoma - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
+
+2026-12-21
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
+
+---
+
 ### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
 
 2026-12-21
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+---
+
+### [Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
+
+2026-12-21
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
 
 ---
 

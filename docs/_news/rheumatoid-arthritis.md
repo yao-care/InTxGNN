@@ -3,9 +3,9 @@ layout: default
 title: "joint pain (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about joint pain (rheumatoid arthritis). 28 articles, 48 related drugs."
+description: "Health news about joint pain (rheumatoid arthritis). 27 articles, 48 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # joint pain (rheumatoid arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about joint pain (rheumatoid arthritis)?">
-<strong>joint pain (rheumatoid arthritis)</strong> currently has <strong>28 news articles</strong> and 48 related drugs.
+<strong>joint pain (rheumatoid arthritis)</strong> currently has <strong>27 news articles</strong> and 48 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -80,7 +80,7 @@ This page brings together the latest health news about “joint pain” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
 
@@ -295,14 +295,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01Tzkyc
 2026-11-30
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
----
-
-### [Six people with severe rheumatoid arthritis had tried up to eight drugs without lasting success. After a single infusion of engineered immune cells, three went into remission and stopped all their medication - Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
-
-2026-11-25
-
-Source: [Futura, le média qui explore le monde](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPTEwyVWlKXzkzc0IzZEg2UHdRbGt4b1lxMmZyTllhbG9Db3dYa0RrNW56c19lREpCMG82c1Y5UlNUbkRjUmpQVTJiX0F5WEdaeHRhVWJsd0o3QzY5elM2OVlkYTFrWVVWVVlCVFBuaWMzYm9WSm5seFpkblBhOXZjTHJheThtZEhRRld3d3lpbjVsb0h5al9pTWxrSDZpRTJEMFFUVUZmUDNYZHR1amVqZEM2cllRZF9wTzl5eGh3ZFlscEhKdEpJMUhfd0Y3Y2NDOUhzMHFZQ2gxakV0dEZKcTlDSVYyQ0RxQ3hCUWkyRjhEd1dwVUxaYlZOTVN2SmhDT0YwNUJoaUV2Y1FGY0JEeTdCWkpiNC1fSEpBOUkzR29kTm5iNFM3WHh2NDl0R3BvUzBxbmJyeFd2N29PaWNKN1FKVlh2RnFCOGo1YzRYOVBxU1Q2eHQtMHRnQWVqUQ?oc=5)
 
 ---
 

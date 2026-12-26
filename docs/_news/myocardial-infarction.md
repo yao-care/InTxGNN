@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiac arrest (myocardial infarction) News"
+title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiac arrest (myocardial infarction). 50 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# cardiac arrest (myocardial infarction) News
+# heart attack (myocardial infarction) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiac arrest (myocardial infarction)?">
-<strong>cardiac arrest (myocardial infarction)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiac arrest” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart attack” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cardiac arrest” and 
 </div>
 
 ## Related News (50)
+
+### [Self-Amplifying RNA Therapy Shows Promise in Repairing Heart Damage After Heart Attack - The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
+
+2026-12-26
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
+
+---
 
 ### [Malout girl dies of suspected cardiac arrest in Canada - The Tribune](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYb9IBvwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYbw?oc=5)
 
@@ -421,14 +429,6 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlAybk
 2026-12-10
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVQ0bmVEZnRxWEx6bG9Kc05FOXdWQVdFYmlnQTNpTmw4anYyM1pHd1pWczJFUWFVTTlydTlYRlIxalBtSlRRV19FU0R4Z055T0JjaTlVcDZpdEF4WWRMVTdGX1BSUEpWY3U5T2dfUXVIOExnTkkweFhMdnNuRkxHWmhQSUd3RTlnaDVFdDQ3YUF3ejFQZTBKYVhWQTFzQ1R2RERWeG1CWTZWVU11amfSAa4BQVVfeXFMTU1UNG5lRGZ0cVhMemxvSnNORTl3VkFXRWJpZ0EzaU5sOGp2MjNaR3daVnMyRVFhVU05cnU5WEZSMWpQbUpUUVdfRVNEeGdOeU9CY2k5VXA2aXRBeFlkTFU3Rl9QUlBKVmN1OU9nX1F1SDhMZ05JMHhYTHZzbkZMR1poUElHd0U5Z2g1RXQ0N2FBd3oxUGUwSmFYVkExc0NUdkREVnhtQlk2VlVNdWpn?oc=5)
-
----
-
-### [Cardiac arrest symptoms to know after Don McLean’s death - The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
-
-2026-12-10
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGkyTHhMc3FGNVJjT2s0ODktYmJ1T0E4T3haUnNqazhPbS1pQ3FNcER6TTVRV2pQanZDcXBXQ0NObkNsR091UDhrWUhDeU1UUXB6blEtdWJOYmZhNUhuRzNuXzg4cHpGU3ZRZ3M3QUpLcnRGSzFLSjh6eVlLaHhOWUw2eWNWcjlNTFczeWE0YXZRcTlGalJsbUV0QWRzbWc0amR1bjA1UFlpVWdMbjExUzFR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclobenzaprine. 3 predicted indications."
 permalink: /news/cyclobenzaprine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Cyclobenzaprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclobenzaprine?">
-<strong>Cyclobenzaprine</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
+<strong>Cyclobenzaprine</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Cyclobenzaprine with the lat
 <p><a href="{{ '/drugs/cyclobenzaprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+---
 
 ### [Health & Wellness: Motion is Lotion: When nerve pain brought life to a halt, surgery got things moving again - Up and Coming Weekly](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZFVjUTFwd25aQng5YU5ycFBqSzhxY1g3RFQ2cDNOV2tkeUpzeUd0Mnh6d2s3WG9Lck05X19ydHRzeUNSUmFFTF93UEZMZC1GWW9fUFM2WEFLczZJT3h0TVIwc0NlaEpJcTB5V0JHVG9oendabWpvcGVBMFRuRTE0VHh4cG14TzZHX1pORjd3VFdHVTRUZVN5bm11aWJ2OVJFa2VueFdRTEo1eXg5ei01R3AwV3Nxa0JlekQ5T2h5V3YtX3JRYkpDR2NjWEZyUTBwZlc5Rzl3cnlEczRtT1NoZVNQRDhuS2dzTGZodTUtSG8weFE?oc=5)
 

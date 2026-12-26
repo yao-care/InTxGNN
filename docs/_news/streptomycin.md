@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Persistent back pain that doesn't go away should raise awareness about spinal tuberculosis in the elderly.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+---
 
 ### [Patient with COPD and Lyme disease transported to North Little Rock, Little Rock AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmg2X1FkbG53SlRneWFwVnUtM2U0QUlqa1lhYVA2dERDbkNRU2hRLTJFY01zbjJ4UmJxZ3ZkblQ4MUJ4TUdzd0habC1vcU5WNldYRHhnVmhfTUlOSHBQR29DdnhWOTR3LTJhenQxMUllQ2JvdGZYcWxlWDdqNzNoSnJ5Z3NzajFfd085Qk5FNWpsNXhIX2UzLVVndzJLYVI3R0N1dWsxMElHaUxVak5LZmFtXzhyc0pfUFlRaUNZMVBsUW5xR0dhLXUtcGZTblVfMjU2NEVIR2VJdzd5M1E?oc=5)
 

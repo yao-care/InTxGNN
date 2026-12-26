@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eletriptan. 3 predicted indications."
 permalink: /news/eletriptan/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Eletriptan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Eletriptan?">
-<strong>Eletriptan</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Eletriptan</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Eletriptan with the latest h
 <p><a href="{{ '/drugs/eletriptan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [sciatica erectile dysfunction reddit: Navigating the Supplement Noise - View H4LpqBeMg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+---
 
 ### [64-year-old woman with sciatica back pain at Fifth Street, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5)
 

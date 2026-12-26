@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Scientists find a surprisingly effective way to reduce irregular heartbeats - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
+
+---
 
 ### [71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
 
@@ -536,16 +546,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMipANBVV95cU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVp3XzFyWXZpdmVQTWpaWnFjTTc4TGNaWVp5MUg1blJVTHhpWDk2bmFYamNBYXJybjJ5YlNoYVFpTjZKQTFLNkVVeGpmMmQzQzJYM1ZpZnZtMUpUN2ZBSjBFaUl5U3BrSFpEekpEVWlYOHFKQUhiWmhfWFN3VFUwdWlwcUtvQXRSNm9MT1J5UDVuWWVZQVRLcWItblnSAaIBQVVfeXFMUDZqbDIteXR0Qk0yeUt3a3UzVmNBYlpRUjBRMHhaaUxJU082dTUwcE5uNVNKX0JiRzIyS1EtX3BXd25KZ2FhUDhJZjZfb1JjNmFZM3RuSmtMbVBJTGVhYkhVVy02TjZaem03VUhudC1GcmhlMG5TX1ljY0VoZjRYN0JEMk1aeWZFLUJfbDdaQWFxLW43bXloUUw0eUV1RTkydThB?oc=5)
-
----
-
-### [Christmas Shopping Guide For Girls With Decision Paralysis - Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "nicotine addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 8 articles, 1 related drugs."
+description: "Health news about nicotine addiction (nicotine dependence). 9 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # nicotine addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+2026-12-23
+
+Source: [The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
+
+---
 
 ### [Sweden cuts daily smoking to 4.6%, but nicotine addiction persists](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0plbE9pNHA1Tno1QTZXTWRHTXlodlMwMzRQa0VJWXc5VWwwc0MzLTNZYkNYY1BTbnpJME9qcFp2bDNJWkdJZnYyVXdaRTF2dE93TDRRWnRUVGtwdDhleGNSNnVIZnh0eXEwOFBXQmY0SmpUdnR1ZFdUNVZZNVVQaTNOeXpJa2xnSzVSUkJGRC03RGpmWEFZOVJMa3Y?oc=5)
 

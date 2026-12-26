@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bowel cancer (colonic neoplasm) News"
+title: "colorectal cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel cancer (colonic neoplasm). 45 articles, 8 related drugs."
+description: "Health news about colorectal cancer (colonic neoplasm). 46 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# bowel cancer (colonic neoplasm) News
+# colorectal cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bowel cancer (colonic neoplasm)?">
-<strong>bowel cancer (colonic neoplasm)</strong> currently has <strong>45 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about colorectal cancer (colonic neoplasm)?">
+<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>46 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bowel cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colorectal cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ This page brings together the latest health news about “bowel cancer” and li
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Cancer Begins Before Symptoms - Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW1SRGVUall4R1JRUGlSQU1iS3JQM1JSMmRlZDF4aE1NOHZaOFNuWE5CT0syT2F4RUw4eEFYY3BlUnZRbG5hX1hqR2dQdWVVZHVndXN3S0RBQk9HSnByX0l3Wk5BYzhxblQ4aFNKa1RuTmtWRVE?oc=5)
+
+2026-12-25
+
+Source: [Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW1SRGVUall4R1JRUGlSQU1iS3JQM1JSMmRlZDF4aE1NOHZaOFNuWE5CT0syT2F4RUw4eEFYY3BlUnZRbG5hX1hqR2dQdWVVZHVndXN3S0RBQk9HSnByX0l3Wk5BYzhxblQ4aFNKa1RuTmtWRVE?oc=5)
+
+---
 
 ### [Bowel cancer at age 32: Survivor urges people to use screening kits - NZ Herald](https://news.google.com/rss/articles/CBMiggJBVV95cUxQSEFFM0t1dzFwUmY5UzZSNHdhLVdPSGh6OUh6NkVpZmtKT1ZCRzZ4al9OQlRWVnpCemV1QmktTXlrSERsSW40VkhYNDB2a25NdG1fWDRzMTNYbWc4aU5hbVlnMnQwZTJISmNjRkw0Q1VnTl9pT2ZFVEZpU0xISllQX1VpRXhWaTMwUEU3LV9HMGMzd3BEUElNR0Y3R0VzT3NDQnFycDJjblJfYWVJZ1U3WjFoWTVuRVoyTXRaTEFic3dwN0ZvYUZVV2xzcHlTay11M3FldVFRU2NZNTU3dWtJOUh3RlJ6aEs3UGRyWGRvbW5VT0F3VFhndnRzZWFoY3dMZkE?oc=5)
 

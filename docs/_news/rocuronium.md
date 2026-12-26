@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rocuronium. 9 predicted indications."
 permalink: /news/rocuronium/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rocuronium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Rocuronium?">
-<strong>Rocuronium</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Rocuronium</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Rocuronium with the latest h
 <p><a href="{{ '/drugs/rocuronium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [sciatica erectile dysfunction reddit: Navigating the Supplement Noise - View H4LpqBeMg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">sciatica</span>
+
+<span class="news-basis">Link: “sciatica” → predicted indication “sciatic neuropathy” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+---
 
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 

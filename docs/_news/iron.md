@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Iron News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 </div>
 
 ## Related News (50)
+
+### [Chronic Alpha-Synuclein Reshapes Iron Responses in M17 Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHVVT0xHQi1uU2lOXzZ1T3RuU1J6Qjdma05hWGg2aXUtbHlZRC12RDd0dzg2VUUwYm4xT0lDS2xDZWZCTDRZM0haZTZqYllqMTNkUjNsOXQ2Y2dib2hFbV9lejA3NlZ0Z3VqRzFrWVM5dkt1TnVjcXQ1YnRRc1pBdUdIdVVXQXM4NUVrTWln?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHVVT0xHQi1uU2lOXzZ1T3RuU1J6Qjdma05hWGg2aXUtbHlZRC12RDd0dzg2VUUwYm4xT0lDS2xDZWZCTDRZM0haZTZqYllqMTNkUjNsOXQ2Y2dib2hFbV9lejA3NlZ0Z3VqRzFrWVM5dkt1TnVjcXQ1YnRRc1pBdUdIdVVXQXM4NUVrTWln?oc=5)
+
+---
 
 ### [In Mice, Iron Deficiency Did Not Significantly Worsen Severe Pseudomonas Pneumonia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpRODFiU1Ntd1F5aGVNYThJS1hXTl9xUlNPc2pDcW9vd01WUUdXRTNxQWstMG84dV9iSmlFN1owaDN0SzBJMXd0RzZuak9MOVhqQzJaeTk5VHhNOEVPUWxMNlV1Yzl3MjRteDdFR1NBWXNtNmsxVmRsUGhjTU5xaDJzMGwzSDhvN1RBa2VzYnZ4bDk5T3Y3X213WE9lS0dEOGlxRWNiamFSQQ?oc=5)
 
@@ -526,16 +536,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMipAFBVV95cUxQblVoOHo3V
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQT25SQzAzWnk5dU9GTEtaR2hSald0OU5QX2wzeDRKWUYzeFJLWWN1bEI0MFpnZWkwUzNjSnFfZlJxXzJKWk5TcUc1QnlXSEFEd2dpS0YzekM3WFJYSjBrenB4alRyb0JNa0x1cG5BUjBrcWlMV0FxVDJfQ3lhU3RkWnFfSmVsZ0ZORTN0RE5OXzBUQnk4ZGV3aE9qUjRmNkxzRVpxeWwyVXNuNnNVVHFnbXdhdGNpQQ?oc=5)
-
----
-
-### [Hephaestin Variant Limits Iron Buildup in Laboratory Cell Tests](https://news.google.com/rss/articles/CBMikgFBVV95cUxQekZoRjVURkRvV2w4RkNpQ243QzJKVmQ0V0hwcEhaVGN6ZDk1ZjZCdE5DclNIaC1feFd6NEgxaWFtcDQwenRWd0xndGhZdW51eHBqQVYyQ3VZYW5oUmM2WnNnbDlEMlk3Vi1LYzd2aTFnTWUwYTJGQkM2TGR1ZDJ0dnBibEJEd1p5c2s2WWh4NHpLdw?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQekZoRjVURkRvV2w4RkNpQ243QzJKVmQ0V0hwcEhaVGN6ZDk1ZjZCdE5DclNIaC1feFd6NEgxaWFtcDQwenRWd0xndGhZdW51eHBqQVYyQ3VZYW5oUmM2WnNnbDlEMlk3Vi1LYzd2aTFnTWUwYTJGQkM2TGR1ZDJ0dnBibEJEd1p5c2s2WWh4NHpLdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Travoprost News
@@ -154,6 +154,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSD
 
 ---
 
+### [Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5)
+
+---
+
 ### [Transcriptomic study flags three genes linked to pulmonary arterial hypertension](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
@@ -204,6 +214,26 @@ Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95c
 
 ---
 
+### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
+
+---
+
+### [FDA clears ELIOS, Bausch + Lomb's excimer laser for glaucoma - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5)
+
+---
+
 ### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
 
 2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -231,6 +261,16 @@ Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
+
+---
+
+### [Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWtwYjd4SHBxaGRTWEZIT3RHZ0JpakZuVk10cHpiZTVIVDh5TGk0dk1tTHd0dFBqSkZlT1k2MkZrdkFVQWpJT01ZRzNlc0lncy15OWw3ckZzeF9kSW56MG1fUTNfMDkwQU1GZkZ2TjZ2UnRyWjNqSnRjbHdvdENJNVlqd1ZOVzlMUmtqRGpPMzhodUZQRU9IN1VpVG1xTkNCYWxYZGNXSml3LUF6d3JTODV3R0dBT3Z6amFlcDZkazE2QW10WXNFaXBBZW1zVUhuU0w0ZXhwVlNMczUzRVNvbDgwdmTSAeoBQVVfeXFMUENLcjN3MlBjVDQzLW4wUUI2RjdMbmxqZzVoSkpMMTJ3MDdWWVd0UTR3T3U2QVdTREppMlFwMl96TGwwVXhVTDhSRnJzMGM5MHVXS1E3bE0yOTRDNTNOSWJDTTE5czltTzhwMUlJVWhKMHhwdk5fRFFyWU9wRzE2aUpZTUtSNVdWU3pLalZGdmlMbG1vQmVLTHlYcEIyeXVPXzQ2OTk3V0dSVmo3ME9RRFhyZFFWbGViWDQwNHpzY1FteTdGNzEyZFpSelJ2YnF2ZEszcG9hekxqLWJpZS05ME91cXhYSElBcHF3?oc=5)
-
----
-
-### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
----
-
-### [South Africa: MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care - MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
----
-
-### [UK Biobank Study Links Shift-Work Protein Signature to Hypertension](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYThvVG56NGRsQ3VkSWlaZ2ZLXzJyeFJwRlNuSVdGRGQtSVBYZWpmbGRSbV9UbWhxU1B2TmsxeUZlMDZuVFlfNF9FMmRpamlaZzAzV0ZXQmFUWWs5UkRqakFJcU5PWG9jdkJrbmwxcmVwZnNJUGtoMWt5UmFoaldXWXJ1d3dRUnphNWM5UmV4bktZRUowanRJ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYThvVG56NGRsQ3VkSWlaZ2ZLXzJyeFJwRlNuSVdGRGQtSVBYZWpmbGRSbV9UbWhxU1B2TmsxeUZlMDZuVFlfNF9FMmRpamlaZzAzV0ZXQmFUWWs5UkRqakFJcU5PWG9jdkJrbmwxcmVwZnNJUGtoMWt5UmFoaldXWXJ1d3dRUnphNWM5UmV4bktZRUowanRJ?oc=5)
-
----
-
-### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
 
 ---
 

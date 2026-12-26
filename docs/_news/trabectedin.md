@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Trabectedin News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
 
 ### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
 
@@ -522,16 +532,6 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0RHd
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2FCQ3l4bkJ5WUp5UzhCR0wycEpXRFNqMGlxa2x6THRuZXB3SDBYcUF0V1BmRllsZjFfLWNEYXNic0NDV1dlUURlU3RkS0tVMjM3RVVWR0Nmc3F3YlRPMm9STVFVRnctYkRaVkFtc1NnUmhhYmw2cVhMWldEYmdCNWo2bGlhWnZUUWE5ZXB4RFE2LWZDTXdPTkdmT2VzNW8?oc=5)
-
----
-
-### [BeOne’s Ovarian Cancer Study Reaches Completion: What Investors Need to Know](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMiggJBVV95cUxQcGRFcW9hY0NKVUkwSkk3YmJhdzNJaVlrWUNacjdfWWFHNXNDUUFMWnNJSEJEb1JvUkpjMmFTSkRIXzdjZ19XTVc4QU1zQTVtYnNjYmZfZ0U0WkwzN3hYX0lRMkh1WllZVllsVzZIMDZ2ZFRuT09PNjB6TEJ0b180aU8tN0M5VWotWjFZSXJfaDBUVDlNdGszWW1OcmpaOXRFdnRRdzdDRHNWb1UycFZPdm5ac3g0QUx4LVVCcWp5dk96cjBtN3pvRHpOZGZ0eTVTWl8tNDMycVV6cnNiQnlEUU1GWjVBa1JCOUpuaVlEb0NhS2tnckhxMnh6eHdkclNod1E?oc=5)
 
 ---
 

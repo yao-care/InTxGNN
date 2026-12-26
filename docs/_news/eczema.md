@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 33 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 32 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>33 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
@@ -286,14 +286,6 @@ Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6g
 2026-11-28
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
-
----
-
-### [Connecting Type 2 Inflammation and Atopic Dermatitis: Insights From Dr. Paller | Derm Immuno Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
-
-2026-11-25
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlRmUFpoNUtEeWMyY3NwMG9BR2VFa2haeUN3NlVjaXFIWkdIb252MHR3QjI3ekI4bElnNFluQ0tiMUtjMUVQdWhPMEZrbkwwbnFQblkzTlF4bncxcU9xeW91S2ZxZEI0Tk14ZTJCZGxaU0plbFUtSUNmOUFoWWpROUxWaE50bTRhVDdtWDAyWGNiSVBCeGc0V3h1ODFNSkJjWmRfd2JoYzJmc2NqU1E?oc=5)
 
 ---
 

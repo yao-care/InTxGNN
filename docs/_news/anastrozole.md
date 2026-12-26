@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Anastrozole. 5 predicted indications."
 permalink: /news/anastrozole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Anastrozole News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Anastrozole with the latest 
 </div>
 
 ## Related News (50)
+
+### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+---
 
 ### [With increased opportunities for treating leukemia, young people need to pay attention to early signs.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWdPVzBIN0VuYzFVNG9rZTZyQnFOSUNGU2lWaUJxSEE3ZURNT3VWVHZLVGJib2FQc3dYLVVNVWdJcWhZOVV6dEdiREZsMEFsWEllTVd1RlBWbjgzb3pLNmd4aUtWa2VWNzE4al9kVTV0X1FaaUEyY3lTVU1IR0k5RTlKSm4yVHB0M1FMQ0VWOFRtM1Nuamc?oc=5)
 
@@ -526,16 +536,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WU
 <span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
----
-
-### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
 
 ---
 

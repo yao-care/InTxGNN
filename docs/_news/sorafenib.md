@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Sorafenib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
 
 ### [Can Breast Cancer Care Keep Pace With 3 Million New Cases a Year?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVl9zTzBmelFpUWNEQlJyUzN3Y05DNXhBNVdXUzdhZmdYdGZ4NU5JUDhfMEszWTYtZ0JONU9CWHB4bDVyQ0tiS0VMVGNmYW9hWm5VUzBNNW1RakQ2VW4tNTlEb3dWdm8?oc=5)
 
@@ -527,16 +537,6 @@ Source: [NewBeauty](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Sarawak Tribune](https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1ZHclhpLWlrUDJDcjVVTDBHY2Y0R2JfbVptRjVNZk9vdjNETFJ3dDUzVWRrdXl5NFdpYjk1R2xadzhZbGZnSU9ZUDV0NHpOUW9NbE1kQ0VGWEJiQnlRUFR2ZW1PUGFQUjNkMzdPVEFKNG5WWXQ3dVlPZ3ExTnZ1UF8yWQ?oc=5)
-
----
-
-### [FES-PET/CT resolves diagnostic uncertainty in breast cancer](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZU11SEtzemRuWTE3Tm41Umo5bWNJb3VHUFF2RFhqSmF2UnBXNlBEMDhhOC12VDVlRXoxXy00X0pod3VSSl9MSWZScmNIUXVGcjNFTmNQNHlHUHZEOF9qbE5hUE1OUzllUDlVNjIzUWZGeDNVZjlUNUEzajhxTk9NZlBQaDhMMGpOU0xQeVNObFNDMDFXdXhoVWZYMl9sV25QZnkwVko2N2Q0czRCLS1OTV9jTG9Kb1ozd1NLUHVGSUF2V2laWEhoRG4wUnpCZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [AuntMinnie](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZU11SEtzemRuWTE3Tm41Umo5bWNJb3VHUFF2RFhqSmF2UnBXNlBEMDhhOC12VDVlRXoxXy00X0pod3VSSl9MSWZScmNIUXVGcjNFTmNQNHlHUHZEOF9qbE5hUE1OUzllUDlVNjIzUWZGeDNVZjlUNUEzajhxTk9NZlBQaDhMMGpOU0xQeVNObFNDMDFXdXhoVWZYMl9sV25QZnkwVko2N2Q0czRCLS1OTV9jTG9Kb1ozd1NLUHVGSUF2V2laWEhoRG4wUnpCZw?oc=5)
 
 ---
 

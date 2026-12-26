@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Orlistat News
@@ -35,13 +35,53 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 
 ## Related News (50)
 
+### [Obesity is associated with lower risk of death in dementia: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2dFT2c4WDZvMFZvYXc3NzV1bC01WjV4aWNnVXdZbXhfWjBQMnFUNXpyMXVvd19Ybjg0VklJeFZINnMtNmtXc2t3WVJxOXFEVnAwTW5wcHVfNmZha2h0aWd6Q19vZ0dheUItbkNDd0dkRzRuWUhwWjA4TmJkVzRZaWdzZTMtT21aeExOdEIxYlYzakoyV2NLemM2b05ReUdVN0ZCOTdpSFFsc3V4X2NYSzNTUElFNzB6SzVha2wzRTJIN1pBM1lhS3dYVU1Edw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2dFT2c4WDZvMFZvYXc3NzV1bC01WjV4aWNnVXdZbXhfWjBQMnFUNXpyMXVvd19Ybjg0VklJeFZINnMtNmtXc2t3WVJxOXFEVnAwTW5wcHVfNmZha2h0aWd6Q19vZ0dheUItbkNDd0dkRzRuWUhwWjA4TmJkVzRZaWdzZTMtT21aeExOdEIxYlYzakoyV2NLemM2b05ReUdVN0ZCOTdpSFFsc3V4X2NYSzNTUElFNzB6SzVha2wzRTJIN1pBM1lhS3dYVU1Edw?oc=5)
+
+---
+
+### [Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs](https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0JPRXp4WFlBMjVPUm5KdnlIblloeXhSZUdWMVBuVFhfbG9lb3cxWUxnMGlMam5wZEN5dzZkY0Zob3V6ZnhXYVA2TlBrVVJweWpDM3M5YjdtOGltWU9pWjlUMkVfaFFaZjFWaS1fQWV5Skc4LUFPRlVSRXJrRWVwT2NDdWY3amhWcTFmaEd0Qi04c3BoUzhCYW1aMjhtbGRhUWt5ZDQyU0QzeU9iVWNz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0JPRXp4WFlBMjVPUm5KdnlIblloeXhSZUdWMVBuVFhfbG9lb3cxWUxnMGlMam5wZEN5dzZkY0Zob3V6ZnhXYVA2TlBrVVJweWpDM3M5YjdtOGltWU9pWjlUMkVfaFFaZjFWaS1fQWV5Skc4LUFPRlVSRXJrRWVwT2NDdWY3amhWcTFmaEd0Qi04c3BoUzhCYW1aMjhtbGRhUWt5ZDQyU0QzeU9iVWNz?oc=5)
+
+---
+
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">obesity</span>
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
+
+---
+
+### [Abdominal obesity poses greater health risk than overall obesity: Jitendra Singh - DD News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlNDM0l0Yjc2MGZKc2dfM3ZhM3RZTkdudzctTEltNTBieEZrd3R4eHZLbHdFTjdBYUJwd1NZUUNzOFl5MzUtcWQxSC1VSzZVaVEzU0FNZHhuQklkbUdvRl94c0NEWEZ5UkQwX1lRM2o1MzFpaEREdDF3cVktemgtQlk1OTRNNGNXZXpuTDJrNWNFdEdjNE5SSF9QRUFNeGQ0bEZRNkVIUXE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlNDM0l0Yjc2MGZKc2dfM3ZhM3RZTkdudzctTEltNTBieEZrd3R4eHZLbHdFTjdBYUJwd1NZUUNzOFl5MzUtcWQxSC1VSzZVaVEzU0FNZHhuQklkbUdvRl94c0NEWEZ5UkQwX1lRM2o1MzFpaEREdDF3cVktemgtQlk1OTRNNGNXZXpuTDJrNWNFdEdjNE5SSF9QRUFNeGQ0bEZRNkVIUXE?oc=5)
+
+---
+
+### [Obesity rate in Latvia second-highest in EU in 2025 / Article - Latvian Public Service Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUdJTFlVOHh1a3JSWno2UDUzYW5ZN3VmVHNWQ2ZzM1RYYVdVVUJWbm1lRjF5cWZ2LVc2ZWxXT0Y3MTE0cjZYWGNMVTV4THc4OGtmSmtCTWhhR0I0dDRKMmV1Ujd3em5mUXZwbW1VTGJudm5SOU5DRXlocElid0lsb2stWVhuSVA5UXY1RDRuOFN4MHR2cFluMjM5bTNneV96cmRCUFRxRkJfaE1iUTVnX3NNQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Latvian Public Service Media](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUdJTFlVOHh1a3JSWno2UDUzYW5ZN3VmVHNWQ2ZzM1RYYVdVVUJWbm1lRjF5cWZ2LVc2ZWxXT0Y3MTE0cjZYWGNMVTV4THc4OGtmSmtCTWhhR0I0dDRKMmV1Ujd3em5mUXZwbW1VTGJudm5SOU5DRXlocElid0lsb2stWVhuSVA5UXY1RDRuOFN4MHR2cFluMjM5bTNneV96cmRCUFRxRkJfaE1iUTVnX3NNQQ?oc=5)
 
 ---
 
@@ -52,6 +92,56 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUx
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm1UUnItVWdLR3NFemJyUnNuSmh0dVdQeDZSMG5YUlhKeUx6bFFnSGFCMHNYMW1UTW9TeGlZR0hPcjByUVBJUWRJM1ZPZEhmTUsyZVRUU3dqZzVHQmxIa2psUTF1TDRvMFBYcVNiSjdFbE1GMC16Z0toaDZkdFNsVmlMUUE3SUNRQXJUaUFsZ2xuUGVPLUM1ZXZVV3JpNm44cWdfV1ZtelQ?oc=5)
+
+---
+
+### [Medicare Should Treat Obesity - Pacific Research Institute](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FbWxJS1d4bnFLMW5vM3hzeHlHMGxrUzYzczd5THZiNjNYaElpcjlJX1pLbU5rVGtvRndHNUZ0T2I3MEg0UWNiVzRUUVZ3MDVJc0JILTlYWnZmOWNuekxwSzFDUV9fMlg2NUYwRUZJUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Pacific Research Institute](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FbWxJS1d4bnFLMW5vM3hzeHlHMGxrUzYzczd5THZiNjNYaElpcjlJX1pLbU5rVGtvRndHNUZ0T2I3MEg0UWNiVzRUUVZ3MDVJc0JILTlYWnZmOWNuekxwSzFDUV9fMlg2NUYwRUZJUQ?oc=5)
+
+---
+
+### [Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2tfWlNjMWpJX0hwTEtZRGc1b200dEtJY0VIbnR6UmZxcDd4d191aHR2MTc0Yl8xeGVFWDVJUEFwT05iVEdJa2V4OWVzZlVxby00cExUZE1Yb2VERmNWY3NQcThOMHQ5amlHU2RGMWlvQlp1STFxUTg0V194S3k3dg?oc=5)
+
+---
+
+### [Lilly’s obesity drug Foundayo approved in Japan - The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUENwN1h4NFlPRXVvUjN4RWZYOG5qZzZEMnpJN3FhVkRLV25zaVlVa2RUTjZrbS14ZzI4NWVEdGE2SGFtUjMxV0swMnYzaFFoRzcxOENjczRXZnlldjRPQU9FSjBINFA0UWFqVi1WUWI2VFpVbWpkVmk1NkhtNWczRXp4VzVGc20yeUNvX244RjlkeVZT?oc=5)
+
+---
+
+### [Anatara Lifesciences (ASX:ANR): Demonstration Batch Planned for Anti-Obesity Compound](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkdJdWo2Wk5Od0dVQ25CWmZ4TWtCTi0wRmoya2dCaDBFSDVLRXgzVUM2eWpScmpnQlNQdXp3Um43c1Ztdkk3ZEE0emJLcVI0SXhuUFBzRTE0ZjdtSVZyNHV2dEtOTVRBSkl5VXpLUF9kUnotdGlmVXhPMnZyaElZdHMyYlhPQWJNYnRPQjlxVnJBWVlMUndZX1pxVzNVQkJ5M3RTLVEzOGwyMXdiaG1oZ01nOE9pSER0aWoycg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkdJdWo2Wk5Od0dVQ25CWmZ4TWtCTi0wRmoya2dCaDBFSDVLRXgzVUM2eWpScmpnQlNQdXp3Um43c1Ztdkk3ZEE0emJLcVI0SXhuUFBzRTE0ZjdtSVZyNHV2dEtOTVRBSkl5VXpLUF9kUnotdGlmVXhPMnZyaElZdHMyYlhPQWJNYnRPQjlxVnJBWVlMUndZX1pxVzNVQkJ5M3RTLVEzOGwyMXdiaG1oZ01nOE9pSER0aWoycg?oc=5)
+
+---
+
+### [Unhealthy food environment puts children at risk of obesity](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTF9EREpyc2w5ZE12ZUVtOF9DMEhjRV96bGZDZExOLXdPSk4xYkpnUVkxOTBGN1NvTjJmam5QX3UydGdSV3h0dTQwQjFzdW5EZGRFbVlyZDZWV0dCMkdiQm9VM0dibGFBLXR6TS1FOUxRZm9Gb1F1OEUxbHRtVnV4TlhESy16dmhVQjNkTUJqNWtOSDA5UUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Unicef](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTF9EREpyc2w5ZE12ZUVtOF9DMEhjRV96bGZDZExOLXdPSk4xYkpnUVkxOTBGN1NvTjJmam5QX3UydGdSV3h0dTQwQjFzdW5EZGRFbVlyZDZWV0dCMkdiQm9VM0dibGFBLXR6TS1FOUxRZm9Gb1F1OEUxbHRtVnV4TlhESy16dmhVQjNkTUJqNWtOSDA5UUE?oc=5)
 
 ---
 
@@ -442,96 +532,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRX
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMinwJBVV95cUxOTEM3RjlJRllrWWpjMTVuQmJnRmk5S2xyQ09TbFBuM1ZnNW1wbF9xSG55bEJpbEkyc29jRG01Uzc3aVIwN0IzZG9qenQ5WUtRR0oyU09Ud2d0eDRjcmJJd21SV3M0dUJCVjNhaFV5UkZXXzk1MXFmQ1dNWHlkSlZmSm5LMXBxWWd5X2dET1FfWExjcThhb05zenJnaGJUdXpKWGdXNUpVbEFvWTBTb1ZRR3k0QmRaanh6dnEwSUVFb19DbUJjeXVtQzQtT0Zzd29XLTVuVzdZN0ZTRWFyZHVfYUt4R0FINlRxdThoWnNLQTVhQjRPS2JzbFlwdGROY3JISDYxRzZXdVA4N1RLcm1PM1JmNzJqVzNNVVRCWk1ab9IBpAJBVV95cUxNUnJWOU9rMlpkNzNVUDNvY2M1UFNEa1ZFWlJLLV9pSnJySXp4a2NrOFJVc3lYRUVVU1VDeDdMMlJna2cycGYtRUJxOEFvQktYRHZCTXNVT0FTbWZpc3pMX0x6ZjRwRzRPOTNXN2xJeW9RM213QW9CU0VOSTNtbWV1UFRfMlhCUElkelFsRktwS0s2Wm9fZkhmRU5oY3lHN3pDSWhOYXdGTHJKWk1uMkFXOC04bFc3VlhDcWdvZ1pfWDMzM3FaekRxSlgwSXhfMUxIWjZTVW9VM1c3Sk1HVXNRXzE3bEc4Tl9rek9fMVd3enE1c2dvMVAtbmxuUjRlZFp2SzdQUHRJUzZyN3ZTV09adVROOTlQYmtBNkNsTnNHd0FzZGFN?oc=5)
-
----
-
-### [Sweetened drinks not linked to obesity-related cancer in Spain — News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM3lNd0JGaDlYYUVneGt6WHFpdzRTZW9sUXlRU2huWTMtZko2ejZJTXFZUXAyU2hvSTNyZUtRQ1Fuc3hDSTdFT2pBQkxsSFdOVnpkRmV1bFlnOW93Y0ctVEEyMU9yNFdteng4Rnd3bWhNVXRxQUpUUFNXSkNqdVpIYkZmVkE0QTlEX3VidExEeUFlM1dRcERmSjZEZnJ0T1JmS0pzdmtMRlFJWXkyZFUwX0xf?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczdoNFVCM3lNd0JGaDlYYUVneGt6WHFpdzRTZW9sUXlRU2huWTMtZko2ejZJTXFZUXAyU2hvSTNyZUtRQ1Fuc3hDSTdFT2pBQkxsSFdOVnpkRmV1bFlnOW93Y0ctVEEyMU9yNFdteng4Rnd3bWhNVXRxQUpUUFNXSkNqdVpIYkZmVkE0QTlEX3VidExEeUFlM1dRcERmSjZEZnJ0T1JmS0pzdmtMRlFJWXkyZFUwX0xf?oc=5)
-
----
-
-### [Sugary drinks and cancer risk: does the rest of your diet matter?](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEZZS3BETS1QclpKdkxwUFhQUUFuWW9fbjVwaldsZzFqVXZia2RXS051aXJMTUNPR1BYVDBmNTk0M0ZnRFA4c1BZLWpFcVhUN3l0dDVoYTdLWlF0NGxNdTZIVEhSbW1IOE9Pdk1qQWgzWU83bkp5clpVeFZtUnYwZjhzMXdGQWFNYkhWUnR5enNqcS0wQkVDTVY5N2VXYkx3alM1RzY4RlFSaFVLTVB6Ng?oc=5)
-
----
-
-### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
----
-
-### [Diabesity: Busting myths about diabetes and obesity - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3B6Zmt3ZjVGNHh4S1JjQlBHTjRqNHZFaWN4MUx3d2Q4VkFaR2o0Q1M0cjBrSWQtaHBfQ25kdWJ5d3dPRzNIbl9zZVFQRFRlQWpLSzBySW9aUkp1REdWcnl3N2cwQy02UGFrbEpJUDc1amkxdW1QUVA5RjhLWDFuYk9WLU1QdkkzTDFMdlh4MHBicTJzNjJib1Vac9IBnwFBVV95cUxNWjA2MzkwbGtFTnpTMUI4UFl6UzJidjFELV9HdE5jNjE3VXVyX0k4cjA2NDFTbndiWXgtSHZ1eFpfYUNka0pVXzVYUEFqQmo2akxyNEZscUNsMExKSjNiV2ktZFlyMVpoREtxeG44RnBaMUhqUFdJQW1aWGo2MW5uR0szQmd2eEVTV0EzQ0ZoTWxTVWg5d2hGeGl6UXJfNjg?oc=5)
-
----
-
-### [Krystal Biotech stock initiated at Overweight by JPMorgan on Vyjuvek growth](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzBoVHpVRU5UTUstdFd6bFNOMkF2STNFNl9oSnIzYkRMRk1nbm1JaHZJd1pNbHR5ZlVOWEpuTjRtS2xSdTJ5VkVoUU1sNXM4MGpTcjBFelhDWFIwdmF4TDE1a1ljRWdCT0FpNXVmM3UtZ3poUG90eFp3MmN1QU83NlNLNENSc0VnbGFkejFUTVZNbnNaRXVzYU9lUGVfN0JGX2x0TFh6QUREQVUtTkl1V3JKcnlNQkhrVDVDa1hHaUNob1p2bVppVUNSQUZ6MFVv?oc=5)
-
-2026-12-08 <span class="news-indication-tag">overweight</span>
-
-<span class="news-basis">Link: “overweight” → original (approved) indication</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzBoVHpVRU5UTUstdFd6bFNOMkF2STNFNl9oSnIzYkRMRk1nbm1JaHZJd1pNbHR5ZlVOWEpuTjRtS2xSdTJ5VkVoUU1sNXM4MGpTcjBFelhDWFIwdmF4TDE1a1ljRWdCT0FpNXVmM3UtZ3poUG90eFp3MmN1QU83NlNLNENSc0VnbGFkejFUTVZNbnNaRXVzYU9lUGVfN0JGX2x0TFh6QUREQVUtTkl1V3JKcnlNQkhrVDVDa1hHaUNob1p2bVppVUNSQUZ6MFVv?oc=5)
-
----
-
-### [WHO issues guidelines on Type 1 diabetes in adults - Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Medical Buyer](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGV0cGJsTUFPOEQ2SnoteEN1WHVhWFJzVHM1ZDNIU1hvaEozRldQT1NzQU5lN0pHVkd4MGVRVHQ5RWxVZ1A4WDFJOFBwb3I1RVZBcHE0alBLM1duUEV4WUpUc1JuUGFTZjNhZWR6Y0FmdVJXLS15WWRwbjBRMEt6TUM5RUs?oc=5)
-
----
-
-### [What happens to the body’s nutrition when the medicines that control blood sugar also suppress appetite: Experts](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVWF6Z29Ia2lOX2hFUTBoZnJ1bkEwZ2JBTFBlU0tLdUkycUlHeXdiQ1pCWjdnTjZCQ1FvNDA3MEhvSWQ2Yk1VeEpERHZBT0o0dmRiS0pxc1J4cm5fNThIcktMZVpQSjRleTVB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVWF6Z29Ia2lOX2hFUTBoZnJ1bkEwZ2JBTFBlU0tLdUkycUlHeXdiQ1pCWjdnTjZCQ1FvNDA3MEhvSWQ2Yk1VeEpERHZBT0o0dmRiS0pxc1J4cm5fNThIcktMZVpQSjRleTVB?oc=5)
-
----
-
-### [WHO releases first guidelines on Type 1 diabetes in adults - India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJmdFFGbnRPZy1ESU0wSXYzUjd3TVlvODJYTXpvNjZUbmpvYXBaSXMwaGNkSTJaakRzUExtUWF1Z1dxcGZtNzZ1eVRIRnZ6SUgxcUNPbzJEV0JVdlZzSUNYOGgzTXkwNFdERTNrRHhJZkV2UEJqelRjM1hQLVpGRFVRVmRwN201ZGI2TDJzZ0V2NC1taGVMS2ZkR043UQ?oc=5)
-
----
-
-### [WHO issues first guidelines on Type 1 diabetes in adults: What are they, why do they matter - CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkFsTFUwVEx4WG03d3Y5bHpOQVd3bFRvQ195NEVWRkNCdGJkakdUQngxU2FucG0zb3E4SkxRdU9MaE9QR2liSTMzdmh4T1VkUDNNTTNIR0N5R1pBNDNJcEpMOHFuR3l3OWZ5NTBabm1mRXFWRHFlNDliSWU2VEZLOW5lb0hRMndyOFJSd0R3NzNkVU5yVXpPV0stdzlKR0VPbVNYTktaQVNsbkhiZmlzTkxuaWRYdWo5LVJfb1RIcGdzZ1VfVTJnSFNCanNNWkFnS0x0T3d1Q0QyOVdnMS0tY3pn0gHnAUFVX3lxTE5NZzRKTy1sTExSbWc0b2RFN3Zzd25jUGpIbk0ta0xZbi1vN0xGSnFmc2dCMC1XZVpmX3JqTmU1VWU4UEJVc25laUFaTHgwdEhBNEpZdW1hc3BNa21YUHloSTZ3QXNnVkVRMGRhUTBKYXJULWVhZDNZclFwVEVqSmNYa2t0cjl1U0dLaHVOVWZoY1lEbkltZ2tCWHQ3bU5Kby13MFFQdzFIS0IxVENRMF9TaHY4bC1BdFM3UWhiRDdkZW5Jazgxb3otc3pVMFliZjlSQ3diZjRHR2R5Z3c1SVdyNklZZ0pGNA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 45 articles, 4 related drugs."
+description: "Health news about sadness (depression). 46 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>45 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 
@@ -48,6 +48,14 @@ Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFk
 2026-12-24
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+2026-12-24
+
+Source: [UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
 
 ---
 

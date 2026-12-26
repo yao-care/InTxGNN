@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Multimodal Intravenous Rescue Analgesia With Lidocaine, Magnesium Sulfate, and Dexamethasone for Refractory Bone Pain in Multiple Myeloma: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Dexamethasone</span> <span class="news-drug-tag">Lidocaine</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxOY3p1Q29WZU9zaTZPbWxYREdYaG96NjJUSlZKUUhEcE9DMWxFbVhaTElwVGM2bGdKRVZSUTZwTDd6RlRwZzFqakZMS2RLaUNRM2pUbVJ3eGhCOV9LWEt0YTJWa1RjMFg3Sm05VmVkMzBYMG9LWndpcmxNeG03OUxWaGppM3M4THVRQUZHdExtZjhYZEZHZW1ZeUhpWGdHT1E3OUhVcDZIeTY1dXJXZjJ3Q2FuSUlGVVExdHFZdVZ0d2E2YUJvNzlOOFlKU3IzS2F4cTF2dURyYmFTVzRQRmM0bHFLWC16MlFxZEd5MXQtS1VldG56UldLbS1PZDZmTElJZi1sRFhnRGwyTmVDNzRiQ2tXYzJjUUU?oc=5)
+
+---
 
 ### [Northside helps advance CAR T-cell therapy for myeloma - Northside Hospital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNLclJBNDRuOFU2Z1FJakdTRUhXWktpdXkxdWstUW1CNW9mSFV4MlhlZGlWSy14VWlCNy1PZHZEUjBTSVlQYlVudXYzbmNBSjZBVHowZmoxbkdOR2hKMkVfNzQwLTBPNWhhR2VxQ19TV3F3RnZacHdyZzFpb19mOEUtZEN1UnBlT3RxbzRCU3NVZElmQmRNdTdUQXlvTHAyaWppVW5WTGEzYVlZc0d1MzRoRjZaTlYtbVE?oc=5)
 

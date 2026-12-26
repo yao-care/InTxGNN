@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Streptokinase News
@@ -51,7 +51,7 @@ Source: [Taipei Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUlZM
 
 ### [Higher ultraprocessed food intake associated with cardiovascular events, cancer, obesity/overweight, and mortality in meta-analysis of 8.8 million adults. - 2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUxPdFJKaEVqLUxxemstQklJeEVfM25HMEJsVWpLNk1tYXJlMW9RdjE2WDE1NlNWSE1mcXlDYjFvZW9xMmxTVnVTQUsyejZ2b1BpNjdEbmxYY1RJbHZsb0p1STY3Z1lWWU1FTWpMdXFDc2tCM1djazhPM2E3TXZTT09kM29pM0xKVHM4cU5RaGRBVlp3SkMyZVN4LUJteXFYMmRKdWVOSnFSdlhsRzgzUE9xcFVXS0hpeWZheDlyZG13NHZpa0J3YXRDamJWd1VjNi00QW1LSzlpLXVadi1fSDdvQkc2bUhPVzFFelZxQU8yanNMSTNiUzNaUEUxbGlDZjRPQlNIYmR5S3ljZ005bXUweA?oc=5)
 
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">obesity</span>
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -61,9 +61,9 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMikAJBVV95cUx
 
 ### [Statins may reduce risk for atherosclerotic cardiovascular disease, mortality in high-risk young adults - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhfZVVEcEhBSUtKRVp3TzI5OVVHa0RCQ3RXMG1SQUQzN2toSTFRN29BbGhUc1RyaDYzSm1tZW1POVBOellrOVdZclRDQjJ4LUx0eGw2Z3BRRHF4TzRZejJWNF9Sb0djSkkweU1nRjAtMF9BQ1lvMHRnOVpEY0hYM1BDZlpUbWdiTzVzYzZad05BMlVDeWREclQ1bXh3X3I3XzE5Y2F6cEJLbjFwMXFQY0Jpdm9CSl94c1loOXdZandGRi1JaEZoZ2laenhVR3hq?oc=5)
 
-2026-12-24 <span class="news-indication-tag">cardiovascular</span>
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">cardiac disease</span>
 
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “cardiac disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhfZVVEcEhBSUtKRVp3TzI5OVVHa0RCQ3RXMG1SQUQzN2toSTFRN29BbGhUc1RyaDYzSm1tZW1POVBOellrOVdZclRDQjJ4LUx0eGw2Z3BRRHF4TzRZejJWNF9Sb0djSkkweU1nRjAtMF9BQ1lvMHRnOVpEY0hYM1BDZlpUbWdiTzVzYzZad05BMlVDeWREclQ1bXh3X3I3XzE5Y2F6cEJLbjFwMXFQY0Jpdm9CSl94c1loOXdZandGRi1JaEZoZ2laenhVR3hq?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Cycloserine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cycloserine?">
-<strong>Cycloserine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
+<strong>Cycloserine</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Persistent back pain that doesn't go away should raise awareness about spinal tuberculosis in the elderly.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
+
+---
 
 ### [Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2FtQjZpLVZqU1BEd0Z0M0tNTFd4dXdMZnVsS3VWTUdseHlTU05ESG5YdzlNLXF6ZmtSSXllS3lqMXdLX0l4VWp4Vjg5LVlmUFJWaFdaUFZ6TWp1ZDFTZDJrRlg4WUhDZ2tSZzFjeHZpSi1VdkREU1l5U1M3MkttSElQOG9TcUYyT1FiOGxIYnFqWEJZbHUxWVlfYkt0SmFtTU5yODhENA?oc=5)
 

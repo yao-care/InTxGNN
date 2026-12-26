@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftriaxone. 5 predicted indications."
 permalink: /news/ceftriaxone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Ceftriaxone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftriaxone?">
-<strong>Ceftriaxone</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Ceftriaxone</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ceftriaxone with the latest 
 <p><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 
@@ -66,16 +66,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWl
 <span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGhXQkRjX2UzTHpOV21NaWJWVE5JZS1JQThHdHdFZGhPTmx4Ykt2QmotSU0yUmg4NHpDQU5MT041UjRiRGkzaWNGOXlIU0NYYnd6NFI5cUlxQzRDdVE0RkJPc1JFZF9waDhXd3lCeXdWRjJKdm1VRndjVElXc2JZVDU0LVd2enB1Ui1LQUdiMW0xQVFndFl0Rg?oc=5)
-
----
-
-### [Prehospital Antibiotics fail to Reduce Mortality in Suspected Sepsis: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd2NoZGl4LUZiMlpRSWY5dFFrRkJYdlpNQnl1Ty1nUUlwRkdwWW9tbXBlWjBqd1FKOF80eVR6WHMzZmV3TGRSdGluWHBvaGhjZDV0LWNXMWdUQm5YZ1FWRGtmVHltYTlQemtEbE1BLUQ0SVA1ZjBzU2JzTmFXdlpuRU5RdEstX25DRjE1LWtOeW1rQzZCTndRMnF3TGVZbGt2MWlMejQtYUNvWG94YkpLVUdEM3U0TmtETlItRi1KTWd2amVfQXfSAcsBQVVfeXFMTXV1SUpURTZlV3BzN0RHYUs0SlpGOU51NWZ6ZWVjYlNobHgwQ0lNMENNT3BRWTRBS3lobFlkZlF3Qk01WlFBbVgtN0IzWmRnRVo4dUhURnN4T0F5RU1IRGFQTnZxTVhNLWhGZXRMX1R6SVI0TEZjdC1VaWtfUDNCYXF1b0VtQXFlVUpoVFQzODh2ODNXYlo1R29LclZEcVVELVBZVW1MdHJwV2lkaEdLY3dldFNkcGpXRE9tZzlNU2dOLWxXcnVSTWV3bG8?oc=5)
-
-2026-11-26 <span class="news-drug-tag">Ceftriaxone</span>
-
-<span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixgFBVV95cUxQd2NoZGl4LUZiMlpRSWY5dFFrRkJYdlpNQnl1Ty1nUUlwRkdwWW9tbXBlWjBqd1FKOF80eVR6WHMzZmV3TGRSdGluWHBvaGhjZDV0LWNXMWdUQm5YZ1FWRGtmVHltYTlQemtEbE1BLUQ0SVA1ZjBzU2JzTmFXdlpuRU5RdEstX25DRjE1LWtOeW1rQzZCTndRMnF3TGVZbGt2MWlMejQtYUNvWG94YkpLVUdEM3U0TmtETlItRi1KTWd2amVfQXfSAcsBQVVfeXFMTXV1SUpURTZlV3BzN0RHYUs0SlpGOU51NWZ6ZWVjYlNobHgwQ0lNMENNT3BRWTRBS3lobFlkZlF3Qk01WlFBbVgtN0IzWmRnRVo4dUhURnN4T0F5RU1IRGFQTnZxTVhNLWhGZXRMX1R6SVI0TEZjdC1VaWtfUDNCYXF1b0VtQXFlVUpoVFQzODh2ODNXYlo1R29LclZEcVVELVBZVW1MdHJwV2lkaEdLY3dldFNkcGpXRE9tZzlNU2dOLWxXcnVSTWV3bG8?oc=5)
 
 ---
 

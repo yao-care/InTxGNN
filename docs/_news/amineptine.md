@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amineptine. 8 predicted indications."
 permalink: /news/amineptine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Amineptine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Amineptine with the latest h
 
 ## Related News (50)
 
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+---
+
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraines</span>
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Amineptine with the latest h
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
+
+---
+
+### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 
@@ -69,16 +89,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bhaskar English](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnBMck50MEJBcm1reXhxWHItdlhhRGxUaFV2T09oejRpbUlLYjFvdnRfbXBUYlhWbDlRTXRVRWtYNmNwNzRWRGp1TllERDllVTBqc1RtVjVnR1gzRjJxSUwxRmZaNlc5OEdDVzdIMVBjX2NaNTVrUTFSb1VJdV9qVFBhNWd5V3F4UEluR1cwOVFZNmtrWVZFN2JYLVdPWVNyQUk2YXpUaHVxai1FdUlBdVluWFoxV0piZGkzZGRlbXhxcTRld19IeXVIb1pwUE9JaXZN0gHYAUFVX3lxTE1xTUZnNmoxeGV2bjU4NnNWR051TFBkamFBcU5mN2YyZUlYazdFQVk5LW1Zd2hwQndVUmIwYUJkd21ZOVp4dzZ2ZHpkV0kweUhWc3dSeGo2Qy1JLUlhdXN0RFUwTGtyZ3JkdHh5NXNPckQzS2pSbllxZWh1V3lVQ191OFRmTjUwdEcycmlKNF90a2JiMmctLXMwWllNVG44VUpWNFdMbW1rQjk4NkZ5X3h4N3VpQzFkbUthMHVQZERkaktfT2l5SkZ0Zk11X2VhaWh1c3VlZnY3Uw?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd
 <span class="news-basis">Link: “neurosis” → original (approved) indication</span>
 
 Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
-
----
-
-### [Neurosis announce Red Rocks show with Godspeed You! Black Emperor](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
 
 ---
 

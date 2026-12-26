@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Self-Amplifying RNA Therapy Shows Promise in Repairing Heart Damage After Heart Attack - The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
+
+---
 
 ### [Malout girl dies of suspected cardiac arrest in Canada - The Tribune](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYb9IBvwFBVV95cUxQUUpma01vcHJsb2U1WW5NRmdIZFVTdUJENllyQ3lIamRiWm9CQ1RaVndkSk83eWNCeUpfdTlFV0NqMjlvcEVObEZLb0R5UVg1NzctZWtYMXRSM1cwSk1TR2FmUkUyelVQRXFiSlQwWFZnSkxBejd1c29HWFdtUTZHcXdVN0Mwd21oak9ibjYwR21HTGlWUlp5cm5nNjJMXzhCVjRwN01Ec2tJSU5yaUZCbnBJY2hhNTFnVVNiX3dYbw?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
----
-
-### [Stress, smoking, cold triple threats to Kashmir's young hearts, Apollo cardiologist warns - Rising Kashmir](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcS1PTW0tenp4QmF3M25pblJpRzBFamNIUjM1NFNiWUxoaFhxUXg3Uk1Rck9PNDR6ek4tdkJ3UXV1MGw4TWxsV3Fya1FJN3NpVTF5ODY0aGRzdlNxTFVtUlZHRkV5cDJSMURFZ2ZRb3JCX2VLT1loaFdmQ0JtMkhpNTd3T1pnQTdsd2VETjdOZ0Judm5hVG1mNzhuOFh0SmNDUldrMzhoWS02ckUtQXBOWkRMTFNGbkxWUi1obGxveVlHR1Frd250T2ltNnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcS1PTW0tenp4QmF3M25pblJpRzBFamNIUjM1NFNiWUxoaFhxUXg3Uk1Rck9PNDR6ek4tdkJ3UXV1MGw4TWxsV3Fya1FJN3NpVTF5ODY0aGRzdlNxTFVtUlZHRkV5cDJSMURFZ2ZRb3JCX2VLT1loaFdmQ0JtMkhpNTd3T1pnQTdsd2VETjdOZ0Judm5hVG1mNzhuOFh0SmNDUldrMzhoWS02ckUtQXBOWkRMTFNGbkxWUi1obGxveVlHR1Frd250T2ltNnc?oc=5)
 
 ---
 

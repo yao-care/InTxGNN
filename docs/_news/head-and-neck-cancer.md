@@ -3,9 +3,9 @@ layout: default
 title: "oral cancer (head and neck cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about oral cancer (head and neck cancer). 23 articles, 2 related drugs."
+description: "Health news about oral cancer (head and neck cancer). 24 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # oral cancer (head and neck cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about oral cancer (head and neck cancer)?">
-<strong>oral cancer (head and neck cancer)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>oral cancer (head and neck cancer)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “oral cancer” and lis
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Q&A: The challenge of developing oral cancer vaccines - Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
 
 2026-12-24
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
+
+---
+
+### [Easy to miss mouth cancer sign that could save your life - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
+
+2026-12-24
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
 
 ---
 

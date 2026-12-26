@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Mitoxantrone News
@@ -168,6 +168,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakN
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
+
+---
+
+### [Easy to miss mouth cancer sign that could save your life - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mouth cancer</span>
+
+<span class="news-basis">Link: “mouth cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZakRIZHN
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
-
----
-
-### [HER2-Mutant NSCLC: Oral TKI Access and Financial Barriers](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
-
-2026-12-19 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSF9kWXNJYjZfakNkOF9ZYzFuc1RKYnVqd1VzYURkaDJxLWpwbmVKYTJvQm5UR2cxMHhzNkEyUjZRMnZFSFZqcTJnLUliR3JvOHJuYm5LVHBoTVBBUFNHQXNaWnRtX21DUlJfTnFSdFF0b0I5WGQ3WC1UMk1zUTVZZWNyNDd1ay1JRm5KNU5n?oc=5)
 
 ---
 

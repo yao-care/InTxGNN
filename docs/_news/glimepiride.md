@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Glimepiride News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5)
+
+---
+
+### [ADA’s new diabetes guidelines signal shift, but metformin retains place in India - Free Press Kashmir](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEdPTzFTR1FKb1BQdUh1b0lkN0k3VHJUam5uaFJlMEVnNU1uWVl4NU5zYWVnbTlZNmR5cVNIbXdzeDVwbmNkcUN5NTdienBlMmZUQkk2cDI3bDV5dC14QllJWU9XV01sSVlqT210c2lYLXloZFk5RXdvMkdhNjN0cTA3V1Q5RlNMUVVwZFU1MlBhR20xVFpwYlhrbzkzb1dwLWtkMUJaS1lqZVlXR2pEcHByWEtzdjZfV3B1N9IBwgFBVV95cUxPVE5SZmJrOGgzdG5heEFEeFhZZV9NN2xmaUVkcEhjdzhVeDduN0VFNmotdzFDUGRBVWs3QXJETWFHVnlVbTkweHB6c1duWVI5dnV4X0VLcmhUNlo2QjQ2NmZQa3lBOGctZ2lhS0FyTG5LTHUzZlRibmNabkdKSmRRSDQ4TW5hZXNGdnBhWEcyVWFEMEZyOXFaSG1GSkF5MEw4emZDb2J0VnBCV0RfbEVTMEhuT3JxTEQ0Z3ZTXzNLZS1oQQ?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Free Press Kashmir](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEdPTzFTR1FKb1BQdUh1b0lkN0k3VHJUam5uaFJlMEVnNU1uWVl4NU5zYWVnbTlZNmR5cVNIbXdzeDVwbmNkcUN5NTdienBlMmZUQkk2cDI3bDV5dC14QllJWU9XV01sSVlqT210c2lYLXloZFk5RXdvMkdhNjN0cTA3V1Q5RlNMUVVwZFU1MlBhR20xVFpwYlhrbzkzb1dwLWtkMUJaS1lqZVlXR2pEcHByWEtzdjZfV3B1N9IBwgFBVV95cUxPVE5SZmJrOGgzdG5heEFEeFhZZV9NN2xmaUVkcEhjdzhVeDduN0VFNmotdzFDUGRBVWs3QXJETWFHVnlVbTkweHB6c1duWVI5dnV4X0VLcmhUNlo2QjQ2NmZQa3lBOGctZ2lhS0FyTG5LTHUzZlRibmNabkdKSmRRSDQ4TW5hZXNGdnBhWEcyVWFEMEZyOXFaSG1GSkF5MEw4emZDb2J0VnBCV0RfbEVTMEhuT3JxTEQ0Z3ZTXzNLZS1oQQ?oc=5)
 
 ---
 
@@ -180,6 +190,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
+
+---
+
+### [Clinical Insights Into Diabetes and Obstructive Airway Diseases: Exploring the Overlap](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2p2YkU4cXV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxNY3BpZlVPMEVXNDU3MTNRR3M3Sm1vdHBWckRfY2FfMUpqXzFtQWp1ekkxczNlWGk1REx0dEZIQ0hMU0VxeHNiNGIxazAzbmFzNnUzSU93XzdfTUpKLWRZTExCOUhkenJqYjVsRnNDTFowLTYzUVFaZFlpaG1NLVd0VThSMTBCVWdFenBvUlk1NzMtT3pWYjJyWXRzV29HODNxY1RBdWpSa2ZONkE0bHFONlpjVndXWWFpdEdaaTFsQmM1cWFfVF9SSWluVk9MbmhhSEN1SThpeWNzQjh5X1ZUOWlwQlVaZmlZenYwWEtyVHV5QnFFNlliWXpXNmlpcnVPMC1MSk43enBkWVRCSTV3cUdMbGswSzRGUkE?oc=5)
-
----
-
-### [Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBYYjJHQ3F2VHY2b0Z0bDJHMm1RYkhXTlZWaGhGQTFHU2Vibm42ZXFLNFB5V0xEa0NQUnUxY0xLd2o5NXAzTV9xdWFDNElJQmJaVkFZOENaMl8yakEwejZadGdkSDNxUTNvMmtneFQwNGJMZWNtOVVEWlBsUFREZ1hBOUxUM2kwMW1sckxtNk15RlltUzNGRDVUSTM1NXREQWJ1UkJCdldFZEVnVW9kVmlLVUMyOGhudE5OOW1pa0FINWJrdFhKejlYNA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBYYjJHQ3F2VHY2b0Z0bDJHMm1RYkhXTlZWaGhGQTFHU2Vibm42ZXFLNFB5V0xEa0NQUnUxY0xLd2o5NXAzTV9xdWFDNElJQmJaVkFZOENaMl8yakEwejZadGdkSDNxUTNvMmtneFQwNGJMZWNtOVVEWlBsUFREZ1hBOUxUM2kwMW1sckxtNk15RlltUzNGRDVUSTM1NXREQWJ1UkJCdldFZEVnVW9kVmlLVUMyOGhudE5OOW1pa0FINWJrdFhKejlYNA?oc=5)
-
----
-
-### [An afternoon of mahjong funds diabetes research - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3Q3d3NrTU90aUpqNTFRLXVpZFo3WW53UmVIZ2lkWElGV0xpcnZtT1hXa0o1cTdYTE5LM1AtWFZmZnJVd1M2a0hCSHZWT0lPTWR3WmR0ZUtlZnp3Y19FR1pGMmp6UzdIMXhKekEybkxIZFluSWRUSnFvMjd3TnpNcmxSSWczQklNS2tkeDBnX0txNzJpMDEwaGtJOTFudE5QZnp1MWNnT0jSAbABQVVfeXFMTy1ZTEtQSUJyNEFMTEF3YmUwQTFaVmhwZVN4UmJiRUplMndCcWktQXZmVUFiaVdlV3ZFY2RsS3ZWSFhsQ2pFNTE4c0RsUFB4Y0NBZEF6cGJLZFVoN1M0SXU5c1gzSXZSNUEtTV9SUzVUNzE5T1hlWVlmSW1uLWhJeDJCQ09MRGxib0RMX0JqV1ZaUGRMUzZJZHRhT19EV25JNjczLTYwdExIMUExQW1tT20?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3Q3d3NrTU90aUpqNTFRLXVpZFo3WW53UmVIZ2lkWElGV0xpcnZtT1hXa0o1cTdYTE5LM1AtWFZmZnJVd1M2a0hCSHZWT0lPTWR3WmR0ZUtlZnp3Y19FR1pGMmp6UzdIMXhKekEybkxIZFluSWRUSnFvMjd3TnpNcmxSSWczQklNS2tkeDBnX0txNzJpMDEwaGtJOTFudE5QZnp1MWNnT0jSAbABQVVfeXFMTy1ZTEtQSUJyNEFMTEF3YmUwQTFaVmhwZVN4UmJiRUplMndCcWktQXZmVUFiaVdlV3ZFY2RsS3ZWSFhsQ2pFNTE4c0RsUFB4Y0NBZEF6cGJLZFVoN1M0SXU5c1gzSXZSNUEtTV9SUzVUNzE5T1hlWVlmSW1uLWhJeDJCQ09MRGxib0RMX0JqV1ZaUGRMUzZJZHRhT19EV25JNjczLTYwdExIMUExQW1tT20?oc=5)
 
 ---
 

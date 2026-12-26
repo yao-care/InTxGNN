@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>44 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>45 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Liver cancer prevention must look beyond viral infections](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
 
@@ -65,6 +65,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMn
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWNGZDNQN1dQc1l5eUdoYWE5NjF4V3dWeWJ1UEZZRXR1U1BsdjVqLUNPSlBISUxEVFBNT1JOTkI3NmU3Qlg2U2lnaDFUVUxveHpoQUF1V185MnlYTzdjc3VpLUczS1BuSkhKdlo5aC1aZjdmeXRVRFFacWw2TXdHei1pSDNKVEVuZ1FXZUVvN0J3UdIBlwFBVV95cUxNUXJqdG5yXzlCZDd0bWxqU19zTVhvbjFocUpBejBNZTA1VFo0Z0ZFZ3FVeUJvQjFyTHRtN0N0SEFRY2xXZjl0SkFxdWJVNzBBemt5Y3ZjZEc3aXpDdDR3ZGVtSXpiWFBvOHNFaTNTekw4d1MyU2p0RnFORm56UnJya0MwNXBaM213UklWWWVWQTNZSFNNZEhn?oc=5)
+
+---
+
+### [Easy to miss mouth cancer sign that could save your life - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mouth cancer</span>
+
+<span class="news-basis">Link: “mouth cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
 
 ---
 

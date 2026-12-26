@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotalol. 6 predicted indications."
 permalink: /news/sotalol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Sotalol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>20 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Scientists find a surprisingly effective way to reduce irregular heartbeats - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
+
+---
 
 ### [Aster Prime Hospital Neuro Spine Surgeon Advises Caution And Take Necessary Precautions During Winter - Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
 

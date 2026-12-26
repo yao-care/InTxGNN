@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [FDA authorizes 2 tests to screen urine for xylazine - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQelZrNlA5V3pDMkQ1WUlQbExwWDU4cjdlelo3QVY4TGw3OHVlYTROZnVyR2VVWWhJNF9UaGt0UzZKTkYxTDhQZDdPcjB3MDF0Y1hUUnVYazhUMG5kaUZyN1N5MjMtZE13UURyUXFnRnFoR3dKVFlvOTZYMVk1amNaaEVyWUlIUEU?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Fentanyl</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQelZrNlA5V3pDMkQ1WUlQbExwWDU4cjdlelo3QVY4TGw3OHVlYTROZnVyR2VVWWhJNF9UaGt0UzZKTkYxTDhQZDdPcjB3MDF0Y1hUUnVYazhUMG5kaUZyN1N5MjMtZE13UURyUXFnRnFoR3dKVFlvOTZYMVk1amNaaEVyWUlIUEU?oc=5)
+
+---
 
 ### [Lake Superior task force arrests 4 in fentanyl investigation - Duluth News Tribune](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQllORzlCel9aZUFScXJNbFZ3SENtSUFKdVNlU21xVWhhWURYNXZPWHZYSUZwWjZPZ0RlWlFtd0RBbDdaUzRsYTVTOHRxNnV0RGljQnlNdS1pVFE3cVM0WmpnSFlkVlEwcnpiZWhZM1VOWWduZzQtVHBCYmpYOWRPSVJaVmJ6WDdkQzJsVmc2dmlzSlFpWi0xNUlHdmpvMzRNb2VqQ1d3VXA?oc=5)
 

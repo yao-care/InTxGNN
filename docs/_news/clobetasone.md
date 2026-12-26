@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Clobetasone News
@@ -84,6 +84,16 @@ Source: [FinanceFeeds](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdm9D
 
 ---
 
+### [Expert Consensus Suggests ACTH May Reduce Steroid Use in Children with Frequently Relapsing Nephrotic Syndrome - citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
+
+---
+
 ### [A Presumptive RDD Diagnosis Preceded T-Cell Lymphoma Recognition](https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXV2YnhhWDV6b3E4NURYeUF4U3Raemg3NTBpWV83eURBc1g0LWJsaHQ5a20tdnhEQm5xLW5CWTFvUXpyMjFnTlJzUklzblkyUjRBUFJZdEJ4SURPd3pmenM4QlliT2dubHAwemFIczA0RlBlUU9hdVdRS3k1MU9CZkJYTldTbzkxSDIyeTZrYVVGSjg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">lymphoma</span>
@@ -101,6 +111,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
+
+---
+
+### [ACTH may help reduce steroid use in children with frequently relapsing nephrotic syndrome](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnZQd3JzaXluRnNfcWNKT2pjZm5FbHVJNjY5cUdQcXB6cDBmbWJEdnNRbXNCN2hjUUtjYmNxaHBkcTl3b09KSk1QYmgzY1B0UUFHazk0QjZ0RHpIV2NFWHdNSGdnUjlpZWdqNlhJWXAxWXBzZUVhU0tLNXd0NmZCRUE0MHZRb09RTGhNVDFaLXNnWklWdHZzelJYMGdlQmZPRGZiSVRSeklBVUVjNldQeDByUFV6ZmUyYjlnQlBmeTlidDA4Z2NPUWR2OVFEVkc2dVI3ak5YbTNsOVU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [24-7PressRelease.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnZQd3JzaXluRnNfcWNKT2pjZm5FbHVJNjY5cUdQcXB6cDBmbWJEdnNRbXNCN2hjUUtjYmNxaHBkcTl3b09KSk1QYmgzY1B0UUFHazk0QjZ0RHpIV2NFWHdNSGdnUjlpZWdqNlhJWXAxWXBzZUVhU0tLNXd0NmZCRUE0MHZRb09RTGhNVDFaLXNnWklWdHZzelJYMGdlQmZPRGZiSVRSeklBVUVjNldQeDByUFV6ZmUyYjlnQlBmeTlidDA4Z2NPUWR2OVFEVkc2dVI3ak5YbTNsOVU?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
-
----
-
-### [Miguel Bronchud on Chemotherapy-Free Treatment for Newly Diagnosed Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
-
----
-
-### [Clémentine Sarkozy, MD, PhD, on High-Risk Mantle Cell Lymphoma: Glofitamab-Based Regimens - The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
-
-2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHgyNEwybmVZVnA3SzF4M3hRTEp2WllGZlJUX2xod3dScE92a2psNWlhbzR1MTY4Vm80RXdzTGpiR0puWmtLaDR5bkZBMGRNSUt4c1l0Um1PeUFrMFpGTFB4NXJ0dU1QNW52eGxGVHFqeGFGZUtfbmtpYWdnWjJkWEFGUFhHd3J6dUlTTXdzS0QweGFCMEZvbTNHaGtHSUxIamhLb2l5TFR3a0hoYThUcUdHRTkyMGxyY291Ug?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Reboxetine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 
 ## Related News (50)
 
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+---
+
 ### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">depression</span>
@@ -61,9 +71,19 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC
 
 ---
 
+### [Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+---
+
 ### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
 
-2026-12-23 <span class="news-indication-tag">neurosis</span>
+2026-12-24 <span class="news-indication-tag">neurosis</span>
 
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
@@ -518,26 +538,6 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19q
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Rediff.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmpDTTEtNDdHNndWS29MNkZjYTZmRVpXaWVPVWpORjgzVDNlV0V3MDh4Yk5Va3VVaTFHSGFpZ295R0xEMjh4eGx3YVZWR09EZkV6Y0pMSWdUR2NadDlrY0Zhc1pyUjVZLTlrOU5LTkVpaG9YVnVpSkY2S0FQMk92bmhtT3hiQ2oyaDVCZVlMcVlIZnFheUE3UlByV2R6a3VXV25RWnV4ejhjd9IBrwFBVV95cUxOZGx0MG5oS1cyenV1Qk1RTFFIYWtJS0dDRzRHQmNVUHNiQ2hMdTZlVUNsYWdMaUppbi1jNGZQbGxDMTh6endzT1U3U1A0aUIwcGtOUjR3dHZSeUNWOV9pU083dHdORXNTYk9HQi1lczV4TTNaZjduRl9KZVF3OVhHUlRRSk12X3pDdnpXV3JNbFhUZEtUVWtfTXBHZzF0U0JMdEtIeWFjN201UWJUZUdj?oc=5)
-
----
-
-### [Common Personality Trait Linked to a Higher Risk of Depression and Anxiety, Say Scientists](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaEh4RFNKM19hS0RqaEZkX1lPRGNyT1RZTEhjejV3aHd6RmVZeUd0eWpGZWZNanJkU3ktb21QaDhsMV94UTdJbS12NkVaZGtJYUJzTlktUjBRVFZDT1BibGxuZUE5aVhFQ24wR0lmRjJWUEszUEJPZnM2ZmgtZmNQa3Ruekx5a25iVnc?oc=5)
-
----
-
-### [Schools Urged To Identify Early Signs Of Childhood Depression - Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxa9IBywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxaw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxa9IBywFBVV95cUxOWTdCdGFVZVFPLTJyOVg2ZDVTLTNGVnhBSlJ5RnhBN3Y3OUZfb0N3YW4wWGV5dG9sZ2pBU1lJRnA3RXdjS1plZ2xKMUd5QkprU1c4dVI3bzlOYmJOUG5LT3NuQUlfZXNKY3J6b1ozdHVMUGlMUXJ2Y2hOeGo3SUpHNFBUdFh3V1J2SmJCdG1wYkgzLWtBV2JBdTVhdi05X25hVjR4WEx3LUFhX0puOHlUZHZFOHl3dVZiQ3N0aVZjQm5NZlFKQkxrRXdxaw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "sciatica (sciatic neuropathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sciatica (sciatic neuropathy). 2 articles, 3 related drugs."
+description: "Health news about sciatica (sciatic neuropathy). 3 articles, 3 related drugs."
 permalink: /news/sciatic-neuropathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # sciatica (sciatic neuropathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about sciatica (sciatic neuropathy)?">
-<strong>sciatica (sciatic neuropathy)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>sciatica (sciatic neuropathy)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “sciatica” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [sciatica erectile dysfunction reddit: Navigating the Supplement Noise - View H4LpqBeMg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+2026-12-25
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNno5TDlCNEVzNWNOYXpwNGdRMUdmOFhMZnJlYmRnLU10X1JBdmtmaWdGeHlSZkJBWmQ1QkFPdzBkdGZVellwUXNJb2RZZlBOVGZmcmZXdFhreDRQRDV1SllqYlk0OE1NdFhfQmQ5bzBlemVyenNFLXViQW45ODZ4Sk5USkVOZVVQZmtFdF9rMWZ1Q093bzBv?oc=5)
+
+---
 
 ### [64-year-old woman with sciatica back pain at Fifth Street, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnVHQTlvbVdaVjJIajFqNHdaVUp3aWpua2VSUl9mSkZSV0NmWkl1MTB4RHVuY21vclBJMmwzMTBlUFdwdzZqRjF2M1R6LXNsTmxKU0lMR3ZrTW13UWJMN0V1UTJMeFFQWkI2WjBMcXVFZWlUV0FEUnZRaGdpc0NzYlV2MkZvOHpFNHR5b1kwSzJndDdPNkdseGV2WGVOcTZMSzI4dERaSlltM25kSGFaaWpPcERMck5HcklidEY4SVhneFQ2Ym1QQUhR?oc=5)
 
