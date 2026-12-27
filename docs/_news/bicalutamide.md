@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 
 ## Related News (50)
 
+### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
+
+---
+
+### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
+
+---
+
 ### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -61,6 +81,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTF
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
+
+---
+
+### [Thieves create havoc at Shiv Mahapuran Katha in Vadodara: Couple targeted at Leprosy Ground; ₹70,000 gold c... - Bhaskar English](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjNic0VmZnBsQTNNSlBwNTVBNkc4WEtPUFNUUXBiaVV5THdwSktrY0VSVVR4ODIwVkd1Z2VlZEJlUjI3dzVrV0pMdEo1WElxVnM4SWlhbHQyamFCTFRHZFF5SHBXNkF4djJvTTItR1A2N2RQeDhPdmkwTEhWb1Y1S2x4ZFZZdWtxbzRnNFM5Q1RWcEpXbHNoNTA0NUhLQVYtX1M1WU5MdDkxeU5aYWVEWDVRWF90eVVQQmo3VGFIMnJJSHJBRHdsZnVjcXBSOVZwOWFZUdIB2gFBVV95cUxOOXN2VnRtUUJudXdRMElzSzFTSjhWYl9hQkRGVDJRMzExczBBYUk0NFFlRHJnYlp2YllkZy1ST25WRW92WUFHS01aMU5Rc29RU0dzWUxRYm5qeXc1NmpueHV2ZkZhbml0cEZpTTlXYm9PR0VIZ2ZUY1dRT2taT3I5dFR4T1FTR092VF9lNHVaX1EtZHYtcEdaNUJ6a3JwQlhSRDZFbmQxcTRWSGdnQTQ3akZHY2pLYnh5bFJJckFwWXRfQVB0bE94R3BPanJYV0JwQ3k4cHlFWjFLQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjNic0VmZnBsQTNNSlBwNTVBNkc4WEtPUFNUUXBiaVV5THdwSktrY0VSVVR4ODIwVkd1Z2VlZEJlUjI3dzVrV0pMdEo1WElxVnM4SWlhbHQyamFCTFRHZFF5SHBXNkF4djJvTTItR1A2N2RQeDhPdmkwTEhWb1Y1S2x4ZFZZdWtxbzRnNFM5Q1RWcEpXbHNoNTA0NUhLQVYtX1M1WU5MdDkxeU5aYWVEWDVRWF90eVVQQmo3VGFIMnJJSHJBRHdsZnVjcXBSOVZwOWFZUdIB2gFBVV95cUxOOXN2VnRtUUJudXdRMElzSzFTSjhWYl9hQkRGVDJRMzExczBBYUk0NFFlRHJnYlp2YllkZy1ST25WRW92WUFHS01aMU5Rc29RU0dzWUxRYm5qeXc1NmpueHV2ZkZhbml0cEZpTTlXYm9PR0VIZ2ZUY1dRT2taT3I5dFR4T1FTR092VF9lNHVaX1EtZHYtcEdaNUJ6a3JwQlhSRDZFbmQxcTRWSGdnQTQ3akZHY2pLYnh5bFJJckFwWXRfQVB0bE94R3BPanJYV0JwQ3k4cHlFWjFLQQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2Rmc1FS
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWNWVXY1MzRCVUlXWlFDVXdEZzNJVWE1akFVSE5yR3E1M09IZkdDNi1OT0tfUzE1MkRGdUl1OUhNaUFqelRHZVZ4ejJVUGNzZFR6WVlzdlNzZnlxUEVIWVROVDZSZFI4NVFWekZHZGFFSHFFYTlUM2VvSVRCRGl2WDllSks5OTFEUE9ybkFUM3c4d1A2TlBvUkYxMU9IbURnVlpsdDBWNHhiZ29FMnZ6TUx5RENDTDFnblpMZFJCREFqSDVPa0p6eWVCWWtmNDlzaHctb2Y4T3J6N3ZlWHc?oc=5)
-
----
-
-### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
----
-
-### [Could TILs Help Reduce Chemotherapy in Early Triple-Negative Breast Cancer? - MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BVUhlTVpfb1JXX3R4UHBkWkFMVkpNUUh6SVpJYW9MZmc5Y3NuOUM4Z3RpcWVLS3JaQ0ItUVh1Vmw3VXZDTHB3SWhkV0NXZjZKQ2NUNTNlTlpTZEdMVDg2Z3kwSXAtLXRLS2tET1I3OUNlcU5oMjN3?oc=5)
-
----
-
-### [Tumour Size Helps Estimate Rare High Nodal Burden in Early Breast Cancer](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNYldlVW9TdTRucldpR2F1ZVZiVC1GVWMyS2Y5aUIydlk3emcxSXd4UklGS3doZVREV1VlanFvTU5ZMG1mM0JnR212MTJXTklZWHlKM1p2YVhlZndFLTdxQ2ZFSTYzbXBvdWZZZzBrWWs2T2d2WG5jNW42MGhBaFVsbDViUTlhRWhvc1Z4Q2V1U2thMU1ObHA5UlhvX2x5Zw?oc=5)
 
 ---
 

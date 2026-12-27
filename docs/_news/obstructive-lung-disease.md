@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 10 articles, 2 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 9 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # chronic obstructive pulmonary disease (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
 
@@ -102,14 +102,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERk
 2026-11-28
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5)
-
----
-
-### [Pericapsular Nerve Block for Proximal Humerus Surgery in a Patient With Severe Kyphoscoliosis and Chronic Obstructive Pulmonary Disease: A Case Report](https://news.google.com/rss/articles/CBMilwJBVV95cUxPVzRnWGlaLXBjM2swV1Y2aXBkYVlDcGtRRERwSTlYZzE1cFVUUmtuS1JMbExQUDlLcVpIVmVxNG53RWJOOG9nWm9IRzl1Q3JlUlNER1VuOHIyY1lDQzZFeXo2eWNtclhxS1dmV0QtUElPbEJzeEs4RDBTb2VsSVNodTJqNUJqeUIwNnA1YW1wcjVxMnFldC16czFDZjZVeHNkRGNIYndXZlJ6YTFRcnRmeEhBNzlTb1F4OWphRy0tQkcyTmdaQXIwblRHN1kyWk5qcTVmZmhsQ3Zrdm1jNlhCU3dVUHdBTE52TklEWGZ5MkRwcXA5Z3c0NUh4ZzRMWVBCcnd5cjhOXzVRUGRWbEphQmxKNTFaOTQ?oc=5)
-
-2026-11-27
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxPVzRnWGlaLXBjM2swV1Y2aXBkYVlDcGtRRERwSTlYZzE1cFVUUmtuS1JMbExQUDlLcVpIVmVxNG53RWJOOG9nWm9IRzl1Q3JlUlNER1VuOHIyY1lDQzZFeXo2eWNtclhxS1dmV0QtUElPbEJzeEs4RDBTb2VsSVNodTJqNUJqeUIwNnA1YW1wcjVxMnFldC16czFDZjZVeHNkRGNIYndXZlJ6YTFRcnRmeEhBNzlTb1F4OWphRy0tQkcyTmdaQXIwblRHN1kyWk5qcTVmZmhsQ3Zrdm1jNlhCU3dVUHdBTE52TklEWGZ5MkRwcXA5Z3c0NUh4ZzRMWVBCcnd5cjhOXzVRUGRWbEphQmxKNTFaOTQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Quinidine News
@@ -35,13 +35,83 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [Bhutan Achieves Malaria-Free Status - Pratidin Time](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZXcTJicEtmRlRwTTdBc3hhdFFvbzJySWt2ZFJ0WmQtOWtPN2l1MEptT3JOUTFVNWJHdE12X0ItRXpHZDFKSVo0TnJhUVRfRWx3eXRFUmIteDhsZ1QzYkJRY0ZZWDFteTZCbE5OcXJMa0dxNlQzTDhSdG1oLTQ2cGhoVWI1Z3FWY3RpUWxpSTBVSmtNSTRxWTQxeGjSAZwBQVVfeXFMT2NmV3EyYnBLZkZUcE03QXN4YXRRb28ycklrdmRSdFpkLTlrTzdpdTBKbU9yTlExVTViR3RNdl9CLUV6R2QxSklaNE5yYVFUX0Vsd3l0RVJiLXg4bGdUM2JCUWNGWVgxbXk2QmxOTnFyTGtHcTZUM0w4UnRtaC00NnBoaFViNWdxVmN0aVFsaUkwVUprTUk0cVk0MXho?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Pratidin Time](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZXcTJicEtmRlRwTTdBc3hhdFFvbzJySWt2ZFJ0WmQtOWtPN2l1MEptT3JOUTFVNWJHdE12X0ItRXpHZDFKSVo0TnJhUVRfRWx3eXRFUmIteDhsZ1QzYkJRY0ZZWDFteTZCbE5OcXJMa0dxNlQzTDhSdG1oLTQ2cGhoVWI1Z3FWY3RpUWxpSTBVSmtNSTRxWTQxeGjSAZwBQVVfeXFMT2NmV3EyYnBLZkZUcE03QXN4YXRRb28ycklrdmRSdFpkLTlrTzdpdTBKbU9yTlExVTViR3RNdl9CLUV6R2QxSklaNE5yYVFUX0Vsd3l0RVJiLXg4bGdUM2JCUWNGWVgxbXk2QmxOTnFyTGtHcTZUM0w4UnRtaC00NnBoaFViNWdxVmN0aVFsaUkwVUprTUk0cVk0MXho?oc=5)
+
+---
+
+### [SADC launches R182m plan to stop resistant malaria](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU51Y3RselpOZ3ViQ0liZV9FN3B0STZ2OTZORlhKb1ExN1Nma2JDdW1McUdyc3BQUWpIdVJXNHo0alZLRUpncVFDbzhpaDJ6MElqWXVtU0RLY2RYNlVPekNJczBpR3ZuQk8teUZrX0ZvdGhNRzVzeE55LWY1S2VQeVJONkp6QVFlM2RaZHBIQm9fSkQ1emxfOGFCT2wyWlU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU51Y3RselpOZ3ViQ0liZV9FN3B0STZ2OTZORlhKb1ExN1Nma2JDdW1McUdyc3BQUWpIdVJXNHo0alZLRUpncVFDbzhpaDJ6MElqWXVtU0RLY2RYNlVPekNJczBpR3ZuQk8teUZrX0ZvdGhNRzVzeE55LWY1S2VQeVJONkp6QVFlM2RaZHBIQm9fSkQ1emxfOGFCT2wyWlU?oc=5)
+
+---
+
+### [Edo Records 154% Increase In Malaria Prevention Treatment For Pregnant Women – AYGF - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZtV1Q3R0h6MkRObWVWRW5XR0FhRlVZMlRLRWhkTmxwbmVybFNkVkxRZHVETEk2SG1pblNKeFVxYzg3TlNhNnFvSnRUTkdqVDM4LW9XWTIwdnZTSGk4ZTh0UmlpV1pIUUF6QnJXLTB2anRvY0tPenJscEduWGVuN0NtZUYxN1RYSWdsZ3VaeTZYTkVRSTI1ZTBuMFRsbDFHQ1dQcWln?oc=5)
+
+---
+
+### [Africa Accounts for 95% of Global Malaria Deaths as Progress Stalls, WHO Finds - Garowe Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Garowe Online](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZl9CWEpWbU1lRldvbjRCM2dVUU5HR2haVDRMWUhHU3ZmMENKOVA4TTR0VUNqN3d3WWRQdXpEbnM5VlhOQjdNMlprNmJqQmhvUlhiQ3Y4ZEtoQXFzS3FMQnhHVDhMRVVYZmtJb0pKeWZOTE9obVRta1NlMC0tLWp3a3RFU0t0TzA0T0NzalNDOEdRM2tncHBfdDhxckVxY0FJZGtheW5BUFE4UDVtWUhlZU5KY2Y2aWJfalFzU24yT1d5aEVTRG1VMQ?oc=5)
+
+---
+
+### [Why do 59% of malaria-aware respondents in West Garo Hills think the disease spreads person to person? - Hub News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnp4YmE4ZFlCRXBqQTl4eU45NlJoanRTQ3g0ZW9GQ1h0M0ZLQWJINUxIUWZQNXBOMmh5aUVjMjFEVS1melRMY29IZlJFd0ViYXlBblN3TkJsWVBuck5UNVA3WldsN0d2c1BxZkltZWxCXzB4REtEdzJmTWVkNWl0WkpfOU5SclI0Y1NUMmdoSm1jemNWRVpQd3YycW4wUHNXdkpqOFJOMmQ0RzdVQk9PN1g2bk1QODctV1BuWV9aWGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Hub News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnp4YmE4ZFlCRXBqQTl4eU45NlJoanRTQ3g0ZW9GQ1h0M0ZLQWJINUxIUWZQNXBOMmh5aUVjMjFEVS1melRMY29IZlJFd0ViYXlBblN3TkJsWVBuck5UNVA3WldsN0d2c1BxZkltZWxCXzB4REtEdzJmTWVkNWl0WkpfOU5SclI0Y1NUMmdoSm1jemNWRVpQd3YycW4wUHNXdkpqOFJOMmQ0RzdVQk9PN1g2bk1QODctV1BuWV9aWGc?oc=5)
+
+---
+
+### [Ayo Maff – Malaria Ft. Zinoleesky (Lyrics)](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Tunesloaded](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+---
+
+### [Why We Need Long-Acting Injectables To Fight Malaria - Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWk9yY3ZYazZOOWh1VVNfRkJ4Tk53a0RZN0Y0VUlQa3pVV1kycUpHb0RjTEFTS2VIT0ZudDFHZnJwRkRvYm1lVnFTdE43dUFPdGUtbmxxaklhcUw3RllnQ2I1QmExTG12WlpVNlJqMmd0MUZVSUx2RDdlelhOYzhtVFNKX3lnLVd5YlJFYlR3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWk9yY3ZYazZOOWh1VVNfRkJ4Tk53a0RZN0Y0VUlQa3pVV1kycUpHb0RjTEFTS2VIT0ZudDFHZnJwRkRvYm1lVnFTdE43dUFPdGUtbmxxaklhcUw3RllnQ2I1QmExTG12WlpVNlJqMmd0MUZVSUx2RDdlelhOYzhtVFNKX3lnLVd5YlJFYlR3?oc=5)
+
+---
+
 ### [Malaria in Africa: children continue to bear the brunt, doctor tells RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5)
 
 2026-12-26 <span class="news-indication-tag">malaria</span>
 
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
-Source: [RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5)
+Source: [RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5) · [inkl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWpvaHpwN2EyMmVzUmRVU09oTUc2NWJmTC15WnE2WElKTS00ekNVT0NQRTk2UWpwTlcxa2VSUWN2cXF3NjZMcXpITzdIa3BNWmNmbzYtQUlCc2VvRjN6Y0FhdDl1cFdjQWQwSkpsVF9GTGRmeTdfR0xpTS1uYWlTT19RRnU4SWw2bndDN1AxRGUyQ0ZTV1h6bFJyZ3c?oc=5)
 
 ---
 
@@ -462,76 +532,6 @@ Source: [Africa Check](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVp5
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [The European Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SVjJDWmpvTDgzbUNHd1lvTGlKTVRpaGF0ckpHaUs0N2xtYmhLNjVJLUVXcmFlVUFDYlpfZF9jMTJYZTdmbzBKVnRvcFpETzhkOWFGb3pkdHpCRlFoX19OX2JpVDZmWVVJbDE0T3ctTUR5cmRxZkt0dHhYMEg?oc=5)
-
----
-
-### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
-
----
-
-### [WHO declares Bhutan as malaria-free - Medical Buyer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BemZMRWViV0E1dXE2NHExbkFJaTVIRDdkRnpWVUpURW5tQ2RJbVpza3ZwVnRPZnBvM2Jwb0ZSUFFua2FDVGVKbDZkZXRqb2plRE9iTkJRUkpUcXlJUWV4QVpyOUFkQVJHU3ZxRWt0eXY?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Medical Buyer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BemZMRWViV0E1dXE2NHExbkFJaTVIRDdkRnpWVUpURW5tQ2RJbVpza3ZwVnRPZnBvM2Jwb0ZSUFFua2FDVGVKbDZkZXRqb2plRE9iTkJRUkpUcXlJUWV4QVpyOUFkQVJHU3ZxRWt0eXY?oc=5)
-
----
-
-### [WHO certifies Bhutan as malaria-free after six decades of sustained efforts | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDdEY21IT2R3RENGeWlvR3M4Z2plSXh3dlVRajF3UHJDdWgwb3dxSkh4VEUwRDh1Zk5ydUNDODZvVFAyT19CYmtGUWlCTGlqTHNWWXoxU1RkbkFycDh0Sk5FOGdQVUFNR0VQcnFXaUtSb0F3TEo1WDluaWxwY01lM3lLYVlTZ3Q2NXBhdEdDUG1NejVVSFBhN0xoems5REd1eWxGaHhKemYwS0lVRHJhTlZEb1kzSG5WQlBoOWJfZWFhX2thM3VPeXFBQjZWR2dC?oc=5)
-
----
-
-### [Bhutan certified malaria-free by WHO - Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Global Issues.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5)
-
----
-
-### [Nippon Life loses bid to end decade-old malaria income claim - Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTTR4RXhIY0RrVW5jbTRnS2daUmJQcEJLaHRzTWptOTBwdDFOV1l0UlN0eFNrU3Vpd0RhS3VpS2c0RWlhSkZsQlVCb0c4cVAyeDBZcy00Z3gzcFNQdE96aVViLXdLUmZJY0hEaXNXblZHVXQ3R1NJMWZGMGtVT0JyMzkxWF9IR3pjZm9JNzBtaTRmcDRtVlAtV3REcFR4Yi1ZYXRCX016NmRYczlxQU42ckxKSmRNUXFGMml6THcyZzJ4LW5WNTk1YVlSVQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Insurance Business](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTTR4RXhIY0RrVW5jbTRnS2daUmJQcEJLaHRzTWptOTBwdDFOV1l0UlN0eFNrU3Vpd0RhS3VpS2c0RWlhSkZsQlVCb0c4cVAyeDBZcy00Z3gzcFNQdE96aVViLXdLUmZJY0hEaXNXblZHVXQ3R1NJMWZGMGtVT0JyMzkxWF9IR3pjZm9JNzBtaTRmcDRtVlAtV3REcFR4Yi1ZYXRCX016NmRYczlxQU42ckxKSmRNUXFGMml6THcyZzJ4LW5WNTk1YVlSVQ?oc=5)
-
----
-
-### [WHO certifies Bhutan as malaria-free after six decades of sustained commitment - News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFJLSUNMSUhyRUY5VnllQmNCQlc3aE1vT184alpEU0pCbmRnQzVmVG5sR2wyWjJNM202eVc2M3JLeVRFOFYyODQzYzNubmJYMW9sNjlxT3hMSUhmbnBpMUtvdVNaSnNnY1NxSVBCTWNQWU5GdzFDRVBtejJ1cWtscUIzNExhSnQ3OU84eVVvOXRlZm5TcVlDRkh0S3djVzh1aGExaUZqbw?oc=5)
-
----
-
-### [Bhutan certified malaria-free by WHO - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5)
 
 ---
 

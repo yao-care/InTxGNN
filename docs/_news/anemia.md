@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaemia (anemia) News"
+title: "low blood (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 42 articles, 2 related drugs."
+description: "Health news about low blood (anemia). 47 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# anaemia (anemia) News
+# low blood (anemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about low blood (anemia)?">
+<strong>low blood (anemia)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “low blood” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (47)
+
+### [Elderly woman with low blood pressure and nausea at apartment, Spring Valley NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONlhlNmhMZEUwTEl4czJhSm1nUm1OdnpHVThSSFdiTUhhSEVkRnE1TElJeUdhblNPRXBTc29ZWi02NlpLam1xMk1DTTY0Zy1haXVidlo4eXduQ3dqdGJOWGtFQTdJenJ2WldoekFXN0dMUW45b1REdU05QWNpZGtYd2ZoYUdpbmpxakgwTXk5MXR5Q3gtdXl5MnJkeEhrdF9DaU1VMjFpOW55U1FhaTY2SE15aTBpeDgwXzd0TlNNaDl6MGpWVms4dXIwNEdPSFV3TUZYV3I0OA?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONlhlNmhMZEUwTEl4czJhSm1nUm1OdnpHVThSSFdiTUhhSEVkRnE1TElJeUdhblNPRXBTc29ZWi02NlpLam1xMk1DTTY0Zy1haXVidlo4eXduQ3dqdGJOWGtFQTdJenJ2WldoekFXN0dMUW45b1REdU05QWNpZGtYd2ZoYUdpbmpxakgwTXk5MXR5Q3gtdXl5MnJkeEhrdF9DaU1VMjFpOW55U1FhaTY2SE15aTBpeDgwXzd0TlNNaDl6MGpWVms4dXIwNEdPSFV3TUZYV3I0OA?oc=5)
+
+---
+
+### [94-year-old man with low blood pressure arrives at hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
+
+---
+
+### [Person suffering from low blood pressure at nursing home, Broomall PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
+
+---
+
+### [74-year-old female dizzy with low blood pressure, Grand Junction CO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHFKQzFzOE1ncGgybjZQSmxESnBQTEc5QTR0WjJtcVl6Q3ZDNXhJOTdZTHRGYm1ZWExDTzNmemhuNXRXNjZla2NNYWI3dDlXd1lnMEFlWGdObGVRV2pqbzZvRUc3RDhpUUU2aG42X1dJbHdjNUdOVmpzaXYyd1o2eTA5T2RqZjl5OUFzVERTa1JQcVBvcmR0bjRPZmt0c0h3RXJsZEZVYmRrMXhxVk9HQVFVRWRaX1FxY1lDa2RxVi1IZw?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHFKQzFzOE1ncGgybjZQSmxESnBQTEc5QTR0WjJtcVl6Q3ZDNXhJOTdZTHRGYm1ZWExDTzNmemhuNXRXNjZla2NNYWI3dDlXd1lnMEFlWGdObGVRV2pqbzZvRUc3RDhpUUU2aG42X1dJbHdjNUdOVmpzaXYyd1o2eTA5T2RqZjl5OUFzVERTa1JQcVBvcmR0bjRPZmt0c0h3RXJsZEZVYmRrMXhxVk9HQVFVRWRaX1FxY1lDa2RxVi1IZw?oc=5)
+
+---
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
 
 ### [Iron Deficiency in Women Extends Beyond Anemia, Review Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYmprQ2ZmZUhYamE4b1Ztemx1MHNpaVNycDFEU09YUW5fWmExOFMyZjQyUC1ZS3k0d0dsM2ZPcHVUXzBMMjBrR012MEQtZnAtMWNUWXZvV2JqZGpyNk16ZHNIUVNSZ3E5b2JyWkFnZ3l6a2RydENGbFJrOEpoam8yU29vVm5Welh1LWFBag?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosfomycin. 8 predicted indications."
 permalink: /news/fosfomycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Fosfomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Fosfomycin?">
-<strong>Fosfomycin</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Fosfomycin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fosfomycin with the latest h
 <p><a href="{{ '/drugs/fosfomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [70-year-old woman with laryngitis at North Cole St, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
 
 ### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
 

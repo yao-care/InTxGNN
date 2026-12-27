@@ -39,9 +39,19 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [Statins Before Age 40 Linked to Fewer Heart Problems in High-Risk Adults, but the Benefit Was Modest - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1ZiN2xWdUJFcVA4SG41MFA2YVJzclZ3a2U5aHEyTGN5QVhlSTdYUThIMWFYb0pRMVpYQmVvdkpzNlZ0dGpocFUtX2hTenVmX0xuWFBNUXg0NEpzc1lPY1FmX2RzaW9jOHItR1A5N0F4THJQaDFVbk8yVHBLbGNZbFhTbGx0U2I4VS0yT0ZlMVZldw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1ZiN2xWdUJFcVA4SG41MFA2YVJzclZ3a2U5aHEyTGN5QVhlSTdYUThIMWFYb0pRMVpYQmVvdkpzNlZ0dGpocFUtX2hTenVmX0xuWFBNUXg0NEpzc1lPY1FmX2RzaW9jOHItR1A5N0F4THJQaDFVbk8yVHBLbGNZbFhTbGx0U2I4VS0yT0ZlMVZldw?oc=5)
+
+---
+
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -131,7 +141,7 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdnJ4M
 
 ### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
 
-2026-12-26 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiovascular</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -526,16 +536,6 @@ Source: [TCTMD.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxObWVPcnJ
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxNeHBqR3dmZFFjdnpSa1BOUXJqR3ZkS0tveUgxNHFRaVZ3ZTJyeFVfM3ZtUTVsQUpUOFEwRmViMUlJSVBxTERZWDNDbWNNOTZ6QVhYTEtzUzZLcExEWVZiWlNuVkxFLWIzUV9KV3BSSkZPOGhMWnNSUU9NWVduTllGUml1V240RlN5eFlWUkxpblpWakRwbV90RWw4aDVTcTJLd1FTd08waDRxRkhXa1VwY20yM0twazNJWEZIN0hwUVlxS0dXQUVUamNoZ1EzUzBuTGRsMUxFZXZWM1VQUkZ5Z3BRVzhYMW50OHIzQXp0eGhqSk5tN1BxWGhDdzQ2RllQQkQyWl8yeHhMYzg0XzFyZElLeElDTkJ5TzJVcU9KdE5FZ0lhRjB1Qm1JR1ZoVHNHYnZqbmhaSklIMTBj0gHCAkFVX3lxTE9ZekRqaERCd2NQdjRZYTllaF9JMjVDRUl0MEJ2bW4tdVd3ZW5tWlY0b3kzVXI3THBSWDBjdi1Ta2FFX0ljUFpvWHFDTm8xanlfcGlwLS05LXBkMFFPajVwVzEyUzU4YV9pcWJzWlJWY19jb25fT1h3STRZS0pIWmJPbGtLcW5ibEYyOHBSOWxveGJDdmlnLWYxV1B6Z1dmem5mcm5tUVRaMjRaeTU4c2lxM21TQXNsU2NtUU91bmZtTFVjZUdNdXBYOGNqT0NIVGlMX0pnUWozclhObkdPbUl4bGlOYk9mOU83blNPb0VzM3BaaUlOcUdkdXhyN3FwYi05QzNUV0xrVDJ1R2EycW43WWJoR05sV3ZoakQySE16Wkxla0t3UWVVZzFsU3k1T1dBaHlmQ0hhYWRYXzJMWGtwT2c?oc=5)
-
----
-
-### [Without the need for open surgery, a 73-year-old patient with severe heart disease recovered quickly after a 3-hour procedure.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGcwTUZ4T3NqU01Hd2ttTG9QWXlJQk9nVTRZVlc4YnI0MWl0Z0xSM1ZCSEpPcWE5MWZ6RnQ5X1dxTDFfa09SX0U2M2R5aUtKTDZrQlBlbTFJNVh2T0VLUXJ6eVZidlNZOGgwNkdrUUJzaFJ6SHdiZEJqeGR3Y3ZEVFA5WmUwaXpvOGJKMVRPaDY5bDhENzRra3RVLVAwZllkWnhWZnFacHVNOHd2enhlUFp6bmNKU1RwWFhzUUdGTWcxSTVVS0tmNw?oc=5)
 
 ---
 

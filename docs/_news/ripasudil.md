@@ -52,6 +52,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySG
 
 ---
 
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+---
+
 ### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
 
 2026-12-26 <span class="news-indication-tag">hypertension</span>
@@ -69,6 +79,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
+
+---
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
----
-
-### [The Silent Nature of Glaucoma - Why Most Patients Don’t Notice It Early - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
-
----
-
-### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 ---
 

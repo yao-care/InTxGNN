@@ -32,6 +32,14 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+---
+
 ### [White Matter Hyperintensity and Functional Outcome After Acute Ischemic Stroke in Bangladesh: A Prospective Comparative Study](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VDliUDlMWEhGWDhPc0t5UmViU1JWWXo4UmVqTlNvYUJmdVNSVVlFV2JZYjhtb0tLaDZZMTdCM0J3R2xEU3I3RVRlX0pPNFpyMW9ocURNeXdYSF9jaVZOa19DZ3hxc3J5WGJWeF94Yy1fT3FfX0JSQnY1dm9qRTBxQzFCU05NY3dBMEtKeVc1enpEc21SYjdxcU41Y0dQU3NzM2tkSUtRTGt6VUVyYmFubHlZeTJ2ODA1Y2sxRm1rUm9DWlFYTEZXTkUwZU5mazZuX01XSk5Mc2hGM1JPc0YwX3A1R1ljaGVtQ09QMHZGZ0E?oc=5)
 
 2026-12-27
@@ -45,6 +53,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VD
 2026-12-27
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlORE9STUFNb1VyT1VOaUZxb0h3aVVQbFVka3pGSEthM09DS2FHQmRHWWdLNWdOYmFQd20wR0dSLTFod1Ixdkc4TWlGcGNZZC1nQmh5bHd4RC0zVk9fNEsxY01ZT1ZHOVlLWU9kRUVaaDVtOEwzcldKc3ZNbk9ndHl3dk5RY1VHaGxQY0lXcW1rREZzeEp5SkpXUUZxWVZIU3h1N0MtMWI2ZzJ4VzhZMmpzNNIBuAFBVV95cUxOb0NlLUxqM0VFRHVnQ214eHpFQ3BtRlFlSDIzR1ZrMElaNXVYRkdodU9MbTNwWmZYQVdESlIxVnFSZDJzaVVRRnlXWnA3ZWlTd2pZd1p4RDQzZEJ1aUhnTkpEYl80ckdwd0oxX0l2eTBWOGJuYUo4Tm9vS2ZUR0VnUHdPUWsxWnhTOUROLXh6YTJZUFBNT25TaHo3V19Na2FlM1BTWi0wcWFZR0diN2ozbTNpY20taGUz?oc=5)
+
+---
+
+### [Lowering Your Blood Pressure by Just This Much May Cut Heart Attack and Stroke Risk—Even if You're Not 'High Risk,' Researchers Say - Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+2026-12-26
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
 
 ---
 
@@ -419,22 +435,6 @@ Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMiwwFBVV95c
 2026-12-20
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
-
----
-
-### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
-
-2026-12-20
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
-
----
-
-### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
-2026-12-20
-
-Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 
 ---
 

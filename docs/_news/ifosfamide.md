@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 
 ## Related News (50)
 
+### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+---
+
+### [A Dead Man's Bone Marrow Is His Best Shot at Beating Leukemia at 66. The Only Hospital Offering It Isn't in His Medicare Plan - 24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “monocytic leukemia” (L5); “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
+
 ### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -71,6 +101,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW1
 <span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
+### [Leukemia survivor meets bone marrow donor who saved her life](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [kens5.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+---
+
+### [How an 8-year-old New England Patriots fan battling leukemia who wrote to Santa twice ended up fulfilling - The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOX
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
----
-
-### [Israel seeks bone marrow donor for young US Jewish father with leukemia - The Jerusalem Post](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IYTZQb2tfcVl4Q080YkY1N2V0RlI0c0FVOFUyeVFpd3luVllkVHdxZjlLdFZRUHVsWVV5VVJ2RzdzU1A1UGRza1g4WEx4c1lNTmJ0RzZmMGo?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IYTZQb2tfcVl4Q080YkY1N2V0RlI0c0FVOFUyeVFpd3luVllkVHdxZjlLdFZRUHVsWVV5VVJ2RzdzU1A1UGRza1g4WEx4c1lNTmJ0RzZmMGo?oc=5)
-
----
-
-### [Vietnamese fashion designer, 25, reveals two-year battle with leukemia - VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
-
----
-
-### [Giredestrant Approved for All Stages of ER+ HER2- Breast Cancer - Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
-
----
-
-### [Benjamin Ebert: Scott Armstrong Recognized for Transformative Contributions to Leukemia Research](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
-
----
-
-### [A blood-count model classified leukemia against healthy controls at four hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
 
 ---
 

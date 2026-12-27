@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about liver cancer (liver sarcoma). 18 articles, 4 related drugs."
 permalink: /news/liver-sarcoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # liver cancer (liver sarcoma) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “liver cancer” and li
 </div>
 
 ## Related News (18)
+
+### [Rare Liver Cancer Mimicked an Abscess Before Biopsy Revealed Its Identity](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+2026-12-27
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+---
 
 ### [Liver cancer prevention must look beyond viral infections](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fY2VKTHlJZkJaaXRJc3dIXzRfVWg1VjhfWXJ0Zk5zdkZtTFg1bVNZUjEyXzVRbHY0UG51U25XRlRzSzFTQkNtZ0xTZlQyakFhQ0U0VnhlN05ETk44?oc=5)
 
@@ -168,14 +176,6 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZE
 2026-11-28
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
----
-
-### [Milk Consumption Linked to Increased Liver Cancer Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5)
-
-2026-11-27
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5)
 
 ---
 

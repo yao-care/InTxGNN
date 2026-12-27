@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Capecitabine. 1 predicted indications."
 permalink: /news/capecitabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Capecitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Capecitabine?">
-<strong>Capecitabine</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Capecitabine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Capecitabine with the latest
 <p><a href="{{ '/drugs/capecitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Division GAPPS Class AA District 1 Boys Basketball (2026-27) Rankings](https://news.google.com/rss/articles/CBMingJBVV95cUxOekVFRUpPSWNDTmtwc1dPSGhoT3VCUXVqN3pMY0ZzWVF1SVNZdExVZDFnc2V1S1pYU20zQWd0ZF8tQ0pkSXZaRFZqUDdYSF9VS01oRlVLT2sxUjdzT1ZHajNGZ0Y2eWRrNjhZVDhUZWhUUXR3aHJ4ME5aTEdueTBKZ0dWbEF1Y0wzai11VEtZaklkUHdYTnhRNUFQME0tZjRhZVloWUdfVUpYOXkwWWRGbzRGY015YWRXdnBpeVhwYnE0dFBWSzhtTXpCaUdRWTB0NXdhWDFNZUtzS3VpMUJkUjhVUFVndEJVcW5ZelZ5N3NrVmM2cGt0cXNxVG5QX0pTdjNhcE1tYVN6VG9oT2d3S3lRRXVrdEJWQlo5dkZn?oc=5)
 
@@ -72,16 +72,6 @@ Source: [Forsyth County News](https://news.google.com/rss/articles/CBMimwFBVV95c
 <span class="news-basis">Link: “GAPPS” → predicted indication “gastric adenocarcinoma and proximal polyposis of the stomach” (L5)</span>
 
 Source: [MaxPreps](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDJtdENsdDlEbXhSYVNFSWtTUFE5ZkppS09DdDB6T1p1dGl0ZnhGaENNdFJzWk52V2YzQUFQTEhBRkk4ellkU0prRmU3clJ0STdINUJHQjNPV3BEcS16OXM3dDhvV3FBU1JhaWZ6M3k3cWVWZnc3WEpIdVZkYWVwYjZ1ZTA1ckI1d2R0WC1mdm9rOEJQSmFDN0hxeVZZVVRfMk91VDd2b0JscG15ZE0ycGVybkhUSThSVjBOY1NfZDhoY0k0VkhXZ090Q2RuVG02VGtKcUlNZFgyNm5FSTJBbHRlWDlac00?oc=5)
-
----
-
-### [FOOTBALL: Dawson-based North Georgia Tribe take home GAPPS 3A state title in dramatic fashion - Dawson County News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHRlU0VnMGtyQTdzU1YyX3VpVW1pWkFpVGpWeFV5bXhpTml6VWw5cmZlaW5WRjVlZUJ6SUdCQUxpUkpGeGNJMU5Jb0RwU2N4cFZlRnlidFRpRWlablFldlBmMG4xSlZLdGQ4eHhLVW9QRVp2STFqSDRmb05qamExR0ZCWXNvNnJyZmN6TUpZZFVHYUYxZXlMaDVxOGlyUTR5ci1pbGtrMlVnUEFGSUctVll0Rl9iYTVvTm5z?oc=5)
-
-2026-11-27 <span class="news-indication-tag">GAPPS</span>
-
-<span class="news-basis">Link: “GAPPS” → predicted indication “gastric adenocarcinoma and proximal polyposis of the stomach” (L5)</span>
-
-Source: [Dawson County News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHRlU0VnMGtyQTdzU1YyX3VpVW1pWkFpVGpWeFV5bXhpTml6VWw5cmZlaW5WRjVlZUJ6SUdCQUxpUkpGeGNJMU5Jb0RwU2N4cFZlRnlidFRpRWlablFldlBmMG4xSlZLdGQ4eHhLVW9QRVp2STFqSDRmb05qamExR0ZCWXNvNnJyZmN6TUpZZFVHYUYxZXlMaDVxOGlyUTR5ci1pbGtrMlVnUEFGSUctVll0Rl9iYTVvTm5z?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+---
+
+### [Ketamine eases Long COVID brain fog in 70% of early trial patients](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+---
+
+### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5) · [ScienceAlert](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkFVWTZ1VEFaa1dwSlZKeGNVT0JmZWxzazhnVzJSMDF0V2VjSFRDdldPWEowclJRNmhCT3NZQU5YZms5c0Z5bWRXaVFWQ3NOS1FvcEpBZXNhbGgtVG9mb0htMG9sY0tFczFQSlVvNnNUVWpHS1haTFJ6QmRncWdscWpTZDR1cUlqbXptNjA3WV8za0U4UUQtWUxOdkgzSXNHV2Y5UW1scTExWGlQSE51U3lB?oc=5)
+
+---
 
 ### [One Inpatient Case Reports Symptom Declines During Psychodynamic Ketamine Therapy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEowa1N4U2lNOFJLOEpxTGczOVdpR1IxZzBaM1RPeVY2WGhVSzctem1obW9oYWQxTGhQbGY2c3B3ZVlMYUNma3VfV2lmM0dqR1hkLW9HZ1ZCaExvZFppYkJKX1c4VmpSSk9OTm43RkU4MTRoOERpa3dBelVXQ0cwOGV0cTdDSWgzc0FZY1c5RlJQcHRyaThRcHN1Y1FEV3VLcXItRVRSZV8ydw?oc=5)
 
@@ -62,16 +92,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2MyOEZHWlZF
 <span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
 
 Source: [Oxford Academic](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzF1UWFSUkJlUTN2VUsxUEFJWXF6UjVwb3c4cDU1cmloQmtXWU8zcHhjRDVtVm5ZTzFET0Rha3VsY01BYUdFVDJLQnAtTDFzb2NIc3pSRGtGTVdQbDZIclc5cEhTYkMyYlB6elo2VlRZUFBOQ2dwWnh3c21nZklKZWRSLWZERXllU1A3Umc1dzg3TDctb291clNwWU9hUE0?oc=5)
-
----
-
-### [Ketamine-Dexmedetomidine in Pediatric Sedation and Anesthesia: A Systematic Review and Single-Arm Meta-Analysis of Clinical Outcomes and Adverse Events](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Dexmedetomidine</span> <span class="news-drug-tag">Ketamine</span>
-
-<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
 
 ---
 

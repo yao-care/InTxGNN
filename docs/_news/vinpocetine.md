@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+---
 
 ### [AVee. (Alexia) (@avee1): "Trump is not even a Republican He is a spinning hellish fire of pure evil."](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX3hiMWdNeTJWeUQzWDVNc2xNWTR5WC1PX1NMcTkzU0dhRUdFLXV0dzFidzFUMFRfRFpHWTlKRmd4YURVNVdSZkI2UThqemlINnVTb28wOA?oc=5)
 

@@ -51,6 +51,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm
 
 ---
 
+### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
 ### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">neurosis</span>
@@ -528,16 +538,6 @@ Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95c
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
----
-
-### [Taking antidepressants? Study names three medicines that may help keep depression from returning - The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2owZ19qcE1XNUs3VkRnQ0I3ZWNETXhsQ0lMbjc0eFRhZ0Q2MEpseWhsQ2pZUDVYZkgxZTFjcnFiNENGNTZBT1JHSXpKRzNRSWJfLXNCUFV3cUNwSzI1V3BZRTE2a1RmN2pSbkUxSXJhSVNHZjFsRDBQSG1IWE5jSzkydVNhTFRqUEp5YXJJMG55SVByVW5CU2I1SC1VaFpGTldKRGwxaHpoRDVYZnRtaFpNUzVhQmtTYTA0eWJhTWlsdHV0T0ZzVmRTX3E5M200dEc0WkFUM29xc1ZDaWxv0gHkAUFVX3lxTE5JQ0NxdVpSY2FmVWF1blR0Ym50RHh4T0pfZFBtU2tXRWoxRFo2RHdVbDFYNVJOQTZVV2pTSlkyTEtERlNQMFZjZ1lhUFZPSHhTVjNVQ1VMM3RBREpjVWk1VnBWWU5CbjBiOWdpQXdVT0hZQmg1UnZRVUppVGRvaGVaeE9fQzIyUDZrLVFTcEVad0JzQ2pnR3JoRXNnVHlJY3NTRXFOX0dSUjJzZ2RjbjcyZ1M0b2hyTjlmVXpkb2FPaTJLcHRZR0lSWGF3THl3R2x5cjNqOFZiZWR2ZjJPVDltMUJ3Wg?oc=5)
 
 ---
 

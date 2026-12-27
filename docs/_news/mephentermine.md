@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mephentermine. 4 predicted indications."
 permalink: /news/mephentermine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Mephentermine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Mephentermine?">
-<strong>Mephentermine</strong> currently has <strong>23 news articles</strong>, with 4 predicted indications.
+<strong>Mephentermine</strong> currently has <strong>28 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ This page combines the AI-predicted indications for Mephentermine with the lates
 <p><a href="{{ '/drugs/mephentermine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Elderly woman with low blood pressure and nausea at apartment, Spring Valley NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONlhlNmhMZEUwTEl4czJhSm1nUm1OdnpHVThSSFdiTUhhSEVkRnE1TElJeUdhblNPRXBTc29ZWi02NlpLam1xMk1DTTY0Zy1haXVidlo4eXduQ3dqdGJOWGtFQTdJenJ2WldoekFXN0dMUW45b1REdU05QWNpZGtYd2ZoYUdpbmpxakgwTXk5MXR5Q3gtdXl5MnJkeEhrdF9DaU1VMjFpOW55U1FhaTY2SE15aTBpeDgwXzd0TlNNaDl6MGpWVms4dXIwNEdPSFV3TUZYV3I0OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONlhlNmhMZEUwTEl4czJhSm1nUm1OdnpHVThSSFdiTUhhSEVkRnE1TElJeUdhblNPRXBTc29ZWi02NlpLam1xMk1DTTY0Zy1haXVidlo4eXduQ3dqdGJOWGtFQTdJenJ2WldoekFXN0dMUW45b1REdU05QWNpZGtYd2ZoYUdpbmpxakgwTXk5MXR5Q3gtdXl5MnJkeEhrdF9DaU1VMjFpOW55U1FhaTY2SE15aTBpeDgwXzd0TlNNaDl6MGpWVms4dXIwNEdPSFV3TUZYV3I0OA?oc=5)
+
+---
+
+### [94-year-old man with low blood pressure arrives at hospital, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2t3Z2J4MURJY0w1MHRNcHp3cnFaNmU5ZTRaa0xfS1laZTRSSl9hU0NUREVDaEt5ck94bEFyWVk0MEE1S1RlaTU4UlVWb2JGZlZCTDRqUUVLZHEzalpIeUV0M24wbHpZWXA5elg3M2oySUw1cmtObi1qdjc2QUlkOTZVdXRXRTZwSVdqa3hKV2RnU3hDWG5Za0xTUDFXeDhfMVRGNHdrYTFPeklOc25RVEYxTEpMTjV3eU9wZl9mZzBnM2t1UDU1ZkxabDlLc3dOM2dtUlBLbw?oc=5)
+
+---
+
+### [Person suffering from low blood pressure at nursing home, Broomall PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjFZU2lmSzJRSmJla1hiZWNhakdSUDcxcy1RLXBwY21mVFdxNTJVNnRwdlpiUTluaTk3ZWVrN2FyMjBrNzRFWS1ObUI0bjhqZmJiQnVKQWhMbktyX3hlOWVuRVFRNGRNTTJLZmhzQUVEWHNvQmFub19KMHhyVzJaUjZybXZmRGNBTXlHazNHZTMteHp2bHFnQnhzRTNLX2ViXzVLV3owLUl2eVl5dmtzWklTSmp2LW11VnJoQ3QwOWFFMmc?oc=5)
+
+---
+
+### [74-year-old female dizzy with low blood pressure, Grand Junction CO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHFKQzFzOE1ncGgybjZQSmxESnBQTEc5QTR0WjJtcVl6Q3ZDNXhJOTdZTHRGYm1ZWExDTzNmemhuNXRXNjZla2NNYWI3dDlXd1lnMEFlWGdObGVRV2pqbzZvRUc3RDhpUUU2aG42X1dJbHdjNUdOVmpzaXYyd1o2eTA5T2RqZjl5OUFzVERTa1JQcVBvcmR0bjRPZmt0c0h3RXJsZEZVYmRrMXhxVk9HQVFVRWRaX1FxY1lDa2RxVi1IZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHFKQzFzOE1ncGgybjZQSmxESnBQTEc5QTR0WjJtcVl6Q3ZDNXhJOTdZTHRGYm1ZWExDTzNmemhuNXRXNjZla2NNYWI3dDlXd1lnMEFlWGdObGVRV2pqbzZvRUc3RDhpUUU2aG42X1dJbHdjNUdOVmpzaXYyd1o2eTA5T2RqZjl5OUFzVERTa1JQcVBvcmR0bjRPZmt0c0h3RXJsZEZVYmRrMXhxVk9HQVFVRWRaX1FxY1lDa2RxVi1IZw?oc=5)
+
+---
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “low blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+---
 
 ### [Rangers' Yegor Sidorov: Pots pair with new team - CBS Sports](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWRmRFIweHp6a25seDlQXzJ3WmlBRmk4ZUM3WDBTLXhfT0NaU2NnSThveE5SZERGSnRwaHhzQVJYMnRDSXhRQnc1Z1ZLclNFWWY0NmZJcEZuN1hjWjRUR1Q1bDBTRXljNjB2d3Z6MWVUUHdzWjlCaE9OOWRUWUphYVN0bG43cFhsUlc2SlhSRENFUk5DNDVB?oc=5)
 

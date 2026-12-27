@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 30 articles, 2 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 31 articles, 2 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Parents be wary of Hepatitis B virus (HBV) in children](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
+
+2026-12-27
+
+Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
+
+---
 
 ### [Control hepatitis B before it's too late.](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSTV0U29WX25XVmxMQnNpbm83LVZveGdMZkpsN1M1ZnExeFNEXzdZM0ttbk5mYmMzOHVJTDFScGQ1SHNVVGRYQ2N4MDV3UURRSm52eWhTTnR1MWFINUs1WkRsWTR5NnozN2wxMURWa2k1RFU?oc=5)
 

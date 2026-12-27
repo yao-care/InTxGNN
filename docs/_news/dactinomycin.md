@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>47 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>48 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Jesús Leyva: The Essential Role of Radiotherapy in Head and Neck Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ29xaHY0cTdNTUxNa0llN0tJdkU5VV82NGtyc2ZqTzNkWGUzV2xoTlN3OURRdE8zWFNPcVg4STZ4ZG9SVWhjR2RaQnpRTTdQS3BjM21RTldYSzdlLTV2M19rZ2tZamJ3TnZITg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">head and neck cancer</span>
+
+<span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ29xaHY0cTdNTUxNa0llN0tJdkU5VV82NGtyc2ZqTzNkWGUzV2xoTlN3OURRdE8zWFNPcVg4STZ4ZG9SVWhjR2RaQnpRTTdQS3BjM21RTldYSzdlLTV2M19rZ2tZamJ3TnZITg?oc=5)
+
+---
+
+### [Rare Liver Cancer Mimicked an Abscess Before Biopsy Revealed Its Identity](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -495,16 +515,6 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZE
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
----
-
-### [Milk Consumption Linked to Increased Liver Cancer Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPME9ra3FmX0txazJWRUJCTTFGTk8tdHYtcVk1VVNYbjhwb3dMMkUwOVc1czFQMElQSTROXzJSSnB0ZDVZXzVCN3ZTZS1wUWdrOEE2YzZLeDdpYTFOdjZEcWJaQXhiREJpN0pRWFRVdFBrdi1VbmFpRjc5eFVSSDFGMXZNLXlqRC0tWlF3dTIxOXdrX0VrWTVTQzUybGtxT0U?oc=5)
 
 ---
 

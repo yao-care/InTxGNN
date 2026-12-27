@@ -121,6 +121,16 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV9
 
 ---
 
+### [83-year-old male with heart failure and low potassium needs transfer, Jeffersonville IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGkxN2VUVEQ3WldaaVFvQkhvdnRrRTF4UkZFWkpZbW14MzY3TkE5aVBybzk0cDNkenFFR3ZaSm5qLTQxT2h3UkUwajczbmFqN2NjMHZzZkxHXzRKbkwzZVA3UGE2NWFvLVJCUllkcndWSXdKelMxRVRpQndvZnI3blpnUjFrbDVERGZTeTA3RDJnWHlGTERMZWR6WC1fOG5hUW0wQ3ExVHpLZGJ5TkwxMXJNVHpCR3lyYk5XRlA4d3I0SmpWNGRHOGFyX0J5S1lzaVpqQlc3ejR3ME0y?oc=5)
+
+---
+
 ### [Androgenetic alopecia linked to male hormones and metabolic health](https://news.google.com/rss/articles/CBMickFVX3lxTE9Ld1dsSHhhdzZTWmR2SHV4UWROSl8zMlBkalYzQzRCMGw0TmhjSmtHc1JUdVRyNzVKdjBzX29YSjIxUUtXbUl3bWJ1VHprSUw2ejZFbUJtY3E0VlRlSTdvdXpuaG9HNWpJb2hpTEIwZVZjdw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">alopecia</span>
@@ -528,16 +538,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
-
----
-
-### [Refractory Right-Sided Heart Failure Associated With Persistent Bradycardia in Transthyretin Cardiac Amyloidosis: Rapid Decongestion After Permanent Pacing](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
-
-2026-12-20 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
 
 ---
 

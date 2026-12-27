@@ -3,9 +3,9 @@ layout: default
 title: "long covid (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long covid (sequela of covid-19). 10 articles, 2 related drugs."
+description: "Health news about long covid (sequela of covid-19). 18 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 # long covid (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about long covid (sequela of covid-19)?">
-<strong>long covid (sequela of covid-19)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>long covid (sequela of covid-19)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,71 @@ This page brings together the latest health news about “long covid” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (18)
+
+### [NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone - Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
+
+2026-12-27
+
+Source: [Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
+
+---
+
+### [Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+2026-12-27
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+---
+
+### [Ketamine eases Long COVID brain fog in 70% of early trial patients](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+2026-12-27
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+---
+
+### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5) · [ScienceAlert](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkFVWTZ1VEFaa1dwSlZKeGNVT0JmZWxzazhnVzJSMDF0V2VjSFRDdldPWEowclJRNmhCT3NZQU5YZms5c0Z5bWRXaVFWQ3NOS1FvcEpBZXNhbGgtVG9mb0htMG9sY0tFczFQSlVvNnNUVWpHS1haTFJ6QmRncWdscWpTZDR1cUlqbXptNjA3WV8za0U4UUQtWUxOdkgzSXNHV2Y5UW1scTExWGlQSE51U3lB?oc=5)
+
+---
+
+### [Low-Dose Naltrexone Being Studied as Treatment for Long COVID - Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+2026-12-26
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+---
+
+### [Colombian Panel Reaches Consensus on Ten Long COVID Care Recommendations](https://news.google.com/rss/articles/CBMingFBVV95cUxOWXo4Z1EyN203RXlFcTJKSmhfak5HRTcxZEhzWHI1TVlzMDRhQzJfRjdzS3NtSjJBb1Y5UUUyOUdieTZfcGpiNGZrWDE1YlJ6c1NzWUhoT2Z6WFpjRklkRWdhdzlrMlN3MmNfdzJUVEZmTkREbmNOSFFIbU1HLVVkNDFvR1JfTXdXLU5YMXI4MGRaZHhfZDBIVUZWbk43UQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOWXo4Z1EyN203RXlFcTJKSmhfak5HRTcxZEhzWHI1TVlzMDRhQzJfRjdzS3NtSjJBb1Y5UUUyOUdieTZfcGpiNGZrWDE1YlJ6c1NzWUhoT2Z6WFpjRklkRWdhdzlrMlN3MmNfdzJUVEZmTkREbmNOSFFIbU1HLVVkNDFvR1JfTXdXLU5YMXI4MGRaZHhfZDBIVUZWbk43UQ?oc=5)
+
+---
+
+### [Long COVID: Canadian Doctors Issue Recommendations As PJ.2.1 Spreads - Health and Me](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmFLS0JENEwzYVlMcGRleHFTYXA0OWlNTkxvODU0V2lLdjdBVmFuZ2J3WUJXaTBTY2xpTjJBTDV6bkZOZV9qWFBWcUctdDZhSkp2T1F4OVdKRWk0c3drcWhEQ1B1cUNFeXFBaFNHLU5xQlUyVk9hMm9CYUtPS2RHYmdnRnpMQmpPdVU3cmtYNnB4cVFuU3ktSDBaNG5zZmpfSjlwdUx6aDVJRzZvb3ZZQnMxellyTjZYY1lOY0EzNzlWbzQ?oc=5)
+
+2026-12-25
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmFLS0JENEwzYVlMcGRleHFTYXA0OWlNTkxvODU0V2lLdjdBVmFuZ2J3WUJXaTBTY2xpTjJBTDV6bkZOZV9qWFBWcUctdDZhSkp2T1F4OVdKRWk0c3drcWhEQ1B1cUNFeXFBaFNHLU5xQlUyVk9hMm9CYUtPS2RHYmdnRnpMQmpPdVU3cmtYNnB4cVFuU3ktSDBaNG5zZmpfSjlwdUx6aDVJRzZvb3ZZQnMxellyTjZYY1lOY0EzNzlWbzQ?oc=5)
+
+---
+
+### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+2026-12-25
+
+Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+---
 
 ### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
 

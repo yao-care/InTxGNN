@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinblastine. 10 predicted indications."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Vinblastine News
@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 
 ## Related News (50)
 
+### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+---
+
+### [A Dead Man's Bone Marrow Is His Best Shot at Beating Leukemia at 66. The Only Hospital Offering It Isn't in His Medicare Plan - 24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “monocytic leukemia” (L5); “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
+
+### [Rare Liver Cancer Mimicked an Abscess Before Biopsy Revealed Its Identity](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+---
+
 ### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
 
 2026-12-26 <span class="news-indication-tag">leukemia</span>
@@ -51,6 +91,26 @@ This page combines the AI-predicted indications for Vinblastine with the latest 
 <span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
+### [Leukemia survivor meets bone marrow donor who saved her life](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [kens5.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+---
+
+### [How an 8-year-old New England Patriots fan battling leukemia who wrote to Santa twice ended up fulfilling - The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
-
----
-
-### [Liver cancer can develop even without cirrhosis; don't be complacent if you carry the hepatitis B virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
-
----
-
-### [Histotripsy Liver Cancer Treatment Comes to Central Valley](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
-
----
-
-### [#SHOWBIZ: Aedy Ashraf's father diagnosed with liver cancer - NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
-
----
-
-### [Actor Kim Jung-nan's Pet Cat Battles Tumors After Liver Cancer Surgery](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
-
----
-
-### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [The next frontier in blood cancer research is between hospital visits - Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
 
 ---
 

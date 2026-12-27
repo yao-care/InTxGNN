@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Ademetionine with the latest
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “colon cancer” → predicted indication “colonic neoplasm” (L5)</span>
 
@@ -201,6 +201,16 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
+
+---
+
+### [Colorectal cancer on the rise in adolescent patients: Study shows - Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVhjclFVbzNWMFR2ZjN2SDA4Uy0xQ25naDhOTlcwUkZXbjE3UW1BOEU1dVMyeGQtRl9ubzhUUkFWNU9rbXRUbmZxS24zM1JIZGxodm1uN1loVmVwcjBfUEE5ajREdC0yNGhoNl9Oa2VYZnpXQlpaX3oyaTJQZ0tqVVRtWERIQkxWRmlHSWZnN0hwZmJwMldTUmdfTnZXU1U2cXR0Y3FKZWJKZUdHcjdDRzQ4SdIBuAFBVV95cUxPZEx2WnVxZWNhRmJqdU1tYTZGRDdNSWhWUFVrbnByNmtqU2RKaHhXeHk3UHdKZnhFSURYblFRMnEzb1p6ZzNCM3JMZWdyTTFhS2VlX1B1WWZlZUM0LXcyY2FkWTFQa25ROV9fZnhSS3V4M1dCR0NRSHdLaU10TVltQ1M1Z3FzYm1sWlhiMVlVS2NXdkpXcHpoMlBRcUxJYlRNRkxTYzMwaEhHWWNNZlhwM2ppc1lVNkVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVhjclFVbzNWMFR2ZjN2SDA4Uy0xQ25naDhOTlcwUkZXbjE3UW1BOEU1dVMyeGQtRl9ubzhUUkFWNU9rbXRUbmZxS24zM1JIZGxodm1uN1loVmVwcjBfUEE5ajREdC0yNGhoNl9Oa2VYZnpXQlpaX3oyaTJQZ0tqVVRtWERIQkxWRmlHSWZnN0hwZmJwMldTUmdfTnZXU1U2cXR0Y3FKZWJKZUdHcjdDRzQ4SdIBuAFBVV95cUxPZEx2WnVxZWNhRmJqdU1tYTZGRDdNSWhWUFVrbnByNmtqU2RKaHhXeHk3UHdKZnhFSURYblFRMnEzb1p6ZzNCM3JMZWdyTTFhS2VlX1B1WWZlZUM0LXcyY2FkWTFQa25ROV9fZnhSS3V4M1dCR0NRSHdLaU10TVltQ1M1Z3FzYm1sWlhiMVlVS2NXdkpXcHpoMlBRcUxJYlRNRkxTYzMwaEhHWWNNZlhwM2ppc1lVNkVQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5QMDZJZm9
 <span class="news-basis">Link: “rectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
 
 Source: [General Surgery News](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlVXUjFHSkk5OHBVa2o2ZXdyNVc1Mm14cFlQelY3eURyTDZ5RUFkNFFvVXBlVFp3czhwMFFLZUFYNk9kN2o2dnFGSVlQUHZFUXJud1oyUWZNSDB4eVc1aHJHYThOS0dkVjRHS2ZWTnd5b2hFczZOMTl1aXV5dk9aOHd0WE9hSm5CNVFZRHZield5RUtwc1ltWHhlZDF4d01Tem9ZYVZiSDVtTWthODdqQXFEZmNKc1hWS3VyQmNCc01CQnZv?oc=5)
-
----
-
-### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
-
-<span class="news-basis">Link: “bowel cancer” → predicted indication “colonic neoplasm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
 
 ---
 

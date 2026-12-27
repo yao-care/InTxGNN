@@ -38,9 +38,19 @@ This page combines the AI-predicted indications for Gemigliptin with the latest 
 
 ## Related News (50)
 
+### [CGM May Facilitate Early Detection of Gestational Diabetes](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFpoUDRmNWRMb1pRaF9vZmNPZW9kYjQ2WmhTYzV1MU5KaWYtaFRRX0NfbDM3WlViM1A3SGlLNWpUVDd6TG1UOXk5dmFXS0xQdjYxMVVtNVlsaTA3MUx1b2VPYlhrUzZPWE5XTEZYeDBfMXZGSTBQa0xVbmN3QWJ6U2lkVkU1Qms4ZkJBcVZfc003eGZ2YXhmOWozdGM5VVdjOXc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFpoUDRmNWRMb1pRaF9vZmNPZW9kYjQ2WmhTYzV1MU5KaWYtaFRRX0NfbDM3WlViM1A3SGlLNWpUVDd6TG1UOXk5dmFXS0xQdjYxMVVtNVlsaTA3MUx1b2VPYlhrUzZPWE5XTEZYeDBfMXZGSTBQa0xVbmN3QWJ6U2lkVkU1Qms4ZkJBcVZfc003eGZ2YXhmOWozdGM5VVdjOXc?oc=5)
+
+---
+
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
@@ -525,16 +535,6 @@ Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYklrWFRWeTc2VG5jMDNBV0VsQjlrM2ViUHdLdlRDMndLRzdNLW5YSTE5TDlyLVJYUGNiMURCLS1udmZENW00S3RwRVROM1BveExwMU1mcw?oc=5)
-
----
-
-### [Physicians stress regular eye check-ups to prevent diabetes-related blindness - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
 
 ---
 

@@ -32,13 +32,43 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <li>epithelioid cell uveal melanoma</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>vulvar melanoma (disease)</li>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 blood cancer</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+---
+
+### [A Dead Man's Bone Marrow Is His Best Shot at Beating Leukemia at 66. The Only Hospital Offering It Isn't in His Medicare Plan - 24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5); “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
 
 ### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
 
@@ -47,6 +77,26 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
+### [Leukemia survivor meets bone marrow donor who saved her life](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [kens5.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+---
+
+### [How an 8-year-old New England Patriots fan battling leukemia who wrote to Santa twice ended up fulfilling - The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
 
 ---
 
@@ -499,56 +549,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5); “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXNLeGdxcU5VbFNycWNiWlJSTThSM0NDeEpUVG1oM1dVUVM2MUoweXRiX0U4ZjN6NFRsSmxOSFRSNHdfWTAtc1h4NzlkUE81TEVhelRyTzdEcE05VHRCc1JlYzZvYmM4cTVNYm1xMWE0QU5PRzdyOVBSV0lyTVZGSm42VjJNTjVZeVlzUEVwZFRZdWY4aFBHOFJndFI?oc=5)
-
----
-
-### [AstraZeneca stock: ASH program puts blood cancer pipeline in focus](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0t0T0FROFhOSUhvUFc0MnNLcm15dDUzX2xhM1dpN25keHRSSjIxajFfNkN3UV9ob1NDVEpGX2VUc216bEo4T3AyOURCNlY2Y05ReFUxejREZnRibjhSZktOZUJPVnZDOHVmN1lSanZtaDdkRXB0YVdjd0Y4QTU1TE5OWHlwdS01NGJuVVc1MjM4YjFaXzFlNHhTUU9ITUw4N0pNcURlbDAyMDFUSi1UVjNkT2tPbkxSelVfbmRmVXBmczVqNFZr?oc=5)
-
----
-
-### [A U.K. Mom Says Her 2-Year-Old Was Sent Home With Antihistamines, Then Bruises Showed Up Around His Eyes. Less Than a Week Later, Blood Tests Led Doctors to Suspect Leukemia](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
-
----
-
-### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
----
-
-### [AstraZeneca at ASH 2026: New Advances in Leukemia, Lymphoma and CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [French Study Details High-Intensity End-of-Life Care in Young Blood Cancer Patients](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2l2dUFWZmF4amlYRGlNUUhWQVMtRlNqd2pmcWU2Q1hhYkxyS0p5Tm5JSjVsTUk4TmFuSl9DYnJUNWQ3Rkp3QVI4LUtMUnhWMV9XUWxxOHNqWU01bm8wTGZVZDBMT194cmxvVnhmTTVHV2xaTzBuUGxEU3JNMnBhM0F4Q3Vod1FYSjVtdDJLRXNnWW5MRVpidkFfTUtjYWw0ZEZRekswWFFabURx?oc=5)
 
 ---
 

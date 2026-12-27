@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexmedetomidine. 5 predicted indications."
 permalink: /news/dexmedetomidine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Dexmedetomidine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dexmedetomidine?">
-<strong>Dexmedetomidine</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
+<strong>Dexmedetomidine</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Dexmedetomidine with the lat
 <p><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 
@@ -86,16 +86,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
-
----
-
-### [Ketamine-Dexmedetomidine in Pediatric Sedation and Anesthesia: A Systematic Review and Single-Arm Meta-Analysis of Clinical Outcomes and Adverse Events](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Dexmedetomidine</span> <span class="news-drug-tag">Ketamine</span>
-
-<span class="news-basis">Link: “dexmedetomidine” → the news mentions this drug</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2NjQ2xtRlhQeVl3QkdIYXlrRFJoei1FbXVMQ01xZkZta0drY3k4NTlGdXFoa0lBQUZ1T01Xa0NoM1dwZkNVemd1RlEwMk4wa3ZEMjRhc0pIclJTb2tnaGpVLVdtdzRvZXJMVXItOGJZREhubWh0YWJlUTUwX3JvZUJ2b2tiVFp5a3RJTlBrdFN1MkhwdzlPMHhvZHMzV2xCYzlVZXJMNm4zaEZ1RERlUXVFLWhxak9sVXJqSVBPRC1VRTRTZkpZenFNYm43QkhJbkhGc2RzUTlWZWlXejh6MnlXZlB0dU1zbWpzdzZ6bVM0UlAzLUJNQ3BmZUJZS3ViaU41VGpyQmVkSjZPUUFsUXFUbGRzeTc5?oc=5)
 
 ---
 

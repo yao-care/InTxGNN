@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (36)
+
+### [NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone - Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
+
+2026-12-27 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
+
+---
+
+### [Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+---
+
+### [Ketamine eases Long COVID brain fog in 70% of early trial patients](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVBzb0llOXNaczdJNmlGYm5SS2M4S3pPbmxwV2YyNDFHd2lhaXR0NXloWmhUaGgyeW9NSm1sYTdPc0FuNmlJTHVJbW9wX0ZWaGdCU2dBcEJ5WmpQZjVOM2wwbVRyOTVhT0RTWklBMjRnY1BLd1I3R1pBT2dRUFlwV05fbDI3SVRWSkhaUFRodw?oc=5)
+
+---
+
+### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGFkWXBfYTI2eW5zSzV0YXZ3WEpXMnZ1S0RNWk5nQVdlajdHZU9IZFZXRjZaZEpqS0c4RDJhQ2d2bVcwQUNkbGwzcWZ2Smk2eGFOdG9rbDBkRFVaU2QxRGdseEVmOGxmd0dfcVUtX0tnSUxzeC1zT1pvVklmR2JHcW5yVDdEMkNkcXljSUQ2b3RjTjhGX3g2bF94OWRQZ2F1T1BWU2lFaFk5dWVHcUVSWGxRMDg5alhYUjF3RzFyVzhESkVfZnNF?oc=5) · [ScienceAlert](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkFVWTZ1VEFaa1dwSlZKeGNVT0JmZWxzazhnVzJSMDF0V2VjSFRDdldPWEowclJRNmhCT3NZQU5YZms5c0Z5bWRXaVFWQ3NOS1FvcEpBZXNhbGgtVG9mb0htMG9sY0tFczFQSlVvNnNUVWpHS1haTFJ6QmRncWdscWpTZDR1cUlqbXptNjA3WV8za0U4UUQtWUxOdkgzSXNHV2Y5UW1scTExWGlQSE51U3lB?oc=5)
+
+---
+
+### [Low-Dose Naltrexone Being Studied as Treatment for Long COVID - Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5)
+
+---
+
+### [Colombian Panel Reaches Consensus on Ten Long COVID Care Recommendations](https://news.google.com/rss/articles/CBMingFBVV95cUxOWXo4Z1EyN203RXlFcTJKSmhfak5HRTcxZEhzWHI1TVlzMDRhQzJfRjdzS3NtSjJBb1Y5UUUyOUdieTZfcGpiNGZrWDE1YlJ6c1NzWUhoT2Z6WFpjRklkRWdhdzlrMlN3MmNfdzJUVEZmTkREbmNOSFFIbU1HLVVkNDFvR1JfTXdXLU5YMXI4MGRaZHhfZDBIVUZWbk43UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOWXo4Z1EyN203RXlFcTJKSmhfak5HRTcxZEhzWHI1TVlzMDRhQzJfRjdzS3NtSjJBb1Y5UUUyOUdieTZfcGpiNGZrWDE1YlJ6c1NzWUhoT2Z6WFpjRklkRWdhdzlrMlN3MmNfdzJUVEZmTkREbmNOSFFIbU1HLVVkNDFvR1JfTXdXLU5YMXI4MGRaZHhfZDBIVUZWbk43UQ?oc=5)
+
+---
+
+### [Long COVID: Canadian Doctors Issue Recommendations As PJ.2.1 Spreads - Health and Me](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmFLS0JENEwzYVlMcGRleHFTYXA0OWlNTkxvODU0V2lLdjdBVmFuZ2J3WUJXaTBTY2xpTjJBTDV6bkZOZV9qWFBWcUctdDZhSkp2T1F4OVdKRWk0c3drcWhEQ1B1cUNFeXFBaFNHLU5xQlUyVk9hMm9CYUtPS2RHYmdnRnpMQmpPdVU3cmtYNnB4cVFuU3ktSDBaNG5zZmpfSjlwdUx6aDVJRzZvb3ZZQnMxellyTjZYY1lOY0EzNzlWbzQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmFLS0JENEwzYVlMcGRleHFTYXA0OWlNTkxvODU0V2lLdjdBVmFuZ2J3WUJXaTBTY2xpTjJBTDV6bkZOZV9qWFBWcUctdDZhSkp2T1F4OVdKRWk0c3drcWhEQ1B1cUNFeXFBaFNHLU5xQlUyVk9hMm9CYUtPS2RHYmdnRnpMQmpPdVU3cmtYNnB4cVFuU3ktSDBaNG5zZmpfSjlwdUx6aDVJRzZvb3ZZQnMxellyTjZYY1lOY0EzNzlWbzQ?oc=5)
+
+---
+
+### [Canadian doctors release new guidelines for prevention of long COVID](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+2026-12-25 <span class="news-indication-tag">long covid</span>
+
+<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [https://unpublished.ca/](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWtZU3ZwRklCMHNnc0dDanB5bHUxM2VtbWg0MWw3SW1KWjlpWnZaYWI5X2lleUx0TDktWmxFWVo1TUNBbEFob0F3QVVTUDBjLUU5TExhS2dxZEVkdlpwVk5JanNnQlVFRUxzSkJpR2tJdGJaTDBUYnZVNExTMXRYN0p2OHhWX0ZIUW9xT3REbEk5eXlfSzVXYk5LWDF1VzZQalU2UWsxT0xrS2Q2a25aSldIdU5ycF9a?oc=5)
+
+---
 
 ### [Homeowner Fatally Shoots Intruder | Fake Immigration Attorney | Chickenpox On The Rise: FL News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQelZSQzlSV2Uwb3ZjcDRDVkF0Njk1ZzhpckdhWFp3eGpjT1ZWMWpzSDg2ZVFsYkJ0elFwQUREODN6d3hGckhwOWUwNGpEM2g3ZUdzOVEtMTROcXlBc2Noa0ZCMFdTbEowSWhheWNKdUFUb3EyZmFSWU5OOGFxaGtRd0l5TnVuSWFRcktFZERQSjB5dk42X1E2UFdnQXpYOGlBN2c?oc=5)
 

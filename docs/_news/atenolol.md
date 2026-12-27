@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
+
+---
+
 ### [J&K Police ASI Dies of Suspected Cardiac Arrest in Snowbound Handwara Village - Rising Kashmir](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR28xQ0JGU2E1VWxVWEE3NUp0dlByZ203ZVlOY0NQUVRiZUV2TnJtTmVGeG5DOWVvMlluWHVHSndnaVdMVHFyd1o2UkJMcXFESlFVVlcxc2pwbHhuRVdIRnpaRjBJbW5RQUtNV25QelFwbGx1alpPaldkdWIxVTE5MzExLW5pcThfSjVnN3FGR21GRHFIZEg4cTY0NndYUWM3c3FpTnIzVXI5SEdsSWExa3B1aTdfLUpNMV84ODhGbnUzZG9jMGdzQWdFSVdVX1Z3TmJTSWpmMzBuZVFyRWxpQW5Jdw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cardiac arrest</span>
@@ -79,6 +89,16 @@ Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waWdQalR5N
 
 ---
 
+### [Clearing snow can trigger heart attacks - Greater Kashmir](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUZvUnoyb3BQOExEcG9KOFZRVy1NNkJSTDRyellyUzdudk9mbkttOTJnOE00Y3pCeHJoMW5kU0llTkV3bGEySVBlV01ZN3EyYWNyQWFGdFMtbTdaaEVOQ2w2Q3RRYUwxQnJvRlJCWjhZVFFPLUgxcFR4WVREOTg1eUFJdGg0RW5fbEZBSHdiVdIBlAFBVV95cUxQUXRvdUJJUUxzb0F2Q1ZNb3NFSXVyUEZwSnpjSWFuLVB6R2JyVFNtMjd0bWh1Z3RpYkVGanRJeFRyekJSWjJzdF9FMnhDWEJSNXk2RDJ2ZXZVYXFhTWVZMVVPRGpMNFFjenZJdG1jQmJLWlpxT1BjbzBBNHJhQnFPSEt2NlZMZHB5NV9PamdJYk5wSEtS?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Greater Kashmir](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUZvUnoyb3BQOExEcG9KOFZRVy1NNkJSTDRyellyUzdudk9mbkttOTJnOE00Y3pCeHJoMW5kU0llTkV3bGEySVBlV01ZN3EyYWNyQWFGdFMtbTdaaEVOQ2w2Q3RRYUwxQnJvRlJCWjhZVFFPLUgxcFR4WVREOTg1eUFJdGg0RW5fbEZBSHdiVdIBlAFBVV95cUxQUXRvdUJJUUxzb0F2Q1ZNb3NFSXVyUEZwSnpjSWFuLVB6R2JyVFNtMjd0bWh1Z3RpYkVGanRJeFRyekJSWjJzdF9FMnhDWEJSNXk2RDJ2ZXZVYXFhTWVZMVVPRGpMNFFjenZJdG1jQmJLWlpxT1BjbzBBNHJhQnFPSEt2NlZMZHB5NV9PamdJYk5wSEtS?oc=5)
+
+---
+
 ### [Snow shovelling raises heart attack risk: Cardiologist - Rising Kashmir](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUM0MWpWVTdCRTUzeXpOM2dvcVlWcS1VMVJxWm1ROEZ2UEVYUGt3bWVlT2M2MmdiazdaZzY4eWhwTWhyNk5UdHdSbFhsWUdISzhXWlhMaWxHd05SenRTaVE1OFNwa3ctYU5oVDJEcTJwampfV2U2NVZtTWN4MUJMMUdTRG4xdmRJVWhEdFluQ2tLM2ZPcFJEcFRkZjlnaU94amU0aHlNX3U3VW40VnU2bzVVTGJKbndLbkV3?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart attack</span>
@@ -86,6 +106,16 @@ Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waWdQalR5N
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUM0MWpWVTdCRTUzeXpOM2dvcVlWcS1VMVJxWm1ROEZ2UEVYUGt3bWVlT2M2MmdiazdaZzY4eWhwTWhyNk5UdHdSbFhsWUdISzhXWlhMaWxHd05SenRTaVE1OFNwa3ctYU5oVDJEcTJwampfV2U2NVZtTWN4MUJMMUdTRG4xdmRJVWhEdFluQ2tLM2ZPcFJEcFRkZjlnaU94amU0aHlNX3U3VW40VnU2bzVVTGJKbndLbkV3?oc=5)
+
+---
+
+### [Lowering Your Blood Pressure by Just This Much May Cut Heart Attack and Stroke Risk—Even if You're Not 'High Risk,' Researchers Say - Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
 
 ---
 
@@ -206,6 +236,16 @@ Source: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
+
+### [92-year-old man with hypertension and low blood pressure, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">low blood</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3RpaUxBVUFHLVhMQzJ5MzFqZFN2dWlRVzlfSDBSY3liWm05dlI5MWRwVDlQX3owcVZGRG92a3IwTk4xTy00azdsTGZzbkZCQThCbVdndDBGWXR4X1BFQ3JQYkd1ZUd5WXNPSHlIVVQxazFpMnZuZEdVSGdEc2tMc2F0N1Q5M1k5ZEczNmxSUnA3NGpYc21JQ19fWHhXTWZNY3NfM2F0ZW9JQlVyZ2RueGQ1dlhxa0NXSXBsd2RKSXJ5Yi12clFz?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieH
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
-
----
-
-### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
-
----
-
-### [Late Recoarctation of the Aorta Presenting With Severe Hypertension and Chest Pain in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chest pain</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXRablRVSDhvTDhOUUJHVjNtNjNUR2g2NndfQWlwSWMzX1RPbXZoM25fVW1nc0k1dGJYTXhkSnZuVGRyUUFnS0FFbG5YdWttRmdjNkN3TER0TW15Uzgzcnd3YUJmT0EzLWJSQTlvYmtQODMwdjFZc3FrNzlsbUdPUUp0Y0FiY3pBdDVfZHNHY0lacEFJcXRSd3ZHcFB1aXpJSDVLbXJ6ZzljaS1fTnRuNE5GcWdYeE5ua0hlQ2cxY295Ym5yZFRidW5QNnRZTjBWNU5tN1IzcDlhZ1YzdmFlbElYWDV5eUk?oc=5)
-
----
-
-### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
----
-
-### [Transcriptomic study flags three genes linked to pulmonary arterial hypertension](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
 
 ---
 

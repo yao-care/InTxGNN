@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
 
@@ -191,6 +191,16 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
+
+---
+
+### [Colorectal cancer on the rise in adolescent patients: Study shows - Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVhjclFVbzNWMFR2ZjN2SDA4Uy0xQ25naDhOTlcwUkZXbjE3UW1BOEU1dVMyeGQtRl9ubzhUUkFWNU9rbXRUbmZxS24zM1JIZGxodm1uN1loVmVwcjBfUEE5ajREdC0yNGhoNl9Oa2VYZnpXQlpaX3oyaTJQZ0tqVVRtWERIQkxWRmlHSWZnN0hwZmJwMldTUmdfTnZXU1U2cXR0Y3FKZWJKZUdHcjdDRzQ4SdIBuAFBVV95cUxPZEx2WnVxZWNhRmJqdU1tYTZGRDdNSWhWUFVrbnByNmtqU2RKaHhXeHk3UHdKZnhFSURYblFRMnEzb1p6ZzNCM3JMZWdyTTFhS2VlX1B1WWZlZUM0LXcyY2FkWTFQa25ROV9fZnhSS3V4M1dCR0NRSHdLaU10TVltQ1M1Z3FzYm1sWlhiMVlVS2NXdkpXcHpoMlBRcUxJYlRNRkxTYzMwaEhHWWNNZlhwM2ppc1lVNkVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVhjclFVbzNWMFR2ZjN2SDA4Uy0xQ25naDhOTlcwUkZXbjE3UW1BOEU1dVMyeGQtRl9ubzhUUkFWNU9rbXRUbmZxS24zM1JIZGxodm1uN1loVmVwcjBfUEE5ajREdC0yNGhoNl9Oa2VYZnpXQlpaX3oyaTJQZ0tqVVRtWERIQkxWRmlHSWZnN0hwZmJwMldTUmdfTnZXU1U2cXR0Y3FKZWJKZUdHcjdDRzQ4SdIBuAFBVV95cUxPZEx2WnVxZWNhRmJqdU1tYTZGRDdNSWhWUFVrbnByNmtqU2RKaHhXeHk3UHdKZnhFSURYblFRMnEzb1p6ZzNCM3JMZWdyTTFhS2VlX1B1WWZlZUM0LXcyY2FkWTFQa25ROV9fZnhSS3V4M1dCR0NRSHdLaU10TVltQ1M1Z3FzYm1sWlhiMVlVS2NXdkpXcHpoMlBRcUxJYlRNRkxTYzMwaEhHWWNNZlhwM2ppc1lVNkVQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3h
 <span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
 
 Source: [Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
-
----
-
-### [Microbiota Changes Linked to Colorectal Cancer Treatment](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
 
 ---
 

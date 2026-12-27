@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+---
+
 ### [White Matter Hyperintensity and Functional Outcome After Acute Ischemic Stroke in Bangladesh: A Prospective Comparative Study](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VDliUDlMWEhGWDhPc0t5UmViU1JWWXo4UmVqTlNvYUJmdVNSVVlFV2JZYjhtb0tLaDZZMTdCM0J3R2xEU3I3RVRlX0pPNFpyMW9ocURNeXdYSF9jaVZOa19DZ3hxc3J5WGJWeF94Yy1fT3FfX0JSQnY1dm9qRTBxQzFCU05NY3dBMEtKeVc1enpEc21SYjdxcU41Y0dQU3NzM2tkSUtRTGt6VUVyYmFubHlZeTJ2ODA1Y2sxRm1rUm9DWlFYTEZXTkUwZU5mazZuX01XSk5Mc2hGM1JPc0YwX3A1R1ljaGVtQ09QMHZGZ0E?oc=5)
 
 2026-12-27 <span class="news-indication-tag">stroke</span>
@@ -63,6 +73,16 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlOR
 
 ---
 
+### [Lowering Your Blood Pressure by Just This Much May Cut Heart Attack and Stroke Risk—Even if You're Not 'High Risk,' Researchers Say - Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJGN0hWRVlQSGlCeEFicjBSSTR1ZjZEN1RxM0FUekczQmM5UzBfSTRGWmVtQWs4dDlqTmplbFNLUGFOREVWbVVBZnlEb2JsWGxDTXJNV1ZPSE5zMTBRdVYtb1pJRG8yakhyTkJvVWlQeXB3dk1zVG5WSUR2SGQ3YUo0Vm5ocnZiVEhn?oc=5)
+
+---
+
 ### [Stroke in young Indians: Why every minute matters](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGRFSFMtc2stV1E5dzQ5MzNhZ3hTWUF1Mzd5Z3o2YldVUW1UWmZQOGhYTVBCRUt4YlVyR0xCTnc4bEpNamhzWTZicVJPUlZweU5JUV9SSGtkUnltSDREa2dkQkV5dUM5UVlTTHMzeW9zQy16dzlHcXY4bVRFS2hJaUpPdW9JN2lFeG1fajdSM0Z1NVNwX19fQjd2aW82cmc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span>
@@ -75,7 +95,7 @@ Source: [https://www.metroindia.net/](https://news.google.com/rss/articles/CBMin
 
 ### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
 
-2026-12-26 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiovascular</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
@@ -526,26 +546,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWg1VGVJUT
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Nerdbot](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjdCUm9RLWZmbDYzMG9iam81bzdVamxGM1VETjg5TGludklZdGhzRTk3RVRlU1NWQ2dNcnFGcnV3X0F3UEV5UzlTN2NibHIyRnRFX0poSFl2QUNGU3N0SlNLQndvQ1dma0JYMlZFLW5FYzNObHJmaTJOajk4RDFScmlxeEpwUnBFMV9oTDB0ekxWUFZCdTlLTEZVWlBJbm5vbk9abzMzbTYtZWlFV284c2JGeUwza0VBUEhwWGhJYmktSHg5d042MHBWQlA?oc=5)
-
----
-
-### [Co-Processed Vesicle Formulation Reduced Stroke Injury Measures in Rats](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTlISTVlVld4enZkSm94NVM0Vl93Z1FhSVdockxtQ19TY0ZOVzlzVlNsalZENlk4Y3l6S1Z2a2ZRcU9QMXpZbFNGWTNYTjdMcFNMMVF6QV9Zc2xKSUwxWFhYblVOMWs0X2FjclFSZk85bVNyTzcya2N3eWlkOTVxektVQ0gzb2Q1MkdoWnZObFFnX1BBdVJUZWt3OUU?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTlISTVlVld4enZkSm94NVM0Vl93Z1FhSVdockxtQ19TY0ZOVzlzVlNsalZENlk4Y3l6S1Z2a2ZRcU9QMXpZbFNGWTNYTjdMcFNMMVF6QV9Zc2xKSUwxWFhYblVOMWs0X2FjclFSZk85bVNyTzcya2N3eWlkOTVxektVQ0gzb2Q1MkdoWnZObFFnX1BBdVJUZWt3OUU?oc=5)
-
----
-
-### [Stroke Thrombolysis Was Followed by Arrest After a Recent Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
 
 ---
 

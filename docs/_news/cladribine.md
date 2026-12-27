@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cladribine News
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 
 ## Related News (50)
 
+### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
+
+---
+
+### [A Dead Man's Bone Marrow Is His Best Shot at Beating Leukemia at 66. The Only Hospital Offering It Isn't in His Medicare Plan - 24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMigwJBVV95cUxOckdsMUd5V2xQMjROZlBpdG5PWGFRdEdwMU5NQ3BuNWROelBMd0ZtZmVaclJ1eUZKSHpCQ3VfRnNydkdmZEJGemxScGtJazFyUEE5RDJQaWhqYjhVQ1lLek0wSkl0YU92RGxmOFhQSzFYRUJ1dC1UOHlmV2h1RzM0QkNjck9OcW5NOTYwdko1dmQ1SmtqWkN2NFZFMUhubTdObnJSWDhQS0JrMV9neVk3TEpONHd2aGphNHczUGNBLXNhSkJWZ012bVROb1JSR3loNWRqWlhyRFpkT1Y2am1pTHQ3TzVCQjFtaUlZckV4T2FZOGR6T1dHQklQRWhHNUtDNzZZ?oc=5)
+
+---
+
+### [Emre Eşkazan: Understanding TKI-Related Toxicities in Chronic Myeloid Leukemia](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVGFCYjJ0VlZPQUc2Vkc2S09xSUlSUzJ1LWRldnpQN1BuZ2VadnNDTzNqZ19XTVZMZXB3M2pwRFpmaVlLM3dUamhud3FnRlc3R285VktEZjQ2UVRQTnc?oc=5)
+
+---
+
+### [Rare Liver Cancer Mimicked an Abscess Before Biopsy Revealed Its Identity](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
+
+---
+
 ### [Spontaneous Gingival Bleeding and Progressive Ecchymoses With Pancytopenia Concerning for Acute Promyelocytic Leukemia: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
 
 2026-12-26 <span class="news-indication-tag">leukemia</span>
@@ -48,6 +88,26 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQenJZbkJMSjZ0b0R2QjF0UUIxaUFObWFTbWp2emM3YndLRW1yZmpOckJxaUc3RkZsb204VmJLeGdhclpKZng4d0p5WkdFOHJUWlpzbERkdllzM0JmVGFZQ3hMYktzQk1GWmtTWVZWTTVDYTZaRFlsV1ppVVpmN3VpTmNiNDlwM3Nmc2VpMFhsLVBTYzNJdnJyRlZRRFhLX2tIaEZIRkg4djFNcnBhMUVoZEYtSnk1ODRTRXVqRU1KMlduR1lGMjV0cXNkSzVPVEFsbEZCenpZdTlLNl8yS2JodE1SZ3pQY1ljWWQ2TUJfLXBHaEdUR0hCQklOQmhnSndK?oc=5)
+
+---
+
+### [Leukemia survivor meets bone marrow donor who saved her life](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [kens5.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQXU2N0U0bEo1QXRwNUZIUWE4Yi0ybndFU3VSYUJlbTdTRXJrMTE1RHM5a3BvSEZtQXVNTkU2aXh0bzlDN3U3b0dJTHQwVXNzTzI5bWNKTUtoQTJsOG5nTkxXMk5FS0JqMmVlZmZJeHVVbG1VSVl3eWEwTzIzN0JKNGNJODZUdV94bWFXWklOX1p0Sk0wT1MxSU1FTklrLUNGVkhreENjWHhBNlg0MHpvYkhuUllZZ1BxMGZtOENVSkpmUENsaXJhUnYxZEtrNlVvOWMzQ3U5UTM1bFB6LWN6OA?oc=5)
+
+---
+
+### [How an 8-year-old New England Patriots fan battling leukemia who wrote to Santa twice ended up fulfilling - The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiygJBVV95cUxNNDE5M1hVSWJLWTRMSkwxUGVlX21rV202RUNpSUp3MWQ2Uy1KQU5qZlVaOVdoRUhaTGRLNmZIVWpUSi1Cemx0aXk5OFB5SEppVmpTeFp4TXJJUTE0ZXpzR21fZHZTLUpVWFdVWkpjTkpiVnJpR3dfUlc1QUhCTDlRMm53bjRrZmo3WjdWTHZVeTdJWDFyRDcyR0RTZ3QxSkVldXhlcVIxZGVXY1ZvcjRwaGZGc0gtQ2dQNWdlbVpEdGhOSGFNSDRRVjk1VjVBX2JuUnA2N0Y2bGdWcFplNmJMdFZiNFp0NDBLbnRKeERpdTVLS1l6ZXNYUmxOTXRfVzBRRnVEN20wRFljdzdfZ1N3SUY3V25mYzFfTW55Rm9IUjFwTEdpQXBhd21HS2RUNEdoemYyMVg3Uk5oZlg5Q251OW0wdVJZcXJncEHSAc8CQVVfeXFMUFJfNXVCSHNPOVVYUzEwUzRzZDFINFZ0MDY0SHJtT211TTRpRWdfcFFpdHo3SzViNS13eWdJczRaeEhyYlBieXA0NDRySmRwMlZQU1l5ZS1ER21OcWxYVlBhSnRHWHM3RVVaNVd3d0xhMU9iY0lQY0RIR09FUjlFTW5WemZ6ekcwQjc4VDY5bVh4a20zN2UwbWhINHk1SFdnd3R4Y21HcGtHaWI5d0ozVHRlc21PNUllbTZ4NDRXNUVJTUlZa19CclJ6cDl0eFViaGo5VnUzd0Flel8xRzVlbVhkTS1xajVwSFRzb0xtc1M4dWNKZThHR0c3TlZtVHowNEZyVlUwQ01BbkMtS28wdWhQSGZ2U3hlWUI3RmJadnFLWXNMejdta1U4bEFaejZ5SzNwNmFpQXhvTjMtbkxLS2oyNkg0SEZua1Vrb3NJbHc?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJW
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [The next frontier in blood cancer research is between hospital visits - Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
-
----
-
-### [Small RRMS Cohort Reports No Early Relapses After Natalizumab-to-Cladribine Switch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
-
-2026-12-15 <span class="news-drug-tag">Cladribine</span> <span class="news-drug-tag">Natalizumab</span> <span class="news-indication-tag">RRMS</span>
-
-<span class="news-basis">Link: “cladribine” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
-
----
-
-### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
-
----
-
-### [The leading cause of liver cancer, doctors point out the warning signs.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN05zdi04a3lmbUdBcW5CQmo2b2lJOEZTaUM2a1g2WVVKTzl0U0pueFJxVnZyN0JhRWR2bzJNYUhYRERJQ2dGc2NscmJyenJLU3VfT0JuTkRVcDFGTkNlVGIyV29ydmRlRVNSdGZtSDFwdUk3R251UUp6ZkNzZUhHSjNEVzBTLUwwejBqWGpXN19hdmkwZEc0?oc=5)
-
----
-
-### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
----
-
-### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
 
 ---
 

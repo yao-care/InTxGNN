@@ -3,9 +3,9 @@ layout: default
 title: "GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach). 5 articles, 1 related drugs."
+description: "Health news about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach). 4 articles, 1 related drugs."
 permalink: /news/gastric-adenocarcinoma-and-proximal-polyposis-of-the-stomach/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)?">
-<strong>GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “GAPPS” and lists the
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Division GAPPS Class AA District 1 Boys Basketball (2026-27) Rankings](https://news.google.com/rss/articles/CBMingJBVV95cUxOekVFRUpPSWNDTmtwc1dPSGhoT3VCUXVqN3pMY0ZzWVF1SVNZdExVZDFnc2V1S1pYU20zQWd0ZF8tQ0pkSXZaRFZqUDdYSF9VS01oRlVLT2sxUjdzT1ZHajNGZ0Y2eWRrNjhZVDhUZWhUUXR3aHJ4ME5aTEdueTBKZ0dWbEF1Y0wzai11VEtZaklkUHdYTnhRNUFQME0tZjRhZVloWUdfVUpYOXkwWWRGbzRGY015YWRXdnBpeVhwYnE0dFBWSzhtTXpCaUdRWTB0NXdhWDFNZUtzS3VpMUJkUjhVUFVndEJVcW5ZelZ5N3NrVmM2cGt0cXNxVG5QX0pTdjNhcE1tYVN6VG9oT2d3S3lRRXVrdEJWQlo5dkZn?oc=5)
 
@@ -61,14 +61,6 @@ Source: [Forsyth County News](https://news.google.com/rss/articles/CBMimwFBVV95c
 2026-12-14
 
 Source: [MaxPreps](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDJtdENsdDlEbXhSYVNFSWtTUFE5ZkppS09DdDB6T1p1dGl0ZnhGaENNdFJzWk52V2YzQUFQTEhBRkk4ellkU0prRmU3clJ0STdINUJHQjNPV3BEcS16OXM3dDhvV3FBU1JhaWZ6M3k3cWVWZnc3WEpIdVZkYWVwYjZ1ZTA1ckI1d2R0WC1mdm9rOEJQSmFDN0hxeVZZVVRfMk91VDd2b0JscG15ZE0ycGVybkhUSThSVjBOY1NfZDhoY0k0VkhXZ090Q2RuVG02VGtKcUlNZFgyNm5FSTJBbHRlWDlac00?oc=5)
-
----
-
-### [FOOTBALL: Dawson-based North Georgia Tribe take home GAPPS 3A state title in dramatic fashion - Dawson County News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHRlU0VnMGtyQTdzU1YyX3VpVW1pWkFpVGpWeFV5bXhpTml6VWw5cmZlaW5WRjVlZUJ6SUdCQUxpUkpGeGNJMU5Jb0RwU2N4cFZlRnlidFRpRWlablFldlBmMG4xSlZLdGQ4eHhLVW9QRVp2STFqSDRmb05qamExR0ZCWXNvNnJyZmN6TUpZZFVHYUYxZXlMaDVxOGlyUTR5ci1pbGtrMlVnUEFGSUctVll0Rl9iYTVvTm5z?oc=5)
-
-2026-11-27
-
-Source: [Dawson County News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHRlU0VnMGtyQTdzU1YyX3VpVW1pWkFpVGpWeFV5bXhpTml6VWw5cmZlaW5WRjVlZUJ6SUdCQUxpUkpGeGNJMU5Jb0RwU2N4cFZlRnlidFRpRWlablFldlBmMG4xSlZLdGQ4eHhLVW9QRVp2STFqSDRmb05qamExR0ZCWXNvNnJyZmN6TUpZZFVHYUYxZXlMaDVxOGlyUTR5ci1pbGtrMlVnUEFGSUctVll0Rl9iYTVvTm5z?oc=5)
 
 ---
 
