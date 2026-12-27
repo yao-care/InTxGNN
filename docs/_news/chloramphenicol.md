@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloramphenicol. 8 predicted indications."
 permalink: /news/chloramphenicol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-27
 ---
 
 # Chloramphenicol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Chloramphenicol?">
-<strong>Chloramphenicol</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Chloramphenicol</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Chloramphenicol with the lat
 <p><a href="{{ '/drugs/chloramphenicol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Tulane University researchers assist in development of vaccine that may help dogs combat Chagas disease](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaUxnYnFhMHdCbjNfYTVfaUJWeHZKdVBaNFBFV0pPdjdQNUx6UTBRemwwRlMwSDl3MjhqUVY1aU9VQy1fUjFjYlFpRHJjeTMybUpmMVc2blU2Mk1Cd0RjNQ?oc=5)
 
@@ -69,16 +69,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhy
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
-
----
-
-### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Chagas disease</span>
-
-<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 
 ---
 

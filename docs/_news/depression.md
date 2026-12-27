@@ -3,9 +3,9 @@ layout: default
 title: "sadness (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sadness (depression). 46 articles, 4 related drugs."
+description: "Health news about sadness (depression). 47 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # sadness (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about sadness (depression)?">
-<strong>sadness (depression)</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
+<strong>sadness (depression)</strong> currently has <strong>47 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “sadness” and lists t
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 

@@ -73,6 +73,28 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdm
 
 ---
 
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L3)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
 ### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
 
 2026-12-24 <span class="news-indication-tag">gout</span>
@@ -530,16 +552,6 @@ Source: [SoGlos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR0xldkFMQ1
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
-
----
-
-### [Proactively protect children from the risk of meningococcal disease.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0U2VTEwOHdHdEppeVk0eExseXFiSnJFcXZuOGwtV2hoY1QteGN0LUEtOE0yV1pGUTBkWTd0enBseXBzRVUxdTQ0Z2hjWWsyLUhEVmxVTURHX1FwbS1qb3BIdTZxaHlFRy1pWjdadFhwR2ZwNlFyd0JueW9KZmQ3SjlXOUQ3Zw?oc=5)
 
 ---
 

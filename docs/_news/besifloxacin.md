@@ -42,6 +42,28 @@ This page combines the AI-predicted indications for Besifloxacin with the latest
 
 ## Related News (13)
 
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+---
+
 ### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 
 2026-12-25 <span class="news-indication-tag">red eye</span> <span class="news-indication-tag">eye disease</span>
@@ -159,16 +181,6 @@ Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95
 <span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
 
 Source: [Chronicle Live](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVxMmRKQ1VFVHZUQWFzTERtUmNwQk45ajg0MEl3UkZJTHlFcWs2NGU4VjBrUkE0VHpIMHIxRlFlVllkOHV6TWtaejAyRUllaU5GR3RGZUZhbGV6TlVhMnFYYUluU3FCci0tSmZ6TzZqN3FhbWR2QXdySk9zTUR0MkFfa3pmRzN4eDdia9IBkgFBVV95cUxOdUs4UHNXcWNfQU9qTlh0NE1HLUFDaFduT3VwbnJtZTBTZnBrWE5CNXdINkVQMEJibkV4dHowS2dvQzlQelNneUtoTXFTUHVla2NnMWgwNVo4OG9WVVJsZ0xIV3JtbmEtemV2T2tacERfSkUyTnQydXkxYlEwZHBSU3Z4Z0pSV0ZvNC14S2dKczNpZw?oc=5)
-
----
-
-### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Chagas disease</span>
-
-<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 
 ---
 

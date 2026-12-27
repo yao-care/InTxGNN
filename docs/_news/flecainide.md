@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [White Matter Hyperintensity and Functional Outcome After Acute Ischemic Stroke in Bangladesh: A Prospective Comparative Study](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VDliUDlMWEhGWDhPc0t5UmViU1JWWXo4UmVqTlNvYUJmdVNSVVlFV2JZYjhtb0tLaDZZMTdCM0J3R2xEU3I3RVRlX0pPNFpyMW9ocURNeXdYSF9jaVZOa19DZ3hxc3J5WGJWeF94Yy1fT3FfX0JSQnY1dm9qRTBxQzFCU05NY3dBMEtKeVc1enpEc21SYjdxcU41Y0dQU3NzM2tkSUtRTGt6VUVyYmFubHlZeTJ2ODA1Y2sxRm1rUm9DWlFYTEZXTkUwZU5mazZuX01XSk5Mc2hGM1JPc0YwX3A1R1ljaGVtQ09QMHZGZ0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VDliUDlMWEhGWDhPc0t5UmViU1JWWXo4UmVqTlNvYUJmdVNSVVlFV2JZYjhtb0tLaDZZMTdCM0J3R2xEU3I3RVRlX0pPNFpyMW9ocURNeXdYSF9jaVZOa19DZ3hxc3J5WGJWeF94Yy1fT3FfX0JSQnY1dm9qRTBxQzFCU05NY3dBMEtKeVc1enpEc21SYjdxcU41Y0dQU3NzM2tkSUtRTGt6VUVyYmFubHlZeTJ2ODA1Y2sxRm1rUm9DWlFYTEZXTkUwZU5mazZuX01XSk5Mc2hGM1JPc0YwX3A1R1ljaGVtQ09QMHZGZ0E?oc=5)
+
+---
+
+### [Why do heart attacks increase in winter? The warning signs and a heart safety checklist - India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlORE9STUFNb1VyT1VOaUZxb0h3aVVQbFVka3pGSEthM09DS2FHQmRHWWdLNWdOYmFQd20wR0dSLTFod1Ixdkc4TWlGcGNZZC1nQmh5bHd4RC0zVk9fNEsxY01ZT1ZHOVlLWU9kRUVaaDVtOEwzcldKc3ZNbk9ndHl3dk5RY1VHaGxQY0lXcW1rREZzeEp5SkpXUUZxWVZIU3h1N0MtMWI2ZzJ4VzhZMmpzNNIBuAFBVV95cUxOb0NlLUxqM0VFRHVnQ214eHpFQ3BtRlFlSDIzR1ZrMElaNXVYRkdodU9MbTNwWmZYQVdESlIxVnFSZDJzaVVRRnlXWnA3ZWlTd2pZd1p4RDQzZEJ1aUhnTkpEYl80ckdwd0oxX0l2eTBWOGJuYUo4Tm9vS2ZUR0VnUHdPUWsxWnhTOUROLXh6YTJZUFBNT25TaHo3V19Na2FlM1BTWi0wcWFZR0diN2ozbTNpY20taGUz?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlORE9STUFNb1VyT1VOaUZxb0h3aVVQbFVka3pGSEthM09DS2FHQmRHWWdLNWdOYmFQd20wR0dSLTFod1Ixdkc4TWlGcGNZZC1nQmh5bHd4RC0zVk9fNEsxY01ZT1ZHOVlLWU9kRUVaaDVtOEwzcldKc3ZNbk9ndHl3dk5RY1VHaGxQY0lXcW1rREZzeEp5SkpXUUZxWVZIU3h1N0MtMWI2ZzJ4VzhZMmpzNNIBuAFBVV95cUxOb0NlLUxqM0VFRHVnQ214eHpFQ3BtRlFlSDIzR1ZrMElaNXVYRkdodU9MbTNwWmZYQVdESlIxVnFSZDJzaVVRRnlXWnA3ZWlTd2pZd1p4RDQzZEJ1aUhnTkpEYl80ckdwd0oxX0l2eTBWOGJuYUo4Tm9vS2ZUR0VnUHdPUWsxWnhTOUROLXh6YTJZUFBNT25TaHo3V19Na2FlM1BTWi0wcWFZR0diN2ozbTNpY20taGUz?oc=5)
+
+---
+
+### [Stroke in young Indians: Why every minute matters](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGRFSFMtc2stV1E5dzQ5MzNhZ3hTWUF1Mzd5Z3o2YldVUW1UWmZQOGhYTVBCRUt4YlVyR0xCTnc4bEpNamhzWTZicVJPUlZweU5JUV9SSGtkUnltSDREa2dkQkV5dUM5UVlTTHMzeW9zQy16dzlHcXY4bVRFS2hJaUpPdW9JN2lFeG1fajdSM0Z1NVNwX19fQjd2aW82cmc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [https://www.metroindia.net/](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGRFSFMtc2stV1E5dzQ5MzNhZ3hTWUF1Mzd5Z3o2YldVUW1UWmZQOGhYTVBCRUt4YlVyR0xCTnc4bEpNamhzWTZicVJPUlZweU5JUV9SSGtkUnltSDREa2dkQkV5dUM5UVlTTHMzeW9zQy16dzlHcXY4bVRFS2hJaUpPdW9JN2lFeG1fajdSM0Z1NVNwX19fQjd2aW82cmc?oc=5)
+
+---
+
 ### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
@@ -50,6 +80,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+---
+
+### [Heart Attack, Stroke, Bowel Cancer: The Warning Signs the WHO Says You Should Know - upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
+
+---
+
+### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 ---
 
@@ -496,56 +546,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
-
----
-
-### [Sleep apnea and stroke: Why persistent snoring should not be ignored - Mathrubhumi English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzZ5RzJIdWNLamlqd3pCSnB1NEloekRWekxZUmVGOWNoUEhNZmdFN2JQZXh0UGxUNDFYMUR2dkRLLXdYemgyWFNzTzRBeFdYdkZsQWFKRlFVYllSMnFiZ255QjlfdGhzbHl4N2hUMHdEZWpNbERZZm9LbGtmUE9Lckk5U0V6bkxBVzdVYS1haFpPRE9scGdIZ2xkMDBKUWYxazlWX0oybHlYZnZZVGJ0ZzFtWjE1cHhTZVhoeTVMMG80bEXSAcgBQVVfeXFMTjN6SGJEYjZNX0hnOVpTSnhkTEhlZ0h6ZlV4eGZwOG5lZmNnbkNYUEJEdmlSR3JxSmhlWFJXTWNKRm1VVEVtZ0FxTnFZRWpkNWxhWUQwRXY2dFBHTDk0UF9FaDgtZUhBZXlYcFpfa3RZN1RETnQzTzcyaE9NZ21oTzAwQU1LRWlRd2hVUkJLQXB6TF9LWndvOUFVT1Azd2w1SndFbzlJOWlTSk9nTWVNaHlRbDFJbUt1X3dVNGdJQ3BJaUpGQ3NWQ08?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Mathrubhumi English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzZ5RzJIdWNLamlqd3pCSnB1NEloekRWekxZUmVGOWNoUEhNZmdFN2JQZXh0UGxUNDFYMUR2dkRLLXdYemgyWFNzTzRBeFdYdkZsQWFKRlFVYllSMnFiZ255QjlfdGhzbHl4N2hUMHdEZWpNbERZZm9LbGtmUE9Lckk5U0V6bkxBVzdVYS1haFpPRE9scGdIZ2xkMDBKUWYxazlWX0oybHlYZnZZVGJ0ZzFtWjE1cHhTZVhoeTVMMG80bEXSAcgBQVVfeXFMTjN6SGJEYjZNX0hnOVpTSnhkTEhlZ0h6ZlV4eGZwOG5lZmNnbkNYUEJEdmlSR3JxSmhlWFJXTWNKRm1VVEVtZ0FxTnFZRWpkNWxhWUQwRXY2dFBHTDk0UF9FaDgtZUhBZXlYcFpfa3RZN1RETnQzTzcyaE9NZ21oTzAwQU1LRWlRd2hVUkJLQXB6TF9LWndvOUFVT1Azd2w1SndFbzlJOWlTSk9nTWVNaHlRbDFJbUt1X3dVNGdJQ3BJaUpGQ3NWQ08?oc=5)
-
----
-
-### [AIG Hospitals launches dedicated Atrial Fibrillation and Anticoagulation Clinics - Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXFTMDRETV9tX2R0Nk5VY2R2R1J4ak5CSEdWaGtOa2ExVXd4b09FWTVwT3NUVHpnRXFvX3NjTEc5Ums3VUExeW0tQTlxWC1hdE5xU1I2X1VSVmIwd053eWpOSTlKSlZoYXZzXzVBX25sM19fUEt2Q08xNG5oTlp1dHcxN24yOUNmZF9sWjlqZ2ZIc2VLQzB2Uy1EWEtXMkpkZTBpVFVRXzlTUmZONFNySnQ1c2pDdGZMcGt4SHJ6bEw3WDRPMUZnOUpXYzVCdHRzQmxMRUYya2o3VmxYcnZnbFVB0gHnAUFVX3lxTE5jbU1idzNyZ2FpaTQ1UWoyWUVJRmV6Ty1ZRnVQRXNHZEFIQkhZYUJwWHRIQ0RwZS1DLWcza2k0X0E2SkVLRzBCcjM2S0ZyazFUMklvNm1NRUUtQ0dqZVdtcVlxOGR0Z3VaMlZRVGIyTjlfZ2JfcFFpaGlkT08wTl81WGFNdTJ3UW9DSmw0OG5aVWY1aHc4ZVN2NGp4cFhkYmRoblRDbXk2TWdXOXVWeFY2YTBPRENLRFM3VmZUQnRqbUxuQ1l6bWF2djVQRWVaRUFSVExrYzdPeHJuMFZrMV9nWkE1eDlpcw?oc=5)
-
----
-
-### [With temperatures plummeting, doctors warn of 5 principles to protect cardiovascular health and prevent stroke.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
-
----
-
-### [With the cold weather bringing the number of hospitalized patients to a standstill, there's a warning of severe flu complications and the looming risk of stroke.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkYxakt3bFJQLUlwblNhMUFQaG9lYS1Va29ES2R2MGtkUlBWYzRzUWViOS0tSHF1RGxlWUNCSGFfcUZZLTMzdVVJeGl6bW4yTjAtNkdWb3QweTgtVF9KMFU2XzFiMHBhVjBta2Rnc2VuaTNobml4X2Z0MGlCcktYVEdGSi1YOVpscUFxN0JQNWltN1JoY3ljb1NtY2hiMVFZRTFUQ3NCdzg5dmZGWHc?oc=5)
-
----
-
-### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 
 ---
 

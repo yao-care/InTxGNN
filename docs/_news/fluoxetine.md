@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fluoxetine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Stanford Study Identifies 3 Brain Types Linked to ADHD and Anxiety in Children: What Parents Should Know - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlIMFltY25sV0ViN1pzLUhQdUVLX2FTaGw0V3gwT3dZekVQejZHbGg1LXpkb3A3YjlBbFFtV29GWlFrSFJmcVRyaDIxOXJuUGlFSmVXSk1BTjdZUkZpZ2ktb3JqbTNOemZwWU1DM2p1NXlxMkhaSmc5dVdNZVB5enVUV1JubndMRXJPYTZ5QUxhNUVuampjSERGUUFwU2hYNmEtMXB2dXBCRTVma1JQTlRR?oc=5)
 
@@ -529,16 +539,6 @@ Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
----
-
-### [The Emotional and Social Impact of Pet-Related Anxiety - Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWlSaFZLSzcwY0Y4NGRsdDl1MUt1R0QwY1U2QzJYMTNZbEl6eWUtaDhkLTV2bUFSLUNiY1RMSzFQZFZ2NmdrLWxoRTNWcElkSGV6WU1fS1FFdnllQy0xN1hZeXRVYVZoY0dWV3dvUEt5MGxfRWdHdG1iWk9DQkxSYW43WkduUThhaUFjTHFtTER2cEhnQ1EtTlJLMXlFbFFaZnI2Sl94MTdZZzhGemd0dkZxd0NETHUzcU1wSmZGYTVQOEw0eThwVGd3MXE0bWs?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fluvoxamine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Stanford Study Identifies 3 Brain Types Linked to ADHD and Anxiety in Children: What Parents Should Know - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlIMFltY25sV0ViN1pzLUhQdUVLX2FTaGw0V3gwT3dZekVQejZHbGg1LXpkb3A3YjlBbFFtV29GWlFrSFJmcVRyaDIxOXJuUGlFSmVXSk1BTjdZUkZpZ2ktb3JqbTNOemZwWU1DM2p1NXlxMkhaSmc5dVdNZVB5enVUV1JubndMRXJPYTZ5QUxhNUVuampjSERGUUFwU2hYNmEtMXB2dXBCRTVma1JQTlRR?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMipwFBVV95cUxO
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFh5b3lpRlBqZmtkcFRMVFJ0LWJyTElNVWNNN0llOTFJNkpNS19JQWpWX2xleGxmQUtYSWdkV2dNaFpsZUMxWmVtNHhXN0VraHZnRjdGMVVLeC1FVEU0Vkp1SU1RM0tYUUZlcklUSUZscFhXMV9McVMyaWx4cUx1UVpySUVsaF9LMGVVSU1nS1g4SFhYODZNX3V0V044TkZUeU9WOGdzblJ1M1lkWlk3N1BvS3RlLXgy0gHAAUFVX3lxTE9kNkItdGNnYlNLOENTTmtiVGM2SW4yeldnYWVmWFRjbGlJQ0lLUWZsaGkwZkVNVHc3ckdlVTAwcXBNMHJGQlowUU9za1lyNGd0cXdUYVUzWm40MlVPVENRR3hGOW1aWmcyT1ljeWdWTjdfRm9hN29OdE5CU3NpYmVzODcxSE1HblpzQ2taQ0NMYXJKTDJYdlJwR191cjR5THc1NTlxd2hhNGpfWHFvMEd1dGlzbldqaDE5SjdHdk92Rw?oc=5)
-
----
-
-### [Repeated Depression Remission With Improvement in Anxiety- and Trauma-Related Symptoms Following Sequential Intermittent Theta Burst Stimulation Courses: A Case Report](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQRGRZTEpJWVNwbk53ZjI2QXpocU1XQVpfZUxMd1JBVWw1Sm9sbzRBY0IwaVB4ZXdWemZzYWl6b1JNRVl2aVpHLVo5QnpINnN3R1Q3N0diRzVIUHczdEsxU1hUVDhQcEltNEFOckJiSG54NUFGTFkwcFBuQ3Y3OUt5UVU3U3R1a213Y2ttaWdYbTdWdU5oTnJtMmJSVjVxb3lDMXZ0ZEpEMUl4Skk3ckFzWmwtRFVJLXFBQTROSHBTVkdkWTRqY1ExN1U3bkZNVWdPNzhQZWhzejk1TlZDUEF5dnFNWnJWRWJhVUJ4eXdTLUF4QzFDZ016RmU2bWxkSFZXbWdxTkJoRHlqZlRiREdDQTNwdGlnd1RGYmxib3p1TWk2eTdtZ2RSSmdNa3VPUQ?oc=5)
 
 ---
 

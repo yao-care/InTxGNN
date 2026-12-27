@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
 
@@ -46,6 +46,28 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
+
+---
+
+### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
+
+Caleb was born at Royal Manchester Children's Hospital on December 3 last year.
+
+During pregnancy, doctors discovered the left side of his diaphragm had not formed properly, pushing his stomach into his chest and his heart to the right.
+
+At 26 weeks, his family also learned he had Pallister-Killian syndrome, a rare genetic condition affecting muscle tone and development.
+
+He had major surgery when he was just eight days old. And even after he went home with oxygen and feeding tubes, the setbacks kept coming.
+
+"We had him home for eight nights... He then ended up at Blackburn Hospital for three nights with bronchitis. We got him home for another five nights, and then on May 5 we took him back because his oxygen requirement just tripled."
+
+Another procedure on June 2 changed everything, with his mum saying it was like having](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZml6RVc2b1BfSGxROFlnS3licXlpZ3pVcjZuLTAtY3hGcU51QnhSYkxraTV4QUtjdW81dGY4TWttaVdBZlY0d0lBVjl5QnhlajRkNk03MG0zM1AyY0RrNHNObTNJZGUwMVV5X3RtdVpXSnRrRE9OT0loQi0yNDJHYUJWc2g1Tm81SEdpcXM5Qy0zTEJYQlNPUHNwNGZqUE1lUnZtdGRyaXJCVTFKQjBOQXQ1VW1mVHNDdm55UXo4ZGZfMWlfN1p0UW9ad2h3OXpTcXFvSzFuWDd1bVF0MkhPUUN4ZnhpeHc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 
@@ -181,16 +181,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNM
 <span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTE5sSUUybUFha3JEYlRLVWJzZTF1dXhoUWdZSGtWM1JKNlVOckhDdXpocURlRDFwTHRkNDJRVkZDdE81Y0F5czkyOHVVem1aT3o3cTNHUVNVOHYtMkZ3b19nbzRMaDNYZ2haeG80czg5QnRiSm1mZWNFUWI2cFptZw?oc=5)
-
----
-
-### [First-in-human results of NKT2152 monotherapy, an oral HIF-2α inhibitor, in advanced clear cell renal cell carcinoma: an open-label, multicenter, phase 1/2 study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c1NOaHA3WjA0NjJqcm1XSTV3RG1yLXdRRXZOdll3dkdfa1pSeWJUcFRWNFBDN0JYX3hRRHQ2cWVJVHZfekNiT0UzeW91c2ktOGRmYl9Ka0plM1k5LUZj?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92c1NOaHA3WjA0NjJqcm1XSTV3RG1yLXdRRXZOdll3dkdfa1pSeWJUcFRWNFBDN0JYX3hRRHQ2cWVJVHZfekNiT0UzeW91c2ktOGRmYl9Ka0plM1k5LUZj?oc=5)
 
 ---
 

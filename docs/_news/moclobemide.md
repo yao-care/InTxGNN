@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moclobemide. 2 predicted indications."
 permalink: /news/moclobemide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Moclobemide News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
 
 ### [Stanford Study Identifies 3 Brain Types Linked to ADHD and Anxiety in Children: What Parents Should Know - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlIMFltY25sV0ViN1pzLUhQdUVLX2FTaGw0V3gwT3dZekVQejZHbGg1LXpkb3A3YjlBbFFtV29GWlFrSFJmcVRyaDIxOXJuUGlFSmVXSk1BTjdZUkZpZ2ktb3JqbTNOemZwWU1DM2p1NXlxMkhaSmc5dVdNZVB5enVUV1JubndMRXJPYTZ5QUxhNUVuampjSERGUUFwU2hYNmEtMXB2dXBCRTVma1JQTlRR?oc=5)
 
@@ -523,16 +533,6 @@ Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRl
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
 
 Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
----
-
-### ["Neurosis Don't Exist Simply to Entertain People," but They Still Made the Year's Best Metal Album](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWpvZ3Zxb2p1M2t4NTZBSXc1UnpOaF9zUlNBZ2l3VmZaUkR1Q2FubGlKYUhJa1g5OW5UVjJCSTBhLWtRUGdEVlNCaXdobTJmSGp2MTFBdFV1Wll1eExjLUQ1ay1yMUlhUkhrWk1uWGVlY3haM1p5ZzhIR2ppeGtfNUVEdDNTeGdoX2hGWi1aTG8?oc=5)
 
 ---
 

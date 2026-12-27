@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+---
 
 ### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
@@ -101,6 +111,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUhScGpGVD
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpRODFiU1Ntd1F5aGVNYThJS1hXTl9xUlNPc2pDcW9vd01WUUdXRTNxQWstMG84dV9iSmlFN1owaDN0SzBJMXd0RzZuak9MOVhqQzJaeTk5VHhNOEVPUWxMNlV1Yzl3MjRteDdFR1NBWXNtNmsxVmRsUGhjTU5xaDJzMGwzSDhvN1RBa2VzYnZ4bDk5T3Y3X213WE9lS0dEOGlxRWNiamFSQQ?oc=5)
+
+---
+
+### ['Mystery virus' fears in US as expert identifies multiple infections causing symptoms - India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOURuR0xBUG9MMmpNVE03aXZQSTI2ZE9Yd0dWVzE3ZG1UX0Z3QjU1NkFqRXZEZEF5eFd0dzhCSjNQNjZPZVB0T1Y4R0lqT01qYW9Ld25EMWE4TE83LTh0MjRCai1ubURQLXA3VG45Q0M0WDV6RTd5ZHExWG9EaWZXZjlWTHlOanVhWTFSZ2tGTlhrSjB4MWNOZmpRS3d2dEo0OXRWQ2tJWGVtM1JHcXhzdmtzVDhRTGg5ejJkLWdlNm94bllBM1Zpbi1qWDVkX2xrTnNHTG1pRllkd9IB3wFBVV95cUxQdEJhb2NlQTFmVDRaaEgyNTdicV9rdmRlWkdqY2R3VGprTGRMeWJVX1cxVmRTSVI2LWdmbUtGeWR4XzlIeUNvU1puTXpkM040Q280aXBieFQtOGpYY1hhVVlCeWJ5TWtnZVMzYURYRFM3ejJhVF90LUJMN0xsRWhydmpPOFM5cXRmVnBVM0ZCOUtVdDZxTE9jdHFHM0k5ZWoyQVZoejI4aFVHMDl5TVRFY2ZHUjMwM1UyWkJCVmdDYVotX1NYMWQ5aHlURW9BLVJnTzNTa3JuYTNTUWNjZ0NN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOURuR0xBUG9MMmpNVE03aXZQSTI2ZE9Yd0dWVzE3ZG1UX0Z3QjU1NkFqRXZEZEF5eFd0dzhCSjNQNjZPZVB0T1Y4R0lqT01qYW9Ld25EMWE4TE83LTh0MjRCai1ubURQLXA3VG45Q0M0WDV6RTd5ZHExWG9EaWZXZjlWTHlOanVhWTFSZ2tGTlhrSjB4MWNOZmpRS3d2dEo0OXRWQ2tJWGVtM1JHcXhzdmtzVDhRTGg5ejJkLWdlNm94bllBM1Zpbi1qWDVkX2xrTnNHTG1pRllkd9IB3wFBVV95cUxQdEJhb2NlQTFmVDRaaEgyNTdicV9rdmRlWkdqY2R3VGprTGRMeWJVX1cxVmRTSVI2LWdmbUtGeWR4XzlIeUNvU1puTXpkM040Q280aXBieFQtOGpYY1hhVVlCeWJ5TWtnZVMzYURYRFM3ejJhVF90LUJMN0xsRWhydmpPOFM5cXRmVnBVM0ZCOUtVdDZxTE9jdHFHM0k5ZWoyQVZoejI4aFVHMDl5TVRFY2ZHUjMwM1UyWkJCVmdDYVotX1NYMWQ5aHlURW9BLVJnTzNTa3JuYTNTUWNjZ0NN?oc=5)
 
 ---
 

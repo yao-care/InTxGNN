@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -402,16 +402,6 @@ Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgF
 <span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
 
 Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2lvV2tYcWVVT1F3UEhSN0ZxQUFFTzk2WWgzT3dFX2RUenJGaEVxQ2NzWk80TzZXUjlEeEhweTRocFY0MWZRdEppdWx6VGstdG9IMzFOYnZ0bGVTV2lmWUZrV19lNlVxTWp5TkZPRUl4aFB1bGYybzczOHVFUzMwMXR4aVduUmM?oc=5)
-
----
-
-### [ESMO 2026: Moderna's 42% Melanoma Win Erased $24 Billion, and Biomarkers Stole the Show - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbjQxbENpX0RCemdXUmVEaDkzYUVhRklJRUIxNjFJRVg0M0Y3UVpiaTQ2MTNUUThJMmJjTUpRb1Z5LXRTTVVNVWM0NDZnS0prdUtHdlQyV0FHZWs?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbjQxbENpX0RCemdXUmVEaDkzYUVhRklJRUIxNjFJRVg0M0Y3UVpiaTQ2MTNUUThJMmJjTUpRb1Z5LXRTTVVNVWM0NDZnS0prdUtHdlQyV0FHZWs?oc=5)
 
 ---
 

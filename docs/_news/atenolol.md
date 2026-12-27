@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [J&K Police ASI Dies of Suspected Cardiac Arrest in Snowbound Handwara Village - Rising Kashmir](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR28xQ0JGU2E1VWxVWEE3NUp0dlByZ203ZVlOY0NQUVRiZUV2TnJtTmVGeG5DOWVvMlluWHVHSndnaVdMVHFyd1o2UkJMcXFESlFVVlcxc2pwbHhuRVdIRnpaRjBJbW5RQUtNV25QelFwbGx1alpPaldkdWIxVTE5MzExLW5pcThfSjVnN3FGR21GRHFIZEg4cTY0NndYUWM3c3FpTnIzVXI5SEdsSWExa3B1aTdfLUpNMV84ODhGbnUzZG9jMGdzQWdFSVdVX1Z3TmJTSWpmMzBuZVFyRWxpQW5Jdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR28xQ0JGU2E1VWxVWEE3NUp0dlByZ203ZVlOY0NQUVRiZUV2TnJtTmVGeG5DOWVvMlluWHVHSndnaVdMVHFyd1o2UkJMcXFESlFVVlcxc2pwbHhuRVdIRnpaRjBJbW5RQUtNV25QelFwbGx1alpPaldkdWIxVTE5MzExLW5pcThfSjVnN3FGR21GRHFIZEg4cTY0NndYUWM3c3FpTnIzVXI5SEdsSWExa3B1aTdfLUpNMV84ODhGbnUzZG9jMGdzQWdFSVdVX1Z3TmJTSWpmMzBuZVFyRWxpQW5Jdw?oc=5)
+
+---
+
+### [Yongin apartment fire leaves resident in cardiac arrest, firefighter injured](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGV5blFPWU9CUEZ4dDFJY2djWjByYnlUN2NDNzl4UE5BOWd4Vmg1akhZbG0taGprNG9PZkpnLUthRlRyZEhWX0lHcDVob0pJMnMyOHJDY0syOUV4VkIwMzF5UlNWUjMxVDlYU1FqbTEyZXBlM1oxWlYtem1nZHc5X9IBlAFBVV95cUxOQzYwMnpLOUM3Slk1aUgtTlRJdGlGb013YUlaNk14LThXMVRoNzdMRGx0ak5PSTVVczMyTEYxN01zMUlJaWtoaHdjNGNyalhiODdpVmw0UjlUdnVfY3lSS19wVk5qMVpkZHFNYTdLbFl5NlViSk5OSTBRTy1VNkJGVE9rd2dySU1NOHZWTXVEa2Z0RUxZ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGV5blFPWU9CUEZ4dDFJY2djWjByYnlUN2NDNzl4UE5BOWd4Vmg1akhZbG0taGprNG9PZkpnLUthRlRyZEhWX0lHcDVob0pJMnMyOHJDY0syOUV4VkIwMzF5UlNWUjMxVDlYU1FqbTEyZXBlM1oxWlYtem1nZHc5X9IBlAFBVV95cUxOQzYwMnpLOUM3Slk1aUgtTlRJdGlGb013YUlaNk14LThXMVRoNzdMRGx0ak5PSTVVczMyTEYxN01zMUlJaWtoaHdjNGNyalhiODdpVmw0UjlUdnVfY3lSS19wVk5qMVpkZHFNYTdLbFl5NlViSk5OSTBRTy1VNkJGVE9rd2dySU1NOHZWTXVEa2Z0RUxZ?oc=5)
+
+---
+
+### [In Kyiv, a Jeep driver beat a pedestrian to the point of cardiac arrest: the prosecutor's office will appeal the bail of 133,120 hryvnias - Судово-юридична газета](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3R4ZEdBSlNLTnFUM3dqU0dfd3p3eFlyeFhBY3BsSTNfVDhSdVUyUUJPSHR2amVCcHVwdkxtWjVjMlcxNzAtSmtlWFBkajQtTDlJMmFwcGN4dTJpUUJ0ek02TnNnTWdsZ3lzTVdFY2w1REcwZGtBeVpRVnVScE1DanVaSGY2Nm1TbndJRFEzM0hfUkIzWnVZX3l6aHFCazR6QnhOQ3lxRkxVdGNfRlllajg1amM5RUxySi1DdVZjRTZ2b2ZkTXF2S1hxbEt0YTljWHFlUg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3R4ZEdBSlNLTnFUM3dqU0dfd3p3eFlyeFhBY3BsSTNfVDhSdVUyUUJPSHR2amVCcHVwdkxtWjVjMlcxNzAtSmtlWFBkajQtTDlJMmFwcGN4dTJpUUJ0ek02TnNnTWdsZ3lzTVdFY2w1REcwZGtBeVpRVnVScE1DanVaSGY2Nm1TbndJRFEzM0hfUkIzWnVZX3l6aHFCazR6QnhOQ3lxRkxVdGNfRlllajg1amM5RUxySi1DdVZjRTZ2b2ZkTXF2S1hxbEt0YTljWHFlUg?oc=5)
+
+---
+
+### [Yongin Apartment Fire Leaves Resident in His 80s in Cardiac Arrest, Firefighter in His 50s Injured](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waWdQalR5NlBMNng0MHB0N0ZFMWhFUG5XRF9TUE1FdFR0OWZGWGlGNFVpaFdDOTJiQzBiVzRCZGZsdUlIa2tJaG5ERkpOUTJMOGZXek5B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1waWdQalR5NlBMNng0MHB0N0ZFMWhFUG5XRF9TUE1FdFR0OWZGWGlGNFVpaFdDOTJiQzBiVzRCZGZsdUlIa2tJaG5ERkpOUTJMOGZXek5B?oc=5)
+
+---
+
 ### [Snow shovelling raises heart attack risk: Cardiologist - Rising Kashmir](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUM0MWpWVTdCRTUzeXpOM2dvcVlWcS1VMVJxWm1ROEZ2UEVYUGt3bWVlT2M2MmdiazdaZzY4eWhwTWhyNk5UdHdSbFhsWUdISzhXWlhMaWxHd05SenRTaVE1OFNwa3ctYU5oVDJEcTJwampfV2U2NVZtTWN4MUJMMUdTRG4xdmRJVWhEdFluQ2tLM2ZPcFJEcFRkZjlnaU94amU0aHlNX3U3VW40VnU2bzVVTGJKbndLbkV3?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart attack</span>
@@ -46,6 +86,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUM0MWpWVTdCRTUzeXpOM2dvcVlWcS1VMVJxWm1ROEZ2UEVYUGt3bWVlT2M2MmdiazdaZzY4eWhwTWhyNk5UdHdSbFhsWUdISzhXWlhMaWxHd05SenRTaVE1OFNwa3ctYU5oVDJEcTJwampfV2U2NVZtTWN4MUJMMUdTRG4xdmRJVWhEdFluQ2tLM2ZPcFJEcFRkZjlnaU94amU0aHlNX3U3VW40VnU2bzVVTGJKbndLbkV3?oc=5)
+
+---
+
+### [Marathi actor Atish Harel of 'Devmanus: Madhla Adhyay' fame passes away after suffering a cardiac arrest - The Times of India](https://news.google.com/rss/articles/CBMiowJBVV95cUxOcTR1X3paMWN3OWlCZi0tR2x2aGFhOVY2am9Mbm1KV0gyS195ZWdqdV9vMjIzZGVhT2JzQWN4dlNlcEZqQWJ4dlYwOHQydXFyVnM3Unc2VDE2RUhEeEppcHRma1lYNWdoZnhfX2FvUkE5QUZpdFIwWW1ab01SeWc4TnZmdWVacV8zWjVEVE81SUNWeFdWLUxWYWtDUWRHak85REtDNkNlRGd2cW82ZzRQdk9FZlZSUmlySUtHRTZfc2lVcEoxSkg4dy1ZVWNQcWFzQUdMbk9vNFZjdGJwUGhmNnVvYUF1ZEJtN0FqNXFRTU1aNFdjbl9vOFJTZWZSdFpJVlktcmROcld2VjlhRVJZOFpzczZiQmlldzVGVkwwN1I2NUXSAagCQVVfeXFMTWF5b2NObnNscGxLVk13QVVUV2V0RElzUTJ3Y3NYOGtUTlBfZjdsSnV3SERXOTcxZ3pQUDBycnV6dC1wLTZWZGFRdy11a2hQeEVUZWJVTDVIUS13ZE1XMjlxZ1otemV0VEE4TlFCeF90NWVBajR1d0liY0FTdGRzVlptOE1BcTJTenZOTG5MeTZNeWRHZEw2NzMtdTUwS3lzWGlkV1hYcnRMOURoVWJIZHNnR0RreXByOFpvUE5UanpjOTZUUlBPblMwRWoxamdDa0lNU3hxTkVSZ2RwWUZtV29XVkxoczBRdnhkQ3VwZjBsSUV2blVnUElFXzZzNGhSNmxiXzF3M2htR3RJbHhyNTBzZmlUOHFQWlM3UkNZRmJ3QS1rb1N5YS0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMiowJBVV95cUxOcTR1X3paMWN3OWlCZi0tR2x2aGFhOVY2am9Mbm1KV0gyS195ZWdqdV9vMjIzZGVhT2JzQWN4dlNlcEZqQWJ4dlYwOHQydXFyVnM3Unc2VDE2RUhEeEppcHRma1lYNWdoZnhfX2FvUkE5QUZpdFIwWW1ab01SeWc4TnZmdWVacV8zWjVEVE81SUNWeFdWLUxWYWtDUWRHak85REtDNkNlRGd2cW82ZzRQdk9FZlZSUmlySUtHRTZfc2lVcEoxSkg4dy1ZVWNQcWFzQUdMbk9vNFZjdGJwUGhmNnVvYUF1ZEJtN0FqNXFRTU1aNFdjbl9vOFJTZWZSdFpJVlktcmROcld2VjlhRVJZOFpzczZiQmlldzVGVkwwN1I2NUXSAagCQVVfeXFMTWF5b2NObnNscGxLVk13QVVUV2V0RElzUTJ3Y3NYOGtUTlBfZjdsSnV3SERXOTcxZ3pQUDBycnV6dC1wLTZWZGFRdy11a2hQeEVUZWJVTDVIUS13ZE1XMjlxZ1otemV0VEE4TlFCeF90NWVBajR1d0liY0FTdGRzVlptOE1BcTJTenZOTG5MeTZNeWRHZEw2NzMtdTUwS3lzWGlkV1hYcnRMOURoVWJIZHNnR0RreXByOFpvUE5UanpjOTZUUlBPblMwRWoxamdDa0lNU3hxTkVSZ2RwWUZtV29XVkxoczBRdnhkQ3VwZjBsSUV2blVnUElFXzZzNGhSNmxiXzF3M2htR3RJbHhyNTBzZmlUOHFQWlM3UkNZRmJ3QS1rb1N5YS0?oc=5)
 
 ---
 
@@ -89,6 +139,46 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dz
 
 ---
 
+### [Norridge teen, a cardiac arrest survivor, surprised with trip to Chicago Bears-Miami Dolphins game - Chicago Tribune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFE3VG0zdE80LXVyQjdXdEh0RjNLZFF5eUd2bGlkV2swSlZ2T0hVQWQxeXN3TmxuTXBCT1B0UlhhNkFOY1RtdmY0c3JwY3JYRERweGZ1LWw0dHlqNlY1MGkwQjJEcllQVXhyUGNGOFhONkNETjlMQW85Y2V6ZlFNejdqc095b1NGbUpJWjNB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Chicago Tribune](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFE3VG0zdE80LXVyQjdXdEh0RjNLZFF5eUd2bGlkV2swSlZ2T0hVQWQxeXN3TmxuTXBCT1B0UlhhNkFOY1RtdmY0c3JwY3JYRERweGZ1LWw0dHlqNlY1MGkwQjJEcllQVXhyUGNGOFhONkNETjlMQW85Y2V6ZlFNejdqc095b1NGbUpJWjNB?oc=5)
+
+---
+
+### [‘FIR Says Cardiac Arrest’: 37 years after wife’s murder, husband questions official record - The Statesman](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLXNUemQ3dHpWR1AwNHdOZlp0WTF1WktFaXZCWWkyZUlpaFIxVEZlSmZ5UWV6MHpGdk9iVWdrT3NXUDF4Rm1GRGp4U0hFRFVyWmp3LThrRkhqemR6NFk1UkJTeEx2SnBZd1Q0akkxQjZObk93OVhaR09peGlEUnBpcmFyRmtNS05WZG55d2NYNzY4UVFYNy1rU0VEalNJOTV3TzdaVllMNC0wdXJjRjRnb0RVRDRKM0cyZ05DVWFoeko1cjl1ZVB5czBfc0J1VVRGM0HSAdcBQVVfeXFMUHg0bW1wc29mbWdVeW0yUXNhOXl0cGhPckpqeHFlTnhPTjRmV0NWcG5SdHkyYjlVamhBRmQ2Uy02N3pGaWpMakI1a1BKUklDcGNRUXROVk9HN2VhYkZ1S2J4cExlTXlwSUhDRFJQX2lxa2J6U0VFbjlMRTFtOExrVHNDYU5aM3d6dDVuelhsY1ZQRU9BMzhvb0liWVNQeXBscjgyQjZ6MGhMLXVXR0JDMGJxMXNURzVKaUxfM0d2c090TEdvRjhvXzhqRDM5R0NMRE9rN1drWXM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLXNUemQ3dHpWR1AwNHdOZlp0WTF1WktFaXZCWWkyZUlpaFIxVEZlSmZ5UWV6MHpGdk9iVWdrT3NXUDF4Rm1GRGp4U0hFRFVyWmp3LThrRkhqemR6NFk1UkJTeEx2SnBZd1Q0akkxQjZObk93OVhaR09peGlEUnBpcmFyRmtNS05WZG55d2NYNzY4UVFYNy1rU0VEalNJOTV3TzdaVllMNC0wdXJjRjRnb0RVRDRKM0cyZ05DVWFoeko1cjl1ZVB5czBfc0J1VVRGM0HSAdcBQVVfeXFMUHg0bW1wc29mbWdVeW0yUXNhOXl0cGhPckpqeHFlTnhPTjRmV0NWcG5SdHkyYjlVamhBRmQ2Uy02N3pGaWpMakI1a1BKUklDcGNRUXROVk9HN2VhYkZ1S2J4cExlTXlwSUhDRFJQX2lxa2J6U0VFbjlMRTFtOExrVHNDYU5aM3d6dDVuelhsY1ZQRU9BMzhvb0liWVNQeXBscjgyQjZ6MGhMLXVXR0JDMGJxMXNURzVKaUxfM0d2c090TEdvRjhvXzhqRDM5R0NMRE9rN1drWXM?oc=5)
+
+---
+
+### [‘And They Say It Was Cardiac Arrest’: Girija Tikoo's Widowe… - Gujarat Samachar](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNlpEQXMzTDlFVFJDMHQwd0ZEcGxWa3pkdDh5SEZMdWVBVGhoMDJZVjlIdnhjb1F4N3VWVy03dTczSTlueTlBdm0tNGVnNzBLT3ZIZ0QtN2xYeGxEdHk0NHlMckNVYm1wNklwWHFfOUdfMnhoUFh3VzU5ZHNjOVA1U1lFaUhVUDZxQ0ZnZGZhalRoMEI2Ny1kaWJ4aER1RFI0OFBHaWhOdXdGc3ZLWXhjaTBaMU9uOVE1UDZLNi1MQlIyN2x2TlJyM002OURqRUR6cFFqR0cxNUpyZnZCTURPTmVFZDdkWXhGcHdfTHJjNDdSb3gzRVZkZkpEbVVCelZTNlMyaDdYOA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Gujarat Samachar](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNlpEQXMzTDlFVFJDMHQwd0ZEcGxWa3pkdDh5SEZMdWVBVGhoMDJZVjlIdnhjb1F4N3VWVy03dTczSTlueTlBdm0tNGVnNzBLT3ZIZ0QtN2xYeGxEdHk0NHlMckNVYm1wNklwWHFfOUdfMnhoUFh3VzU5ZHNjOVA1U1lFaUhVUDZxQ0ZnZGZhalRoMEI2Ny1kaWJ4aER1RFI0OFBHaWhOdXdGc3ZLWXhjaTBaMU9uOVE1UDZLNi1MQlIyN2x2TlJyM002OURqRUR6cFFqR0cxNUpyZnZCTURPTmVFZDdkWXhGcHdfTHJjNDdSb3gzRVZkZkpEbVVCelZTNlMyaDdYOA?oc=5)
+
+---
+
+### [Emergency first aid in Luxembourg: Acting swiftly during cardiac arrest saves lives - RTL Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlJXT2lqMFpRRnYycUlZLWp5RHRYdzBVaGNXSUxmUGJZUWM1NFRpaXRWWUFMY25SM0lOWGE2cHhJZHRDQVByS1JWZWNmcEhobGN6V0NvM2htWFhVRmw4dVhwSTNVMkJ3QXk5NG1na05aWnBOaG1tWl9abzgxUEVta2VXWmlZaGR6Q0tHRnFPcnVRVFRVQ0h0SE81OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [RTL Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTlJXT2lqMFpRRnYycUlZLWp5RHRYdzBVaGNXSUxmUGJZUWM1NFRpaXRWWUFMY25SM0lOWGE2cHhJZHRDQVByS1JWZWNmcEhobGN6V0NvM2htWFhVRmw4dVhwSTNVMkJ3QXk5NG1na05aWnBOaG1tWl9abzgxUEVta2VXWmlZaGR6Q0tHRnFPcnVRVFRVQ0h0SE81OA?oc=5)
+
+---
+
 ### [Self-Amplifying RNA Therapy Shows Promise in Repairing Heart Damage After Heart Attack - The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart attack</span>
@@ -96,6 +186,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dz
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUFYVGo4Y0dHVEI2MzE5dDRUb3NURjhJSjRtb0wwdE02dkJUc2tUYXA1YTBJV1V0MUFBTjMwVWZLUTF3STB5a0NXbzlWVjNDRElJVWxwWkdDNEhael9JdXpCOUxfMEh4UHJ4X2JlajNnSFU3OHR1Z0xGWUduQ3ZTdzZQenVDNkJjTmRiTndqVHYwQU5NLWNSWk9KTTFnamhmYzdSUnpiSVVSdm9kd0VUZHJFalpFdkQzUi16SWtn?oc=5)
+
+---
+
+### [Heart Attack, Stroke, Bowel Cancer: The Warning Signs the WHO Says You Should Know - upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
 
 ---
 
@@ -349,6 +449,16 @@ Source: [WAOW](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJhOWhsbk1G
 
 ---
 
+### [83-year-old male with heart attack symptoms in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+---
+
 ### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -376,6 +486,16 @@ Source: [WJCL](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTRMd3gzN2xM
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
+
+---
+
+### [Caring for your Heart in Winters: Recognizing Early Warning Signs of a Heart Attack and the Importance of Timely Action](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
 
 ---
 
@@ -416,126 +536,6 @@ Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
-
----
-
-### [Development and internal validation of a hypertension risk score among Ethiopian women aged 15–49 years](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
-
----
-
-### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
-
----
-
-### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
----
-
-### [The Masquerade: Large Anterior ST-Elevation Myocardial Infarction Presenting as a Neurological Emergency in a Patient With Secondary Progressive Multiple Sclerosis](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSWdRME96Zm03VXJBLWNvMFJVa3RHSjRNbmp2WF9Idlo3OGItMnI5emViZ0hMeHNjN3RlWUdDd3NoYm1kai1NS3RBd1hfWXhXT3pjZ3ZWZGJVbVh0UjNVZ0dzN3RZR2IxN2RLTjRkT3RsZXRTbWNQX0ZzOEZLbzNxamplZU1qS2pscHlpdlpJald1UGNPeGg5ZlB0d3VMUDZjNnRLcXZnVFBGLTUyRjdHQklWUjFlS0lOajBUTGZYbEIwRVphcEt4b19xY0cxZW56b1A1THptWjJYUERHbWxlV1lISkVRV0JVYXVfV2s1bWtZZ3FmRmNLVV9CY1RIQi1UXzZUOVhFTjI0R05qV0pYTUduaXhqOWZBWXRmQ2xGa1hHRzd3a1NQbDk1SkNVd1JJa1VOLUUyYndLOW0zZF9fOGlR?oc=5)
-
-2026-12-22 <span class="news-indication-tag">myocardial infarction</span>
-
-<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSWdRME96Zm03VXJBLWNvMFJVa3RHSjRNbmp2WF9Idlo3OGItMnI5emViZ0hMeHNjN3RlWUdDd3NoYm1kai1NS3RBd1hfWXhXT3pjZ3ZWZGJVbVh0UjNVZ0dzN3RZR2IxN2RLTjRkT3RsZXRTbWNQX0ZzOEZLbzNxamplZU1qS2pscHlpdlpJald1UGNPeGg5ZlB0d3VMUDZjNnRLcXZnVFBGLTUyRjdHQklWUjFlS0lOajBUTGZYbEIwRVphcEt4b19xY0cxZW56b1A1THptWjJYUERHbWxlV1lISkVRV0JVYXVfV2s1bWtZZ3FmRmNLVV9CY1RIQi1UXzZUOVhFTjI0R05qV0pYTUduaXhqOWZBWXRmQ2xGa1hHRzd3a1NQbDk1SkNVd1JJa1VOLUUyYndLOW0zZF9fOGlR?oc=5)
-
----
-
-### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
----
-
-### [Development of ST-Elevation Myocardial Infarction During the Recovery Phase of Exercise Stress Testing in a Patient With Established Coronary Artery Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
-
-2026-12-21 <span class="news-indication-tag">myocardial infarction</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTnVHNXZlVm96ajdpdGtEcVRYelZpV3ZxQVBSbHdzWXdIVGsxMDRVcXNLYnE4TE9BMXpPSmxZUmVXaE03MWQySm9NbEhaMGpOUjFic09MakZnQko1OEtmNHhBQURLMS1YcU9FN1AwS0FOckxwQ045ZVdjVDRZVGxZZU9BcVBCRmRzMjJGV1RKbHBNOE5PdTNHd0tqdmxXeTZvU29rMF8zRVFvOTdOVUQ3WWMzbWk3MlV6ODNkcHBwTGpvNm1kaGFsMEZEM084cVNqUnk3blBZcmNoSnRTOExyVzd6NURJZWxjZVFqSFlCd3JBUGtCY2oxb0VuVjZrSk53S2VxeTNCam5qQmtfTXJJVFp0OWsxblpsRVo?oc=5)
-
----
-
-### [Woman who suffered cardiac arrest died in hospital after nearly ten hours in waiting area - The Journal](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOURyT0p4bWNzWEJYcWg2N2hGc3RWRElSU0l1eUZEdEwwZm8yS2gxd0F5T21lbzR6ZXo0THpBSTF0SnY1QjRuNElwMkhEUGNxeW0xYkw5Wk1jUG5SSThOaXVSenVXTlh5TE1BSlBEbGRvV1VwdkhBVURsYlRudFNNUFd4bFZCZ0NfbWwwcnFwdzNDMS16QUY3eHd4ZzNobU9zVlZ4SnVodndTb0tBbkViM2JheEMzd3h3X2xCLWRpVUxNS01tVjdKSWc0Zm0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [The Journal](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOURyT0p4bWNzWEJYcWg2N2hGc3RWRElSU0l1eUZEdEwwZm8yS2gxd0F5T21lbzR6ZXo0THpBSTF0SnY1QjRuNElwMkhEUGNxeW0xYkw5Wk1jUG5SSThOaXVSenVXTlh5TE1BSlBEbGRvV1VwdkhBVURsYlRudFNNUFd4bFZCZ0NfbWwwcnFwdzNDMS16QUY3eHd4ZzNobU9zVlZ4SnVodndTb0tBbkViM2JheEMzd3h3X2xCLWRpVUxNS01tVjdKSWc0Zm0?oc=5)
-
----
-
-### [Blood test may help predict pulmonary hypertension risk - Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
-
----
-
-### [Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest; What Causes The Heart To Stop Suddenly? - Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
-
----
-
-### [Fifth Heart Attack Definition Recasts MINOCA as a Working Diagnosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxNczR2Vzl3UV8xSHAxMW0ybmxVYy1kS1lUbVZ5ME5yaXktU3RLRDhiZl93SnlXZWtJYXlfZmlLWl9ESWJDczRoSV9oM2xkUmtFOWxaa3RrR2l6UDYxWUpPZzJ5TzRUNFRpVnJ1ZmUzV0tvN1VzLVBUR3UyQy1wQ3VMX2pxc2N5czRpeDhRNUd6MzZkV1F3YkRv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNczR2Vzl3UV8xSHAxMW0ybmxVYy1kS1lUbVZ5ME5yaXktU3RLRDhiZl93SnlXZWtJYXlfZmlLWl9ESWJDczRoSV9oM2xkUmtFOWxaa3RrR2l6UDYxWUpPZzJ5TzRUNFRpVnJ1ZmUzV0tvN1VzLVBUR3UyQy1wQ3VMX2pxc2N5czRpeDhRNUd6MzZkV1F3YkRv?oc=5)
-
----
-
-### [Stroke Thrombolysis Was Followed by Arrest After a Recent Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
-
----
-
-### [I thought it was the bangers and mash – it was actually a heart attack](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmVSV1YxT3hIb2Q0Wnk1SjBFZENLaXBMQVZyYzFUQlg5c3dtd2RHZGtJZ3BEcVU5d2dicmZycEpVdWVuNGFENnpNZzdkbkhhRmpyanJxOTEtbG5YV1QxS1BHQjVUMmFtUzBfVW5lSnRheWpDR2xMT3VXM2wwUUhTSTNRX1ZSOHlhc2NaVjNRTXloOWJMRWlQVXR6b0g2MV9abXBoekU5cw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [1News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmVSV1YxT3hIb2Q0Wnk1SjBFZENLaXBMQVZyYzFUQlg5c3dtd2RHZGtJZ3BEcVU5d2dicmZycEpVdWVuNGFENnpNZzdkbkhhRmpyanJxOTEtbG5YV1QxS1BHQjVUMmFtUzBfVW5lSnRheWpDR2xMT3VXM2wwUUhTSTNRX1ZSOHlhc2NaVjNRTXloOWJMRWlQVXR6b0g2MV9abXBoekU5cw?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 49 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
-<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>49 news articles</strong> and 9 related drugs.
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “type 2 diabetes” and
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Vildagliptin-Associated Bullous Pemphigoid in a Patient With Type 2 Diabetes Mellitus: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
 
@@ -155,6 +155,14 @@ Source: [International Business Times Australia](https://news.google.com/rss/art
 2026-12-21
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUhWV0JvaFR1S25pcEJDM2dXSG95aHNMVjdLWms5YTB5elVCTFFMMThBNzR0aXgya0VLR0ZWOUpwUmRIeDdZandUdGlWNHlhUEFVQVJ3WnhwUmFYY1pWeGhjQVlSUERIb0tkcjE4cFNZdWlKZlplemNFaWMwVmZwWW1NWndJTzJ6TVdQM2QzVjBrMTE2NktzNHBrN0FHV1XSAaQBQVVfeXFMTWZsUThoaHZZR2g1VDZxVlAxRmQ2T1dfazYtNDA0Y3dTMUtlSFlfcmk4dnNEQkdBX3JwUjh3U2F2b0h6YkdyU0FPNkhzZHZmZFVLS2pLdHRNbTVkZ0s1UWUxZTVBWFE3SFY4THc0SmVWelo3amdVclFEeHRXM1pKaFNGdkR4VVB4ZnJNMDNYb1o1MTBkWkhrXy1kZ2VsRU8xVWhwdGg?oc=5)
+
+---
+
+### [ADA moves metformin to third-line therapy in new diabetes guidelines](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmJUcURnNnY3QnMxbjJqWl82MldaTTZEX3lWYTZfT2F6SUVVeFRtWk9SOEYtRDJsZVZocHVuNm4xb2NqZUswSlU3OUFpR1R0QzM1V2tRUnQtZFh5UlZMTDd2TXpPMmtJcjBxRVc4RjFyWUo2Ul80WTJIVjZFNWVjeW1DWlMweEtFVm1ZSlFHT1BLYzFUSzBwbHdxLUlJS25ZZ0ViZVRPaElCY0VCZGt3bWVnVnhfLWR3Ui1XbW9FM0ZoeFk5QTBfYktfWURsYkozOE5LUdIB2wFBVV95cUxPekR0M3kwTTdRZ3RId04wdzBSa2U0LTlHTlduN3p4U0Vna2FtXzhMZnROTkYyUHZZQ0c4Q1VhR2xDa3ZtUTZFVmRPeGtwZXZGWWZHMC1RYUVRYVhyMXBIX3NUel9PQlpSbGNwaExVN0VzSDBfT0dfRDR0ODNKZm5qV0dYRkxkallKeWg1WDBPQUVNY3EyYzdTWUJ6a3pTWUtoZE9Sa29rTUtmQ0l0VzY1UmdJa0ZtU1BObzB5Y0NUYjJ3em5XbzhXRmo2VEhlMGUtb2dYY1A5ck9GTXc?oc=5)
+
+2026-12-20
+
+Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmJUcURnNnY3QnMxbjJqWl82MldaTTZEX3lWYTZfT2F6SUVVeFRtWk9SOEYtRDJsZVZocHVuNm4xb2NqZUswSlU3OUFpR1R0QzM1V2tRUnQtZFh5UlZMTDd2TXpPMmtJcjBxRVc4RjFyWUo2Ul80WTJIVjZFNWVjeW1DWlMweEtFVm1ZSlFHT1BLYzFUSzBwbHdxLUlJS25ZZ0ViZVRPaElCY0VCZGt3bWVnVnhfLWR3Ui1XbW9FM0ZoeFk5QTBfYktfWURsYkozOE5LUdIB2wFBVV95cUxPekR0M3kwTTdRZ3RId04wdzBSa2U0LTlHTlduN3p4U0Vna2FtXzhMZnROTkYyUHZZQ0c4Q1VhR2xDa3ZtUTZFVmRPeGtwZXZGWWZHMC1RYUVRYVhyMXBIX3NUel9PQlpSbGNwaExVN0VzSDBfT0dfRDR0ODNKZm5qV0dYRkxkallKeWg1WDBPQUVNY3EyYzdTWUJ6a3pTWUtoZE9Sa29rTUtmQ0l0VzY1UmdJa0ZtU1BObzB5Y0NUYjJ3em5XbzhXRmo2VEhlMGUtb2dYY1A5ck9GTXc?oc=5)
 
 ---
 

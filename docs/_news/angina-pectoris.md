@@ -3,9 +3,9 @@ layout: default
 title: "chest pain (angina pectoris) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chest pain (angina pectoris). 6 articles, 1 related drugs."
+description: "Health news about chest pain (angina pectoris). 10 articles, 1 related drugs."
 permalink: /news/angina-pectoris/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # chest pain (angina pectoris) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about chest pain (angina pectoris)?">
-<strong>chest pain (angina pectoris)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>chest pain (angina pectoris)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “chest pain” and list
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [71-year-old woman treated for chest pain and breathing trouble, Owosso MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1tbmo4dFdITW40U19Udmx4bldwWmZEZnpfWnhGYVBKM0NQZE85NE5nNjZLZTF1NFVmREJzTVV0WWlfLXhDcVQyR0pKc2R4dUV6VkV0WXR3aXBfanFtajNRNktXMUJvVW92T1g4WHFMem8yc29DRy1iM1dLMTBPVFluc3JmM1pta0o1RHRpT2hSdnJzSW1IT292dXQwQUszcmxQeWhQempXYjhQM3pXWUV4WVA4S2pnemI2SS1HU2dCOTdtMU1CMzdMQTh0QQ?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1tbmo4dFdITW40U19Udmx4bldwWmZEZnpfWnhGYVBKM0NQZE85NE5nNjZLZTF1NFVmREJzTVV0WWlfLXhDcVQyR0pKc2R4dUV6VkV0WXR3aXBfanFtajNRNktXMUJvVW92T1g4WHFMem8yc29DRy1iM1dLMTBPVFluc3JmM1pta0o1RHRpT2hSdnJzSW1IT292dXQwQUszcmxQeWhQempXYjhQM3pXWUV4WVA4S2pnemI2SS1HU2dCOTdtMU1CMzdMQTh0QQ?oc=5)
+
+---
+
+### [Elderly man with chest pain treated with oxygen, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUt4N0R2Z2tUVE1jT1RTRDBIZHhuQW1fakhfRUhDOU0tajRiMWtrR1ZpTThYLURVb1I1cWs1bVp1U3VGc1pyZlVScS1paGFGQlUwTzRyMG5qdTBGU2RKYjJnOVFSeUMzdmluc0JMVHJHdGhjNEZVd1haM2hiZy1RaVJEY3NvNnpfcmlLd2wzenpCclpzYk5jTzBFQ3BfcVV3ZjNVLXFjdGVEbzh5bml4Zk1NQ3ZYYU9KWFVPNw?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUt4N0R2Z2tUVE1jT1RTRDBIZHhuQW1fakhfRUhDOU0tajRiMWtrR1ZpTThYLURVb1I1cWs1bVp1U3VGc1pyZlVScS1paGFGQlUwTzRyMG5qdTBGU2RKYjJnOVFSeUMzdmluc0JMVHJHdGhjNEZVd1haM2hiZy1RaVJEY3NvNnpfcmlLd2wzenpCclpzYk5jTzBFQ3BfcVV3ZjNVLXFjdGVEbzh5bml4Zk1NQ3ZYYU9KWFVPNw?oc=5)
+
+---
+
+### [68-year-old woman with worsening cough and chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0lmTVdnRVNQZE5sMlZaeUlpUlZKVHpMenYxZkhqWGVIa2ZYTWt4THhPdzVsRVVwRkgzelJ4Z1lzZi05NWZTUjFSYkpqOFlZUkhCUFpIVTE4cmdvdFhhNlZWdWlHbVdBcHhGLU5wdzZla3lVOHNteTRPdUh1djZFUmFvdTlxSGFlbXNJWTIxdnk3dERpVGV3cHJJb0VfYkYzQ0pUbnBUcEc1SlpCNnN2UVMwakl2N2g0c2ZkTDFwWGd3T1c2eEdfOURqUEV1UQ?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0lmTVdnRVNQZE5sMlZaeUlpUlZKVHpMenYxZkhqWGVIa2ZYTWt4THhPdzVsRVVwRkgzelJ4Z1lzZi05NWZTUjFSYkpqOFlZUkhCUFpIVTE4cmdvdFhhNlZWdWlHbVdBcHhGLU5wdzZla3lVOHNteTRPdUh1djZFUmFvdTlxSGFlbXNJWTIxdnk3dERpVGV3cHJJb0VfYkYzQ0pUbnBUcEc1SlpCNnN2UVMwakl2N2g0c2ZkTDFwWGd3T1c2eEdfOURqUEV1UQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOXzFzcF9BRmFoYjR4T2tYYm12WDgtQ1ZRMEc0M3FNWGxsOGx3empORWxwZ0RYRkpUdG9YZEFZaGtRQmNlbmhYcHp1QTY2QzFYNDE1eFdGWk5vTTdsTWZVT3lmWTdTVVBaVFViSFItenYyTmpPY3ZlaG12ckxDYnhkMVJRTFlMLVcySHdpMi0zc0U1WllhUW5Nekt0alhaMlNmVS0wUGJ0YnJwWFZvNm5iaTR4dXB4LVN2MTJ2MGhiQWgxSExaY2c?oc=5)
+
+---
+
+### [70-year-old man admitted to hospital for chest pain, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnZYUmVWSVBiRzZoWGYwN250QS0xeG9yc2lVQy03OUNid1ljSWtyZVpSdWxGNWdEZEdIZnlUTVdYaHJ1ZlhSTktDM2JoVXZEN1hJS1NRdUVvMjRzX0ZYOXB1NG1KUUl5VXJGbURPbjZXd04xMjJhX2k0NUJCR2JreGpRZHFrbzIzWWtteXFUci1ZekgycldLanZIbDY2WVhzdkk2bURpNWN5V25uTjNZX3VyLVNQRUFac0k3NE1mMjdNWC1yZWRj?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnZYUmVWSVBiRzZoWGYwN250QS0xeG9yc2lVQy03OUNid1ljSWtyZVpSdWxGNWdEZEdIZnlUTVdYaHJ1ZlhSTktDM2JoVXZEN1hJS1NRdUVvMjRzX0ZYOXB1NG1KUUl5VXJGbURPbjZXd04xMjJhX2k0NUJCR2JreGpRZHFrbzIzWWtteXFUci1ZekgycldLanZIbDY2WVhzdkk2bURpNWN5V25uTjNZX3VyLVNQRUFac0k3NE1mMjdNWC1yZWRj?oc=5)
+
+---
 
 ### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
 

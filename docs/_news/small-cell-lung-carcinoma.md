@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lung cancer (small cell lung carcinoma). 50 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # lung cancer (small cell lung carcinoma) News
@@ -47,6 +47,14 @@ This page brings together the latest health news about “lung cancer” and lis
 </div>
 
 ## Related News (50)
+
+### [Dietrich Highlights Improved Targeting and Biomarkers in Lung Cancer - Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmxnTWFIMjZrb3FqNU1WdU5ZRmU0Yk1MYmhHclNtLWZiQS1MMWNvMXkxR3RtRVVYaVNpdm1tMXhLUXk1WUprUEhPMEJyZzl1Rmx2WFlYN29JSHpZZmVuRmMyeEhLbjBpeDVieEYzQjlxcktDWnJEaEw0Tkt3cGdoYXdSODkydw?oc=5)
+
+2026-12-26
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmxnTWFIMjZrb3FqNU1WdU5ZRmU0Yk1MYmhHclNtLWZiQS1MMWNvMXkxR3RtRVVYaVNpdm1tMXhLUXk1WUprUEhPMEJyZzl1Rmx2WFlYN29JSHpZZmVuRmMyeEhLbjBpeDVieEYzQjlxcktDWnJEaEw0Tkt3cGdoYXdSODkydw?oc=5)
+
+---
 
 ### [Scientists develop $60 blood test that detects lung cancer with remarkable accuracy - Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
 
@@ -437,14 +445,6 @@ Source: [ASCO Daily News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT
 2026-12-10
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEwyblBnVWNKVVEtdWpPbm83WjNSbUwyc3NidzZzNHAtejJuSlhkWHdMb0VLSDg1akwtN0ZsQmVYNk1aTm5WTEd3V241U0NOQVV4SEk0N1RYcm8tN1NucXN3Tm9leW82aXVfTmktNlFvUWlkZ1hpcmVnS3l0VU9vQjVvV3Vzckk1ZjdqekpFQlhpVWZYLW1wMDlHZXVXeGlJNTBuTlItcm02cjTSAbABQVVfeXFMTk9Rb19vc0Q3OUt0MkFoZkFoNHJsQXNKRm5oX1c1dmZMVzdxd2NjUDl2VUhIUmZ0ZEhXUGNhbVVKeEZTeVlocTdhQXJSRm52TU1XWTlEWGhmTkc0Ynh0c3Q1b21oUWRoVVBpT05VU1FqQjQtVm9DakRPSnB4QjNRekRCWjRyN2p2UVBQSEg0ZWlzUXNVYzdmY1AzSl9qSkdVclMtUmV4blljS0RYZWhpTlY?oc=5)
-
----
-
-### [AI Added to Routine Chest X-Ray Boosts Nodule Detections](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxYZWVkRklLNG5Cb2VQREF0QWZlYmpKalg2NktWZHRGVm9FY1ZWbkM3YU53V09McTJZSHBfY1F0aGhfSmY2WGNFUU9QZ3Q0d0dWSTlTQS0wNkZZY3BSTnViMXpJQ1o1TVhxMEpfTFdUeEY5b1JuUVlJVnBqOTRBNXRiY2tWcjNTNXotWTRSQmdKRlVZa3dQODFpTGZpN05NbmpB?oc=5)
-
-2026-12-09
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlB6UWxYZWVkRklLNG5Cb2VQREF0QWZlYmpKalg2NktWZHRGVm9FY1ZWbkM3YU53V09McTJZSHBfY1F0aGhfSmY2WGNFUU9QZ3Q0d0dWSTlTQS0wNkZZY3BSTnViMXpJQ1o1TVhxMEpfTFdUeEY5b1JuUVlJVnBqOTRBNXRiY2tWcjNTNXotWTRSQmdKRlVZa3dQODFpTGZpN05NbmpB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Nitroglycerin?">
-<strong>Nitroglycerin</strong> currently has <strong>17 news articles</strong>, with 4 predicted indications.
+<strong>Nitroglycerin</strong> currently has <strong>16 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Nitroglycerin with the lates
 <p><a href="{{ '/drugs/nitroglycerin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -195,16 +195,6 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Sucralfate Tops Nitroglycerin for Chronic Anal Fissure](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Nitroglycerin</span> <span class="news-drug-tag">Sucralfate</span>
-
-<span class="news-basis">Link: “nitroglycerin” → the news mentions this drug</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
 
 ---
 

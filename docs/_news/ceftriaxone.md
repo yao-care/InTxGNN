@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceftriaxone. 5 predicted indications."
 permalink: /news/ceftriaxone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ceftriaxone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Ceftriaxone?">
-<strong>Ceftriaxone</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Ceftriaxone</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ceftriaxone with the latest 
 <p><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 
@@ -56,16 +56,6 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 <span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
-
----
-
-### [Antibiotik dat u ambulanti nije smanjio smrtnost od sepse, ali brzo bolničko liječenje i dalje je ključno - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGhXQkRjX2UzTHpOV21NaWJWVE5JZS1JQThHdHdFZGhPTmx4Ykt2QmotSU0yUmg4NHpDQU5MT041UjRiRGkzaWNGOXlIU0NYYnd6NFI5cUlxQzRDdVE0RkJPc1JFZF9waDhXd3lCeXdWRjJKdm1VRndjVElXc2JZVDU0LVd2enB1Ui1LQUdiMW0xQVFndFl0Rg?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Ceftriaxone</span>
-
-<span class="news-basis">Link: “ceftriaxone” → the news mentions this drug</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGhXQkRjX2UzTHpOV21NaWJWVE5JZS1JQThHdHdFZGhPTmx4Ykt2QmotSU0yUmg4NHpDQU5MT041UjRiRGkzaWNGOXlIU0NYYnd6NFI5cUlxQzRDdVE0RkJPc1JFZF9waDhXd3lCeXdWRjJKdm1VRndjVElXc2JZVDU0LVd2enB1Ui1LQUdiMW0xQVFndFl0Rg?oc=5)
 
 ---
 

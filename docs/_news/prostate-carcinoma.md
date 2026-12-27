@@ -3,9 +3,9 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 34 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 36 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [Talazoparib (Talzenna): A Potent PARP Inhibitor for Breast and Prostate Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bEU3anliRzB4QjNmUW4yUjRUT2p0OVJkbW1BT2NKTlBMdEYtanJGRDJiVmRpdFFCM0lkcDZONURROWdCNnE2LW5LVW9NSUR2THIxbmRXQjctVE5LZ0NUeFNn?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bEU3anliRzB4QjNmUW4yUjRUT2p0OVJkbW1BT2NKTlBMdEYtanJGRDJiVmRpdFFCM0lkcDZONURROWdCNnE2LW5LVW9NSUR2THIxbmRXQjctVE5LZ0NUeFNn?oc=5)
+
+---
+
+### [2026 prostate cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFBDQ1FZZ2M4clVWQzRoUG45MjdiMFlEcFBRUk5ERFFFaHd2UFdhbWVJbTdQTC0yME9ScnR1N29GclZUWlJTYmNrQ2VoWl9naFRPQ0hweVlPLTR2dHd2Uy1CUVBITmxIZXJxekMwWVpSOFZLNGhESGhELVRPR0JJVWZfVmp6S0NyMmhjY295RHNYZjdn?oc=5)
+
+2026-12-26
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFBDQ1FZZ2M4clVWQzRoUG45MjdiMFlEcFBRUk5ERFFFaHd2UFdhbWVJbTdQTC0yME9ScnR1N29GclZUWlJTYmNrQ2VoWl9naFRPQ0hweVlPLTR2dHd2Uy1CUVBITmxIZXJxekMwWVpSOFZLNGhESGhELVRPR0JJVWZfVmp6S0NyMmhjY295RHNYZjdn?oc=5) · [Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
+
+---
 
 ### [DON’T WAIT FOR SYMPTOMS: FILIPINO MEN URGED TO UNDERGO PROSTATE CANCER SCREENING](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGZvTTNEdzJjT3JJdUR1cExGaExYUlFJMUJxaldKSlFybE5JdG5JbW1NTnZZbnE0S0NWV2xUNl9VS2lyRzdveURyeFBvalhuTm1VTVE4OW5YMVkwcFlfMGFYSkdYaFBNUTQ2TGFZNHZ1aVg3d0xjeUFhY0g3M0xxQTdFbFh6ZndzSjNIMFZZOTVqMms2RS10NHhnUm1aOFUxU1k0TzUydGo0dlN0N1lxNTJjRVJUbG1GOFlSNWlvdWpzTk9XaG9rdkFvUHI0NlBUMmc?oc=5)
 

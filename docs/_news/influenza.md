@@ -3,9 +3,9 @@ layout: default
 title: "influenza News"
 parent: Health News
 nav_exclude: true
-description: "Health news about influenza. 19 articles, 1 related drugs."
+description: "Health news about influenza. 21 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # influenza News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about influenza?">
-<strong>influenza</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>influenza</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “influenza” and lists
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Flu season yet to peak and could last until Chinese New Year, expert warns - South China Morning Post](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNakZET19DUGNaajRGcHF2ZWxIM0pZM3pVUk9KcFBZTTlqaEZYV3BmTHYtR3pTZUhhZFVmMlE5Sm9YVnJDb01BeE1ka2dHLXBVUHhKeDJLRGRYZXdjWVB6eDNfU1p4TExkeXVTcTJndGl3ZDRLYVJodnBONHRTb1pYRnBxUjFhdGNxQTJlQnRfMm1rcUdvYWVQSVBDSkxGVVV3Qm9pa29nYmpSS3ktNUxNNGdfWVNsN2lTU1drZXNiRmVYYjM1aF9XNTh1dDlYQzNxeHZXYXNaQ1E2WnBwX1dwUHhrNW5vUdIB5gFBVV95cUxObHlrVFRZTHdmdjRFVlV2S09JMUt0Wk9JLUZBakd1R2hMWU1jaEhZVTVFRENHMGp2dU9ZMnkzbkhETFRzTzljNjh0S21OVS1uYmFFNzd0YjdmV2E4cDlUTFdpVDVzWDllbjdlOXRsTVRRblRkVHU4bkN5Y3dpc3B2My1ZZDdNUzZnUFZaeC03TjBWaVNiSUtpRmVPTmRseXZyLVh2aWk5Yy1WUVN2TFNQWTNuSjktZHdaa0lUN3FMb185a25fWUg0Vnpnb09YT3B3VWhFNXB0MnVnUjFNNGdvTDVfQWVidw?oc=5)
+
+2026-12-27
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNakZET19DUGNaajRGcHF2ZWxIM0pZM3pVUk9KcFBZTTlqaEZYV3BmTHYtR3pTZUhhZFVmMlE5Sm9YVnJDb01BeE1ka2dHLXBVUHhKeDJLRGRYZXdjWVB6eDNfU1p4TExkeXVTcTJndGl3ZDRLYVJodnBONHRTb1pYRnBxUjFhdGNxQTJlQnRfMm1rcUdvYWVQSVBDSkxGVVV3Qm9pa29nYmpSS3ktNUxNNGdfWVNsN2lTU1drZXNiRmVYYjM1aF9XNTh1dDlYQzNxeHZXYXNaQ1E2WnBwX1dwUHhrNW5vUdIB5gFBVV95cUxObHlrVFRZTHdmdjRFVlV2S09JMUt0Wk9JLUZBakd1R2hMWU1jaEhZVTVFRENHMGp2dU9ZMnkzbkhETFRzTzljNjh0S21OVS1uYmFFNzd0YjdmV2E4cDlUTFdpVDVzWDllbjdlOXRsTVRRblRkVHU4bkN5Y3dpc3B2My1ZZDdNUzZnUFZaeC03TjBWaVNiSUtpRmVPTmRseXZyLVh2aWk5Yy1WUVN2TFNQWTNuSjktZHdaa0lUN3FMb185a25fWUg0Vnpnb09YT3B3VWhFNXB0MnVnUjFNNGdvTDVfQWVidw?oc=5)
+
+---
+
+### [Patient transfer for influenza and dehydration, Cherokee Village AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMk40TGRnM0xtQ2NXODlGQUJLTTNhWjBydjRPVFlNM0V4TmFSdTMyYXlWaTJDem42QmVUdHhvQ0xxQ3U0bWtnMTJKMG1PZ0lwbGMta3l4NENRVmpHcVF6a2RzcXk0QUs3VlEtTlBycG9VOU14RlYyRDRGcUkyS1lfNGdqWXI0cno1NWJwT2Zucm1QR3dSc0xwOWl5ZEFiVG83S3dwLW5HcFR0TUxGSG1neXJCcmY5VTMwbXJlTkI0VEYyZw?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMk40TGRnM0xtQ2NXODlGQUJLTTNhWjBydjRPVFlNM0V4TmFSdTMyYXlWaTJDem42QmVUdHhvQ0xxQ3U0bWtnMTJKMG1PZ0lwbGMta3l4NENRVmpHcVF6a2RzcXk0QUs3VlEtTlBycG9VOU14RlYyRDRGcUkyS1lfNGdqWXI0cno1NWJwT2Zucm1QR3dSc0xwOWl5ZEFiVG83S3dwLW5HcFR0TUxGSG1neXJCcmY5VTMwbXJlTkI0VEYyZw?oc=5)
+
+---
 
 ### [Cross-sectional study of highly pathogenic avian influenza H5 virus exposure among goats and sheep in Pakistan](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUldBMU11WHFxSDh1R2RoVDYzOWRURXRlVFJWdFRST0J4TVlUY3Baa1ZFdko0TDd6cDZGUDVaLXZnS3JER0FUV19uQUZ5T2F6Q0g5LUFiUWNFak9fOXVF?oc=5)
 

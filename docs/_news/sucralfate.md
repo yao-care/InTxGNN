@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sucralfate. 2 predicted indications."
 permalink: /news/sucralfate/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-27
 ---
 
 # Sucralfate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Sucralfate?">
-<strong>Sucralfate</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Sucralfate</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Sucralfate with the latest h
 <p><a href="{{ '/drugs/sucralfate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 
@@ -93,16 +93,6 @@ Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9GZWFia
 <span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
----
-
-### [Sucralfate Tops Nitroglycerin for Chronic Anal Fissure](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
-
-2026-11-27 <span class="news-drug-tag">Nitroglycerin</span> <span class="news-drug-tag">Sucralfate</span>
-
-<span class="news-basis">Link: “sucralfate” → the news mentions this drug</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORmlCa2t0S2lYZ0pweTFYajB1c0ltWExNa0RMdl9QLVNJNUZBUzQxZWFZd3lQR3lSWDVHWFVPemVPTlhnTWFYb2xEaXZEY1h1VVFCa1RPY0ZDWXh6b2VqU055dTBEQ2lIbkdEN3ZRQW1rTzVpd3BmM240WWZ4RWFrZ1RuTjkxcVg0R0xYcWhtRVI4OVNTQkN3N3R3Q2VibkNtdnFTdDFlSlQ3UU0?oc=5)
 
 ---
 

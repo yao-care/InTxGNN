@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Heavy metals from Ukraine war may increase antibiotic resistance](https://news.google.com/rss/articles/CBMilwFBVV95cUxORGdzNXZ6Nk1LdS1PRThvTVNMU3ZIdjFiM0Znd2ZoMmNjbHZ0WkNyRjhxZVNHbFlJbkZqcW1NZUxUcDA3c3ZpYWdDVG4zT1RNdm9iY2hNUGdLRW1wa0dMMlBDSXZSLUdJSGdma09qY0xGZlpWZjNvYThOX2RibWRMN05oMEE1NTNCckhBUzF6VU05VTVjS1Vn?oc=5)
 
@@ -181,16 +181,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1
 <span class="news-basis">Link: “chronic sinusitis” → predicted indication “chronic rhinosinusitis” (L5); “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ESmFLSVRJbHJFZy1HOWU2MXhjLXMwSGNZR1Y0UGpSSERQT3M4ampZVXQwb3hoM1lNMTVZaUVtYXREVVZuUWNhNEU0aWdpb2NQU1M0VndSeDhjTnN1SmJ2SURFQmhXSXd1MWV5clVySFlPeWRBTTJN?oc=5)
-
----
-
-### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Chagas disease</span>
-
-<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 
 ---
 

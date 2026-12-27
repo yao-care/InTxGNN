@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Evogliptin with the latest h
 
 ## Related News (50)
 
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">colon cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [Oncology dietitian names two foods linked to cancer risk – and sugar isn't one of them - Irish Mirror](https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3Y3bmFYYjhNYmFxNlNSWktEbnZ2RUxNTVdWNUFVajljS3dSSmZiUXVDbXAyMzBRQUhhX0l1MElNeWdkcndMeklFMGR4UTNhYkRaUC12RUNqSXA3bG81ajNnSHp3aERsYXdTMlE0cFh3LTVyY1ZHeDE0M2tJaXlCa0g3bWRmM2ktOTFjalE0cmxtaE1HZFl4eHM4VFE1NVnSAaQBQVVfeXFMUGZCbHp1MUIyUkdHV2xhYm93NkE4a2llRjdsUy1GRUdsZWxmWVhURjNRNDFVSWtEVUdqTEtBTnlhV0hxbGI1cE9QaTRCREJXc2FwMU9tdzNKUzN4eXh6amh3dE53bkRQU2RycXVCSmFsVTVQTVE2MzVQbFptYjN0TU1FcnRfbWZWQ2FrUHdTd0wxWlJuNXBHWTVuR3FKbHNoTnlXS3U?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3Y3bmFYYjhNYmFxNlNSWktEbnZ2RUxNTVdWNUFVajljS3dSSmZiUXVDbXAyMzBRQUhhX0l1MElNeWdkcndMeklFMGR4UTNhYkRaUC12RUNqSXA3bG81ajNnSHp3aERsYXdTMlE0cFh3LTVyY1ZHeDE0M2tJaXlCa0g3bWRmM2ktOTFjalE0cmxtaE1HZFl4eHM4VFE1NVnSAaQBQVVfeXFMUGZCbHp1MUIyUkdHV2xhYm93NkE4a2llRjdsUy1GRUdsZWxmWVhURjNRNDFVSWtEVUdqTEtBTnlhV0hxbGI1cE9QaTRCREJXc2FwMU9tdzNKUzN4eXh6amh3dE53bkRQU2RycXVCSmFsVTVQTVE2MzVQbFptYjN0TU1FcnRfbWZWQ2FrUHdTd0wxWlJuNXBHWTVuR3FKbHNoTnlXS3U?oc=5)
+
+---
+
 ### [60 seconds, one simple move: This post-meal activity may keep blood sugar in check - The Indian Express](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzgwZlBQalhPV21Uc2N1U2lEMW1Ua1RtV19DY3ZwLV9QdGtQOGRyQW5XOFRpRXd0QTNSdlN4Yno2OFFJNU1ueVVtaGNCN05QUmxyaU5wY2xILUltX1M5dTdpWVBPZVEyYTYxaUZGSnZMT3dkWWJ4dDktYU9SM19GcGtEVjZaamZmRW5BT010eEJjV2Z3QUUzZWVwZTVIdmJOZEp0WEstamhHV2NPZWVlRU9Mb2xNNFFUS1dZYVNnVWJUSmpZRmRsWHpoT2NVai1pczREV05BYlrSAd8BQVVfeXFMT1Nfcy1QdmRwbnlZV29uUE9DTHRXOHBsTFZGMF82OHplSUQ2UEJBaXV0VTJaSkRvVm14dDZicHVma2J3YXg1V2N2RW11a3FRS0RrMDFnTTM4WHdDYXVkcXlnWWtyQXFwdmJCWjNVVldEVFVnWmFkNnc5VHNFOTlmOVgxT01DaWRXZHN3Q2NUN0Nacmt3T3c0V2l5RHJlQkpSR2FEcm1RaTZNYmpVWlVGNlBIZVN4dHV0cTY5b2E3Q0QzVTlUQ0d2akJVa1hiUWE3T0hTUF9VMjZWY2wtV1duWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">sugar</span>
@@ -516,26 +536,6 @@ Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5)
-
----
-
-### [First Patient Gets Experimental Gene Therapy for Type 1 Diabetes That Uses Muscle to Control Blood Sugar - International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
-
----
-
-### [Metformin Faces a Prescription Shift as ADA 2027 Guidelines Favour Newer Diabetes Therapies](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ChemAnalyst](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nicorandil News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -97,6 +97,46 @@ Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdnAxSEpnRHhqQnMtbFMwaVJkUHIxUHUzVnl2T1IxcVlUeXRGSDFMd1YyNWI0N3dxODItZ1ozd3MyZDY4QmVJRFI0RExwWDVlVnBxNkNoTFA?oc=5)
+
+---
+
+### [71-year-old woman treated for chest pain and breathing trouble, Owosso MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1tbmo4dFdITW40U19Udmx4bldwWmZEZnpfWnhGYVBKM0NQZE85NE5nNjZLZTF1NFVmREJzTVV0WWlfLXhDcVQyR0pKc2R4dUV6VkV0WXR3aXBfanFtajNRNktXMUJvVW92T1g4WHFMem8yc29DRy1iM1dLMTBPVFluc3JmM1pta0o1RHRpT2hSdnJzSW1IT292dXQwQUszcmxQeWhQempXYjhQM3pXWUV4WVA4S2pnemI2SS1HU2dCOTdtMU1CMzdMQTh0QQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1tbmo4dFdITW40U19Udmx4bldwWmZEZnpfWnhGYVBKM0NQZE85NE5nNjZLZTF1NFVmREJzTVV0WWlfLXhDcVQyR0pKc2R4dUV6VkV0WXR3aXBfanFtajNRNktXMUJvVW92T1g4WHFMem8yc29DRy1iM1dLMTBPVFluc3JmM1pta0o1RHRpT2hSdnJzSW1IT292dXQwQUszcmxQeWhQempXYjhQM3pXWUV4WVA4S2pnemI2SS1HU2dCOTdtMU1CMzdMQTh0QQ?oc=5)
+
+---
+
+### [Elderly man with chest pain treated with oxygen, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUt4N0R2Z2tUVE1jT1RTRDBIZHhuQW1fakhfRUhDOU0tajRiMWtrR1ZpTThYLURVb1I1cWs1bVp1U3VGc1pyZlVScS1paGFGQlUwTzRyMG5qdTBGU2RKYjJnOVFSeUMzdmluc0JMVHJHdGhjNEZVd1haM2hiZy1RaVJEY3NvNnpfcmlLd2wzenpCclpzYk5jTzBFQ3BfcVV3ZjNVLXFjdGVEbzh5bml4Zk1NQ3ZYYU9KWFVPNw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUt4N0R2Z2tUVE1jT1RTRDBIZHhuQW1fakhfRUhDOU0tajRiMWtrR1ZpTThYLURVb1I1cWs1bVp1U3VGc1pyZlVScS1paGFGQlUwTzRyMG5qdTBGU2RKYjJnOVFSeUMzdmluc0JMVHJHdGhjNEZVd1haM2hiZy1RaVJEY3NvNnpfcmlLd2wzenpCclpzYk5jTzBFQ3BfcVV3ZjNVLXFjdGVEbzh5bml4Zk1NQ3ZYYU9KWFVPNw?oc=5)
+
+---
+
+### [68-year-old woman with worsening cough and chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0lmTVdnRVNQZE5sMlZaeUlpUlZKVHpMenYxZkhqWGVIa2ZYTWt4THhPdzVsRVVwRkgzelJ4Z1lzZi05NWZTUjFSYkpqOFlZUkhCUFpIVTE4cmdvdFhhNlZWdWlHbVdBcHhGLU5wdzZla3lVOHNteTRPdUh1djZFUmFvdTlxSGFlbXNJWTIxdnk3dERpVGV3cHJJb0VfYkYzQ0pUbnBUcEc1SlpCNnN2UVMwakl2N2g0c2ZkTDFwWGd3T1c2eEdfOURqUEV1UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0lmTVdnRVNQZE5sMlZaeUlpUlZKVHpMenYxZkhqWGVIa2ZYTWt4THhPdzVsRVVwRkgzelJ4Z1lzZi05NWZTUjFSYkpqOFlZUkhCUFpIVTE4cmdvdFhhNlZWdWlHbVdBcHhGLU5wdzZla3lVOHNteTRPdUh1djZFUmFvdTlxSGFlbXNJWTIxdnk3dERpVGV3cHJJb0VfYkYzQ0pUbnBUcEc1SlpCNnN2UVMwakl2N2g0c2ZkTDFwWGd3T1c2eEdfOURqUEV1UQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOXzFzcF9BRmFoYjR4T2tYYm12WDgtQ1ZRMEc0M3FNWGxsOGx3empORWxwZ0RYRkpUdG9YZEFZaGtRQmNlbmhYcHp1QTY2QzFYNDE1eFdGWk5vTTdsTWZVT3lmWTdTVVBaVFViSFItenYyTmpPY3ZlaG12ckxDYnhkMVJRTFlMLVcySHdpMi0zc0U1WllhUW5Nekt0alhaMlNmVS0wUGJ0YnJwWFZvNm5iaTR4dXB4LVN2MTJ2MGhiQWgxSExaY2c?oc=5)
+
+---
+
+### [70-year-old man admitted to hospital for chest pain, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnZYUmVWSVBiRzZoWGYwN250QS0xeG9yc2lVQy03OUNid1ljSWtyZVpSdWxGNWdEZEdIZnlUTVdYaHJ1ZlhSTktDM2JoVXZEN1hJS1NRdUVvMjRzX0ZYOXB1NG1KUUl5VXJGbURPbjZXd04xMjJhX2k0NUJCR2JreGpRZHFrbzIzWWtteXFUci1ZekgycldLanZIbDY2WVhzdkk2bURpNWN5V25uTjNZX3VyLVNQRUFac0k3NE1mMjdNWC1yZWRj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnZYUmVWSVBiRzZoWGYwN250QS0xeG9yc2lVQy03OUNid1ljSWtyZVpSdWxGNWdEZEdIZnlUTVdYaHJ1ZlhSTktDM2JoVXZEN1hJS1NRdUVvMjRzX0ZYOXB1NG1KUUl5VXJGbURPbjZXd04xMjJhX2k0NUJCR2JreGpRZHFrbzIzWWtteXFUci1ZekgycldLanZIbDY2WVhzdkk2bURpNWN5V25uTjNZX3VyLVNQRUFac0k3NE1mMjdNWC1yZWRj?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWm9peFpmYk03a
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
-
----
-
-### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
----
-
-### [ABS-201 Shows Promising Hair Regrowth in Phase 1/2a Pattern Hair Loss Trial - Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
----
-
-### [Hair shedding or hair loss? Here’s how to tell the difference and the best treatments for both - NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
-
----
-
-### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
 
 ---
 
