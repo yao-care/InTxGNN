@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Milrinone. 9 predicted indications."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Milrinone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Milrinone with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -100,16 +100,6 @@ Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdnAxSEpnRHhqQnMtbFMwaVJkUHIxUHUzVnl2T1IxcVlUeXRGSDFMd1YyNWI0N3dxODItZ1ozd3MyZDY4QmVJRFI0RExwWDVlVnBxNkNoTFA?oc=5)
-
----
-
-### [University of Hong Kong: Prof. Eric Wan on Statins for High-Risk Adults Under 40](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGEtSEtUb2dldkVMUDNaOU55d0QtU0xMNUVIV3hQeXJSYWVYdzdLQTFRRVVsWXJkbU1DTHdfN3o0cGRyT3Q5Rk5aRWtNUXhxaUJPV2Z6dDBPWUs0dGRtMXBSRmpDaEpvMEIwNnR3dEV4Q2RJem5MS0RoQnBMSElLaHdGVFZkdnByNVdzd1YyaUdjZ28xX2ZBcTY3S2cxTzJPME5QY2FIVTBUY0k?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">cardiac disease</span>
-
-<span class="news-basis">Link: “cardiac disease” → predicted indication “acute pulmonary heart disease” (L1)</span>
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGEtSEtUb2dldkVMUDNaOU55d0QtU0xMNUVIV3hQeXJSYWVYdzdLQTFRRVVsWXJkbU1DTHdfN3o0cGRyT3Q5Rk5aRWtNUXhxaUJPV2Z6dDBPWUs0dGRtMXBSRmpDaEpvMEIwNnR3dEV4Q2RJem5MS0RoQnBMSElLaHdGVFZkdnByNVdzd1YyaUdjZ28xX2ZBcTY3S2cxTzJPME5QY2FIVTBUY0k?oc=5)
 
 ---
 
@@ -540,6 +530,16 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+---
+
+### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irinotecan. 1 predicted indications."
 permalink: /news/irinotecan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Irinotecan News
@@ -52,6 +52,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNV
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
 
 ---
 
@@ -102,6 +112,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnp
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWUxJbjg4dHlFTDhfb0xlRzB1SHpjeUJKeXo1OFJvb1pFSnVHcFZ0YUhibEk2ZDJlVkd3WW9zUkpvZlVuZk85d3ZxOXBmbmR5OS1fUWVnaFVvS1M1bG1hWEJ1anlvczR6endlTkJOWXNaSDRZTlpzVWhDYUJWS3FZcWNvZlFyRkwxN2NPQ1VKRmpxdkZ2OFYtSElLRVZlS2hqRUxtejNndnRTZnFfbEFTV2FRWERad1NJS2dKYnJHUVFpTktfQ2FaTVpRTnRCQdIB0wFBVV95cUxQaXVFN0NweGQ2YXVUSE1VazlWSEdIUFdiYkVXMHhrYmVidlVtMC1aR0xtV0dSeVRMN3pwTW5BdXVYVFVrRFoxLXNKdWRvS0NfbUQyTzdxVkJBSjZLSWVCV3pLWG1ZQl9VenBlMHdxWUtob0puR0VnVjJMNjRtVk5YTElza2t4M0ZiMURzV2pLRGJ1ekpYVGNpekJPajZlTDhQaEdvX0w0RlhpUFUxZ19jTklmTHVacFh0b2pIWmU1ankxUWZEVUVIcEg5Y1NrZDMyUkNr?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [IDA Ireland](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWZxe
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
----
-
-### [T-DXd, ADCs and Trial Access in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
----
-
-### [FXYD3 Analysis Finds No Clear Breast Cancer Response Signal](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
 
 ---
 

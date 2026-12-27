@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midodrine. 10 predicted indications."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Midodrine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Midodrine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+---
 
 ### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2N
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
-
----
-
-### [ADHD over-diagnosed? Now drug prescriptions soar 80% - Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnhoOTJSUW5XVUx5Ulg2WTNSMnFwbUM2Y01LMkctNE5NSzBqeWdORi1SRHhXUU8tNjNPRFJTSFZnRF9nZVRyOFRRTW9USTFDOEFHUnVQd0hkUV9RMGJQMVFaYkJIeTBZZmlnLU9pV2VsWEZMbkJkekFVVXpULThzckVWUDlIRUxHRmh3T0syQmQ0azY3WDZQUjhVOWx5TEU3cXBjUkhFZG1PQncwUGZxRA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnhoOTJSUW5XVUx5Ulg2WTNSMnFwbUM2Y01LMkctNE5NSzBqeWdORi1SRHhXUU8tNjNPRFJTSFZnRF9nZVRyOFRRTW9USTFDOEFHUnVQd0hkUV9RMGJQMVFaYkJIeTBZZmlnLU9pV2VsWEZMbkJkekFVVXpULThzckVWUDlIRUxHRmh3T0syQmQ0azY3WDZQUjhVOWx5TEU3cXBjUkhFZG1PQncwUGZxRA?oc=5)
 
 ---
 

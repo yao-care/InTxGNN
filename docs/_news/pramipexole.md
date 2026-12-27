@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Pramipexole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 </div>
 
 ## Related News (50)
+
+### [Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
+
+---
 
 ### [Low Placental Growth Factor Levels in Late Pregnancy Linked to Higher ADHD Risk in Children: JAMA... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTVJJQkRuXzhweXhUYWZETWhHNWRMblNqeE1SdUxPTmg4UVUtTjY0Y3QzanlVZ2VlOEhnVGZUWkltZWh4alVtcEI4a1FEOUhhOEc2U0h6ZGtobm5FRkFBSWotQl9WQnY5Rnh6R0dZM0VzZXVRSUhIOW9pUXI0NVJIQ2hkTnlwa29XQjJHQ0RGMFVVbmlSVlBJVFR5akRuUTE1ekVIelJsdjNWeWdrUEZycjlKenU5ZHJoT054WmJXQWxRSGM4NTd2eEEzUXVpOTI1TUZBd3VORy1iQndyZmpWWk9ydnZ3alRfUVdBamp4SzVXdmV6OUNV0gH8AUFVX3lxTE9SZFlkQnB5MGlibTJEck1tQ214TGo5NDdaU0l5VWJLUFMwS0VQT2FoZW9OZ1NkWjJBZXk0cDNzcnZ2eGJkS1RGSUE5SDc4SktzNkNRaXlnSkMxZ3ZObTNPWmd2QVlxM1VZVTZmZXhmTjMzMWgxaVVRX05FRHVvdjRGX20wNEpreXVwdk4zbFVqSEZJSFpYbWI3NjlsbjN5c1B2ZlVYODBSaDNUNVNqVUhxY1l5cEI0T2o3ZjV4R0JMV3NuLURVcDd0Z1FaR1FnQmNWR2YyM1lVdzQ1VzFQeU1uV3BxeXA0UktZYnN0Sl8xSUxubUJlZ3VSZWtsTQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Kokomo Tribune](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOG
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [UK Parliament](https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVDNaMzlsMkxTYXBUN2NjZ0xuRnFYY01iVy1yNG9Kc1lIQl9RaE05cHd4d21RdTVlcUNzY015d2JjTkk1ZHpzbkMyOGdIWi1DYXhTaTdSa2RGRDVyZlRZRFEyMmsweGY3VFdR?oc=5)
-
----
-
-### [Updated ADHD consensus statement elevates exercise, finds no benefit from supplements - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMizAFBVV95cUxQbE9aWlRDMUZoSG1Ga1RZdG5EWHNSZGpFb1hlZk0yX1BwVDZYMXl4VmdXNG00UHdKVFh2Unc3M3RxbExzdVhPOFkyNzQzeXpUZ0lWZ1ltcWdtbXdWN0FNZlBWOW94dEhHOEpfcXg3dWt4UzVrSHpWOU5qb1pHRllfU1NyeHlfbXozZlB5S0lzUVVsSnd4VFVFckpWNE1VS2FXWVE2Vmk2RmM5WHRCbG9hOHNNdU05ZjRRM2FyUDl3NXRSZ2RRRnFlYTRsd3U?oc=5)
 
 ---
 

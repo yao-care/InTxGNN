@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 36 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 37 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -118,6 +118,14 @@ Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95
 2026-12-24
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+---
+
+### [Nick Ferrari's Skin Cancer Diagnosis: What He Told This Morning Viewers - Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
+
+2026-12-22
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
 
 ---
 

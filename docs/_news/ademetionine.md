@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ademetionine. 10 predicted indications."
 permalink: /news/ademetionine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ademetionine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ademetionine with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>acne (disease)</li>
-<li class="indication-matched">colonic neoplasm<span class="indication-tag">📰 colon cancer</span></li>
+<li class="indication-matched">colonic neoplasm<span class="indication-tag">📰 colorectal cancer</span></li>
 <li>cecum villous adenoma</li>
 <li>lipoma of colon</li>
 <li>rectosigmoid junction neoplasm</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ademetionine with the latest
 </div>
 
 ## Related News (50)
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
+
+---
 
 ### [Cancer Begins Before Symptoms - Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW1SRGVUall4R1JRUGlSQU1iS3JQM1JSMmRlZDF4aE1NOHZaOFNuWE5CT0syT2F4RUw4eEFYY3BlUnZRbG5hX1hqR2dQdWVVZHVndXN3S0RBQk9HSnByX0l3Wk5BYzhxblQ4aFNKa1RuTmtWRVE?oc=5)
 
@@ -61,6 +71,26 @@ Source: [Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW
 <span class="news-basis">Link: “bowel cancer” → predicted indication “colonic neoplasm” (L5)</span>
 
 Source: [NZ Herald](https://news.google.com/rss/articles/CBMiggJBVV95cUxQSEFFM0t1dzFwUmY5UzZSNHdhLVdPSGh6OUh6NkVpZmtKT1ZCRzZ4al9OQlRWVnpCemV1QmktTXlrSERsSW40VkhYNDB2a25NdG1fWDRzMTNYbWc4aU5hbVlnMnQwZTJISmNjRkw0Q1VnTl9pT2ZFVEZpU0xISllQX1VpRXhWaTMwUEU3LV9HMGMzd3BEUElNR0Y3R0VzT3NDQnFycDJjblJfYWVJZ1U3WjFoWTVuRVoyTXRaTEFic3dwN0ZvYUZVV2xzcHlTay11M3FldVFRU2NZNTU3dWtJOUh3RlJ6aEs3UGRyWGRvbW5VT0F3VFhndnRzZWFoY3dMZkE?oc=5)
+
+---
+
+### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
+
+<span class="news-basis">Link: “rectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cU
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
-
----
-
-### [Expression of Concern: Curcumin suppresses crosstalk between colon cancer stem cells and stromal fibroblasts in the tumor microenvironment: Potential role of EMT | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “colonic neoplasm” (L5)</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
-
----
-
-### [Suspected Rectal Mass and Fatal Portal Vein Thrombosis After Laparoscopic Cholecystectomy: A Case Report and Review of Colorectal Cancer Screening Barriers](https://news.google.com/rss/articles/CBMingJBVV95cUxNSFVzb0I5MEVzX2g2UUgybnRpVDhuejFnUWpGSFlkcHJ5UHRPNFNMdGtMWW9IM2plQTdPUUFLNFNHVkZsdU5DV3UxOXpZR29lTE9lVzFlUmhxdS1aU3MyZ0ZURlpwS1RZWHoxTHZEbkozeVd6bEZBSjYwUlRzY1Y1MUJBOVdyRjJLd19wRzBfaVU0XzBLTC1ueExlaGRtRFUtd0R0Y1dnTlZ2T2w3cktJdkllNWZTNUZrUkR6NjdaMVBXV2NUSzIwNWJEcGMzOVk0WVRUUW9nc05wNi10N0NnN2E3UlNySXdDNmFEV2phWDBSelFGMjJac2p6UzE1cTN2TktRNDlvVzNaN0dMRjJXSUdkVmUwM2dTU3hiZFlR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colonic neoplasm” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNSFVzb0I5MEVzX2g2UUgybnRpVDhuejFnUWpGSFlkcHJ5UHRPNFNMdGtMWW9IM2plQTdPUUFLNFNHVkZsdU5DV3UxOXpZR29lTE9lVzFlUmhxdS1aU3MyZ0ZURlpwS1RZWHoxTHZEbkozeVd6bEZBSjYwUlRzY1Y1MUJBOVdyRjJLd19wRzBfaVU0XzBLTC1ueExlaGRtRFUtd0R0Y1dnTlZ2T2w3cktJdkllNWZTNUZrUkR6NjdaMVBXV2NUSzIwNWJEcGMzOVk0WVRUUW9nc05wNi10N0NnN2E3UlNySXdDNmFEV2phWDBSelFGMjJac2p6UzE1cTN2TktRNDlvVzNaN0dMRjJXSUdkVmUwM2dTU3hiZFlR?oc=5)
-
----
-
-### [The Colon Cancer Symptom You Should Never Ignore – and Why it’s so Often Misdiagnosed - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → predicted indication “colonic neoplasm” (L5)</span>
-
-Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
 
 ---
 

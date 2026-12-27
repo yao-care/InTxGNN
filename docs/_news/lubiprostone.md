@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lubiprostone. 10 predicted indications."
 permalink: /news/lubiprostone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Lubiprostone News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
@@ -101,6 +101,36 @@ Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdnAxSEpnRHhqQnMtbFMwaVJkUHIxUHUzVnl2T1IxcVlUeXRGSDFMd1YyNWI0N3dxODItZ1ozd3MyZDY4QmVJRFI0RExwWDVlVnBxNkNoTFA?oc=5)
+
+---
+
+### [A study linked 10 blood proteins to future pulmonary hypertension—but the test is not ready for patients - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [Repurposed antiviral drug reverses pulmonary hypertension in animal models](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+---
+
+### [New Blood Test May Predict Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktYUTVld0JOY0F2aXpnSmVCOHpfNnBrek1zYnpRRHZoSUQ5TUtYblpRU2tNOEdyT2tmUm4yOEp6OWM4X2toZl9wdkVLNTg0SjJWc0pFWG1JVG9MUXNfemtMQzNYV19QX0cweHZoNWktblNaQ25tdzNmV0pPSnVBMGdYUGdPUmdIOC1XNVJKZC1VbHk0MjJsQlVWRDBrWE1rai1KcUF0RnJMZzN2VDdlZEVIRjBzejA4?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/article
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Alopecia Medication Market to Reach US$20.49 Billion by 2033 as](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
-2026-12-16 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemtlUnRHQUsxRzNSOVVweWNIQUtZV1lLMHdMNk1Vb0FJV0xNUV9MMzk1ekhRcmxmUjZJYVBVR1Jxdl94VWdnTklzQnZzanFHQXlBekVseURUREdUVUcyREV0NjZnX19YSzY0M1VvNks3cWw2N0NGWkVWNWxZeTVOQ1lpWEdjcmEwdGJHSW9BSFd0TGJGMHhTLWxzd3p4U0tN?oc=5)
-
----
-
-### [ABS-201 Shows Promising Hair Regrowth in Phase 1/2a Pattern Hair Loss Trial - Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjVJUndxOGJxdVQyVTdPazJMRkY4bWlRZThYX3FFNVIySnc4Wks2ZWtGYUp3Sl9maUptdzF4R3RVRU94Q09Gd3JacnFlZjd2VjllMl9MNlg3MFB4SGJneFF4Nms4LVlWdk9nWDI4S1VJQXJmQUtMeEZFY1cwU1I4dGZJMnN5Tk1sZ0dPMGNEMlRQX29KZkZ1bHVaZG5wcGZyZ25peF8xcUxyTl9JQnNzMUhjVQ?oc=5)
-
----
-
-### [Hair shedding or hair loss? Here’s how to tell the difference and the best treatments for both - NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
 
 ---
 

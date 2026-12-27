@@ -3,9 +3,9 @@ layout: default
 title: "skin disease (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease (psoriasis). 40 articles, 2 related drugs."
+description: "Health news about skin disease (psoriasis). 41 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # skin disease (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease (psoriasis)?">
-<strong>skin disease (psoriasis)</strong> currently has <strong>40 news articles</strong> and 2 related drugs.
+<strong>skin disease (psoriasis)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
 
 2026-12-26
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW9Ob0g1dzBLY0VzNlhZN1RzSkhaeXNBM3k3S3JsdW9UeFkwaWdCV1pSbFZqNjFCQ01ncWczN19ETnNMclpkc2lTUWNJaU9ybjhZVkJpRU1HUjFJdVZzb3phcXZwTGxXV3FzU1VwZnJMSnR5eUJZTjVQS2hiOUVpOVFoNWwtb3hQN0lyYU5WMHZNWHdxZnk3aHRZWmg1eV92alpkRDJ4Rkd5OUFZMjNNTXlNOXRKVkJDUFY4dkg2d09DcEwwTTh6SGVUUzVzd0p0ZVV1VE5wREYwUVA3?oc=5)
+
+---
+
+### [Dietary Fat Byproduct Activates Itch Pathway in Psoriasis and Eczema, Study Finds](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
+
+2026-12-25
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
 
 ---
 

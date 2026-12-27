@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydroxyurea. 6 predicted indications."
 permalink: /news/hydroxyurea/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Hydroxyurea News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 <li>sickle cell-hemoglobin E disease syndrome</li>
 <li>cervical adenosarcoma</li>
 <li>colon mucinous adenocarcinoma</li>
-<li>rectum mucinous adenocarcinoma</li>
+<li class="indication-matched">rectum mucinous adenocarcinoma<span class="indication-tag">📰 rectal cancer</span></li>
 <li>gallbladder mucinous adenocarcinoma</li>
 </ul></li>
 </ul>
@@ -67,6 +67,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE91dEpjeVNBdFJRN1h1YnNZSVRqc04tOHItRGhsa05iS0dnXzRZbXNEcmxOWjl0eVpJZXQ5VEJTU0pnQ1BXeUlxMzZEOVlvRjFtWG1IUHdaRVJuc1JiR2NFRkxweEpKN1d3emc?oc=5)
 
 ---
 
@@ -137,6 +147,26 @@ Source: [Technology Org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMS
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWUxJbjg4dHlFTDhfb0xlRzB1SHpjeUJKeXo1OFJvb1pFSnVHcFZ0YUhibEk2ZDJlVkd3WW9zUkpvZlVuZk85d3ZxOXBmbmR5OS1fUWVnaFVvS1M1bG1hWEJ1anlvczR6endlTkJOWXNaSDRZTlpzVWhDYUJWS3FZcWNvZlFyRkwxN2NPQ1VKRmpxdkZ2OFYtSElLRVZlS2hqRUxtejNndnRTZnFfbEFTV2FRWERad1NJS2dKYnJHUVFpTktfQ2FaTVpRTnRCQdIB0wFBVV95cUxQaXVFN0NweGQ2YXVUSE1VazlWSEdIUFdiYkVXMHhrYmVidlVtMC1aR0xtV0dSeVRMN3pwTW5BdXVYVFVrRFoxLXNKdWRvS0NfbUQyTzdxVkJBSjZLSWVCV3pLWG1ZQl9VenBlMHdxWUtob0puR0VnVjJMNjRtVk5YTElza2t4M0ZiMURzV2pLRGJ1ekpYVGNpekJPajZlTDhQaEdvX0w0RlhpUFUxZ19jTklmTHVacFh0b2pIWmU1ankxUWZEVUVIcEg5Y1NrZDMyUkNr?oc=5)
+
+---
+
+### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
+
+<span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
 
 ---
 
@@ -490,6 +520,16 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 
 ---
 
+### [Nick Ferrari's Skin Cancer Diagnosis: What He Told This Morning Viewers - Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
+
+---
+
 ### [CAMK1D Drives Metastatic Traits in Triple-Negative Breast Cancer Models](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -497,46 +537,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
-
----
-
-### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
----
-
-### [OrigAMI-1: Amivantamab in RAS/BRAF Wild-Type Metastatic Colorectal Cancer](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzlDc0ZuRzYwbUdOMThWN3NUYzBYNndZQVRTME9mUjZqNldqMG16Y0VldG5XV3lfaW5hQWZUOFZXc0NhZ0dZZjM5MmR0TlQ5TTNBMmRqcmE1NXlVd3dEWkYtX2lTVVBqVWRzRnhwLWtqLVlVN003bVBsMzNzYXNBQnlMZVdjSjdXbF80aVFHZEp1aWxmd1lTYllraHI5aFE0cHV1QXJEZ29zbThSZ3YwRUt5LS1yNXE2bEpOTVFrVVVsX094dHJwZA?oc=5)
-
----
-
-### [Giredestrant Approved for All Stages of ER+ HER2- Breast Cancer - Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
-
----
-
-### [PREVENT equations underestimate cardiovascular risk in women with breast cancer](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRSemxsREF1V3RJeWJXa0dtMW13cS1MWWlwRFVwMmF1UURkV0N2OUpYRGJEem5zOHA3Y3ZFcnRxUUtkRUZxN0NwdDV3OHp5MlI0VWJYdHFzcEJqQ0c4akZVWGJGT3prd0RnT1hITGdXaldqNUlhaEJiOVRpcEY2c3RlSlM0MVNhTkNVRFNkdVMzYkxBT0IyYXN5VG5hOW91Q19SWHJGaURtVFRleV9QUHVibFF2ODNwTEQ4V1pQbXB3MFRISEE?oc=5)
 
 ---
 

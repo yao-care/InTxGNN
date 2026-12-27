@@ -3,9 +3,9 @@ layout: default
 title: "rectal cancer (rectum mucinous adenocarcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rectal cancer (rectum mucinous adenocarcinoma). 8 articles, 6 related drugs."
+description: "Health news about rectal cancer (rectum mucinous adenocarcinoma). 9 articles, 6 related drugs."
 permalink: /news/rectum-mucinous-adenocarcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # rectal cancer (rectum mucinous adenocarcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about rectal cancer (rectum mucinous adenocarcinoma)?">
-<strong>rectal cancer (rectum mucinous adenocarcinoma)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
+<strong>rectal cancer (rectum mucinous adenocarcinoma)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “rectal cancer” and l
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+---
 
 ### [Rectal Cancer Review Finds Strongest Response Signal in CD8 T Cells](https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2xkUTF4TTFpQ2xwMWJIYVhOVjQ0ZXgxbGFDcGN4THF2dDF4LThsWnpEYnFJM3JzNXRJUDFiZDVPdzM5cVBRV2VWZ01EMDFTLWU1UGJ1NUZXai1nYk1COFRKZDEwNWJ4UnQ1THh3UFhSSEFEZ1JtUHhJUG1XOFJrTlNZTFZiOXcxdFlLM3ltU2RNS3lrWFNn?oc=5)
 

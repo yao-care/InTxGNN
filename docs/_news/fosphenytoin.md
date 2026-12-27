@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Beyond Triglyceride Reduction: Severe Hypertriglyceridemic Pancreatitis Complicated by Acute Respiratory Distress Syndrome and Recurrent Seizures](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <span class="news-basis">Link: “seizures” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
+
+---
+
+### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">red eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 
 ---
 

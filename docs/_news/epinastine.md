@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinastine. 2 predicted indications."
 permalink: /news/epinastine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # Epinastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Epinastine?">
-<strong>Epinastine</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Epinastine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Epinastine with the latest h
 <p><a href="{{ '/drugs/epinastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">red eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “red eye” → original (approved) indication</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+---
 
 ### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>46 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
+
+---
 
 ### [In Small Study, Serum NfL and GFAP Correlated With Glaucoma Severity](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGtUUW83bGZINUg4STVoOXBHeFNwNnluMmx6bktyd2k5bGJ2M0tNdWhudW1UeFI5TUUyNUNaeTQ5MExOUlFPcU4wZWZFTnc5cWZCRDAweXllVVdsUV9NZDVVaElTXzQ4eVkzZS1Dc2NMVWRldzZCQXhZRlVGenBlZ1duM05yX0VSdnMzSVVBOVVWYUlDcTVz?oc=5)
 

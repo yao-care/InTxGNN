@@ -3,9 +3,9 @@ layout: default
 title: "preeclampsia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about preeclampsia. 10 articles, 1 related drugs."
+description: "Health news about preeclampsia. 11 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # preeclampsia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about preeclampsia?">
-<strong>preeclampsia</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>preeclampsia</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “preeclampsia” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Woman with preeclampsia not alert at rehab center, Orlando FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUtFeFE5RjRYWnl1MVE4MkQ5cVBuUjRaYVYtZUhVeUdQd0drOHVEbmpfWHBiak02UnVxS2F3WmNvUzdqMmt2dkFnN1JQM084TEV5RXlVOHRzWjdjTGVKdVlTUWVCcXJEMmxveGtLRG9LWDNFRzV5MGVzcW56Rkh4VEw0WF80M3BNdm4yRHNtaGFsNzBSNExnRTAtOWFkMER5N3JJbVBGcEo3UzBjN2Z2MkVCZV9hQ29pS2I5Z1lR?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUtFeFE5RjRYWnl1MVE4MkQ5cVBuUjRaYVYtZUhVeUdQd0drOHVEbmpfWHBiak02UnVxS2F3WmNvUzdqMmt2dkFnN1JQM084TEV5RXlVOHRzWjdjTGVKdVlTUWVCcXJEMmxveGtLRG9LWDNFRzV5MGVzcW56Rkh4VEw0WF80M3BNdm4yRHNtaGFsNzBSNExnRTAtOWFkMER5N3JJbVBGcEo3UzBjN2Z2MkVCZV9hQ29pS2I5Z1lR?oc=5)
+
+---
 
 ### [Why Low-Calcium Pregnancies May Carry Hidden Preeclampsia Risk - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
 

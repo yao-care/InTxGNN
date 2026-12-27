@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sugar (type 2 diabetes mellitus) News"
+title: "type 2 diabetes (type 2 diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sugar (type 2 diabetes mellitus). 48 articles, 9 related drugs."
+description: "Health news about type 2 diabetes (type 2 diabetes mellitus). 49 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# sugar (type 2 diabetes mellitus) News
+# type 2 diabetes (type 2 diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sugar (type 2 diabetes mellitus)?">
-<strong>sugar (type 2 diabetes mellitus)</strong> currently has <strong>48 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about type 2 diabetes (type 2 diabetes mellitus)?">
+<strong>type 2 diabetes (type 2 diabetes mellitus)</strong> currently has <strong>49 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “type 2 diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -36,13 +36,21 @@ This page brings together the latest health news about “sugar” and lists the
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Vildagliptin-Associated Bullous Pemphigoid in a Patient With Type 2 Diabetes Mellitus: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
 
 2026-12-26
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3NXd2RKaUR2VnhUb1U0bnBLVkFCaE56T2Q0NjA5UVNPbi1hSV9XYXFCcVJqS3hRTHV4WlY3N3NfY0VYZDRHeXg2aXdaM3EwUnNyUmdUTmlaX2gybGd5UHJBd3kyeXFfXzJIM3pzVXZXSnViYzdibl9uMFdudHo3NHRRMG1kUFhDMzlJM2RvUmNONTFNSkNxcUlocGxzUFJaVWJVUGNXMEc5UThLRHBmMU5acFhzejlrTTR6YmNMOG9HV1ZuenMzSTF0eUNFclBhSXJCTTdOb2xBUnpSekNZZlIwclRud2h3?oc=5)
+
+---
+
+### [ADA’s new diabetes guidelines signal shift, but metformin retains place in India - Free Press Kashmir](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEdPTzFTR1FKb1BQdUh1b0lkN0k3VHJUam5uaFJlMEVnNU1uWVl4NU5zYWVnbTlZNmR5cVNIbXdzeDVwbmNkcUN5NTdienBlMmZUQkk2cDI3bDV5dC14QllJWU9XV01sSVlqT210c2lYLXloZFk5RXdvMkdhNjN0cTA3V1Q5RlNMUVVwZFU1MlBhR20xVFpwYlhrbzkzb1dwLWtkMUJaS1lqZVlXR2pEcHByWEtzdjZfV3B1N9IBwgFBVV95cUxPVE5SZmJrOGgzdG5heEFEeFhZZV9NN2xmaUVkcEhjdzhVeDduN0VFNmotdzFDUGRBVWs3QXJETWFHVnlVbTkweHB6c1duWVI5dnV4X0VLcmhUNlo2QjQ2NmZQa3lBOGctZ2lhS0FyTG5LTHUzZlRibmNabkdKSmRRSDQ4TW5hZXNGdnBhWEcyVWFEMEZyOXFaSG1GSkF5MEw4emZDb2J0VnBCV0RfbEVTMEhuT3JxTEQ0Z3ZTXzNLZS1oQQ?oc=5)
+
+2026-12-25
+
+Source: [Free Press Kashmir](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEdPTzFTR1FKb1BQdUh1b0lkN0k3VHJUam5uaFJlMEVnNU1uWVl4NU5zYWVnbTlZNmR5cVNIbXdzeDVwbmNkcUN5NTdienBlMmZUQkk2cDI3bDV5dC14QllJWU9XV01sSVlqT210c2lYLXloZFk5RXdvMkdhNjN0cTA3V1Q5RlNMUVVwZFU1MlBhR20xVFpwYlhrbzkzb1dwLWtkMUJaS1lqZVlXR2pEcHByWEtzdjZfV3B1N9IBwgFBVV95cUxPVE5SZmJrOGgzdG5heEFEeFhZZV9NN2xmaUVkcEhjdzhVeDduN0VFNmotdzFDUGRBVWs3QXJETWFHVnlVbTkweHB6c1duWVI5dnV4X0VLcmhUNlo2QjQ2NmZQa3lBOGctZ2lhS0FyTG5LTHUzZlRibmNabkdKSmRRSDQ4TW5hZXNGdnBhWEcyVWFEMEZyOXFaSG1GSkF5MEw4emZDb2J0VnBCV0RfbEVTMEhuT3JxTEQ0Z3ZTXzNLZS1oQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (clear cell renal carcinoma). 14 articles, 2 related drugs."
+description: "Health news about kidney cancer (clear cell renal carcinoma). 15 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # kidney cancer (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (clear cell renal carcinoma)?">
-<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 

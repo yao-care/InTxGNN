@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">red eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+---
 
 ### [Paley Gets Funding to Study Gut-Eye Disease Link - Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
 

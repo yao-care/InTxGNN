@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 13 articles, 3 related drugs."
+description: "Health news about eye disease. 14 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>eye disease</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+2026-12-25
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+---
 
 ### [Paley Gets Funding to Study Gut-Eye Disease Link - Mirage News](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHpoUWR0bERIdEtCWXRhbWNiVDhpajhiQUtrUnR6aFVxeFNzT2JPNU1xMUlfa3J5c0tvdVJ3dnFkREpBM3h1ZmxQZTliRG9ucDV0SXVjaTRtMjItMkNhZDhpSDlZYVA4N1dNOHZCajAxTjk4cGFtVnNQS0F4Uy1FVlN0ZDNoQWtVQWR1Xw?oc=5)
 

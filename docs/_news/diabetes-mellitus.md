@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about sugar (diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # sugar (diabetes mellitus) News
@@ -51,14 +51,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2AFBVV95cU
 2026-12-26
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
-
----
-
-### [Sleep: Irregular Schedule, Duration Shapes Your Heart Risk](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
-
-2026-12-26
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVY0dEIwMEdxZEFfbkVIcmVydGxrcTBTQkpzSkdjZ2xyWWxtQmZFdUo0QnU2ZVlvZERrd1RtbkVSNU9lM2o4VkFEWTZtLS1WdDc3X05qR3JfY1NCakdGM25Fbm94QUhxRmR0dGtwUDVsanNYQUxOaHA4YjNadjRlQWdhZDctYVBfTk9nQm5lVUNhbVhqWmRHdEM1UnpuNDQ?oc=5)
 
 ---
 
@@ -435,6 +427,14 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 2026-12-21
 
 Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjB3dDloMzlLeWRxa0t0MUpEMXhsNGNSdC1qRkI0Ul9sOXdLVHJGR3ZXbW1hNGpIZnFhNmQxQlFsRllpVWg3eF9FWHl5Nkk3Z0JuT0JnTnk0Nmg0cUN1RGJPUVJyX0x1WnBPbEdLZ2JoZEg3YWNMSFBPTEswVjk1WFVLTmE5WWpIMGJYMXFFbGJTRjJ5?oc=5)
+
+---
+
+### [Metformin Faces a Prescription Shift as ADA 2027 Guidelines Favour Newer Diabetes Therapies](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
+
+2026-12-21
+
+Source: [ChemAnalyst](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU3BZZ1FxeHVwMm5tU3E3dFFyTUVCY2p2NVRXNlNWcFFIR2R4SnFiQlZHRFd5RlNZUUppLWVNdzFOVXJkRHNCaDlUOUlCbjBMa1dNWXpVakxFVmV3T3hPSUF6cmNaWjZTbkRQbDBzTzRtc0VWQ0o2OFlhM3VBdWpyckMtSTN2b3Z1ck1qa2cyRElNeDFrcFdGT1lPVEVrR0tMU3ZwNXRKbjhMdmVmVnFwcVZPMjNPSVVBNHc?oc=5)
 
 ---
 

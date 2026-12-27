@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about paralysis (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # paralysis (stroke) News
@@ -45,6 +45,14 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQ
 2026-12-26
 
 Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0gtM2l0T2xYcnk3c1Z1ZWV0MGtUR1JtbjVGMXlUUkpFeGxMZkVPZEMwSFFycE9YYzB1MXZ3bWgzV1BBQ3AtSnotdGlPS2FjT0NvWkZGZjB0WnJtaVBfZ01QbkFaRzc5Z1d5TjNoVHhta1EtTjRtNEctblo3MWRKOS0tM0tGWTFBbzNfMEhwbGZmMnNRUFFvYjZJZllQUVRPaGRIeWtXRmNiQlBCY2FQUWRtZDlyZw?oc=5)
+
+---
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 
 ---
 
@@ -427,14 +435,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMipANBVV95cU
 2026-12-18
 
 Source: [The Hans India](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVp3XzFyWXZpdmVQTWpaWnFjTTc4TGNaWVp5MUg1blJVTHhpWDk2bmFYamNBYXJybjJ5YlNoYVFpTjZKQTFLNkVVeGpmMmQzQzJYM1ZpZnZtMUpUN2ZBSjBFaUl5U3BrSFpEekpEVWlYOHFKQUhiWmhfWFN3VFUwdWlwcUtvQXRSNm9MT1J5UDVuWWVZQVRLcWItblnSAaIBQVVfeXFMUDZqbDIteXR0Qk0yeUt3a3UzVmNBYlpRUjBRMHhaaUxJU082dTUwcE5uNVNKX0JiRzIyS1EtX3BXd25KZ2FhUDhJZjZfb1JjNmFZM3RuSmtMbVBJTGVhYkhVVy02TjZaem03VUhudC1GcmhlMG5TX1ljY0VoZjRYN0JEMk1aeWZFLUJfbDdaQWFxLW43bXloUUw0eUV1RTkydThB?oc=5)
-
----
-
-### [Christmas Shopping Guide For Girls With Decision Paralysis - Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
-
-2026-12-18
-
-Source: [Her Campus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDdReTd4UGljY2g5T3duaTQwbXhwNEdualcyTk9XN3NPLXlic3hfclNTQmxFNzN4aUtiZU5aelZaNEpXaE9feWJ4WXI5TjZCaWRxTlhmZzZkRlNhQ3BSazd0ZTh6MDFQZzVlTFhrYTJXdlBjWmctRzhZVkVZMl9venpCUjlONjlCdjV4VjZsYTJrRlhVNTVkY0plSy0?oc=5)
 
 ---
 

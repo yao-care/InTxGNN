@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 49 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 50 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+---
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 

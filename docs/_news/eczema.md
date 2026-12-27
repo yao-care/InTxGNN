@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 32 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 33 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>33 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Dietary Fat Byproduct Activates Itch Pathway in Psoriasis and Eczema, Study Finds](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
+
+2026-12-25
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWRrRnBSRFBydGZReU9YSE1ESTZ1S19USWhQa29Mb2hEXzgxUnBqMFNXTkc1WjVwNTBRMXN5WExCLV9oZlRYRFlCV2NyTVhrNURmdkdiTF92UUVNMVYyeFNlR1VteXlBWTBaOEQ4Y1Nub21NT3E0MTNVX1ZKU2V1WVZzdS1ramZsTFRQbjNicEVhbmZFbUhKOWtZLTl6cHJZTUxVX2p5QmVPQXc?oc=5)
+
+---
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 

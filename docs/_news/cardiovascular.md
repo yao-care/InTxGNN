@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # heart disease (cardiovascular) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart disease” and l
 </div>
 
 ## Related News (50)
+
+### [Sustained Statin Use Linked to Lower ASCVD Risk in High-Risk Adults Under 40 - Patient Care Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFlSQWoySHFWdkJUTkJLRzVkZFNib3kyQktyZmVrT2xSVG85Qkx5NVlsMmp3aks4UHE2aWZTMFRTbUsyRTN0SkhmRFR1dDBmdXBhLTVCSG0xUFdybWgtOXZFWFlQNTVxckxuUEtmanZuUDNhOTY5TWFXU29DMjYydWVBNjFBcFNfZzlnQzFuTzNvejBuRzg2c0M1UjJEd0JHMWlMQ3Azak1ya0xFS3NIaVZ1Vng0Zw?oc=5)
+
+2026-12-26
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFlSQWoySHFWdkJUTkJLRzVkZFNib3kyQktyZmVrT2xSVG85Qkx5NVlsMmp3aks4UHE2aWZTMFRTbUsyRTN0SkhmRFR1dDBmdXBhLTVCSG0xUFdybWgtOXZFWFlQNTVxckxuUEtmanZuUDNhOTY5TWFXU29DMjYydWVBNjFBcFNfZzlnQzFuTzNvejBuRzg2c0M1UjJEd0JHMWlMQ3Azak1ya0xFS3NIaVZ1Vng0Zw?oc=5)
+
+---
 
 ### [Fabry Case Shows Wall Thinning Can Mask Advanced Heart Disease](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1B1aFlUa0xUOFNfZzNjTnNqejZWcGN2OF9OcHF5YmkzV2xocFM1Unowc05UeDUtZ1JVdXVJUFgxVE1WUF9BWWlJdWRWRXd3RFB2M0RIcml1ekUtS3lzWDlZelpDMGNmSDBULTJrcXJmUU5MUEQ1WFBpbzh1aXMtX0RFd01hRk01V05sb0JZMkk?oc=5)
 
@@ -77,6 +85,14 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdnJ4M
 2026-12-26
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
+
+---
+
+### [NR4A1’s Cardiovascular Roles Shift Across Cells and Disease Stages](https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFdQWWUyRTByQ3Q0NnE0Mm1CcFBDcjRRSlc0V3pwcDFXTmVJanBpTk5oUFkxN1JaUlpaREczX3FrRDVoallsM3VHcVFjMVBLemM5cFk1NUxfZl8yTDRoM21qVmd1ZjhDXzJUdm1PTVpKYTRoWTkyWVdrT0RRTmdVVWp6VWNKblBEcnU1MDFlcmlhZDBG?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNaFdQWWUyRTByQ3Q0NnE0Mm1CcFBDcjRRSlc0V3pwcDFXTmVJanBpTk5oUFkxN1JaUlpaREczX3FrRDVoallsM3VHcVFjMVBLemM5cFk1NUxfZl8yTDRoM21qVmd1ZjhDXzJUdm1PTVpKYTRoWTkyWVdrT0RRTmdVVWp6VWNKblBEcnU1MDFlcmlhZDBG?oc=5)
 
 ---
 
@@ -384,6 +400,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3
 
 ---
 
+### [Heart Disease Prevention Starts Earlier: Clarifying New ACC/AHA Guideline - Baptist Health](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWd4RmJ1cVJnb1ZLXzdKOVdHSW5kWEdWYThmMXFtM1pJQmZsQTNXRWlPSG1ZVEQySUlrUHVwbUc3UXROVjNCRy1mMnZpbnRuV3RFT1QtcFVJWm12d1BMSTVleDl0MlBUWW5peEc3eXN0SUNJNlVUV2pkQ3NlY19hbWg4VTFoQjJBdkEtZFlWWWZBanp5UV9KdEo3UXd2cDd0cWJaNDB6dXZwaDZsUUlkd3ZfenBhRmZ0QjR4aTl2ejA2SjlLYlE?oc=5)
+
+2026-12-20
+
+Source: [Baptist Health](https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWd4RmJ1cVJnb1ZLXzdKOVdHSW5kWEdWYThmMXFtM1pJQmZsQTNXRWlPSG1ZVEQySUlrUHVwbUc3UXROVjNCRy1mMnZpbnRuV3RFT1QtcFVJWm12d1BMSTVleDl0MlBUWW5peEc3eXN0SUNJNlVUV2pkQ3NlY19hbWg4VTFoQjJBdkEtZFlWWWZBanp5UV9KdEo3UXd2cDd0cWJaNDB6dXZwaDZsUUlkd3ZfenBhRmZ0QjR4aTl2ejA2SjlLYlE?oc=5)
+
+---
+
 ### [5 Years Of Statins Reduce Cardiovascular Death Risk By 16% After 30 Years: Longest-Ever JAMA Trial Follow-Up - Health and Me](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSWxkUE14TEktbFdHUmg1akRDR2RCQWJVdFBYeS01dTduQnBVTzdBeGl5dm9rTmdaXzE5bHZzcnYxMjhKdWd3RkpNaHVVYVlrTkZQOW4yMnR3aVR6elppYVNqcG5wdDUtaHE3OEhFekQtU0RHbDE5ZmpOMHYtREh6dGRyTTlHNzl4Tl9YdzJ0UURxeWVJWVdjX09Sczg1WXJJZ0hqdXBIQ1ZjRFRQd29MYzFYaVN2NzRSNXIybk1vZW5zTEg1US1LSEFPLWVxUi00QjYwM3o3dDNROTNLRFRFMEF0WjNzRFd6cG53R3kxdlhCbDBhUk9V?oc=5)
 
 2026-12-20
@@ -405,30 +429,6 @@ Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRz
 2026-12-20
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2pYdjZVbFpqd21fem8tak9FZnIyenB5UE9vRWxPMXNZWGhDTHVLaGUwOG8xSzFZWmRUMFh1VUUyeWNZbHZwd0R3cl91WG1CRDBvQl90dFhmTkFKVnQzWWtZcnNWT2ZUZE5NczhuVDB0SUVkT0puYzdsZ2duUk9YUjN4RjZzcFNiMERBenp6Rmt1eV84eVBPejh5MjIzeW9iSw?oc=5)
-
----
-
-### [3 Everyday Foods That May Be Quietly Raising Your Heart Disease Risk, According to Dietitians](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5)
-
-2026-12-19
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5)
-
----
-
-### [Anaesthetic Management of Caesarean Delivery in a Patient With Severe Mitral Stenosis After Previous Mitral Valve Repair for Rheumatic Heart Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
-
-2026-12-19
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
-
----
-
-### [The silent killer begins from your plate: Four foods to cut down today to avoid this lifestyle disorder l - The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
-
-2026-12-19
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMipgJBVV95cUxOc1VOc01ZcTNlTTdNaUtmSElIaWRjS0hUaHB3Y29ubXprQ0lTWlpfZDQ4VDRvYTJ6WXlvMXg0OFJ3VGNiQVJacGlWOUIyTU1VOXIyb2d5VjRwcUVZbUU3RXhyQ3dSLVYyQWIzQWZBM2lwYTBvRVpFd0Q2dksweTJ5SlRaQjdUUXZ1WXNRTHd4b2l4QUNLSGlGcHloNlN0bTdJQUY5Z1pDUml0eHlXRlBYNUNfSnh3STFPT2tXYUpNeVBGeHF2NGtJb00tSlB1c2dBUEtsUXFDcVNpN1NIcnJ4eHVrVVlPMGxKelJuejNIU0ZGcUd0aWdKb0pKemZqWkpza0VJc25MTTVCazYycUdmb2RhenF2TzlmNUtyZ0FPVW9CTmlqX1HSAasCQVVfeXFMTjk0aVBSTlp6Mi05VUFHX2JXZndnQ00zcnN3MHc1aEhramc5b0xRYThLdTR5SS1rNzY4QlJ5MzFFcUhqdWFUdFZhb2x4V21KZUFmZ0lpYXdodmxuQU5kcDctNHp2cTdnWTVfRk0tYzByUG5oM3otNGEycHpLdTFndV9sM29LRnRNUlp3dWx1V1phaDN0RGRVMVJ1dUVZUGV0czZrZERwbE5WNkQ3My0zZkRjOXZTNTQ3ZjB5TWwyMTFRT1RyRHkwcjZUVXhpc0V0NERlSW9zYnNSTDJIdk1VdTU0U2FOQ1RFZkpDb1hxbTQ3OGR2ckg1MWFyY0htd1FmOXdyOUZsVUhhY3NiendfMUZjYy1uLWRyRG82R1lnMTFTSm1aamVjejhrWEk?oc=5)
 
 ---
 

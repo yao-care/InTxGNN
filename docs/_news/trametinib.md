@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trametinib. 1 predicted indications."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Trametinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>38 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -142,6 +142,16 @@ Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdfdWduN0IxNnptS1l4d2J5TkZsSlRVMl93LTZPejNzYThKTlA2NkhMQk1STE5DalZuLWxmQkYtVldEdHZVZDE0UG9LMkN0dDZjTEdGUW9saE9OSi1wS1NXSUp2V3lGdmV6RU52MjQ3bHVFX2RXYktBbUdnVTMxbUJNMjRLUDJ6Y29ENXNLVkRNbGdaa0pYX1hFejR5cDRQRWxib0VsS21CWGVtWjBYd2U3SU9TQldHX0E?oc=5)
+
+---
+
+### [Nick Ferrari's Skin Cancer Diagnosis: What He Told This Morning Viewers - Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
+
+<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2xrODMwWFRvY25RYXoyREdKRm9VZ0NVaFNROXRsUUxISkZ5dHhFeHRUclNmaXh5OGg2ejNZelNabV9vc0FGWFp0d21SeFQ2SE90Rkk5dDZXWW1DUk1JQUJoRWNCbE9MbnkyNWZJVFlGUHJuUDVqUnhPSDhJRE5BY1VLZEhpNW90WDBLSmxXeC1DdzhYU1A3dE54SThxbEhoS2ZobmhnaE5ySXVF?oc=5)
 
 ---
 

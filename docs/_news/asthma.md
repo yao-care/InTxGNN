@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 29 articles, 2 related drugs."
+description: "Health news about asthma. 30 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Viagra and Asthma: Understanding the Clinical Intersection and Safety Realities - View Yz9h5lKxT](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3BaT3lJeWE2MHdIQkhRcTZOSUp3c0dQZkNmVjVtdnNpODZDUDY1eENRcmVqNzgyWjBGT3NzOFNSRDZMSmJ3dzZTdzVMbGtlOEp6MjludjRld3VtLTAxdVd1YzFJcFdmWEtxZFZjVWQxV1Rkb0w2ZWJYekFFei0tYmhDNjdTWE1mOUdxOTRyYUJCTzkwd3Q4?oc=5)
+
+---
 
 ### [Don't let allergies and asthma ruin your holiday celebrations](https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5mTEh3Zi1vbE0xbUhIVjNrTHgzdlZlWjRucHpCTEh4cWk5aWxCcThORGloeHROV214N3dkV2ZsYWYtcHFsUEEyenY1QkU0ZjBQZTRrZHE2Wnl4S3hZRWpDU2hIOTdhRkM3Nkl6dUVTNi1RenBwWDV6X1ZOMUVncDNHRzdsRXVzOGVvdmdzbU5FVkNRLV9hWC1pZGh2VWs3eFJMVkpBVUU1aVoxMHc?oc=5)
 
