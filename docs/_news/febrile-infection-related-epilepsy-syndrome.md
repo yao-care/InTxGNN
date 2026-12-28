@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 32 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 41 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (32)
+## Related News (41)
+
+### [Russian drones attack Kyiv, setting fires during waves of air raid alerts - The Kyiv Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOam8wbnhGVWpWd2FuNkhTdUNJN3V0S3RxQl9JYWZWSjBDX2RSVlRvTnpQcnVVTWhWR3VyN0Z1czdneWNXMWgyZjBVSkNhRDNIekZPTnVsWHJzTGwyODJ6YmFIRmstakhDczZIWmRpVlZQY21KZjJjVl9RSVJ6RmphT193d0xfdE9wTHh2NThzeVVTcHVvUHAtaGxRZklWT0RBZng0?oc=5)
+
+2026-12-28
+
+Source: [The Kyiv Independent](https://news.google.com/rss/articles/CBMiowFBVV95cUxOam8wbnhGVWpWd2FuNkhTdUNJN3V0S3RxQl9JYWZWSjBDX2RSVlRvTnpQcnVVTWhWR3VyN0Z1czdneWNXMWgyZjBVSkNhRDNIekZPTnVsWHJzTGwyODJ6YmFIRmstakhDczZIWmRpVlZQY21KZjJjVl9RSVJ6RmphT193d0xfdE9wTHh2NThzeVVTcHVvUHAtaGxRZklWT0RBZng0?oc=5)
+
+---
+
+### [Hormuz tanker fires: Iran claims 2 - Oil & Gas Middle East](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5)
+
+2026-12-28
+
+Source: [Oil & Gas Middle East](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5)
+
+---
+
+### [Delhi’s 2026 saw deadly building collapses, fires and protest violence](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2VYLUlvRkg2VVdpT19oSlU0d2N5RFFLLXV1YmYzNTJYQkJsSVRqQXdOSEJlMmlnVTk0a1VScG15Z181WGs0NlhzVl9NcE9GbXlsODJnRkR0Tl82WHJPZndYLUJ6Q1lDWGRkSFA1X2VHazdxTnVub3ZnZ1RBd2hIMGdzRlBKaV9STnRRUVI3ZDh3R1pFMkd0ZTdMVVF5OUtr?oc=5)
+
+2026-12-28
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2VYLUlvRkg2VVdpT19oSlU0d2N5RFFLLXV1YmYzNTJYQkJsSVRqQXdOSEJlMmlnVTk0a1VScG15Z181WGs0NlhzVl9NcE9GbXlsODJnRkR0Tl82WHJPZndYLUJ6Q1lDWGRkSFA1X2VHazdxTnVub3ZnZ1RBd2hIMGdzRlBKaV9STnRRUVI3ZDh3R1pFMkd0ZTdMVVF5OUtr?oc=5)
+
+---
+
+### [Assam's Ruhana Zaman becomes air hostess and fires ambitions of youth - Awaz The Voice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVXM3LWtMOXhtRFVMVEM4QnJQd2NyNWRNNDEzb0ZfT1lHR1pfS2Zlb0hKVTZRY01BdlRrN1poT2g2TlFuNzVHY212MmFXdkV0Wm1DLThuUXJPRXdCMExxLXZraWhfZjJraXd5eFJLbnQ5WDlyTUlocmdJUVVNWl9pUWRxeXQ0M1FxdEJMMWRCVThVal9HNTM1X3dycTNhblh0WTFpQkpkcFJ3TlJFUmFPcUtaUVRYeE1XVlhV?oc=5)
+
+2026-12-28
+
+Source: [Awaz The Voice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVXM3LWtMOXhtRFVMVEM4QnJQd2NyNWRNNDEzb0ZfT1lHR1pfS2Zlb0hKVTZRY01BdlRrN1poT2g2TlFuNzVHY212MmFXdkV0Wm1DLThuUXJPRXdCMExxLXZraWhfZjJraXd5eFJLbnQ5WDlyTUlocmdJUVVNWl9pUWRxeXQ0M1FxdEJMMWRCVThVal9HNTM1X3dycTNhblh0WTFpQkpkcFJ3TlJFUmFPcUtaUVRYeE1XVlhV?oc=5)
+
+---
+
+### [Outdoor fires restricted in Tāmaki Makaurau Auckland](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2QzSUFwTXFha01nQjMydDZUQUZzNFRhQXlTU1B2eUFnbVNfVlFYQ2xmLUFwTm5tbHhzeExfU0FiMEIyU25qRTdhTnI0UnlaQ25mVDdWUlhlTnViUmdLZ0JHUG4tcVRoYmtjaWRfQ0MtUGhwV0FNdkZQRlZVRzNsTTRtUVdSZVVzNk5YaE9kRTRKNGl4MmRWdGd0VmJCZjdBTUlaN2VvTC05SUV3aG1n?oc=5)
+
+2026-12-28
+
+Source: [OurAuckland](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2QzSUFwTXFha01nQjMydDZUQUZzNFRhQXlTU1B2eUFnbVNfVlFYQ2xmLUFwTm5tbHhzeExfU0FiMEIyU25qRTdhTnI0UnlaQ25mVDdWUlhlTnViUmdLZ0JHUG4tcVRoYmtjaWRfQ0MtUGhwV0FNdkZQRlZVRzNsTTRtUVdSZVVzNk5YaE9kRTRKNGl4MmRWdGd0VmJCZjdBTUlaN2VvTC05SUV3aG1n?oc=5)
+
+---
+
+### [Jakhar fires salvo at Mann govt over PPSC row, crime - The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXM2dGJJWGdYTVNPaVB3M0xoRGRld1dTOWRCZzREMWFTeVV1LWh3dVgxc3BFbU0xa2FBMlR0QWZKLVY4UWdyY3NBZHgySlFWTzd4VDNUUEt2ZVFlZV9ZVlZsQjFBV1BaZ1FiblV2Y2JmeHVkZVpYc2F0VThna3F5UUl6dGlvOUNyM3RWZmNWUkJBQVBUQjJsUExDY9IBnwFBVV95cUxPZVEzVWU3cGhHNFB6MThSbXEwUC1EN0YxcEpoVk9XdlJFUEFDMktJSk1pM1Z1dEQyNGVpekhMVXlGMmJGYXZyUm5ZZkN3T2M3eXBpRG9DekJBaVgxb3g1NDQyeEpTRVlMSFJtRVJIY2VwV1dDWHpSZzNjdWJvZUh3aGpxU3V1S3RUbHRJTDVXc2hRbGN0WDZXLWZ5UFVlcUU?oc=5)
+
+2026-12-28
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXM2dGJJWGdYTVNPaVB3M0xoRGRld1dTOWRCZzREMWFTeVV1LWh3dVgxc3BFbU0xa2FBMlR0QWZKLVY4UWdyY3NBZHgySlFWTzd4VDNUUEt2ZVFlZV9ZVlZsQjFBV1BaZ1FiblV2Y2JmeHVkZVpYc2F0VThna3F5UUl6dGlvOUNyM3RWZmNWUkJBQVBUQjJsUExDY9IBnwFBVV95cUxPZVEzVWU3cGhHNFB6MThSbXEwUC1EN0YxcEpoVk9XdlJFUEFDMktJSk1pM1Z1dEQyNGVpekhMVXlGMmJGYXZyUm5ZZkN3T2M3eXBpRG9DekJBaVgxb3g1NDQyeEpTRVlMSFJtRVJIY2VwV1dDWHpSZzNjdWJvZUh3aGpxU3V1S3RUbHRJTDVXc2hRbGN0WDZXLWZ5UFVlcUU?oc=5)
+
+---
+
+### [Joao Pedro is back! Chelsea striker fires stunning hat-trick - Gulf News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamQ2WU11bE1yN2RTS3JoMmM1SUZKaWUzMGFDNzZvS0FlVlRkdXVsZnhYUEtsWWpIMWhwU3kwaGJvLTBVVktBa3ZkRWZZZU5KOXZ4VkNkSGpXcFE2RzQ1R0J2a1NkZHFqRkZySl80d0N2TjFBWE16d09nSmUwR3VPQi0tNjlEenVqbDV3RWZGMEdhVHQ5VEZyYjQyZGR6YjVvX0VCRHRDZUczY0XSAb4BQVVfeXFMUHNrVXNPblRkcVVkZTBpdlpkTXFNR2IxRWRJR3FHR2lGbzM1cFlKV3ZMN3V6c2FFeFh0b0Jyb1NzNDVpZFJXOXhyaXpnM1d5SXdMUVhMNmV6ZE5aMHVzS1BnMS03RlJLM2V1R1NoR1pFQ1dkakNVajRteHdpdnh4WThjbEl4TkJJY05jYnJBYkQ1SURrQThuYlBQRmFkWC1IUm5QLWxWbWo3RGVRcG04YV82bWdmVFltalIyX1RqQQ?oc=5)
+
+2026-12-28
+
+Source: [Gulf News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamQ2WU11bE1yN2RTS3JoMmM1SUZKaWUzMGFDNzZvS0FlVlRkdXVsZnhYUEtsWWpIMWhwU3kwaGJvLTBVVktBa3ZkRWZZZU5KOXZ4VkNkSGpXcFE2RzQ1R0J2a1NkZHFqRkZySl80d0N2TjFBWE16d09nSmUwR3VPQi0tNjlEenVqbDV3RWZGMEdhVHQ5VEZyYjQyZGR6YjVvX0VCRHRDZUczY0XSAb4BQVVfeXFMUHNrVXNPblRkcVVkZTBpdlpkTXFNR2IxRWRJR3FHR2lGbzM1cFlKV3ZMN3V6c2FFeFh0b0Jyb1NzNDVpZFJXOXhyaXpnM1d5SXdMUVhMNmV6ZE5aMHVzS1BnMS03RlJLM2V1R1NoR1pFQ1dkakNVajRteHdpdnh4WThjbEl4TkJJY05jYnJBYkQ1SURrQThuYlBQRmFkWC1IUm5QLWxWbWo3RGVRcG04YV82bWdmVFltalIyX1RqQQ?oc=5)
+
+---
+
+### [Fulton Fire Department tackles two overnight apartment fires - KOMU 8](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXhFQW0tVnpUSzRYRFVnN1hNWVpQa3dMMzloQ21GQW5kYjJ5VEVKZ21ocVZXNmNmclZ3OVp3UlVyOUFLaDNHOElIYV9vM3BUMG5QMGF6eHJXLXFHS1U2eHc0ekRDLWVFZTlTcDdZRHVZcGY2Tl81bEp5OE5jejFXMjhEMDA4UkU0X3huUmw5dmFHNzNxN2dEbXVYYWlpQ3doZzlHUHd0Um9qWmhwNE5HNTgyNjZZSmNDdzNDTTlzSVZEU2xnMDlMTHNhQzhsMDVPVFFsUGRlSlJfME1Xanc?oc=5)
+
+2026-12-27
+
+Source: [KOMU 8](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXhFQW0tVnpUSzRYRFVnN1hNWVpQa3dMMzloQ21GQW5kYjJ5VEVKZ21ocVZXNmNmclZ3OVp3UlVyOUFLaDNHOElIYV9vM3BUMG5QMGF6eHJXLXFHS1U2eHc0ekRDLWVFZTlTcDdZRHVZcGY2Tl81bEp5OE5jejFXMjhEMDA4UkU0X3huUmw5dmFHNzNxN2dEbXVYYWlpQ3doZzlHUHd0Um9qWmhwNE5HNTgyNjZZSmNDdzNDTTlzSVZEU2xnMDlMTHNhQzhsMDVPVFFsUGRlSlJfME1Xanc?oc=5)
+
+---
+
+### [Rashford fires Manchester United out of drop zone, João Pedro hits Chelsea hat-trick - Middle East Online](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWxlcVd1bG5LUm4yTThhcC1tUnhYRlNIWjAyb2JDaG1QTUxwdkdxdWo1MnFVSkdLaG42ZUNBcVM1TnYwOUEzcklQZmVQRTRQUWlIVGFTWTE1QkZxTVpGYmUtZk1zX040dzZGeHhCTHRPTE00X3RGMUFfOWYyUXo5SlFoWklERnN5bC1pNnpKTGhfLUdvS2liLVlPRFlDSk9QcEtfeGlzOEVXUi1UblFaYnRHMHNGNHNTX240?oc=5)
+
+2026-12-27
+
+Source: [Middle East Online](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWxlcVd1bG5LUm4yTThhcC1tUnhYRlNIWjAyb2JDaG1QTUxwdkdxdWo1MnFVSkdLaG42ZUNBcVM1TnYwOUEzcklQZmVQRTRQUWlIVGFTWTE1QkZxTVpGYmUtZk1zX040dzZGeHhCTHRPTE00X3RGMUFfOWYyUXo5SlFoWklERnN5bC1pNnpKTGhfLUdvS2liLVlPRFlDSk9QcEtfeGlzOEVXUi1UblFaYnRHMHNGNHNTX240?oc=5)
+
+---
 
 ### [Kshitij Kaul fires 63 to take two-shot lead at TATA Open - The Meghalayan Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTF3WXI5RVdua0RRWEhZZktMbFFOczU2aGFRREFlMm1WRnZoMlBwSW1nY01fVTVvd3lRQ2pPS3ZZdnpiNTU1Wk1iNjJOU0lMTFYzcXc1MnhNZHQ0endjQ1AwcGhxSE5IeDBpdzRfRjF6ek9vVmJ4bnlfTG8zQXpaOUZEM1lQcEZPMURqc1pRRGloS0dU?oc=5)
 

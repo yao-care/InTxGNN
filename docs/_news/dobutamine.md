@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dobutamine. 10 predicted indications."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dobutamine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Beyond blood sugar: New weight loss drugs, India-specific diets and breakthroughs for 2027 - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
 
 ### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdT
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE5S252cm81aHA3R3dtbGNrNnZRanJNeXN6cXo1OHVXNUk1YjJFbi1UZ0xZeEl4dzZmSmo0Mkx0NkNqaTVKOUFIbTRlLXpjbzduSnl1ODJ6UEw1WEFRTkVnTlY5R1N5eVhBa3Znemt2blpHMXc1ajdkZ1Vobjg4STcwam80Q3pBMG9GSXhyVkUwTm9zWVE?oc=5)
-
----
-
-### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colon cancer (colonic neoplasm) News"
+title: "bowel cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colonic neoplasm). 50 articles, 8 related drugs."
+description: "Health news about bowel cancer (colonic neoplasm). 50 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# colon cancer (colonic neoplasm) News
+# bowel cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colon cancer (colonic neoplasm)?">
-<strong>colon cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about bowel cancer (colonic neoplasm)?">
+<strong>bowel cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colon cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bowel cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -45,14 +45,6 @@ This page brings together the latest health news about “colon cancer” and li
 </div>
 
 ## Related News (50)
-
-### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
-2026-12-27
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
----
 
 ### [Bowel Cancer: The ‘normal’ symptom hiding Monique’s deadly disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRPTzlEbVVaZzBFV2xSbzNvWG5qcl95UGpDdnR6Vm5yaXlfUi1tMHN1eHM1TTZGX0Z3clpxdGtHYXI3VVRjY1FyQzFaa3NldFBadGpVZlhKMHVfSXpQYW96SmNXYkRscGtFZUljN1BleFczWC1JLWRDcmI4WEFfNjVfYjNyd1J4T2ZDSHVQMmZzTlVYbS1IcXU4b0lQSU92dVBLaElsaWFOYVpiQVYxaUV5eXNTb19NcDhndjZ6QQ?oc=5)
 
@@ -443,6 +435,14 @@ Source: [Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95c
 2026-12-04
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPV25oLWRZb3JfQzRsMjQ2cThNV0tkWUtZTTBaM1BaOVItVWxOaXpyck1tNUtUb1lqWHBZbEVVRVBwSXhkMzJaODhqY1RFSmREaVRhel81eGMwMXdJUHMxWllSMENTa01iNXlLWFZ6c2hPeWVadmNKMHJ1Z0MzTzY4OXRQQjVXSjJ1c2dtNmRsdVhfaGtuSkxDUTduUEk2Rk1zSnJGa016Q1ZTVkVSNUNBeVJuc1lUaGtSd2MwVGR2MA?oc=5)
+
+---
+
+### [From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
+
+2026-12-01
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5)
 
 ---
 

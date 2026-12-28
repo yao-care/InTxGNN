@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rimonabant. 7 predicted indications."
 permalink: /news/rimonabant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Rimonabant News
@@ -43,11 +43,21 @@ This page combines the AI-predicted indications for Rimonabant with the latest h
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [Higher BMI Linked to Increased Stomach Cancer Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGZ5bzUyUGVKQldjNXpuY2pXVTllMks1dDVIdE1aQ1Fic3loQzZubkpIby1ONHpBdlc2LUhlbDBYQ19xYzB2TGRKRWg1cUpCb0hMVTdNajNIOXFESmtiWG1KYXJDVHYtN21SOWVUV3l1M1VXSGVIR0sxdjlaRjI2SkRTY2RCV3RNYktoOS0zNkh0VTNvRnA0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGZ5bzUyUGVKQldjNXpuY2pXVTllMks1dDVIdE1aQ1Fic3loQzZubkpIby1ONHpBdlc2LUhlbDBYQ19xYzB2TGRKRWg1cUpCb0hMVTdNajNIOXFESmtiWG1KYXJDVHYtN21SOWVUV3l1M1VXSGVIR0sxdjlaRjI2SkRTY2RCV3RNYktoOS0zNkh0VTNvRnA0?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [HealthCentral](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGhRWDlpdW1TQXB2NG54WE5pSExXbm91MEY2VFBCWFJ2WHVJN3BDU0VNV3Q0Rk8zNVVTQU5FUGJGWW5Jd3Y2QnZBcUQ1WUNVT3k5S0ZFZlZvY1YwVE00VmZPZXVaTVRqZ1Q0NWlfTUFoZWI1Z25ac1V0Q1luS0xpWGFnYjIxM25yM1l1ZzQ2MVZkMTA?oc=5)
-
----
-
-### [Trends in healthy weight prevalence among adults in Chongqing, China, 2013–2023: findings from four consecutive representative cross-sectional surveys | International Journal of Obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bEFOTk5EaFR3cjFteWJyY3FrQWplZ0NFQlcteXZUSks3NU9lQk5jeGRHcDgyRC1oamFZNDQ5YVczSWRYalJKcFpoTVdJb1JWcVF3cDRoZDJVSU42Y0dr?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bEFOTk5EaFR3cjFteWJyY3FrQWplZ0NFQlcteXZUSks3NU9lQk5jeGRHcDgyRC1oamFZNDQ5YVczSWRYalJKcFpoTVdJb1JWcVF3cDRoZDJVSU42Y0dr?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Flavoxate News
@@ -34,13 +34,73 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>gastroduodenitis</li>
-<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 duodenal ulcer</span></li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 peptic ulcer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Jaipur’s Shivani Modi Maurya Builds Not So Typical, an ADHD Support Community - The Better India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkRMZldRaWdxbkJmaVVxdnZDandTcmNwWHNsd3FTb0xBTTQ1NDR2TkdHQVkyb19PZURxQkZFOW0zUkUyTnBrbEx5elcxRHFobktKNDJjS3hpTnFxWWxfeWRybW9ZSS1PSVZ4a29fS04zS3J1TTlaU2xvZGZTa0ZvY0Y2cTV2ZjdJZG5TTU1Bd2NlYUVOZDlOVjc4NVRsWnVNRHRxdFJQSUphQm9HdUd0TjUwNnh0dkRBX2h6VXFEVmR6TU9MZlBrLVhB0gHKAUFVX3lxTFA2RExmV1FpZ3FuQmZpVXF2dkNqd1NyY3BYc2x3cVNvTEFNNDU0NHZOR0dBWTJvX09lRHFCRkU5bTNSRTJOcGtsTHl6VzFEcWhuS0o0MmNLeGlOcXFZbF95ZHJtb1lJLU9JVnhrb19LTjNLcnVNOVpTbG9kZlNrRm9jRjZxNXZmN0lkblNNTUF3Y2VhRU5kOU5WNzg1VGxadU1EdHF0UlBJSmFCb0d1R3RONTA2eHR2REFfaHpVcURWZHpNT0xmUGstWEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Better India](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkRMZldRaWdxbkJmaVVxdnZDandTcmNwWHNsd3FTb0xBTTQ1NDR2TkdHQVkyb19PZURxQkZFOW0zUkUyTnBrbEx5elcxRHFobktKNDJjS3hpTnFxWWxfeWRybW9ZSS1PSVZ4a29fS04zS3J1TTlaU2xvZGZTa0ZvY0Y2cTV2ZjdJZG5TTU1Bd2NlYUVOZDlOVjc4NVRsWnVNRHRxdFJQSUphQm9HdUd0TjUwNnh0dkRBX2h6VXFEVmR6TU9MZlBrLVhB0gHKAUFVX3lxTFA2RExmV1FpZ3FuQmZpVXF2dkNqd1NyY3BYc2x3cVNvTEFNNDU0NHZOR0dBWTJvX09lRHFCRkU5bTNSRTJOcGtsTHl6VzFEcWhuS0o0MmNLeGlOcXFZbF95ZHJtb1lJLU9JVnhrb19LTjNLcnVNOVpTbG9kZlNrRm9jRjZxNXZmN0lkblNNTUF3Y2VhRU5kOU5WNzg1VGxadU1EdHF0UlBJSmFCb0d1R3RONTA2eHR2REFfaHpVcURWZHpNT0xmUGstWEE?oc=5)
+
+---
+
+### [Millions of pounds a year spent on pricey gadgets for people with ADHD - Daily Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2MxNDlDZ0lSR25KV2I1OHFONDdrbjV3R3hQTU4zUDBEM2tZNVQwci1fVVFFWEo3Y2NueTZfWDN3NHd0VHk3SU1ocDUwWHFfdDZ3QzdpWWFDZDd3VFRQYlBWVVREcTlvVWZISzhtTVM1RlMtSVB3TGVGTUlFVG5KSkNhdHBxellVRU5xMzcyR1lJeTFwTG9LekN1NlhmVVBlVUt3czdZby1Nb2M?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2MxNDlDZ0lSR25KV2I1OHFONDdrbjV3R3hQTU4zUDBEM2tZNVQwci1fVVFFWEo3Y2NueTZfWDN3NHd0VHk3SU1ocDUwWHFfdDZ3QzdpWWFDZDd3VFRQYlBWVVREcTlvVWZISzhtTVM1RlMtSVB3TGVGTUlFVG5KSkNhdHBxellVRU5xMzcyR1lJeTFwTG9LekN1NlhmVVBlVUt3czdZby1Nb2M?oc=5)
+
+---
+
+### [ADHD in the Time of Idi Amin - Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psychology Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTNVS3dfRDhwUE9PbWN1ekJpZXFOWmlvSk8telltN0tOTGw3MTN2aTRVT215YkFIeUx4aUxmd0lsNTh3WXlvSnVwdW9KYnJQbGJSMzRCaEtRdk5SaHc1cEpqQktXcmpIczlIVURqSjRZNmo0VVpHS2VZTWppS0hZMVRsTnJoVU9nbUVWQnlEVmdyUkI4dk9xVXlvRGc5SHU5YzVJM1lIRWlPWTB1Qzh2Ug?oc=5)
+
+---
+
+### [Will Kingston Says NHS Paid Over £50 Million to Two Private ADHD Clinics in 10 Months — and Taxpayers Could End Up Paying Twice](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXdGRzlod3hRMmV6T3RWWVRORTFIR0hWWWxHaUJxUW84LVJON3hpRHBoV0E3T2x0Yzl5aDZ6bDlTZ09ESlFwbVh5ellRb2hpWVJnaS1HNldsR1JveTZtUzJMUUVEUHRIRmV2SmRLZGYya0h6SGNDNkNxMlljUFhoRUxOXzlRS2stR3dxRHhtVHE4U0JwX2hwOXNnUDEtRURLLVowSllwcm14RHRBemdhUFZfckcwSHlta0VXajJ6UE85c2ptUnVzNW1xRjJhM2puNVhCSmR2LXRickkxMHk4WGZHVG4?oc=5)
+
+---
+
+### [Is ADHD a superpower? - The Irish Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sOXdMQmtqbFBoWXVvTllqVmpkcGlfN1pnZG9FNG1NakV3amg5NzJ0UlV3dVhCeGhKTXJYeUxhR0dEQlI0eEdUY09sYnVoY3lFbUdkSkJucm5MOFlSSHJxMEV1UmlwN0RieWlQOFVwbmhtVUlZaFYxOWJaUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sOXdMQmtqbFBoWXVvTllqVmpkcGlfN1pnZG9FNG1NakV3amg5NzJ0UlV3dVhCeGhKTXJYeUxhR0dEQlI0eEdUY09sYnVoY3lFbUdkSkJucm5MOFlSSHJxMEV1UmlwN0RieWlQOFVwbmhtVUlZaFYxOWJaUQ?oc=5)
+
+---
+
+### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+---
 
 ### [Lower levels of a placental protein late in pregnancy linked to children’s ADHD diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0l5bXZObHR4ZDBfVEMxVlpmbk5RX0d6Qmc4ZW1MWTJ4M1N5SDBQRzY0UkNPRlpVcDA2eV9RcjcxeEM3WFhIWVBDRTVmRXVneGVPdHhMbUpfYU5YVGpFUVBJaDhHeXgzc3l0WTVHLU44OXJWOVk2QTNnbVFNbGRyNFRCMDdNS1BOdEFHQmwxWE5VYmhtaXFqWjI1YVFnT1k2cnBxM3JtamdheFlQSEtxSEl4aw?oc=5)
 
@@ -129,16 +189,6 @@ Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMimgFBVV95c
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
-
----
-
-### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
-
-2026-12-25 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmE
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
----
-
-### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">stomach ulcer</span>
-
-<span class="news-basis">Link: “stomach ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
----
-
-### [Otsuka’s First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
-
----
-
-### [Rosemont Secures FDA Approval for ARAYHU™ Oral Solution to Treat ADHD](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Morningstar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzR2NUNJclNoTHdjWEpwRjRTZHY0bTZVNFA2UWJFb2V3VGZaZHFKdWl5eUt3N1NTVm5BalJXdE42ZkVNdE43WjFOVnlDeVU5Zlp5cXhERmxLUkdTTE5KVndhcDk2d001ZkpQQ3BjS25xNzlGUnBfTDVpa29ia2RkOEplTC0wQkdyZzFYYmNFRFhtX2JySmU4ekQ4emVEVFVleTJuWm9PUm5IaHJuSXhFUGtheTFwMjNyWktzNkJVZzE5eHItenRhbg?oc=5)
-
----
-
-### [Conceptual analysis proposes three epistemological shifts from peptic ulcer cohort model](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">peptic ulcer</span>
-
-<span class="news-basis">Link: “peptic ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmZZNmZqSHJRV2hpSElYN2QzLW5KNW9jMlRfNEVvcjhIVU02aHNkbU9CczROZ01CSTBheV9FNGhLWjVjd0tvR3d6emVpSFBEdHpzT25HMmhMVDRmRjZqdUdpOGl0MmdsR1p1SkV5NjgwVWhhdWMzNXhLVGpFb3JBZlFYcWloMC14R25HQWR4TndlMjN3NUdZYnlXTWFSMzFzSmltNnU4T3FKb3lKXzBHUHZKUQ?oc=5)
-
----
-
-### [Glenmark launches Sucralfate Oral Suspension in US to treat duodenal ulcer](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Sucralfate</span> <span class="news-indication-tag">duodenal ulcer</span>
-
-<span class="news-basis">Link: “duodenal ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
-
-Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
 
 ---
 

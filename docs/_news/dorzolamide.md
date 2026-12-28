@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dorzolamide News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Beyond blood sugar: New weight loss drugs, India-specific diets and breakthroughs for 2027 - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
 
 ### [Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTU
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
-
----
-
-### [Vitamin D in winter: Why sun through a window won't help - The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
-
-2026-12-20 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
 
 ---
 

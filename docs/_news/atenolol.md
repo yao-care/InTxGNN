@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Integrative Management of Persistent Isolated Systolic Hypertension With Multiple Comorbidities Using Guideline-Directed Pharmacotherapy and Individualized Homeopathy: A Case Report](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
+
+---
 
 ### [Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
 
@@ -526,16 +536,6 @@ Source: [WJCL](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTRMd3gzN2xM
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51bS1qeU1ieHp0U3ViUUpGM1pUQTFhTG9LVVNQbDh6ZTd6bG1ucXBoYWpGMjA3UVd3UHVvbDU2NFFNaXVqdlB5WkQ0alRnLWMtWkpDM21PZmlOOW1XNi1J?oc=5)
-
----
-
-### [Caring for your Heart in Winters: Recognizing Early Warning Signs of a Heart Attack and the Importance of Timely Action](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
 
 ---
 

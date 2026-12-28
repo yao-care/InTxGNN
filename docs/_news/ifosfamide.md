@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ifosfamide. 10 predicted indications."
 permalink: /news/ifosfamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ifosfamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ifosfamide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
+
+---
 
 ### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
 
@@ -334,6 +344,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uR2txY3V
 
 ---
 
+### [Breast Cancer Review Finds Vascular Links to Endocrine Resistance Unproven](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
 ### [A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -521,26 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3
 <span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Sandhills Express](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWhyUXRJTk82ZHFJR0lGY2dpeGs4TnVWU0x5bTVpeHI4WE1LU3J0QzRDSkI1Z1ZTeU5VN2hnWkhodmktd0dMVVV5OWlFbTFsZmR2Z2M4akhhQ09xaEl6Qm11R2tTM3RNZVVQV1M3U0FzaU5vVTdyck5TWmVGWTdQekh0RWpZbWxDazFzUnIza0xBOVlPZ2VXa29xQkpoeEhHSGtzSmp4MS01Mmo5N1lmTWJKX25NbURibWRTSUpB?oc=5)
-
----
-
-### [Chronic Myeloid Leukemia: Fewer Treatment Interruptions with Asciminib - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “myeloid leukemia” → predicted indication “monocytic leukemia” (L5); “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOXBoOV80dWtVYVZxdmUtTnlhQXBsTnlpUUstSktCTm80Wml0V0M5QV9kc3MzdWZWd0p5SzNFMXB2bngzVjJGdFd0WldFMURrS1VjSEpFTElGMG1UNnljY3ZMX0t0UWlsMU9FbjExT1cwLWl5UlN6NlptVU0tM25sTHA?oc=5)
-
----
-
-### [Scientists discover a hidden weakness in one of the deadliest forms of breast cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHZVcGlXZG1IYUFkNFpQNldzNWw3dG5CZEpWVWdGbzZicW1HT1M5VFVkNHVISlJEZDg5WUpVbkJ6VER6aVY4Z3VmampHeU9pY1lVMkpOaGtZWW1SU2FtMlpqczVRYXNlWEtjZFVaTQ?oc=5)
 
 ---
 

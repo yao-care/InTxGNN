@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glycerin. 10 predicted indications."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Glycerin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Glycerin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Beyond blood sugar: New weight loss drugs, India-specific diets and breakthroughs for 2027 - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
 
 ### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZk9GdnhySGIxVGhKZFgyZFhUQ3VDbnkxTG9xT3FNdmtQbXRSQlBXRnItekFMVWt3TWVwMXhBLVo0TWcxcmk4X1lfQ3JhZ1pvaDhXS0k0Q1hzZGdiYnNWUDdNZER3LTVLOTlBcVhERDJYb0lLcFl4QTAtdjVUTElBeFZqbUpmd1RqOE5LMlN2Z2VsbXVRQlVxQktQSVRvZFFYclc1b0VaeUVERnFyUVl6eElkNDJnaGVBejBsRkEyenJBcENpRDdXVEhHWnlQUElWNWw3ZGRaV2N3dUVYRF9wLWZQLTMxMG9aYVo5c1hGWWw2ZWNuWkZCZ2ZLYnRmOWduSFNSODBic0dNX0tmTFl2R05objM3RnRsSzVvWlJSY1lKTW5UV28yZC1vbw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0M
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
-
----
-
-### [Analysis of the Androgenetic Alopecia Treatment Market Emphasizing Major Players, Trends, and Growth Prospects](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
-
-2026-12-15 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPX19kdTlCR21xQmxZWnhwb0I3ZUlZRW82bEQ5Zkk1YjVqVFFGVWtuZWVRc2twcDBmeHJHMWxKRGItQUJteng2a1J3dUdWcWFGTThKb0RuT1dBeW45V2s0MVY2TG5BVHNSXzU0WjROam85NDV3NWVhQjdaOEhWSDJfNUxNOVMyRzFYVlU3RzdJTnlxUWhj?oc=5)
 
 ---
 

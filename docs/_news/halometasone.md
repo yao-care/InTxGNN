@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halometasone. 10 predicted indications."
 permalink: /news/halometasone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Halometasone News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Halometasone with the latest
 <li>polyp of external auditory canal</li>
 <li>polyp of frontal sinus</li>
 <li>polyp of ureter</li>
-<li>fibroepithelial polyp</li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li>polyp of vulva</li>
 <li>neoplastic polyp</li>
 </ul></li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Halometasone with the latest
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVNkTXRuSG9OZjAxYkdYc0tST05XNnc5VnZuN3QxdDk5TE9DQTFJV0VFTkxMLWpHUzRSVzdMbllWRTFOSnc3YmNkNmdieTNpdFpQRTlsT2ItUndQZ3BVNHY0Um04ZHM4dHZhQW1aS1kxb2pnZC1FOGQzOWstaVliOU1WV2lFeEJTOWdOd2t6QQ?oc=5)
+
+---
+
+### [Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV9
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
-
----
-
-### [Roche’s CD20xCD3 bispecific cuts progression risk by 30% in follicular lymphoma](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [AllSci](https://news.google.com/rss/articles/CBMiigFBVV95cUxQblRtVlBKY2NwZmJxNW9BbkFmZEVZM3l4ZVNSM19JZUdYVk4wMlRkMGhiU0VMdFVuRVFZLXJsTy1XSjQ1VWtGOXFrWnI5TnZDR2JXQ05RWWU3aVdjOTdoYjJfTzVXbGtsdG9RcE96ZkZOajNwdlVVU0V1UWpmT0pOTUdlbFFMUVZjb1E?oc=5)
 
 ---
 

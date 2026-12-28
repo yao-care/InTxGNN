@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aliskiren. 6 predicted indications."
 permalink: /news/aliskiren/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Aliskiren News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Aliskiren with the latest he
 </div>
 
 ## Related News (50)
+
+### [Integrative Management of Persistent Isolated Systolic Hypertension With Multiple Comorbidities Using Guideline-Directed Pharmacotherapy and Individualized Homeopathy: A Case Report](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
+
+---
 
 ### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb09kdENLdk8xbkozZkVGVE1WWVMxeG42RUlaT18tdTdCT1NtS1FhOXVneE9zMGtsR21fQnNrSHZzOWtZLVdMVWlCODVxem1ETERrNTlodWtfakNYRVkw?oc=5)
-
----
-
-### [49 heart attack cases in last 48 hours, winter chill takes health toll in Valley | The Morning Standard - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwSDhlV1JwdXpkTEItbnhIYlFjYThsbkdGXzQ4dHRxOHg2OG14TkFHRFhNeWxBUEw5MlpwbEVMeG05T1JQelcxSFE5blRFRUZsRUo2dVYwTVpZa2ItRE9vbVlza09xVmQxRllRbm1JdU9XcFl1X3FLaVZrOXpmbFV0aFp5VUJYNGRsQ21ESDNxT3VyN1p3WkM1TWcwUEhqc0JKTEJhZndsT2NYVUtxQ25LbnVpSUxFODBuLTl0Sk9WWVN4SjB1RTQ0a2ZzWFhMcFY4SEhfUQ?oc=5)
 
 ---
 

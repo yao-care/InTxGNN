@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "sugar (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 9 related drugs."
+description: "Health news about sugar (diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# diabetes (diabetes mellitus) News
+# sugar (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about sugar (diabetes mellitus)?">
+<strong>sugar (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Beyond blood sugar: New weight loss drugs, India-specific diets and breakthroughs for 2027 - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+2026-12-28
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
 
 ### [CGM May Facilitate Early Detection of Gestational Diabetes](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFpoUDRmNWRMb1pRaF9vZmNPZW9kYjQ2WmhTYzV1MU5KaWYtaFRRX0NfbDM3WlViM1A3SGlLNWpUVDd6TG1UOXk5dmFXS0xQdjYxMVVtNVlsaTA3MUx1b2VPYlhrUzZPWE5XTEZYeDBfMXZGSTBQa0xVbmN3QWJ6U2lkVkU1Qms4ZkJBcVZfc003eGZ2YXhmOWozdGM5VVdjOXc?oc=5)
 
@@ -115,6 +123,14 @@ Source: [Free Press Kashmir](https://news.google.com/rss/articles/CBMivAFBVV95cU
 2026-12-25
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUpVM3NLZ3E2LUpSN0VTSVNVbS1tZFItT0FXcl9GWnBPU2VzcW5KZHMtUnJEQlR3cElVSmxPdGYxQnVOZkVTUU9UTVI2b2hpRGY0dG5lN2pBYWEyLTZJa3BzQnRlVVF0QmZSTW1VUjNsdWdWN0I5dEh2SUMxOG1kVkVBeS1fU1hld2xLLVZjSDYxclYtbnZ2Zl9yM2w2bTBkdl80WDhoTVU1d0Q3V3dNY2JiOVNrZjQ3NDBaSmNsNWQtcUttd1NDZTBnX040WTjSAdQBQVVfeXFMUGstVm41dFhvcmR3c2tHZnZJajBZZTZWNXlPMVhWTHAyaGl2UjRJNC1nclFhVHdORGQydkJWMVZyUEd4TndrMTA2Qzd4aTgtYmd0N1NVczB3ckpKNXRoVXpVcHFQSFdhTVpsakFSMGZ1RzRudGNpdURQU0Y2eWRqM2pPb0JBWEpUZERsZi1HbURnWWNwSDYwYmQwRk9ydlAwYkJyWUtwNHBuTjQxSUlfam9UVTJYXzk2RktuTnFIdDZNeEI1OFZFck40Xzc0QVVORUVpOG0?oc=5)
+
+---
+
+### [Diabetes treatment shifts beyond metformin toward personalised care - India News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1pJX0ktLVVtNVQ1cTR3Ykh2aVVsYmktODdFT05UaGp2VmRSVVY4S1QxMi1XWmN4dHFuU2JXYzhJRUtZeWI4QmpPYVBqeVRXc0dhM3lGTS1VblRndmZja2R6c1A4VDZEd0l5ZUhFd0R2Q2c1SGRCVFlYMVNoQ3RhUUVJbDNpX05MN1ZoQWNGX0xha0VuaEQtWUVuRC1QSjFlb1FhVXpGTzZvT2pjZXNIYWhB?oc=5)
+
+2026-12-25
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1pJX0ktLVVtNVQ1cTR3Ykh2aVVsYmktODdFT05UaGp2VmRSVVY4S1QxMi1XWmN4dHFuU2JXYzhJRUtZeWI4QmpPYVBqeVRXc0dhM3lGTS1VblRndmZja2R6c1A4VDZEd0l5ZUhFd0R2Q2c1SGRCVFlYMVNoQ3RhUUVJbDNpX05MN1ZoQWNGX0xha0VuaEQtWUVuRC1QSjFlb1FhVXpGTzZvT2pjZXNIYWhB?oc=5)
 
 ---
 
@@ -419,22 +435,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJ
 2026-12-21
 
 Source: [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHlGYWE2Rmk1NndLWG1SaFltRl9hSXU0dWJWaWpWTHBpVnAtNWlhcHlmSjQ3TzQ1QzcySV9oTnlDenNiWUVRR3pTX0xOc0NRSnlvSi1mbXBWT0NJUW5peEUzLXRPNDZ1RTdkN0Fudm82cDJ4NXFaM3cyelN0MTZCWDlVeE5nU1ZvVWUxcXptNVNDdXctdXJXUk1GZHRHc0xUZ0Q1bDk0LUpReWx6WGxfM0pOdUNaRzVWWk9rd0ZqcTVfdUdsT2c?oc=5)
-
----
-
-### [Take a walk, tame your sugar - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1dRN3lQUDlsQ2NldGg2MnJIRlBhYmtmRGQtM0dxQ04zNlBmdGhSZC1Xb1BrSG5KeHpaemt0YlFYZ013MWNsOFNCZldQNFRqYTRTZ1d5eEJPQ2FRUkxzbVVWY3VvWmJFMDlpVEUwNGFLRmxiM3o2ZWllRVZMRUNRM0ZObloyUHNnc1A5VFRBWkR1RjDSAaABQVVfeXFMTnFiNFAtNTR4dDNqOXByWFJLTjFrNnRIUFo5b0JsZVYwbEMtMkozTUdOTEJKWE1vTFdLZnVRNHhpV3Nic3NuSGpBdV9QZmVwdXV3d005ODNrOWJ5UmZpcWIwMTRfd2ViREt3ZTJCWGFiX2RWOGdsVWRUNnREcDVvWFUtWWMxbmRSdjZNWDBQMExLeS1NSWJfcUxrZ0hPWDV0NQ?oc=5)
-
-2026-12-21
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1dRN3lQUDlsQ2NldGg2MnJIRlBhYmtmRGQtM0dxQ04zNlBmdGhSZC1Xb1BrSG5KeHpaemt0YlFYZ013MWNsOFNCZldQNFRqYTRTZ1d5eEJPQ2FRUkxzbVVWY3VvWmJFMDlpVEUwNGFLRmxiM3o2ZWllRVZMRUNRM0ZObloyUHNnc1A5VFRBWkR1RjDSAaABQVVfeXFMTnFiNFAtNTR4dDNqOXByWFJLTjFrNnRIUFo5b0JsZVYwbEMtMkozTUdOTEJKWE1vTFdLZnVRNHhpV3Nic3NuSGpBdV9QZmVwdXV3d005ODNrOWJ5UmZpcWIwMTRfd2ViREt3ZTJCWGFiX2RWOGdsVWRUNnREcDVvWFUtWWMxbmRSdjZNWDBQMExLeS1NSWJfcUxrZ0hPWDV0NQ?oc=5)
-
----
-
-### [Type 1 diabetes cure could be possible within years, Israeli expert says - The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYklrWFRWeTc2VG5jMDNBV0VsQjlrM2ViUHdLdlRDMndLRzdNLW5YSTE5TDlyLVJYUGNiMURCLS1udmZENW00S3RwRVROM1BveExwMU1mcw?oc=5)
-
-2026-12-21
-
-Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tYklrWFRWeTc2VG5jMDNBV0VsQjlrM2ViUHdLdlRDMndLRzdNLW5YSTE5TDlyLVJYUGNiMURCLS1udmZENW00S3RwRVROM1BveExwMU1mcw?oc=5)
 
 ---
 

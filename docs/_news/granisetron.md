@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Cold Hands And Feet In Winter: Normal Response Or Sign Of An Underlying Problem](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Netmeds](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
+
+---
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 

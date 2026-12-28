@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ebastine. 2 predicted indications."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ebastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
+
+---
+
+### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOUhpcFhNcll5OUxaSDB1cVhpN0ZXd1lkYXluMldJY2wwR09pWHpXZFhobVlEcWxOV2RQYU5oWG81WVZfcFlSWjBaYUJjWEhGR2p2dGkybkNidVFiZ0VoOGVseGFja3ItVXprMG4xMWs4UHRFenV5enI1NVR5cEMtR1VGSWVQVmY4YzhXQk91VkRaT0FkQkRsRFZlWVlVYVJjS01GQnRjZk1BVXBEUTlRUTA1SDNYelJlb1dvV3VBRHNsM25LeW1vZ2ZJZ0tGRHZrTlFQcm94ZHAtWDBCQ2RXYkFmOEJNZ25IM1hr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOUhpcFhNcll5OUxaSDB1cVhpN0ZXd1lkYXluMldJY2wwR09pWHpXZFhobVlEcWxOV2RQYU5oWG81WVZfcFlSWjBaYUJjWEhGR2p2dGkybkNidVFiZ0VoOGVseGFja3ItVXprMG4xMWs4UHRFenV5enI1NVR5cEMtR1VGSWVQVmY4YzhXQk91VkRaT0FkQkRsRFZlWVlVYVJjS01GQnRjZk1BVXBEUTlRUTA1SDNYelJlb1dvV3VBRHNsM25LeW1vZ2ZJZ0tGRHZrTlFQcm94ZHAtWDBCQ2RXYkFmOEJNZ25IM1hr?oc=5)
 
 ---
 

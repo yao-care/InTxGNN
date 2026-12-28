@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
+
+### [Keep Things Moving: Turning Constipation Awareness Into Lifesaving Action - Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElGNmlaNzBZdndfb1R2VzBvRktnV3F5SXRUQjdwZm04dmFhTVo2c1dnOGc2bVFPN3pNa0dKaFJ3MGE5b1BWT25QOVJaRjVHbEJKczA4V01SMUw3VUpOYV82VVRjLUU1eG14THhVZkdTY3JuOVZYbEozMFhoYXJwOVlXQ2JSbHNVTlZsY0FPUklKREJxV2Ezd2VUMjh4OUJCUXRDdFc5cHo3MWRvMVRreTVvSG5jWWMwNk5SRUppOWQ0bERTeUU5bDJzWXhic0oxNkdMelVVNW1MTmM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElGNmlaNzBZdndfb1R2VzBvRktnV3F5SXRUQjdwZm04dmFhTVo2c1dnOGc2bVFPN3pNa0dKaFJ3MGE5b1BWT25QOVJaRjVHbEJKczA4V01SMUw3VUpOYV82VVRjLUU1eG14THhVZkdTY3JuOVZYbEozMFhoYXJwOVlXQ2JSbHNVTlZsY0FPUklKREJxV2Ezd2VUMjh4OUJCUXRDdFc5cHo3MWRvMVRreTVvSG5jWWMwNk5SRUppOWQ0bERTeUU5bDJzWXhic0oxNkdMelVVNW1MTmM?oc=5)
+
+---
 
 ### [mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meclizine. 6 predicted indications."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Meclizine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <li>nasal cavity disease</li>
 <li class="indication-matched">pharyngitis<span class="indication-tag">📰 sore throat</span></li>
 <li>acute laryngopharyngitis</li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Cold Hands And Feet In Winter: Normal Response Or Sign Of An Underlying Problem](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [Netmeds](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
+
+---
 
 ### [Honey for Pediatric Cough: Evidence Beyond Tradition](https://news.google.com/rss/articles/CBMingFBVV95cUxOQXY2bEVfU2xxWUotOVl5Vmo3YkI1NTE0bmVCeWx4T1JOdnpqN0g4N2ZrUTJBbzFVb1pHX0Z2dF9hQ2t5RlJhYnJlX0tSYUowZ19ERm51cnFtSHJEOEhYN19QOFpKWHdzY1FYUHBVYlgtT0xkT0xpdTFNbGZBSXcwQ0ZHNHVaZHpnUlVVWHVhbU9TcjNHek5yMi01UDRMZw?oc=5)
 

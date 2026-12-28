@@ -93,12 +93,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 39
+      "count": 44
     },
     {
       "url": "/news/common-wart/",
       "title": "wart (common wart) News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -121,7 +121,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -209,13 +209,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/colonic-neoplasm/",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -657,13 +657,13 @@
       "count": 50
     },
     {
-      "url": "/news/myocardial-infarction/",
-      "title": "cardiac arrest (myocardial infarction) News",
+      "url": "/news/hypertension/",
+      "title": "high blood pressure (hypertension) News",
       "count": 50
     },
     {
-      "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
+      "url": "/news/myocardial-infarction/",
+      "title": "cardiac arrest (myocardial infarction) News",
       "count": 50
     }
   ],
@@ -1121,7 +1121,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -1130,8 +1130,8 @@
     },
     {
       "url": "/news/fibroepithelial-polyp/",
-      "title": "skin tags (fibroepithelial polyp) News",
-      "count": 2
+      "title": "skin tag (fibroepithelial polyp) News",
+      "count": 3
     },
     {
       "url": "/news/polyp-of-vocal-cord/",
@@ -1439,7 +1439,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -1452,12 +1452,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Carfilzomib News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "myeloma (plasma cell myeloma) News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/melanoma/",
@@ -1714,7 +1714,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -1972,12 +1972,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Clobazam News",
-      "count": 38
+      "count": 47
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "FIRES (febrile infection-related epilepsy syndrome) News",
-      "count": 32
+      "count": 41
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2090,13 +2090,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
@@ -2358,12 +2358,12 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/tuberculosis/",
       "title": "tuberculosis News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/pharyngitis/",
@@ -2674,6 +2674,18 @@
       "count": 3
     }
   ],
+  "/drugs/degarelix/": [
+    {
+      "url": "/news/degarelix/",
+      "title": "Degarelix News",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
+    }
+  ],
   "/drugs/demeclocycline/": [
     {
       "url": "/news/demeclocycline/",
@@ -2719,12 +2731,12 @@
     {
       "url": "/news/desonide/",
       "title": "Desonide News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/fibroepithelial-polyp/",
-      "title": "skin tags (fibroepithelial polyp) News",
-      "count": 2
+      "title": "skin tag (fibroepithelial polyp) News",
+      "count": 3
     },
     {
       "url": "/news/polyp-of-vocal-cord/",
@@ -2994,6 +3006,18 @@
       "count": 8
     }
   ],
+  "/drugs/dimenhydrinate/": [
+    {
+      "url": "/news/dimenhydrinate/",
+      "title": "Dimenhydrinate News",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
+    }
+  ],
   "/drugs/dimercaprol/": [
     {
       "url": "/news/dimercaprol/",
@@ -3120,13 +3144,13 @@
       "count": 50
     },
     {
-      "url": "/news/congestive-heart-failure/",
-      "title": "heart failure (congestive heart failure) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/congestive-heart-failure/",
+      "title": "heart failure (congestive heart failure) News",
       "count": 50
     },
     {
@@ -3282,12 +3306,12 @@
     {
       "url": "/news/ebastine/",
       "title": "Ebastine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/coronary-artery-disease/",
       "title": "coronary artery disease News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/rhinitis/",
@@ -3730,7 +3754,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -3973,7 +3997,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "myeloma (plasma cell myeloma) News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -4183,12 +4207,12 @@
     {
       "url": "/news/fosphenytoin/",
       "title": "Fosphenytoin News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/epilepsy/",
       "title": "fits (epilepsy) News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4270,7 +4294,7 @@
     },
     {
       "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -4326,7 +4350,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -4343,7 +4367,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -4424,7 +4448,7 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/angioedema/",
@@ -4450,6 +4474,11 @@
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
     }
   ],
   "/drugs/griseofulvin/": [
@@ -4489,8 +4518,8 @@
     },
     {
       "url": "/news/fibroepithelial-polyp/",
-      "title": "skin tags (fibroepithelial polyp) News",
-      "count": 2
+      "title": "skin tag (fibroepithelial polyp) News",
+      "count": 3
     },
     {
       "url": "/news/polyp-of-vocal-cord/",
@@ -4561,13 +4590,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/colonic-neoplasm/",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -4649,13 +4678,13 @@
       "count": 50
     },
     {
-      "url": "/news/myeloid-leukemia/",
-      "title": "leukemia (myeloid leukemia) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/myeloid-leukemia/",
+      "title": "leukemia (myeloid leukemia) News",
       "count": 50
     },
     {
@@ -4732,13 +4761,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
@@ -4883,13 +4912,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/colonic-neoplasm/",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     }
   ],
@@ -4936,12 +4965,12 @@
     {
       "url": "/news/isoniazid/",
       "title": "Isoniazid News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/tuberculosis/",
       "title": "tuberculosis News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/conjunctivitis/",
@@ -5108,7 +5137,7 @@
     {
       "url": "/news/lactulose/",
       "title": "Lactulose News",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/bile-duct-neoplasm/",
@@ -5123,7 +5152,7 @@
     {
       "url": "/news/constipation/",
       "title": "constipation News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lamivudine/": [
@@ -5147,12 +5176,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/epilepsy/",
       "title": "fits (epilepsy) News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -5601,7 +5630,7 @@
     {
       "url": "/news/meclizine/",
       "title": "Meclizine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/common-cold/",
@@ -5612,6 +5641,11 @@
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 5
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
     }
   ],
   "/drugs/meloxicam/": [
@@ -5638,13 +5672,13 @@
       "count": 50
     },
     {
-      "url": "/news/colonic-neoplasm/",
-      "title": "colon cancer (colonic neoplasm) News",
+      "url": "/news/female-breast-carcinoma/",
+      "title": "breast cancer (female breast carcinoma) News",
       "count": 50
     },
     {
-      "url": "/news/female-breast-carcinoma/",
-      "title": "breast cancer (female breast carcinoma) News",
+      "url": "/news/colonic-neoplasm/",
+      "title": "bowel cancer (colonic neoplasm) News",
       "count": 50
     },
     {
@@ -5837,7 +5871,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -6051,6 +6085,13 @@
       "url": "/news/candidiasis-invasive/",
       "title": "candidemia (candidiasis, invasive) News",
       "count": 3
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Miconazole News",
+      "count": 1
     }
   ],
   "/drugs/midazolam/": [
@@ -7306,12 +7347,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/epilepsy/",
       "title": "fits (epilepsy) News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -7335,12 +7376,12 @@
     {
       "url": "/news/pimecrolimus/",
       "title": "Pimecrolimus News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/eczema/",
       "title": "atopic dermatitis (eczema) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/dermatitis/",
@@ -7388,7 +7429,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -7659,12 +7700,12 @@
     {
       "url": "/news/primidone/",
       "title": "Primidone News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/epilepsy/",
       "title": "fits (epilepsy) News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -7832,12 +7873,12 @@
     {
       "url": "/news/prucalopride/",
       "title": "Prucalopride News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/constipation/",
       "title": "constipation News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/homozygous-familial-hypercholesterolemia/",
@@ -7893,12 +7934,12 @@
     {
       "url": "/news/pyrazinamide/",
       "title": "Pyrazinamide News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/tuberculosis/",
       "title": "tuberculosis News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/lyme-disease/",
@@ -8198,7 +8239,7 @@
     {
       "url": "/news/tuberculosis/",
       "title": "tuberculosis News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -8745,12 +8786,12 @@
     {
       "url": "/news/streptomycin/",
       "title": "Streptomycin News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/tuberculosis/",
       "title": "tuberculosis News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/lyme-disease/",
@@ -8859,12 +8900,12 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/eczema/",
       "title": "atopic dermatitis (eczema) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/dermatitis/",
@@ -8979,7 +9020,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -9291,12 +9332,12 @@
     {
       "url": "/news/topiramate/",
       "title": "Topiramate News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/epilepsy/",
       "title": "fits (epilepsy) News",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/topiroxostat/": [
@@ -9752,7 +9793,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
+      "title": "sugar (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -9809,7 +9850,7 @@
     {
       "url": "/news/vinpocetine/",
       "title": "Vinpocetine News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/alexia/",
@@ -9819,7 +9860,7 @@
     {
       "url": "/news/coronary-artery-disease/",
       "title": "coronary artery disease News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/myocardial-ischemia/",

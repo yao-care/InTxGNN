@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Prucalopride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Keep Things Moving: Turning Constipation Awareness Into Lifesaving Action - Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElGNmlaNzBZdndfb1R2VzBvRktnV3F5SXRUQjdwZm04dmFhTVo2c1dnOGc2bVFPN3pNa0dKaFJ3MGE5b1BWT25QOVJaRjVHbEJKczA4V01SMUw3VUpOYV82VVRjLUU1eG14THhVZkdTY3JuOVZYbEozMFhoYXJwOVlXQ2JSbHNVTlZsY0FPUklKREJxV2Ezd2VUMjh4OUJCUXRDdFc5cHo3MWRvMVRreTVvSG5jWWMwNk5SRUppOWQ0bERTeUU5bDJzWXhic0oxNkdMelVVNW1MTmM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElGNmlaNzBZdndfb1R2VzBvRktnV3F5SXRUQjdwZm04dmFhTVo2c1dnOGc2bVFPN3pNa0dKaFJ3MGE5b1BWT25QOVJaRjVHbEJKczA4V01SMUw3VUpOYV82VVRjLUU1eG14THhVZkdTY3JuOVZYbEozMFhoYXJwOVlXQ2JSbHNVTlZsY0FPUklKREJxV2Ezd2VUMjh4OUJCUXRDdFc5cHo3MWRvMVRreTVvSG5jWWMwNk5SRUppOWQ0bERTeUU5bDJzWXhic0oxNkdMelVVNW1MTmM?oc=5)
+
+---
 
 ### [Dear Doctor: My heart failure medication is causing extreme constipation — can anything help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPT0ZKX1lOOEdhcy1RejhRWDRJNmZ4TkFYbDMxRDQwQjlBcUNSalhPamtwYmNJQXpwT09hMlZ1S0FpZHRJV3gtdjcwb2xFYkdlX1lxQ2NtWWNiai12Wl9ER1ZEc2N0WkxlbkVlRVhPbWtqSHV0TGZwYko5d1JUazhlU2hyeGFXMWN1TlVlOVJHVUxqZ0ZRNFFaVm9ic1NNdlBCX3BQcmxJX1EtNEs0bm9QWnNHT1VvWl8tdlpLN2VvbU1KTmZ3Z3FV?oc=5)
 

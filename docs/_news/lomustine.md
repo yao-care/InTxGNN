@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomustine. 3 predicted indications."
 permalink: /news/lomustine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Lomustine News
@@ -36,6 +36,36 @@ This page combines the AI-predicted indications for Lomustine with the latest he
 </div>
 
 ## Related News (50)
+
+### [After suffering from a cauliflower-like growth for 4 years, the man was shocked to discover he had cancer in his genital area.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzNFRzl2bno4UXkwNExoRmtVbFhnU2xuSU9KRUo4U3hvd1l0eXJHTUdRNTRzYlNUd0lYYTREUzZXWC1pajlxNkl2ajB5dHRtd014OU9TRVB4TzZ5TThsNzFBc3RVRl9Pc2UzV2U1emM3WHZsOFYzZTJNWldrMGxoZXllWkV5RUYtQ2sxdWJfYjFwcVBSVjFOOEdKZExBS1BmZjdFZ01tTW5HaTYwZFhNNw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzNFRzl2bno4UXkwNExoRmtVbFhnU2xuSU9KRUo4U3hvd1l0eXJHTUdRNTRzYlNUd0lYYTREUzZXWC1pajlxNkl2ajB5dHRtd014OU9TRVB4TzZ5TThsNzFBc3RVRl9Pc2UzV2U1emM3WHZsOFYzZTJNWldrMGxoZXllWkV5RUYtQ2sxdWJfYjFwcVBSVjFOOEdKZExBS1BmZjdFZ01tTW5HaTYwZFhNNw?oc=5)
+
+---
+
+### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
+
+---
+
+### [Cancer Awareness in 2027: Why Early Detection and Personalised Care Matter More Than Ever](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnllSHYwS3BnSFd3S1F0XzFJYi1zY0RwSHlra211MkNsUjB5MEJzRjQ5QWxsNjNnUXlOa01QZUhNZGhodUlUQ0VsbElEMkdaY2xYazFDY3dwSFZXdEdaRVJnTWZDenlfWEhaMm54MEtLS3RJdlYtdzNUUlR1VDg2LTdwOEM4aTB2NHpidG5IUnlKT2paMDNsY0FvaUdfMGgwaXV2MC1fcjh3VFdOQVJ3enY4dnZzZjdwX0hIQ3lFVjY4M3pXWENKdnZOVUV4SHMxSXlPaWZCTTBPc3V2dkFjWGl6YUV3Ylk?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnllSHYwS3BnSFd3S1F0XzFJYi1zY0RwSHlra211MkNsUjB5MEJzRjQ5QWxsNjNnUXlOa01QZUhNZGhodUlUQ0VsbElEMkdaY2xYazFDY3dwSFZXdEdaRVJnTWZDenlfWEhaMm54MEtLS3RJdlYtdzNUUlR1VDg2LTdwOEM4aTB2NHpidG5IUnlKT2paMDNsY0FvaUdfMGgwaXV2MC1fcjh3VFdOQVJ3enY4dnZzZjdwX0hIQ3lFVjY4M3pXWENKdnZOVUV4SHMxSXlPaWZCTTBPc3V2dkFjWGl6YUV3Ylk?oc=5)
+
+---
 
 ### [Jean-Ehrland Ricci: How Cancer Cells Compete With T Cells for Vitamin B2](https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcDlsQzg1QzdjM0x4VXVDVnNySjRrQk1BQ0wzemo2RzZ4MFp5cXVVUHJyY2NiZ2hPcTRhNG0zVEhDNV9obk04ckxkLXV1UWxEemJKMXdSRkh0cmpHWWJnSHRHVnBGOXRPVWswM1RBVGtLN3ZmTlZXMUN1bkxSUQ?oc=5)
 
@@ -163,7 +193,17 @@ Source: [CNBC TV18](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFhWdmM
 
 <span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
 
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bEU3anliRzB4QjNmUW4yUjRUT2p0OVJkbW1BT2NKTlBMdEYtanJGRDJiVmRpdFFCM0lkcDZONURROWdCNnE2LW5LVW9NSUR2THIxbmRXQjctVE5LZ0NUeFNn?oc=5)
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bEU3anliRzB4QjNmUW4yUjRUT2p0OVJkbW1BT2NKTlBMdEYtanJGRDJiVmRpdFFCM0lkcDZONURROWdCNnE2LW5LVW9NSUR2THIxbmRXQjctVE5LZ0NUeFNn?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kaWlSYXdrR3VZc0NYMDNVcFY1bzZkaGNuOThJcnVRUWxBRVl5UWhIcUxrZVdBNHlZbExKRkpGajVNcXJOb210S3FETDdhdFRVdjZSU1I3Tk9jSWpl?oc=5)
+
+---
+
+### [Rucaparib (Rubraca): A Key PARP Inhibitor in Cancer Treatment – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVWFSX0M1SnpxWWJrTEVoNjVFS1E5VGk0ejRwcVUxY3Y2OWFUa1dhUnpKdUFacnJPcFBmV3Z4VWJzdU4tNXhZZVgteWt5Tm1ma2RtQXVENkdYSFByalE?oc=5)
 
 ---
 
@@ -209,7 +249,7 @@ Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMisAFBVV95c
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">colon cancer</span>
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
 
@@ -429,7 +469,7 @@ Source: [gazetteherald](https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1R
 
 ### [Higher BMI Linked to Increased Stomach Cancer Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGZ5bzUyUGVKQldjNXpuY2pXVTllMks1dDVIdE1aQ1Fic3loQzZubkpIby1ONHpBdlc2LUhlbDBYQ19xYzB2TGRKRWg1cUpCb0hMVTdNajNIOXFESmtiWG1KYXJDVHYtN21SOWVUV3l1M1VXSGVIR0sxdjlaRjI2SkRTY2RCV3RNYktoOS0zNkh0VTNvRnA0?oc=5)
 
-2026-12-26 <span class="news-indication-tag">cancer</span>
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
 
@@ -494,46 +534,6 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdFB
 <span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTzVtUHMxTUhpdklKaWJmTk16U3J0VmJnZmJiLWROeFdENjF0UDJYSUF6aVlWWmZwR1lESlZscFhvVmk1eG5FbmljeDB6dVpFbmhqYXhUSVlvSVU5elV1cjhpOENyeFBZM0tqelVB?oc=5)
-
----
-
-### [Low CSF Glucose Linked to Shorter Survival in Breast Cancer LMD](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
-
----
-
-### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
-
----
-
-### [Heart Attack, Stroke, Bowel Cancer: The Warning Signs the WHO Says You Should Know - upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0JvSnFnbGJiTlk3aVlTSkRsSkVKdVcwTU5kekpibzZKaXctdE5VRGJldDBoMmNMRkE1Yng1NUk0LTI2VWw2NlgyMm5nSWtpcmNDeEVPcEdIUjd1bFJJZ0piZ0tVMkdlN1NGUWtGVGhoOFp5TVdwRGV2M25RbG5UbEl5YVdBZE9mQmlBWV8zT3RDbERkRng3VUNmTXpUTXUzOHpTSVFQdnRxT3dCc3h3?oc=5)
-
----
-
-### [Department of Posts Issues Commemorative Stamps to Promote Breast Cancer Awareness - DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “lymphosarcoma” (L4)</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlkMFpLZm1xbzFubkphUzdHMnNMRVctSlpIWG8wMm9nVjZjdTdBMEkzTnNza0UtWjM0X054MFNKMi1LcWlNWlMxcDFQbk9yZVExR2FxaEJBblBqMXVZNlBReXlwRWkxTXhtaExNZmVvRVFybFdzczBMTGdGVFFqRXNadUc0WWNCNEE4cTNnalh2bGJ2X0tlTDA5cm1YZUlyTkVOUzZvSXFEemRy?oc=5)
 
 ---
 

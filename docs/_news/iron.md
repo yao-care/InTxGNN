@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Iron News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 
 ## Related News (50)
 
+### [1 in every 7 children in Surat found ill: Health screening of 9 lakh children reveals vitamin and iron defi... - Bhaskar English](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5)
+
+---
+
 ### [Chronic Alpha-Synuclein Reshapes Iron Responses in M17 Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHVVT0xHQi1uU2lOXzZ1T3RuU1J6Qjdma05hWGg2aXUtbHlZRC12RDd0dzg2VUUwYm4xT0lDS2xDZWZCTDRZM0haZTZqYllqMTNkUjNsOXQ2Y2dib2hFbV9lejA3NlZ0Z3VqRzFrWVM5dkt1TnVjcXQ1YnRRc1pBdUdIdVVXQXM4NUVrTWln?oc=5)
 
 2026-12-23 <span class="news-drug-tag">Iron</span>
@@ -66,6 +76,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [UrduPoint](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkJqeHJMUnI1UG1IaVp5Yk1kaXhwRlEybVBTeFdhZ0dmMjVPZlc3ZEpfUGlVNHF4bkhLWlpQeEhiV2szN1M2NFFWR05xUWRsV1ZRT1AxOXVYUVZFNzhhTm94MmpUelpqTlVNOExMUFB1aEdZaGc3TDR0aC1MVWVVbXVWbnZ0SVcxT3NtcE1R?oc=5)
+
+---
+
+### [Iron Supplements Review & Top Picks](https://news.google.com/rss/articles/CBMic0FVX3lxTFBpcDFfOUsta05SZ2tZMV9hSlM0N01Tb3VKSFFvcS1XR2FiYzUzbnBVeDBUaURycUU1Q3Z2VzRQOUhFSkpyVFp4TmFadzB2OVV2bC1rZUZpN3lic1lDeXRjbWpFT050X3JhR1ZxX3NVLTctMG8?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [ConsumerLab.com](https://news.google.com/rss/articles/CBMic0FVX3lxTFBpcDFfOUsta05SZ2tZMV9hSlM0N01Tb3VKSFFvcS1XR2FiYzUzbnBVeDBUaURycUU1Q3Z2VzRQOUhFSkpyVFp4TmFadzB2OVV2bC1rZUZpN3lic1lDeXRjbWpFT050X3JhR1ZxX3NVLTctMG8?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [KevinMD.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3AtX
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmhGUFZzTzBsWkdHRkZjNVpFc1lRY1VhVFBwc1c0RnRlbU1qejFIbjNjaGM5NzhNMENZQzVOYVFORnNhYkMwUFI1N05ZMUtIQ2l2bUtRRUU4RWZ6dm1HYmNUTHg5dmU3RGgtaXZINVZQUi1qc1g5LVFMZFhFZ2YzV2FQenJOcUhRQVFoT1pRY1JPNFBVRDNQVzJXR25nZGdVS29FX1lPMWh1MUw4VVE?oc=5)
-
----
-
-### [Not All Anaemia Is Caused By Iron Deficiency: What An ICMR-NIN Study Found - Health and Me](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMkYtOFFnUi0xNElITEdmWGY4ZzhSdTdGRHc5M2RSV3FndWN2WlgzWDhxUlZpMXNDOW1LZnU3eUJmLVluQlBQTmNrV3k5ODVTa2ZJRG1qUmRqZjBURlFCSHRZTVJSM0RsVlhkR3UwelFfN3J1cEZvekxTaE1xOHdYakJLXy1xRElkTEdhdVgwb20yc0dqUUl6QmZ0X2hvNW9VdDlpWEZDTVdvWUQzVnFJVnZkUXowNDFuMVp0RlhGbXhpLUhHU29CNDE0eTc4Z3U2?oc=5)
-
-2026-12-13 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anaemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMkYtOFFnUi0xNElITEdmWGY4ZzhSdTdGRHc5M2RSV3FndWN2WlgzWDhxUlZpMXNDOW1LZnU3eUJmLVluQlBQTmNrV3k5ODVTa2ZJRG1qUmRqZjBURlFCSHRZTVJSM0RsVlhkR3UwelFfN3J1cEZvekxTaE1xOHdYakJLXy1xRElkTEdhdVgwb20yc0dqUUl6QmZ0X2hvNW9VdDlpWEZDTVdvWUQzVnFJVnZkUXowNDFuMVp0RlhGbXhpLUhHU29CNDE0eTc4Z3U2?oc=5)
-
----
-
-### [Iron Deficiency Found in 89% of Pregnant Women in Community Obstetric Care](https://news.google.com/rss/articles/CBMipAFBVV95cUxQblVoOHo3V1VYTmVTa2RkS2pUdjljWGVyUExSaFoxQW10WFJGR2tDYTRxclZkU1pKdHRyR0xfRHVHSHBmT1lrYWd3NFo3SFJYZlJXUXFfVkxjRktUUk5qaUlCVTY1S1pOOUZiWDVZck02LS1zckVBYlRrc0F6Q1BwQWhTOUFMNmZIbkthLWd2Tmg0d3k4UUVXZjdFRnZFeGFPeW4xMA?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMipAFBVV95cUxQblVoOHo3V1VYTmVTa2RkS2pUdjljWGVyUExSaFoxQW10WFJGR2tDYTRxclZkU1pKdHRyR0xfRHVHSHBmT1lrYWd3NFo3SFJYZlJXUXFfVkxjRktUUk5qaUlCVTY1S1pOOUZiWDVZck02LS1zckVBYlRrc0F6Q1BwQWhTOUFMNmZIbkthLWd2Tmg0d3k4UUVXZjdFRnZFeGFPeW4xMA?oc=5)
 
 ---
 

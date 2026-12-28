@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Flecainide News
@@ -53,6 +53,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3N
 
 ---
 
+### [India records over 12 lakh new stroke cases annually; winter cold adds to health risks](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blgxVTBaMEgyYUh0Z3FQVlNaNnRsSHJuNl9ucDRHekJPZTJLV1ZUbUI1S2RVQmp2cVRTaXZ5QnRQOGVINzVBWE1GY3hzMkxOa0NOM1JyZWRfdUZpYlYxU1k3SktUaDEwTGZhbFFHSE5ubzBEclpaN215eTRIYmpmQVZnVGRXWjVkRldteUx0REVDNjFZOFlSR3pUSFRVdUw4bGZtbDYwVjZ3U2Vma3RNcjJXRmNNU08tWEptdkxONGVQSDFlM2ltRG1wVVZncXRR0gHYAUFVX3lxTFBVaFNmeXpVTzRvdWwwbW9rbWg4WWVDc0xRcGdEbHpZTmt0cnVzQkg5YWxIV0xORGNBNTlGMDd5VzNsQW4walFKbkhxV1lDWks0WTJiV0NNeVhoOENmR3RMWXFQbmEtNWpicXVDY2Q5cDhiZ2EwcGMzTGZvR3lGQ3dLemxfeEM4QnlKSU1LVUFWaFpGcFU2SE1WT0dhWUtYYXZ0T216bGZaMjFXM3VlTVhQSzJOQjZNaU9McUpVVloybGE4RVhuVlRHUkh6QVkxUFloLVhqVEhhZQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blgxVTBaMEgyYUh0Z3FQVlNaNnRsSHJuNl9ucDRHekJPZTJLV1ZUbUI1S2RVQmp2cVRTaXZ5QnRQOGVINzVBWE1GY3hzMkxOa0NOM1JyZWRfdUZpYlYxU1k3SktUaDEwTGZhbFFHSE5ubzBEclpaN215eTRIYmpmQVZnVGRXWjVkRldteUx0REVDNjFZOFlSR3pUSFRVdUw4bGZtbDYwVjZ3U2Vma3RNcjJXRmNNU08tWEptdkxONGVQSDFlM2ltRG1wVVZncXRR0gHYAUFVX3lxTFBVaFNmeXpVTzRvdWwwbW9rbWg4WWVDc0xRcGdEbHpZTmt0cnVzQkg5YWxIV0xORGNBNTlGMDd5VzNsQW4walFKbkhxV1lDWks0WTJiV0NNeVhoOENmR3RMWXFQbmEtNWpicXVDY2Q5cDhiZ2EwcGMzTGZvR3lGQ3dLemxfeEM4QnlKSU1LVUFWaFpGcFU2SE1WT0dhWUtYYXZ0T216bGZaMjFXM3VlTVhQSzJOQjZNaU9McUpVVloybGE4RVhuVlRHUkh6QVkxUFloLVhqVEhhZQ?oc=5)
+
+---
+
 ### [White Matter Hyperintensity and Functional Outcome After Acute Ischemic Stroke in Bangladesh: A Prospective Comparative Study](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VDliUDlMWEhGWDhPc0t5UmViU1JWWXo4UmVqTlNvYUJmdVNSVVlFV2JZYjhtb0tLaDZZMTdCM0J3R2xEU3I3RVRlX0pPNFpyMW9ocURNeXdYSF9jaVZOa19DZ3hxc3J5WGJWeF94Yy1fT3FfX0JSQnY1dm9qRTBxQzFCU05NY3dBMEtKeVc1enpEc21SYjdxcU41Y0dQU3NzM2tkSUtRTGt6VUVyYmFubHlZeTJ2ODA1Y2sxRm1rUm9DWlFYTEZXTkUwZU5mazZuX01XSk5Mc2hGM1JPc0YwX3A1R1ljaGVtQ09QMHZGZ0E?oc=5)
 
 2026-12-27 <span class="news-indication-tag">stroke</span>
@@ -95,7 +105,7 @@ Source: [https://www.metroindia.net/](https://news.google.com/rss/articles/CBMin
 
 ### [Doctor offers heart health tips in stressful season | Los Angeles Times - newspaper](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzgzcUpVQmcwRDdLRlB6ZUUxX0FtN0VFeFdXaEN4bjllMkt2cTlxaWcyMHpSZGdTUFNyS1ZCcXUxemo1OUFUVHhrTnFVak9kSTRERnlWeDQwcVpVc20yWFJmVUpHQ1FibTFzYkRwZC1aSnB2dEhqYlV1dVBNb1BQeGg0NDZaUU44SGFYN3lRQi13WDlQRDI0SWU4dzE1SFRtRzJEaHVWdUs3dVdZSDQzTg?oc=5)
 
-2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiovascular</span>
+2026-12-26 <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
@@ -536,16 +546,6 @@ Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWg1VGVJUTFkMzYzT3Zic0IyUkZKMGxFbWlMMmg3MjFJeTJ6SW1DekJIMjBMWmo3XzBZS2VoVmluTkpXZ3NrN25CaVQ1QnNDUGFPTmtURlJXWjZsVUFYTHJnSjhWODhCc1JoZ3pGektHdUh2SG1iVmhKT0xqWnIxUkRLb2hWODhqS1JRMm5JTmR5Q2paTWlwZzhabVNZUzR6QkY5b2dvcU5Lamt1VXRrS3BDMDl4TF9ENnlqbExVRUxfa2VVczdvajY0LTF3MlVvRXZuSkpwekstam5VcnhQNFVRcE1ZWkhjRWlBR3hMWFRGMERUY200?oc=5)
-
----
-
-### [A Complete Preclinical Stroke Research Workflow: From MCAO Modeling to Functional Recovery Assessment](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjdCUm9RLWZmbDYzMG9iam81bzdVamxGM1VETjg5TGludklZdGhzRTk3RVRlU1NWQ2dNcnFGcnV3X0F3UEV5UzlTN2NibHIyRnRFX0poSFl2QUNGU3N0SlNLQndvQ1dma0JYMlZFLW5FYzNObHJmaTJOajk4RDFScmlxeEpwUnBFMV9oTDB0ekxWUFZCdTlLTEZVWlBJbm5vbk9abzMzbTYtZWlFV284c2JGeUwza0VBUEhwWGhJYmktSHg5d042MHBWQlA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Nerdbot](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjdCUm9RLWZmbDYzMG9iam81bzdVamxGM1VETjg5TGludklZdGhzRTk3RVRlU1NWQ2dNcnFGcnV3X0F3UEV5UzlTN2NibHIyRnRFX0poSFl2QUNGU3N0SlNLQndvQ1dma0JYMlZFLW5FYzNObHJmaTJOajk4RDFScmlxeEpwUnBFMV9oTDB0ekxWUFZCdTlLTEZVWlBJbm5vbk9abzMzbTYtZWlFV284c2JGeUwza0VBUEhwWGhJYmktSHg5d042MHBWQlA?oc=5)
 
 ---
 

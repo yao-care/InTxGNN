@@ -3,9 +3,9 @@ layout: default
 title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 17 articles, 5 related drugs."
+description: "Health news about fits (epilepsy). 18 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # fits (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
+<strong>fits (epilepsy)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,21 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 
 2026-12-27
 
 Source: [graziamagazine.com](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
+
+---
+
+### [NDLEA Makes Multiple Drug Seizures Across Nigeria - Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+2026-12-27
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
 
 ---
 

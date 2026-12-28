@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 30 articles, 5 related drugs."
+description: "Health news about tuberculosis. 31 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>30 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>31 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [TB Still Kills 1.1 Million a Year. Can a New Vaccine Finally Replace a 100-Year-Old Shot?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjFFUEZtUWdzSUd4YnVXSDNNZlgyOGdHYXBab3dZWWxfb2tmM1ZTeHVwakkxLWMzTXZrS1RMQk92cjBXMnJCWWZ6QzJXRENlVHJYZmIzc1pOLUdCR09rY3RmdFVMLWpaLUMxNHQxYW1vZkhsTTZDTDh0a2pOM1RQejhTMkRBSllZUXdyamd5cnBLMmQ3RmdRYThGc3c4VDBOX2xCVkZCZ3ZmR2V1dEFTSGJreUE5Zw?oc=5)
+
+2026-12-28
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjFFUEZtUWdzSUd4YnVXSDNNZlgyOGdHYXBab3dZWWxfb2tmM1ZTeHVwakkxLWMzTXZrS1RMQk92cjBXMnJCWWZ6QzJXRENlVHJYZmIzc1pOLUdCR09rY3RmdFVMLWpaLUMxNHQxYW1vZkhsTTZDTDh0a2pOM1RQejhTMkRBSllZUXdyamd5cnBLMmQ3RmdRYThGc3c4VDBOX2xCVkZCZ3ZmR2V1dEFTSGJreUE5Zw?oc=5)
+
+---
 
 ### [Persistent back pain that doesn't go away should raise awareness about spinal tuberculosis in the elderly.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWpSOXZXTkNGRUROWHdkanZMbGE3b3JQUHV3Q3Z4alhKYVREZjhfMXc1VDN0OF81MWxSeS1YMk9jV045VEtQUGRvZ0dnVkxLSzZmVF91VTVKRlZ5VDdYc3ctU2Nfbnl4U1JmWlI1YmthMG0tQXljQVNDSzdHaVpOVFpXd3dpV2dLUkxEY0NfcnEtMGprbnRyUk42TkJtc2M?oc=5)
 
