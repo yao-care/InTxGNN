@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Seratrodast. 9 predicted indications."
 permalink: /news/seratrodast/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Seratrodast News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Seratrodast with the latest 
 </div>
 
 ## Related News (50)
+
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
+### [Keep moving to avoid seasonal aches and pains | Sunday Express - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
@@ -520,26 +540,6 @@ Source: [1420 WBSM](https://news.google.com/rss/articles/CBMic0FVX3lxTFBpclJHLVE
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
-
----
-
-### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
----
-
-### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
-2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
 
 ---
 

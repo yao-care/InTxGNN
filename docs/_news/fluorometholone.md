@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorometholone. 9 predicted indications."
 permalink: /news/fluorometholone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fluorometholone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorometholone?">
-<strong>Fluorometholone</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Fluorometholone</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fluorometholone with the lat
 <p><a href="{{ '/drugs/fluorometholone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Retrospective Study Finds No Significant Adalimumab Benefit in Sarcoid Uveitis](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjVwLUh5X0JfWEItQmtwN1FjXzhEdi12eTBYUzlacW9TNlRVX2xUN00xbC1Ha2hyOVJwd1M5Rkk5dTFwVHdOQzdzVG5VQk1yRDdRaUFqeFFCSnJOaFNWX3J1bVB2Y2Nfb2xSaFJWbjFrWVE0N012OVVsaEczLXpzV0cyWlRtSURieWV0bGZGVEgyeXRJdEpOM1hMTjFFX3lsTnNqVjBB?oc=5)
 
@@ -230,16 +230,6 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
 
 Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
----
-
-### [North East dad, 36, dies of meningitis days after being diagnosed with 'swimmer's ear' - Chronicle Live](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVxMmRKQ1VFVHZUQWFzTERtUmNwQk45ajg0MEl3UkZJTHlFcWs2NGU4VjBrUkE0VHpIMHIxRlFlVllkOHV6TWtaejAyRUllaU5GR3RGZUZhbGV6TlVhMnFYYUluU3FCci0tSmZ6TzZqN3FhbWR2QXdySk9zTUR0MkFfa3pmRzN4eDdia9IBkgFBVV95cUxOdUs4UHNXcWNfQU9qTlh0NE1HLUFDaFduT3VwbnJtZTBTZnBrWE5CNXdINkVQMEJibkV4dHowS2dvQzlQelNneUtoTXFTUHVla2NnMWgwNVo4OG9WVVJsZ0xIV3JtbmEtemV2T2tacERfSkUyTnQydXkxYlEwZHBSU3Z4Z0pSV0ZvNC14S2dKczNpZw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Chronicle Live](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVxMmRKQ1VFVHZUQWFzTERtUmNwQk45ajg0MEl3UkZJTHlFcWs2NGU4VjBrUkE0VHpIMHIxRlFlVllkOHV6TWtaejAyRUllaU5GR3RGZUZhbGV6TlVhMnFYYUluU3FCci0tSmZ6TzZqN3FhbWR2QXdySk9zTUR0MkFfa3pmRzN4eDdia9IBkgFBVV95cUxOdUs4UHNXcWNfQU9qTlh0NE1HLUFDaFduT3VwbnJtZTBTZnBrWE5CNXdINkVQMEJibkV4dHowS2dvQzlQelNneUtoTXFTUHVla2NnMWgwNVo4OG9WVVJsZ0xIV3JtbmEtemV2T2tacERfSkUyTnQydXkxYlEwZHBSU3Z4Z0pSV0ZvNC14S2dKczNpZw?oc=5)
 
 ---
 

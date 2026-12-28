@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
 ### [Integrative Management of Persistent Isolated Systolic Hypertension With Multiple Comorbidities Using Guideline-Directed Pharmacotherapy and Individualized Homeopathy: A Case Report](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
 
 2026-12-28 <span class="news-indication-tag">hypertension</span>
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
+
+---
+
+### [Keep moving to avoid seasonal aches and pains | Sunday Express - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
-
----
-
-### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
-
----
-
-### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
-
-2026-12-19 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Dolutegravir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 </div>
 
 ## Related News (50)
+
+### [Dolutegravir Preferred After First-Line HIV Therapy Fails](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3NyZlJzZDlIZ0VFWmZqdXNvRFl2TG93ZmJVbUtvdlA5Qjhldk4xbG4tWFdTbGExVkk1Y0x2eHFZdXY1Zzh6ZW1JWnA2NUZzQVpMR2ZxVlVSM0hzM2ZGZDY3MFMyVUNaVjNTdU9EM0tJUU1tdnpINEVIMGVIaEZVNVBKWS1LeVZ2a0toVE1mMUp6Ry1nUm1YNkNXVVJQT0NLTkZDSWlOOG0?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Dolutegravir</span>
+
+<span class="news-basis">Link: “dolutegravir” → the news mentions this drug</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3NyZlJzZDlIZ0VFWmZqdXNvRFl2TG93ZmJVbUtvdlA5Qjhldk4xbG4tWFdTbGExVkk1Y0x2eHFZdXY1Zzh6ZW1JWnA2NUZzQVpMR2ZxVlVSM0hzM2ZGZDY3MFMyVUNaVjNTdU9EM0tJUU1tdnpINEVIMGVIaEZVNVBKWS1LeVZ2a0toVE1mMUp6Ry1nUm1YNkNXVVJQT0NLTkZDSWlOOG0?oc=5)
+
+---
 
 ### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
----
-
-### [Assam Rifles holds HIV awareness drive - Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
 
 ---
 

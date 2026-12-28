@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Reboxetine. 7 predicted indications."
 permalink: /news/reboxetine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Reboxetine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Reboxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
 
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Outlook India](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1M
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
----
-
-### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 

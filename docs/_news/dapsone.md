@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dapsone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Dapsone?">
-<strong>Dapsone</strong> currently has <strong>44 news articles</strong>, with 1 predicted indications.
+<strong>Dapsone</strong> currently has <strong>43 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 <p><a href="{{ '/drugs/dapsone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
@@ -462,16 +462,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNN
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
----
-
-### [Mimics of Atopic Dermatitis: Diagnostic Lessons From Contemporary Case Reports](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
 
 ---
 

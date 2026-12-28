@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxyphenonium. 1 predicted indications."
 permalink: /news/oxyphenonium/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Oxyphenonium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Oxyphenonium?">
-<strong>Oxyphenonium</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Oxyphenonium</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Oxyphenonium with the latest
 <p><a href="{{ '/drugs/oxyphenonium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → original (approved) indication</span>
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
+
+---
 
 ### [Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHI3QXRJSW4zMFBNbzJLaXptYmV6SGVuWEl5TW1WYk5HSndYbGVpNkJ5VXpWMTNkSl9PWThXeGxrbERlR2pKUFl0SXc3V2hxZWc0Rk1pYUZ6dlRwVEw1Z3J6NldlWG42ZFhaOVFVcFM3T2RBVjFKeG02Z2dtaThEVGZ2Um5vNDdiVVFxb0RiX1o?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Flucloxacillin News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 red eye</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>Prinzmetal angina</li>
 <li>conjunctivitis (disease)</li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
+### [Keep moving to avoid seasonal aches and pains | Sunday Express - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
-
----
-
-### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
-
----
-
-### [5 tips: Optimizing glucocorticoid use in rheumatoid arthritis - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
 
 ---
 

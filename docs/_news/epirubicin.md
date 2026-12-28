@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Epirubicin News
@@ -361,6 +361,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHd
 
 ---
 
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+---
+
 ### [Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Nilotinib</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
@@ -441,6 +451,16 @@ Source: [Oncology Nurse Advisor](https://news.google.com/rss/articles/CBMioAFBVV
 
 ---
 
+### ["Smoking Ends in Lung Cancer": Cigarette Health Warnings Strengthened and Newly Applied](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+---
+
 ### [BSV to market ImmunoACT’s blood cancer CAR-T in Philippines](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -518,26 +538,6 @@ Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcV
 <span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
-
----
-
-### [Molecular Profiling Reveals Tumour Heterogeneity in Lung Cancer](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTJwVmlJUHNwQWNaY3FBRnhuaHdlelpVM3hWcWExRkhCWkFYbHhEc09zNlp4V1VpZzQxUXY2MjJ2REtoekhRRXZJd0FyNTBHUGY0S3NSY3lWbmpQMjFKaEFkeFVPejdxbUZQVFJhTGpQNnNSazgyUXh1R3pmUXBQZGIyOVNWVnF5Rk02d3c0aTBNTHdaRHREWjlLM1JQb0hIcUJtNkpObnFDMnhV?oc=5)
-
----
-
-### [Karan Sood: Defining MET-Positive Disease in EGFR-Mutated Lung Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idExRYWtYZi1hTTNJRmF0Q3R3LW5GaEdpZmYycGgtZzJmaXVVRjg5VUUxMUtVTE5uQlBvTkNQbEM4cHd3TWMyVXFzM29tWlJ5T1BiQndNN1ZELVg4UGI5MmxySQ?oc=5)
 
 ---
 

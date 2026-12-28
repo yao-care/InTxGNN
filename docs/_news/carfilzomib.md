@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+---
 
 ### [Myeloma Paper of the Day, December 26th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
 

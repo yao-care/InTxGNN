@@ -321,6 +321,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa
 
 ---
 
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+---
+
 ### [Lizzo Shares Bloody Video of Cosmetic ‘Hair Surgery’ After Claiming ‘Irresponsible Stylist’ Gave Her Traction Alopecia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzY4NUVMaTdUOVlpMUsybFk4UGtlM2NWcGZDRUEzMmFoRFlTUFgzX3RuQTZHc0pKR1Fza1cxVEtvcEg1ZXIzZTYxNldDS1FvN0FhbTJ0SmRkZWtoQVNNdHpqUzVMMlM2YzAtVjNIcWRFcmMzYXpzLXBobmd3ZHcxVW5tdDZFSGpqVUlLYVNWdExMa0lpeXB5N0tlOVVhbXZSS1dtbUFyeGNyU1ZUVHpZTW9n?oc=5)
 
 2026-12-23 <span class="news-indication-tag">alopecia</span>
@@ -528,16 +538,6 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
-
----
-
-### [Belly fat may explain why ultraprocessed foods are linked to heart disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
-
-2026-12-20 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDI3UlhhZG9QY3A1N0tya3F0Q05YOFBLdWZzekNEbUFhaWZvRXkyN0RUTHI4NWtSa0NQT3F3T0FJRUNFd2JMblVEXzZDdmFRVmdyVUY1LXRhTmFQYzFwZ2ttbDlWZnhMV2FQMUN6WWJaYWNMZHUwMTRXMXU4Ri1MNEVhY0p3blkxQTRtRzc1RHZrNmZBRFB5dnJFekVlTERlWDh1Tmk4SVlCM3ZEa2xvVnQxM3BWM2NVRjMtbGxtNA?oc=5)
 
 ---
 

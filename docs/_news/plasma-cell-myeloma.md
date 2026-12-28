@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 48 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 49 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-28
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+2026-12-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+---
 
 ### [Myeloma Paper of the Day, December 26th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
 

@@ -144,6 +144,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hM
 
 ---
 
+### [The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Columbus Dispatch](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdERFeDJ6UWloVUNhQjF6Z3FMTzlVQXJiT1JmYU0tNll0N05QMlFxQmZRZTlqZ2VIanNLQTdMUjBlbmFxVmhob0tlOXQ5eWlldXVBdV9sSVZzdkVOVVJuOWwyMzZRcUVlamlkUVhRYmlxNVEya1V4ZXdpOEJYenZzbU9ubl9SVi1oQUJSb05YNjE2MXZaVThIZmRWMFhZQ2JESjVBU3RVTVRYNXBlTmE0X1RZQllldDJWbXY2Q0xSRF9vWkQ4cTcxSnN5T3R0bEdDSFVURzh3OVpGaHhUTEhCN0pCc0dmLVNT?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">vascular disease</span>
+
+<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
+
+Source: [The Columbus Dispatch](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdERFeDJ6UWloVUNhQjF6Z3FMTzlVQXJiT1JmYU0tNll0N05QMlFxQmZRZTlqZ2VIanNLQTdMUjBlbmFxVmhob0tlOXQ5eWlldXVBdV9sSVZzdkVOVVJuOWwyMzZRcUVlamlkUVhRYmlxNVEya1V4ZXdpOEJYenZzbU9ubl9SVi1oQUJSb05YNjE2MXZaVThIZmRWMFhZQ2JESjVBU3RVTVRYNXBlTmE0X1RZQllldDJWbXY2Q0xSRF9vWkQ4cTcxSnN5T3R0bEdDSFVURzh3OVpGaHhUTEhCN0pCc0dmLVNT?oc=5)
+
+---
+
 ### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span>
@@ -531,16 +541,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
-
----
-
-### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 ---
 

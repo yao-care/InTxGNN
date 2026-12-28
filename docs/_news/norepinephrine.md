@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norepinephrine. 3 predicted indications."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Norepinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Norepinephrine?">
-<strong>Norepinephrine</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
+<strong>Norepinephrine</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Norepinephrine with the late
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Association Between Acid-Base Status and Prognosis in Patients Admitted to the ICU With Acute Exacerbations of Chronic Obstructive Pulmonary Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxObjdmeTFjaFVJR1BRWVp5WEF6R25rZHpMclBCR2k3NzJkenp4aGlqUjE5QVZJa25xRnpNR1NrMGRxSkN2Y09aaEswam5uNkotUDdKTGtuLUdyNnRVbUpFTmd4UGIyMzFFRDFPZWstUmJ3aUlrWmtJcmZJLTRtZ2t6QTNyOWRIVkxqcDNGVjlSRHdVVFlJRk1OdVBWZTd4bFRIWk92VHFBQng3SXcwNnktV0ZnQ1JjS3F0b3hlRHNKelc2UG5ManNGYllSaDNaSzh5SU9qYlRCTmYxNEsyWnpOMUFUSUtFS1VlU2hyS3dBaVYyem1HVEV3Nk84akRJQi1uOG9GQ25ha1RVYnViMXp3OF8zVXprUQ?oc=5)
 
@@ -114,16 +114,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3BIa1
 <span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWG1JX3VERkJ0NzMyRHNpOW5xRmtSbWJ6bEJheG5jSXlkLVJmMWMzcnpXYjRnTGp4QWFtRnRham91SXV2WllJT251NWcyZ0NpSWltWWI3WWF3aS1lM2l4TEZfM015TmJ6RG5SWkwtTEJDV1NWRmJhaUF0aU1HWk9ZVE44OXBMQ2xxR3UzSVZMOXhEbXJvNHZleGRMY2RWLWdqNHI5OVhjWmF1ZnAxZ3JJUkVRRW5WN0pmOHlpUlZycTdWclNhb01rS1VJUktPcTQ3Z0gwR3kxRVRaZEFfQi1DZDJyQm4yQXR0azhIMGVzcnk1SENTQXZsdnB4cmtzcW9nZUE?oc=5)
-
----
-
-### [COPD as a life-course disorder: possibilities and practicalities - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5)
-
-2026-11-28 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
-
-<span class="news-basis">Link: “chronic obstructive pulmonary disease” → predicted indication “obstructive lung disease” (L4)</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0xxeVNoSTdobTVnRnB3YWRyVlRFYnVqVUNLV0N3UFl2NGpYX3N5dmlIWHhyRVBOTDQtc09rVUlWQzBzeDdmek05WGdVdWVUVkt0UlhQbFBVaHFGX3dlU2FZanhMdURSVG1zbXpkSC00M1R2cHE1aHJlTUdxbV9nTTFiVzJxWi1qb3Bj?oc=5)
 
 ---
 

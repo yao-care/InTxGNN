@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Exemestane. 7 predicted indications."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Exemestane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Exemestane?">
-<strong>Exemestane</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Exemestane</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Exemestane with the latest h
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 
@@ -78,16 +78,6 @@ Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzh
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3JVVWNnVk5OaEpmS0hFU0VNR2piV1hqUjJCOXFfRU5SWnU2WnI0OFg5YlBfMUZSSW1EcWtPQy1UaGFETV9SdkpJZ0hsOF9kNGxrZzd4bEFGN0lBMTUxd2wxN3VPRlNqVDFZZ3VucXAyQmlvX28zUUVGc01CQUEtMjhZUnA0Yy1nUzFmRnBjbml5ckNZSFFpMUVQWV9ON0k4UWZTV2prZldMRnJBMU5DY3RnYU1qNVRqQjJReDdqaFlqcWR4YjY5SHNoWTc3bmPSAdQBQVVfeXFMTThKRGJZZnRwdThYUl9va2RvelhwTjFZQk9WdnR5STBkXzg0OHRsRHBuWEE3UXVlYW5RcXoxeUlVR0NBbmladG1mZGwwRjV1WnBtcVh0djFnbDhvUV9EN2JxZHVCMnBhSUZiVmF4QVYwajl0ckluVkhxaU9mYXp1OHQ1dFNaTVlVSU14OUVqWXB4akpzbFRGSXZrMFFJbUV0VU9uTWo1OFNnT1ZaS2RCZm1ub2puWjljVktDMnlwTWR6OXRPVWJOQU5jV3d3VFlWdUtVaHc?oc=5)
-
----
-
-### [Exemestane (Aromasin): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YckYwUElVMFhuZzBIMElHWXRIZnFNRVUzYlBGZXVUSEZ1emhUR0tubEVXVjBxckFVUjItSkE4RDZsUkpQbTM3UW9TdUFPV21ZbC1HTUprRFBMak43YmNUYw?oc=5)
-
-2026-11-28 <span class="news-drug-tag">Exemestane</span>
-
-<span class="news-basis">Link: “exemestane” → the news mentions this drug</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YckYwUElVMFhuZzBIMElHWXRIZnFNRVUzYlBGZXVUSEZ1emhUR0tubEVXVjBxckFVUjItSkE4RDZsUkpQbTM3UW9TdUFPV21ZbC1HTUprRFBMak43YmNUYw?oc=5)
 
 ---
 

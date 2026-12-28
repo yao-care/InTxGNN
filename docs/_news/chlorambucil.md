@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorambucil. 5 predicted indications."
 permalink: /news/chlorambucil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Chlorambucil News
@@ -236,6 +236,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHd
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncology Nurse Advisor](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUNDVkZQNE04VmJjSmdEWE8wUnVKMFVsbTJ0NUlJbjlPVTlUdEhrTHpNTzYzbzlsMDNjT1Zyc2wzeWk4SGdwVndERWJidWlzVFdHcFJJVFpFUVpfcEFVV3hycW5yX1dfdl9xdTlVMVFKQjFWZ3ZYWFU0eGw1MU0xNDM2WGdtXzk5SDZGbkUxZlRKMS1nSEZCbURoV3JWREZX?oc=5)
+
+---
+
+### ["Smoking Ends in Lung Cancer": Cigarette Health Warnings Strengthened and Newly Applied](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RXZ5VmJ
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeEpvOGJXaEc1dGYzcm5tNTdCeHpDbi1FU1RRVE5GbWlqZ2pLY1N2WEM2TGcwdTFSS2pvZEVacWhEZURaZnVaZlFna2pMMmxwODVEZXhRemw0NlN1bnJnd3B4Ujh0ZjNqVzZxSkdoRzdCWld6?oc=5)
-
----
-
-### [Smoking Affects Lung Cancer Development, Not Just Occurrence - Yale School of Medicine](https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2xKV29xSHJiemNWeFVLdXo2YlZzaWNaNnF5UjJudEwxN1hXd3BoUTF6N0R1d01HMEhmT2xQSEpXUGRzOFNvMW1LbHdEVjBQWDFxdUt3Mm1sNWQ4Mk5ac3h5LTVpSGk2LWxRWDN2MjZOanNBX3Q1UFZyNC1sMTY1YUVXT2tBZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Yale School of Medicine](https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2xKV29xSHJiemNWeFVLdXo2YlZzaWNaNnF5UjJudEwxN1hXd3BoUTF6N0R1d01HMEhmT2xQSEpXUGRzOFNvMW1LbHdEVjBQWDFxdUt3Mm1sNWQ4Mk5ac3h5LTVpSGk2LWxRWDN2MjZOanNBX3Q1UFZyNC1sMTY1YUVXT2tBZw?oc=5)
 
 ---
 

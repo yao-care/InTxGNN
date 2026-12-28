@@ -3,9 +3,9 @@ layout: default
 title: "melanoma (skin cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma (skin cancer). 36 articles, 2 related drugs."
+description: "Health news about melanoma (skin cancer). 37 articles, 2 related drugs."
 permalink: /news/skin-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # melanoma (skin cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma (skin cancer)?">
-<strong>melanoma (skin cancer)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
+<strong>melanoma (skin cancer)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Air Quality and Skin Cancer Risk: Strong Associations](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2hRZHZJMzRsSTNQZ1I4OENBUGlaNno1enY0dXVLMlVPTzh1Q3FQYnZwMV91eFl2a2pNdWc5bE90b3NSQy1KNE9fV1VXWm5KTTJMSThSM2ZTYURkUThvTVZRbVJGRHhjTHNiYVE4elM1UjU0SHo3QlZ2eC1oTG16QzFXd2szRTRtWE14TDNERFNWb21rMlhrQ2VmZTRhZw?oc=5)
+
+2026-12-28
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2hRZHZJMzRsSTNQZ1I4OENBUGlaNno1enY0dXVLMlVPTzh1Q3FQYnZwMV91eFl2a2pNdWc5bE90b3NSQy1KNE9fV1VXWm5KTTJMSThSM2ZTYURkUThvTVZRbVJGRHhjTHNiYVE4elM1UjU0SHo3QlZ2eC1oTG16QzFXd2szRTRtWE14TDNERFNWb21rMlhrQ2VmZTRhZw?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 

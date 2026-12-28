@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Meclizine?">
-<strong>Meclizine</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Meclizine</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Cold Hands And Feet In Winter: Normal Response Or Sign Of An Underlying Problem](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Meclizine with the latest he
 <span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
 
 Source: [Netmeds](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUUJOZU40X1VRdHN6eXltbXJ3ZVhQQmt3OGljY3NTdW5ubTA2NTdmN1psT3V5cThCc0pNZjVvSUJNbG5yQjY5ZVhyczFsZzZ4dnBWN2FzekJPbmhqcVNmUmlUWktrb0tjaDZ1bWg3eXE2aDFhVWIycm5KdG1iOVpYTENJdXBYbmM2bUhJTUc1NXFRVHg3UkY5dG9TanI4U056VWgyb3hWX29Sak5sdm5NYWRKRkhzZmhyQzF2aThtOTlYcXBmVFptVG1qUTEzU21sbnJ0d3JIS3Z0Mk51UWMtbkY3TTJoWDZvMUplT2JzZ3g?oc=5)
+
+---
+
+### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lung cancer (small cell lung carcinoma). 50 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # lung cancer (small cell lung carcinoma) News
@@ -197,6 +197,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTX
 2026-12-22
 
 Source: [Oncology Nurse Advisor](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUNDVkZQNE04VmJjSmdEWE8wUnVKMFVsbTJ0NUlJbjlPVTlUdEhrTHpNTzYzbzlsMDNjT1Zyc2wzeWk4SGdwVndERWJidWlzVFdHcFJJVFpFUVpfcEFVV3hycW5yX1dfdl9xdTlVMVFKQjFWZ3ZYWFU0eGw1MU0xNDM2WGdtXzk5SDZGbkUxZlRKMS1nSEZCbURoV3JWREZX?oc=5)
+
+---
+
+### ["Smoking Ends in Lung Cancer": Cigarette Health Warnings Strengthened and Newly Applied](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+2026-12-22
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
 
 ---
 
@@ -437,14 +445,6 @@ Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMizAFBV
 2026-12-13
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPcnB0Skt1M2MyWkdlZ0ZYc0FhMFJsUlpLTVVmOU92ZDM4NGhPQXRxVTYxSG5zM0F5bTRUSExaZ0JrQzRjRnR4ZGllNGphMV9nNjJDY2JTQW5pLVUzZkhRTTVYdkxHc2N2YjZZWDR3X2JkSVowSzJlaHZNYTJWcWlyaTRreWFNVHFkaGdyanhoVWxXUjZsVGgtMHB5Sjkydw?oc=5)
-
----
-
-### [Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
-
-2026-12-12
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5)
 
 ---
 

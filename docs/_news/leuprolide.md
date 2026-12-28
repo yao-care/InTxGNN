@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leuprolide. 2 predicted indications."
 permalink: /news/leuprolide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Leuprolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Why I have travelled to India for endometriosis treatment](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN19Oc3ktcG05ZElUSmxudlR6UnlZVlZMS2R1dXhfdG9qTUw1c1Z1NEJ0eG5KZFJ5U2wyQnVTWkNsTHYwWkIzR2dxSUhqa2tBYlh3RS1aMDNCWDU0c1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN19Oc3ktcG05ZElUSmxudlR6UnlZVlZMS2R1dXhfdG9qTUw1c1Z1NEJ0eG5KZFJ5U2wyQnVTWkNsTHYwWkIzR2dxSUhqa2tBYlh3RS1aMDNCWDU0c1E?oc=5)
+
+---
 
 ### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
 

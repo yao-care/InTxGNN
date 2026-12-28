@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Gemigliptin with the latest 
 
 ## Related News (50)
 
+### [ADA 2027 Standards of Care Expand CGM Use, Updates Cardiovascular and Kidney Guidance - Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
+
+---
+
+### [The 10-minute walk after meals that does more for your blood sugar than you think - The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQekRBMVVGRnVFSVpzTnZDVmI2Ulk2NGpVVGZCQnQ3dGlBYzg2YzlhMWo2Sng3OW4xX1BsQzREY2QwRjU0N2o4NTVRQ2NLeW9Ta0FSNV93Z2NyQTBMNElBQVVPQXBhTHFSV3JKN196Vi0yVE1pQ2ZJOXN4UlZ0MEgzeGZrUFhKQ0tMREhmQTh5bWViLU1XRzlrM3J4cHlyTzQxT2kxdTdWa2JjbW92NEI0bDhFR01NTHZBU25Ma1NPMmlVVDZlaFp5WUJ1cV9BT0JOTWhJSG42TXdUYmhWVjhGSlgwdU3SAeoBQVVfeXFMTnFWN3RZWkRHQzVoQ2VMRjhsOVNxVFdQZTJzZ0IySndjcmhMRVlSa3dxM2hxSW1ERVFHT2MyWXRSZFAtem9faUxkY3JzSVhCdW54azRNb05oVlRXUmZBeTc1SlZXcW5QTDNlaTR1d2ZtNzc1RWtxaVdoZ3RyM2t1OGtMbjhYWXpfLVhGNmtQaks5WElpSHJzVDdaOVpEQmNoUzcwTEpfSHBsaUU3QVk5cjI2UWQ2Q0J4WllPSzNYUVZpUmdwZFdhckhfR290WWFsa3JqUE5od3UxcXlaaE5yZjNIazl1bnl6QUZ3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQekRBMVVGRnVFSVpzTnZDVmI2Ulk2NGpVVGZCQnQ3dGlBYzg2YzlhMWo2Sng3OW4xX1BsQzREY2QwRjU0N2o4NTVRQ2NLeW9Ta0FSNV93Z2NyQTBMNElBQVVPQXBhTHFSV3JKN196Vi0yVE1pQ2ZJOXN4UlZ0MEgzeGZrUFhKQ0tMREhmQTh5bWViLU1XRzlrM3J4cHlyTzQxT2kxdTdWa2JjbW92NEI0bDhFR01NTHZBU25Ma1NPMmlVVDZlaFp5WUJ1cV9BT0JOTWhJSG42TXdUYmhWVjhGSlgwdU3SAeoBQVVfeXFMTnFWN3RZWkRHQzVoQ2VMRjhsOVNxVFdQZTJzZ0IySndjcmhMRVlSa3dxM2hxSW1ERVFHT2MyWXRSZFAtem9faUxkY3JzSVhCdW54azRNb05oVlRXUmZBeTc1SlZXcW5QTDNlaTR1d2ZtNzc1RWtxaVdoZ3RyM2t1OGtMbjhYWXpfLVhGNmtQaks5WElpSHJzVDdaOVpEQmNoUzcwTEpfSHBsaUU3QVk5cjI2UWQ2Q0J4WllPSzNYUVZpUmdwZFdhckhfR290WWFsa3JqUE5od3UxcXlaaE5yZjNIazl1bnl6QUZ3?oc=5)
+
+---
+
 ### [Beyond blood sugar: New weight loss drugs, India-specific diets and breakthroughs for 2027 - The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">hair loss</span>
@@ -515,26 +535,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
-
----
-
-### [Gut bacteria may help explain why diabetes goes into remission after weight-loss surgery](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEZJQm1NNDZMN29uMDVzTjV3VWVoc1lHLWloYlNyMUk0T1FoVXlRa0cweG4zTUhlSTROZjFZbEQ3RDEzdEhQd2s1V0dMeVdMeEVyOHdTb2FfazRwT0Z3cDBCNFV5dEVVektBVDNwN09KdnhCV2tOYlN0aUtGdmg2WVBmZDBWMVMzdGpsR1RlQkxWcmt1TE1ycVBzbkp3aXhhTFB3Z3hzbzNZaFpTVV9RR190ODVIWnlORnF2cFhBSjhkekEwLWFDTkRWLTFidjlqMGc?oc=5)
-
----
-
-### [Sana Biotechnology Soars 29% on FDA Clearance for Type 1 Diabetes Trial: CEO Targets “A Functional Cure”](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHlGYWE2Rmk1NndLWG1SaFltRl9hSXU0dWJWaWpWTHBpVnAtNWlhcHlmSjQ3TzQ1QzcySV9oTnlDenNiWUVRR3pTX0xOc0NRSnlvSi1mbXBWT0NJUW5peEUzLXRPNDZ1RTdkN0Fudm82cDJ4NXFaM3cyelN0MTZCWDlVeE5nU1ZvVWUxcXptNVNDdXctdXJXUk1GZHRHc0xUZ0Q1bDk0LUpReWx6WGxfM0pOdUNaRzVWWk9rd0ZqcTVfdUdsT2c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHlGYWE2Rmk1NndLWG1SaFltRl9hSXU0dWJWaWpWTHBpVnAtNWlhcHlmSjQ3TzQ1QzcySV9oTnlDenNiWUVRR3pTX0xOc0NRSnlvSi1mbXBWT0NJUW5peEUzLXRPNDZ1RTdkN0Fudm82cDJ4NXFaM3cyelN0MTZCWDlVeE5nU1ZvVWUxcXptNVNDdXctdXJXUk1GZHRHc0xUZ0Q1bDk0LUpReWx6WGxfM0pOdUNaRzVWWk9rd0ZqcTVfdUdsT2c?oc=5)
 
 ---
 

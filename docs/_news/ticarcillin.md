@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ticarcillin. 10 predicted indications."
 permalink: /news/ticarcillin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-28
 ---
 
 # Ticarcillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ticarcillin?">
-<strong>Ticarcillin</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Ticarcillin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Ticarcillin with the latest 
 <li>urethral disease</li>
 <li>disease of uterine broad ligament</li>
 <li>disease of peritoneum</li>
-<li>pelvic varices</li>
+<li class="indication-matched">pelvic varices<span class="indication-tag">📰 pelvic congestion syndrome</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ticarcillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Open Surgical Approach for Nutcracker Syndrome and Pelvic Congestion Syndrome in a Patient With Allergy to Iodinated Contrast Medium](https://news.google.com/rss/articles/CBMigAJBVV95cUxQM3pSWm12VzhmVzd6VHZUWlZzX0txUWoySGlPa1REdHJfMG5zM1FjNXJMLXVTSGRPNGxxdldpNjRKMUhWZW5Vd1gtNkNwRTFWTjBhb3k5VkNVM2Zua05BeUNLTTFJSXE4RGE0M2JpVzJqUHNGZ0N3Q3NQZnVUTk5sbHJadzdVNGlNT2o0eHRGQTNGeVhzQlFLTjEwUktZd2hESVpFSzdUVnZtMEdqbFh1cG1lcWp2a0o3bUgxaDRuX3hQeTJQUkRFa3hIX0xtU0dIQ0F2S3V0VU1wMVZMcEhjUkRrNEFGWmtpLUZXNkZDT3hxRGlaa1g2MGI3eXZKenM4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">pelvic congestion syndrome</span>
+
+<span class="news-basis">Link: “pelvic congestion syndrome” → predicted indication “pelvic varices” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxQM3pSWm12VzhmVzd6VHZUWlZzX0txUWoySGlPa1REdHJfMG5zM1FjNXJMLXVTSGRPNGxxdldpNjRKMUhWZW5Vd1gtNkNwRTFWTjBhb3k5VkNVM2Zua05BeUNLTTFJSXE4RGE0M2JpVzJqUHNGZ0N3Q3NQZnVUTk5sbHJadzdVNGlNT2o0eHRGQTNGeVhzQlFLTjEwUktZd2hESVpFSzdUVnZtMEdqbFh1cG1lcWp2a0o3bUgxaDRuX3hQeTJQUkRFa3hIX0xtU0dIQ0F2S3V0VU1wMVZMcEhjUkRrNEFGWmtpLUZXNkZDT3hxRGlaa1g2MGI3eXZKenM4?oc=5)
+
+---
 
 ### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
 

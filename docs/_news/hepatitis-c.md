@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 13 articles, 5 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 12 articles, 5 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Image of Viral Structure Provides Insight into How Hepatitis C Evades Immunity](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
 
@@ -129,14 +129,6 @@ Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPV
 2026-11-30
 
 Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
----
-
-### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
-2026-11-28
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

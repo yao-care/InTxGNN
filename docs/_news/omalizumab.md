@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -392,16 +392,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNN
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
----
-
-### [Mimics of Atopic Dermatitis: Diagnostic Lessons From Contemporary Case Reports](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXBwbEdLVHNNOEhRYTV4b2JxVl9UdlQ4aWY0aUpBblp6R2xmb1dIMmtqZG5BUlhpS1ZCQjN6enNablFKaHozR3NMOEpUQTl5QlM3Vnd2ZUxTTFhFSmNON2lmaV9raXJkTTJoeC1KMC0zMWc5dVhtQXJEX014bXdEVW52WnZtYTdPMU9EWWR3bENhUWdVUWpRQTNOLWJUUFJ3Tm45YXYyMFBIR0xEUFIyQlBCZTdtTDg?oc=5)
 
 ---
 

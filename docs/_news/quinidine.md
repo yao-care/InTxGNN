@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Quinidine News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
 
 ### [Bhutan Achieves Malaria-Free Status - Pratidin Time](https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZXcTJicEtmRlRwTTdBc3hhdFFvbzJySWt2ZFJ0WmQtOWtPN2l1MEptT3JOUTFVNWJHdE12X0ItRXpHZDFKSVo0TnJhUVRfRWx3eXRFUmIteDhsZ1QzYkJRY0ZZWDFteTZCbE5OcXJMa0dxNlQzTDhSdG1oLTQ2cGhoVWI1Z3FWY3RpUWxpSTBVSmtNSTRxWTQxeGjSAZwBQVVfeXFMT2NmV3EyYnBLZkZUcE03QXN4YXRRb28ycklrdmRSdFpkLTlrTzdpdTBKbU9yTlExVTViR3RNdl9CLUV6R2QxSklaNE5yYVFUX0Vsd3l0RVJiLXg4bGdUM2JCUWNGWVgxbXk2QmxOTnFyTGtHcTZUM0w4UnRtaC00NnBoaFViNWdxVmN0aVFsaUkwVUprTUk0cVk0MXho?oc=5)
 
@@ -522,16 +532,6 @@ Source: [WHO | Regional Office for Africa](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Africa Check](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVp5UUpQLTVHeHl4MGI3VDROa1VvYXJYTHNrV253aERyU3NTUlM4X2tzVTdXd0J2eWNUck1oQmZUTXpvRWF4dC1YSXZuNzVpSVRuNkxCQndiaHN5NkNPUTdZczdsU2NsLTllcUdNVTBkWkNpdmc3SVU4cXJrYjZqQi00bFlub2c5Z3lTMGlYQ1ZJV2dTenQ5Y3RtYTJGaWxVY3VMZ2g3Mk54eXh2b1oyNGdDQ3MyYl93V0pB?oc=5)
-
----
-
-### [WHO Certifies Bhutan Malaria-Free, Fourth in South-East Asia - The European Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SVjJDWmpvTDgzbUNHd1lvTGlKTVRpaGF0ckpHaUs0N2xtYmhLNjVJLUVXcmFlVUFDYlpfZF9jMTJYZTdmbzBKVnRvcFpETzhkOWFGb3pkdHpCRlFoX19OX2JpVDZmWVVJbDE0T3ctTUR5cmRxZkt0dHhYMEg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [The European Times](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SVjJDWmpvTDgzbUNHd1lvTGlKTVRpaGF0ckpHaUs0N2xtYmhLNjVJLUVXcmFlVUFDYlpfZF9jMTJYZTdmbzBKVnRvcFpETzhkOWFGb3pkdHpCRlFoX19OX2JpVDZmWVVJbDE0T3ctTUR5cmRxZkt0dHhYMEg?oc=5)
 
 ---
 

@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [Can Cold Weather Trigger High BP? Doctors Explain Why Winter Needs Extra Caution](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd2NEVHlONUI1RUF3T3BKU2RQSGRiekZlT3BISklfUlJ3dnZBOUU2c0RfU0RhNy10cDRsVDZzbHpta01vY2ZSRGlfLWJDUnNXWmdtTV8wb2dnWkkwWXp2QWMzS3B1SHRJY0ozNHp4SGZNQk5yMXVUMXg3WWVzU0pXMW4yOWI2eUd0MzhVYzNPT282aWdONTFlcjV1ZXN6QlZuNUJWcU5oOW1XLTRwNHM2akR5QTA5R2RYWG5RTU1ETXE4MDRNekwyM1FVeWFxNjlpYk12VGdTbkZtcTJZaHFsOW5UdWo0Z9IB6wFBVV95cUxPb1VVUFlBUHk0T19CNmVoOFZjcVdzNUV6ZGZnbDNLUVFPTDg3WXF0Sml1bktORkgyMFdLbU0xVm9wVlBHUHNYOS02eEc4NjNHd21ibEI4VC1odFphMFJYUG9zMU1IMDNhdVUwQ2d5eGJwdDdWdTY3Z090ZGtOb3FPSUdzWW0zR1BoMmw2b2IwQ0IwX3dJT2tWMGdUQmtDN2luZUwxVHlOTHhoY3FUUXRUNElVOWdFRzBrNG1xS2VWank0RnFTZ3RiSURTSDllb1F0bmlOVFpvUVN3cG1rSEZoNV84dzFUS0RvNlFB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd2NEVHlONUI1RUF3T3BKU2RQSGRiekZlT3BISklfUlJ3dnZBOUU2c0RfU0RhNy10cDRsVDZzbHpta01vY2ZSRGlfLWJDUnNXWmdtTV8wb2dnWkkwWXp2QWMzS3B1SHRJY0ozNHp4SGZNQk5yMXVUMXg3WWVzU0pXMW4yOWI2eUd0MzhVYzNPT282aWdONTFlcjV1ZXN6QlZuNUJWcU5oOW1XLTRwNHM2akR5QTA5R2RYWG5RTU1ETXE4MDRNekwyM1FVeWFxNjlpYk12VGdTbkZtcTJZaHFsOW5UdWo0Z9IB6wFBVV95cUxPb1VVUFlBUHk0T19CNmVoOFZjcVdzNUV6ZGZnbDNLUVFPTDg3WXF0Sml1bktORkgyMFdLbU0xVm9wVlBHUHNYOS02eEc4NjNHd21ibEI4VC1odFphMFJYUG9zMU1IMDNhdVUwQ2d5eGJwdDdWdTY3Z090ZGtOb3FPSUdzWW0zR1BoMmw2b2IwQ0IwX3dJT2tWMGdUQmtDN2luZUwxVHlOTHhoY3FUUXRUNElVOWdFRzBrNG1xS2VWank0RnFTZ3RiSURTSDllb1F0bmlOVFpvUVN3cG1rSEZoNV84dzFUS0RvNlFB?oc=5)
+
+---
+
+### [23-Year-Old Dies After Rare Tick Virus Causes Brain Inflammation And Paralysis - Health and Me](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhxWTY1UjFsSXZKN3hPT0tlemtweTZHWTNlbUFsWnJRaDgzM3RtM29Fb3cydXJXRnd3bFNBZWJCWEJ5V0t3c2hPNUxjcVdxQ2hDX1VXQ0RrM0hfNV84RHBURkFoUkZsZElzMGNxS3RXcDRtRjQtTnZoOTBIUzhnQjVLMEl0OVQwUXo2VFZNaFBSRmQtdm5EQl9na1pSSVlWOTdSYVgtNkVKd2xoTnIyMWk0dkJYRkNtUDhXMVhnbnlEUzNRMDF4U09XQWNyTmZjT3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhxWTY1UjFsSXZKN3hPT0tlemtweTZHWTNlbUFsWnJRaDgzM3RtM29Fb3cydXJXRnd3bFNBZWJCWEJ5V0t3c2hPNUxjcVdxQ2hDX1VXQ0RrM0hfNV84RHBURkFoUkZsZElzMGNxS3RXcDRtRjQtTnZoOTBIUzhnQjVLMEl0OVQwUXo2VFZNaFBSRmQtdm5EQl9na1pSSVlWOTdSYVgtNkVKd2xoTnIyMWk0dkJYRkNtUDhXMVhnbnlEUzNRMDF4U09XQWNyTmZjT3c?oc=5)
+
+---
+
 ### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
 
 2026-12-27 <span class="news-indication-tag">stroke</span>
@@ -293,6 +323,16 @@ Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV9
 
 ---
 
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">paralysis</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+---
+
 ### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">atrial fibrillation</span>
@@ -506,46 +546,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUx
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTE43NFc3RFlmTXp3NndfNm8zT3V4Mm9DbDdFdmV4UFA2cHphTlBvMmZNZHkyUU9iV3VJTWg0Rnc3cGVoampBNDhDVnFENnNUc1BvMjUwVFJkWGJHNlRuRzVZc2dhNHJhOHV2Z1V4aGZCNmFhb2s?oc=5)
-
----
-
-### [Uncertainty-aware ischemic stroke lesion segmentation using multimodal deep learning and explainable artificial intelligence](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5)
-
----
-
-### [Starting Anticoagulation in AFib: Stroke Scores and Modifiable Bleeding Risk - Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
-
-2026-12-21 <span class="news-indication-tag">AFib</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “AFib” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOG9FbDZKZ2QtVmpMSDd3Wk83bnBvbWgtb3JCZEVVOWlvNjZLbVd4MkJXcFZUM0pQY2xvdEVrNkN5UU9GenlQUWYtN3ZwQ29XRXhXaktYVWJjaVl2NFdYeUpDRE5GeGpfMDlCNXFwQ3JoOTdaMWE4cUNIRGQzb3hqa19Sdklua1ZrMk8yYTNsVHgzZmRzQmVHbmM2bmxDRzBDdlkwQnE3ejBTWUxwQkRsMWk2WHo?oc=5)
-
----
-
-### [After a Stroke in AFib: Bleeding Fears, Timing, and Care Transitions - Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpsWlJYOXo0YVpVUDBEZDQxNndVTEk3amh5YUVSb2ZDc2NDckJKQm54cE9Ia3RVSkx0UHUwRFJKSTlEcF9IVUJFSDdjXzVOU1B2bWllQy1pbXhqTXl5d2pKSGJJWlBISkxRUHl6YW5BMVV5MXdTWVpWTUdHdERHX1Y4MHg2a1lSam1hME1BYnF1VWg4T0Itc0tNOVNFSlFRaDloNWNwSQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">AFib</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “AFib” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpsWlJYOXo0YVpVUDBEZDQxNndVTEk3amh5YUVSb2ZDc2NDckJKQm54cE9Ia3RVSkx0UHUwRFJKSTlEcF9IVUJFSDdjXzVOU1B2bWllQy1pbXhqTXl5d2pKSGJJWlBISkxRUHl6YW5BMVV5MXdTWVpWTUdHdERHX1Y4MHg2a1lSam1hME1BYnF1VWg4T0Itc0tNOVNFSlFRaDloNWNwSQ?oc=5) · [NeurologyLive](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnpuekNpNEJLZTh3QlUtNV9LbWVRVl8yQzhqekZVeVpzZjdyZTBtRVBQYlZTRkY2aDE3Z21Sd2xEWG9LeDM2Q0Zmb1ZkaFRHdG41d1VKa19XQlV2UjlsT2ZqRHJYa0dRVG9XeUV5U1ZLcG9PNEZNbDlSeExXSkpJUVdkOW93Tk16MWNFVHlFUzU3dF9OamFEazRTMjdhV1NWWEE?oc=5)
-
----
-
-### [Risk Factors Associated With Recurrent Ischemic Stroke at a Tertiary Center in Bangladesh: A Hospital-Based, Case-Control Study](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWg1VGVJUTFkMzYzT3Zic0IyUkZKMGxFbWlMMmg3MjFJeTJ6SW1DekJIMjBMWmo3XzBZS2VoVmluTkpXZ3NrN25CaVQ1QnNDUGFPTmtURlJXWjZsVUFYTHJnSjhWODhCc1JoZ3pGektHdUh2SG1iVmhKT0xqWnIxUkRLb2hWODhqS1JRMm5JTmR5Q2paTWlwZzhabVNZUzR6QkY5b2dvcU5Lamt1VXRrS3BDMDl4TF9ENnlqbExVRUxfa2VVczdvajY0LTF3MlVvRXZuSkpwekstam5VcnhQNFVRcE1ZWkhjRWlBR3hMWFRGMERUY200?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWg1VGVJUTFkMzYzT3Zic0IyUkZKMGxFbWlMMmg3MjFJeTJ6SW1DekJIMjBMWmo3XzBZS2VoVmluTkpXZ3NrN25CaVQ1QnNDUGFPTmtURlJXWjZsVUFYTHJnSjhWODhCc1JoZ3pGektHdUh2SG1iVmhKT0xqWnIxUkRLb2hWODhqS1JRMm5JTmR5Q2paTWlwZzhabVNZUzR6QkY5b2dvcU5Lamt1VXRrS3BDMDl4TF9ENnlqbExVRUxfa2VVczdvajY0LTF3MlVvRXZuSkpwekstam5VcnhQNFVRcE1ZWkhjRWlBR3hMWFRGMERUY200?oc=5)
 
 ---
 

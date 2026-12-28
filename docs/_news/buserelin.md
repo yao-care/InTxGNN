@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 
 ## Related News (36)
 
+### [A Case of Prostate Cancer Metastatic to the Penis in a 68-Year-Old Man](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
+
+<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
+
+---
+
 ### [Talazoparib (Talzenna): A Potent PARP Inhibitor for Breast and Prostate Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bEU3anliRzB4QjNmUW4yUjRUT2p0OVJkbW1BT2NKTlBMdEYtanJGRDJiVmRpdFFCM0lkcDZONURROWdCNnE2LW5LVW9NSUR2THIxbmRXQjctVE5LZ0NUeFNn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
@@ -386,16 +396,6 @@ Source: [The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
-
----
-
-### [Turned 50 and feeling fine? Here are 5 simple questions about the PSA test that every man should ask his - The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMivwJBVV95cUxQODZmRjJjcmRKZE9XMDRkWkdmb3p5Z2hNLV9UcnB1Vm9oa2RrNTNrMkQtZFhvUlpXR1NqNERJWk5NNldlZ0hvUVh3czU2SjRTTnlCQWxFYV9pNlpYcmFfdXIydWtPS25lc3hOQk9FUGxVQ3FTMEZlWFNWYkt5NzNNR1RzM3kxdUtDR2NaVHd1UVBKTUVyY0hQS3JDZWxadUJyV0JsLUp1X2pELXJNRWE2a0VjcTdmY0ZCT19LbGdRal9qY2x6VHllOGhXalpnVnFzNUdiTFVGRUQ5aDF3VndVRlRPRDhBdWdINm5NdVdkY0VlenMxYnV6dzVpSTE3UVZzaTlvZ0pKV2Ytb2R6NGl3N2dZOXQyQnE3T0Fxb2NtOUpWVGYwM3dWYVE2cTBBM01ZQlNhVjg4TXRGOHlsSi1J0gHEAkFVX3lxTE1yQnZxMnp1a2wwMVNDZXBZRzhwdUpwU2I1S05aRlVoa0x4UWgzTlB4THcxeDJBWHQtRFVVVlhHbFBjRVFUNktCNElIbzJZeXRHRkhXS3BiTzNLMk05Yjl3bUtYMzZ4N21WMU1JVGE1NTNVWjA4R1haZng2ckZpY3NIUTFJYXNjZUdzSE5zb0NoSncxb0c3TWRTU2pCSGQ1ZzVNWUl0ZlUwd2Y1bWVFcnJQa2praVYxU0c1UzVaUG5nSTR3dU92TFZpWXYxcVlBVGpIMTJFVlprU2FhS2xzdkNQZk9wdlpmNWtmSUpwcVAzbXlaSE1GSllpMlROMGpiNHZ5eE4zZFR0MWlqeWR1WFE0czFsNTUwN3J6X1N6Y3QwLW1iaDh0RFNrRWRvSGV0Y2tVMmlpN29Udjk4eElHLTZkRlg4Rw?oc=5)
 
 ---
 

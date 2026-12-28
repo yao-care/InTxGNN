@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 
 ## Related News (50)
 
+### [Your waistline may be raising your stomach cancer risk: Study - India Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFoyOGFjZXMyTjI0bXlQTzRUdmUyLUF5SFl5QjBkZ3RaSGtiVEczWkZoSmhpQTM4UUlfUzdiUDlobTdEQXZTanI5RW1UWkVQaUU2eFZXUHVHQWdkQkpkU3Q2cTkyUUtFd2NhQ2pOdFZkUzduOXhkX1BrdThIdmdIMV9LN2E1RXBlY2RWcU1VNmk4Uk9tWkJkNTdTMElrZGFxbkpUTHRwbG9ucmfSAbABQVVfeXFMUEl5UzRFcVV3UTNLZEFuSGZLSTZ5T1FxeDZFRjJLTHVxYnZkTDlhaUdiSnRXbmxyOW1LZ091N1EyZVBHMlFFSmFUd3ZweG1JREs4eXZjajhwTzJ5VjhSM1BxUndTQS0teDJPMmdyRVJHZDJtaHNDaGg0M2I2Y1JpTkdXVDFmaFBETmpvdzJhOTduZk1Ia01CeFFWWXROZEFqUXlIbTBQMnhTS2lHQk5COFg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFoyOGFjZXMyTjI0bXlQTzRUdmUyLUF5SFl5QjBkZ3RaSGtiVEczWkZoSmhpQTM4UUlfUzdiUDlobTdEQXZTanI5RW1UWkVQaUU2eFZXUHVHQWdkQkpkU3Q2cTkyUUtFd2NhQ2pOdFZkUzduOXhkX1BrdThIdmdIMV9LN2E1RXBlY2RWcU1VNmk4Uk9tWkJkNTdTMElrZGFxbkpUTHRwbG9ucmfSAbABQVVfeXFMUEl5UzRFcVV3UTNLZEFuSGZLSTZ5T1FxeDZFRjJLTHVxYnZkTDlhaUdiSnRXbmxyOW1LZ091N1EyZVBHMlFFSmFUd3ZweG1JREs4eXZjajhwTzJ5VjhSM1BxUndTQS0teDJPMmdyRVJHZDJtaHNDaGg0M2I2Y1JpTkdXVDFmaFBETmpvdzJhOTduZk1Ia01CeFFWWXROZEFqUXlIbTBQMnhTS2lHQk5COFg?oc=5)
+
+---
+
+### [Study Links Some, but Not All, Ultra-Processed Foods to Accelerated Biological Aging - Food Safety Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0JfUzJRLTB6X0tQOXNPaDBDS1JSU1U4RFI0YkxCdVBQbURhWDh4eHoyRmNKQ2ZOQ0Z3RDhyYVdwa2JjWTRvalpnRk1sdnRCVHpUSDU0MjBIMmFFSjhqQlMyemxiQm5ZVHYyeG5xYnY3ZV9YNy1ITkdRQklWeE5RYW9xc3htMFc1aU00SGhINkRuMVJrVktydHZfR0RfM1RiTUc4Tk9NUnlaWDViTjlNcFJLNHBxdmRIa2I3akFZcFVwdnM?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Food Safety Magazine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0JfUzJRLTB6X0tQOXNPaDBDS1JSU1U4RFI0YkxCdVBQbURhWDh4eHoyRmNKQ2ZOQ0Z3RDhyYVdwa2JjWTRvalpnRk1sdnRCVHpUSDU0MjBIMmFFSjhqQlMyemxiQm5ZVHYyeG5xYnY3ZV9YNy1ITkdRQklWeE5RYW9xc3htMFc1aU00SGhINkRuMVJrVktydHZfR0RfM1RiTUc4Tk9NUnlaWDViTjlNcFJLNHBxdmRIa2I3akFZcFVwdnM?oc=5)
+
+---
+
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
@@ -515,26 +535,6 @@ Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFI
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
-
----
-
-### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
-
----
-
-### [How Social Media May Contribute to Obesity Risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGhRWDlpdW1TQXB2NG54WE5pSExXbm91MEY2VFBCWFJ2WHVJN3BDU0VNV3Q0Rk8zNVVTQU5FUGJGWW5Jd3Y2QnZBcUQ1WUNVT3k5S0ZFZlZvY1YwVE00VmZPZXVaTVRqZ1Q0NWlfTUFoZWI1Z25ac1V0Q1luS0xpWGFnYjIxM25yM1l1ZzQ2MVZkMTA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [HealthCentral](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGhRWDlpdW1TQXB2NG54WE5pSExXbm91MEY2VFBCWFJ2WHVJN3BDU0VNV3Q0Rk8zNVVTQU5FUGJGWW5Jd3Y2QnZBcUQ1WUNVT3k5S0ZFZlZvY1YwVE00VmZPZXVaTVRqZ1Q0NWlfTUFoZWI1Z25ac1V0Q1luS0xpWGFnYjIxM25yM1l1ZzQ2MVZkMTA?oc=5)
 
 ---
 

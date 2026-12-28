@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorouracil. 10 predicted indications."
 permalink: /news/fluorouracil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fluorouracil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorouracil?">
-<strong>Fluorouracil</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Fluorouracil</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fluorouracil with the latest
 <p><a href="{{ '/drugs/fluorouracil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (15)
 
 ### [Rare Liver Cancer Mimicked an Abscess Before Biopsy Revealed Its Identity](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVl2aE9nckpFT3JfSlJJMDBIZktEblZyVGpEYTUwa3ZiOU9BekFuZTdMb3dXbGFuSmQ1TGs5d2xPMzcxVnJPUGhUdlhpZzZGRFNMeVpEMnhKQ1h3M09lTFBicE4zNHlZN1NlTTE4bFZQc1pXY3ByVkR2a1pMWWl4MjNqOElpRFRVLW5QOEhhOWEtNnhCNkh4ZWM1WTQtbHM?oc=5)
 
@@ -191,36 +191,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNU
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
-
----
-
-### [Achyut Saroj: cfDNA Methylation Advances Early Detection of Liver Cancer](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pdlNqTFRlWnNWbGMzZUZ1TXZ3WUw5MENFNHdrNnVvS1l6Sy1hMnQ4d255SGdLbExBYlA5bVZWLV9kM1A4TlRtN3g3X0E1SVJIQXZLUlVBa2NnVEVhX0E?oc=5)
-
----
-
-### [Drinking Three Glasses of Milk a Week? Study Examines a Possible Link With Liver Cancer Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDZEWDJxNEJodlV5QjAzbWJ2Z2lDal9maVROOURuRWFjZVNfZDFKVTRodEhMcDBUcEM0c2Q2QnJ1S1piMkdkMGlwVTVRd1JReVJESDRGdE13N2ZKY3hWY0tOcnFIWVZBMTZhQ2dCY3AyYmZKNWg4ckpOU1JfaldtRHpFUzA3dUVJSmNTUm9PWi1wSzhVcG43LVVkdkdXMEtOSFhpUTg1WFlPdlpoaEVaN1ROZkozZw?oc=5)
-
----
-
-### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Rofecoxib News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
+### [Keep moving to avoid seasonal aches and pains | Sunday Express - newspaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS3VZamUtTXBUM3M5cDdVQklUNnE0SXh5Q3MxUWZ1T21NMmJFVTFWWmlnN1R6WDRza1VlTlczRDQ1dVZtOElpb1U5WUpJNERGcDdReVdWcHhRZnMwWHE0MW5XZ3JaWjNtR3hGT2RLU3JvTnU0U3RoSHJMTjliN3FqM3ZpeDRJWUR4WFFYTm42NkJSS1lFWUNNdkl2MTR1OQ?oc=5)
+
+---
 
 ### [Longer Smartphone Use Linked to Severe Headache and Back Pain](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTdTb2xBaDNtQ1I2dUZBVXY4UXJva2NBTnU1ekdQUFdjNTVTWk5TOHpLaURhLS1XQWxtRldRZUFhVXJmSzh1RWdQQ0xKRHNUZV9rYVRjWTJUb29QMjMtd2w2cHpaTWZSU1RYWGlDejl3TDRZa2tlN1ItbjNDbmNnd3I1Tm14d0pwczFyWENVNXpjX3pjYzNmQkZEcW9vVzVEQW5jQnFXbw?oc=5)
 
@@ -520,26 +540,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiyAFBVV95
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [Jamaica Gleaner](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkk4Q1kwTWJlR0VqNjhZcXhqN3VtR21fRG5FRzBDS0JoWVZSNTM2bVMyVmZmd2dHMFVRekl6Mm9NRTBVQTd1Ulp1ckpFdnE3ajZzLU9LZXFQX29sd2xPMEE3VWpFSklaamNMTlVqNnA1cGxaOVduZENjV1NsSVBETzRoRnVVM2JERlJFMjBOR21TOWpmQ1E?oc=5)
-
----
-
-### [WAT Medical Explores Targeted Neuromodulation in Migraine Management at the American Headache Society (AHS) 2026 Scottsdale Headache Symposium - PR Newswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGNUM010SUp1MTdMQWFRSFFOUjR6eEFJQU56Wk5ZdjZrMHNBdjFZRno4MkFOclF0QS1feUdGS0toWV9iZmhTN2RlNklpOU9zMDNMb2kxRGNvUjBDdUJub2QwNGNjQWYtUGxnTTN4M2FwajB0dFhYd2lWZVpBM01zRW1hVHdPaWxjdUJqdm92Z3RKU1FSQlZTSVQ2MXhMUjFsUjhXMzQ4M0FRcm9abUR2SVNWR3JqOGxIdm1VVU1EMVFKbUtwb2J3S2I2Mm5jR0hqb0FxZXRFZ0hiNXJqVER4eU9EX2tQdmhGSjJuZTdyWkNfc2xoNHNUQkxTS3JONlFQTnhqUTNZd2ZvQkcyMVdGZzNTNkprTklMWmhmS2pKVE5FUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMiogJBVV95cUxNcGNUM010SUp1MTdMQWFRSFFOUjR6eEFJQU56Wk5ZdjZrMHNBdjFZRno4MkFOclF0QS1feUdGS0toWV9iZmhTN2RlNklpOU9zMDNMb2kxRGNvUjBDdUJub2QwNGNjQWYtUGxnTTN4M2FwajB0dFhYd2lWZVpBM01zRW1hVHdPaWxjdUJqdm92Z3RKU1FSQlZTSVQ2MXhMUjFsUjhXMzQ4M0FRcm9abUR2SVNWR3JqOGxIdm1VVU1EMVFKbUtwb2J3S2I2Mm5jR0hqb0FxZXRFZ0hiNXJqVER4eU9EX2tQdmhGSjJuZTdyWkNfc2xoNHNUQkxTS3JONlFQTnhqUTNZd2ZvQkcyMVdGZzNTNkprTklMWmhmS2pKVE5FUQ?oc=5)
-
----
-
-### [Migraine sufferers invited to join hospital support group - Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWNoaVJfZ2FwMTIwYmozQ2ZiLXF6ajZrRUU0NWpCSDdTRzQ0cVI3TS1WelNmWmRlY2NaUjFfazRLSERDTUxpNmRmUmtIanROcHdqYkFERmlfVkY1aFVrY09KN3lnRzdTenhiSG9qZm9tNGstc0N4S0VlSTl4M1VzcVNvbVpPa3ZRWGZ6Y2dVbExJaDFVWEI4ZFVieUMyN2M3SXgta1FuWV9vaUJHQ0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → original (approved) indication</span>
-
-Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWNoaVJfZ2FwMTIwYmozQ2ZiLXF6ajZrRUU0NWpCSDdTRzQ0cVI3TS1WelNmWmRlY2NaUjFfazRLSERDTUxpNmRmUmtIanROcHdqYkFERmlfVkY1aFVrY09KN3lnRzdTenhiSG9qZm9tNGstc0N4S0VlSTl4M1VzcVNvbVpPa3ZRWGZ6Y2dVbExJaDFVWEI4ZFVieUMyN2M3SXgta1FuWV9vaUJHQ0E?oc=5)
 
 ---
 
