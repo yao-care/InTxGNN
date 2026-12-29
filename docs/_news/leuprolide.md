@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leuprolide. 2 predicted indications."
 permalink: /news/leuprolide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Leuprolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Why I have travelled to India for endometriosis treatment](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN19Oc3ktcG05ZElUSmxudlR6UnlZVlZMS2R1dXhfdG9qTUw1c1Z1NEJ0eG5KZFJ5U2wyQnVTWkNsTHYwWkIzR2dxSUhqa2tBYlh3RS1aMDNCWDU0c1E?oc=5)
 
@@ -373,16 +373,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
----
-
-### [Scientists Find A Way To Repair Ageing Joints, Offering New Hope For Arthritis Patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
-
-2026-11-29 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGRJUXVSQjhmbGFjOHk2em5fZ0tJdUFkRkhwR3RDUzVvekJDZjN4Q0s5SlNrY3VNZmZJSlJxRmFJN2NqQjZrUG5haHdINUhzT0NlUVJmaXVHZ0dFRTZsX1gtV2ljaGNPeUlfOXRYcXpraGVnaVBiU2xNUXVBcFEtTzQtYmtrT05JbkFMNVZZQklWbmI5NUFKR3NieVhhY2QzWnl1RGc1V0tnTERjdjhCam51R3VJRmtJUnQtV19GcVpIUdIBygFBVV95cUxPQ2taT0VKdHlKOGxKQjhGQW4wZ3MxOUMtYW1zY2hVLW84VV9oV2VCTGxrQ3JsU25lLUxvbnM1dVNJZzFlTDlpd2E2TTNtQ1JpODlsMG4tcWc3UWsyVF9DZmlaTjIxaFd2b3JQNXJmbDYzMklZWHdVb3RRODlyWGVPYk9ub0RYdzgyOEpKMl8wRlY0R2xZM3lDYlVld2hscURtWURNZWo5TzgtYlVaZkl6dzN0a1owczhubGROY3JoRE9ZNE90QXJObUdR?oc=5)
 
 ---
 

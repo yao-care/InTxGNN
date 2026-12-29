@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Minoxidil News
@@ -44,6 +44,86 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 
 ## Related News (50)
 
+### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [TheGrio](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+---
+
+### [SPARSH Hospital Helps 78-Year-Old Woman Manage Uncontrolled Hypertension Through Keyhole Procedure - Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
+
+---
+
+### [Lizzo Details Traction Alopecia, Gets Hair Transplant](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BYUFlHbFZJYVpPRmpGUUIzTXUybWYyTUZDeUVMTzdoVXlGU1JSYlNoYWk2cFRNZ0xsXzhlbFR6Qkh2UHhwdWlsZ09IR0xMYVFONklSVHBnUnAyT3ZSdDJtZ25faFB6el9pTlVncUhQeWlnVmJnTGc2NHBMTlBySF9KY1V3STVOUDU3SEM1NUFWVEgyWC1PS2R0SUFXRUI2NjhvZC1ZVHJISzRMTWpJejk2LVc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BYUFlHbFZJYVpPRmpGUUIzTXUybWYyTUZDeUVMTzdoVXlGU1JSYlNoYWk2cFRNZ0xsXzhlbFR6Qkh2UHhwdWlsZ09IR0xMYVFONklSVHBnUnAyT3ZSdDJtZ25faFB6el9pTlVncUhQeWlnVmJnTGc2NHBMTlBySF9KY1V3STVOUDU3SEM1NUFWVEgyWC1PS2R0SUFXRUI2NjhvZC1ZVHJISzRMTWpJejk2LVc?oc=5)
+
+---
+
+### [Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Essence](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+---
+
+### [La Plata hair loss specialist provides free wigs to those in need - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+---
+
+### [How this Georgia salon is restoring confidence through hair loss - The Atlanta Journal](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+---
+
+### [Longford teen’s heartwarming gesture for children experiencing hair loss - Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
+
+### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+---
+
 ### [Integrative Management of Persistent Isolated Systolic Hypertension With Multiple Comorbidities Using Guideline-Directed Pharmacotherapy and Individualized Homeopathy: A Case Report](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYkR6YjQ4SUFXbzhoNkRmSUNSR2J5bldCbTRlYW4zd0ZweXJYX2h6WkRzM2pqM1libHExYlExdUFqXzhqWUNZS0xOM2pFUlI1OEp5a0l2MmRyOUsyTnJEU0RjUEEwWHNrR2ZWWU9iSXJyR1NWYi1LMUdrU01DSHZPeDZwV2Y5WTBJMTJ5bEdWMjBuOWE3WTFBclZtalhWaVZhVV9uczl2LWpobU1WdWpwYXM0WXBvSFc1Ri1VZTlxVzJ6N0dCOGxxOURRWjVEXy14SWVaVzU1LXp4SDVKdDc5LVFvRXNvNGtWcV9LRzJEcW8xMVZsYmFYa1g3R0Nrb3Z1VFkyalZ2d0tqRlFQWWhRRUhCNHY2UFg2SzZyajY2YmJfX1VxdDNnUjFoT0VtTVA5ZnIwNy1iNUdHUg?oc=5)
 
 2026-12-28 <span class="news-indication-tag">hypertension</span>
@@ -61,6 +141,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYk
 <span class="news-basis">Link: “hair loss” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
+
+### [Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [BuzzFeed](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
 
 ---
 
@@ -194,6 +284,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hM
 
 ---
 
+### [Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
+
+---
+
 ### [PolyU study reveals molecular mechanism of hypertension-induced retinal degeneration and identifies endothelin-2 as therapeutic target to prevent vision loss](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QNmtmc05ocmNwUmdoQnc1NUJnbno1UFZ5VWhJMnlEaWZrTE5fMDhNMWE3bFV6eHUxY2I1d09takE1c3gtcnZiTnp6MkxRTG0wWDBoMk05aVRRSFo2?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span>
@@ -241,6 +341,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “baldness” → original (approved) indication</span>
 
 Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
+### [Can an AI-Designed Drug Cure Baldness? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHN6a3Y1UHpITVJ1MVdEWU93azJudFdZSnBJQjNMWHhaQzBFVEhtUkFJQUxVSGpMRmdkVFpFRVZjdzhJdjYyWTNfRUJ6ZTFjUUlWMVBWRUpjbC1mYWxzMGN3ZTVmRl9vLU42cGpialdjdk9tRUZoem1tRDZGaTU4VnZySWhoRUljWXpzcFB1V2RSYmw4SmtCQmY0Q19TLTJCbVlYOVZhYw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHN6a3Y1UHpITVJ1MVdEWU93azJudFdZSnBJQjNMWHhaQzBFVEhtUkFJQUxVSGpMRmdkVFpFRVZjdzhJdjYyWTNfRUJ6ZTFjUUlWMVBWRUpjbC1mYWxzMGN3ZTVmRl9vLU42cGpialdjdk9tRUZoem1tRDZGaTU4VnZySWhoRUljWXpzcFB1V2RSYmw4SmtCQmY0Q19TLTJCbVlYOVZhYw?oc=5)
 
 ---
 
@@ -431,116 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSkVDWHlJbjQxTDIwbWhzeVhwaVVic0VCbk91bVl6djdwRVl3b1RlZWcwbDgxQTVRSzhNWl96STNSc1g4dk5XVWVDNTBxNmQzZFpjamlLMGVLMUxreWY4?oc=5)
-
----
-
-### [Nektar Launches Pivotal Phase 3 Trial of Rezpegaldesleukin in Severe Alopecia Areata - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXMwdWlpbnkyOWtsS2ZsZW5pRUdMbHpOcEt4cFFuamw3Qy1IcnRWRmZ1ZFpTZDBERHQ2TlNmQmJRck1VS1pjZklrRXpaeDVuTWpXWktUd0MwS0RQVklOdzMxODktNERpdVFEVXBnME8zVGtkUTZTaElOdXp1dFl4UmxYdkdSRnNMYXNLM3M1NUFrUQ?oc=5)
-
----
-
-### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
-
----
-
-### [Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
-
----
-
-### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
----
-
-### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
----
-
-### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
----
-
-### [Nektar Therapeutics Announces Start Of Phase 3 Zenith Aa Study Evaluating Rezpegaldesleukin In Severe-To-Very-Severe Alopecia Areata](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → original (approved) indication</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
-
----
-
-### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
----
-
-### [Reduced sun exposure in winter increases vitamin D deficiency risk: Doctor shares warning signs and steps to take | Health - Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">vitamin D deficiency</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmpGNW1FUDdTTFhVRDAtQlJNNlVPSnNhb3djRXJ3TTE0alJrdUpXbW94MXJzVTA0bGI0dFRjdng5M3pSVVVuTXQ4SjFPLWYtbk85NHRjWi02NXFxaDlKaVc0dHRTVFVQVHN0VF9VRWpHNTRnbkFSSDF2VGdqdW1tSVNPbmNVdDJMRDhmdVJ4ZVN6Wks2bTMwYzhsOXZwWGdTZGJzbWZGel9Da0lING9WV01aWklrV1NQSnBnMkpTQm1LbUhkbFRobGp3M2pKb0YxYnR3d2pkOG9MWUVWZ3o3VVE5c3pxbkNmWEV5SlUtNFlRYzRrQXdaUTRBN2ZBUnRBQjVDTmpXNE4xS21oSkHSAZMCQVVfeXFMTVR0blJCWS05QmZFbnRZT2VxTDRsVm1sdkJ4TzVTM256X29aTkpmeWhQTWVPSTFZT2wtbUJ2Z1hseU4tWF9DYnVrWl9LeG4wWlNiWUFQcFVxWG41YXoycnluV05ROC1LQUVjbldaeGxKY3lFa0NoSjdwdFhiN2k3Y3hMYVF2YS15LTJuTzU4XzR3YXNXOTc4d0xBbWFySzFvbEpPWVNVNHZsYkx2bm9Va3B5aDdNVE0wcXVFTmFEcHlFOVlBOHZtd0pUVEhndGt0MFMzR3dCYXFzMXU5dmY4ekxtSVg4QjRiYVpraE9JU3NVV3J5dTBSWkVZZVlmekhIaVNEX1FoZm5qem9NSWxqcl9OUE0?oc=5)
-
----
-
-### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
-
-2026-12-22 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → original (approved) indication</span>
-
-Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
-
----
-
-### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
 
 ---
 

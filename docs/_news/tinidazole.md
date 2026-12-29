@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Tinidazole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+---
 
 ### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdS
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
----
-
-### [HP: CUHP holds HIV awareness programme, highlights mental health and well-being - United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
 
 ---
 

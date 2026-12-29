@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Sulfasalazine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 </div>
 
 ## Related News (50)
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOO
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Vet Candy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR0czA0UEREaFhFd0VtQWpMakJJTW5VbnBiUy1BVUVDZVhNaHZMb0RUYzhuNDRVVThUWWI4cDZGLUFOR1lWbVVJYlBFV09TV2czOXN2YXIwRFdGX01oZ0U4SXotMTJhWDYwTmJIXzlWVElTZ3FGYkltQllzR3RVYTRWcVpCcktJVmpOWnFDSi00Tm9TZXNZOVJiSVBxWHhvVnV0UHh0V0MxcDFXbVd4TE1OaHN5THI1c2VlNEh6cHhXWlU?oc=5)
-
----
-
-### [Turmeric supplements have little to no effect on knee pain or function, a major new review has found - The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWZmZ2hYTXdCUmRMQjRjN1c5eXBEY1BFb2d6VW4tVjZxYVRQa0tPakVtaGVFUGJTU0JsU3FLNHhmN3psU1p3ZEhJMjI5N1E1V3pVVF9qRUdVZi0xNmxNQWJzVFZBU1lSNDhPV09neUNMaWw2U2JHM1JCZVVTNHBVY01ERWJjdFVWa255cFkyeU9BV2tNREZGcEpVbGNqU1F2YWlQZUJUdENaTjZiR0Z2R01Ob09uZzdrU3FodlNxUG1PNXhWOElZV1M0ejhsbTg?oc=5)
 
 ---
 

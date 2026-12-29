@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bosentan News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
+
+### [SPARSH Hospital Helps 78-Year-Old Woman Manage Uncontrolled Hypertension Through Keyhole Procedure - Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
+
+---
 
 ### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
 
@@ -519,26 +539,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0RUSE
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [NTNU](https://news.google.com/rss/articles/CBMimAJBVV95cUxNYTRtWFdrYzVCOEVMT1VHZmtuRzdFbWd1b0M3UHpaUjBkWkZvMzVxdmlmeDBDUnp2MWVING1pQTdjT1g1dmRoTVFoZHdPVVVOeVpQYXFYX3R0RWdvak9NVVJsRTVkVmpyQklIaUpNd21leWRSaF90VDhKWGJGYXhkZVNPSmVBNkRfUi1mSUp5S1lhRTIyY0xXa1JiSUExNHlOOHZPM1JqWnVDRkt1dWRGbzctNktwSV9QYlU5TlF2WGhxSFlLaXJERjYzSUhJVHVMTnRpYmYwSmxKcmM3QmtNVDdhTXFua2htODItRzkzdkxJQk51V08xOWF4ajJDWW9VSnI1NUpmOGRBTTItQ0ZNeGJVRVNKWUxD?oc=5)
-
----
-
-### [How to reduce joint pain in cold weather](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
-
-2026-12-20 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi1kdGczOG1pajhqUVpQODU1cnYwdy1Jb1Y0YmQ1WVpGUkRoX1BFSEcxeTJ0R0dJVjBmLWNnSTdWRlE5Tnk2a2RyTXV3QkY3RUd6NjlJWUUtbWo5d2xfdl9KNUF3NXZXYUo0ZEcxZFA2RHRkVFFQMjNBdFZHOEN4cGd5ZEJuUkJRelZsUXY?oc=5)
-
----
-
-### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
 
 ---
 

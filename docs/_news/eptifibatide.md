@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eptifibatide. 10 predicted indications."
 permalink: /news/eptifibatide/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Eptifibatide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Eptifibatide with the latest
 </div>
 
 ## Related News (50)
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNz
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9CemtjMWgyenJqWGxVQ3FoNWRHak9ubHJQeDhweUlvamxKU3k3RXFyVmtLUHp5bFRidGxUV2VmcndlYnpKMHNLNEwwaUJhaFQ0ZC1mazRXN1RxRG5pX21GR3E0RFFIdmdLQ280?oc=5)
-
----
-
-### [CAMK1D Drives Metastatic Traits in Triple-Negative Breast Cancer Models](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0w0MkZ1TEYzRU0xbEVyVmNxTWt4emg0X1ZkMzl5Q0FUbEJUYWdyWmZmUXl5YWN3NlB6anpyMEJDcU1GTG4yN3JzbWZqMzE4c2Fyd2lvcUFYTDNhUUh3R3RydkgzSktxcmlCbjgwNGctaENKMkFhV2I0QXROZDFoUHctRGZkT3FSQi1vYmlKQjJyVGhXM21qUldQNEE?oc=5)
 
 ---
 

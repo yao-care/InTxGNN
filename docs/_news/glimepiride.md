@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Glimepiride News
@@ -45,9 +45,9 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ### [ADA 2027 Standards of Care Expand CGM Use, Updates Cardiovascular and Kidney Guidance - Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
 
-2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
 
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
 

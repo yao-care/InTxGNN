@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (27)
+
+### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+---
+
+### [Patient with labored breathing and possible anaphylaxis en route to hospital Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+---
+
+### [Child suffering anaphylaxis at 80th Drive and Chevy Chase, Queens NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTNvZnQ5OGdWX3lGOVlmbExmQUdzRGxMY1pFTVZRaEZMOHpvMGZwcE0xR0VRLVJzcl9WbTJXUzlWTzBteENDMHdjVkpCNDdsRFEwd1g5QzVGaVNrU0tvbTNkNjNpVkhaMmpYMkduRDc3aVZkVnlGS090dmtRUUE3bzJqQW96OHdDR0kwbjRHZEdjVGpCemU2TGNzVFR6T3dVNG9lR05xbVVTWkppVURfYkFtSVVVa01Qd19IWTdfSE9tUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTNvZnQ5OGdWX3lGOVlmbExmQUdzRGxMY1pFTVZRaEZMOHpvMGZwcE0xR0VRLVJzcl9WbTJXUzlWTzBteENDMHdjVkpCNDdsRFEwd1g5QzVGaVNrU0tvbTNkNjNpVkhaMmpYMkduRDc3aVZkVnlGS090dmtRUUE3bzJqQW96OHdDR0kwbjRHZEdjVGpCemU2TGNzVFR6T3dVNG9lR05xbVVTWkppVURfYkFtSVVVa01Qd19IWTdfSE9tUQ?oc=5)
+
+---
+
+### [Bee sting during a combat mission caused anaphylactic shock: military serviceman's parents sue for 15 million after being granted 2 million - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
+
+---
+
+### [Korea to expand EMTs’ authority to administer epinephrine for anaphylaxis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Epinephrine</span> <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
 
 ### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
 

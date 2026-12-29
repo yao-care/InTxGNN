@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dolutegravir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 </div>
 
 ## Related News (50)
+
+### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+---
 
 ### [Dolutegravir Preferred After First-Line HIV Therapy Fails](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3NyZlJzZDlIZ0VFWmZqdXNvRFl2TG93ZmJVbUtvdlA5Qjhldk4xbG4tWFdTbGExVkk1Y0x2eHFZdXY1Zzh6ZW1JWnA2NUZzQVpMR2ZxVlVSM0hzM2ZGZDY3MFMyVUNaVjNTdU9EM0tJUU1tdnpINEVIMGVIaEZVNVBKWS1LeVZ2a0toVE1mMUp6Ry1nUm1YNkNXVVJQT0NLTkZDSWlOOG0?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
----
-
-### [HP: CUHP holds HIV awareness programme, highlights mental health and well-being - United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
 
 ---
 

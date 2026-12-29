@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Celecoxib. 7 predicted indications."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Celecoxib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Celecoxib?">
-<strong>Celecoxib</strong> currently has <strong>34 news articles</strong>, with 7 predicted indications.
+<strong>Celecoxib</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Celecoxib with the latest he
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (37)
+
+### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
 
 ### [Virtual Reality Improves Illness Perception in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
 
@@ -61,6 +71,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS
 
 ---
 
+### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
+
+---
+
 ### [Autoimmune Rheumatic Diseases After COVID-19 Nearly Twice as Common](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -68,6 +88,16 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9GaVhVS
 <span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQR293UmdvQU1yNHp0Wm9CUk1tSVp5UlpnVmh3UVp5anpZUjcyMDB0YjN6cmoxRnJEOHRiRkg4M0VhUS1obzliQmY1TEdSaHMteFdxbkZpNTVYLVltQTV3VGRUMDVwLXFMUkEweUFNaElTVVBIN0QxZ29pRHVxSlV2V1dKZWxqNWNva0pyLXNHa2h6MDJ0RTNnUWlveHB1dFcyS1oyakswQ0JnT3YxOFZIZWpfdw?oc=5)
+
+---
+
+### [Recurrent Prosthetic Aortic Valve Dehiscence and Suspected Inflammatory Aortopathy in Longstanding Ankylosing Spondylitis: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
 
 ---
 

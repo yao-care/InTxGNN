@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's (Parkinson disease). 17 articles, 8 related drugs."
+description: "Health news about parkinson's (Parkinson disease). 18 articles, 8 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's (Parkinson disease)?">
-<strong>parkinson's (Parkinson disease)</strong> currently has <strong>17 news articles</strong> and 8 related drugs.
+<strong>parkinson's (Parkinson disease)</strong> currently has <strong>18 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “parkinson's” and lis
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Human iPSC-Derived Tissue-Engineered Nigrostriatal Pathway for Chronic Restoration of Dopaminergic Axon Tracts in a Rat Parkinson's Model (Adv. Healthcare Mater. 48/2026) - John Wiley & Sons](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocFRIYkJnb3RzaENiN3c1UVZuSUl4MEdDTW5KZVBvRDBRQ3VtWHdacThYc3pOVDk4SXByeFNLVDlTTHlrVDE3S1BQdE5KeFpSS1BUWGJpM192WDFsV0R5SGJIOGFkVkhyY29ydmRzNTZaVnVqb1E?oc=5)
+
+2026-12-28
+
+Source: [John Wiley & Sons](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocFRIYkJnb3RzaENiN3c1UVZuSUl4MEdDTW5KZVBvRDBRQ3VtWHdacThYc3pOVDk4SXByeFNLVDlTTHlrVDE3S1BQdE5KeFpSS1BUWGJpM192WDFsV0R5SGJIOGFkVkhyY29ydmRzNTZaVnVqb1E?oc=5)
+
+---
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 

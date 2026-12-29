@@ -3,9 +3,9 @@ layout: default
 title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung infection (pneumonia). 27 articles, 8 related drugs."
+description: "Health news about lung infection (pneumonia). 28 articles, 8 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # lung infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
-<strong>lung infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 8 related drugs.
+<strong>lung infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,13 +44,21 @@ This page brings together the latest health news about “lung infection” and 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
 
 2026-12-26
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
+
+---
+
+### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+2026-12-25
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
 ---
 

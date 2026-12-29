@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methdilazine. 1 predicted indications."
 permalink: /news/methdilazine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Methdilazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Methdilazine?">
-<strong>Methdilazine</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
+<strong>Methdilazine</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Methdilazine with the latest
 <p><a href="{{ '/drugs/methdilazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Man short of breath with recent angioedema at home, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ29ZTHdTM1RjV1pzR1dlTTdPN0JENEc2ZWp6UXgzS1FseTYyZ3Z3VWktR3pnLXBCcXFaR1l5dm1hbGFTYXVmdFI5YmFQUzNYTVQtWWpwMWFxWGFrRTFjYjk0SEVpY0w4YmF2aXA0OWNJSEFHWDVLLXZ1Nl9LajFQN1NrT1JvTnBGU1phZy1PZWhMVTZaZFFBMVoxcWxURmEyYmlxdnByOGlFZWYtaFM3OEpVLXhMSjNhRkRqVA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ29ZTHdTM1RjV1pzR1dlTTdPN0JENEc2ZWp6UXgzS1FseTYyZ3Z3VWktR3pnLXBCcXFaR1l5dm1hbGFTYXVmdFI5YmFQUzNYTVQtWWpwMWFxWGFrRTFjYjk0SEVpY0w4YmF2aXA0OWNJSEFHWDVLLXZ1Nl9LajFQN1NrT1JvTnBGU1phZy1PZWhMVTZaZFFBMVoxcWxURmEyYmlxdnByOGlFZWYtaFM3OEpVLXhMSjNhRkRqVA?oc=5)
+
+---
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 

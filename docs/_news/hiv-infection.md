@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about AIDS (HIV infection). 50 articles, 11 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # AIDS (HIV infection) News
@@ -40,6 +40,14 @@ This page brings together the latest health news about “AIDS” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+2026-12-28
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+---
 
 ### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
@@ -430,14 +438,6 @@ Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF
 2026-12-04
 
 Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
----
-
-### [Assam Rifles holds HIV awareness drive - Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
-
-2026-12-03
-
-Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
 
 ---
 

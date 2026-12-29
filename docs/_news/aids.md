@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # aids News
@@ -48,6 +48,14 @@ This page brings together the latest health news about “aids” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+2026-12-28
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
+
+---
 
 ### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
@@ -438,14 +446,6 @@ Source: [Medical Buyer](https://news.google.com/rss/articles/CBMijAFBVV95cUxPajF
 2026-12-03
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVmFtYjNPV2JuaTBGV2VoT1lZZzM1dzNSNHU4Z25PMVBqTVhlZWZ6Nk1rNDFZNWQzWmh5Zzhmd3Q0WXB5cVVSNjAzekNidHBWMDdQbUJLeWJyaUFzanE0bS1pV3I3VnAtQ0NhbFVBMm1sdkM3TGo1eXlwVWhRZUVLU0Ryenp3eUFMR0dCbWo0bm5JeHIza0ZKejFPaU9LdDJib0x0TERPMXg4RHhhb3BtZlV3Z0Vtdk9obGc0bElHSXpTT2lkUmVXVk91X0x1U2U1bWfSAdcBQVVfeXFMTVg4VGFtOFpvNmRubmZKeWV3T3ViUnRXTnNqaHBEYWhnTDFPbGZsUW1YTU5mQnlRUXdGTUU5NVphQkc5dVFmcnFwaWdNMDdwZ3RVNWItNktLd2dkZ3VMQVhOQzVIYTFBaXVfdUw3bW9acXdzX1F2NXZOZU1FTWZKX0Z3aW5YNGpnajNqM1RMb1hYTTJnOHl4dUQyX0RicGdORFBFd0F6MHlIQ1BlT09MMXFYMFpSem9UN3J6VUc0aXZ1M3g2NTJDMC1BejI5ZnI1U2JjOXdRLTQ?oc=5)
-
----
-
-### [HIV/AIDS awareness programme held : 03rd dec26](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBb0ozTUUwMndybVZrYkZrWWFxQzRaM2YwSko2V1JudkF4LXpsRFNLT25ETjR3RExTTk5jdWN3bkg3ME5ScmFIdkpMb3U3ZFpqNW9mT3RRX3dCdTdIU3VJ?oc=5)
-
-2026-12-03
-
-Source: [E-Pao.net](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBb0ozTUUwMndybVZrYkZrWWFxQzRaM2YwSko2V1JudkF4LXpsRFNLT25ETjR3RExTTk5jdWN3bkg3ME5ScmFIdkpMb3U3ZFpqNW9mT3RRX3dCdTdIU3VJ?oc=5)
 
 ---
 

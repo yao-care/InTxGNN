@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 33 articles, 3 related drugs."
+description: "Health news about atopic dermatitis (eczema). 34 articles, 3 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>33 news articles</strong> and 3 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>34 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Can Tobacco Smoke Residue Enter Your Body Through the Skin? Study](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
+
+2026-12-28
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
+
+---
 
 ### [Tobacco Smoke Residue Can Enter Through the Skin](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjFWY0dOT1BqblpnamhidXllbmlwd0lRYnJZRXJRM2FMejQ2NmUtRllUR2dpcWxNNEp6VXN0cUx0MnlEc3RjR0hZckRpdV92UDJtZkRnbGlmQ1ZSZWJXREhXWXYtaWN0R3U5MjVvUjZuRDBYb0kyd1RUYXFPZktjczhNbWFmR1Y2RTNzV1B3NXZmbmd2X0NlNNIBngFBVV95cUxNSTdqeG0xZzl1NFo3bHo1TjBUQ1FqZTVnTFlFT2tRYWNTRV9lakJocVRqbmJwOVR1Sl9hRFdrUVpOcUgwZzE4ZUJFMEZma1p6dHNCaGlpVUUzYzU3UlNZZFAyQlMzUXZGM3RqNUxUUTFzMkxWTklDYW1BZ21lY2Z5TmJyV0RmQy1sYnVEc1p0TlVKaGYxa2o3WHZYZmpIUQ?oc=5)
 
