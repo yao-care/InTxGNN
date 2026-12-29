@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Pembrolizumab News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 </div>
 
 ## Related News (50)
+
+### [$60 Blood Test Detected 93% of Stage 2 to 4 Lung Cancers but Left Stage 1 Unanswered - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
+
+---
 
 ### [Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer - BioPharma APAC](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2loM2RZaWRfbkJoMWl6a3AtRUNydER5THh0a1VKNzNpWEtKNEpTcGNvVVNZY2JGRGh3Q1NHRnQ5cnFyMDh0Y0ttRHZQY2xIQjA0aHNaTUY2a1ZaNC1wSDQtd282a0tRbFdKRDdyb3BmQVZZdS1qYmdXRGIxTGpZRlBnTmg2QloyU1NfQ0h1Vi04c1c0b0xuYVZVWHBWWnB3akNEYjk2ZWlGMEtEem8zeGhGY1hJbFNQY1psNExvN0JEdG8?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3el
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RXZ5VmJHWnBoa1Q1cDRyVlZpSTFwZnVfT1dVT1NSeU9IM25yYmQxUHBSMTVRT2l2ZjN1ci12OGMtYlA0SGtaMU9jc0pDWU52anZIaVdEYTVEZXVKYVRreDE0c1AxUQ?oc=5)
-
----
-
-### [Lauren Kriger Groner: Presenting Lung Cancer Screening Research at the 2026 D&I Conference](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeEpvOGJXaEc1dGYzcm5tNTdCeHpDbi1FU1RRVE5GbWlqZ2pLY1N2WEM2TGcwdTFSS2pvZEVacWhEZURaZnVaZlFna2pMMmxwODVEZXhRemw0NlN1bnJnd3B4Ujh0ZjNqVzZxSkdoRzdCWld6?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeEpvOGJXaEc1dGYzcm5tNTdCeHpDbi1FU1RRVE5GbWlqZ2pLY1N2WEM2TGcwdTFSS2pvZEVacWhEZURaZnVaZlFna2pMMmxwODVEZXhRemw0NlN1bnJnd3B4Ujh0ZjNqVzZxSkdoRzdCWld6?oc=5)
 
 ---
 

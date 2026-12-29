@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bowel cancer (colonic neoplasm) News"
+title: "colon cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel cancer (colonic neoplasm). 50 articles, 8 related drugs."
+description: "Health news about colon cancer (colonic neoplasm). 50 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-29
 ---
 
-# bowel cancer (colonic neoplasm) News
+# colon cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bowel cancer (colonic neoplasm)?">
-<strong>bowel cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about colon cancer (colonic neoplasm)?">
+<strong>colon cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bowel cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colon cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,22 @@ This page brings together the latest health news about “bowel cancer” and li
 </div>
 
 ## Related News (50)
+
+### [Colon cancer is not just an ageing disease: Why younger adults should be aware of the warning signs - The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzByME1lYkxsdzZPNWNhbDB5S3puNllZR194b2pMZGZ2Sy1XYVlqSlFXM1ZMMFJWS19IdkRBTU8yNHVhVVBCN0xUOFA5b1I3LTdYVkYtLTMtYzAxRWZXT3JVS3VYajN2NF9RRzFoNVdIYmhXZTNGc0ZVSWxuMGQwVWQwTVlpdThWS2JaaVE5eFpKWXc1RnJYYTgtTjJLWDFtUlp6RGh4RGlKZ0VOUlZjN284X1lPWkV4ZDFCdkJkMjlGeE1WMFNFUmszWHNicGJ0MTVhWHJ2Zlo1YlhWVU1MQdIB6AFBVV95cUxPWk96TENDazk0VmFxZTZNWjhQN1FTUFY4ZG92WVh5V3Vva2g0TGZ0cU9VMVlzNWtNN2lfeUhLVVJNX25VYjJNLWRkczI4OWx0cndPSTlfZ2JUMmEyZlI0NVRFb1FQeFZwRF9wWjJ6bjlQT2ljWGNFLVVUTDUzdlhsam1vcGh6Q1J0azFISUpmVXdZb3JNSzNzTUVoQ2ZrU1lvaXh2WEl2NXhqWWdHUVpiempuUDU2ZnR6OFY2YTh4bFp0Um9qdWZYNDF0aG5MbXBPVVdPZUdpZ3Jyd1pBTFlmakM0SVJRNl9H?oc=5)
+
+2026-12-29
+
+Source: [The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzByME1lYkxsdzZPNWNhbDB5S3puNllZR194b2pMZGZ2Sy1XYVlqSlFXM1ZMMFJWS19IdkRBTU8yNHVhVVBCN0xUOFA5b1I3LTdYVkYtLTMtYzAxRWZXT3JVS3VYajN2NF9RRzFoNVdIYmhXZTNGc0ZVSWxuMGQwVWQwTVlpdThWS2JaaVE5eFpKWXc1RnJYYTgtTjJLWDFtUlp6RGh4RGlKZ0VOUlZjN284X1lPWkV4ZDFCdkJkMjlGeE1WMFNFUmszWHNicGJ0MTVhWHJ2Zlo1YlhWVU1MQdIB6AFBVV95cUxPWk96TENDazk0VmFxZTZNWjhQN1FTUFY4ZG92WVh5V3Vva2g0TGZ0cU9VMVlzNWtNN2lfeUhLVVJNX25VYjJNLWRkczI4OWx0cndPSTlfZ2JUMmEyZlI0NVRFb1FQeFZwRF9wWjJ6bjlQT2ljWGNFLVVUTDUzdlhsam1vcGh6Q1J0azFISUpmVXdZb3JNSzNzTUVoQ2ZrU1lvaXh2WEl2NXhqWWdHUVpiempuUDU2ZnR6OFY2YTh4bFp0Um9qdWZYNDF0aG5MbXBPVVdPZUdpZ3Jyd1pBTFlmakM0SVJRNl9H?oc=5)
+
+---
+
+### [Colorectal cancer patients with more of these gut bacteria tended to live longer](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
+
+2026-12-28
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
+
+---
 
 ### [Bowel Cancer: The ‘normal’ symptom hiding Monique’s deadly disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRPTzlEbVVaZzBFV2xSbzNvWG5qcl95UGpDdnR6Vm5yaXlfUi1tMHN1eHM1TTZGX0Z3clpxdGtHYXI3VVRjY1FyQzFaa3NldFBadGpVZlhKMHVfSXpQYW96SmNXYkRscGtFZUljN1BleFczWC1JLWRDcmI4WEFfNjVfYjNyd1J4T2ZDSHVQMmZzTlVYbS1IcXU4b0lQSU92dVBLaElsaWFOYVpiQVYxaUV5eXNTb19NcDhndjZ6QQ?oc=5)
 
@@ -427,22 +443,6 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZX
 2026-12-06
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNSFVzb0I5MEVzX2g2UUgybnRpVDhuejFnUWpGSFlkcHJ5UHRPNFNMdGtMWW9IM2plQTdPUUFLNFNHVkZsdU5DV3UxOXpZR29lTE9lVzFlUmhxdS1aU3MyZ0ZURlpwS1RZWHoxTHZEbkozeVd6bEZBSjYwUlRzY1Y1MUJBOVdyRjJLd19wRzBfaVU0XzBLTC1ueExlaGRtRFUtd0R0Y1dnTlZ2T2w3cktJdkllNWZTNUZrUkR6NjdaMVBXV2NUSzIwNWJEcGMzOVk0WVRUUW9nc05wNi10N0NnN2E3UlNySXdDNmFEV2phWDBSelFGMjJac2p6UzE1cTN2TktRNDlvVzNaN0dMRjJXSUdkVmUwM2dTU3hiZFlR?oc=5)
-
----
-
-### [The Colon Cancer Symptom You Should Never Ignore – and Why it’s so Often Misdiagnosed - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
-
-2026-12-05
-
-Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3hqa1NSVExXemVkYXB1Z0xWOVZBWDgySDRxQUNLRGdXSzJyRXExRUxHWDc0a1lac0pCTkFxMHFNempZWmFFX21qQmxaNUxlTy1NallSbXN4dXlaREZTejZwTzFEaUZLZzFOS3FrWWRQVnloSkxLY3BjWGdQTmNrQg?oc=5)
-
----
-
-### [Second cancer risk for bowel cancer survivors - Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
-
-2026-12-04
-
-Source: [Flinders University](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1XY1FGOWJkWFl2aklzSGNlTXZ5WEJadTRsZXpfdnF5Rkh2b0pMaXdUZlJKU3dMUlJ2NnhDc1F0ZS1XMmlnRW1JR1VRMEY3Y2xTdGZxelAwb2tyeXNmUVV1bHdaaVo2Q2l0RmwyZHVtdUp2MU5Td1M2YWlOSDV2al9rVWlFbVlCNzR2YkYtQ0ZiQ3dqQlE?oc=5)
 
 ---
 

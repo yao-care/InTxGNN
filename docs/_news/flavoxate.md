@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 
 ## Related News (50)
 
+### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+---
+
 ### [Aunt Sevvy, do Adventists believe in ADHD? - Adventist Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUFkzYmdwT0JSTzllNkJvQWNDM3J6MVlJLXdmMGdhRTlUZGRhMWJZS3JwMUl0Z0JMd2xUcTdoSGJiUF8xTDg4TzYyeUZsd2M3QW9waXczWjJrWjNNX3NxcDgwWW84MVZNT0ZMUTVsRTE0MGpK?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pVa0hpczJjOHRYdThDV2RSUjhHRFkxdkNUb3djLWl4T0QzYThmU24xQlJVV0M0eUNNUE5rUzFjeUlaSlc5UWVCeXFLTEYwc2l5elV1clBhYnFXaTRPb1pKelZoNTAxMjd3YURpc3BUczZjVXlwNW5obFNHRURFRDdOT1dBYkNlTGw1bFJLVjNLcFZIcHFaUjB2NFBGczIw?oc=5)
-
----
-
-### [Nicky Hilton reveals ADHD diagnosis amid lobster salad scandal - Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
 
 ---
 

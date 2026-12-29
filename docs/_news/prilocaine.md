@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Meet baby Caleb. His parents were told he would not survive before they even met him—now they just want to watch a film together in matching Christmas pyjamas ❤️‍🩹
 
@@ -303,16 +303,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxOO
 <span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Comparative efficacy of Budesonide and Fexofenadine in seasonal allergic rhinitis: a randomized clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
-
-2026-11-29 <span class="news-drug-tag">Budesonide</span> <span class="news-drug-tag">Fexofenadine</span> <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN3V4ZGRHWFVPWjFFbjVRU0c0aHdqd3JIM0drblJDYlQ0bW44eXNENVJyNzNjcmtzeTJycUxhWFhLcGNWYzk5WWRDdFRPN2xuM2o0NnlpaHhaNUQxQjF3?oc=5)
 
 ---
 

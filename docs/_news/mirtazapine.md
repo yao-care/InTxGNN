@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 
 ## Related News (50)
 
+### [13 standout health stories in 2026, from curing diabetes to mapping clitoral nerves - Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+---
+
+### [Study links very high long-term use of some allergy and bladder medicines to a 65% higher AFib risk - Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
+
 ### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -514,26 +534,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFN
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiggNBVV95cUxPNHdLTlV6cVR0RVVIYlZodGlvcWdXYmh6QU9uenVEQ0cwY1N6Z0tQT2NjZlhrS2JjQTlhX19lUEs3Nk9xbEN1SFVYb192Y3VWSUFISEQ4ZWQ3bDVia1NEaUYtcFQtWS1WYU5HQUg0TUtKMmxKTlVHZ2V4cTRfaVBPV2JLdDFVaFpvVnVrdlljMzh6ODFvQk44RkdOemsxaVlWcGFxOE1ick96TENSZlFUZ3BXbEJtbjJJd2hsZlpBd1preFMxSzlhOVYzTnFiM2Rka081NWJoWlJFVWp4Vmo4UC1RRGIyT1RJdGFWZklSVnktcnlLUVpEdWFqaTBlOUFFOG1XbXpMQk5XRThKZFdoRjhraWtWM1IyZ3lzVXFIQzBzNEdva1ZIaTQzdWh2dDdFSjVwQWpfZWozbVlobklTYlQtcnF4Znh5MWstZ2xRZ2xIVjE3WE9MeVhDN0xPN290cldUWGoxYVRVSWxsa242d0s0MmpqaWhSeWVDT1hyMHQxZ9IBhwNBVV95cUxPSVczajRfb21FOW9fYWlZQ1pQTHBCZnNrS2lVcVY3UFZtMDM5QWZGMm1RQWFPNU9mYWJvb0g1dWp4RWVLNXNVYzdKdk01N21JOWpIamlSZDBEOG9KcGFwSzlwa3lLMGc5eHhRTGhNbDVqcW90VDVXdHBFX0RtUTJQXzNSdGtMYWZRc3BMNFJIX0QyMUs1QjA1dW5DR0psQ184Y0VGdzdFMUZpQndYMjB1X1gxdzNfQ2FKMWxmWnhTS3JPWThFaERaRXh2SUVocVRYSGh2M0xEeFFoY2RGekptWnBSLUdEN19JcEw1WmhVOWYzNnlNb3lfcE4zLW11VzVhLUxPZ3JiOFFtSjNoeFhHanprQXNOTjNnLTQ1VmJuZmsyVHVQUEhGUktrUTdvdkNCb1NtSlF5MFZVRkx3RkdBWmNOQmJSYk96MVZWcUdILW9RNjRhbS1yZEtYMXh6LXdPaDZhbWNwcGtLRmpxTnQtYzFiU2o0bHVtSVpDd1dTLTMzdnA4b18w?oc=5)
-
----
-
-### [85% of therapy clients still prefer a human therapist, yet almost half of AI users find chatbots easier to open up to](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Issuewire.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1NhMEhCMUNVd182Rm1mX0R2cDBKckJKZXB6Y0kzXzgxbkVTRXZza2xEcFMtMXMta3BuWm1iaHA2ejRXZGFRaXJHY0ZVZDBTWXd2NlZ5UXBCdjF2bmtENDhLYndrdTNLeVVFRHV1MjJpeHpKVFNzdG9uazBWTm5kNTBaYl9ReGhSNTRGemV0UlNNaWJVMmtQbl9aTWhlSElSZFhIRGxVVV9HRm9lS01rcFhfY3c0Ukc3LWRUWkdlNHc2MjVKUnJwSkwxaGtPM3kxWHRoZFRaM0JFRVVfdDM2bXFIWnljaFVSSzZNcEtIYw?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

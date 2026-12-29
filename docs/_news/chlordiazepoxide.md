@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 
 ## Related News (50)
 
+### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">duodenal ulcer</span>
+
+<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
+
+---
+
 ### [Fitness Trackers Can Help Build Healthy Habits, but They May Also Trigger Guilt and Anxiety in Some Users - Discover Magazine](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVJSZDU5a2ZXTmlSVksxUGlqQWpSUUJyc214anYwb21TbVkzem5EWXpMMGFadXItWUNzclgzU3JDZ2RQVGZka2N0RUJMb2p2U0xUbUo1eGtvbWZRMFJzaTlSRWxBTTB6Y0hlYWxQVURqSk5POHEyR0tZeGJJSUpzUTZSTllIdzFEeXhSQWZVZGlKUzd5UmJyRkNRTVVJSkhtMC1pNDlxN1ktM3JZVXVpeW1VakVMd3d2Ylladk1Zbk03MjY4R3NXS1RLTEphZlJFZXhiZE5SX1Q4VHc?oc=5)
 
 2026-12-28 <span class="news-indication-tag">anxiety</span>
@@ -531,16 +541,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFda
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandxZ1djUXV0bUZ3LW8xVXVUMzFKbkZWTmhMZ3VaQjNXVEV1SDdKWE1BV3FBYlN1R2tEV3FSOHJ1VlEwaXRiS3ZkeGhqcG03aHRHdDlndnZLNnIxRjRTMkFFWU50ektGZjBnWlAwaTRtcFljNUppMFJ1bXpwWENKOW4xN2Q1VE53bnZjMnlUaW9KM0kxeUdUbUZxbGxIaXV6dGNmTWNOZFlYZTJCMlFfMFpmeEFoWmctZkdQMm5WQTNldXQ4MHd0X2JOdUpqUk1ZZlpqa29R0gHcAUFVX3lxTE9DakM4NXJzV0lkS3lVYU5ranVrbnRkQ05fVFVlSTZTZ2kyMVN1c3pILW1qV2MtRHRzdlhCVHZlX2tXc0k3eFkweW43Nk9CUXltN1BvWEdWR0NTRlNFMTFxTTdUR1BDdE5wanhWM0IwWlVDakpOTTQzTHlpVVl0VDlYelBrQS1JbVJxdkMzWU14QVF2NEl3VmRYMUtwazJ5ay02bFd2VC1NRVRjNlNmUzBuN0ZoYXNDV21BTWNNWFdJcThBa2JoaFpWS1Y0RmxuRTlxRzl0S1ZOY0xjOUo?oc=5)
-
----
-
-### [SHELDON RIKLON, M.D.: Managing stress, anxiety during holidays - Pine Bluff Commercial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlFmbEhQcUFRSHZUQmFLaC1ZMUZzSVNZRDZPb3JiYXNIbXpEWHlfelByamVMZTBnUThHN0dwUXdnUUdDTFJMdGZIV3djOS1CRHk5OTZjdFY2eHoyTU12N2lPSmMzZTVEYTVhYS01MnExZ2poTFd4QmNUQk9KVC1pUUtqR3haVEJ6dmV4Nmc2ODAzQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Pine Bluff Commercial](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlFmbEhQcUFRSHZUQmFLaC1ZMUZzSVNZRDZPb3JiYXNIbXpEWHlfelByamVMZTBnUThHN0dwUXdnUUdDTFJMdGZIV3djOS1CRHk5OTZjdFY2eHoyTU12N2lPSmMzZTVEYTVhYS01MnExZ2poTFd4QmNUQk9KVC1pUUtqR3haVEJ6dmV4Nmc2ODAzQQ?oc=5)
 
 ---
 

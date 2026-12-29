@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Amantadine?">
-<strong>Amantadine</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
+<strong>Amantadine</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Amantadine with the latest h
 <p><a href="{{ '/drugs/amantadine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Human iPSC-Derived Tissue-Engineered Nigrostriatal Pathway for Chronic Restoration of Dopaminergic Axon Tracts in a Rat Parkinson's Model (Adv. Healthcare Mater. 48/2026) - John Wiley & Sons](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocFRIYkJnb3RzaENiN3c1UVZuSUl4MEdDTW5KZVBvRDBRQ3VtWHdacThYc3pOVDk4SXByeFNLVDlTTHlrVDE3S1BQdE5KeFpSS1BUWGJpM192WDFsV0R5SGJIOGFkVkhyY29ydmRzNTZaVnVqb1E?oc=5)
 
@@ -235,16 +235,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2Rx
 <span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlUX3pNM2FOZk1RZE1mbm9zUWlLQUFZTTRJelQzbmRYTTgzc3VHZDBfUmZCdGR5S1E5TUpRb1ktbHdTbHJVOE5LOVhJOWZHd05ncWJfdVhIQ2JMUEQ4SHhwU0piWTlQTHJldlBYWUxZZ2swS1R3Uk9uei1sbHlsMDNhM3ctYVpIdWc?oc=5)
-
----
-
-### [Suspected Pediatric Transverse Myelitis Case Managed Without Advanced Imaging in Gaza](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
-
-2026-11-29 <span class="news-indication-tag">myelitis</span>
-
-<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUVzcHpBWC1vUUhzOEFRTl8ybmxJb1V0Z2Y4XzJXNE5BZzR3Y1NNV3RLTERIWnNoYmpVelVvOElsY21FSERZeFlhV3NUVllPVV9IUjhyZDVwX0Q0R1k2NUxoMDhzVXl6ZjhmeHA0bUhXeFE4dlpQdG9UTDAxV0pGYW1XRnJ4RVEwMzZfOTFwRjFpS0JOZ21wZlN3b0FpdU9BOXA5WENqcEotRGhPQkRF?oc=5)
 
 ---
 

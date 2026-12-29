@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Nitrendipine with the latest
 
 ## Related News (50)
 
+### [Renal Denervation for Uncontrolled and Resistant Hypertension: A Comprehensive Review of Contemporary Techniques, Clinical Evidence, and Patient Selection](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+---
+
 ### [SPARSH Hospital Helps 78-Year-Old Woman Manage Uncontrolled Hypertension Through Keyhole Procedure - Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
 
 2026-12-28 <span class="news-indication-tag">hypertension</span>
@@ -524,16 +534,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
-
----
-
-### [Pillbox-Based multicomponent medication adherence intervention for blood pressure control in uncontrolled hypertension: A randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb09kdENLdk8xbkozZkVGVE1WWVMxeG42RUlaT18tdTdCT1NtS1FhOXVneE9zMGtsR21fQnNrSHZzOWtZLVdMVWlCODVxem1ETERrNTlodWtfakNYRVkw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb09kdENLdk8xbkozZkVGVE1WWVMxeG42RUlaT18tdTdCT1NtS1FhOXVneE9zMGtsR21fQnNrSHZzOWtZLVdMVWlCODVxem1ETERrNTlodWtfakNYRVkw?oc=5)
 
 ---
 

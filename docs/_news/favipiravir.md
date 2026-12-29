@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Favipiravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>20 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Flu season yet to peak and could last until Chinese New Year, expert warns - South China Morning Post](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNakZET19DUGNaajRGcHF2ZWxIM0pZM3pVUk9KcFBZTTlqaEZYV3BmTHYtR3pTZUhhZFVmMlE5Sm9YVnJDb01BeE1ka2dHLXBVUHhKeDJLRGRYZXdjWVB6eDNfU1p4TExkeXVTcTJndGl3ZDRLYVJodnBONHRTb1pYRnBxUjFhdGNxQTJlQnRfMm1rcUdvYWVQSVBDSkxGVVV3Qm9pa29nYmpSS3ktNUxNNGdfWVNsN2lTU1drZXNiRmVYYjM1aF9XNTh1dDlYQzNxeHZXYXNaQ1E2WnBwX1dwUHhrNW5vUdIB5gFBVV95cUxObHlrVFRZTHdmdjRFVlV2S09JMUt0Wk9JLUZBakd1R2hMWU1jaEhZVTVFRENHMGp2dU9ZMnkzbkhETFRzTzljNjh0S21OVS1uYmFFNzd0YjdmV2E4cDlUTFdpVDVzWDllbjdlOXRsTVRRblRkVHU4bkN5Y3dpc3B2My1ZZDdNUzZnUFZaeC03TjBWaVNiSUtpRmVPTmRseXZyLVh2aWk5Yy1WUVN2TFNQWTNuSjktZHdaa0lUN3FMb185a25fWUg0Vnpnb09YT3B3VWhFNXB0MnVnUjFNNGdvTDVfQWVidw?oc=5)
 
@@ -234,16 +234,6 @@ Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Santé publique France](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdkE3WWZLV0IxenBTRF9lRXhnQjZsbXFlemV6bEJZYnR0dVBwMVdBU05QeVhYVHdQby0zQnkwNzlpRjRFZUtkeTNhUnpTb0ZqLXRwMGRqVzhrNWwzTi1sdUNLVjE3SV9ORU9lS0ZtZ3ZHdEhocWYtQWVYc3EyTGhXb2I4VVU2X0VGVHo4UGhfaDJ5WThkVjVyVnA1RTBEUW92MzJMOTNkLUEtZWk0RjYzSVdsY2FBS2g1UDVGV1VlRnZHOHBxUXBPTE44Q3J3by1wZkZmeGNVOUJPc1ZBeGh3Y28yNWE1cEFBbHZteWFpbldKcTRORDdETnRjam5sdw?oc=5)
-
----
-
-### [Multifocal mucocutaneous herpes simplex virus type 1 infection temporally associated with seasonal influenza vaccination in a young adult without a known immunocompromising condition: A case report - National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
-
-2026-11-29 <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “influenza” → original (approved) indication</span>
-
-Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMisgJBVV95cUxNX25XYmM3UGNFdW9ZUW5CVDJEclRmX0RpRXZSU3dMLURGMGRVYnBoMm9nTm85amVTT282cjR6cnFtRFNsQUgzdllYd2dCdnZtWDJ0Ymh1dEpNWWN6LTZycEpMSlNCUWVSRl9uZzZqcjZxWHBmQTc1cnBWbkQ3b1NjSmZicFFTdU8tUFNGTUxRWThESGxPZ2lpdTVIQ01lcy1QMllMUnExU1NROEViQm1PYkxpR3dWQ3c0RWtEdV9laFhkaTA4UlpsSWktR3Z4ZmlJMUJxajJZazh0NVJRb1d2MHZJaG1QYzloMFVUdmJfbllIUEwzanMySkkzcnJadXJpeExRUm9pbWpLNTJqN2w5X2lZVVcwNjM5YXljWjJsQ04tY18tS2g1TEdFdzJsSzZtT1E?oc=5)
 
 ---
 

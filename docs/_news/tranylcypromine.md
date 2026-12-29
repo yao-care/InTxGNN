@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 
 ## Related News (50)
 
+### [13 standout health stories in 2026, from curing diabetes to mapping clitoral nerves - Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+---
+
+### [Study links very high long-term use of some allergy and bladder medicines to a 65% higher AFib risk - Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
+
 ### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -518,26 +538,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFx
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
-
----
-
-### [Posterior Brain Synchrony Was Higher in Young Adults With Mixed Bipolar Depression](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUdFWEowQWRJOThvY1lubFhaWTJyTDJGQ3BzSzhYcW9xNlVYOFNtLTRmSXhQVmpGYnREREktVTBjYjJWay1hWnVUb0FYVVdjWHJSQnA4MVJIeHJvR3NidjFZRVRoUG5nTDQ2a3Y4VE1qNWtsYWhJdVlndTdpM3dLSURFbUdLdm9qZVg4cldDWGJ3UVMyQXpnYi1IbENHU1FJaGJlV3lXSzA1R3M?oc=5)
-
----
-
-### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
 
 ---
 

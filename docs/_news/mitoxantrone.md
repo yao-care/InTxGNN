@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitoxantrone. 7 predicted indications."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Mitoxantrone News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 </div>
 
 ## Related News (50)
+
+### [$60 Blood Test Detected 93% of Stage 2 to 4 Lung Cancers but Left Stage 1 Unanswered - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
+
+---
 
 ### [Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer - BioPharma APAC](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2loM2RZaWRfbkJoMWl6a3AtRUNydER5THh0a1VKNzNpWEtKNEpTcGNvVVNZY2JGRGh3Q1NHRnQ5cnFyMDh0Y0ttRHZQY2xIQjA0aHNaTUY2a1ZaNC1wSDQtd282a0tRbFdKRDdyb3BmQVZZdS1qYmdXRGIxTGpZRlBnTmg2QloyU1NfQ0h1Vi04c1c0b0xuYVZVWHBWWnB3akNEYjk2ZWlGMEtEem8zeGhGY1hJbFNQY1psNExvN0JEdG8?oc=5)
 
@@ -528,16 +538,6 @@ Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articl
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVkR1ZW9UWlZWdzhRVlU3STVicFVDc0pFel9lU2ktaEhMb1hhV3hHRmtUdVZNT3ZnV3UyWHZzUU44Z1pqXzlUTlVld1ZhZzJKX1ROaUFlaXF6a3RsTjZjOHJsRUk?oc=5)
-
----
-
-### [Chicago Cubs Star Anthony Rizzo Ready to Help Boy Battling Leukemia “Fly the W” for #CuresNow](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [House.gov](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
 
 ---
 

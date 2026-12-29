@@ -3,9 +3,9 @@ layout: default
 title: "pheochromocytoma (phaeochromocytoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pheochromocytoma (phaeochromocytoma). 2 articles, 2 related drugs."
+description: "Health news about pheochromocytoma (phaeochromocytoma). 3 articles, 2 related drugs."
 permalink: /news/phaeochromocytoma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # pheochromocytoma (phaeochromocytoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about pheochromocytoma (phaeochromocytoma)?">
-<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “pheochromocytoma” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Role of Cardiac Magnetic Resonance Imaging in Revealing Occult Pheochromocytoma in a Patient With Myocardial Injury](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
+
+---
 
 ### [MRI Study Finds Atypical Features in 52% of Pheochromocytoma Lesions](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
 

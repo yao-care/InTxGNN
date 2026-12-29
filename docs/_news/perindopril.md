@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Perindopril with the latest 
 
 ## Related News (50)
 
+### [Renal Denervation for Uncontrolled and Resistant Hypertension: A Comprehensive Review of Contemporary Techniques, Clinical Evidence, and Patient Selection](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+---
+
 ### [SPARSH Hospital Helps 78-Year-Old Woman Manage Uncontrolled Hypertension Through Keyhole Procedure - Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
 
 2026-12-28 <span class="news-indication-tag">hypertension</span>
@@ -525,16 +535,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYXltTkFwS
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzM1VnhVX1VlaEJkdlZtZWN2M1JSMjliSWI5LVZaSnl0VlgwRGpzQ3RsYkVjUEFXVVdTUU9mUm91d2RPNTM1b1R2bDRZRGFUTGJlTkZ1eGJHbDBDQlRhVWtuTXlNU3I1UnM3Tk9LYWJUS0FhV3ZCNmYtbkJzOGhTMThITmNNYnkxb2pmQm1sVHppVzRzS0FmYTRqMHM5b0xJa2ZQSVprTjNtNi03SUtwMFJhZnVIUm5TdG0xNnFOdGdQSXJ2UDh2alZCV2JyaDRkblFxT3FQMGZaZDlH?oc=5)
-
----
-
-### [Hypertension Prevalence Varied Across Six Selected South and Southeast Asian Countries](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlWVkRoSFY5aE8yNWNKcDVxQTFHYkMwVzFseVRDTkRYN2t4anBZZEc0RVozRjR0UWVUbmMwaURxa1NBbzVYNEdOSnFmeGoxV01wcXcwTlRxX054Q2lyLVh0cXlaNU5zN0dFanpkd0x5YzlQZDRBOXdCVXRTdWJvY2JyWnF1Y3QzXzZKNmZycDB3dG9Fdjhyejdzd1BfS2ZvV29LMTdQQzFmWVJUZUUtVg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDlWVkRoSFY5aE8yNWNKcDVxQTFHYkMwVzFseVRDTkRYN2t4anBZZEc0RVozRjR0UWVUbmMwaURxa1NBbzVYNEdOSnFmeGoxV01wcXcwTlRxX054Q2lyLVh0cXlaNU5zN0dFanpkd0x5YzlQZDRBOXdCVXRTdWJvY2JyWnF1Y3QzXzZKNmZycDB3dG9Fdjhyejdzd1BfS2ZvV29LMTdQQzFmWVJUZUUtVg?oc=5)
 
 ---
 

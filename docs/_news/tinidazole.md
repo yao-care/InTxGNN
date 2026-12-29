@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 
 ## Related News (50)
 
+### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [EastMojo](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+---
+
 ### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -531,16 +541,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT
 <span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
-
----
-
-### [Four Nagaland districts achieve ‘SURAKSHIT’ status - Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiac arrest (myocardial infarction) News"
+title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiac arrest (myocardial infarction). 50 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
-# cardiac arrest (myocardial infarction) News
+# heart attack (myocardial infarction) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiac arrest (myocardial infarction)?">
-<strong>cardiac arrest (myocardial infarction)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiac arrest” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “heart attack” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cardiac arrest” and 
 </div>
 
 ## Related News (50)
+
+### [Rujuta Diwekar Says Don't Panic Over High LDL: Doctors Warn Of Heart Attack, Stroke Risks - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWpPTWl0UUh5ZkhmSUN1WmNTMHg1VS1SYmxoUzhmd2h5SlVmT3hvdXhPc1ExVkU0UXk0bzhnbjJZUWU3aTRnSmlvYlY0WGZXUDczcjdrLXFfTVhSZWk3UW1udkg5bzE5RU1qSjIzSkZEUk11T3ZFVVBDZGotVklzcFRjRkgwTmpsZU1vQ1AtOHFRUk93eUhsNXA1OTdGVExXUnk4RWs5eF90ak1ZVmFqbV9SbUhjVVRSV3ZBS3pDTTRfY3pqOFM2dVRXWDNlOHFMbnRaeEp2UmF3V3p4?oc=5)
+
+2026-12-29
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWpPTWl0UUh5ZkhmSUN1WmNTMHg1VS1SYmxoUzhmd2h5SlVmT3hvdXhPc1ExVkU0UXk0bzhnbjJZUWU3aTRnSmlvYlY0WGZXUDczcjdrLXFfTVhSZWk3UW1udkg5bzE5RU1qSjIzSkZEUk11T3ZFVVBDZGotVklzcFRjRkgwTmpsZU1vQ1AtOHFRUk93eUhsNXA1OTdGVExXUnk4RWs5eF90ak1ZVmFqbV9SbUhjVVRSV3ZBS3pDTTRfY3pqOFM2dVRXWDNlOHFMbnRaeEp2UmF3V3p4?oc=5)
+
+---
 
 ### [Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR
 2026-12-18
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
-
----
-
-### [Former Iron Maiden Singer Recalls Mistaking His Heart Attack for Indigestion](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
-
-2026-12-17
-
-Source: [VICE](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcllZSUtidFoxRE9KekUtcmJsRmhpbkRlQWF5TFRRRlRpSGNWaW9Zd05ZSFJmclhJclo1ME5rdE5hMHl4SC16dVRlTFczUHdZcGxncXFVbklRalpjeUV6RmswUUJoNE9OMndCQ0pIX3VpSGtQeURISGR2a200TmdHN0VkZ052WXI1c1c2SUJoZWZVakhGSEN1X3RsRUdwVHo3MXdjclBzV1k5Q3lLQXc?oc=5)
 
 ---
 

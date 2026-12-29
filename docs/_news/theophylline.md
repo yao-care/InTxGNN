@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
+
+---
+
+### [Study links very high long-term use of some allergy and bladder medicines to a 65% higher AFib risk - Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
 
 ### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
 

@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 
 ## Related News (50)
 
+### [Role of Cardiac Magnetic Resonance Imaging in Revealing Occult Pheochromocytoma in a Patient With Myocardial Injury](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
+
+---
+
 ### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">alopecia</span>
@@ -531,16 +541,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
-
----
-
-### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
 
 ---
 

@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 
 ## Related News (50)
 
+### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [EastMojo](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+---
+
 ### [Mizoram minister calls for coordinated efforts by govt, churches to combat HIV - Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -524,16 +534,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTk44S1NReGN4V1hRODlpcHlieThCbEhsRzF3T2pfbXZTT1V0Z0dtb1MxcHdvdEt4MFE5MkN2RUl1cFk5ZkNvQmVZXzgzeWQyRlE0bnA5ODgzNnNJOExRdlhzdi13cDVEaXZLVGs1eGYxTmtMOVhZSEEySXVYbjYyN2dzNm43MlhJZzNfV2JqTGE4ckU5M0t2Z1RlRVZzWTJMLTRrVlQzZHBiVXl2ZWhwM2N2akZrV2xfS0ZIVmswVlhRQ1dWa005UVJzcUQ1eUdDbzV5dGtvRU1EX0NJU1NnTjVJcGdMUTFEUnI2ejJqT09vN3BaWGfSAfsBQVVfeXFMTUhnS0VnTzNrVHBIMkhSZG9NUlVkQ0xMaVJUZDRHZGlyVFlqS0QxbGExcDhwLUdMcXN6Ti1QZ2NwWGZOV0JpNVI4ZERybFB3SU01dUd1MGY0a2FQRGZURG16TE1OVVRSUmVkaUlMSGFUM1pPLXRUZVFORmwzS3NTQnNkdVQwaEh3M0dscHo1cDJKelJsWDh5eDVYNTVSTUo2SGlLSXVib3J1Zllsd1BLX2d3eDgyX0JZYzFEX2k0X3UxbnhOOU16Y1VVS0tXbnk3UXgwbEF2OGx4dXdoS011cERQdGppaVMyeEY0ckJPZm5YelFEdGpKaFk1RDg?oc=5)
-
----
-
-### [Four Nagaland districts achieve ‘SURAKSHIT’ status - Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
 
 ---
 

@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [81 Cardiac Admissions In A Week In Kolkata, 49 Heart Attacks In Srinagar: How Winter Affects Your Health](https://news.google.com/rss/articles/CBMigwJBVV95cUxNbzFhb1U3MzRqMmZ4YV9IWGsxMkw5dHBDR3liNFEzZmQ0LU96T01qODVOU3V0TEQtVlJPZzFHejdlSTVRRWNHTFJya2dzbHphc1RHUDU3WnJvLVVFckZ1VGxJeDhkN0hnS2JzYWROczRseXpha3FwS21oV2FKVENNZnJ2bkpSQloycFVIQ1A5V2lrWlpDNTZCZnZDVHNyNEJoN19RdVZUd0ZMUDkxQjNkQnIwQWdHVEEzNER2WDdDTTBBaDJHUkpYTGRxR3VMU0VJWXVmT2Q3cVg3TktINkxTaTd4eTFaempBaVhtSG1nQnl3enE4VXo4eWFQUlFkRWFaOHlj0gGIAkFVX3lxTE1FVEJyU1NZNGZKdEJua1ctY0NCOFJMeUwzZzBCQjdFVU1Tb051UlhXeV9MVWNQTXRQMTJwd0tocDcwVlRsMUExakFRRzUxOGk4bzFROHo5MU9scjhTeE1ENGlaN003VlRnZUZXOUVxMGNoQ05oQ2hfT05DdTI4ampGVVNneVRKVXZmOUJtT25oR1BBazhHNDM1R21QOHNLNWozb09HSTVnVEtJVjRYV3ZNUTI0WXhHQzc4U1BUYWI0dVdmMl81bVZIMTE3cHROVHVEN0hmNk03SlQzY3dWZjlfWG9YbllDTlpYYzViTG5MSmhDam9TZU9mMUtncGRlVEpWNmp5MUhrYw?oc=5)
+
+2026-12-29
+
+Source: [News18](https://news.google.com/rss/articles/CBMigwJBVV95cUxNbzFhb1U3MzRqMmZ4YV9IWGsxMkw5dHBDR3liNFEzZmQ0LU96T01qODVOU3V0TEQtVlJPZzFHejdlSTVRRWNHTFJya2dzbHphc1RHUDU3WnJvLVVFckZ1VGxJeDhkN0hnS2JzYWROczRseXpha3FwS21oV2FKVENNZnJ2bkpSQloycFVIQ1A5V2lrWlpDNTZCZnZDVHNyNEJoN19RdVZUd0ZMUDkxQjNkQnIwQWdHVEEzNER2WDdDTTBBaDJHUkpYTGRxR3VMU0VJWXVmT2Q3cVg3TktINkxTaTd4eTFaempBaVhtSG1nQnl3enE4VXo4eWFQUlFkRWFaOHlj0gGIAkFVX3lxTE1FVEJyU1NZNGZKdEJua1ctY0NCOFJMeUwzZzBCQjdFVU1Tb051UlhXeV9MVWNQTXRQMTJwd0tocDcwVlRsMUExakFRRzUxOGk4bzFROHo5MU9scjhTeE1ENGlaN003VlRnZUZXOUVxMGNoQ05oQ2hfT05DdTI4ampGVVNneVRKVXZmOUJtT25oR1BBazhHNDM1R21QOHNLNWozb09HSTVnVEtJVjRYV3ZNUTI0WXhHQzc4U1BUYWI0dVdmMl81bVZIMTE3cHROVHVEN0hmNk03SlQzY3dWZjlfWG9YbllDTlpYYzViTG5MSmhDam9TZU9mMUtncGRlVEpWNmp5MUhrYw?oc=5)
+
+---
+
 ### [Patients Saw CVD Benefit After Taking Statins for 30 Years](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnVPSlEwOGEyUm1hOTNURVMtN0JEc0pEMC1nRmJVNWFURklYd3JTd2NVYzdYQU8wRGR2WUpvaTJodzBQTW1ra3FqeU9hMzhxaFdoaVcyVl9kc0tEV1ZXeTVLWHhCQmszZGVzV0E2Qlh4WWF6ZUZtVzhDakZSQ2RsTWRMdS1ubHJud0lxQ1BZZkRERVNNUU81ajhFSGhWdEpNTXRLWGQ3Rmk?oc=5)
 
 2026-12-29
@@ -40,11 +48,27 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnVPSlEw
 
 ---
 
+### [Rising Heart Attacks In The Young: The Role Of Diabetes, High BP And Obesity - Dr. Jeewan Kumar - Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
+
+2026-12-29
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
+
+---
+
 ### [Responding to Loneliness in Cardiovascular Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
 
 2026-12-29
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+---
+
+### [Seoul Asan Hospital Releases 5-Year Outcomes Book on Severe Heart Disease Treatment](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG8zbGRvQkpPdHlDNmFyNGlTRGNORDZBY1dxQThJTlh0VzRhXy1Qc3ZMUFcyblJjdTdZOWhsV0QwNmNaVzVMV0NfdlRIb3lxTXJ5bDJvQ3pTeFFxYVV3eF9TU0duSlJqMlpmUTZMVUN5V2dvWHkxTVY4TFNlTjZ3bHk0cC1FZC1HWkE?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRG8zbGRvQkpPdHlDNmFyNGlTRGNORDZBY1dxQThJTlh0VzRhXy1Qc3ZMUFcyblJjdTdZOWhsV0QwNmNaVzVMV0NfdlRIb3lxTXJ5bDJvQ3pTeFFxYVV3eF9TU0duSlJqMlpmUTZMVUN5V2dvWHkxTVY4TFNlTjZ3bHk0cC1FZC1HWkE?oc=5)
 
 ---
 
@@ -336,6 +360,14 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZf
 
 ---
 
+### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
+
+2026-12-23
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
+
+---
+
 ### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWsweTVQYjN1M0lGNnBDb3UtYmhleXV1M2p5dXVaYVZ3aURfeXFTS2t5NGFxSUZFTlJwOTh2Y1JQVXJwMHF4bkNBQ3EweHcxcEFYQTZ1Q3M4R0QxQmwwbXVISVpad1Ixa2ZjcDBuamR0T1NmaFhBeTIxZkpLOVRheg?oc=5)
 
 2026-12-23
@@ -397,38 +429,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmV4WGRCdktrR
 2026-12-23
 
 Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
----
-
-### [Heart Disease Review Finds Vesicle Effects on Ferroptosis Depend on Context](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
-
-2026-12-23
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0ZqNW9HVTZCNXc3ci1RYWUwNEh3RlEzbUVKMTAxNkdNNFU1MXVfLUFpRjkydllaTkpyS2p3SUgzd1lPYWsyejlUbVdsWWQ3Y0hLZVNIVU1OdEZBTjV1R0E2eVZBM1hyX0pjZFJIZDRjdV9tMXhYeElzOXZtZThGWkJrM2luWV9JR0Zia09uTF9zQ2pPVl82VS1pT1F1Zm5aWGc?oc=5)
-
----
-
-### [Addressing Risk Begins With PREVENT: 2026 Dyslipidemia Guidelines Lead the Way - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
-
-2026-12-23
-
-Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
-
----
-
-### [Heart disease risk linked to family history and lifestyle: Expert - The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
-
-2026-12-23
-
-Source: [The Assam Tribune](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVF8yZmJGOGwtTGF6RW15b3YwcmVVeTg2YXZWYVhlY01VU3JULVV2cW5YMFlNUmxDc2t0clhZTmpmN3dYeDdCY0tPaC1vMG9YTEdOS3RiY3RDTy1TQlAtRV9Calp1QVhwTERtVk4tQ1I3QWVNXzgwQnFvVW5vRlZoZGg5WWlIQTJ3eFBLcHFUa2YxWm03M3VFQmtmQml4ZDFmNVJROHE1T3F1UdIBrwFBVV95cUxNVEF4b1dUZms4NEZpQmZ4S3FLMUM3Tmdyd1p5Vi02WW9zZTRpRUYzMTZVZU5JcGl0YWZURHBtaW1lcVUtbGRmSkQ4X3dXZm84NUZGLTdKcERwb1VtdEdmTk9MTWl4X3NXSWNsdDVqMEhGYkN2ekQzX05ZNVBpODB6N1ZfMF9vem9rWEg2ekJ2eElqVHhtWkJ0TkNfZU5BREhtMkdhc3pzMzEwTnZ1NGdF?oc=5)
-
----
-
-### [C18:0 sphingomyelin is a potential mediator of pneumonia towards cardiovascular disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
-
-2026-12-23
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hb1NjcV9TMmJ6S08xMjRrRlZlUFN5NlRualZGWXJhMUtNLUhDZERfRnRCOVY0N19vWXdiRDlaNVo1SkxyRER6SDFEQm9ESnlXbk1uQlQxSHd6cUUwRV9n?oc=5)
 
 ---
 

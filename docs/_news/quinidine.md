@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Quinidine News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Against A Resurgence of Malaria in the Americas, Experts Weigh Chemoprevention Strategies - Health Policy Watch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFN3VmUzOUpwMG80SGZ4T2NnLU9fOUU0ZUFnMkZ2b2MxMGI2UzRZVl9oNzFsNjVNbnQtYl9MSGxNcTVNUkhCdENvQ2ZZTWx2OUVfNXdJY1V2azBSeHF5SnRJaUsxdFdKeWh4WkxJSjNvcXpxWVZNakM5YXpHYURnZHNhNDVEd0h4LTM4UGJndXFKX0l2cHRIWlZzcjVMWmFVa0JrYzVVYV91Q2dZS3R1MXNZaFVPdW8xTm9F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFN3VmUzOUpwMG80SGZ4T2NnLU9fOUU0ZUFnMkZ2b2MxMGI2UzRZVl9oNzFsNjVNbnQtYl9MSGxNcTVNUkhCdENvQ2ZZTWx2OUVfNXdJY1V2azBSeHF5SnRJaUsxdFdKeWh4WkxJSjNvcXpxWVZNakM5YXpHYURnZHNhNDVEd0h4LTM4UGJndXFKX0l2cHRIWlZzcjVMWmFVa0JrYzVVYV91Q2dZS3R1MXNZaFVPdW8xTm9F?oc=5)
+
+---
+
+### [Study links very high long-term use of some allergy and bladder medicines to a 65% higher AFib risk - Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
 
 ### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
 
@@ -512,26 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOc
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Johns Hopkins Bloomberg School of Public Health](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEJCa0xiaEUxS3lqc2pWbTNDSzBEZy1RbUItZEE5RGtSNEU3Y3EwaUJkUW5rZGZyNlhQWEx2dWw2Yl9Hc0tTZ1BWUGxQeXY2RkE3TDhwSWNQR0pyemFwVVVvQUFySnV6QTJ2cGw0STVMdUZnTndpOVZqMVlubmExQzZIcXFXNFQ0ejJTMTFBbjVGdw?oc=5)
-
----
-
-### [Sherift Omoniyi: malaria vaccination champion in Nigeria - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeFl4c1BkQUFoMWJPOHBoeXNNQTBEOWM4d09mZkdrT3FNQ2FkWnpDV3lhRG8zaDdaN2Q0UlVnTUZpalR4OWh4dHEydEw3MUUxR0NuS3ZnVkhydTJreHRNU0lzdDIwUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeFl4c1BkQUFoMWJPOHBoeXNNQTBEOWM4d09mZkdrT3FNQ2FkWnpDV3lhRG8zaDdaN2Q0UlVnTUZpalR4OWh4dHEydEw3MUUxR0NuS3ZnVkhydTJreHRNU0lzdDIwUQ?oc=5)
-
----
-
-### [Neem, pawpaw and mango leaf mixture will not cure malaria – stick to verified treatment instead - Africa Check](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVp5UUpQLTVHeHl4MGI3VDROa1VvYXJYTHNrV253aERyU3NTUlM4X2tzVTdXd0J2eWNUck1oQmZUTXpvRWF4dC1YSXZuNzVpSVRuNkxCQndiaHN5NkNPUTdZczdsU2NsLTllcUdNVTBkWkNpdmc3SVU4cXJrYjZqQi00bFlub2c5Z3lTMGlYQ1ZJV2dTenQ5Y3RtYTJGaWxVY3VMZ2g3Mk54eXh2b1oyNGdDQ3MyYl93V0pB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Africa Check](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVp5UUpQLTVHeHl4MGI3VDROa1VvYXJYTHNrV253aERyU3NTUlM4X2tzVTdXd0J2eWNUck1oQmZUTXpvRWF4dC1YSXZuNzVpSVRuNkxCQndiaHN5NkNPUTdZczdsU2NsLTllcUdNVTBkWkNpdmc3SVU4cXJrYjZqQi00bFlub2c5Z3lTMGlYQ1ZJV2dTenQ5Y3RtYTJGaWxVY3VMZ2g3Mk54eXh2b1oyNGdDQ3MyYl93V0pB?oc=5)
 
 ---
 

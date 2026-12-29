@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 
 ## Related News (50)
 
+### [13 standout health stories in 2026, from curing diabetes to mapping clitoral nerves - Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+---
+
+### [Wasim Akram on his diabetes diagnosis at 29, despite being at peak fitness: ‘My sugar levels were 470’ - The Indian Express](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaERaazVKaFR0ZVR2Tnh2UHNxN1B0clJaRlZWLXlMWll3UTh4Ni1zWWNEWmpoUXFCWmR6akVtR2MzOUlpTVBHQXlJdk9jVGxUZVlfbDk1TjZ5N19uVWh0Z0RWWS0tN0xKNWEtRHJlbXpUdE5WNGN0RFZKREZBTEZJWDB3U0E1c2tZVVpxYlZIb1NyU1JLNTlwRm9LNXhzY21ubWNZQzZ3QklCYURGQjFqUjY2TDNWS0JzVEFPWHg1MEtLUWhWS2VDVFNVdFpSS3NmVEQ3b0V2YVRtclJ1TmotOW43SjlzbVhhNi1iWmxTNnLSAfcBQVVfeXFMTnBmSWlfbGhOaXJJWXJrTVlzQUN4V2tLOHNKU2ZtRE1iY3RkZVpwM1dCX1V4OENKcDlvTXlfM2tZRXN1b1NLanZqMi1YeXhTRnVvRUlfbkxEdWZWcFYzb3ExT1ByV3FVSU9teVgtSDNjMHNVSGpzNTFmcnV0YkpCY2J4eHMxbjZvdHkteWwxeXpPT0RvMnViV2xOSlBWME9FMG9DN215NXdLY3lYMktoUnhNVTdwejhZWW1iREZPUXVHd2wxTE1IWGwzMjdHeHVVZ1pKaElQTWJDNFFjUTQ0aGxBOWdSTzlVSWpNVjA2Q2h0NG54cFA4VQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaERaazVKaFR0ZVR2Tnh2UHNxN1B0clJaRlZWLXlMWll3UTh4Ni1zWWNEWmpoUXFCWmR6akVtR2MzOUlpTVBHQXlJdk9jVGxUZVlfbDk1TjZ5N19uVWh0Z0RWWS0tN0xKNWEtRHJlbXpUdE5WNGN0RFZKREZBTEZJWDB3U0E1c2tZVVpxYlZIb1NyU1JLNTlwRm9LNXhzY21ubWNZQzZ3QklCYURGQjFqUjY2TDNWS0JzVEFPWHg1MEtLUWhWS2VDVFNVdFpSS3NmVEQ3b0V2YVRtclJ1TmotOW43SjlzbVhhNi1iWmxTNnLSAfcBQVVfeXFMTnBmSWlfbGhOaXJJWXJrTVlzQUN4V2tLOHNKU2ZtRE1iY3RkZVpwM1dCX1V4OENKcDlvTXlfM2tZRXN1b1NLanZqMi1YeXhTRnVvRUlfbkxEdWZWcFYzb3ExT1ByV3FVSU9teVgtSDNjMHNVSGpzNTFmcnV0YkpCY2J4eHMxbjZvdHkteWwxeXpPT0RvMnViV2xOSlBWME9FMG9DN215NXdLY3lYMktoUnhNVTdwejhZWW1iREZPUXVHd2wxTE1IWGwzMjdHeHVVZ1pKaElQTWJDNFFjUTQ0aGxBOWdSTzlVSWpNVjA2Q2h0NG54cFA4VQ?oc=5)
+
+---
+
+### [Rising Heart Attacks In The Young: The Role Of Diabetes, High BP And Obesity - Dr. Jeewan Kumar - Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
+
+---
+
+### [Can't find time for the gym? Try exercise snacking for good health](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWtpdWR0dVkzSl85MnBDZ3Q0T2h0dm5KenZYdGc1S2ttU3p3TFI0c3dVZWN0XzlrQ3kzUXJhOG01SWtCSU9oakhQZFNNdzhNVmhqN0lEY1lObWYwNGlMamNrbUgyRml1eUhXQV9zTmdta2FCbk85LTNVeHNWMDc5LURqS092MlNwQktLdzFpZXQ3Sng2bEJSRWNSSWNocmRESHB5Z0ptVkw4M1Y5OEFJN0toX2t6OTDSAbwBQVVfeXFMUHlYa1dkQ1plYzRyUGZHU1FxS0lNZVhwN0NmaVRTQjg2ZGxWY1l1LXlRZTZTQUgwbExtblU1WFFCdkEwbUstZjFHV00zVXFOQ2owTG5TTGhpZkFvNVRydUFiemJyZHB6RHBiWjhFb0xKQ1Q2RmdGbHN1Y3R4R0JEdm56UmFMUTVSanlPMF9GUW14YVVFRDItT3RfVGRsUzlMVnVHOWxTa21fRzJ1NnhMOVlMZjl5LUlhRGFNRzQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWtpdWR0dVkzSl85MnBDZ3Q0T2h0dm5KenZYdGc1S2ttU3p3TFI0c3dVZWN0XzlrQ3kzUXJhOG01SWtCSU9oakhQZFNNdzhNVmhqN0lEY1lObWYwNGlMamNrbUgyRml1eUhXQV9zTmdta2FCbk85LTNVeHNWMDc5LURqS092MlNwQktLdzFpZXQ3Sng2bEJSRWNSSWNocmRESHB5Z0ptVkw4M1Y5OEFJN0toX2t6OTDSAbwBQVVfeXFMUHlYa1dkQ1plYzRyUGZHU1FxS0lNZVhwN0NmaVRTQjg2ZGxWY1l1LXlRZTZTQUgwbExtblU1WFFCdkEwbUstZjFHV00zVXFOQ2owTG5TTGhpZkFvNVRydUFiemJyZHB6RHBiWjhFb0xKQ1Q2RmdGbHN1Y3R4R0JEdm56UmFMUTVSanlPMF9GUW14YVVFRDItT3RfVGRsUzlMVnVHOWxTa21fRzJ1NnhMOVlMZjl5LUlhRGFNRzQ?oc=5)
+
+---
+
 ### [ADA 2027 Standards of Care Expand CGM Use, Updates Cardiovascular and Kidney Guidance - Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
 
 2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
@@ -500,46 +540,6 @@ Source: [The Cardiology Advisor](https://news.google.com/rss/articles/CBMipwFBVV
 <span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMiygFBVV95cUxOX0M1ZG12YmI5bkJpX2h1UVY4b2hZSDRlVjRhbDBsNVdBVm4zcjJMS2psYjR1dkdHRUs3elZZcHFlUkxQXzA4RVhpa3c1TjRWbWtiNlRyUDhVeC1adnU1VXJUNEhQYmZtQWduNDZOOG9XSXo0bmhKeHppNGNkOC15Q21Yb3JUaHZ0VkYteElWLWxLM0FhR05MZHFwVVdhaTBqNGJhelhXNG1CUlVQdExlU1d3OU9TWFNiZHF1aHE3QkJSak1vZFprWWpR0gHQAUFVX3lxTE03SldhbF8zcVVSRlc1cU5sSC1TNmJENy1sYXEweUFpSXU0bnJFdW5zeEx3bUhCQ0M4X0ZudWpUQldQTzNoWEZuY3NTVzN3RU1WcnpFVDFvWWtPZi1scDcxMF9uRWg4NzFUeWVOU0FUeXVEX3ZwUFBSX0kwLTNCMl9ER1BJY0dtNFBCVDNIN3ljZUllRXRUTF9vNkpudWFNVTdXM0Zud29mRi1wYmoybTAyaHF3U1BPWEFCb1JvQlRDQ3BfV24wU0EycWVMUWNSQUg?oc=5)
-
----
-
-### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
-
----
-
-### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
-
----
-
-### [Living longer with type 2 diabetes may come at a growing cost](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXh2SVlsS0F2eVBtYm5sMkJtdWoxelB1VDVEZ0ZyYXhhNlM5QWI3TWhYVHZjb3RjZWV4bTdKRGdFRVo0THJIMlB3NWtVaFdkUnlZcUE3R0N5cmF5X0lBZFhDVVVwZDlRYnRfM3pqaTdsbk5uelUyb0ZLUGI5SldSM3V3TF9wUW9mZXZuQ1FqejBYZTBidXpfNElsMEdrd3h6NmhqQ0l4UU52TGNBaWc?oc=5)
-
----
-
-### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
-
-2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
 
 ---
 

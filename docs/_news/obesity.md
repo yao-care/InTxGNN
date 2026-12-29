@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity. 50 articles, 3 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # obesity News
@@ -34,11 +34,19 @@ This page brings together the latest health news about “obesity” and lists t
 
 ## Related News (50)
 
-### [Your waistline may be raising your stomach cancer risk: Study - India Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFoyOGFjZXMyTjI0bXlQTzRUdmUyLUF5SFl5QjBkZ3RaSGtiVEczWkZoSmhpQTM4UUlfUzdiUDlobTdEQXZTanI5RW1UWkVQaUU2eFZXUHVHQWdkQkpkU3Q2cTkyUUtFd2NhQ2pOdFZkUzduOXhkX1BrdThIdmdIMV9LN2E1RXBlY2RWcU1VNmk4Uk9tWkJkNTdTMElrZGFxbkpUTHRwbG9ucmfSAbABQVVfeXFMUEl5UzRFcVV3UTNLZEFuSGZLSTZ5T1FxeDZFRjJLTHVxYnZkTDlhaUdiSnRXbmxyOW1LZ091N1EyZVBHMlFFSmFUd3ZweG1JREs4eXZjajhwTzJ5VjhSM1BxUndTQS0teDJPMmdyRVJHZDJtaHNDaGg0M2I2Y1JpTkdXVDFmaFBETmpvdzJhOTduZk1Ia01CeFFWWXROZEFqUXlIbTBQMnhTS2lHQk5COFg?oc=5)
+### [Rising Heart Attacks In The Young: The Role Of Diabetes, High BP And Obesity - Dr. Jeewan Kumar - Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
 
-2026-12-28
+2026-12-29
 
-Source: [India Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFoyOGFjZXMyTjI0bXlQTzRUdmUyLUF5SFl5QjBkZ3RaSGtiVEczWkZoSmhpQTM4UUlfUzdiUDlobTdEQXZTanI5RW1UWkVQaUU2eFZXUHVHQWdkQkpkU3Q2cTkyUUtFd2NhQ2pOdFZkUzduOXhkX1BrdThIdmdIMV9LN2E1RXBlY2RWcU1VNmk4Uk9tWkJkNTdTMElrZGFxbkpUTHRwbG9ucmfSAbABQVVfeXFMUEl5UzRFcVV3UTNLZEFuSGZLSTZ5T1FxeDZFRjJLTHVxYnZkTDlhaUdiSnRXbmxyOW1LZ091N1EyZVBHMlFFSmFUd3ZweG1JREs4eXZjajhwTzJ5VjhSM1BxUndTQS0teDJPMmdyRVJHZDJtaHNDaGg0M2I2Y1JpTkdXVDFmaFBETmpvdzJhOTduZk1Ia01CeFFWWXROZEFqUXlIbTBQMnhTS2lHQk5COFg?oc=5)
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
+
+---
+
+### [Obesity Linked to Increased Risk for Stomach Cancer - Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMVRFOWNTZ0VQbk5YNm1fZWpEVDZGSWdIOEJDYjRWRDRUUE54bDJTTE84RlByNFRtMnRuaEhhN3F3amxSZ2VHOHlUclNCc1BJUmUtUThMS0RPdzFqSkpELWVVNkgtUjJ5RXZmT0F3Rk1rTUE2X2lqTUstTEVmSmpxNG9aTzIyZV9fYUgzaGNHWFA2MGUxSjJaQTJn?oc=5)
+
+2026-12-29
+
+Source: [Cancer Therapy Advisor](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMVRFOWNTZ0VQbk5YNm1fZWpEVDZGSWdIOEJDYjRWRDRUUE54bDJTTE84RlByNFRtMnRuaEhhN3F3amxSZ2VHOHlUclNCc1BJUmUtUThMS0RPdzFqSkpELWVVNkgtUjJ5RXZmT0F3Rk1rTUE2X2lqTUstTEVmSmpxNG9aTzIyZV9fYUgzaGNHWFA2MGUxSjJaQTJn?oc=5)
 
 ---
 
@@ -423,14 +431,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 2026-12-11
 
 Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
-
----
-
-### [How to Help Patients With Obesity Navigate Plateaus and Weight Regain - Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
-
-2026-12-11
-
-Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlY2SUhLS1FfSGt4dlV2Rm84YlBOOTlzal9NWEFub3I4azI0eWxVNG1kbjNmNXpYQkgyeklzMExQNGtNVDRRN19SUTlKSUdTRk56cUNwcE1sd2liUWM3UTVKQmJGYXA2X3NQR2tyWU9Fd2Z3OHlHek9DMUZ6Z2xfang2SUx6a0Y4XzhJMmMtNWhYVTBubHRXaEhrZVYtT19kcHdBcjhHRVZPaklZRHc?oc=5)
 
 ---
 

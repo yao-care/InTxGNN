@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>45 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>44 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Jesús Leyva: The Essential Role of Radiotherapy in Head and Neck Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ29xaHY0cTdNTUxNa0llN0tJdkU5VV82NGtyc2ZqTzNkWGUzV2xoTlN3OURRdE8zWFNPcVg4STZ4ZG9SVWhjR2RaQnpRTTdQS3BjM21RTldYSzdlLTV2M19rZ2tZamJ3TnZITg?oc=5)
 
@@ -475,16 +475,6 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95c
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [Machine Learning Refines Liver Cancer Risk Prediction](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOeHdkVU1DTlJnRGRhdU1wVnRDVmZQcjdIbWw0c3hUMVh5TzdLQjlkNm9yM0VBbTNsWXlXMFlCdWlKNVpxd0ZPOUhsWDBCcS0zbUtqbGdPYU9oSWk4dDlLajVDcWkwazVxMjdBalZpZ2hIUzNFaHVZSEpUY0V5VGR0VktELWs5bkU1VnZNVUE1bWNJYm1wQXRxdTdnaXhWdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [3 Long Haircuts That Look Gorgeous On Older Women With Gray & Silver Hair](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeE5RUTd3ZWxfWmdlNE9MUktDLVEwMmgtaldkX2l1a0RtdENmRGxhXzJPb3VETTdzM0dYNFBucHFBaHRxek1RNEs2b1ZCS1dKTl9oS3ZkMkI3b0swc2NSbUZnRERGR2dRRERTWVVVSEZsUzRWcUd4SU43UTMwYTk0ZzltcS1DQ0FTbUVvX2JlQUxnUDRfN3RFWQ?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <span class="news-basis">Link: “silver” → the news mentions this drug</span>
 
 Source: [Glam](https://news.google.com/rss/articles/CBMimAFBVV95cUxNeE5RUTd3ZWxfWmdlNE9MUktDLVEwMmgtaldkX2l1a0RtdENmRGxhXzJPb3VETTdzM0dYNFBucHFBaHRxek1RNEs2b1ZCS1dKTl9oS3ZkMkI3b0swc2NSbUZnRERGR2dRRERTWVVVSEZsUzRWcUd4SU43UTMwYTk0ZzltcS1DQ0FTbUVvX2JlQUxnUDRfN3RFWQ?oc=5)
+
+---
+
+### [In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lckZzZ0lRcUg4WmNXUGMtNEIxY29Vbm9NcXNxUXlXRG4tVDNzbFRNT1FNZ09JeVBlREp2OVkwN2dpQnk3aHJxaFl0Qk42c3F1TXZiekV6QXJJUVFOZzBr?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Clarithromycin</span> <span class="news-drug-tag">Silver</span> <span class="news-drug-tag">Zinc Oxide</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lckZzZ0lRcUg4WmNXUGMtNEIxY29Vbm9NcXNxUXlXRG4tVDNzbFRNT1FNZ09JeVBlREp2OVkwN2dpQnk3aHJxaFl0Qk42c3F1TXZiekV6QXJJUVFOZzBr?oc=5)
 
 ---
 
