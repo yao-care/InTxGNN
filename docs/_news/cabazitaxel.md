@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabazitaxel. 10 predicted indications."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cabazitaxel News
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Cabazitaxel with the latest 
 <li>HIV infectious disease</li>
 <li>hyperthyroidism</li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
 
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQb
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTZJMkMtWmpNOVR5ZEEydlR1R0JMczRhRkFmd1J5TFhGQzlEYjZfRVlmQWRtYzZtaHBiRmN0akVFTHgxZHEyV2tRbHBVOXRhTUd5T204MHNucC1mYnJKemJ2emdpWnJlWExIZ0FTNl9lYVhtRU9CaG1COE9CS0c1WlA5UnJWQThReGVFaWZSTmRjTldPZllwZlFvVERHQjBrSXJsMURVd0k2R3VLNDdhdHVWWkk1LW9CbXZsVU91OExwQQ?oc=5)
-
----
-
-### [Winter Joint Pain Relief Tips To Help You Stay Comfortable This Season - Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUNzWkRLV1hvZy1YN1J2MXhXcV9PS0VkUDJDZnpIR2Y5amR5VkJHcnFJSzdaN1AwcFRDWWtzc1gtc1RxVDMxNXF6Q2piZnozdXR0TWdjUm9iY3VyMzV4aEpBdnlIX2RJNGdqUktWOU8yWVdqUzNxaG5EYkZQdGtIVkhZUkhMQm9Oamx4QkRhcGt3OWNGcDhoT2I5ek1yQklsWW82SjhfeUQ?oc=5)
 
 ---
 

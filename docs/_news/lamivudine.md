@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [A man with chronic hepatitis C was taken from his own yard to the Territorial Recruitment and Social Support Center and mobilized despite caring for his seriously ill mother — what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">chronic hepatitis C</span>
+
+<span class="news-basis">Link: “chronic hepatitis C” → predicted indication “chronic hepatitis C virus infection” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+---
 
 ### [Parents be wary of Hepatitis B virus (HBV) in children](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [Herald.co.zw](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVE5Yk9sXzl0X3NwYUpSaWVlTEVkdEZpc0JfS05xZTAzZFlsZHI2SENscDdyZVIzM2docHRRakZCYWtoZDY1YUN0R1RRZ1hGdzhmc01RYlJnN1JaTGlIODJVUC1XNTBUZ1hIc0hOa19LMGNrWnBEelR3Q2NITEw3cEUyTWF6cmx4OTRnTA?oc=5)
+
+---
+
+### [Fighting Hepatitis B Among the Matsés in Peru - The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [The Borgen Project](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcTdDNkloa2FNYTd3aTA3Z2pPanhVbENJSURWX28tc2ZPbnd3emhQbGVpVVVkRE0wMDk0VnVZN1Zqd3hXQUdfZWg3RDJwMXljeXVn?oc=5)
 
 ---
 
@@ -66,6 +86,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSTV0U2
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHlSVzdVQ1Jxa1ZocnptWnd1WmdzZFlfRl9WMVl0dFRkdDc5R05kZi1XQU1OYWVBZVZHUlBRbWoycWpvNEVFZ2pTZWpwbGZZSXBaZm91a1QyZHh0VkNEazd3VFIyTmlsdVBPdG9hT253V3BpV2RuX19sZXNic0VJSGNfS1BwRlFSSXN3d0ZNdU8?oc=5)
+
+---
+
+### [Hepatitis B Screening Gaps Persist as Functional Cure Option Arrives - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHNOcnBDY3Vfb2dGVWZWdTd3SHlqUGZzZmN5MTR4V2JqdDlYSGt6M1ZLZG9KSmdJQTRFZHc2ZGs3QVJLcmE1b2QtUDd4d1pNNDVFSlN4c0RYMWZ4aVBaN3FTRmlVUkZWVHYyLXdDNzFaeUtnUlM0T19VaTFhOFBwNEFLMnV1UFNEZlN2LVdoMkpGSHZQdkdjcHlR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHNOcnBDY3Vfb2dGVWZWdTd3SHlqUGZzZmN5MTR4V2JqdDlYSGt6M1ZLZG9KSmdJQTRFZHc2ZGs3QVJLcmE1b2QtUDd4d1pNNDVFSlN4c0RYMWZ4aVBaN3FTRmlVUkZWVHYyLXdDNzFaeUtnUlM0T19VaTFhOFBwNEFLMnV1UFNEZlN2LVdoMkpGSHZQdkdjcHlR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sorafenib. 6 predicted indications."
 permalink: /news/sorafenib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Sorafenib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Sorafenib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
 
 ### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
 
@@ -527,16 +537,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmJ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [IDA Ireland](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWZxeXJ6cG10T2xWQ0Ziakc5bGx0MnlpeUJWOVRacmdLV0pFekJqSGo1RUltRnlrVEpmbmJYYlN0MTdPSmR2d0UyU0thSHFyQnJ6SFI1Ty1SeEZKMUV0UDJFb01NeHM0aUJzajd4em0xcDR4YXVZYWdiUjlyOGVDTUtfQTdrclllNWhsZ2VjQlJFQkJuRFdma3JYakpmZDJQNVMxTVdoWTVaTEZCLTRRTnl3?oc=5)
-
----
-
-### [Shoulder Pain After Radiation Therapy for Breast Cancer: Why It Happens and Tips for Relief - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
 
 ---
 

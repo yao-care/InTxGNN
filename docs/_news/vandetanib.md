@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Kidney Cancer in 2026: Keytruda After Surgery Cut Death Risk 30% as Two Welireg Combinations Won Approval - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
+
+---
+
+### [Top 5 Kidney Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+---
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cetuximab News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <li>odontogenic cyst</li>
 <li>thyroglossal duct cyst</li>
 <li>epiglottis neoplasm</li>
-<li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
+<li>cystic neoplasm</li>
 <li>pre-malignant neoplasm</li>
 </ul></li>
 </ul>
@@ -43,6 +43,136 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 </div>
 
 ## Related News (50)
+
+### [Colon cancer blood tests detect most cancers—but miss many precancerous growths, doctors warn - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0w0TDVwbDhjZ2w3bUZ6QTdxTG0weFlpRGtyMEM0RWVYZGY1STIyZ1RISUlYaGxvQ2dxYVBzN2I0cnJaSGlxbm5jM2RjR2VkenVJVGwzSlh6YUc2dE56Q1BVZEpsUzF4Mll5S0M0QWZ3bUVNd3FqRHp1TmREQ2ZudkZZODFVMkNaQVlKVk91Z2hwQjktMGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0w0TDVwbDhjZ2w3bUZ6QTdxTG0weFlpRGtyMEM0RWVYZGY1STIyZ1RISUlYaGxvQ2dxYVBzN2I0cnJaSGlxbm5jM2RjR2VkenVJVGwzSlh6YUc2dE56Q1BVZEpsUzF4Mll5S0M0QWZ3bUVNd3FqRHp1TmREQ2ZudkZZODFVMkNaQVlKVk91Z2hwQjktMGc?oc=5)
+
+---
+
+### [Ezetimibe Boosts 5-FU Effects in Colorectal Cancer Cells](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGI5RjEzdmdMaFN0TzJyS1ZHTWdSYUVfX3U1VnNDaDRZcWdwa0MtMGM2VGUyUk5KYmVwY0djRHBWYU9lRHNYRVAtbFMzNlRNZU1BUnZ3bUxPVkFZU3QwRGt5NDBITWxHQ2wzcDZKSWdSQnNCZ3liOThhY2stZURka0RqWi1MTWNj?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Ezetimibe</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOGI5RjEzdmdMaFN0TzJyS1ZHTWdSYUVfX3U1VnNDaDRZcWdwa0MtMGM2VGUyUk5KYmVwY0djRHBWYU9lRHNYRVAtbFMzNlRNZU1BUnZ3bUxPVkFZU3QwRGt5NDBITWxHQ2wzcDZKSWdSQnNCZ3liOThhY2stZURka0RqWi1MTWNj?oc=5)
+
+---
+
+### [Community rallies behind Fort Wayne firefighter battling colon cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOejhVNUpYcU5HejJFT2E1bUdORjEyTmtiREI0RllIaEQ2RXRHbzM5SnoyVXN0ZnUwWlpURGp3ODZSREhIaEJoaDBaazc0S2xQdkkybEd4bEN6Q3JFeW5fcjN4bDMyR2x4QlFsV2dGREJEbnNrY1I3REZhMGwzb1gyeXVGdDNGbXNGR0pLQURmN0dWeVdNeFFHd3hWSVdSTU43aU5PU1c3MEI5dXB2aUtBdkYzcTlFbVMwSC0zelZOellKclBScEtNRy1qdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxOejhVNUpYcU5HejJFT2E1bUdORjEyTmtiREI0RllIaEQ2RXRHbzM5SnoyVXN0ZnUwWlpURGp3ODZSREhIaEJoaDBaazc0S2xQdkkybEd4bEN6Q3JFeW5fcjN4bDMyR2x4QlFsV2dGREJEbnNrY1I3REZhMGwzb1gyeXVGdDNGbXNGR0pLQURmN0dWeVdNeFFHd3hWSVdSTU43aU5PU1c3MEI5dXB2aUtBdkYzcTlFbVMwSC0zelZOellKclBScEtNRy1qdw?oc=5)
+
+---
+
+### [Colorectal Cancer Risk Was Lower After Colonoscopies…](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdGE5Z3I4aUJDWXJoT2JfVGFXT0N6MEd5Z2VtSWU5OGlKZ3dsMWxVNmhRbUZYNGNaZHJXSEx5bFJrSXNHUUNmMEpHX3hySUM2QTNlMU90NUtuaEppOXhhV1pITm9qS0JtY2pTeHozN2FBRmY0YkRGakNiWVZVSjVJUjNTOHNBaWhsNmxQMnpBV3lhSFZWanBDZVFzbWVXclVLeHpwN0lKXzVaTW1ROGE3Wm1tcHNDWHNpMm82ai1JendLQXdCNmFPUnhHU0dlSTJTNUxJV0Rkbw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdGE5Z3I4aUJDWXJoT2JfVGFXT0N6MEd5Z2VtSWU5OGlKZ3dsMWxVNmhRbUZYNGNaZHJXSEx5bFJrSXNHUUNmMEpHX3hySUM2QTNlMU90NUtuaEppOXhhV1pITm9qS0JtY2pTeHozN2FBRmY0YkRGakNiWVZVSjVJUjNTOHNBaWhsNmxQMnpBV3lhSFZWanBDZVFzbWVXclVLeHpwN0lKXzVaTW1ROGE3Wm1tcHNDWHNpMm82ai1JendLQXdCNmFPUnhHU0dlSTJTNUxJV0Rkbw?oc=5)
+
+---
+
+### [A doctor's adenoma detection rate may matter: Patients of higher-detecting colonoscopists had about half the 10-year colorectal cancer risk after a negative exam - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+---
+
+### [Community rallies behind Fort Wayne firefighter battling colon cancer - WPTA | 21Alive | Fort Wayne, IN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZE5iQ0VUbV9rVC14YVhtRWFhdmpsT3p1UkVUcWNBOW5pNWxFVHh1Q0xRZW0zczZTaVktOUxCUDlSMGxLcEItUEpKM3RPMGlfR3hKUnY5bjh6OGpHT1ExMzFkWFFqUlNQSS1rTWJMcFhjNFNUOW5qWHBhT2laVkFpT2JoeWw0RlZ0OFdleGk3b3lCV0k5dWh2WHFtRDhZR2tncDBrdVNHWndhMGlzSmfSAcIBQVVfeXFMUDBWZlY0dE1hNUpKMm90dnlmNXlPVlNzdzI2Qkltcnd1ZWluTG1iYlJSaEZKQ2puZWRvVG9rYU91aTdNTmdzbDZqSXBYa2JvT3luSkd0V3ZDaFpHNU5oSElSanFnUjh2NWt2V2ZfQmNiYmlSazVKaXppLU5vS3pjdmcxQTVNX0ZhUjBTbHhyVzItRE42NU5IMlNkcVZlUnVzSk1GZjhydXAzUzM2M0ZnTWw2SWFGVHRlMjRqdGhBOHFtekE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [WPTA | 21Alive | Fort Wayne, IN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZE5iQ0VUbV9rVC14YVhtRWFhdmpsT3p1UkVUcWNBOW5pNWxFVHh1Q0xRZW0zczZTaVktOUxCUDlSMGxLcEItUEpKM3RPMGlfR3hKUnY5bjh6OGpHT1ExMzFkWFFqUlNQSS1rTWJMcFhjNFNUOW5qWHBhT2laVkFpT2JoeWw0RlZ0OFdleGk3b3lCV0k5dWh2WHFtRDhZR2tncDBrdVNHWndhMGlzSmfSAcIBQVVfeXFMUDBWZlY0dE1hNUpKMm90dnlmNXlPVlNzdzI2Qkltcnd1ZWluTG1iYlJSaEZKQ2puZWRvVG9rYU91aTdNTmdzbDZqSXBYa2JvT3luSkd0V3ZDaFpHNU5oSElSanFnUjh2NWt2V2ZfQmNiYmlSazVKaXppLU5vS3pjdmcxQTVNX0ZhUjBTbHhyVzItRE42NU5IMlNkcVZlUnVzSk1GZjhydXAzUzM2M0ZnTWw2SWFGVHRlMjRqdGhBOHFtekE?oc=5)
+
+---
+
+### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+---
+
+### [CDK12 Degradation and mTOR Blockade Curtail Colorectal Cancer Models](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmh0UnVycmhKY0NsSHg1RmVyZFBLRWhuMFVHN3dPQnRwbm9DT1hzLVpLTHdFOVoxcnBrY1FSTEFpeVBzcllva2R1aXNEdjc1dVRrRl9XODN2N3RqTGtma2hNRW1GQkF2ZHZERmtNU0libEdCUmZXbXdfX0RfNDk0OG5IZ2VvbFRZRUExa1dFczRxUVBLaHllXw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmh0UnVycmhKY0NsSHg1RmVyZFBLRWhuMFVHN3dPQnRwbm9DT1hzLVpLTHdFOVoxcnBrY1FSTEFpeVBzcllva2R1aXNEdjc1dVRrRl9XODN2N3RqTGtma2hNRW1GQkF2ZHZERmtNU0libEdCUmZXbXdfX0RfNDk0OG5IZ2VvbFRZRUExa1dFczRxUVBLaHllXw?oc=5)
+
+---
+
+### [Metastatic colorectal cancer rates rising in younger patients](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTJva3lRTFNSTHBKdmdFZWpGOHFPaGVIdnFyUUxhNHhYLUFlY1JxdERYOHktOUZyUVdDOXowYTJRUGpTR3VJRy15TUtBeVNxQkdCU0x6MlJBci1valNvZGpKS3JwRU9CeUE4LVVWMXNMTWNkdGdBRHI0WGRuX05GYmVEVndvRXllLXlsMVFVWm1pcVFIVGgyY3otQW5TbWxfRU0yMEJ0cUZ6VUFkSkhOd0M3Rk5HNGZabUNCWTFOT01abXQ2SzdJWEgzWDFsNHZ2eDIzS29tM2RCcGtWbFFCOW1Baw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTJva3lRTFNSTHBKdmdFZWpGOHFPaGVIdnFyUUxhNHhYLUFlY1JxdERYOHktOUZyUVdDOXowYTJRUGpTR3VJRy15TUtBeVNxQkdCU0x6MlJBci1valNvZGpKS3JwRU9CeUE4LVVWMXNMTWNkdGdBRHI0WGRuX05GYmVEVndvRXllLXlsMVFVWm1pcVFIVGgyY3otQW5TbWxfRU0yMEJ0cUZ6VUFkSkhOd0M3Rk5HNGZabUNCWTFOT01abXQ2SzdJWEgzWDFsNHZ2eDIzS29tM2RCcGtWbFFCOW1Baw?oc=5)
+
+---
+
+### [US Colorectal Cancer Screening Rebounded by 2024, Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUViTS1jV0FIaUdia200aFBGYzNXcWJ6RFhoWDhJRU1ZX214OVYyYy1WYlJZQUkxTGJhRUdMVFJodUpDRlg5RnFQMTBPQWhtUnNvQXN6VlIzNk5ES2E3eDd1S2UwQ2wzSUNTeUlwU1dJcUVNRFdUa21Gemt3dUdTbmY0bWs5WEp2ZzFXLUNR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUViTS1jV0FIaUdia200aFBGYzNXcWJ6RFhoWDhJRU1ZX214OVYyYy1WYlJZQUkxTGJhRUdMVFJodUpDRlg5RnFQMTBPQWhtUnNvQXN6VlIzNk5ES2E3eDd1S2UwQ2wzSUNTeUlwU1dJcUVNRFdUa21Gemt3dUdTbmY0bWs5WEp2ZzFXLUNR?oc=5)
+
+---
+
+### [Korean Stool DNA Test Doubles Sensitivity for Stage 1 Colon Cancer - Seoul Economic Daily](https://news.google.com/rss/articles/CBMipAFBVV95cUxOci1rSlB5Q1ZCczJnYzloRENSYjNpazdWT0VtUVFHb280UGFMN0xsQjBveEFKZUNhdkd2SDNtYW8yRTdGSG02SlRVT0pISVFGLTd4eGJSajJwS00tc0hGdTdVTnZCTnBtY1NYRkR6U2lKZWFNRWRqdDlfQXpPNGozYV9pOFhnaWtlUGh4SThkZ0paTnN4SEpnTktaOENPdVFfQ1Rlaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMipAFBVV95cUxOci1rSlB5Q1ZCczJnYzloRENSYjNpazdWT0VtUVFHb280UGFMN0xsQjBveEFKZUNhdkd2SDNtYW8yRTdGSG02SlRVT0pISVFGLTd4eGJSajJwS00tc0hGdTdVTnZCTnBtY1NYRkR6U2lKZWFNRWRqdDlfQXpPNGozYV9pOFhnaWtlUGh4SThkZ0paTnN4SEpnTktaOENPdVFfQ1Rlaw?oc=5)
+
+---
+
+### [Three Trials Refine Colorectal Cancer Prevention and Recurrence Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
+
+---
+
+### [Julián Quiñones' wife Ana Gabriela Amato's reported cause of death revealed; colon cancer claims emerge amid cosmetic surgery rumours](https://news.google.com/rss/articles/CBMimwJBVV95cUxPeDR1U0ZNVVJ5S0F2d3J4cGFwWWtfUDVGU2pTQm5nOElvRXJwMVlZTTNSMm1tRDVjYWR2WnY3OUJJQWhuMzVtOEU1bVlZLXVOLXloU2hBekdsYTMzbGtUcU5DMjJHNFkwNmF2c1pMdjNvQkVWNTBPYnJWdC1mWHNLS0R1c1dSOTlLTlkyVzFrckxINUprUG9GRXU0ekFkWmtXeXdwRDBwLTBrTlV0bXB2cXVtZDZhV25Xbmh5TXBpcTlIUnU5TmxvX0FCZ1A4TElQd0ZaMUhKWnBnSnB0S2Y4RnJOdWNkMUZLQ0Q5V0VsTVhCVUJGQm9pOHpleEE0blUzTXdYMm5HUGxIaWNGcmUyZzFfejFLUERNVlVN0gGgAkFVX3lxTE9RRzFSREplVE1mSG1MMGx5elNXM0wtd21BcW40cUxJdC1aci01UnJQLUxSZE5rVDRoSmw3bk16QkZtbjVRMmdNT1VmbndhTWtpa3ZUczhRb2dNS1F4bDItNTRBWkktMmlFR0tvMmJuTUlMN2hvYUV6OVBDTTVVNnpjTk56cTFqdDNadHlDN0NMN09KVTVKVDJWZ0VvbkplVVRrN3NFZDRzampJbXlvUGRjQ2FkLTBmdjVmVWo0dlJPaV9YcUgxUFd0a3ZTclNRNEdrZlp6bFNfWXR5MkFXSnVuQ0RyRHpJU0VVUV9CbWs4UHR2UkZibkVGNXVVX0xVSlZ4UGpBc2lJN0lsOWxEd2ItS2RqZXdMM3FUMXlyNkxyaw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Indiatimes](https://news.google.com/rss/articles/CBMimwJBVV95cUxPeDR1U0ZNVVJ5S0F2d3J4cGFwWWtfUDVGU2pTQm5nOElvRXJwMVlZTTNSMm1tRDVjYWR2WnY3OUJJQWhuMzVtOEU1bVlZLXVOLXloU2hBekdsYTMzbGtUcU5DMjJHNFkwNmF2c1pMdjNvQkVWNTBPYnJWdC1mWHNLS0R1c1dSOTlLTlkyVzFrckxINUprUG9GRXU0ekFkWmtXeXdwRDBwLTBrTlV0bXB2cXVtZDZhV25Xbmh5TXBpcTlIUnU5TmxvX0FCZ1A4TElQd0ZaMUhKWnBnSnB0S2Y4RnJOdWNkMUZLQ0Q5V0VsTVhCVUJGQm9pOHpleEE0blUzTXdYMm5HUGxIaWNGcmUyZzFfejFLUERNVlVN0gGgAkFVX3lxTE9RRzFSREplVE1mSG1MMGx5elNXM0wtd21BcW40cUxJdC1aci01UnJQLUxSZE5rVDRoSmw3bk16QkZtbjVRMmdNT1VmbndhTWtpa3ZUczhRb2dNS1F4bDItNTRBWkktMmlFR0tvMmJuTUlMN2hvYUV6OVBDTTVVNnpjTk56cTFqdDNadHlDN0NMN09KVTVKVDJWZ0VvbkplVVRrN3NFZDRzampJbXlvUGRjQ2FkLTBmdjVmVWo0dlJPaV9YcUgxUFd0a3ZTclNRNEdrZlp6bFNfWXR5MkFXSnVuQ0RyRHpJU0VVUV9CbWs4UHR2UkZibkVGNXVVX0xVSlZ4UGpBc2lJN0lsOWxEd2ItS2RqZXdMM3FUMXlyNkxyaw?oc=5)
+
+---
 
 ### [Colon cancer is not just an ageing disease: Why younger adults should be aware of the warning signs - The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzByME1lYkxsdzZPNWNhbDB5S3puNllZR194b2pMZGZ2Sy1XYVlqSlFXM1ZMMFJWS19IdkRBTU8yNHVhVVBCN0xUOFA5b1I3LTdYVkYtLTMtYzAxRWZXT3JVS3VYajN2NF9RRzFoNVdIYmhXZTNGc0ZVSWxuMGQwVWQwTVlpdThWS2JaaVE5eFpKWXc1RnJYYTgtTjJLWDFtUlp6RGh4RGlKZ0VOUlZjN284X1lPWkV4ZDFCdkJkMjlGeE1WMFNFUmszWHNicGJ0MTVhWHJ2Zlo1YlhWVU1MQdIB6AFBVV95cUxPWk96TENDazk0VmFxZTZNWjhQN1FTUFY4ZG92WVh5V3Vva2g0TGZ0cU9VMVlzNWtNN2lfeUhLVVJNX25VYjJNLWRkczI4OWx0cndPSTlfZ2JUMmEyZlI0NVRFb1FQeFZwRF9wWjJ6bjlQT2ljWGNFLVVUTDUzdlhsam1vcGh6Q1J0azFISUpmVXdZb3JNSzNzTUVoQ2ZrU1lvaXh2WEl2NXhqWWdHUVpiempuUDU2ZnR6OFY2YTh4bFp0Um9qdWZYNDF0aG5MbXBPVVdPZUdpZ3Jyd1pBTFlmakM0SVJRNl9H?oc=5)
 
@@ -411,136 +541,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhu
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
-
----
-
-### [College of American Pathologists (CAP) Updates 25 Cancer Reporting Protocols, Introducing Major Changes in Breast and Colorectal Cancer Staging](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE9kbVozZ01maW85N0Y5dW5nZm9zeU1qVnZhTk85YmpQSDRFbkRrdnFpT3lsczA3NWhuN2tZQ1h0Zlo2SGdhSWdKMTVMOF9TV3RqLXRsem92UVJJc0lMZGE2TzVYQjVvTV95d0pTb3c0Q1h5NjJZMGc4?oc=5)
-
----
-
-### [In-vitro Colorectal Cancer Screening Tests Market is Experiencing Rapid Growth and is Projected to Reach $1.82Bn by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1NXdFBTczNtQ0F1bFBHNmRWNmc3X1FrcHA1YXVjOFFGRGlBbmJEQXlqT1NFQUU1a2V4RkVlWWgxTmNLUXZ2QXB2cG5KNjMxZU1Dc1doRW82TTFsVUM3YV80dmF3eXdiVXFCek1fZWQtSDNaS1dZMDZqcFotcThTRFJtQW5ZR1ZOY2RQR0V0ZERVVFdNbFdON2V2NEZKcnRqMGZzVTREU01udFRlU2E3X21OTkMxWkZsTHdvTTNybGFHX2tiN0JNNUswTXRRRkpYNFdUWlBSNHRURnZTVGFmUDhuNXVVMU90WkttYjM2SFJreHlnRWNUNFVB?oc=5)
-
----
-
-### [Myriad Genetics, DoMore Diagnostics Launch Phase III Colon Cancer Trial With Multimodal Dx Strategy](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5)
-
----
-
-### [New Blood Test for Detecting Colorectal Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEhEeW8zT0ZPMmN1c3dvR09pckZGbTVmT0ZnbGRrTTFiYlNnQ0YxTjZZbkRoUFhkOHA2S0IwUEY2YUVGdmc2cktnM3pkcFJDbnAwTmpUSlhsZ3FRSFh1VG5NdDVVNkpEYjdsWXRvajZoaF9HdDZrYU1sM2VTTjJZU25FbjVCMlVSZWpUYzhpekRoV1VUdFIyaGxDMEdSOFZyN0ROT3czcDQ5WGVoUFpVbGxGLTM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEhEeW8zT0ZPMmN1c3dvR09pckZGbTVmT0ZnbGRrTTFiYlNnQ0YxTjZZbkRoUFhkOHA2S0IwUEY2YUVGdmc2cktnM3pkcFJDbnAwTmpUSlhsZ3FRSFh1VG5NdDVVNkpEYjdsWXRvajZoaF9HdDZrYU1sM2VTTjJZU25FbjVCMlVSZWpUYzhpekRoV1VUdFIyaGxDMEdSOFZyN0ROT3czcDQ5WGVoUFpVbGxGLTM?oc=5)
-
----
-
-### [Myriad Genetics and DoMore launch Phase III colon cancer trial](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHBHTm9xREhheld6V0VUM01TbWdHMlg0aGI5Qk5yand0NVZsMWhadVp2UTBFNTJEdTlWSm9tVmhrZGJWTDd2Vnpjb2xORGE5dzVmSndlaFNtVnJocGw2b0JEaTU5dHZTOGJPMlB4VHVUM2VydnRmLVltOFh3RlR6YWVjZVFHY0ItMTNnX1lpZUNhLXVwbXI4SVNhLUdRNExqVW5HLVZyaFQ2TXBidHU2dTB1OXhyYTVHZmtqNWhR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHBHTm9xREhheld6V0VUM01TbWdHMlg0aGI5Qk5yand0NVZsMWhadVp2UTBFNTJEdTlWSm9tVmhrZGJWTDd2Vnpjb2xORGE5dzVmSndlaFNtVnJocGw2b0JEaTU5dHZTOGJPMlB4VHVUM2VydnRmLVltOFh3RlR6YWVjZVFHY0ItMTNnX1lpZUNhLXVwbXI4SVNhLUdRNExqVW5HLVZyaFQ2TXBidHU2dTB1OXhyYTVHZmtqNWhR?oc=5)
-
----
-
-### [Myriad Genetics and DoMore Diagnostics Launch Global Phase III LIBRA Trial in Colon Cancer](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY0JxYXN2ZFFEOHBPWVI5RzZVWHFESGJIZEFGcXB3VktxemdhajFwZnZjZFJRYU16UzhPRVpjRWlHWlRjSUduZHNVT29sR2pfS3R6X1V0Qi1NemkzeVpNVXhlQ1EzTXVJTlVCdVRyTldGTjdZVkd1dUhJM21rdFljNXNhNFRJWEFnMGxhRHRzdmREM09SYmJRY05qaW9QZS1Na09VWjF3X2RQbXV6MC11UHZRWmFuVVlhY05PODlyVnc1NEg3Q1R0cGFVVzJSZXZMNEVPM2h0cE9JbllJMFJjSXVwVm50YmdFd3dHU1NWZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaXFkY0JxYXN2ZFFEOHBPWVI5RzZVWHFESGJIZEFGcXB3VktxemdhajFwZnZjZFJRYU16UzhPRVpjRWlHWlRjSUduZHNVT29sR2pfS3R6X1V0Qi1NemkzeVpNVXhlQ1EzTXVJTlVCdVRyTldGTjdZVkd1dUhJM21rdFljNXNhNFRJWEFnMGxhRHRzdmREM09SYmJRY05qaW9QZS1Na09VWjF3X2RQbXV6MC11UHZRWmFuVVlhY05PODlyVnc1NEg3Q1R0cGFVVzJSZXZMNEVPM2h0cE9JbllJMFJjSXVwVm50YmdFd3dHU1NWZw?oc=5) · [The Manila Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlJXX2xqZ0ZDeHEtMElCNnZCRUQ0bHZWeWcyTjdkbTQ3ZkNkWGdZVUlYNmZqWjM3M1hJRGZuaUt1M1BvZTRwaGtWMXZhN1B5ZVBaRFZPTDAtRjltdUQyeVlIRGI3XzlUTUU5YUZYR1NwSlJKa3NLQzc0UWhIN0Rsd0UwUVNzVWpZNFR1ZkJDdFJETDJsbXdkLUdGUExkZGFjV2dkdC1yc0k2V0dueFo2b2x4UndpRW96N2tUNEprN3FRV0YyUVpCVi04eEJfNEJ5RUJGeFl4anZhNzVoMFB3ZUs2YlZUcUtUSF9XQ041dnBzSGVRNi1n0gH8AUFVX3lxTE5Xa0hYY3UxaHpTWGp4Nm5GRkF4WG9yYXhIdzNURkVGem4tSTd1eVVVOTdLWm0zdE9rZ1I1YnRXVDBTMkd4dm5zbmRiclBYQ18xdlBlYWxUeDV2cmE5aWhUWTFMNlkyZXRDT3FRTXVzQmp1ZW5SWGtFVk5ZSHROWmR2enN0UXo5WjREbXlNNThsZldSZ1ZZQXhKdzdRbkVUWER1OXVQRy03bTF3dGthUExDVHM5TVZkRHN5U3otUlpLTjlrYmNxN2ZFNU01SUt6SFNrclU4THg3MnlaZThxV3ZhMlc4cFl6WkJDSlVOdFlWTEhpeUl0UHNxTGhMMw?oc=5)
-
----
-
-### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
-
----
-
-### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
-
-<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
-
----
-
-### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
-
-<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
-
----
-
-### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">cystic neoplasm</span>
-
-<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
-
----
-
-### [Gut bacteria DNA damage could aid colorectal cancer detection - India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [India News Network](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUHJwc1ZfanNZYWMzWGVZODhLZjI2OVduVENaXzBuRXlLV0RseFF2cG1uZTAxZzB4UEU1THRzZkd0akZoSk50NXhyYmN6Yl9KVFk2QzhoaXR4bTJPSUZUT3RBN0k3dFdNRUcxWTdQNXhCOG9iS2lJWWVfYy13LW9xMklTNmdHbElDWmlTTmJGV3FJSkE1NzZMT3piSzZrMWRaUkNoc193ZXpzUQ?oc=5)
-
----
-
-### [Could colorectal cancer in young adults have its roots in childhood?](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGp2cVRHemgwOFpnay13N2Vvak5pbjA4TVp3MEM1T0VfeTA3VFE2eTdwVHozSjE1UVJpaTZ5LXVvX0htUzE1TmlnVXdCVkFCN0J6dXdDOU1NZ0F4SXA3Ny1BT2lTeWtqZjhtSXJVTnI0ZlZWVjZ1R2dyV3FqXzFpd0U2bU5feDJiam9MbnRaY1JKMUtZanpmSjlHVnQxdGhLaHptR3ZvRXZzN2pnaUM3VnVZNzEtUQ?oc=5)
-
----
-
-### [Expression of Concern: Curcumin suppresses crosstalk between colon cancer stem cells and stromal fibroblasts in the tumor microenvironment: Potential role of EMT | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeFVoYmNTUWZXTk9PRVV2SkNNVDR5RU5VWUVfYWgtVUNiTm9QckllRFUyejZqbUJ2S0wxV0tIZFJqNFZkazVVM3lmZEh5eTJMZ2lSQjlwY3ZYRFYzbkd4VUNCM2NITGVDUUJNZDBIM2twMDd0VER3MVVYMEZ5QQ?oc=5)
 
 ---
 

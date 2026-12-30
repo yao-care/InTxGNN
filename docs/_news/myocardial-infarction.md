@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # heart attack (myocardial infarction) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart attack” and li
 2026-12-29
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWpPTWl0UUh5ZkhmSUN1WmNTMHg1VS1SYmxoUzhmd2h5SlVmT3hvdXhPc1ExVkU0UXk0bzhnbjJZUWU3aTRnSmlvYlY0WGZXUDczcjdrLXFfTVhSZWk3UW1udkg5bzE5RU1qSjIzSkZEUk11T3ZFVVBDZGotVklzcFRjRkgwTmpsZU1vQ1AtOHFRUk93eUhsNXA1OTdGVExXUnk4RWs5eF90ak1ZVmFqbV9SbUhjVVRSV3ZBS3pDTTRfY3pqOFM2dVRXWDNlOHFMbnRaeEp2UmF3V3p4?oc=5)
+
+---
+
+### [Be vigilant for end-of-year heart attack spike, NHS warns](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
+
+2026-12-29
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [1News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmVSV1YxT3h
 2026-12-18
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMipgJBVV95cUxOR0d1UDE5UkR5TW5zRDBRb3lQVk1MVl9wMFdCdk9ERzVzblFvNkRMUGV0a05uLUh6cnFuRE5sZFdXdk1udnp4LVY0WEU2X3ZmNmxkeUdNU0Y5bGtKeEdyVmxHek5ldkxzN1huWkJ2VkZYNWVfQ2tVd200VlRTME50aGhHbk5Oc2YxcXlTZXViTFdOTFVMbXR0SGZYZDY1WXNkLWNzV1lvWXZHV3JHMEtWT294SUZiRzItT280enlnX2szWVU5aWFjOW1hQk9LR3RvVjcyRnJwVjR6MnVvX2s4Q1ktYmZ2UmpTR2dJVkc5X2YyelExNmxrOTc5Mi0wa19KWWxLbnpQRnFTbXFwRjJDc3VfWFU5aEZzOW1BNUh0ZFRzRHJLV2fSAasCQVVfeXFMUDc2cnBfVzRSZTBYdElkRkh4UVRUaTd1MExrVTl0QUs0NFNvdFEwanBUZWV1NzR6NERKLXhPQ1RsclA3cDN5QUZZT1NxZ1FOMzhZV0ZVUlh4amk1WnJUTjg2TlBMamlwSVpidUdhSTc4bEJzdGhMekhBcDVRZ2tmRnJrQmlENm5iYTNUS2pzR0tiZHBZR3BLMzFhX3A2S21wQTRJbWVqV0dOYUlldmh1UFhhZ3U1WmI1UU1YQlhXRE96eThnSzVzMDdOVWNyT2R4MHI3SldKRmwwSFFQRHpaZFdULUI4MlhhTnpyQkpkaDZ5M1hJTUNpY1ZJZXhBV3JLT2Fta0k0MGpoOENIQlZHN2ZscE1PT2pCYzFQUHJ1NjRKTkRSb0EyVmxaWjA?oc=5)
-
----
-
-### [A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
-
-2026-12-18
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
 
 ---
 

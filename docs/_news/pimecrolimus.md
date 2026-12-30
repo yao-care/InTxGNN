@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimecrolimus. 3 predicted indications."
 permalink: /news/pimecrolimus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Pimecrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>48 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
 
 ### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
 
@@ -114,6 +114,26 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcXVNYVE3YjUzZlNWd1J6Qldud3otRGRVUkg4RV9rNDJxSmRmQmRLdXhwVFlsNElLc0xHSkhWNzhObmdwNnNxVW5tNnc1MHdYaWkw?oc=5)
+
+---
+
+### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+2026-12-23 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
 
 ---
 

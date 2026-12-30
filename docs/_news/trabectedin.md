@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Trabectedin News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
+
+### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+---
 
 ### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
 
@@ -512,26 +532,6 @@ Source: [IDA Ireland](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWZxe
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
----
-
-### [T-DXd, ADCs and Trial Access in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0hpSkdnd3pxRDJtSnZ4TkgtdDVXSTZXVHJ6em93dzhGdEpqMHRkTDFNVV9GRHU4eFZDWnh3YmlqM2xMQmM5OHFFUzdjcFJpanlUcGlEYVIwSzJMUjZVaEtBcVRBYi03dWdQZm13UFJENUhRRzluVnEta29PQ2U1VExKUWkzOGc?oc=5)
-
----
-
-### [FXYD3 Analysis Finds No Clear Breast Cancer Response Signal](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
 
 ---
 

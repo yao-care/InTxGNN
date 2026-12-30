@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamoxifen. 3 predicted indications."
 permalink: /news/tamoxifen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Tamoxifen News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Tamoxifen with the latest he
 </div>
 
 ## Related News (50)
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
 
 ### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMihwFBVV9
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVY2SURoLUJXYklBUm1lTjh2aVFtVTB2ZEI1c0pmZXJCV2xlUm85WkExZ3VWamRSTVRKREhOclVtb3N5OGJIcG9MV3dxWTZ4X0FGeW1SQ2MtR21FWGpSZXVzdFRCMkxKd1YtUkF1d2ZOM245UGEzV3dXWG11TjFfLUV6dTdFb0YxcEs5Yg?oc=5)
-
----
-
-### [Lab Study Links miR-489-3p to Reduced Aggressive Breast Cancer Cell Behaviors](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEdyVktJX2lLRmlER2JVdzhOWlIwQm11U0tfMlo0dTcxYjc0Z01NdDlGT3dBeHdDVlZHSUZ6M2NoUy1yUG9vUmJOYUpBeTg4NFMwSTNpSDR2QU5GT1Nrc21WZHZXU1k0QXhSTXk1ZXJYNERFeWxlSklfbWpJakd1b2R3WTZSWFlJRVVBU1NaNWF0MU1lMUsyTEYwbVpvMkd4SUJ6VA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEdyVktJX2lLRmlER2JVdzhOWlIwQm11U0tfMlo0dTcxYjc0Z01NdDlGT3dBeHdDVlZHSUZ6M2NoUy1yUG9vUmJOYUpBeTg4NFMwSTNpSDR2QU5GT1Nrc21WZHZXU1k0QXhSTXk1ZXJYNERFeWxlSklfbWpJakd1b2R3WTZSWFlJRVVBU1NaNWF0MU1lMUsyTEYwbVpvMkd4SUJ6VA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about sugar (type 2 diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -46,11 +46,11 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi8AFBVV95cU
 
 ---
 
-### [ADA 2027 Standards of Care Expand CGM Use, Updates Cardiovascular and Kidney Guidance - Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
+### [Major changes in diabetes treatment guidelines: Focus now extends beyond blood sugar to heart, liver and ki... - Bhaskar English](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUxfX1A3QmlFTGRHSG9RR1BORWU2S1dQYzNDdEFyYzFQN1E5RnZNdTNlOFFkdm9Rb2NtNUZvdDN4Uk9SZTdxcVhZMWkxYm1WZmwwSTA3emJzenF1ZEJHdFplNFN3Smg3dlA4ZFRLaE1BVjNjWTRId2NWTC1KWTU2Z1hVRGlHZkdFYUNiSHJLQ1lHSWwzV00waTZGMGU4V3g4cjB3Yi00Y2VGWTFqSTROa0VxYzNXQ2lIaFpMT1prWdIBxAFBVV95cUxPN29GbllLR2w5N3JJY2xya29RM250dXpaMWtlN3cxekgtelJseXRndzk2cFI1ZFotSmdNUnowRnBKbXlMOW5xX0tGaXl0TGZnT3RKSzc2MmxaTnpxNWc4SF9rQkVtb0MtRVhHa0NITXlDNFdOdGR5a2pWaFFRV3dVdTc1cjVwV2N1Rmw1LUtNUTlpeXUxLXduZ1pnN0NidnNMSTlBbnlIbWdMZGNxWXNMcEFQNDRpdkdMcGpyM1ZJTGtoSlhW?oc=5)
 
 2026-12-28
 
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUxfX1A3QmlFTGRHSG9RR1BORWU2S1dQYzNDdEFyYzFQN1E5RnZNdTNlOFFkdm9Rb2NtNUZvdDN4Uk9SZTdxcVhZMWkxYm1WZmwwSTA3emJzenF1ZEJHdFplNFN3Smg3dlA4ZFRLaE1BVjNjWTRId2NWTC1KWTU2Z1hVRGlHZkdFYUNiSHJLQ1lHSWwzV00waTZGMGU4V3g4cjB3Yi00Y2VGWTFqSTROa0VxYzNXQ2lIaFpMT1prWdIBxAFBVV95cUxPN29GbllLR2w5N3JJY2xya29RM250dXpaMWtlN3cxekgtelJseXRndzk2cFI1ZFotSmdNUnowRnBKbXlMOW5xX0tGaXl0TGZnT3RKSzc2MmxaTnpxNWc4SF9rQkVtb0MtRVhHa0NITXlDNFdOdGR5a2pWaFFRV3dVdTc1cjVwV2N1Rmw1LUtNUTlpeXUxLXduZ1pnN0NidnNMSTlBbnlIbWdMZGNxWXNMcEFQNDRpdkdMcGpyM1ZJTGtoSlhW?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
 
@@ -57,6 +57,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SN
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
 
 ---
 

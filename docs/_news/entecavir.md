@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entecavir. 9 predicted indications."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # Entecavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Entecavir?">
-<strong>Entecavir</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Entecavir</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Entecavir with the latest he
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A man with chronic hepatitis C was taken from his own yard to the Territorial Recruitment and Social Support Center and mobilized despite caring for his seriously ill mother — what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">chronic hepatitis C</span>
+
+<span class="news-basis">Link: “chronic hepatitis C” → predicted indication “chronic hepatitis C virus infection” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+---
 
 ### [Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaTdBZ2VWTTlNLWIxY2J5U2ZGT3hjREo3eEJwV1J2V3ZoWmx6ODN2OVJtSE1ZODVDV3VxY2NCVFRhVkxuLVlWU3NhUWJwMldEem9sb2tKYkxiWl9jbUZ3?oc=5)
 

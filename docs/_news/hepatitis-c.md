@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 12 articles, 5 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 15 articles, 5 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Abbott Launches Next-Gen Alinity Anti-HCV Assay For Early Hepatitis C Detection - The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
+
+2026-12-29
+
+Source: [The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
+
+---
+
+### [A man with chronic hepatitis C was taken from his own yard to the Territorial Recruitment and Social Support Center and mobilized despite caring for his seriously ill mother — what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+2026-12-28
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
+
+---
+
+### [Indiana awarded $8 million grant to help fight hepatitis C](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUndJaXZ3WWx4SHEtREotZW01YXV0ZlZ3Z1NRelVIN1FNZ0taNlU0V3JUUldXbVhvYV9NelVQVVZlYklhOS1XZE93bFN5ZkZBQlRNYmZ1Y3Z1ekdlcHZCYjctRDBabXhENll2d3kzX1YtMWw2UDJPaVU5T1ppRWp2aVd3ZmJZaGhYb2h1cTdoTDlLcENnc0ExalpBZGloMk5fMHJNSUhRTk96XzBVZVE3UkVhWmM3TTJvRHRXc19aT1JRMTZOWlZ2bXpBQi1pNHFFblNHaUF4VjgxWEpjUjFpVXpYUmY2U3lrS202RXJiajV3MmcxdXRIcnFOVXFaekxQZDBnSkdUWnZzeWdQY0xOZXdYckVjWmtsWWp4dFBSSkJWQ3lvcjRpNEVGQQ?oc=5)
+
+2026-12-28
+
+Source: [WTHR](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUndJaXZ3WWx4SHEtREotZW01YXV0ZlZ3Z1NRelVIN1FNZ0taNlU0V3JUUldXbVhvYV9NelVQVVZlYklhOS1XZE93bFN5ZkZBQlRNYmZ1Y3Z1ekdlcHZCYjctRDBabXhENll2d3kzX1YtMWw2UDJPaVU5T1ppRWp2aVd3ZmJZaGhYb2h1cTdoTDlLcENnc0ExalpBZGloMk5fMHJNSUhRTk96XzBVZVE3UkVhWmM3TTJvRHRXc19aT1JRMTZOWlZ2bXpBQi1pNHFFblNHaUF4VjgxWEpjUjFpVXpYUmY2U3lrS202RXJiajV3MmcxdXRIcnFOVXFaekxQZDBnSkdUWnZzeWdQY0xOZXdYckVjWmtsWWp4dFBSSkJWQ3lvcjRpNEVGQQ?oc=5)
+
+---
 
 ### [Image of Viral Structure Provides Insight into How Hepatitis C Evades Immunity](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlQSERJQWZtWmNCdGxsT2FoUG0wN0NhX1BTV3lKY1NCOWdqbGlZcGlsbTdYTHFoUm9OVzlGX1hNWENfdmpMQlRyVGVwdEJ6endHRnRybmRkV3lPUmVpVE1uQ2l3V0xMdWhnbVkxemZuQVhVeVJHVFk1a0JSaUQyYjRpUUJ6VE5VbnlLcXZLNzYxcXgza2F6SGdlcDNiRzBCY09BYnVxZUJjUlFfU3N6REJOc3VBN0d3WDJuN0UzZ1ZLcnBHM1NYMWVZSk80RHlwd1HSAdcBQVVfeXFMTnY5bW1WR0hCUXZ2NlZRZXd2T3d5ZkRDUTZSRFNVUnlINFZqOFIxbjEtZ3hTcXE5cXNwN1Z0R0VGRm53UW1HQlFlZE1SWkI1eWRBbS15ZHJpVEZPbF8wZ3Bxel9kVzZoUlNWcF9LRTN6S0hCelpEaXBublB1UUE4aXZKaFVkQlItYy1Ea055NXhjV0ZHNmVDRTgtU2t3TmZfMFB5Ym9NbGJfOUlQdUVoR1ZUR3JUOFc5VWtLalZvZnNPS3diUE90aTUwdzE4ZkRsQVJNOWRjMHM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (congestive heart failure). 50 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # heart failure (congestive heart failure) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [A new theory puts food packaging under scrutiny in the ultra-processed food debate](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDdfcGNOejhGLUdSdU81Ny1JWVF5QTVWcFRCUXlpc0JSc1JobGItNFY0cldkeE94YWZ3NHBHSVJWc3k2WE5wNnpHZkVuQmxnWElpTWxoaHFwRW9uSDVRYjRGRnpQTWVVR3NGQzdkbm9ZQlVqMFUwLS1ienJLbGg1VVVBeDk3bGFqOWJpUlF5bnBmSmx3OFJRWS1icDhlTVBJekhQeTlydXhQUVI1bk40eHFsOEJUdUZFeEh2LWdqOEs3NW41eGJBZ1FR?oc=5)
+
+2026-12-30
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDdfcGNOejhGLUdSdU81Ny1JWVF5QTVWcFRCUXlpc0JSc1JobGItNFY0cldkeE94YWZ3NHBHSVJWc3k2WE5wNnpHZkVuQmxnWElpTWxoaHFwRW9uSDVRYjRGRnpQTWVVR3NGQzdkbm9ZQlVqMFUwLS1ienJLbGg1VVVBeDk3bGFqOWJpUlF5bnBmSmx3OFJRWS1icDhlTVBJekhQeTlydXhQUVI1bk40eHFsOEJUdUZFeEh2LWdqOEs3NW41eGJBZ1FR?oc=5)
+
+---
+
+### [Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+---
 
 ### [Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
 
@@ -413,22 +429,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYW
 2026-12-05
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVZpcl9vNEJWM0dQX1d1RHZhVGNxMVFCRmVVVTIwWnlkNHhTN3NUVFYyZ1FDQVBnWXExQjREVzMybTdWSWpLZi1ZaGcwMngzX2J2RHNCSWFmTjBKaUxJbjhiNkZjWnF2bXF2ZzBFa0tPVEdWSmdXZHRPNVRUOFl2WnlURzJLUUFsSmp6YVF5Y25vN0JPTThCZldPTXRUbzBpQjVmYzJ2aw?oc=5)
-
----
-
-### [Heart failure drugs may also improve heart valve function, imaging study suggests - European Society of Cardiology](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnZ0U3RNd3p1bUh1UlpiWGh1QzRzQjZHQTFSTk9NQjFwWGZLTndjSlNVeDdkay1vWUxhbjFUZ1lxM2JKcktYWHl5RXVLUktzTjBCTC1xVW1kYjJOTmNuZmpXaWVfNEdlT1VqVDF1RFQ5ZnJlM3U3c25FenljNENwWjNudzRFU1BCUXBXUHQwdnBOblRGTEljQm91aDRFcy1uQ3gxYnFkbWJ6cjQyc1JZYnRXWFBWdlI1TnZfaVl2Nm9ESXJONC1WbmFSWDg?oc=5)
-
-2026-12-05
-
-Source: [European Society of Cardiology](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWnZ0U3RNd3p1bUh1UlpiWGh1QzRzQjZHQTFSTk9NQjFwWGZLTndjSlNVeDdkay1vWUxhbjFUZ1lxM2JKcktYWHl5RXVLUktzTjBCTC1xVW1kYjJOTmNuZmpXaWVfNEdlT1VqVDF1RFQ5ZnJlM3U3c25FenljNENwWjNudzRFU1BCUXBXUHQwdnBOblRGTEljQm91aDRFcy1uQ3gxYnFkbWJ6cjQyc1JZYnRXWFBWdlI1TnZfaVl2Nm9ESXJONC1WbmFSWDg?oc=5)
-
----
-
-### [AI analysis of liver scans could help predict heart failure risk, study finds](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
-
-2026-12-04
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aLU1uXzAxUDlrYVBOME4xY2thMTJFcTRsblVqMmNTQ1FiZHM1NEtFU01vbVZkdUh6RUtDOU5CSkUwQTE5SVZsZVJ1VjV5OUN2bGVJ?oc=5)
 
 ---
 

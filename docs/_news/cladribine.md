@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Cladribine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 </div>
 
 ## Related News (50)
+
+### [HBV-Related Liver Cancer Reflects Diverse Viral and Immune Pathways](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
+
+---
 
 ### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
 
@@ -208,6 +218,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE91T2hLNEl
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
+
+### [Liver Cancer Case Shows Tumor Shrinkage Amid Uncertain Scans](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDlvV0I0QmRKd1hxT2tPaklUcEdCb1BxT3pWZm4wY28tQXhSaG05VUpMejVCYUh1WkdNS0RNTHRHb09DdWJMNUxfYXJ3emh0SUdGQUZmWXo4YmQ0NU9LcUdoa2NTREdrOGNKWEs2U3BKV0M2WFgxT2FCMVg3NVFob2xyQzZpSnRqSGpjcnFn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
+
+<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDlvV0I0QmRKd1hxT2tPaklUcEdCb1BxT3pWZm4wY28tQXhSaG05VUpMejVCYUh1WkdNS0RNTHRHb09DdWJMNUxfYXJ3emh0SUdGQUZmWXo4YmQ0NU9LcUdoa2NTREdrOGNKWEs2U3BKV0M2WFgxT2FCMVg3NVFob2xyQzZpSnRqSGpjcnFn?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQj
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
-
----
-
-### [#SHOWBIZ: Aedy Ashraf's father diagnosed with liver cancer - NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [NST Online](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmx0OExhT2lCamt6NHRYMzI3R0lWb1o4ZDZaWi1pUkdMM25sMHBjLTNuOWl5V1ppS1NKNHVZRE1fdVJ2XzFYaDdUTHZMN3ZJRzRrZEZ2WGZWajRBVlNERmp2cHRDNl9EdW1OWExVVm9LWi1TNUk1NzR3RWxfVzlCUlRzUkFPUzFTZmtfcS1JSUM3enVkRGpqMjVOSWhaN0psSXhuZUt3czBld9IBrwFBVV95cUxPa1Q1YjFOOWNneGt3VXl0alJlVVY0M0FHWXFNMmZwaFN6RHUwNzFzS1QzM1hlcVYyblNQU3lEaTkxdzRsUUdCU2tIbFZNVkhHUUpEWjZJOUhsZlpadTJWQ04zVU10WGQtV2dLSkhvbGxySVhFTERJd2tZZGF2UDhQU3ZrbXlZVndLcDNvellhS0xzZV9qYkRtSGlEM3J0U1VZZHg5bkpLNUc3SG5uV0VV?oc=5)
-
----
-
-### [Actor Kim Jung-nan's Pet Cat Battles Tumors After Liver Cancer Surgery](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTJWb2hrT1pxMXFnOFlzMUlDM1FjUWhhYkNZdnVsUllydnpOZExQT3pyN1dONldsZ2JJZjhjXzZZUjFueElJbVhIalZGRnp3dnRnQlh5aVBScUNOaXpYNUs3V1dFdk9UeHhPQlluaU14WFo2d0EzTUxCTkJlU1dOZFQxMG9GWl8wLTc1dTNB?oc=5)
 
 ---
 

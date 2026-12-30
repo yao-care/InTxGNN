@@ -3,9 +3,9 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 18 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 19 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # AFib (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Study links very high long-term use of some allergy and bladder medicines to a 65% higher AFib risk - Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
 
 2026-12-29
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
+
+2026-12-28
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
 
 ---
 

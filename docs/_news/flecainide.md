@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Flecainide News
@@ -100,6 +100,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
 
 ---
 
@@ -333,6 +343,16 @@ Source: [ABP Live English](https://news.google.com/rss/articles/CBMixgFBVV95cUxQ
 
 ---
 
+### [Winter Cold Can Increase Stroke Risk: Aster Prime Hospital Neuro spine surgeon Advises Caution - India Education Diary](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ09JdkV4SENhdUkyWGRqUmJuOG1JVFBTYm03RGpscElTWGgtTjJ2ZElLWGRndGMyaVpjU3pZNTdqeE1MNnF0TjZNQWhrTWVlb1NnZWNDSmRwZHRsczczWmdoUXpRdnlRa3c1VWZ1OTNEdzI4R2VfNTZSLWE3dzFiX1kwR2paS0p1Ym45c3VEcWUtNzJMTVBUX3dBMDNZSkE3OVNVV3ZrWVNWTnpUQ3EyTTlYUll4Y1pNQlBLVWxoVGh4TlU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [India Education Diary](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ09JdkV4SENhdUkyWGRqUmJuOG1JVFBTYm03RGpscElTWGgtTjJ2ZElLWGRndGMyaVpjU3pZNTdqeE1MNnF0TjZNQWhrTWVlb1NnZWNDSmRwZHRsczczWmdoUXpRdnlRa3c1VWZ1OTNEdzI4R2VfNTZSLWE3dzFiX1kwR2paS0p1Ym45c3VEcWUtNzJMTVBUX3dBMDNZSkE3OVNVV3ZrWVNWTnpUQ3EyTTlYUll4Y1pNQlBLVWxoVGh4TlU?oc=5)
+
+---
+
 ### [Doctors could predict heart attack and stroke risk up to 30 years earlier - Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -520,32 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
-
----
-
-### [Megan Burgess' life changed overnight after she began to feel sick in school. The 14-year-old had been sat in class at Rainhill High on October 13 when she began to feel nauseous.
-
-Teachers called Megan's mum, Emma Burgess, to come and collect her daughter and take her home, telling her the schoolgirl had had a 'funny turn'. But when the 42-year-old arrived at the school she found her daughter's legs were quite wobbly and she had to help her to the car.
-
-Things failed to improve when Megan got home, with her headache continuing to worsen so her concerned mum decided to take her to A&E. She continued: "I said, 'Go for a wee while I get the bags together.' And I turned my back as I was picking things up and when I turned back around she was on the living room floor." 
-
-Megan was taken to Whiston Hospital and underwent various tests, with doctors initially struggling to work out what was causing her symptoms. However, after ruling out a stroke and a number of other conditions, Megan was d](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGl5OGJIR3lWZlFoWjZSTGpOdzFWLUFzRFA1VnA4YnA5VVd2NVNiRFgtRmxRYjRXcExGSFVkcmJIaGxUVV9ENE90SEhOVFYxZzJaaUJCRUszLVVTVkhtdTVFZjNYWThZUE9USVZ1dEZQZ2tqUWRVSGxEN29PY254ZkVIeDhmeTh2LUlxR2xWRjdGSWswa1M4aV93SWFZX3lOWWZfSTJwVjFySk81aURMNnQ0Um5Nd3Z2cHlNdTNPaXN6OFdoMXV2R2tTYXdlenJnUTFXaUt1N2t3amoxNWFOMw?oc=5)
-
----
-
-### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 

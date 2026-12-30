@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nicorandil News
@@ -127,6 +127,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [BuzzFeed](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
+
+---
+
+### [63-year-old man with severe chest pain at gas station, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlY2dEVrWnVXZVN0RWx1elRIeGhCSURhY1ZSR3VqQjZOUzJKOTJJRUQ3bGZjTkpkOEdQSmFIYjFkUXItRkZGVzBucWtzTlRoX2xacE0xVDF1SVBZR0dNX3V2dlBuV1NWTTRMSThsMjJKUzlHc1ZQUDJFbjNPXzB4Q01SOXZtWjBQTUYwMzVZa2Z3U2ZKX25LaXZqY1RmcDZDXzdJVGhvRjZ5WmN0WlAzQllweFhyRlNha0xVVmltdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlY2dEVrWnVXZVN0RWx1elRIeGhCSURhY1ZSR3VqQjZOUzJKOTJJRUQ3bGZjTkpkOEdQSmFIYjFkUXItRkZGVzBucWtzTlRoX2xacE0xVDF1SVBZR0dNX3V2dlBuV1NWTTRMSThsMjJKUzlHc1ZQUDJFbjNPXzB4Q01SOXZtWjBQTUYwMzVZa2Z3U2ZKX25LaXZqY1RmcDZDXzdJVGhvRjZ5WmN0WlAzQllweFhyRlNha0xVVmltdw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95c
 <span class="news-basis">Link: “chest pain” → original (approved) indication</span>
 
 Source: [The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkhWXzRPYV9wOEFIV09EbFNMTVNPNjF4SFdvVl9TaXhLNjhmTGtiQ3NEcUtfU2hBV3FlYVZVVXpmSEJxYWxxY0dEZ3RkWmdHM05QOVZodW5TLXBSbGhOb3JscnBqVTR2dlREZXdtMzR2czM0dHEtNkF3SGJzbnNoVjNwWXl3V19EakVINWp6LVctdkd1b0Y2cVhVUVNraVRReElwbC03M3B6alBXWHhwXzFuRHVMMlhWd1lCNzJXT1QtUE00SVE?oc=5)
-
----
-
-### [Scientists regrow knee cartilage offering new osteoarthritis therapy for the elderly | Business Mirror - newspaper](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUZ5Nk9SM2cxR25reE44eWQxU2x6MDVwXzZGUjNmc2o0TTZTU1hJWndPU1RvSWE3T3R6NU1CbUlnWTY3OFVVNnNoQXpOUjNtbVNpWk95eEZoZXp0WHRVZWJrODhTeWR4N1N3NXI4MXI5bWY0NUt5UUV5WFNiZEp1MEJXZk5Hd0ZUYlMwVFQxbTY3eEdseWMzRE9PbGN6S2Q3ZjBFQTJwdnVhclMxTG4zOTM5dzkxUXA1dHVTZmQ2QlZKdXphemY5WlpSRS16cGpTM3RiQ3lPUE5XZw?oc=5)
 
 ---
 

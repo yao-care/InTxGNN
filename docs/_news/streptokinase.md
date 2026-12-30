@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Streptokinase News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 </div>
 
 ## Related News (50)
+
+### [Calculator Underestimates CVD Risk After Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlU1UlBXSk10djBrME9jZjNCc3BrRVdmM09ERTVDaFRDT2tpMzFlMG1uUzBJazcxeVBLa2E2Q3ViMUxLNnJXQVZsNm9fekVxOXduUW5EaEZJTjNIQWxJQzBTb0NTQ2hVeTQ2OURTaUoxVTllMnJxQmJXM3FOdWZqd0QxcWI4MklVYzNyU0lpRFlMWXR1YlBfdlhRekx2VWxIdHBvcFEzR1drVm1DMGc?oc=5)
+
+---
 
 ### [81 Cardiac Admissions In A Week In Kolkata, 49 Heart Attacks In Srinagar: How Winter Affects Your Health](https://news.google.com/rss/articles/CBMigwJBVV95cUxNbzFhb1U3MzRqMmZ4YV9IWGsxMkw5dHBDR3liNFEzZmQ0LU96T01qODVOU3V0TEQtVlJPZzFHejdlSTVRRWNHTFJya2dzbHphc1RHUDU3WnJvLVVFckZ1VGxJeDhkN0hnS2JzYWROczRseXpha3FwS21oV2FKVENNZnJ2bkpSQloycFVIQ1A5V2lrWlpDNTZCZnZDVHNyNEJoN19RdVZUd0ZMUDkxQjNkQnIwQWdHVEEzNER2WDdDTTBBaDJHUkpYTGRxR3VMU0VJWXVmT2Q3cVg3TktINkxTaTd4eTFaempBaVhtSG1nQnl3enE4VXo4eWFQUlFkRWFaOHlj0gGIAkFVX3lxTE1FVEJyU1NZNGZKdEJua1ctY0NCOFJMeUwzZzBCQjdFVU1Tb051UlhXeV9MVWNQTXRQMTJwd0tocDcwVlRsMUExakFRRzUxOGk4bzFROHo5MU9scjhTeE1ENGlaN003VlRnZUZXOUVxMGNoQ05oQ2hfT05DdTI4ampGVVNneVRKVXZmOUJtT25oR1BBazhHNDM1R21QOHNLNWozb09HSTVnVEtJVjRYV3ZNUTI0WXhHQzc4U1BUYWI0dVdmMl81bVZIMTE3cHROVHVEN0hmNk03SlQzY3dWZjlfWG9YbllDTlpYYzViTG5MSmhDam9TZU9mMUtncGRlVEpWNmp5MUhrYw?oc=5)
 
@@ -121,7 +131,7 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTD
 
 ### [ADA 2027 Standards of Care Expand CGM Use, Updates Cardiovascular and Kidney Guidance - Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
 
-2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
+2026-12-28 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -409,6 +419,16 @@ Source: [Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyN
 
 ---
 
+### [Winter Cold Can Increase Stroke Risk: Aster Prime Hospital Neuro spine surgeon Advises Caution - India Education Diary](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ09JdkV4SENhdUkyWGRqUmJuOG1JVFBTYm03RGpscElTWGgtTjJ2ZElLWGRndGMyaVpjU3pZNTdqeE1MNnF0TjZNQWhrTWVlb1NnZWNDSmRwZHRsczczWmdoUXpRdnlRa3c1VWZ1OTNEdzI4R2VfNTZSLWE3dzFiX1kwR2paS0p1Ym45c3VEcWUtNzJMTVBUX3dBMDNZSkE3OVNVV3ZrWVNWTnpUQ3EyTTlYUll4Y1pNQlBLVWxoVGh4TlU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [India Education Diary](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ09JdkV4SENhdUkyWGRqUmJuOG1JVFBTYm03RGpscElTWGgtTjJ2ZElLWGRndGMyaVpjU3pZNTdqeE1MNnF0TjZNQWhrTWVlb1NnZWNDSmRwZHRsczczWmdoUXpRdnlRa3c1VWZ1OTNEdzI4R2VfNTZSLWE3dzFiX1kwR2paS0p1Ym45c3VEcWUtNzJMTVBUX3dBMDNZSkE3OVNVV3ZrWVNWTnpUQ3EyTTlYUll4Y1pNQlBLVWxoVGh4TlU?oc=5)
+
+---
+
 ### [Peripartum mental health and long-term cardiovascular risk: A neglected window for prevention in women - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE41YXVNNWNtM0hEVVUzSUhiRDc2M0kzbkppcGdZMjBHcEYybUROS0dzaEJWRVFacWg4U1pSMlRRTE1pOUJEQi14S3p6ZTY0UlpycU9fLXZPR0tHTEFhNk94ckl1X2pnX0VRWmgw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cardiovascular</span>
@@ -516,26 +536,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxPM
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxQbGJXRDlDdmpkQTh4QzlVdGJOdmJaaDBYN2drZ0xGRU1NLVhIeEswdm5TX2dzU0lWelBRWHNYbDh6bTloa1FtTTdqenFBWGZlbEszQzh6VTVldWtoX1JsamNiWFdoV3JnU28xcUk1bHJCWTFOempuUnhYQ1FBMGxRSDk5S1RDYkRScXhrS1VWUHhEcXZoNFBRM1J5Z3ZZX3kyMnBWRDNTSHRhQkNXY3d2NjJ3WEhZX3diQVUtaXBTUGZEeFgzVmwtY3JrN1JENEVJT3pDRTRYSkZfR0tHNlZVTk5zTFJwUGYweEVyRmpuYTdkRDMzeGliTzdSYlRzTjdRdHIwNXktamlEQ1NSYmdnbXVfa1JHN3ln?oc=5)
-
----
-
-### [New Heart Health Guidelines Emphasize Prevention at Every Age](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmV4WGRCdktrRWpsZmRZOWF0cGVuUmkzdnBxMXJsNllVRGpUMjVwNXBLaDZFZEdJVGN5QkprblRDVWh5V3BxaHYtVzlOenBNVFlaOW9jX1U0NWZXdW9xSjU5M01uQzNsOUxob1JXVU00ZGtReS1JRElNNDdwMnFXX2VjaVQwR19MbERlZi1DV3FFVzlLM2VOSWVHNkdfRERtRUlqdGp5UFo?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmV4WGRCdktrRWpsZmRZOWF0cGVuUmkzdnBxMXJsNllVRGpUMjVwNXBLaDZFZEdJVGN5QkprblRDVWh5V3BxaHYtVzlOenBNVFlaOW9jX1U0NWZXdW9xSjU5M01uQzNsOUxob1JXVU00ZGtReS1JRElNNDdwMnFXX2VjaVQwR19MbERlZi1DV3FFVzlLM2VOSWVHNkdfRERtRUlqdGp5UFo?oc=5)
-
----
-
-### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 32 articles, 2 related drugs."
+description: "Health news about asthma. 33 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
 
@@ -45,6 +45,14 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SN
 2026-12-29
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ1Z21JRVIyb2FmU0ZHeUNfcVUzZlY1NG9NblNpU0dDWmlDTXpOVldRdUt4VWt1U2VQOHpEei0yNVRLWU9PME9mdnFqTmxkZFpuUHp4dlIyQWQ2SVAtU01rV01TZUJuLTB0ZDBlU1VsV2tvUnNVSWcxcw?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
+
+2026-12-28
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
 
 ---
 

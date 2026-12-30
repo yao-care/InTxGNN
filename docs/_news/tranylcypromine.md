@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tranylcypromine. 7 predicted indications."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tranylcypromine News
@@ -68,6 +68,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDJqQUNBdExmMW53X1QwbkZ4OE5wcFhyWHZBRWRla2F4bG03N04waTRzUXI1ZVI2S1Q2LWpHcFd2cTdrTUR5aUxnWjE2Q2p1UjZzTW5BZXprdEprMXU0cDZUVV9VbUhNNzFQamhpUkxGYjBQdlFMRjgtbHlUTXp2MVN4TU1hNWdiSWRXNUFIV0ZBUDhxRDZoZ3FNSVZ6eWdZX2dtRjI2UVZkTTJ1VmRzbNIBtgFBVV95cUxNRzlIc2J0bmZjeTNXR0c0ak9yVTdnYVd6cE1xNTZGTlozTmRRbXBrWk90aFA3SUFqaVJicHhNNEJNcUFiZVlJWnVMOE5FRGFTdzRlbXNXZ1BrNHpPc3ZlLWw4aENGTmpJcXlkcHpJbXZvbElRSHpEMWExa1lXeGRfc1RvVzh0eGx3bHVvQ3V4cklvSHpuci1ZZVB4SlB2SGl6N1FxUGVLRHVucmY2SUZQT0lESEFpZw?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFxUmg1RlhEbWVfRnhzeEYxYThZMW9YdjBCWnlPdExlSUhnckVLOFFkMzgxc1VpZXczcDZPN1dpbGtEbW5tQ25JdmNLaFVnZEQ1TGN3ZG5aRV9FQ3BUNk40Zll6MHlPOGxJYkJnYzA2WHRfYl9EaDZUWHZSN0dGbHJ5bXNHeGhl?oc=5)
-
----
-
-### [Neurosis announce Red Rocks show with Godspeed You! Black Emperor](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [NextMosh](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1o3eGRlSzNHNXMtWjlLSk1HbWcxUVN1UW9EZW1qRERwUWJxUTBPMS03b0ViVWdaWkotcWxZY3R1NExTNUU4aTNhTDVOWVY1c0V2WHRXbklxNHkwSmNJclNENm5fZVM3QlhESXEtTEdHSWtLTFRuMUxkSmZtdlR0OU5BZmwyTnJmQ0xvSk1RTQ?oc=5)
 
 ---
 

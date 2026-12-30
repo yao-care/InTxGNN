@@ -3,9 +3,9 @@ layout: default
 title: "chest pain (angina pectoris) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chest pain (angina pectoris). 10 articles, 1 related drugs."
+description: "Health news about chest pain (angina pectoris). 11 articles, 1 related drugs."
 permalink: /news/angina-pectoris/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # chest pain (angina pectoris) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about chest pain (angina pectoris)?">
-<strong>chest pain (angina pectoris)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>chest pain (angina pectoris)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “chest pain” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [63-year-old man with severe chest pain at gas station, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlY2dEVrWnVXZVN0RWx1elRIeGhCSURhY1ZSR3VqQjZOUzJKOTJJRUQ3bGZjTkpkOEdQSmFIYjFkUXItRkZGVzBucWtzTlRoX2xacE0xVDF1SVBZR0dNX3V2dlBuV1NWTTRMSThsMjJKUzlHc1ZQUDJFbjNPXzB4Q01SOXZtWjBQTUYwMzVZa2Z3U2ZKX25LaXZqY1RmcDZDXzdJVGhvRjZ5WmN0WlAzQllweFhyRlNha0xVVmltdw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlY2dEVrWnVXZVN0RWx1elRIeGhCSURhY1ZSR3VqQjZOUzJKOTJJRUQ3bGZjTkpkOEdQSmFIYjFkUXItRkZGVzBucWtzTlRoX2xacE0xVDF1SVBZR0dNX3V2dlBuV1NWTTRMSThsMjJKUzlHc1ZQUDJFbjNPXzB4Q01SOXZtWjBQTUYwMzVZa2Z3U2ZKX25LaXZqY1RmcDZDXzdJVGhvRjZ5WmN0WlAzQllweFhyRlNha0xVVmltdw?oc=5)
+
+---
 
 ### [71-year-old woman treated for chest pain and breathing trouble, Owosso MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU1tbmo4dFdITW40U19Udmx4bldwWmZEZnpfWnhGYVBKM0NQZE85NE5nNjZLZTF1NFVmREJzTVV0WWlfLXhDcVQyR0pKc2R4dUV6VkV0WXR3aXBfanFtajNRNktXMUJvVW92T1g4WHFMem8yc29DRy1iM1dLMTBPVFluc3JmM1pta0o1RHRpT2hSdnJzSW1IT292dXQwQUszcmxQeWhQempXYjhQM3pXWUV4WVA4S2pnemI2SS1HU2dCOTdtMU1CMzdMQTh0QQ?oc=5)
 
