@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
 
@@ -290,26 +290,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMizwFBVV95cUxO
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWktWk9WU3UyTlJoRXdyM2EyclFNbVZEeGtQU3N6RnBJQ0J3NG1zNEVqM2hSbFB0b21JOXN1NThQRWp4dTRGaEkydW05dlJfUUVMZTJiSlZHeDNGVkNNd3pYcTljQUEyQkFnZEdaRDlDWkRHRmxsWFlvVTRjaVhPeGxNYVcwQWF0Njk2YXF5c0JiTTZlclB3ZnFMYzBWYjE3Q0pOOUdMN1ljb3RxVDZPTmZTMWJDMkotVmRyQ0FuN040b0NIeldvU3FwOUFvM1UtdkZQTjBB0gHbAUFVX3lxTE9lR0NoN0l5VEtOMDhvbDVOWkVhamU4SEt1VWFyY2J5Skw3bXh5VWM5ZjRmOW1MZmhpdEhyWHBtSXVMTml0VFFka1BtLWtRUkZxNU5TTUxMTnVxQUJ5NzdOZFI0bXJ3d2VKdFRTcHFuZURYbXR3T18tV25PM3JPWjN2MlFzSVVNb2lTQmNKOGxtVzFiRkJJY1ZSNHc2ZFR0ZXMzYmdqNV80eTFHRmtMbEJkdHloT01aMWNaUExSM21qUmdhMG1CcmIyTzRjU2VMV1pCUUpRblkyWkZMVQ?oc=5)
-
----
-
-### [Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
-
-2026-11-30 <span class="news-indication-tag">juvenile idiopathic arthritis</span>
-
-<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5)
-
----
-
-### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zonisamide. 9 predicted indications."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Zonisamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Zonisamide?">
-<strong>Zonisamide</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Zonisamide</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Zonisamide with the latest h
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">red eye</span>
+
+<span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+---
 
 ### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 

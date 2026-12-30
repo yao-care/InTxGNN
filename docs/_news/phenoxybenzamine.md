@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenoxybenzamine. 2 predicted indications."
 permalink: /news/phenoxybenzamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Phenoxybenzamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Phenoxybenzamine?">
-<strong>Phenoxybenzamine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Phenoxybenzamine</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Phenoxybenzamine with the la
 <p><a href="{{ '/drugs/phenoxybenzamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Pheochromocytoma in Pregnancy: Anesthetic Challenges in an Elective Cesarean Section](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWsxZnlpMzZFNHJYOG1UNFpuV0tjTEZmZ3EzYnN1U2pZNTBlNG93TFowaWVJNm5PS25qZkpmaU44Q1d4N2E1WUhxNWlCOFZiNldRTUJRR0thWUJWTmJBel95bG9wTmxUdWxya1JmRTZmRkFTZWdCSXlRSVNXUlV5NndJakp6SnRCQTJ5cS1aZ2dzc0h1c1V6NHUyQ1RmTlZKUXdhODFXN1c5d3B2bmJoUGVUMkQ1dE9XR2xRZUMwWW5acWRkNy1uTFJncXhwNTBILUdOQ1NVd3E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWsxZnlpMzZFNHJYOG1UNFpuV0tjTEZmZ3EzYnN1U2pZNTBlNG93TFowaWVJNm5PS25qZkpmaU44Q1d4N2E1WUhxNWlCOFZiNldRTUJRR0thWUJWTmJBel95bG9wTmxUdWxya1JmRTZmRkFTZWdCSXlRSVNXUlV5NndJakp6SnRCQTJ5cS1aZ2dzc0h1c1V6NHUyQ1RmTlZKUXdhODFXN1c5d3B2bmJoUGVUMkQ1dE9XR2xRZUMwWW5acWRkNy1uTFJncXhwNTBILUdOQ1NVd3E?oc=5)
+
+---
 
 ### [Role of Cardiac Magnetic Resonance Imaging in Revealing Occult Pheochromocytoma in a Patient With Myocardial Injury](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
 

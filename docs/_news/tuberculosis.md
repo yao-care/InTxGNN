@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 31 articles, 5 related drugs."
+description: "Health news about tuberculosis. 30 articles, 5 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>31 news articles</strong> and 5 related drugs.
+<strong>tuberculosis</strong> currently has <strong>30 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [When Tuberculosis Is Not the Culprit: A Necrotic Lung Mass With Bronchial Cutoff Revealing Poorly Differentiated Carcinoma](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
 
@@ -273,14 +273,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSV
 2026-12-01
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
-
----
-
-### [Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
-
-2026-11-30
-
-Source: [Livemint](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5)
 
 ---
 

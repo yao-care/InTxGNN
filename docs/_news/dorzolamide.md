@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [TK Carter cause of death: Systolic heart failure at 69, examiner reported](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
+
+---
+
 ### [A new theory puts food packaging under scrutiny in the ultra-processed food debate](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDdfcGNOejhGLUdSdU81Ny1JWVF5QTVWcFRCUXlpc0JSc1JobGItNFY0cldkeE94YWZ3NHBHSVJWc3k2WE5wNnpHZkVuQmxnWElpTWxoaHFwRW9uSDVRYjRGRnpQTWVVR3NGQzdkbm9ZQlVqMFUwLS1ienJLbGg1VVVBeDk3bGFqOWJpUlF5bnBmSmx3OFJRWS1icDhlTVBJekhQeTlydXhQUVI1bk40eHFsOEJUdUZFeEh2LWdqOEs3NW41eGJBZ1FR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">heart failure</span>
@@ -528,16 +538,6 @@ Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcD
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajluU0VHamhLQk9xUXRnN0dzRFQ2STd1d2QtQXkwOGFaMEs0dUNjV29fTDJubWNJTVMtMjdZVkRsN0NGT1pqczVjLS1MQkhyLW05ZGR5RlpjUkVHejRNYUlWRVZ4akVvQ3l1UDFzTU1wMXItWjBxRWpEZHFvT0tjV3Z4WkpnblAxYlFDUEZ2NjBUaENCengwV2NlLUsycF9DR09zaFIzaHJTdUUzc2J1OGRWMXplVlI0OF9NdW9fY2YwbUE1VG43Mw?oc=5)
-
----
-
-### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
 
 ---
 

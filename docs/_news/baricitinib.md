@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baricitinib. 2 predicted indications."
 permalink: /news/baricitinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Baricitinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Baricitinib?">
-<strong>Baricitinib</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
+<strong>Baricitinib</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Baricitinib with the latest 
 <p><a href="{{ '/drugs/baricitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [Case Report Documents Still’s Disease Following Established Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+---
+
+### [Rheumatoid Arthritis: Targeted Therapies Not Created Equal for Infection Risk - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
 
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
@@ -323,16 +363,6 @@ Source: [Blavity News](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4
 <span class="news-basis">Link: “joint pain” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
----
-
-### [Can Smartwatches Help Predict Arthritis Flares: Here's What Study Finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
-
-2026-11-30 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZPc3BsNTlFTm9mV2dObzN0RFRoVFA4bGxyNVg1Z2ZCNG51T1N5MzRCTDZSbDJ2cW1tYkFUU0lMa2RtdjJGNE5WaE5xa0RIYmc1WVdZTUw3VWxPeFlVcFhUT3J6eTBoVWllbVgwT05ZdWFhb0V2amdDNWhONHVnSUhaay0ybWpOanBtaFlMaHNzb3MyOWhvRXh1aVY4Wjk5aVk1MVBZSFJkQWpSOFJQUU01d0k?oc=5)
 
 ---
 

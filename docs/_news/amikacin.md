@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -511,16 +511,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNN
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
-
----
-
-### [Fighting against severe but preventable pneumonia - Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmRaWGRWNndsMVFtS1ZKeWd4RUZuT21EYXYwM2p0V1A3YkxaT0EzbjVQWFNhbVFYVDdlNEtiTEtVa2JMYmJ0cFlPZnh3V0haY09J?oc=5)
-
-2026-11-30 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmRaWGRWNndsMVFtS1ZKeWd4RUZuT21EYXYwM2p0V1A3YkxaT0EzbjVQWFNhbVFYVDdlNEtiTEtVa2JMYmJ0cFlPZnh3V0haY09J?oc=5)
 
 ---
 

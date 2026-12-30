@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclandelate. 9 predicted indications."
 permalink: /news/cyclandelate/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cyclandelate News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Cyclandelate with the latest
 
 ## Related News (50)
 
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [Case Report Documents Still’s Disease Following Established Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGtYRkZ1Z1hhQzhZREhKRXlGN0NsY1d4NDBNXzdGOVcxR0JoRDNyMjBCNmI1dF9RY0tPUDlURmF2UVFMZjNCRnp0bkVvVndQcE92b0pyVnNPMHZzaTNMNmhLRHN4UVdtWFotNVl5MUk3dXR2YzdGVDVkWWRoZ1IyTzd3ZDl6SFRncVUwRWRDc1N3aGd5UmJ4VUZRS2ZmbzlGU3Z4SUNFMA?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Rheumatoid Arthritis: Targeted Therapies Not Created Equal for Infection Risk - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+---
+
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -60,6 +120,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3JtdDRiWDFfR3RsZHl3Uml5OFpyZk90QTNxNFVFcnNCX3VLQmZMT1hvS2Mzdk5lNTJrdHg4a2hURDFjUnlGSk4xak5fMmtVSUhHdnkxdlJrR2JhZUEwMVlyeXJJaE1HaTV1aG5Ma1U1NGk0S2ZyTjQ3M3VjT1YtbVBxR3l6V1Zfdnk0NGowamxZekt4WlNjdHR6V3QwQW43V3JzMVBESUQ4M0g3aGR1TzhqNA?oc=5)
+
+---
+
+### [Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2Jkdi
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
-
----
-
-### [A tiny implant could change how doctors treat rheumatoid arthritis - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlJ2NEx4TnVKQWlxTTNZMndXRlB5aVBxZWtQZVZ0MmU5bjktOWVhRlBWVHBGNGV0M2dnTUlaSndycWZMeUZCbjZOblp6LVl2SHFOSlZNNkNCNEVpV0M3RTAyQXVuVU9fNHlaUlhkWFdyLXFvUkZhSEVsZUdlUVR4QVo0VWRxQmVvcnJfS2xxcjJCcjBtMzJFVUlubUVSR3JKbFhqdmZVVGRjNmJEbUwxNXJGNmFHcVE?oc=5)
-
----
-
-### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
----
-
-### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
-2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
----
-
-### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
----
-
-### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
----
-
-### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
-
----
-
-### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
 
 ---
 

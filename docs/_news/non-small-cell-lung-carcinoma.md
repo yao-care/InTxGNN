@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (non-small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (non-small cell lung carcinoma). 17 articles, 9 related drugs."
+description: "Health news about NSCLC (non-small cell lung carcinoma). 16 articles, 9 related drugs."
 permalink: /news/non-small-cell-lung-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # NSCLC (non-small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (non-small cell lung carcinoma)?">
-<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>17 news articles</strong> and 9 related drugs.
+<strong>NSCLC (non-small cell lung carcinoma)</strong> currently has <strong>16 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 
@@ -172,14 +172,6 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimgFBVV9
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVVxdVBYVUxIZWNUSTRNbE0xMzZmb2RuNHk1MXFydTlGa2NVMlZYUUxhZjlOMU1yb2ktZGE5M1h5Qy1HWHdpX25GdEJrRDU1ODRTdTNSZE1YUzA5MDlJRm5EMjBtU1czYVRlRkRrTmNyVWN5anNGTXVHY2c4bXZ4UFlmZEJ5b2dHTGUtdzZKLW1rSnhPY2hZ?oc=5)
-
----
-
-### [Real-World Management of EGFR Exon 20 Insertion-Mutated Non-small Cell Lung Cancer (NSCLC) With Brain Metastases in a High-Risk Patient: A Case Report and Literature Review Integrating Amivantamab and Pemetrexed](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi5gJBVV95cUxON1VFX0ctekRhU2RfcjZvNnhIczRKb0dIMTFERUxqUHNtNm1QaXVGdlB6M0RkOE1JYkRHMzFRT2hwVDV1N19TOFlIMnMxdktKVmZjNWZMcjJIVVFDVnA5Z2trMm9CV21MbkZEOHJKRUFERm9nZlR3VWkxZS1scnFmNjRSdmo2SEIxeEFhSl82WkZzcmZkZVNKbFUyZkc5UDliUmF4ejM4UDBlOVFqQ25WVkhsTFVRUUljY1MxMGJieUZMMERXLTJpSkdMeVV2VlN4bUpKTkw5Vm1HczdJcHVFeGdOR09pWU5Fb2w1SFQzMU5tQXoxUmd1R21aSW9vWUUtUTNCeEFYS1dBRDJWUWt6ajFhcFJxem1fZzFhYTZhYnVnWUY0aW1leWpOeGV2aUpOOHIzNlhIZUJhWjc0QVVrbGNaQk9yX3VGNEZmWTlHQndIajJzMUE5Z2VaSmlsNzM1WXc0ZVFB?oc=5)
 
 ---
 

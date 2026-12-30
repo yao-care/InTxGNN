@@ -35,6 +35,46 @@ This page combines the AI-predicted indications for Irinotecan with the latest h
 
 ## Related News (50)
 
+### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+---
+
+### [3 Colon Cancer Warning Signs More Common in Patients Under 50](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2pmckZ0YkJoQUJxb2hQUDByTklMS2M2VktjdHdZV1hoZG5CdDZQMDd2RkxTbW41XzVOM05RMzdkdGxHSzI5SEtveDN4Q1J1RUNDVVBzaHllMzk1Vy1QZi1icDh3NjV1VlY0QThaRXhIR08zbmMyR2hJc1dOdDA1bThRNVNHN29xS3ppckFUQlFNTTJfNnVCM2pmdFJOeUlZNGpmUFAzQzRNZw?oc=5)
+
+---
+
+### [Top Colorectal Cancer News of 2026: Immunotherapy, ADCs, and More - Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+---
+
+### [India's population registries reveal colorectal cancer affecting both younger, older adults - Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+---
+
 ### [Colon cancer blood tests detect most cancers—but miss many precancerous growths, doctors warn - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0w0TDVwbDhjZ2w3bUZ6QTdxTG0weFlpRGtyMEM0RWVYZGY1STIyZ1RISUlYaGxvQ2dxYVBzN2I0cnJaSGlxbm5jM2RjR2VkenVJVGwzSlh6YUc2dE56Q1BVZEpsUzF4Mll5S0M0QWZ3bUVNd3FqRHp1TmREQ2ZudkZZODFVMkNaQVlKVk91Z2hwQjktMGc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
@@ -182,6 +222,16 @@ Source: [Indiatimes](https://news.google.com/rss/articles/CBMimwJBVV95cUxPeDR1U0
 <span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzByME1lYkxsdzZPNWNhbDB5S3puNllZR194b2pMZGZ2Sy1XYVlqSlFXM1ZMMFJWS19IdkRBTU8yNHVhVVBCN0xUOFA5b1I3LTdYVkYtLTMtYzAxRWZXT3JVS3VYajN2NF9RRzFoNVdIYmhXZTNGc0ZVSWxuMGQwVWQwTVlpdThWS2JaaVE5eFpKWXc1RnJYYTgtTjJLWDFtUlp6RGh4RGlKZ0VOUlZjN284X1lPWkV4ZDFCdkJkMjlGeE1WMFNFUmszWHNicGJ0MTVhWHJ2Zlo1YlhWVU1MQdIB6AFBVV95cUxPWk96TENDazk0VmFxZTZNWjhQN1FTUFY4ZG92WVh5V3Vva2g0TGZ0cU9VMVlzNWtNN2lfeUhLVVJNX25VYjJNLWRkczI4OWx0cndPSTlfZ2JUMmEyZlI0NVRFb1FQeFZwRF9wWjJ6bjlQT2ljWGNFLVVUTDUzdlhsam1vcGh6Q1J0azFISUpmVXdZb3JNSzNzTUVoQ2ZrU1lvaXh2WEl2NXhqWWdHUVpiempuUDU2ZnR6OFY2YTh4bFp0Um9qdWZYNDF0aG5MbXBPVVdPZUdpZ3Jyd1pBTFlmakM0SVJRNl9H?oc=5)
+
+---
+
+### [ODU researchers examine metastatic colorectal cancer and its impact on younger adults](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
 
 ---
 
@@ -482,56 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPO
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM4clNrMFJYYjhHVUZrVW5jdGE0ZE5HYjRXS0tvUmFteDNBXzBUb1hhOVhYMjZSaU5lbmN0RTdXX2J2V0U2WW9kamF3SjJjLUl1dEExX2pqOGxWT2F3R2JYbFJCZlQ5NmNJWjZSTGdndEQ4RHlpTzk1ZElKV3l5MEJmdkppMS1kLWtLM3lIYWZ6MWVubkFMWkdscHE0dFgycExpd0psREc?oc=5)
-
----
-
-### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
-
----
-
-### [Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+ Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5)
-
----
-
-### [Machine learning offers modest gains in predicting colorectal cancer screening](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEROWkF3eDl0NGYxZTNCakxhYmJqVFJYVW5PZGJjeVB0LUtNYldNMG90dHlhY3FGUE9YdzM4TDhjcFhJY1Nxc1h0S09kLUllQ1JzeU1iZDhDa19ZeVRaX0tJV3NCdWdKa1F3aXhOSlRCZWZXMnF4dldtMHd4NjZHZGtTZ2RoRERTQ0pWMzJXRVQ2M3M3NEVldVJfeUQ2UV9FTjZTQjdmQWlXRHYyUFRDZm80UjdWbzRpdnp3Y0dPOWgtTFV6?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEROWkF3eDl0NGYxZTNCakxhYmJqVFJYVW5PZGJjeVB0LUtNYldNMG90dHlhY3FGUE9YdzM4TDhjcFhJY1Nxc1h0S09kLUllQ1JzeU1iZDhDa19ZeVRaX0tJV3NCdWdKa1F3aXhOSlRCZWZXMnF4dldtMHd4NjZHZGtTZ2RoRERTQ0pWMzJXRVQ2M3M3NEVldVJfeUQ2UV9FTjZTQjdmQWlXRHYyUFRDZm80UjdWbzRpdnp3Y0dPOWgtTFV6?oc=5)
-
----
-
-### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
-
----
-
-### [Colorectal Cancer: Act Early, At Any Age - Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBtUlFrSDQ0TXVFUHZvY0E0QWVSWWF2OUpQemY3ZDFNTUt6U29XdTRrMWxKVFJaRzdzR1pRMWI0eEY4SkZOZ2RKNDVuZEtadkFzeXJ6emxQcm16NnN2WnIzUkdaY3JHbkswX0JjVWhmOXVxMEdM?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBtUlFrSDQ0TXVFUHZvY0E0QWVSWWF2OUpQemY3ZDFNTUt6U29XdTRrMWxKVFJaRzdzR1pRMWI0eEY4SkZOZ2RKNDVuZEtadkFzeXJ6emxQcm16NnN2WnIzUkdaY3JHbkswX0JjVWhmOXVxMEdM?oc=5)
 
 ---
 

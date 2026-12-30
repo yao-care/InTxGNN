@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Roxithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Roxithromycin?">
-<strong>Roxithromycin</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
+<strong>Roxithromycin</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+---
+
+### [Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 

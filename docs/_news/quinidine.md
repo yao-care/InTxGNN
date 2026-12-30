@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
+
+---
+
 ### [Against A Resurgence of Malaria in the Americas, Experts Weigh Chemoprevention Strategies - Health Policy Watch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFN3VmUzOUpwMG80SGZ4T2NnLU9fOUU0ZUFnMkZ2b2MxMGI2UzRZVl9oNzFsNjVNbnQtYl9MSGxNcTVNUkhCdENvQ2ZZTWx2OUVfNXdJY1V2azBSeHF5SnRJaUsxdFdKeWh4WkxJSjNvcXpxWVZNakM5YXpHYURnZHNhNDVEd0h4LTM4UGJndXFKX0l2cHRIWlZzcjVMWmFVa0JrYzVVYV91Q2dZS3R1MXNZaFVPdW8xTm9F?oc=5)
 
 2026-12-29 <span class="news-indication-tag">malaria</span>
@@ -522,16 +532,6 @@ Source: [NaTHNac: travel health pro](https://news.google.com/rss/articles/CBMieE
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
-
----
-
-### [Rodent Study Links Malaria Parasite Dose to Anemia Severity](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXFtbUgtRHJYV1FTTU5oRGtTNTlneGVpNDh1Z2VIZTg5Vi1OaHAtMUhDcU1KWEd4djNITlpCUDFUN2xmNlhEUFVkNW9seHRYdE9aNU9Ga0JyVTlCZHZsalNNVlZ0TFdPQUU1SjhWLTVGNFRMYjE3cllTOU5EMWhLdDUyLVBhNkRqYlY0aQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">anemia</span> <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXFtbUgtRHJYV1FTTU5oRGtTNTlneGVpNDh1Z2VIZTg5Vi1OaHAtMUhDcU1KWEd4djNITlpCUDFUN2xmNlhEUFVkNW9seHRYdE9aNU9Ga0JyVTlCZHZsalNNVlZ0TFdPQUU1SjhWLTVGNFRMYjE3cllTOU5EMWhLdDUyLVBhNkRqYlY0aQ?oc=5)
 
 ---
 

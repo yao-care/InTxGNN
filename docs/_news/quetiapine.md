@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quetiapine. 10 predicted indications."
 permalink: /news/quetiapine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Quetiapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Quetiapine?">
-<strong>Quetiapine</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Quetiapine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Quetiapine with the latest h
 <p><a href="{{ '/drugs/quetiapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [‘In Sickness and in Health’: What Kanye West’s Bipolar Crisis Asked of Wife Bianca Censori - EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFc2RkhESWZRd3pRTkgxU0d5RkJ2VV9hUjlab0Mwc2ZDdG56N04zem5OMnA4V2g4akthR09raW00a1hwWU9hYjZyVXRCWktGX1Jvd2Z3UVo3SmlDWmk2NzlCR3pSd0VBYnNGdzdaMXc2YklDZHJVMzhHOXhBUVE3TW5icDFuVldRQ3RCYktMMzUtR3FEeVdpRjBUSS1mWHp3WndnYkNRanQ0TVBs?oc=5)
 
@@ -481,16 +481,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Schizophrenia was never just a brain disease](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psyche](https://news.google.com/rss/articles/CBMid0FVX3lxTFBPWlVvYzNGSGU4XzR2VTdSQmpxUEpybEpFTlRfSG1GUXMya211ZHlqUGVCWWFrRTZYc0tUclF3dm1HM0pzZ00xeURBZ24xTzZLYWZZdlpmSXo5Y2Qwb281cUhsUWw2SmUzM1k3dENOd1FRSGxsenFZ?oc=5)
 
 ---
 

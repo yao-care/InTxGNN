@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Tinidazole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
 
 ### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
 
@@ -531,16 +541,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTk44S1NReGN4V1hRODlpcHlieThCbEhsRzF3T2pfbXZTT1V0Z0dtb1MxcHdvdEt4MFE5MkN2RUl1cFk5ZkNvQmVZXzgzeWQyRlE0bnA5ODgzNnNJOExRdlhzdi13cDVEaXZLVGs1eGYxTmtMOVhZSEEySXVYbjYyN2dzNm43MlhJZzNfV2JqTGE4ckU5M0t2Z1RlRVZzWTJMLTRrVlQzZHBiVXl2ZWhwM2N2akZrV2xfS0ZIVmswVlhRQ1dWa005UVJzcUQ1eUdDbzV5dGtvRU1EX0NJU1NnTjVJcGdMUTFEUnI2ejJqT09vN3BaWGfSAfsBQVVfeXFMTUhnS0VnTzNrVHBIMkhSZG9NUlVkQ0xMaVJUZDRHZGlyVFlqS0QxbGExcDhwLUdMcXN6Ti1QZ2NwWGZOV0JpNVI4ZERybFB3SU01dUd1MGY0a2FQRGZURG16TE1OVVRSUmVkaUlMSGFUM1pPLXRUZVFORmwzS3NTQnNkdVQwaEh3M0dscHo1cDJKelJsWDh5eDVYNTVSTUo2SGlLSXVib3J1Zllsd1BLX2d3eDgyX0JZYzFEX2k0X3UxbnhOOU16Y1VVS0tXbnk3UXgwbEF2OGx4dXdoS011cERQdGppaVMyeEY0ckJPZm5YelFEdGpKaFk1RDg?oc=5)
-
----
-
-### [The Fibrocystic Breast Condition Market is projected to experience robust growth at a 5.8% CAGR through 2030. - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">fibrocystic breast</span>
-
-<span class="news-basis">Link: “fibrocystic breast” → predicted indication “benign mammary dysplasia” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakhRSHdSbE9OVHRRX1FOVTdieTBwaHh2YzJpNWNMWGlIaGNyWlllQWgtMDViaVNOTkpYQWFxVlk0cmlLd0oyM2JnaUR6UWE3VTc3YnloRjVrVTR3WFRvUXlDZDBiaGtfSkI3MUxVX1YtdlVidy1aZi1KWTRYUDd6LVBBdFVVdC1BYlhBQmk2eXNVMTZrSm5aTjFlVG1oeHBhcnl5WUN0Mm5wRjNDQm55MzhQQ3JqcEpwLXZrQU5aclg2ejZ1c2EyMFkzZzFGVExRSFpOZDh0enhJT3hLU1lNWTRnRQ?oc=5)
 
 ---
 

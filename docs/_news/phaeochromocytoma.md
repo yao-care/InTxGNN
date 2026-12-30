@@ -3,9 +3,9 @@ layout: default
 title: "pheochromocytoma (phaeochromocytoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pheochromocytoma (phaeochromocytoma). 3 articles, 2 related drugs."
+description: "Health news about pheochromocytoma (phaeochromocytoma). 4 articles, 2 related drugs."
 permalink: /news/phaeochromocytoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # pheochromocytoma (phaeochromocytoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about pheochromocytoma (phaeochromocytoma)?">
-<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “pheochromocytoma” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Pheochromocytoma in Pregnancy: Anesthetic Challenges in an Elective Cesarean Section](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWsxZnlpMzZFNHJYOG1UNFpuV0tjTEZmZ3EzYnN1U2pZNTBlNG93TFowaWVJNm5PS25qZkpmaU44Q1d4N2E1WUhxNWlCOFZiNldRTUJRR0thWUJWTmJBel95bG9wTmxUdWxya1JmRTZmRkFTZWdCSXlRSVNXUlV5NndJakp6SnRCQTJ5cS1aZ2dzc0h1c1V6NHUyQ1RmTlZKUXdhODFXN1c5d3B2bmJoUGVUMkQ1dE9XR2xRZUMwWW5acWRkNy1uTFJncXhwNTBILUdOQ1NVd3E?oc=5)
+
+2026-12-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNWsxZnlpMzZFNHJYOG1UNFpuV0tjTEZmZ3EzYnN1U2pZNTBlNG93TFowaWVJNm5PS25qZkpmaU44Q1d4N2E1WUhxNWlCOFZiNldRTUJRR0thWUJWTmJBel95bG9wTmxUdWxya1JmRTZmRkFTZWdCSXlRSVNXUlV5NndJakp6SnRCQTJ5cS1aZ2dzc0h1c1V6NHUyQ1RmTlZKUXdhODFXN1c5d3B2bmJoUGVUMkQ1dE9XR2xRZUMwWW5acWRkNy1uTFJncXhwNTBILUdOQ1NVd3E?oc=5)
+
+---
 
 ### [Role of Cardiac Magnetic Resonance Imaging in Revealing Occult Pheochromocytoma in a Patient With Myocardial Injury](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWjVlOVdiOEs5TUFJR0d1emkyNFBMZHpzdTlJdW1FZ2pqTUlnNnhvYkQ3NWYtcm9DMUpWSDNkaWJVSEJ6dkxzUk1pSVNVc3BMbmFsdGp6Q3FYekdvNzFXRzBzbjY5VnVWUW9xWTdlZTl3QWpFVm01X29EcHRTOURCMnUzQjFMNTBRMmdHSzVSVW55d0hhcFNTMkRUSFRLcERUSDZzSjE2RE9fSlk5cDYtZzdIMFF6SzMyMXA2QXhJNl9SbDc4R3loeUVZalVobVFaQ19fQzlrblNDYU91cTJBNzVOV1lsaE9RRUE?oc=5)
 

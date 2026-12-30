@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Natalizumab News
@@ -38,6 +38,56 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [Oruka Therapeutics: Why The Six-Month Dose Matters In Psoriasis (NASDAQ:ORKA) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWVLTmhQWnQzRThVZDBEZkJMUmIyTTEydzNBZWZVMmx3NlNmWGtVZHNNMHJXN2lOS1lMOFdTTFI5MDNfcDVzNU1iZkV3LVEzcHdyTlRBMjBrNDlhWHVXWDFRM3hSOFY1R0ZiRkhVaUpRME1Wb2VOWVlXMzNIakFXbjhFcnhCRHRqMndmR3haSjJFSXdWOVp0M2x6eWsxeGxhSkNJb3J3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWVLTmhQWnQzRThVZDBEZkJMUmIyTTEydzNBZWZVMmx3NlNmWGtVZHNNMHJXN2lOS1lMOFdTTFI5MDNfcDVzNU1iZkV3LVEzcHdyTlRBMjBrNDlhWHVXWDFRM3hSOFY1R0ZiRkhVaUpRME1Wb2VOWVlXMzNIakFXbjhFcnhCRHRqMndmR3haSjJFSXdWOVp0M2x6eWsxeGxhSkNJb3J3?oc=5)
+
+---
+
+### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+---
+
+### [Lower Baseline Psoriasis Severity Linked to Early Tildrakizumab Responses](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+---
+
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
+
+### [Preconception Counseling for Patients With Psoriasis Receiving Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+2026-12-30 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+---
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -498,56 +548,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUZuREg3LUFnR
 <span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
 
 Source: [National Institutes of Health (NIH) | (.gov)](https://news.google.com/rss/articles/CBMiU0FVX3lxTFAya0ZIMVU5c3NkZndMdjVub2lvWjltYkFpTi1tNUlPU2NkREJmOFFzZDJpOFVFLTJIRkJJeHlnLW4yMzRSSEpaWktiY2VZOWRFbmtV?oc=5)
-
----
-
-### [Winter Is Here, And So Is Air Pollution: 6 Essentials To Protect Your Lungs, Keep Home Air Clean](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
-
-2026-12-05 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRjVMamRrcFNVdndjSVBUQVVLMXQ4RWFQYkE5N0VuNmtNaW4zajVYeVlWWkN4TFZ0UTVKSHhaUk1nUzNac0xqLUtoZ1d4V1JhUlhja1hSOC00b0IyWUw3dXBiUmxWYlBEOXRKRzdFNkJPR3RuOUdpcVloRFZSTm9oSE1UcHVpZi00R09lRlhZTVRMWHg4VFRTNFdxNUc4c182ZFdiRGFEMWJNT1RxMEJtb0l5aW5yYTJxWm5USGkwd3BsYlR2UjctcC1tOV9KcjMtMXhyWTFwaGZLWkdQREVuazdkeDRoOWJHTm14S3RlT1RWeFlyc3NwZlXSAYQCQVVfeXFMUFJsNTlTVVFhVXRLdEFBdC1DWkF3SWxvWmRncEZpZXk5d29lYW9yb1dIMGRrenRTaU5JNnVlazFDQ2ltckc1MWpZSk8yRFNvNF84R3BYVEpqTVd4VVlqdVN3djFzczZzbVFpSjVSV09SWW0yR0RMeTg0ejBudldMLVMwNjBmNnpmTWFuVTlMX1c2Z3ZrTEVUVWxydnUtN2ZjY2p5V2Eybl9sWm1udGRKUll3aThtSFJWWWJlelhNZ2FTR29HbHV6QXR2TVlyN0lnUmlsZ2JwX1lLSHpudGpQT2oxU3llcmdBZUh3R3pGdUNFSnNzaW5VU3Nfb3haS1BDVXJaVms?oc=5)
-
----
-
-### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
----
-
-### [Pulmonologist explains how climate and environment can cause breathing issues, shares habits that can help | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
-
----
-
-### [Exploratory Study Links REV3L Variant to 12-Month Guselkumab Response in Psoriasis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
-
----
-
-### [Multi-Omics Study Links Luteolin to Lower Inflammatory Signals in Psoriasis Models](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
 
 ---
 

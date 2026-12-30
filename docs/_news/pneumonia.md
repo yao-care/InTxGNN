@@ -3,9 +3,9 @@ layout: default
 title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung infection (pneumonia). 28 articles, 8 related drugs."
+description: "Health news about lung infection (pneumonia). 27 articles, 8 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # lung infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
-<strong>lung infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 8 related drugs.
+<strong>lung infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “lung infection” and 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [61-year-old man with shortness of breath and pneumonia, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXpQR0dPSV9SMV9ObGZJRnQ5Nzc1dEczeEhGXzBjRjZoa3pjNE5PQXJORkxWTGRYOTdQUTBJXy1lTXIxeE4zdHRfbGNJOFphck1lNHktdkx1N2tVMC1RdlliM0I5THRRYkNld0JqQmZwV0NGLV95eHNYM1gwUUI4czhaazRzblFoVXFyNXpZcTdiMXBGa2MzZUpCRGpMcE5uc0U1T2RSVHlCR1FqektTaDhaUkh2c3laZU00Qm55dHFxYmRuQmczUF81NGdfbnM?oc=5)
 
@@ -259,14 +259,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNN
 2026-12-01
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
-
----
-
-### [Fighting against severe but preventable pneumonia - Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmRaWGRWNndsMVFtS1ZKeWd4RUZuT21EYXYwM2p0V1A3YkxaT0EzbjVQWFNhbVFYVDdlNEtiTEtVa2JMYmJ0cFlPZnh3V0haY09J?oc=5)
-
-2026-11-30
-
-Source: [Thai PBS World](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmRaWGRWNndsMVFtS1ZKeWd4RUZuT21EYXYwM2p0V1A3YkxaT0EzbjVQWFNhbVFYVDdlNEtiTEtVa2JMYmJ0cFlPZnh3V0haY09J?oc=5)
 
 ---
 

@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+---
+
+### [3 Colon Cancer Warning Signs More Common in Patients Under 50](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2pmckZ0YkJoQUJxb2hQUDByTklMS2M2VktjdHdZV1hoZG5CdDZQMDd2RkxTbW41XzVOM05RMzdkdGxHSzI5SEtveDN4Q1J1RUNDVVBzaHllMzk1Vy1QZi1icDh3NjV1VlY0QThaRXhIR08zbmMyR2hJc1dOdDA1bThRNVNHN29xS3ppckFUQlFNTTJfNnVCM2pmdFJOeUlZNGpmUFAzQzRNZw?oc=5)
+
+---
+
+### [Top Colorectal Cancer News of 2026: Immunotherapy, ADCs, and More - Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+---
+
+### [India's population registries reveal colorectal cancer affecting both younger, older adults - Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+---
+
 ### [Colon cancer blood tests detect most cancers—but miss many precancerous growths, doctors warn - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0w0TDVwbDhjZ2w3bUZ6QTdxTG0weFlpRGtyMEM0RWVYZGY1STIyZ1RISUlYaGxvQ2dxYVBzN2I0cnJaSGlxbm5jM2RjR2VkenVJVGwzSlh6YUc2dE56Q1BVZEpsUzF4Mll5S0M0QWZ3bUVNd3FqRHp1TmREQ2ZudkZZODFVMkNaQVlKVk91Z2hwQjktMGc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
@@ -197,6 +237,16 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzBy
 <span class="news-basis">Link: “anemia” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+---
+
+### [ODU researchers examine metastatic colorectal cancer and its impact on younger adults](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 <span class="news-basis">Link: “rectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
-
----
-
-### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
-
----
-
-### ['She's truly amazing': Support grows for Colorado Springs restaurant owner fighting melanoma](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzZJeV9EVFNQRHFGUi1tXzdtM3FyU1FaOUR1d25ZQy1OLXNDY29RdUkzX1dxRnNqZGVYT29BYnJRbmZMWVBsV052ZWkwdzRLSWRFWGJmUl9HSHJHRE82NVF0OVNGU3YtZUMxVUhqaFc3bVhZdHFGQ3lNM0hqRndPWjhSNFJQZ051ekkxR2NoeWdxUHhSY3VpSkpDSDlyaXN1MkZ1MnFjUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [KRDO](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzZJeV9EVFNQRHFGUi1tXzdtM3FyU1FaOUR1d25ZQy1OLXNDY29RdUkzX1dxRnNqZGVYT29BYnJRbmZMWVBsV052ZWkwdzRLSWRFWGJmUl9HSHJHRE82NVF0OVNGU3YtZUMxVUhqaFc3bVhZdHFGQ3lNM0hqRndPWjhSNFJQZ051ekkxR2NoeWdxUHhSY3VpSkpDSDlyaXN1MkZ1MnFjUQ?oc=5)
-
----
-
-### [Kefah Mokbel: ADC Sequencing in Metastatic Breast Cancer and the Challenge of Resistance](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX1hueUpnU0JyeWNPa1ZZVkRtWUVFTHBxemJCSHRrb3BaUXRBc1Q4Mmc4VkZUSUhpU1FlZS1oUk02cmdScFJFTEVfLVlMTUFuWDhjSF9LRnJNTkFKRDFlWlJZeGpqcW9ycVhUTFVMazc?oc=5)
-
----
-
-### [Kunal Sharma Presents India's Perspective on Breast Cancer Diagnostics at the 9th Annual ABP Meeting](https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ai1yOWVOZG8xa2pQWV9rYkQzNHFWSjdxYVkxU3Z0WEpJdGJYVnZkYThzcFNHbGF1cDlmVndlT1Y0UG10V0lrb1lIazRCODJmR2JKT3J0cUk5Tm9UamtXMURXRTF2bG5rWkgybw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ai1yOWVOZG8xa2pQWV9rYkQzNHFWSjdxYVkxU3Z0WEpJdGJYVnZkYThzcFNHbGF1cDlmVndlT1Y0UG10V0lrb1lIazRCODJmR2JKT3J0cUk5Tm9UamtXMURXRTF2bG5rWkgybw?oc=5)
-
----
-
-### [Fertility Talks Belong in the First Visit, Even in Aggressive Breast Cancer](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NIMGhKcU8xY2Nma2JRaWU0WkVfYXRISkc5blp1NGpCZFZWdW1vMUE4Y1hLVFRDdHdDUmdHTDlzZG5RTjdiQl8xa3pkQVFYYU55eXNrVlF3OG1obGx4MGlpYklPTWQ5SXZQMW50dUZZRzQ5MmhyZHk0bC1aOXZHVEdvdXBFVDlfQmVValBQSklPV09id2NCWUIycXctbDFDSmZIRmZTX2hDN3ZueXc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NIMGhKcU8xY2Nma2JRaWU0WkVfYXRISkc5blp1NGpCZFZWdW1vMUE4Y1hLVFRDdHdDUmdHTDlzZG5RTjdiQl8xa3pkQVFYYU55eXNrVlF3OG1obGx4MGlpYklPTWQ5SXZQMW50dUZZRzQ5MmhyZHk0bC1aOXZHVEdvdXBFVDlfQmVValBQSklPV09id2NCWUIycXctbDFDSmZIRmZTX2hDN3ZueXc?oc=5)
 
 ---
 

@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
+
+---
+
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+---
+
 ### [Lula Decries ‘Paralysis of Security Council’ After Illegal Trump Attack on Cuba - Common Dreams](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeHBmaVMySUlESE80Y2s2bGZrVV83ZktEeEpWODBFM2daQWtMaDlGZmN6UXYxOFk0WGhmQndCbjNtOWRVVFpHdzNLZFd3Tm9ENXJUczNUeXVoMWpnMzVWSFpYM1VOQWJoR2xjUQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">paralysis</span>
@@ -520,26 +540,6 @@ Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2a
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZkYmFneVppYU9SQU96QWtWRW41Ny1tSTJIUGZWdEFNQ1hLZl9oQ04wcW0wR1hldE14RUNLMDB1MVpDSElVSS0xcGtRQ2RhUWR0YloyaC1LMGxkRnVLTWF6U2ZkVm5nRkZTdVYtTm1Kb254TWE3V085bDdRcnFzTkZCemQ2dzFrQ0padkhZLU9Dejk3bm9hNHo5dVBXRHgzRTc3S1JpUlN1cWZVMGFtUkFoa1QxczhwcEdZelhHVzFtQWs2T1E?oc=5)
-
----
-
-### [Lower GUDCA Tracks Early Cognitive Scores After Stroke; Experiments Test Treatment](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxfeVAwcUdYSk5td2xGZDhBY2MzOWxxQTdRTWRRcU1FamkxOVpIb2NLWkx2UHZ6ZU9vLVFsOXpKMzFCSm5vNy1ueWJQV2JuXzI2RXlrNUY3UEY2aElCRXpPdVNCSFlwLXlPRENYdWcyRU1sY3VYUnFPekk3a1pyODQzQ3B3Q0cwNzVnUDBsSFdWRDJUY1FfUjBsaFJsZUNEZDRrQzh4eExWQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxfeVAwcUdYSk5td2xGZDhBY2MzOWxxQTdRTWRRcU1FamkxOVpIb2NLWkx2UHZ6ZU9vLVFsOXpKMzFCSm5vNy1ueWJQV2JuXzI2RXlrNUY3UEY2aElCRXpPdVNCSFlwLXlPRENYdWcyRU1sY3VYUnFPekk3a1pyODQzQ3B3Q0cwNzVnUDBsSFdWRDJUY1FfUjBsaFJsZUNEZDRrQzh4eExWQQ?oc=5)
-
----
-
-### [Why does cold weather increase the risk of heart problems? | Tap to know more | Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Inshorts](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlYtVlhhM3F2V3dzOF9IR00zY25JU2ZWVWowWkE4bzk4Z09UTGRWaEY0WDhPc25OZ2VvaFZSQUh0Zmh1RjBLSE9vNWQzZlJnWWhKeThSaG9ZTXdxeUNBdVFLZnBDTHNRWVdFeXU2MzZ0SU1rdF9ZY3lTSDZ0bWJLTEpPMkgteU8xYlBnTVR5Tk9mVlRDMkxxUEQ3NzRRU25lcy000gGoAUFVX3lxTE1fa0N1cUozdGRrUmNBSE01Y3BVOVQzQ0pDQlpOQ2lUV1lBZmRJNWViVXNSdDNwWTUyZ2V6MF8zWWxsR2pqc3lOclQ3OGNDTVZSa1dESHA2clFqazg0b0NuamFGWGNZV0lRV1pFZE1lSVNXYy1WU1V6enBRZU5jSTgtTGNRcWF6MjlEYnhBRFFuNkltRjN0dENTT2Y5TjM4MXFIc0I5N0V4Yg?oc=5)
 
 ---
 

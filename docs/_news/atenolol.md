@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Resultsense](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
+
+---
+
+### [NHS warns of heart attack surge on New Year's Eve as admissions spike - India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1h5QWdhc282QTFrRXAyTjlMcHo1Z0VraUxpSzMzeFNQWFNaLUpDdWQ3WlRKOXNzbHotTVNVa3lwV1pYTmF6SEEtaVlvem8xdnVLU00xYTdIaDQxZUowemtkbDRyaDNnTUJEOE5aQnFsdU9QTURoT1BXYmttck9FYlZYeFQzbXUxajhvZUtHU2lTMHlKVnFmWGtid1JpN29KekRCODBB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1h5QWdhc282QTFrRXAyTjlMcHo1Z0VraUxpSzMzeFNQWFNaLUpDdWQ3WlRKOXNzbHotTVNVa3lwV1pYTmF6SEEtaVlvem8xdnVLU00xYTdIaDQxZUowemtkbDRyaDNnTUJEOE5aQnFsdU9QTURoT1BXYmttck9FYlZYeFQzbXUxajhvZUtHU2lTMHlKVnFmWGtid1JpN29KekRCODBB?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndaOVJtbVZDSThCTFFMc0hPenQtY2RXUjBkU0RKam8xOHZZN29aVlNHQ1RXTGRLQk05ZVhraUJDV0VIaV9PbkVIRXFfYVlGQmZhNzJhVXBzY3k0V0IxWjRNYkd2NEJHZlVEMU9KVnN2dUNnWlJrc3NEQ0tTbGNkekpZM1V1SUVESW9JX09DUkhfcFNDZ0xsVFJrazFOejhBTlZNMg?oc=5)
+
+---
+
 ### [Rujuta Diwekar Says Don't Panic Over High LDL: Doctors Warn Of Heart Attack, Stroke Risks - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWpPTWl0UUh5ZkhmSUN1WmNTMHg1VS1SYmxoUzhmd2h5SlVmT3hvdXhPc1ExVkU0UXk0bzhnbjJZUWU3aTRnSmlvYlY0WGZXUDczcjdrLXFfTVhSZWk3UW1udkg5bzE5RU1qSjIzSkZEUk11T3ZFVVBDZGotVklzcFRjRkgwTmpsZU1vQ1AtOHFRUk93eUhsNXA1OTdGVExXUnk4RWs5eF90ak1ZVmFqbV9SbUhjVVRSV3ZBS3pDTTRfY3pqOFM2dVRXWDNlOHFMbnRaeEp2UmF3V3p4?oc=5)
 
 2026-12-29 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -76,6 +116,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Business Wire India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVZsR1licWRpR0xkQUJ5aDQ2bTlnM1hwM09KcjRQRFlVMFlQaDNENnNEZkdQOE1ySnk1eTRGczRpbTQxX1UtOVBCc3dHTGlveUlvYmtYM0I5WV9sVFFzWFY3MnU1WjNGMjdwS2IwdmpCaGFVWG1WSHNWcGxDM05FZTJia0cyeGg4RUtwYS01d2RFMHlJOFpzYXRNcS13QzZfS0xnMmc5OTlJelJwajlJY3pBRnN3UGlGWmZkaEZlcDFRWU0wTzV2bWJsdkpaRkpYUklMMUNpcFFIQjVr?oc=5)
+
+---
+
+### [Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
 
 ---
 
@@ -486,56 +536,6 @@ Source: [Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxN
 <span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
 
 Source: [İdman.Biz](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QOEhwS1VNRVBjcEhLZXQzV2pXam5rMzZlR0x5eG9Pb2s5emQ3YXZQQVJiV0xZRjNkVUhuWWpraE1QQVVjNW9hY091SkhhN3Y0bEFLdlQ3UDRRN3o2dlVnVw?oc=5)
-
----
-
-### [Delivery Driver Suffers Cardiac Arrest at Logistics Warehouse Before Dawn... Saved by a 119 Video Call [Thank You, Empty Stomach]](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ENzdrLWlpTS1zSzF6WXg3TGg1TGUwZmdLTmxRV2V1V1N1cTVhdHN2eGEtaWNEWDJ4Ym1YSFhMVVNBVmxpOEdUSXkxdTc4UkRpcGRDQTU2Ync?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ENzdrLWlpTS1zSzF6WXg3TGg1TGUwZmdLTmxRV2V1V1N1cTVhdHN2eGEtaWNEWDJ4Ym1YSFhMVVNBVmxpOEdUSXkxdTc4UkRpcGRDQTU2Ync?oc=5)
-
----
-
-### [BioAge Labs showed its drug could reduce heart attack and stroke risk. Here's why the stock still fell. - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
-
----
-
-### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
-
----
-
-### [GLP-1 drugs linked to lower heart attack risk in fatty liver disease — News-Medical](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbExOMXZvdTJoVEhvR3pYMmxzNW9GdG51cDVYTC1xcFNSRHlGNVVhbFN2eDBmUThUZ25KRWp6LTZYWk1rWjY2bERadkVHV01DME9vbHIwaHc0YXVyd09MSEhwT3hIdWlmR05sc2IxSFA5MFJFUlc0TU5keFloeFh5elFOdFFHU3NiczJTTEhJV203M3ZYRE1xdVlIcTNtTVZYWS1WN3lNU0hLTzlJcTRrdXN4bXZ5dl9HbGRJeW9xT0dTVHlvWDdzcVNiR3dacUkyVnl1VXhR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbExOMXZvdTJoVEhvR3pYMmxzNW9GdG51cDVYTC1xcFNSRHlGNVVhbFN2eDBmUThUZ25KRWp6LTZYWk1rWjY2bERadkVHV01DME9vbHIwaHc0YXVyd09MSEhwT3hIdWlmR05sc2IxSFA5MFJFUlc0TU5keFloeFh5elFOdFFHU3NiczJTTEhJV203M3ZYRE1xdVlIcTNtTVZYWS1WN3lNU0hLTzlJcTRrdXN4bXZ5dl9HbGRJeW9xT0dTVHlvWDdzcVNiR3dacUkyVnl1VXhR?oc=5)
-
----
-
-### [Study links GLP-1 drugs to lower heart attack risks in adults with steatotic liver disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1ctTWFPVUlPT0xGRXZmdDdMYzFHUWRXREpuQjNUeEJfQllIa0dQeW9yTzF2Y3pGZzVWTzJGbWRaM3hIT3FIUjlBdE1IS0J5ZDlrb2dyZnhIZEtMeFVBTWlFVVg4Y1FVdGpMMEtMdk55Rlg4VW8zQWJRSzdmdFZiamFtWGwwZGowa3o4Ny10YUZ4YmozcEJ3dEdfZThtZ1I2RkNBWnhRVHgwdU4xY2VUSHdHcU95d3N0bjBRLXVybThYclZiMTlydVZQd3ZzcUxkVlhoYw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1ctTWFPVUlPT0xGRXZmdDdMYzFHUWRXREpuQjNUeEJfQllIa0dQeW9yTzF2Y3pGZzVWTzJGbWRaM3hIT3FIUjlBdE1IS0J5ZDlrb2dyZnhIZEtMeFVBTWlFVVg4Y1FVdGpMMEtMdk55Rlg4VW8zQWJRSzdmdFZiamFtWGwwZGowa3o4Ny10YUZ4YmozcEJ3dEdfZThtZ1I2RkNBWnhRVHgwdU4xY2VUSHdHcU95d3N0bjBRLXVybThYclZiMTlydVZQd3ZzcUxkVlhoYw?oc=5)
 
 ---
 

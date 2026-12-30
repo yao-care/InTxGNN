@@ -3,7 +3,7 @@ layout: default
 title: "cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 24 articles, 1 related drugs."
+description: "Health news about cardiomyopathy. 27 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>cardiomyopathy</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (27)
+
+### [Reverse Takotsubo Cardiomyopathy Secondary to Traumatic Subarachnoid Hemorrhage: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTk11UlVHXzRiekpSOVhsWjBXNXItWHpWLXQwMloxVzdVekFkcnpESmVEY2pFNXY1cXg5cGlyZmtsRm9aby1XdVZCNFo5X2FyLU8yd2FwOWtqVnQxYlEwZGZRdHFFdnc3UXE5OG9hYjBNMWJvTjk5bGtEMnl4Smg1azhBVlRJODhDUG10UVpWcTFvTS1wanFaWVNNYVBKSUh5Q2dFcUJJZ1ZkbFh0VUgyUFRKWWJ2Y19ubDBHTFBMRHJlVUhuM2c5SHhEeHI?oc=5)
+
+2026-12-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTk11UlVHXzRiekpSOVhsWjBXNXItWHpWLXQwMloxVzdVekFkcnpESmVEY2pFNXY1cXg5cGlyZmtsRm9aby1XdVZCNFo5X2FyLU8yd2FwOWtqVnQxYlEwZGZRdHFFdnc3UXE5OG9hYjBNMWJvTjk5bGtEMnl4Smg1azhBVlRJODhDUG10UVpWcTFvTS1wanFaWVNNYVBKSUh5Q2dFcUJJZ1ZkbFh0VUgyUFRKWWJ2Y19ubDBHTFBMRHJlVUhuM2c5SHhEeHI?oc=5)
+
+---
+
+### [NHS warns of heart attack surge on New Year's Eve as admissions spike - India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1h5QWdhc282QTFrRXAyTjlMcHo1Z0VraUxpSzMzeFNQWFNaLUpDdWQ3WlRKOXNzbHotTVNVa3lwV1pYTmF6SEEtaVlvem8xdnVLU00xYTdIaDQxZUowemtkbDRyaDNnTUJEOE5aQnFsdU9QTURoT1BXYmttck9FYlZYeFQzbXUxajhvZUtHU2lTMHlKVnFmWGtid1JpN29KekRCODBB?oc=5)
+
+2026-12-30
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1h5QWdhc282QTFrRXAyTjlMcHo1Z0VraUxpSzMzeFNQWFNaLUpDdWQ3WlRKOXNzbHotTVNVa3lwV1pYTmF6SEEtaVlvem8xdnVLU00xYTdIaDQxZUowemtkbDRyaDNnTUJEOE5aQnFsdU9QTURoT1BXYmttck9FYlZYeFQzbXUxajhvZUtHU2lTMHlKVnFmWGtid1JpN29KekRCODBB?oc=5)
+
+---
+
+### [Cardiomyopathy Case Ends Before Doctors Can Confirm Its Cause](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDkwYmpYRkJpZVQyVEhwQmhna2pWanE4RXI5ak5vd0VoT29aQjhIMGMtMTlqRHVBQnQ2RzFGWXdFZWJxSUk5ZEZNUU5KdkZUM1U1YWRwTVk2d0VfclhKR1VCSmtvb0hQd3E5RUNqcmFlSkxsQ1hJQnd5TEYyY1dZU2ZxVVF6SnZiYm5LZXltTQ?oc=5)
+
+---
 
 ### [Be vigilant for end-of-year heart attack spike, NHS warns](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
 

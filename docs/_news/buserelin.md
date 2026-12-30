@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [A Case of Prostate Cancer Metastatic to the Penis in a 68-Year-Old Man](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
 
@@ -386,16 +386,6 @@ Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1s
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
-
----
-
-### [Nickel(II) complex effects on apoptosis and caspase gene expression in prostate cancer cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbDVaZTF1VFhWYXFDNmcyT1ZOazZ0R29yZjNPdmZOZVQwZG02QjVPVG53dHh3eUczXzFvUkh6UmM4TENRNzRXdlI4cHRUd3FIeG96R0w0bUdudDAyZW53?oc=5)
 
 ---
 

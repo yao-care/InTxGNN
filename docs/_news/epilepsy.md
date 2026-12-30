@@ -3,9 +3,9 @@ layout: default
 title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 18 articles, 5 related drugs."
+description: "Health news about fits (epilepsy). 17 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # fits (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
+<strong>fits (epilepsy)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 
@@ -169,14 +169,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUUtb0Y3O
 2026-12-07
 
 Source: [Portal.hr](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
-
----
-
-### [Review Finds Valproate Genetic Markers Lack Proven Clinical Benefit in Epilepsy Care](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
 
 ---
 

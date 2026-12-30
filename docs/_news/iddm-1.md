@@ -3,9 +3,9 @@ layout: default
 title: "type 1 diabetes (iddm 1) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about type 1 diabetes (iddm 1). 31 articles, 2 related drugs."
+description: "Health news about type 1 diabetes (iddm 1). 32 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about type 1 diabetes (iddm 1)?">
-<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
+<strong>type 1 diabetes (iddm 1)</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “type 1 diabetes” and
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Beyond Screening: What Early Action on Diabetes Must Mean for India](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+2026-12-30
+
+Source: [orfonline.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+---
 
 ### [London-area teen gets diabetic alert dog to help manage Type 1 diabetes - CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
 

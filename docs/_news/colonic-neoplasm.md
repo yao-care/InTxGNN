@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colon cancer (colonic neoplasm) News"
+title: "colorectal cancer (colonic neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colonic neoplasm). 50 articles, 8 related drugs."
+description: "Health news about colorectal cancer (colonic neoplasm). 50 articles, 8 related drugs."
 permalink: /news/colonic-neoplasm/
 last_modified_at: 2026-12-30
 ---
 
-# colon cancer (colonic neoplasm) News
+# colorectal cancer (colonic neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colon cancer (colonic neoplasm)?">
-<strong>colon cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about colorectal cancer (colonic neoplasm)?">
+<strong>colorectal cancer (colonic neoplasm)</strong> currently has <strong>50 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colon cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colorectal cancer” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -45,6 +45,38 @@ This page brings together the latest health news about “colon cancer” and li
 </div>
 
 ## Related News (50)
+
+### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+2026-12-30
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5)
+
+---
+
+### [3 Colon Cancer Warning Signs More Common in Patients Under 50](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5)
+
+2026-12-30
+
+Source: [HealthDay](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczkxSnkzNmRtY2dDX2QtQ1pQVWFtVEcxM2hLMXppcjNsaG9GMEtQSHlsQzNjSE1hZi1XRGJITU1tS0ZXa1F0MEtKMkhvby14ZzVfaGExUlIzcmdHOVNlSnZTOHVvRmVybzdtRjIxeklqcTFxX3Bjajg4WnNMTUp6SV9iWkdUY3ZRMDAtZy0zaUgyRVAtbkpHcE9DVHloMXVhalBDbllldWtPRV8wa0E?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2pmckZ0YkJoQUJxb2hQUDByTklMS2M2VktjdHdZV1hoZG5CdDZQMDd2RkxTbW41XzVOM05RMzdkdGxHSzI5SEtveDN4Q1J1RUNDVVBzaHllMzk1Vy1QZi1icDh3NjV1VlY0QThaRXhIR08zbmMyR2hJc1dOdDA1bThRNVNHN29xS3ppckFUQlFNTTJfNnVCM2pmdFJOeUlZNGpmUFAzQzRNZw?oc=5)
+
+---
+
+### [Top Colorectal Cancer News of 2026: Immunotherapy, ADCs, and More - Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+2026-12-30
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMickFVX3lxTE5IeGN3NENYdVFwcUVrd0xKWnBZanlfWERPMW9lMDRPTUFaNjZhUjJ2UVRYWVFzRTFiYkdERk5DNkR0TTVyY09uelRLSHBuNHpDNlBOUl9Fb00yM3pUN0taLTNiYlE1eVp5MTJnZThIY0sxQQ?oc=5)
+
+---
+
+### [India's population registries reveal colorectal cancer affecting both younger, older adults - Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+2026-12-30
+
+Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcWp3b2RJcGpXWW9aT0o5QVBabnRyRENydmRWTF9ZbnNkRHRiTnA0SFpUNG00a2hVNnlweWZPd0xvNzBUd2otbjFMZUFjdE1FU3JPaXBZVXdDUk1xNGswdFhUM3Z3QXVTelRJbGJPd25IMkY1djJ6c01yTFI1V1Z6RDdTcjdTMUhFc2NIZVRiOFVwR2hsMTJaaG13d1g2LXBGamdkQ1VoeGdzNGw4MkRScHU2djl4ZHZ6TVdnNGRsdjdNcmRRV1JYRENBZW5NTU90?oc=5)
+
+---
 
 ### [Colon cancer blood tests detect most cancers—but miss many precancerous growths, doctors warn - Medical Daily](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0w0TDVwbDhjZ2w3bUZ6QTdxTG0weFlpRGtyMEM0RWVYZGY1STIyZ1RISUlYaGxvQ2dxYVBzN2I0cnJaSGlxbm5jM2RjR2VkenVJVGwzSlh6YUc2dE56Q1BVZEpsUzF4Mll5S0M0QWZ3bUVNd3FqRHp1TmREQ2ZudkZZODFVMkNaQVlKVk91Z2hwQjktMGc?oc=5)
 
@@ -155,6 +187,14 @@ Source: [Indiatimes](https://news.google.com/rss/articles/CBMimwJBVV95cUxPeDR1U0
 2026-12-29
 
 Source: [The Week](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOM1NsNzByME1lYkxsdzZPNWNhbDB5S3puNllZR194b2pMZGZ2Sy1XYVlqSlFXM1ZMMFJWS19IdkRBTU8yNHVhVVBCN0xUOFA5b1I3LTdYVkYtLTMtYzAxRWZXT3JVS3VYajN2NF9RRzFoNVdIYmhXZTNGc0ZVSWxuMGQwVWQwTVlpdThWS2JaaVE5eFpKWXc1RnJYYTgtTjJLWDFtUlp6RGh4RGlKZ0VOUlZjN284X1lPWkV4ZDFCdkJkMjlGeE1WMFNFUmszWHNicGJ0MTVhWHJ2Zlo1YlhWVU1MQdIB6AFBVV95cUxPWk96TENDazk0VmFxZTZNWjhQN1FTUFY4ZG92WVh5V3Vva2g0TGZ0cU9VMVlzNWtNN2lfeUhLVVJNX25VYjJNLWRkczI4OWx0cndPSTlfZ2JUMmEyZlI0NVRFb1FQeFZwRF9wWjJ6bjlQT2ljWGNFLVVUTDUzdlhsam1vcGh6Q1J0azFISUpmVXdZb3JNSzNzTUVoQ2ZrU1lvaXh2WEl2NXhqWWdHUVpiempuUDU2ZnR6OFY2YTh4bFp0Um9qdWZYNDF0aG5MbXBPVVdPZUdpZ3Jyd1pBTFlmakM0SVJRNl9H?oc=5)
+
+---
+
+### [ODU researchers examine metastatic colorectal cancer and its impact on younger adults](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
+
+2026-12-28
+
+Source: [13newsnow.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTFUNTk4eVg3N0FDWVNjVjU0TmNCUEdpcWc5ZHE4d0NJYTJfd1FSTGRWTjdidHVWVDIwTHFhSC1IeExkTTVIWW5WckdBQWFYcGxEYkRyNFhPanRxNDZTTWtOd1lxcExOa2x3Y2didENqaVhObW9haHFtNzZiMGZWUFY4MlJjYjg2aFIzZmNpcmxHYTRDWEg2LWRKd1FvQXRLRGhpTmFEbXBESE9hdFJjNnRwbllUMnVOVUFmcGRtb1l1VXFHZVJxZ1FseFE5ZXRldXAwX01XeTM0MFRfWjhqVW05ZkJpTmJ5eG5vZFhtd2JkS28?oc=5)
 
 ---
 
@@ -403,46 +443,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkxq
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
-
----
-
-### [Colorectal Cancer Vaccine Design Exploits Mismatch Repair Deficiency - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
-
-2026-12-17
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTVqWm81VEgzNzZNcmJpYlpEaHgzTTJTeFlmZW9fWHkybG1xdnVOb2ZlVllJaW1zbnFrVjdvcFEwX1VwNmU3eHJNRjRlby1VVWxfQzZuUUxSUmlQazN4eXpQaXNpR3JkVkttZlMxVzZlOUNXZzNrOEdiaEdKRFg5ZlZnbC15MnNaeWI5YzVQVV9JNEtnTWo0bGZnTnE3T3BqRjhwRW9EdlVWcG9qdTRXNGt5RjFpRWdFNXdyTFBYSmREdjQ?oc=5)
-
----
-
-### [AI shows promise in advancing colorectal cancer screening, diagnosis, and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
-
-2026-12-17
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14M29nMWMxOXBOZlV4TFdmbnhGSTVMNVRjZ2pPaWh3VXI1bTIxWVhUWVU5UHZVclM2TEZvYTEzREpvRHlLUUNwaEFiRFBSTGpERkctaEtkeklpT2d1?oc=5)
-
----
-
-### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening | Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
-2026-12-17
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmgtelpSYVQ3OXVrYXctenl0V2FBU1M0LXUtZ0U2eGVCOTZyODVRZng4aXg3RDhlTV9HWXQtcmlFQnRGaUlXWWtiSkNDUnZrcElmN0tCZl9KMkpoRVVFblQ3STRpV25Ka0JETndncnVCeS1WZEVydzR2SVZPLUV3SHpxU1FrX3ZlbEctVklNT0RMQ29XUDNnbUFOV2s3TEdXOUlCTGJSZldsUDZTbnMydTlPaGtwTXhjOVdHcHpPbklGN0puVERrTG1SRWpmVkVN0gHQAUFVX3lxTE1GaC16WlJhVDc5dWthdy16eXRXYUFTUzQtdS1nRTZ4ZUI5NnI4NVFmeDhpeDdEOGVNX0dZdC1yaUVCdEZpSVdZa2JKQ0NSdmtwSWY3S0JmX0oySmhFVUVuVDdJNGlXbkprQkROd2dydUJ5LVZkRXJ3NHZJVk8tRXdIenFTUWtfdmVsRy1WSU1PRExDb1dQM2dtQU5XazdMR1c5SUJMYlJmV2xQNlNuczJ1OU9oa3BNeGM5V0dwek9uSUY3Sm5URGtMbVJFamZWRU0?oc=5)
-
----
-
-### [Study: Healthy diet helps patients prepare for colorectal cancer surgery | Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
-
-2026-12-17
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFJ3UEhuVms4Q0lPeEJJUnIxSjRaM0hYbHhjanVtSFlTT1AwVWQ5MkxYNmtadEtJOG4zMFk3TWFLQ2FDSjNWVHUwTWxZMEVBQVhYQ0lEOXdvNGo1YkZWWHA5NXp4S3ZycGQ2ZTVpREVPSnVTSzJLRkhldUxUX2FpSU1zUWk4SUk5M0N0eU96TXluYnRWUmJjRmlJTWM0MmVBeUFiVjBTQnTSAagBQVVfeXFMUHhSd1BIblZrOENJT3hCSVJyMUo0WjNIWGx4Y2p1bUhZU09QMFVkOTJMWDZrWnRLSThuMzBZN01hS0NhQ0ozVlR1ME1sWTBFQUFYWENJRDl3bzRqNWJGVlhwOTV6eEt2cnBkNmU1aURFT0p1U0syS0ZIZXVMVF9haUlNc1FpOElJOTNDdHlPek15bmJ0VlJiY0ZpSU1jNDJlQXlBYlYwU0J0?oc=5)
-
----
-
-### [Verastem: Intelligent Development In Colorectal Cancer Could Carve Out A Niche (VSTM) - Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
-
-2026-12-17
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmgzWnJ6clYtVmhEanJhRm11M0ZNRE5NTkdkcXMtQjRVOHlBdkdmNFdKQmNrdzZVS3hIM3E1SmNnaFVKOUZsZzZZT2J4b20tWjRKUzJveVZiQnEtdzladExSTTduR2NXS1pSSHdNTnhtTlJGSTd1bkMtbDREbXRxbW01QzRybkt2RjZ1aC1zci0xVVdGU0ZzLV93THlKMVV5SkdXWFB4MHR1dDBtaUpvcWZVclU1dkx2MHc?oc=5)
 
 ---
 

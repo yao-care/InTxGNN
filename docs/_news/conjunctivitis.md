@@ -3,9 +3,9 @@ layout: default
 title: "red eye (conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about red eye (conjunctivitis). 2 articles, 19 related drugs."
+description: "Health news about red eye (conjunctivitis). 3 articles, 19 related drugs."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # red eye (conjunctivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about red eye (conjunctivitis)?">
-<strong>red eye (conjunctivitis)</strong> currently has <strong>2 news articles</strong> and 19 related drugs.
+<strong>red eye (conjunctivitis)</strong> currently has <strong>3 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ This page brings together the latest health news about “red eye” and lists t
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+2026-12-30
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+---
 
 ### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lomefloxacin. 10 predicted indications."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Lomefloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Lomefloxacin?">
-<strong>Lomefloxacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Lomefloxacin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Lomefloxacin with the latest
 <li>pericardium disease</li>
 <li>myocardial rupture</li>
 <li>cardiac anomalies-heterotaxy syndrome</li>
-<li>carcinoid heart disease</li>
+<li class="indication-matched">carcinoid heart disease<span class="indication-tag">📰 carcinoid heart disease</span></li>
 <li>heart aneurysm</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Advanced Carcinoid Heart Disease With Extensive Hepatic Metastases](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3NtUU1Sc1FsYlB3V2xnQjd3cG5rOUQ5ZkRsc3ZkbHFrQnlDbVR6aFZOMnRESmNkNGQ0ZkVpeVhxNFhwQTdRUXFvcXdtNU9tNzNnU2lDZ3I3QV9MUmotYm92VDJOUGF2TXVhYmt1b3RFclM3b0RfUWQ0RWhObVAza3VlQWZEU1oxYjA3bkNRUjFzemc5UEwxT25CVlNtSEt2STdHbDRmXzU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">carcinoid heart disease</span>
+
+<span class="news-basis">Link: “carcinoid heart disease” → predicted indication “carcinoid heart disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3NtUU1Sc1FsYlB3V2xnQjd3cG5rOUQ5ZkRsc3ZkbHFrQnlDbVR6aFZOMnRESmNkNGQ0ZkVpeVhxNFhwQTdRUXFvcXdtNU9tNzNnU2lDZ3I3QV9MUmotYm92VDJOUGF2TXVhYmt1b3RFclM3b0RfUWQ0RWhObVAza3VlQWZEU1oxYjA3bkNRUjFzemc5UEwxT25CVlNtSEt2STdHbDRmXzU?oc=5)
+
+---
 
 ### [Elderly female with heart block and CHF transferred, Anna IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFJKMnJsLXV2M1NZVTdnS3FmVXRVdmpQU1d0b1k2QXBtd1JxMHNnd3VFUEdRM1pTaE8zbkdYcWhuc1prZ2U4R19nSHo1QnRtYnhXRmM1REtfYzJwbUEzVTRCY0lKSUwwM29zNUtmTjJLWVc2ZmJiaUQ1MlJNZldCdW80b054cjFJdW9Ra1MzeXdWZ2xTeHYzakVRaTJfcXdraXJxUlozZjJjM3poU0pwN3dXYUFtNkZj?oc=5)
 

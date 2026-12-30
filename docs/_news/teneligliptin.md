@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 
 ## Related News (50)
 
+### [Do certain diabetes drugs increase risk of phimosis? - Medical Dialogues](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXZvY2VjQ05SUkp6dHNQUm53b1F0N0ZLc1NRUTRuOFBaMUFCVHI3M1BNYUtqeHdSMWVkRUVfbFJSeGVZX0M2elBIbG9JWjBqMVV6emN4aEpxVlNJTzFFcVdsQXNFNy1FM0dyRzJ4WFphZWlvUmgzbEltUFZ0YTBOMmI2NG93QnpoU3lYY19jdDJpc05sVzhKM05pNnNpMmEx0gGmAUFVX3lxTE9qRm1sWUJZaEk3WXFBYjBYYjluTTk2YVdkWTFOMXpkRmRiNXB3ZW1zS3JHSXBQYlZFTGJBcW9NRlFxdUtRMTYzZ2NtY0NFWFVweENFSVk0NFhZRTVITWtCQWRnZVppdWRSSUxjbHNEQUdSa01GT2gtQmFUV0lzRnlOWEI5NzZNVnR1VklCUFNob3Q0N0c4ODU2NXFobkZ3T3U3d1lTc2c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXZvY2VjQ05SUkp6dHNQUm53b1F0N0ZLc1NRUTRuOFBaMUFCVHI3M1BNYUtqeHdSMWVkRUVfbFJSeGVZX0M2elBIbG9JWjBqMVV6emN4aEpxVlNJTzFFcVdsQXNFNy1FM0dyRzJ4WFphZWlvUmgzbEltUFZ0YTBOMmI2NG93QnpoU3lYY19jdDJpc05sVzhKM05pNnNpMmEx0gGmAUFVX3lxTE9qRm1sWUJZaEk3WXFBYjBYYjluTTk2YVdkWTFOMXpkRmRiNXB3ZW1zS3JHSXBQYlZFTGJBcW9NRlFxdUtRMTYzZ2NtY0NFWFVweENFSVk0NFhZRTVITWtCQWRnZVppdWRSSUxjbHNEQUdSa01GT2gtQmFUV0lzRnlOWEI5NzZNVnR1VklCUFNob3Q0N0c4ODU2NXFobkZ3T3U3d1lTc2c?oc=5)
+
+---
+
+### [Sugar.fit Raises $17 Million in Series B Funding to Expand Metabolic Care Across India - Voice of Healthcare](https://news.google.com/rss/articles/CBMinwFBVV95cUxPczRhdkxlbmJNbEE4ZERwRG1STkdNS0NIR2hEZXk4V1J5RWtSTFVuYTVzaEkzUUsyWXFGT1c3QkNLSW5yQk9sa0RObUM3SlVwaFhnMXJueTQzYXN6WXlvZk1ZTVNydjVlczl6QWYtS01aTXBVWTFsTlI4MWxiaHprOVZ1Z24xU1NxdUl5RlFHN0NvbXNUSm5NLUhESzA5ams?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMinwFBVV95cUxPczRhdkxlbmJNbEE4ZERwRG1STkdNS0NIR2hEZXk4V1J5RWtSTFVuYTVzaEkzUUsyWXFGT1c3QkNLSW5yQk9sa0RObUM3SlVwaFhnMXJueTQzYXN6WXlvZk1ZTVNydjVlczl6QWYtS01aTXBVWTFsTlI4MWxiaHprOVZ1Z24xU1NxdUl5RlFHN0NvbXNUSm5NLUhESzA5ams?oc=5)
+
+---
+
+### [Beyond Screening: What Early Action on Diabetes Must Mean for India](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [orfonline.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+---
+
 ### [12 reasons for optimism about global health in 2026, according to WHO](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2ZJTUJBT3dwZ25WMWl3elpuWWlFeTRhSVQ3b3Btd2c0SDE0RnYzMFdOalAwZGxJY25PbjY0ci1GbUEtNnljWFFETGljbEtWVDNQeGNhSkJvWEpnOWRiR3F1cXRkWklpbERvRFdFUTQwZ0ptdU1QVm1uWkEyLXQ2TXlmd3pBSXpCbVZqdm11OXJCeTRCUTZQakxmWVFZWlFDOHdRQdIBpAFBVV95cUxPRGtzYUx3c0REcHJFWlNuVTRsc3hXNE1hdEl4U0luOXB6eWI1V3VBcnpOTDF2NHpmbWxSSWZmRHZHbnRycXZXc0xBVFRmOW9WcDlBWXRzSk94ZXZBSV9jUUtsNFNPaTJ6bzItNmR5TGNDLVJialRRWDZaNVZYNFVjYmdXT1RZTVg2Y0FVOHN2Rk1IUnFHSmJfZ215eHFNdEZsQ2cxQg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">diabetes</span>
@@ -49,6 +79,16 @@ This page combines the AI-predicted indications for Teneligliptin with the lates
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Qazinform](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2ZJTUJBT3dwZ25WMWl3elpuWWlFeTRhSVQ3b3Btd2c0SDE0RnYzMFdOalAwZGxJY25PbjY0ci1GbUEtNnljWFFETGljbEtWVDNQeGNhSkJvWEpnOWRiR3F1cXRkWklpbERvRFdFUTQwZ0ptdU1QVm1uWkEyLXQ2TXlmd3pBSXpCbVZqdm11OXJCeTRCUTZQakxmWVFZWlFDOHdRQdIBpAFBVV95cUxPRGtzYUx3c0REcHJFWlNuVTRsc3hXNE1hdEl4U0luOXB6eWI1V3VBcnpOTDF2NHpmbWxSSWZmRHZHbnRycXZXc0xBVFRmOW9WcDlBWXRzSk94ZXZBSV9jUUtsNFNPaTJ6bzItNmR5TGNDLVJialRRWDZaNVZYNFVjYmdXT1RZTVg2Y0FVOHN2Rk1IUnFHSmJfZ215eHFNdEZsQ2cxQg?oc=5)
+
+---
+
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sugar</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjcz
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzdPM3U0Umh3OWJwa2NJSjRCSlNNS3YxUU5HMlpTa0oyQ2ZYUmpnWHlacGlOaE9yLWZpRERoREdENTZiR2U1VTJuRGJoellGamJ5cmpiTGJGSFhfT1BCMnk1LUJzX1dtb2VwZzdFTFhCWGQzTEwtLWlqdy1WSDBYd2RkZ1hncllWNmoyZVc0UThaNUNuV3Z5cUYyQkw0Tm1uV1I2TVNpc2p4aXota2xiUXA5dw?oc=5)
-
----
-
-### [Common Food Contaminants May Increase Hypertension, Diabetes, and Cardiovascular Disease Risk - Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM0N6QXY0RGtLb1JtZGV0cHVsOVdBZV9lMVNLTGs5eEdEMHY4QzJkajZXR2RpTEtrQk15Q3oyNTd3bDRfU0tSWTBXTlVtUGVYd0JldFBBMDMxN0VzTGlXTnVncWJvN0R4cjBRRFZyb2ViMWlJdk1xZ0t4dGxWcFZzMUl4dV85WTdPcGNha1JSUWhyZ1U2ZGpmelZIMTN4UHdhdkR1WWRjaGRuTjQycWNEb0pZQlVULXNoUWdqUkJwMTBaZldzaVFlbmxaRV8tVzQxRVhGRXZJb2pDc0ZaQ3RFbXdKYUwzSG1tRW5j?oc=5)
-
----
-
-### [Metformin no longer the first choice of diabetes treatment? What new ADA guidelines mean - The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sugar” → original (approved) indication</span>
-
-Source: [The Indian Express](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3hqX2V4OHJrQk16NXZsQ0FGTnVGanM2bzFYU2NZMFpMeVhWWEpzUzh4LTdFVHU0R3ljZW81WVJlNWd4UFBEbGpxXzlZd21lVzJsdktscm8zWmFHaC1wZS1rb3lUSEM5dVVZNnpVaFZnTW53MnlLUGxTekI3eDJKcGhabWp3NXd6WGM2WkhrSk5tVzE2OGhON1hhWlJud0RJR0NadHpfLW1ZaE1ndlBDZzRqTjdldVRPcllYaVVQVFB5bGdUejZaRmpoYkg0dmVGTGwtUlc1eFVSbWdDVGRJ0gHmAUFVX3lxTE8zemRiMnBCcXhzUDY5SXgxZUQ3a3c5d04zWUxQa0NMNGU1WkpxMHlhZDBDV2NrdjVKOElKSV8zTDlTVDN5ajZJSkF3NnA2LXhXOVpNU3FPeVZNMjR2MC1OZG1SM18wSlM3WW1zeUxHb3FXVGtMVWFzUmx5V3hZdThscGJMdS1BejVRMzlrME1VZ3ZDY0hhY1U3QXo0cmFBRjhMbzNBaUtScXNOOGJ3dmFjckYyRDJSN01WUjlLeU1qNkVlSlZfVzBtSnJrdzdVN0YwRW9TQlA0Nm55QmFEc0M5QVBpbWZR?oc=5)
-
----
-
-### [Why do older adults and people with diabetes need to take special precautions against kidney stones in cold weather?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
-
----
-
-### [Can a healthy plant-based diet include ultra-processed foods? - Medical News Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzNpMzByUVRMczdkLUwwaklMaGczb0drcEliVHVSN291enkzckNjNGpzbEUzbUQyc2xQM1VGVHRZSW5PN21kSXJXMDJNRFpGZGgyb0lQRW5PcVZHMDJCMHp5MHpaSjR5UjBCRy1wUGNkTllQMEF4aFJzVERVaE5RNGwzbEg1cmVUR0VuU0RIMnhYQmota1J6dUpVa0J5U3JQZjRfRFdkNHl6LTVk?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzNpMzByUVRMczdkLUwwaklMaGczb0drcEliVHVSN291enkzckNjNGpzbEUzbUQyc2xQM1VGVHRZSW5PN21kSXJXMDJNRFpGZGgyb0lQRW5PcVZHMDJCMHp5MHpaSjR5UjBCRy1wUGNkTllQMEF4aFJzVERVaE5RNGwzbEg1cmVUR0VuU0RIMnhYQmota1J6dUpVa0J5U3JQZjRfRFdkNHl6LTVk?oc=5)
 
 ---
 

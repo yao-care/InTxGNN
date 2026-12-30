@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about skin disease (psoriasis). 50 articles, 2 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # skin disease (psoriasis) News
@@ -31,6 +31,46 @@ This page brings together the latest health news about “skin disease” and li
 </div>
 
 ## Related News (50)
+
+### [Oruka Therapeutics: Why The Six-Month Dose Matters In Psoriasis (NASDAQ:ORKA) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWVLTmhQWnQzRThVZDBEZkJMUmIyTTEydzNBZWZVMmx3NlNmWGtVZHNNMHJXN2lOS1lMOFdTTFI5MDNfcDVzNU1iZkV3LVEzcHdyTlRBMjBrNDlhWHVXWDFRM3hSOFY1R0ZiRkhVaUpRME1Wb2VOWVlXMzNIakFXbjhFcnhCRHRqMndmR3haSjJFSXdWOVp0M2x6eWsxeGxhSkNJb3J3?oc=5)
+
+2026-12-30
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWVLTmhQWnQzRThVZDBEZkJMUmIyTTEydzNBZWZVMmx3NlNmWGtVZHNNMHJXN2lOS1lMOFdTTFI5MDNfcDVzNU1iZkV3LVEzcHdyTlRBMjBrNDlhWHVXWDFRM3hSOFY1R0ZiRkhVaUpRME1Wb2VOWVlXMzNIakFXbjhFcnhCRHRqMndmR3haSjJFSXdWOVp0M2x6eWsxeGxhSkNJb3J3?oc=5)
+
+---
+
+### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+---
+
+### [Lower Baseline Psoriasis Severity Linked to Early Tildrakizumab Responses](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+---
+
+### [Balancing Psoriasis Control and Third-Trimester Biologic Use in Pregnancy - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+2026-12-30
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Qwa1VsbS1Cd1RrRlQyc25TWEVfVjF3WnF4NWZabWg0ZVJKQkJhLUNzeVNpbV9TamxsRzZnM3N0WHE0OWp4RjVYc2lEVVFFZzZSenlwaWRMTnlhTUdVcjVydFRuZTBPUUJIa1ByWDJmVlkxVmhwcWlSNjBYSlJJUmlCT2hPTzVRR3lEVXUwOVYzVWtOdFpYSWZGenJDSnV6cWM2RGRRR0FRc2JBbV9IbQ?oc=5)
+
+---
+
+### [Preconception Counseling for Patients With Psoriasis Receiving Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+2026-12-30
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtsdzkyWTE5UVItcGdoYjVxTHJhazZyV0hfMVQwak5sZjVuMHRmV051RnVzc2NnUDVjaWY5ZVlUTmZGYU5iRHNvQmZjZFNiNHRhM0dWS1Z4bnNHbU1CSGhINGd4TElBNnVXblZycjNFRy1XRm9TQ0FETDdkSlFXazVHclptSVJxcV9FV2REaVQtX3FYRGhZa3NmODMxYWFhc1g4SHFUdVR3Qi0zU29N?oc=5)
+
+---
 
 ### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
 
@@ -389,46 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOe
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ZBM2kzOWhDcTJZRnJ4UUQ0bGtKeXVReDJNa09VekRVS0xnOGVXcDhQQ2dwRWkyVVlzeTkxaWktSDBWNzBHUEtZZ29tcTVBcWI4NDg0dmZ2Y2p5Tm1TOXZSTkdkZjVJUXNmNTRRb0h2azk0VW1UTlBmTVRiS1JULTNnbl9VYVQ5YXA2ekU1bEEydXRjZmtLbDRtUTJDV3Q2SHd4YWV0VHU0aTQ?oc=5)
-
----
-
-### [ICOTYDE: Psoriasis Pill Matched STELARA Head-to-Head](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
-2026-12-03
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDJjVHcwM19ZQ0RnVlBqX0ZuM2d4dWJ0M01HQ05rWGtEYXZPVWd5aElpTFluVHZEME5WeE5oZDR0dWlmMEZ6cHNYR2Nkc25VNi1LXzJaUEhsMmdjSjFZWTBfWW1ucWVXMnFUdkExN0Jad29QNi1TLUJsNmFsVFJ5WkNkVQ?oc=5)
-
----
-
-### [Nanoparticle combines RNA therapy and an antioxidant to treat psoriasis](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
-
-2026-12-02
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHV1EtcDRyZ2VlNlZZM2UzRExLalJqRUY4TkE4WkZQNGx1SG9FWC1yS3M4eTBJcm05WXJwTk5naXFmMkVEdXRwdFVoeW5vU25vdVVkQWtlak56cm92?oc=5)
-
----
-
-### [Where Do Oral Therapies for Psoriasis Fit In? | Derm Immuno Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
-
-2026-12-02
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVFsQUpPUTBpZlNqemtnYmpKcUZrTjc3em1QZGJXX1RGM2pMZWFzVlJXVlFUUTZtTXlia1FreU1DVXBwX1NDQVJxby1acHFEckpVNmc5d3RxN2tsNS1HeFNUOUJNSmlPSmdfMVQ1Rk1XMEUwY2NrNlFLd3M0UnZUOE5yakw4eTFqQ3FLd0o0d0Frc3hLUHBodjZ1dw?oc=5)
-
----
-
-### [DelveInsight says 35+ companies are developing 40+ plaque psoriasis drugs, with 8+ candidates in late-stage trials.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
-
-2026-12-02
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU1ZaFd5ZkdoajNYNXZ5TkdValJtcmdUOUwteVNEbTZuenltbldyTGx2R196QWEyb2NWVm41UEg5Y3pGZHptNEhveGJPdnh1X3JBclhTazZhWExHMU83ZlJSUHlDZUFzWm1iZmNiRGliMXRORm10WUpwUC1RcTgxUXJ4THUwQQ?oc=5)
-
----
-
-### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
 ---
 

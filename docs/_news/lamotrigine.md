@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>25 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 
@@ -283,16 +283,6 @@ Source: [Portal.hr](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmN
 <span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Review Finds Valproate Genetic Markers Lack Proven Clinical Benefit in Epilepsy Care](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">epilepsy</span>
-
-<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmJyTU1RRjd4bFRlZFdUYXdCSVlDV3BhVGlnOGhMcjd0dWNKUkRPTlZMcUFwUGd5c2RKcjBKRWZWSzZSOTV0U29uTzBEdHhYYjNubFpGdk5lR2kycHpORmlvOWNpdHZ6bjZ6UUdGSTZkZVRNNlhuX05LVXY3WGR6VjkyV205ZVI4Q2xyZ0w3aERXVXBZUHNBVXViSlA2SG95TXNCTWhmSXNFOE1tLWc?oc=5)
 
 ---
 

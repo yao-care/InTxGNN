@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Iron News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 </div>
 
 ## Related News (50)
+
+### [‘Ferritin Face’ Might Be a Sign of Iron Deficiency - Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
+
+---
 
 ### [1 in every 7 children in Surat found ill: Health screening of 9 lakh children reveals vitamin and iron defi... - Bhaskar English](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5)
 
@@ -526,16 +536,6 @@ Source: [FACTLY](https://news.google.com/rss/articles/CBMiggFBVV95cUxNaW5UaG5IdW
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [KevinMD.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3AtX3JIbjZVTlFhdlhZVElvaWNYYlQ0QTI3MGU0ckFVZ0JXcUM5UC1ZWWRZeTZDNmVUWXNIbGlGM2pPNlJSTVFOajVxOVBVbUl1ZDd0VG1hamMyY2F3dlpOTzdnXzVPaXEzMkUzcXBxMldubXNNS1I3d3NTa3BhRDdLTHl2QXgyc0p6ZU8wVDNsek0?oc=5)
-
----
-
-### [Iron Deficiency in Pregnancy Often Missed Without Anemia: ASH 2026](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmhGUFZzTzBsWkdHRkZjNVpFc1lRY1VhVFBwc1c0RnRlbU1qejFIbjNjaGM5NzhNMENZQzVOYVFORnNhYkMwUFI1N05ZMUtIQ2l2bUtRRUU4RWZ6dm1HYmNUTHg5dmU3RGgtaXZINVZQUi1qc1g5LVFMZFhFZ2YzV2FQenJOcUhRQVFoT1pRY1JPNFBVRDNQVzJXR25nZGdVS29FX1lPMWh1MUw4VVE?oc=5)
-
-2026-12-13 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">anemia</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmhGUFZzTzBsWkdHRkZjNVpFc1lRY1VhVFBwc1c0RnRlbU1qejFIbjNjaGM5NzhNMENZQzVOYVFORnNhYkMwUFI1N05ZMUtIQ2l2bUtRRUU4RWZ6dm1HYmNUTHg5dmU3RGgtaXZINVZQUi1qc1g5LVFMZFhFZ2YzV2FQenJOcUhRQVFoT1pRY1JPNFBVRDNQVzJXR25nZGdVS29FX1lPMWh1MUw4VVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # aids News
@@ -48,6 +48,14 @@ This page brings together the latest health news about “aids” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
 
 ### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
 
@@ -438,14 +446,6 @@ Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lx
 2026-12-03
 
 Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
-
----
-
-### [WHO SEA seeks urgent action to strengthen HIV prevention - Medical Buyer](https://news.google.com/rss/articles/CBMijAFBVV95cUxPajFCQUstcnFZcjJRLUpxazJfbFlkQ3g0ejQzbF8wWXNEZzZnX2VKWHlwbU94NnVyMUhvNHhJNkhuYWVHY0dSSk8xZ0dSSm90bmVqUFZUanNLSjUxWEY1ZWhQUnZreFdTM3dxZF9STnNmVW14LVE0dzQ1Rmh6ZnBPSEY0U3JOOXpuNWR6cg?oc=5)
-
-2026-12-03
-
-Source: [Medical Buyer](https://news.google.com/rss/articles/CBMijAFBVV95cUxPajFCQUstcnFZcjJRLUpxazJfbFlkQ3g0ejQzbF8wWXNEZzZnX2VKWHlwbU94NnVyMUhvNHhJNkhuYWVHY0dSSk8xZ0dSSm90bmVqUFZUanNLSjUxWEY1ZWhQUnZreFdTM3dxZF9STnNmVW14LVE0dzQ1Rmh6ZnBPSEY0U3JOOXpuNWR6cg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voglibose. 9 predicted indications."
 permalink: /news/voglibose/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Voglibose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Voglibose?">
-<strong>Voglibose</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Voglibose</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Voglibose with the latest he
 <p><a href="{{ '/drugs/voglibose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Beyond Screening: What Early Action on Diabetes Must Mean for India](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “type 1 diabetes” → predicted indication “IDDM 1” (L5)</span>
+
+Source: [orfonline.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+
+---
 
 ### [London-area teen gets diabetic alert dog to help manage Type 1 diabetes - CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
 

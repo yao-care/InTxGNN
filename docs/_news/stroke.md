@@ -32,6 +32,14 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+---
+
 ### [Lula Decries ‘Paralysis of Security Council’ After Illegal Trump Attack on Cuba - Common Dreams](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeHBmaVMySUlESE80Y2s2bGZrVV83ZktEeEpWODBFM2daQWtMaDlGZmN6UXYxOFk0WGhmQndCbjNtOWRVVFpHdzNLZFd3Tm9ENXJUczNUeXVoMWpnMzVWSFpYM1VOQWJoR2xjUQ?oc=5)
 
 2026-12-29
@@ -427,14 +435,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtk
 2026-12-21
 
 Source: [Healthcare Asia Magazine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1JieVJob1JzLTFyaGp1YnRfLTFwMldUVWg2bmhpTWcwclFqcHdsSGx1bFFjZDV1MlRvVy1HZEhjeHdyelNlMUxQV1RwRzVJOTR0SThhZzhpLWs5dE1PSE9PaF93bnl0bGZzc1JwSmNmYkoyaDd1Q0FYeVBiQ2lHQld5X0ZDQ01QNExSU01aci1SQlpnVHNybi1USk03NHRSOEszVXM0a3Z6U1k?oc=5)
-
----
-
-### [Extracellular matrix responses to ischemic stroke in mice: A matrisome-wide screen of public transcriptomes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJOVo4RHhsVFZwOHFOME5KT0o3Tm5MVklsc1FBNzdZQS0zU2FLYnRseFVORDk2dFp1dmRkdW9WMEt5MHotQ2tjMi1WbU1Ba2VqbXp0SGc1ZWczMXFaZ3N5YnRXSEFfRDhoa2EwRTB6V3BLRk83dTJJdmVHMHdQU0ZQ?oc=5)
-
-2026-12-21
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJOVo4RHhsVFZwOHFOME5KT0o3Tm5MVklsc1FBNzdZQS0zU2FLYnRseFVORDk2dFp1dmRkdW9WMEt5MHotQ2tjMi1WbU1Ba2VqbXp0SGc1ZWczMXFaZ3N5YnRXSEFfRDhoa2EwRTB6V3BLRk83dTJJdmVHMHdQU0ZQ?oc=5)
 
 ---
 
