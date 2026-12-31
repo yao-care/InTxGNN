@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plerixafor. 6 predicted indications."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Plerixafor News
@@ -32,13 +32,63 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <li>epithelioid cell uveal melanoma</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>vulvar melanoma (disease)</li>
-<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 leukemia</span></li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 blood cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+---
+
+### [Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+---
+
+### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+---
+
+### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+---
 
 ### [The Top Leukemia News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSVpkWno0Nk1ld0NYSmdCUnhLbldHX3hrRXNUUEV5SFNuY2otVVRWaGx0bUZ5YzQtdEVuWDFBaktCMmp2T2VxOV9LZDJXUWtNdXNxS3NwWWRQc0pwdHZyOWY1dXNJZw?oc=5)
 
@@ -499,56 +549,6 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1N
 <span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
----
-
-### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
----
-
-### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
-
----
-
-### [Four papers advance consensus on blood cancer classification](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2M183NmNINmctWklxWnZGemlwOGFZNEhLMGstNTdLZXpvaXJWdXRyenlqemUzbjdrc1JkZ3B4alJkYTV2SE5tODB3OU1FckI3VzVFTXptY0lEN2VYSEZ3UVNSelJwX002M0hCY1YyOFlSNW5pckdxWDk2eFNSeHNMQ1BPXy1sUW1CaF9HNG9OUC1OdDRtTGJGNWc0UnhJUHRlS00tcy1FR2s0?oc=5)
-
----
-
-### [Elevated cases of blood cancer found near Aliso Canyon - Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmJCSDREaTJNbkJLRzZmdkNGTFB5ZFdBY1ItU3FvRnFQUUFxeDFfUGFZRTZkaG1lRENqQlFNS1J1R0p5eTdtRExCS2xuZWx2bkJvS3labWc4Y1hGbGxoODlNbzlqSEVoWHJ5dHZxQ1dHVEY0Sk1kcWhvUUY5UTc0ZGdHdFJkYUl6aXdEOWZJS25fV1QwOTF5QVpsS0htNmxuTjRjNzRvc2kxV0U?oc=5)
-
----
-
-### [GLP-1 Drugs Linked to 39% Lower Second Cancer Risk in Chronic Lymphocytic Leukemia Patients](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
 
 ---
 

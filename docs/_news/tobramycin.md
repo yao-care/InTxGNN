@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tobramycin. 10 predicted indications."
 permalink: /news/tobramycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tobramycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tobramycin?">
-<strong>Tobramycin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Tobramycin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tobramycin with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>exposure keratitis</li>
 <li>non-human animal disease</li>
-<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tobramycin with the latest h
 <p><a href="{{ '/drugs/tobramycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -251,16 +251,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd
 <span class="news-basis">Link: “uveitis” → original (approved) indication</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
-
----
-
-### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
 ---
 

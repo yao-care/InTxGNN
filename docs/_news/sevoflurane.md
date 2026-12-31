@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sevoflurane. 10 predicted indications."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Sevoflurane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Sevoflurane?">
-<strong>Sevoflurane</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Sevoflurane</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Sevoflurane with the latest 
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Female patient has fibromyalgia flare-up at Barclay Manor, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+---
+
+### [Fibromyalgia benefit in Sassari: submit 2026 expenses by 15 January](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L4)</span>
+
+Source: [web.sassaresemedio.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
+
+---
+
+### [Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L4)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+---
 
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifostine. 10 predicted indications."
 permalink: /news/amifostine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Amifostine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Amifostine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Substantial Hair Regrowth in Severe Alopecia Areata With Siddha Medicine: A Case Report on Integrative Dermatology](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+2026-12-31 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+---
 
 ### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiswFBVV95cUx
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [NBC News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1RQVEI2MXN4S2NoMUdFMlpFdGtrYUdqdVQtY0FfYW9RZWtGdUVWNUxNZDJkNUdtQkN5c2lkeXJhSVZWMHo3RnhNMVNuY2ZQZVp1UGU5WklFb2lodzNPYXFnZ1ZPZ0hqend3c0VsYjR4VExEYjhsQmoyR0MtNi1HUThKdlBVbWtGUE1EUWphVnI?oc=5)
-
----
-
-### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
 
 ---
 

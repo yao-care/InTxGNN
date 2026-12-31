@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifaximin. 6 predicted indications."
 permalink: /news/rifaximin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Rifaximin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Rifaximin?">
-<strong>Rifaximin</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Rifaximin</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,13 @@ This page combines the AI-predicted indications for Rifaximin with the latest he
 <li>osteoradionecrosis of the mandible</li>
 <li>oral leukoedema</li>
 <li>burning mouth syndrome</li>
-<li class="indication-matched">candidiasis<span class="indication-tag">📰 candidiasis</span></li>
+<li class="indication-matched">candidiasis<span class="indication-tag">📰 thrush</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/rifaximin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 
@@ -117,16 +117,6 @@ Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1
 <span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">invasive candidiasis</span> <span class="news-indication-tag">candidiasis</span>
-
-<span class="news-basis">Link: “candidiasis” → predicted indication “candidiasis” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

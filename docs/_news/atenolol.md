@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Atenolol News
@@ -51,7 +51,7 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 
 ### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
 
-2026-12-30 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span>
+2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">cardiovascular</span>
 
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 

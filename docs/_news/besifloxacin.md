@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Besifloxacin. 8 predicted indications."
 permalink: /news/besifloxacin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Besifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Besifloxacin?">
-<strong>Besifloxacin</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Besifloxacin</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ This page combines the AI-predicted indications for Besifloxacin with the latest
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
 <li>infection-related hemolytic uremic syndrome</li>
-<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/besifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -171,16 +171,6 @@ Source: [News18](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWnpENnVMRj
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihAJBVV95cUxNNjAzVnpIWXY0Nl9IcUZkRFM3TjQ4S1RMZl9UTk02VUhqUkJxdUtHNHFndFNORUVPT29zSzNxbzV6Nk56UkVMc1NTcmlXbWdhWGJLRF9QR2xKVzZFUVhCakREZkx1TUhUOUVaN21aa09wdW51ejVsS3h4eXExWGhKQkxDNFNHdlZwUTM1d2labUlfS2hhakFWUTVrSWM1YjVDNlM1WTM2X3VJcVJJOHpqVDZlSGpnU0pGQTFPS2ZLMVUyWjJDUVRNYWI1a2RINzV4WEhhdXNQZFhuN1VkY2pZOFpNaEk2cG5mYkFfOEtfVkJYel92RW1OS3lMNl9nQ2lkWUFGNtIBigJBVV95cUxQYjJvZ0hjNG1xZTVzYnRUd1JqenpVQVlkbEJJTXNEN1ZFeFk3S2JWUXJXOUE5em5MZkpSV3VsLWo4WU5lamJ2bTQ0ZTM5aG03MFRJeno3UlZLcENkRVlfVGRrNldjZ2JKblRpRVluWDItOXdLaGRPTzB6Wl9QdW9DN1ItbU9OSk9mVmZNdXdYeEtrWkRGV1IxY19qajM5VnpaTnZITU9lUmVUcWdfYzJQenVCU2E2a0tlV1JqZ0x1YmcwYWRoaW1PMzE1X05NTjduelV3WlVNOEQ5bmpOajFIcXJhNkt3Zm9nVkJlbWRnRjR2Yk9oT3dLSnh1YUZKY2tnalEtZXZPcjRTdw?oc=5)
-
----
-
-### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
 ---
 

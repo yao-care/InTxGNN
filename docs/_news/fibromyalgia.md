@@ -3,9 +3,9 @@ layout: default
 title: "fibromyalgia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fibromyalgia. 11 articles, 5 related drugs."
+description: "Health news about fibromyalgia. 14 articles, 5 related drugs."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # fibromyalgia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about fibromyalgia?">
-<strong>fibromyalgia</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+<strong>fibromyalgia</strong> currently has <strong>14 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,31 @@ This page brings together the latest health news about “fibromyalgia” and li
 </ul>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Female patient has fibromyalgia flare-up at Barclay Manor, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+---
+
+### [Fibromyalgia benefit in Sassari: submit 2026 expenses by 15 January](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
+
+2026-12-29
+
+Source: [web.sassaresemedio.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
+
+---
+
+### [Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+2026-12-27
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+---
 
 ### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
 

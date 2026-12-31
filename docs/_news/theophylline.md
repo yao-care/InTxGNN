@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Theophylline News
@@ -52,7 +52,7 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaS
 
 ### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
 
-2026-12-29 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">eczema</span>
+2026-12-29 <span class="news-indication-tag">asthma</span>
 
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 

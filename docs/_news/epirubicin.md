@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Epirubicin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 
 ## Related News (50)
 
+### [I am an oncologist, and I want non-smokers to know they can still develop lung cancer - India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
+
+---
+
 ### [$60 Blood Test Detected 93% of Stage 2 to 4 Lung Cancers but Left Stage 1 Unanswered - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -48,6 +58,56 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzRfVlJ5eWNfd01IRVhOMEU3TUpyekExa09Vd3drZmFJRWVZLVh2cVVRZzd4UWxnRDN3VkRZRjNiRG5paVNIQmpIRW01Sm5uaW1iN1RVWjRxMjU5YkJmUkI4dllFdFRiTl9EMzhhZ0RWbHJ1cS1ZOUc4cFhORTNZTXhWaXAzYkRa?oc=5)
+
+---
+
+### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+---
+
+### [Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+---
+
+### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+---
+
+### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUm
 <span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
-
----
-
-### ["Smoking ends in lung cancer"... Cigarette Pack Health Warnings Strengthened Starting Dec. 23](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVkR1ZW9UWlZWdzhRVlU3STVicFVDc0pFel9lU2ktaEhMb1hhV3hHRmtUdVZNT3ZnV3UyWHZzUU44Z1pqXzlUTlVld1ZhZzJKX1ROaUFlaXF6a3RsTjZjOHJsRUk?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [아시아경제](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVkR1ZW9UWlZWdzhRVlU3STVicFVDc0pFel9lU2ktaEhMb1hhV3hHRmtUdVZNT3ZnV3UyWHZzUU44Z1pqXzlUTlVld1ZhZzJKX1ROaUFlaXF6a3RsTjZjOHJsRUk?oc=5)
-
----
-
-### [Chicago Cubs Star Anthony Rizzo Ready to Help Boy Battling Leukemia “Fly the W” for #CuresNow](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [House.gov](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
-
----
-
-### [Narjust Florez: Study Examines Lung Cancer Patterns Beyond Tobacco](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE80eTg5OXQzMnZXNHFZeWlYV1ByZ1Uxb1NlWGpQSS1LUHNUZ2VQUXl5V2c1dHJtWlc2Tm84UjJCN1JIUVhCYUFMSWVyRVNhOG1XTHRhX194YkpwTXd6SFR6SjZwcjZESl9lcDY1elBDZFVnbW5fQzNhX2dsYw?oc=5)
-
----
-
-### ['Battling Blood Cancer,' Jin Sung Has a Vocal Cord Cyst Detected but Puts Off Surgery for Fear of Losing His Voice](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWJvQ09MUnBscGJoZmp4Vmstd25oYWs5WmYxN2JwT1FwYmJ3dEdNSllXanpZVVhyWWN4QXFrVTktNTRET2F0OXE3eF9tdTBLRFV4cnRtcXdTWWl4MmRNVm1IdHEwYWdZZlVpdldsV2lPVXlKaXVndGhiYWRTZWxyZExwNA?oc=5)
-
----
-
-### [OSUCCC – James Research Identifies Genetic Deficiency Linked to Better Immunotherapy Response in NSCLC](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
-
-2026-12-20 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUNtZ25nUE5Zd1RLelRoTVdvQ0ZmSmx6LTVuSU1SQ0Eya1VWWEVCWExsZ1E5SGRFbXgzYXhYRWh2RWN0ZUxsTkp2Zl9LUDJTWktXSzM5SzdHbXZpdXFBSkVsM1loLVY2cjlFX0ZKQUI?oc=5)
-
----
-
-### [Racura Oncology Expands HARNESS-1 Lung Cancer Trial Across Australia - BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5)
 
 ---
 

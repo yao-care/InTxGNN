@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
 <li>infective urethral stricture</li>
-<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 <li>Chagas cardiomyopathy</li>
 <li>infection-related hemolytic uremic syndrome</li>
 <li>Lyme disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (45)
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -491,26 +491,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
-
----
-
-### [Funding cuts threaten global progress against HIV and tuberculosis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0RFa0NFUmQ4Y0ZvbnRqNGJlWWVNNW55em5ja1lLVFFSLTRtYi00RElaZ2xDSWR5cVU3RnJFSE01Ync5d3NUbDB2Z3NySWZEVTVrUUNRTzRyUEpmVWkxR19hU1Rlb3VrLWo3cnZ4Rm5CdFBCekxxOTZySWxEbFJlczdjQlZhdUVUeGN0Qi1qaXBMck5aSmM2TTlPLWNRY3ZHQ2x4b3JvdlAxZUMtdGpia2xvYm0?oc=5)
-
----
-
-### [What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5)
 
 ---
 

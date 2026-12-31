@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dolutegravir News
@@ -47,6 +47,16 @@ Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNV
 
 ---
 
+### [Mizoram Minister Calls for Coordinated Efforts to Combat HIV Epidemic - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOE9nUTBRTGxCSjh6SGhCczh6WmcyRTJUYlRCWWI2YVVST3RlZTVZS3hFWlBpWmxHLUN2RDlBaTlVa1UyMlhpNXh1UnJkcWpfMFVxelI1SENTRnp6eUhnQ29QaU9RU1RfUHV4b0UyNE84cWpsSU5hRmdNamEzMHBxT3hOLVdkcFBaaXdXaUJSYTRnT0puaHpUZmtRVTQyb1Q3ZjB3clFNV25UZUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOE9nUTBRTGxCSjh6SGhCczh6WmcyRTJUYlRCWWI2YVVST3RlZTVZS3hFWlBpWmxHLUN2RDlBaTlVa1UyMlhpNXh1UnJkcWpfMFVxelI1SENTRnp6eUhnQ29QaU9RU1RfUHV4b0UyNE84cWpsSU5hRmdNamEzMHBxT3hOLVdkcFBaaXdXaUJSYTRnT0puaHpUZmtRVTQyb1Q3ZjB3clFNV25UZUE?oc=5)
+
+---
+
 ### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -54,6 +64,16 @@ Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNV
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [EastMojo](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+---
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Source: [News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnb
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
----
-
-### [Nagaland’s HIV prevalence remains high as Northeast records uneven progress against infections - Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
-
----
-
-### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cladribine News
@@ -48,6 +48,56 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
+
+---
+
+### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
+
+---
+
+### [Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The Korea Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5)
+
+---
+
+### [South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
+
+---
+
+### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
+
+---
+
+### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
 
 ---
 
@@ -488,56 +538,6 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRH
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
-
----
-
-### [MAIT cells target liver cancer and tumor-protecting immune cells](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGc3bHVFSy1PUFJoelBiT1ZTUnBWSTNpbnpDSE84UWFqck02M3UxM3VSWjJUVi1UUUs4QjhoZkpiSW9LSWh5YnkzU1pLTS1jVEN5Ym5sNnNLQVl4T055ZTcySDhYVkc4bkQyREhvNmdRZ3lqSXRFZ2E5dDAtVFZBbkdOd1lYeGhVWndwenU3SklETHJfMmpoR1UxNkNJM0dzQkpSSVRfTzZGUFZMU0xFdjN3?oc=5)
-
----
-
-### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
-
----
-
-### [The head of oncology at Bach Mai Hospital outlines the groups of people who need liver cancer screening.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9uNFQtNUNyR21WQWRlMzhmbzNtTGRzS1g0ZlRXZ3Mta3c5R3NjdndBZ084dlVPNnE3SHZ2bUkxZnBBY3NucmdZR3ZEQXRTRWZ6UkFqNDlUakJab1daTi1NTnB6Y2wxcHNjUmU0TkYtWGdnWHFxT2tyTTVPYVlDb2liZ19MWi1pMDltaVFSMlY2bGVabzQtdktwVzZzYlRBVHpzcjctWk5DcE0?oc=5)
-
----
-
-### [Liver cancer can develop even without cirrhosis; don't be complacent if you carry the hepatitis B virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEhBQjR4LW1DZjRuY3djdUdtNE5BRk8zekhjU0ZfY0tEaDNaYm5wUGdiemItbVpsUy1iMG4tMHdieW1Oa2lBeU1wX1lfTWF6TWFQcHN1SFBzMHFTZF8zZmxsOXFxN0JZM0pIYTFBNzB1alVzRG1kVzBxSGpwTmhhcEFhcFBPcnNoOWNfc01tTXdoc0VKTmZsV3pYejlxSzQ?oc=5)
-
----
-
-### [Histotripsy Liver Cancer Treatment Comes to Central Valley](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1dEdWdhSXJQUjMxSU96WHBaR1VUWEdGdnRJWDFjV013Rzg0YlppNE92YzhVRG44YlJMSGZSRFVvOWxRd29rWEROT2tMdzI5VlpUS0hLNGtianFrSTdqZmFHYU90aGxHeHhsMERPYThqaU5WUTRuMjNGVVhNMUUxMFdiYjkySFFTUW5XUkNmNE1jSGMyQ21pdzVfMDFpZXRUbENfdDl3?oc=5)
 
 ---
 

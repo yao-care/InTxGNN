@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buserelin. 5 predicted indications."
 permalink: /news/buserelin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Buserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Buserelin?">
-<strong>Buserelin</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
+<strong>Buserelin</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Buserelin with the latest he
 <p><a href="{{ '/drugs/buserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [A Case of Prostate Cancer Metastatic to the Penis in a 68-Year-Old Man](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
 
@@ -376,16 +376,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcV
 <span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
 
 Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
-
----
-
-### [Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">prostate cancer</span>
-
-<span class="news-basis">Link: “prostate cancer” → original (approved) indication</span>
-
-Source: [The South First](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS29NVnh3Uzg5dnhkYmVmOHhBY05hamx1WnNaaXB0T3F3Mm0wcUNXZEVRdnpJb1hXUTE2QVVOdW1mbG5LS1VVeHFPaGlyNUF4NGhxUzdpWEhjalEyRUpUSWZGZUVFR3BINExRdmxRclFTNXI3bGc4SEVCN0NCWGRUZjRSNUtzM2hFNWdpVklLQkJRZlhOOHM2RlU5Rm9ETFF2S3hvZldNWEdSUkxUZHJRUXZxbTZ5Z0FCeVRDM25ETHRQVU5mODAzWW0ycmJiTWU0bFNMZFEzZHFHNkhmdHFWVUplRQ?oc=5)
 
 ---
 

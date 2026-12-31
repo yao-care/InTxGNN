@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Quinidine News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Quinidine with the latest he
 
 ## Related News (50)
 
+### [InDepth | India's Malaria Gains And The Challenge Of The Last Mile - Outlook India](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHhVZ1pWWTZianl2QzE5UWlPWDdpa0QzLTlxOWVKOTB4NUEtQVZnVDFvNTRycWU3S2FWOGk4bXZmR255eDRqRENWT3BFY1ZKbWt2R3QySHR5Vll3VllRTlJzb2JIektSa1dYVldGZkJTdlVRYkk5T1RMMnFxS3BEX1lmUGFKMkRKbjFMbmwxQjdibFhOS3RTbHdjc3dXQk1jWFFz0gGwAUFVX3lxTE9UYzY5ci13cGlCUTNxcVhlTU1vSE83cXZIWkkzaDhXR3pEb2FQVGFFY29PMXVJRGVaM1gyNG4tcV9Wd0FpU3dGNm1KdkJHODRLTlVjOFNvZWRWcXZUa1Zfa3g1UDdVTXNaY1A1Z3ZpMkVwNXhmckpWSUlYRzd6TVlFTnVmLXJoVTRSWUxBOXA2R1k4c1ByWDh4ZFFmRVM3emVyQVlnTEE3U1pyS0V3VU10?oc=5)
+
+2026-12-31 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHhVZ1pWWTZianl2QzE5UWlPWDdpa0QzLTlxOWVKOTB4NUEtQVZnVDFvNTRycWU3S2FWOGk4bXZmR255eDRqRENWT3BFY1ZKbWt2R3QySHR5Vll3VllRTlJzb2JIektSa1dYVldGZkJTdlVRYkk5T1RMMnFxS3BEX1lmUGFKMkRKbjFMbmwxQjdibFhOS3RTbHdjc3dXQk1jWFFz0gGwAUFVX3lxTE9UYzY5ci13cGlCUTNxcVhlTU1vSE83cXZIWkkzaDhXR3pEb2FQVGFFY29PMXVJRGVaM1gyNG4tcV9Wd0FpU3dGNm1KdkJHODRLTlVjOFNvZWRWcXZUa1Zfa3g1UDdVTXNaY1A1Z3ZpMkVwNXhmckpWSUlYRzd6TVlFTnVmLXJoVTRSWUxBOXA2R1k4c1ByWDh4ZFFmRVM3emVyQVlnTEE3U1pyS0V3VU10?oc=5)
+
+---
+
 ### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">atrial fibrillation</span>
@@ -52,6 +62,26 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyW
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFN3VmUzOUpwMG80SGZ4T2NnLU9fOUU0ZUFnMkZ2b2MxMGI2UzRZVl9oNzFsNjVNbnQtYl9MSGxNcTVNUkhCdENvQ2ZZTWx2OUVfNXdJY1V2azBSeHF5SnRJaUsxdFdKeWh4WkxJSjNvcXpxWVZNakM5YXpHYURnZHNhNDVEd0h4LTM4UGJndXFKX0l2cHRIWlZzcjVMWmFVa0JrYzVVYV91Q2dZS3R1MXNZaFVPdW8xTm9F?oc=5)
+
+---
+
+### [Returning from Angola, a young man is in critical condition with nearly 100,000 malaria parasites per square millimeter.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkwzRHlTbU11LWpzbkZWN0JveWZpM2pkN1l5RDNfUU4wY3M2cGJoUjV1cHhYd1E3UmMxejA2MXAtdG45cU9SRHFYbFVIbEd2Y2NMS0oxdTQ1YTlSQlc2VzBZWFQxemVXMm9XVVNubGZHbG5jT1ZIYVdPUE8ta095dUIySkJweGMyNU9nZFFGN3phOC1DV0EzRG03WFFCRUdmemlKc01fQ0g?oc=5)
+
+2026-12-29 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkwzRHlTbU11LWpzbkZWN0JveWZpM2pkN1l5RDNfUU4wY3M2cGJoUjV1cHhYd1E3UmMxejA2MXAtdG45cU9SRHFYbFVIbEd2Y2NMS0oxdTQ1YTlSQlc2VzBZWFQxemVXMm9XVVNubGZHbG5jT1ZIYVdPUE8ta095dUIySkJweGMyNU9nZFFGN3phOC1DV0EzRG03WFFCRUdmemlKc01fQ0g?oc=5)
+
+---
+
+### [Young man in critical condition due to malaria parasite infection after trip abroad.](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDB4SldaWlBFRjJFdnFPMUxxLWQ5anlISUlKUjdSVjczSzhtTUZQZWs5RXR2YXJnQmkzaktnWFEwSDNBVXdfbktUbHVlRG5hLU02eklQRzRWUEtxb3BwSWE5S3BCZ19nMUYtQVdXdEh0ZnB5SkxvaHZKRFdFT1RncnpKRkNpQlJQa2xyeExyV1BXeUp5SWNEQmJHVkJIM0VIQnQ5enVn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDB4SldaWlBFRjJFdnFPMUxxLWQ5anlISUlKUjdSVjczSzhtTUZQZWs5RXR2YXJnQmkzaktnWFEwSDNBVXdfbktUbHVlRG5hLU02eklQRzRWUEtxb3BwSWE5S3BCZ19nMUYtQVdXdEh0ZnB5SkxvaHZKRFdFT1RncnpKRkNpQlJQa2xyeExyV1BXeUp5SWNEQmJHVkJIM0VIQnQ5enVn?oc=5)
 
 ---
 
@@ -75,6 +105,16 @@ Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95c
 
 ---
 
+### [Malaria Vaccine Implementation Programme, African Pilots and Child Mortality - GK Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5EY3BPWVYxTHlPTWZhVVNYM2lmTXp3d3FJT3ZQYldBUnJOajF3ZFZWLTVUNmtrOU1VaUppY2Z3UHlZT0hjd2U5TVpvZGlpa1hzNFhLSGhRTjlLc3RJWTB2ZXU2MVRmV0RCNEFWNkRWdWlxdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [GK Today](https://news.google.com/rss/articles/CBMickFVX3lxTE5EY3BPWVYxTHlPTWZhVVNYM2lmTXp3d3FJT3ZQYldBUnJOajF3ZFZWLTVUNmtrOU1VaUppY2Z3UHlZT0hjd2U5TVpvZGlpa1hzNFhLSGhRTjlLc3RJWTB2ZXU2MVRmV0RCNEFWNkRWdWlxdw?oc=5)
+
+---
+
 ### [Taking Drugs For Allergies, Motion Sickness? Study Flags Irregular Heartbeat, Stroke Risk - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
 
 2026-12-28 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
@@ -82,6 +122,16 @@ Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95c
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [Malaria is gaining ground again as new vaccines expand](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5)
+
+2026-12-28 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [www.razonysaber.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFo3SVpkWlg5Qk80bkwxUU1RbUpRU1hBangzZ0pKUWVmdV96dHZodC15bEdUWk12ZWVGcGU5eWk4cGhRZm85OGxPZ3h2T2ZQRmNrZS1sRkM5R3RqWklsQnJSR3hlaGRoU1ByY2tfOUFsb0ZpSUFLbE5ZazM2VENONHVYR0pRMm1Sa3JOZXZ4SHQzQnJ0Ync?oc=5)
 
 ---
 
@@ -162,6 +212,16 @@ Source: [Health Policy Watch](https://news.google.com/rss/articles/CBMijgFBVV95c
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [RFI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUNHVHdNUXduSFgtUVV0RmhLZHJyLW5FYUp3dG9jNTJKQWQ1MUdwbm85MFV3WDIzS0hkdHFybkhjVDNqbldUSXZOcFUzUG90bl9WZFB0SWh4bmViQkpRcmkzRjBsWVBQR0VTZm9wZWNqTGdjRE9UUmtXOVRDREdyQXRBNzBMaHFxU1puQmk5OFNUNXFWWndhQjhpMkIwR1B1S21FaUh6dGxGSlFW?oc=5) · [inkl](https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWpvaHpwN2EyMmVzUmRVU09oTUc2NWJmTC15WnE2WElKTS00ekNVT0NQRTk2UWpwTlcxa2VSUWN2cXF3NjZMcXpITzdIa3BNWmNmbzYtQUlCc2VvRjN6Y0FhdDl1cFdjQWQwSkpsVF9GTGRmeTdfR0xpTS1uYWlTT19RRnU4SWw2bndDN1AxRGUyQ0ZTV1h6bFJyZ3c?oc=5)
+
+---
+
+### [Can Malaria Cause Erectile Dysfunction? - View aJzwPt3CF](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVzYnpBMmZscjF5WlJ4WjhsSkxsUmRMYy0wN2QzY0Q2dUVYdXZQWTRkSVZLVFBDbGd5eWZGbHM0OW1sMG1GT0Z1Z2pSNnFlMTRvSjk4bEVUQVBmT1RVQl9zMDd3amU3Rmo0QlJEdkNVa2JwX19HWEI0THJpa1VKdHZEMXlhaVZaZEtZNV9ycmFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Link: “malaria” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVzYnpBMmZscjF5WlJ4WjhsSkxsUmRMYy0wN2QzY0Q2dUVYdXZQWTRkSVZLVFBDbGd5eWZGbHM0OW1sMG1GT0Z1Z2pSNnFlMTRvSjk4bEVUQVBmT1RVQl9zMDd3amU3Rmo0QlJEdkNVa2JwX19HWEI0THJpa1VKdHZEMXlhaVZaZEtZNV9ycmFB?oc=5)
 
 ---
 
@@ -472,66 +532,6 @@ Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUx
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
-
----
-
-### [WHO certifies Bhutan malaria-free](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSERzbjRqOV9OelA3MWZ4MHVPZG5mVzd3VEQtbi15cHJ5ZzFLSXdNaVFTbHR2dkxyN054eG9BMk9wN3BVcnVJNXlJcTlpV3M1TWFKNHlwaWc1bnQxSVZoMU1CTkJFc1lnWTZ2eXRSejJlcnhpSG1n?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Denkstrom](https://news.google.com/rss/articles/CBMid0FVX3lxTE0zSERzbjRqOV9OelA3MWZ4MHVPZG5mVzd3VEQtbi15cHJ5ZzFLSXdNaVFTbHR2dkxyN054eG9BMk9wN3BVcnVJNXlJcTlpV3M1TWFKNHlwaWc1bnQxSVZoMU1CTkJFc1lnWTZ2eXRSejJlcnhpSG1n?oc=5)
-
----
-
-### [Roméo Dallaire wants the feds to settle with veterans ordered to take controversial malaria drug](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcERHZTg3QU5RdW1CT3FZNzV6UVY3OVFQZDFUMGkyYjd4Z0c4bXJ3ZllZT19fVmlhckZvREVrUE12MVd6QkpTTTF6QTN0UWNKUzNjRFc2ZGxyMmZfTW5qWWRxTVBtNjBva1MzUVJjRzFDWk45Q1dobU8xdW9SS2UtdGFRRW1WWmhU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcERHZTg3QU5RdW1CT3FZNzV6UVY3OVFQZDFUMGkyYjd4Z0c4bXJ3ZllZT19fVmlhckZvREVrUE12MVd6QkpTTTF6QTN0UWNKUzNjRFc2ZGxyMmZfTW5qWWRxTVBtNjBva1MzUVJjRzFDWk45Q1dobU8xdW9SS2UtdGFRRW1WWmhU?oc=5)
-
----
-
-### [Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites | PLOS One](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span> <span class="news-indication-tag">plasmodium falciparum malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [PLOS](https://news.google.com/rss/articles/CBMifkFVX3lxTE11MTU2d2xhM3BsZWVra1lnc1NFZzItLXNTVTgyeDVnOFFIUGN1Nml0cl85aW0zVU1qcm1kcFZER0JsOGFaazJ3a3ZCdE81bUdqcWg1aHNJaXdHUllELVEyeG5aTTZ1NzJMSWZYUXBQVExPNnRVcGZCV1QzYlNFZw?oc=5)
-
----
-
-### [Spatial Mouse Study Finds Shared Immune Signals in Aging and Malaria](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWNOejRJYy1lNkxsckZhY3lTR1hVREJ1a3JONkZtYmpKeUpUckdld2pzZk9PZzZZaUVjOXhXVjhmb0pYQ1VFNXM2anV2ZTNjTmRKeXRTLVFQcUlfLUNSMzlsdmxhd3VlR2NiNEZobXFocnJ3cUpYa3RDZ3hyTFdEM0p2dXRFQU1IOVA0ZzE3ejJhUlo0R2dYRw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWNOejRJYy1lNkxsckZhY3lTR1hVREJ1a3JONkZtYmpKeUpUckdld2pzZk9PZzZZaUVjOXhXVjhmb0pYQ1VFNXM2anV2ZTNjTmRKeXRTLVFQcUlfLUNSMzlsdmxhd3VlR2NiNEZobXFocnJ3cUpYa3RDZ3hyTFdEM0p2dXRFQU1IOVA0ZzE3ejJhUlo0R2dYRw?oc=5)
-
----
-
-### [Malaria-free certification: Bhutan - NaTHNac: travel health pro](https://news.google.com/rss/articles/CBMieEFVX3lxTFBReXR1aG11TjZvdFlqODZKNnhXUWJ5X0RrTHZPejhjSVYtR1lRQjE5TXlFNGxSbTd5cGNQYmtBT0pId2g4NURJT3RlNWFmNUg0SEtFeDFJUzVGVWRCalFEUldic2RUM0dnaHJ2Z2RBYXNhaUpOdk53NQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [NaTHNac: travel health pro](https://news.google.com/rss/articles/CBMieEFVX3lxTFBReXR1aG11TjZvdFlqODZKNnhXUWJ5X0RrTHZPejhjSVYtR1lRQjE5TXlFNGxSbTd5cGNQYmtBT0pId2g4NURJT3RlNWFmNUg0SEtFeDFJUzVGVWRCalFEUldic2RUM0dnaHJ2Z2RBYXNhaUpOdk53NQ?oc=5)
-
----
-
-### [AIG launches Specialised Clinics For Heart Rhythm And Blood Thinner Management - Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYTI0M2Z0T0Y3bXhiSWphUUdzdTFFZnNlcm9MZjFBMGZWN05OX21ja3IwdUxjc0docDc0b2R4U3R3Mk9Wdmo5NVVadVJYRmx3TlEzYWJobjlWSm5YTXY5YU9sUWxGUmJFYTV5QWhSUFprWkJjcEtJUVA5X3ItTTJLSjBBZ1BWU2JsSEd3RVNDX1BzQi1GcGtSbDFERDlvZGFfaDF6Ukp2Q2VLVm9jNmx2cE14dkxSbG9zeE80MmNyaTlaZlY0alpDVDhxeG9UdzBvTHlzeFB6ejY2Ny1Y0gHiAUFVX3lxTE9tWEJ6M1ZibUxlYTVHTXFxTlFaMjlMMmtoTElnRzNqY1RCNzFhVkJ5WGtzNG5DcUxvdlBZYlRRQUtJUDExLWpnek1fMzhwd1dhbEZWU1VkOE9xeXprWld5SHVZUkFObFpiU0tMQVh3bHgzU1JpLXFKRHU5enlHQV9weFFDc3czZEpqOVJIQWNuOGhycDluQThHUVY1Wk51MHE1WjRybGhXelBzT01YNlFPQUItX0lKemRYMHBfdGNsOXF4bVFsdWVVRGJuRzJGVXZHSVZEUGI2YTJNWWtObU9Db1E?oc=5)
 
 ---
 

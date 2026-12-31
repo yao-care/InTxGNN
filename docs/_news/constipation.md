@@ -3,9 +3,9 @@ layout: default
 title: "constipation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about constipation. 7 articles, 4 related drugs."
+description: "Health news about constipation. 8 articles, 4 related drugs."
 permalink: /news/constipation/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # constipation News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about constipation?">
-<strong>constipation</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>constipation</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “constipation” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Why we get constipation or diarrhoea when we travel and what to do about it - The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjJYYUZXYlZXTG1NS3l4dFk0UkFaclllVm51V2ZYeU9LdW5mYzNCMjNjWmxQZFhVOEphYkJKWUdTMWRab0x6Vmh0MVlKVkgwbWZLM1hhUG9RMUR0M3NkNWF1MHZtdmlkVjRvRjhlN1lBQkFCa04zNWZpZUVBcUtkUDRsNTN0VEJwYmJJTUk5LXRIelRxSlpQSjBxRkhLaDIxaWI3NWhaaUJ0VDQxeTVBZ0cxM0UtR1JVSHY4anNZRUJjM3RIdzZMeTdyclViY2FVd1HSAdgBQVVfeXFMUEt6NnhhQjdrYnhvSk52eGx0N01USWJ0aU9wRGROTHBIX0pYdks5ZjlEV1N5RzJaQnZ1Xy1aM2N0eDlzTklkT1ZvTU5XWkhoaWRkVzB1eFNGWUdidTlCTE5jekhmVXRXX2NMbldGMWl6QklxbVZZOXhhdkpseW45MFZWRHlFU1lNYUpaR1NsQzRZZ3FvdWVuMTRzZ09SOThqR2xpcV82dUxxTHdJblpzZDZ5UG9VRHozWXQtTGRLeHlXalJPUUdPTTlaWFVweG5NcWF6dS1TZmF3?oc=5)
+
+2026-12-29
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjJYYUZXYlZXTG1NS3l4dFk0UkFaclllVm51V2ZYeU9LdW5mYzNCMjNjWmxQZFhVOEphYkJKWUdTMWRab0x6Vmh0MVlKVkgwbWZLM1hhUG9RMUR0M3NkNWF1MHZtdmlkVjRvRjhlN1lBQkFCa04zNWZpZUVBcUtkUDRsNTN0VEJwYmJJTUk5LXRIelRxSlpQSjBxRkhLaDIxaWI3NWhaaUJ0VDQxeTVBZ0cxM0UtR1JVSHY4anNZRUJjM3RIdzZMeTdyclViY2FVd1HSAdgBQVVfeXFMUEt6NnhhQjdrYnhvSk52eGx0N01USWJ0aU9wRGROTHBIX0pYdks5ZjlEV1N5RzJaQnZ1Xy1aM2N0eDlzTklkT1ZvTU5XWkhoaWRkVzB1eFNGWUdidTlCTE5jekhmVXRXX2NMbldGMWl6QklxbVZZOXhhdkpseW45MFZWRHlFU1lNYUpaR1NsQzRZZ3FvdWVuMTRzZ09SOThqR2xpcV82dUxxTHdJblpzZDZ5UG9VRHozWXQtTGRLeHlXalJPUUdPTTlaWFVweG5NcWF6dS1TZmF3?oc=5)
+
+---
 
 ### [Keep Things Moving: Turning Constipation Awareness Into Lifesaving Action - Future of Personal Health](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElGNmlaNzBZdndfb1R2VzBvRktnV3F5SXRUQjdwZm04dmFhTVo2c1dnOGc2bVFPN3pNa0dKaFJ3MGE5b1BWT25QOVJaRjVHbEJKczA4V01SMUw3VUpOYV82VVRjLUU1eG14THhVZkdTY3JuOVZYbEozMFhoYXJwOVlXQ2JSbHNVTlZsY0FPUklKREJxV2Ezd2VUMjh4OUJCUXRDdFc5cHo3MWRvMVRreTVvSG5jWWMwNk5SRUppOWQ0bERTeUU5bDJzWXhic0oxNkdMelVVNW1MTmM?oc=5)
 

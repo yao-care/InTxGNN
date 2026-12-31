@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about aids. 50 articles, 12 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # aids News
@@ -57,11 +57,27 @@ Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNV
 
 ---
 
+### [Mizoram Minister Calls for Coordinated Efforts to Combat HIV Epidemic - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOE9nUTBRTGxCSjh6SGhCczh6WmcyRTJUYlRCWWI2YVVST3RlZTVZS3hFWlBpWmxHLUN2RDlBaTlVa1UyMlhpNXh1UnJkcWpfMFVxelI1SENTRnp6eUhnQ29QaU9RU1RfUHV4b0UyNE84cWpsSU5hRmdNamEzMHBxT3hOLVdkcFBaaXdXaUJSYTRnT0puaHpUZmtRVTQyb1Q3ZjB3clFNV25UZUE?oc=5)
+
+2026-12-29
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOE9nUTBRTGxCSjh6SGhCczh6WmcyRTJUYlRCWWI2YVVST3RlZTVZS3hFWlBpWmxHLUN2RDlBaTlVa1UyMlhpNXh1UnJkcWpfMFVxelI1SENTRnp6eUhnQ29QaU9RU1RfUHV4b0UyNE84cWpsSU5hRmdNamEzMHBxT3hOLVdkcFBaaXdXaUJSYTRnT0puaHpUZmtRVTQyb1Q3ZjB3clFNV25UZUE?oc=5)
+
+---
+
 ### [Mizoram book documents 28 years of HIV/AIDS response](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
 
 2026-12-29
 
 Source: [EastMojo](https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEw2UFhYMlZNQ3FMbnlSZmZub2FwdDFkVTV4d0VsVlV5MjkyMDJDcHh6VDdkLUhZY1pBLWVibnlId1k2Z2tDLWM5MGs1LUZyUlFveEF5bVhWN0Y5Ql9Jd2d3dGxGeV96TjNiY2xBZS1lRnVzNHJzdERPVzdRb0E0Nzc2YzRXMWNSbjk5cnNidWhkZ01XaWpzMg?oc=5)
+
+---
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
 ---
 
@@ -430,22 +446,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT
 2026-12-04
 
 Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
----
-
-### [HP: CUHP holds HIV awareness programme, highlights mental health and well-being - United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
-2026-12-04
-
-Source: [United News of India](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EX1NNTXI3VU1PQnk1YzFCbElCQ1ZyUmJLZXdvVUw0R1Q4N2ppSk92SENyMGtNYkNOWUlhVjRUaV80aUZHTjNrX0tsVHJZbHA1Um1mbDNiZ3VFMXRZTDB6alhFN2Y0aFZLUkE?oc=5)
-
----
-
-### [Assam Rifles holds HIV awareness drive - Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
-
-2026-12-03
-
-Source: [Brighter Kashmir](https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1k0Y1lNZFVWdnVSMjhjNkpDa2RVRHVnM1BHUlBqSGJ1TW41WS1NTEFMMTlGWkg4WG95ZklrUmNJZlBIeVhhQU5JUEZkZnZQdmd3RHE2LWtNak8zRHZ4N2kwc2VObGgxcDNCRi0wSkNyU2py?oc=5)
 
 ---
 

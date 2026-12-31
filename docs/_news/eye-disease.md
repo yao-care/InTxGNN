@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 14 articles, 3 related drugs."
+description: "Health news about eye disease. 16 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>eye disease</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [A rare gene change in Pomeranians could help scientists study an inherited human eye disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+2026-12-31
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+---
+
+### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+2026-12-30
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+---
 
 ### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 

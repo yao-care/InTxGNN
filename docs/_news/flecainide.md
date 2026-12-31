@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flecainide News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Stroke can affect seemingly healthy people and children too: Warning signs you should never ignore](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWRCbG1TNk1TZXJkYXR3bW1tYUp0ZlFRTHF5ZzNxQVp2QjNXZEFyR2puMUpXa2pUNkdjdWwzczBRcmk1UTdZMVdPR2xUdmZCWGRGMXB6ekpVcjJ1V1Y0S3dXUHI2bFU2UTFaN2xoQzUzZUZFLXM0cXJqQW1mdkUwYXZiaDZZNE1YbGo2am1kMFAybGdPWWgxQWxWNEpieFJhaWZ1V0pzeTJaQk9taUpOTEhBS2xLRVB5U1VYeGhiVE5jX1ZFV3ZpRFpOQUl6R1ZvRVFaNjBHZXRSN25RWl9zQdIB6AFBVV95cUxQYjZPZ05NUGh0aDlfRWFmYWc3TVg4R1E3UFlvV3NoNEZsTVc4QmNLNmVJV1piTk16QVhZcDVieWpBZHlaa3RlNy1QUnAyVlVjOW9xTnB4NU43QmNYeUxPM2YxTGxSQTN4bDVpWGtOS01OeE5GNFNiZzNadEt3WmwxX0pseWNQZHpWMzh2VHFOZGhpRUFESVhfTjR2Z3lMQ053ZDZqbE9Cb2RwMVNLVzF6U1pDajVmTWdES0lINk5UTWxhVnR4YzBMWjRnQ2tTNHBLLWxxa3BKVm1OU1poRVZhVnZqT1Z4UDA1?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWRCbG1TNk1TZXJkYXR3bW1tYUp0ZlFRTHF5ZzNxQVp2QjNXZEFyR2puMUpXa2pUNkdjdWwzczBRcmk1UTdZMVdPR2xUdmZCWGRGMXB6ekpVcjJ1V1Y0S3dXUHI2bFU2UTFaN2xoQzUzZUZFLXM0cXJqQW1mdkUwYXZiaDZZNE1YbGo2am1kMFAybGdPWWgxQWxWNEpieFJhaWZ1V0pzeTJaQk9taUpOTEhBS2xLRVB5U1VYeGhiVE5jX1ZFV3ZpRFpOQUl6R1ZvRVFaNjBHZXRSN25RWl9zQdIB6AFBVV95cUxQYjZPZ05NUGh0aDlfRWFmYWc3TVg4R1E3UFlvV3NoNEZsTVc4QmNLNmVJV1piTk16QVhZcDVieWpBZHlaa3RlNy1QUnAyVlVjOW9xTnB4NU43QmNYeUxPM2YxTGxSQTN4bDVpWGtOS01OeE5GNFNiZzNadEt3WmwxX0pseWNQZHpWMzh2VHFOZGhpRUFESVhfTjR2Z3lMQ053ZDZqbE9Cb2RwMVNLVzF6U1pDajVmTWdES0lINk5UTWxhVnR4YzBMWjRnQ2tTNHBLLWxxa3BKVm1OU1poRVZhVnZqT1Z4UDA1?oc=5)
+
+---
+
+### [Multifocal Ischemic Stroke and an Aortic Valve Lesion With Negative Blood Cultures: Infective or Sterile?](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSUpnT0RVVENUa0FId1lhMWhraHR2WkEwYXRWS2NuUGlUSEV0RmpYdzhRX0hlTVhraV9hY0wwQ1oyNFRKN3ZvZkRjOWhZd2tRMmZWYjFPbVVZSEVkUWxnTUFXdUFCOWJGSHNLNC14Ykg3ZEdENldsV2IyQzM1dlNiNzNxWXlNVTZUNGRXSTBza09nTk93NFZmRTdoNjhvRFpONUJodEp3enBFR0tGWGNVR2NRaldiODZpYWFhZFNKWVlSM0tkaFE5T0xRWDRtMTBvVzNZQUxCdjg5YnZqQWpvS0k3bmJrTUlYeEpZVXFONFVsdWs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSUpnT0RVVENUa0FId1lhMWhraHR2WkEwYXRWS2NuUGlUSEV0RmpYdzhRX0hlTVhraV9hY0wwQ1oyNFRKN3ZvZkRjOWhZd2tRMmZWYjFPbVVZSEVkUWxnTUFXdUFCOWJGSHNLNC14Ykg3ZEdENldsV2IyQzM1dlNiNzNxWXlNVTZUNGRXSTBza09nTk93NFZmRTdoNjhvRFpONUJodEp3enBFR0tGWGNVR2NRaldiODZpYWFhZFNKWVlSM0tkaFE5T0xRWDRtMTBvVzNZQUxCdjg5YnZqQWpvS0k3bmJrTUlYeEpZVXFONFVsdWs?oc=5)
+
+---
 
 ### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
 
@@ -520,26 +540,6 @@ Source: [NewsBytes](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXAwX3g
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
-
----
-
-### [SLEEP, INTERRUPTE­D](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [PressReader](https://news.google.com/rss/articles/CBMiekFVX3lxTE81dEQ2alQ0dFh4X0pJWUdIa1IzaWV4czhneDNYbW1oOE5uQVJvRXdxZkpBTzNzYnVZUS1HdjVIREwzRWhOZ2xCRFUtMHBzdG83aEV1bjFGb0UwZ3ZlNEZld1NCQTh6YW5rb2l5UGhDT2RaYUNRMHpBSTNB?oc=5)
-
----
-
-### [Breakthrough Treatment Restores Voluntary Movement in 47 Patients With Severe Spinal Cord Injuries](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZkYmFneVppYU9SQU96QWtWRW41Ny1tSTJIUGZWdEFNQ1hLZl9oQ04wcW0wR1hldE14RUNLMDB1MVpDSElVSS0xcGtRQ2RhUWR0YloyaC1LMGxkRnVLTWF6U2ZkVm5nRkZTdVYtTm1Kb254TWE3V085bDdRcnFzTkZCemQ2dzFrQ0padkhZLU9Dejk3bm9hNHo5dVBXRHgzRTc3S1JpUlN1cWZVMGFtUkFoa1QxczhwcEdZelhHVzFtQWs2T1E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZkYmFneVppYU9SQU96QWtWRW41Ny1tSTJIUGZWdEFNQ1hLZl9oQ04wcW0wR1hldE14RUNLMDB1MVpDSElVSS0xcGtRQ2RhUWR0YloyaC1LMGxkRnVLTWF6U2ZkVm5nRkZTdVYtTm1Kb254TWE3V085bDdRcnFzTkZCemQ2dzFrQ0padkhZLU9Dejk3bm9hNHo5dVBXRHgzRTc3S1JpUlN1cWZVMGFtUkFoa1QxczhwcEdZelhHVzFtQWs2T1E?oc=5)
 
 ---
 

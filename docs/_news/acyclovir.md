@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Acyclovir News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 warts</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 </div>
 
 ## Related News (44)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone - Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
 
@@ -471,16 +481,6 @@ Source: [Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBV
 <span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5)
-
----
-
-### [Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
 
 ---
 

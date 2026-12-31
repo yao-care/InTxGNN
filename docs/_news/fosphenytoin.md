@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (41)
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+---
+
+### [Female patient has fibromyalgia flare-up at Barclay Manor, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOa203S2xhTmdOb09tenhHM05WdXYtR1RRMWtBOVIyeVM4X3paWWZ2cjFiUXRkU2dkRU5MaWV4bU1kV2NyV3BhSmJCVFoyUlktOEdTNVJDcFdhZHFVbHU0Vno1V2EzamRTQkpadnoxalJrdHY1Q1Z4V0FQRWZaa3htZnlBUDk5VDVWRHhOSXRKdmtQZWRTN1I3bFFWdEJnd2FFWWN2T0F2RkM1X1FVeHVmb2l3cjR6aS1HV1ByQmI5aWZZVFBZTmc?oc=5)
+
+---
+
+### [Fibromyalgia benefit in Sassari: submit 2026 expenses by 15 January](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [web.sassaresemedio.it](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FVcTBsdUc1NHJmUUt2T21tYWdLQ0dBakczWmkwXzU0ZU1EcWgyZy1GalNMcWpST0R6b1F3SWN0Z0N0Mk9sUGpzUkxCNEc2UnJUNFViNTFMRU8zSUIzY0REalVOelFENWVGb3lDRWZRdG5iWHc5RGJpcTdRT1V1bjRka1QxTngwTThPazJ2alhFZ2ZtOEZmTVFDZEN0TUg4S1RxMV80NHJSQQ?oc=5)
 
 ---
 
@@ -68,6 +88,16 @@ Source: [graziamagazine.com](https://news.google.com/rss/articles/CBMi_AFBVV95cU
 <span class="news-basis">Link: “seizures” → original (approved) indication</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXBzY1ZBb3hWSGVfbUVTb2VZZUIwSmtfVG9hQlJnZkdQWWNiMXVIUS1CWl9UcVRRdWFibFcyR2JjLURUWVhLS2k3RWZiZHZBaUVOZ3VnRUhnMEI5WGgyUUtsdk9ROEtrQ1RjTXg0dDNKbmxFQXNoMHIxdEJocFNXcllERFVNdTBZRmhOYm4za2RHdms?oc=5)
+
+---
+
+### [Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
 
 ---
 

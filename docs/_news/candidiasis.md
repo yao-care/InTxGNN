@@ -3,9 +3,9 @@ layout: default
 title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about thrush (candidiasis). 9 articles, 5 related drugs."
+description: "Health news about thrush (candidiasis). 8 articles, 5 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # thrush (candidiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
-<strong>thrush (candidiasis)</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
+<strong>thrush (candidiasis)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “thrush” and lists th
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 
@@ -104,14 +104,6 @@ Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1
 2026-12-07
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

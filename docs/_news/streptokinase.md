@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Streptokinase News
@@ -61,11 +61,21 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMimwFBVV95cU
 
 ### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
 
-2026-12-30 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span>
+2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">cardiovascular</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Resultsense](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
+
+---
+
+### [Healthy lifestyle but worrying LDL? Cardiac surgeon explains 6 reasons why - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high cholesterol</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [AOL.ca](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWsweTVQYj
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSE56UHlRdkhEd1NhSTMzdHFtN1hGbW5hb0xoTTlKbFB6OVI5eEFBcnRTR3cyemhGTE9ZcDFfZ1N6bkU3WG4tWkFGbDN5VUZ4Qk1wR29iSVVoR21TRUY3dmlLbWtHQW5jN202S04wZE9KdWhMQWxTRDlITkNuQQ?oc=5)
-
----
-
-### [Cardiologist remembered as a ‘trailblazer’ for impact in echocardiography, congenital heart care - Cardiovascular Business](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSzlGdFJKZllVNDQxekp5LU14b1VFTmE5ZkdDSl9tTkJLVkpjdVRyZmVGUGZycjJKM1BFM0NQaC0xbHJpS0x0eWZCNlBtRGUtaWlTb1Q0TmtDY0Y4WmNQTXRNYkJGX2NxTGplV3VySUF0ZEhPbWtZaC1ta3JodVJDMGp2OHJGVFVsY1puaHY3dmpFd2lNQTJ1WFZ6SWdZcnJBNmJ4Z3JRNXpKSzZRSDZvSWNDbXhKdlkzREJhYmRvY2dIV0h6dUQ2SmRBMnkyQmE1aDl6aGdnWjFKWW5sVGEyWUNsbFFGVjBTbS1MMg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cardiovascular</span>
-
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [Cardiovascular Business](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSzlGdFJKZllVNDQxekp5LU14b1VFTmE5ZkdDSl9tTkJLVkpjdVRyZmVGUGZycjJKM1BFM0NQaC0xbHJpS0x0eWZCNlBtRGUtaWlTb1Q0TmtDY0Y4WmNQTXRNYkJGX2NxTGplV3VySUF0ZEhPbWtZaC1ta3JodVJDMGp2OHJGVFVsY1puaHY3dmpFd2lNQTJ1WFZ6SWdZcnJBNmJ4Z3JRNXpKSzZRSDZvSWNDbXhKdlkzREJhYmRvY2dIV0h6dUQ2SmRBMnkyQmE1aDl6aGdnWjFKWW5sVGEyWUNsbFFGVjBTbS1MMg?oc=5)
 
 ---
 

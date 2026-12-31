@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about sugar (type 2 diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “sugar” and lists the
 </div>
 
 ## Related News (50)
+
+### [Vitamin D in Newly Diagnosed Type 2 Diabetes Mellitus: From Molecular Mechanisms to Clinical Realities](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWZ2ZFRUR25mZlJBY3FFQ0tTdWNoYUhpZVFVM1dSN1o2Sjk1MzNNTmxfckFfaDlUSXdpejh0Zl9kdmNGTmg1ZzJ3TmpWczdYX3VvSjFIaXBnc2dCMlZSbmxLSnY0eGE4bjhUMmJ2LUd2REZwSnBVRXFrdlVtSTFRR3EtdVRQVHZDVG45ZnNETU1wUG0xcmp3b2ZaZURQMGVCQW5YTFJtWVk4c3huZkJ6dE5iYnRfSmlYX2ZRRkFxVGRQSTRUak9OT3JqRlJ1eW1LOEt6VnV6ZTNkODRqM3RDdDBfa0N1U3NuRUI2dWlseXU?oc=5)
+
+2026-12-31
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWZ2ZFRUR25mZlJBY3FFQ0tTdWNoYUhpZVFVM1dSN1o2Sjk1MzNNTmxfckFfaDlUSXdpejh0Zl9kdmNGTmg1ZzJ3TmpWczdYX3VvSjFIaXBnc2dCMlZSbmxLSnY0eGE4bjhUMmJ2LUd2REZwSnBVRXFrdlVtSTFRR3EtdVRQVHZDVG45ZnNETU1wUG0xcmp3b2ZaZURQMGVCQW5YTFJtWVk4c3huZkJ6dE5iYnRfSmlYX2ZRRkFxVGRQSTRUak9OT3JqRlJ1eW1LOEt6VnV6ZTNkODRqM3RDdDBfa0N1U3NuRUI2dWlseXU?oc=5)
+
+---
 
 ### [Wasim Akram on his diabetes diagnosis at 29, despite being at peak fitness: ‘My sugar levels were 470’ - The Indian Express](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaERaazVKaFR0ZVR2Tnh2UHNxN1B0clJaRlZWLXlMWll3UTh4Ni1zWWNEWmpoUXFCWmR6akVtR2MzOUlpTVBHQXlJdk9jVGxUZVlfbDk1TjZ5N19uVWh0Z0RWWS0tN0xKNWEtRHJlbXpUdE5WNGN0RFZKREZBTEZJWDB3U0E1c2tZVVpxYlZIb1NyU1JLNTlwRm9LNXhzY21ubWNZQzZ3QklCYURGQjFqUjY2TDNWS0JzVEFPWHg1MEtLUWhWS2VDVFNVdFpSS3NmVEQ3b0V2YVRtclJ1TmotOW43SjlzbVhhNi1iWmxTNnLSAfcBQVVfeXFMTnBmSWlfbGhOaXJJWXJrTVlzQUN4V2tLOHNKU2ZtRE1iY3RkZVpwM1dCX1V4OENKcDlvTXlfM2tZRXN1b1NLanZqMi1YeXhTRnVvRUlfbkxEdWZWcFYzb3ExT1ByV3FVSU9teVgtSDNjMHNVSGpzNTFmcnV0YkpCY2J4eHMxbjZvdHkteWwxeXpPT0RvMnViV2xOSlBWME9FMG9DN215NXdLY3lYMktoUnhNVTdwejhZWW1iREZPUXVHd2wxTE1IWGwzMjdHeHVVZ1pKaElQTWJDNFFjUTQ0aGxBOWdSTzlVSWpNVjA2Q2h0NG54cFA4VQ?oc=5)
 
@@ -427,14 +435,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmtnSG8zVk
 2026-12-05
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjODlfR2N2bTBaZEtMSzhvLXNvelV4N1lWLUFuNEtFRFBRRTk0b1FFM1FTU1F4aGNmcU9wN1NlQWVHdFVLVlNSQzRJYXI5NUM1OEtpSkp6dkI1T1ZSelJwU05rcFJuWXZ0bHFoQUxqQmxoRzI0Q0w1REw5OWh0anY5UVB2SlFSM0g3bkJMdmh2ZlNyWUVqTTA3N0NtTEMtWXdfYUU2eEluV2F3UzczQy0tWmdlTzFuX0dDTEs?oc=5)
-
----
-
-### [From PCOS to PMOS: changing perspectives and emerging therapies](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
-
-2026-12-02
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWi1FRDhvMlpWV2R1b3BhSjFOdS1rV3d6OG1BQWhKXzBac1BfS0VzZG5SRjdFX1RkUFBqWUMwMXUzeGltai1FUDhtVzh2WE5jZ3hkbzkwTU1PeW00UnBZ?oc=5)
 
 ---
 

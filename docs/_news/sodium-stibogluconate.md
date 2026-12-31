@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium Stibogluconate. 1 predicted indications."
 permalink: /news/sodium-stibogluconate/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Sodium Stibogluconate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium Stibogluconate?">
-<strong>Sodium Stibogluconate</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Sodium Stibogluconate</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Sodium Stibogluconate with t
 
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRGg0dzNXRlF5Q3pIVWJSOVF1ZEFDX0M1dEtRTmdZTlQxVnotWHN4bEtHdkIwbUlQRVA5STRoZHhmSTJWUGs5MDBIdTJVck5EUmE2WEJZbUNJclVNVm1xMnRNS2FLUlQtaFQ4VEI5UHN5c0JRVm04cnZVb2NNNVM1UjhrQlZmTUhmaE9TbEw3Y0g1Z2J2MkVTRUdaRDNIb1R0Nm9NVEZIbXM0emZCb3d0V3cyajRVTHhQZHhQalRqczlSaTRrakQ0a2l0dXhCT0lGQ1B3aEF0VlV2SnV2Rk5LWEJ0Ull3NXU1NWVBOG9PaG8wMzZBR29mNVBoTVZJZVBKRlNzUkNZUzZldUJHV1VMRzRBOWJmOGV2V0JBbE1JdmNIclB4Mkl0TXVMQWxUSkdJaWxPOWEyZGFNY0NQT1pLaw?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Sodium Stibogluconate with t
 <span class="news-basis">Link: “sodium stibogluconate” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRGg0dzNXRlF5Q3pIVWJSOVF1ZEFDX0M1dEtRTmdZTlQxVnotWHN4bEtHdkIwbUlQRVA5STRoZHhmSTJWUGs5MDBIdTJVck5EUmE2WEJZbUNJclVNVm1xMnRNS2FLUlQtaFQ4VEI5UHN5c0JRVm04cnZVb2NNNVM1UjhrQlZmTUhmaE9TbEw3Y0g1Z2J2MkVTRUdaRDNIb1R0Nm9NVEZIbXM0emZCb3d0V3cyajRVTHhQZHhQalRqczlSaTRrakQ0a2l0dXhCT0lGQ1B3aEF0VlV2SnV2Rk5LWEJ0Ull3NXU1NWVBOG9PaG8wMzZBR29mNVBoTVZJZVBKRlNzUkNZUzZldUJHV1VMRzRBOWJmOGV2V0JBbE1JdmNIclB4Mkl0TXVMQWxUSkdJaWxPOWEyZGFNY0NQT1pLaw?oc=5)
+
+---
+
+### [Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate](https://news.google.com/rss/articles/CBMipwJBVV95cUxNYmdtemJyaW5uM1hmbXhGN3ljQTJIdmsyNzFjelM3VFFrNkRZZlFqMTZid3BKMkt2RHBKSW91OVhlWTJaNzQ0T3lNS01QeVk0UjRqT1g4S1FTRzEwUU5pd0dxRmJsdjI4QjNTRl82VEdFSmdieExlNnU2WFU4VFFJVDc0UjFlRy1QcTVpRjlFOFdLZVM3U084NXgyejFwNTM5UkpvcWJjaEVGVEZDR09vZWRDVUlycnJpM0ZTYjR2ZE1UMkxsdFlQUl9uSDE3aHgwQm9rRTlNWEVWdFptWkZlRnFYd3h4emdpbDVqcTdPZDNWUFJZWEU1R1Bfc1NHTm9lMGtnVTNfeDI1VERiS0xmclR5bjVaRDBYUDhJLTNPYlJ2eHFfSHdN?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Sodium Stibogluconate</span>
+
+<span class="news-basis">Link: “sodium stibogluconate” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxNYmdtemJyaW5uM1hmbXhGN3ljQTJIdmsyNzFjelM3VFFrNkRZZlFqMTZid3BKMkt2RHBKSW91OVhlWTJaNzQ0T3lNS01QeVk0UjRqT1g4S1FTRzEwUU5pd0dxRmJsdjI4QjNTRl82VEdFSmdieExlNnU2WFU4VFFJVDc0UjFlRy1QcTVpRjlFOFdLZVM3U084NXgyejFwNTM5UkpvcWJjaEVGVEZDR09vZWRDVUlycnJpM0ZTYjR2ZE1UMkxsdFlQUl9uSDE3aHgwQm9rRTlNWEVWdFptWkZlRnFYd3h4emdpbDVqcTdPZDNWUFJZWEU1R1Bfc1NHTm9lMGtnVTNfeDI1VERiS0xmclR5bjVaRDBYUDhJLTNPYlJ2eHFfSHdN?oc=5)
 
 ---
 

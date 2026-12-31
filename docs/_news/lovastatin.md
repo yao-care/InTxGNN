@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lovastatin. 1 predicted indications."
 permalink: /news/lovastatin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Lovastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Lovastatin?">
-<strong>Lovastatin</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Lovastatin</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lovastatin with the latest h
 <p><a href="{{ '/drugs/lovastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Healthy lifestyle but worrying LDL? Cardiac surgeon explains 6 reasons why - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">high cholesterol</span>
+
+<span class="news-basis">Link: “high cholesterol” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
+
+---
 
 ### [Addressing Risk Begins With PREVENT: 2026 Dyslipidemia Guidelines Lead the Way - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FdmwwZmJzVEtDWE4zaVVDM3dpSndTZlpHQS1KcU0xWXBlZHprWDN0VDVoaURkVnFuTW5BOUJNLWl5X21iWGl1UTAwMk5xS2NiSDRVRlpjdHE5aEZ3YWNRM1RjQnV6RTZqUGc?oc=5)
 

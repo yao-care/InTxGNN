@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [A rare gene change in Pomeranians could help scientists study an inherited human eye disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+2026-12-31 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
+
+---
+
+### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+---
 
 ### [Health: Red eye disease: Arua city schools strengthen infect](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
 

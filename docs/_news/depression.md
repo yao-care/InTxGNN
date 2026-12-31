@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about depressive disorder (depression). 50 articles, 4 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # depressive disorder (depression) News
@@ -40,14 +40,6 @@ This page brings together the latest health news about “depressive disorder”
 2026-12-30
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
-
----
-
-### [13 standout health stories in 2026, from curing diabetes to mapping clitoral nerves - Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
-
-2026-12-29
-
-Source: [Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
 
 ---
 
@@ -432,6 +424,14 @@ Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBV
 2026-12-03
 
 Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+---
+
+### [Nebraska Sadness Levels Rebound From 2020 Peak](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
+
+2026-12-03
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
 
 ---
 
