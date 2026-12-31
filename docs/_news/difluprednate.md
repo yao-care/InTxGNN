@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li>seborrheic keratosis</li>
 <li>PAGOD syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
-<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 Addison's disease</span></li>
+<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 adrenal insufficiency</span></li>
 <li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li>necrobiosis lipoidica</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Expert Consensus Suggests ACTH May Reduce Steroid Use in Children with Frequently Relapsing Nephrotic Syndrome - citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
 
@@ -151,16 +151,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
-
----
-
-### [The Addison's Disease Market Is Projected to Grow to $3.53 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Addison's disease</span>
-
-<span class="news-basis">Link: “Addison's disease” → predicted indication “adrenocortical insufficiency” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
 
 ---
 

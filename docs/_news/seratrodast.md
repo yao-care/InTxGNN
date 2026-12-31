@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Seratrodast. 9 predicted indications."
 permalink: /news/seratrodast/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Seratrodast News
@@ -90,6 +90,22 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
+
+### [Zee 24 Ghanta. . Life Beyond Leprosy | Gaurab Sen, CEO, S-ILF
+
+A heartfelt conversation with Gaurab Sen, a dedicated advocate for leprosy awareness and the Chief Executive Officer of Sasakawa-India Leprosy Foundation (SILF). Gaurab shares his inspiring two-decade-long journey in the development sector, his motivation to tackle the stigma surrounding leprosy, and the systemic challenges faced by marginalized communities. From SILF’s innovative educational initiatives to empowering leprosy colonies through decentralization and livelihood programs, Gaurab highlights the critical importance of advocacy and awareness. He also delves into how S-ILF has reached out to the Last mile with a purpose of “Leave No One Behind”. This episode sheds light on a largely untold story of resilience, inclusion, and hope. 🌐 www.silf.in
+
+Gaurab Sen S-ILF 
+
+#Hashtag: #Leprosy #ZeeNews #India #KnowLeprosyForNoLeprosy #SocialImpact #BreakingStigmaTowardsEquality #RestoringDignity #WestBengal #Assam #Meghalaya #](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
 
 ---
 
@@ -530,16 +546,6 @@ Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzhwdy0xYnZMS1Vxbm5abkNhLWVQTngzMVp5bXFsMW1HQjBiYkFncE0tYTZsLXBDS0x5LVF6NHNtVHBhVFhtU1dndWlOU0JjWHRiekFWdzRpbzVjcGZXNXJSQ2FtQ3FpS2pRTko3MER4bThFdDNpd2luWmZScWtPTldQR0V6WS12cVpiUA?oc=5)
-
----
-
-### [Can your joint pain really predict changes in the weather? - The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
-
-2026-12-20 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
 
 ---
 

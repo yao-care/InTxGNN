@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
 
@@ -380,16 +380,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMingJBVV95cUxOY0ZUZjd2MldPSzdJWkhOVzV3XzhDbFBxcWsxSzROWlI5RkdPT1RMNUdBNVQ3eUhNXzk1dWxfckk4V1c1WkpSX1JFTVYyYUQ4LTRWb2dVTDRFWDhiRGVHMm9MTllydlBldlN6UlRYTGJtTnRiVTA0eTNlSXhSOTE4Z0VLc3dqUF9IbkZNUTRqUktvX3Z2VDFjc3U3bURzUGhFSTZlU0RLeGI3ZzlLYXdqR2xWa3lnVDE1ODFQbjV4TGJhZ1BiWllmRl9yZnhTMmJGUTVFRmN3MHk1aEdVOGVjTHcwTU13ejRGZ0hCVnJaQUdyVjl6VC10dEhHZVpfZzNiSF84MkF5QlFRNHJYdWJfWUF4NHFIeUdMYmY2emZn?oc=5)
-
----
-
-### [Mesothelioma Settlements | $1 Million+ Average Payouts - Sokolove Law](https://news.google.com/rss/articles/CBMie0FVX3lxTE96azdwQlB4N3d6MzFLbUdiX1EtOXJyOWQ2QVJ3MnRlWU8yd3VaeXNZUXFoSHg4LW9oWDBjd2NiaGFhZms3b2tfU0VMaEJEZXNPaVhMYksydHdnT2d4MXFlRHRjM3BrQmlsbEYyd05Ia1NjcUFSZzVWbWs0Zw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMie0FVX3lxTE96azdwQlB4N3d6MzFLbUdiX1EtOXJyOWQ2QVJ3MnRlWU8yd3VaeXNZUXFoSHg4LW9oWDBjd2NiaGFhZms3b2tfU0VMaEJEZXNPaVhMYksydHdnT2d4MXFlRHRjM3BrQmlsbEYyd05Ia1NjcUFSZzVWbWs0Zw?oc=5)
 
 ---
 

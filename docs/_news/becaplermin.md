@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Becaplermin. 10 predicted indications."
 permalink: /news/becaplermin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Becaplermin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Becaplermin?">
-<strong>Becaplermin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Becaplermin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Becaplermin with the latest 
 <p><a href="{{ '/drugs/becaplermin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Activating STING improves efficacy of HER2-positive breast cancer therapy - Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">HER2-positive breast cancer</span>
+
+<span class="news-basis">Link: “HER2-positive breast cancer” → predicted indication “HER2 positive breast carcinoma” (L5)</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
+
+---
 
 ### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
 

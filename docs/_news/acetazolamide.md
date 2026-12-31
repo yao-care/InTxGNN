@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
-<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 bowel obstruction</span></li>
 <li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Reverse Takotsubo Cardiomyopathy Secondary to Traumatic Subarachnoid Hemorrhage: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTk11UlVHXzRiekpSOVhsWjBXNXItWHpWLXQwMloxVzdVekFkcnpESmVEY2pFNXY1cXg5cGlyZmtsRm9aby1XdVZCNFo5X2FyLU8yd2FwOWtqVnQxYlEwZGZRdHFFdnc3UXE5OG9hYjBNMWJvTjk5bGtEMnl4Smg1azhBVlRJODhDUG10UVpWcTFvTS1wanFaWVNNYVBKSUh5Q2dFcUJJZ1ZkbFh0VUgyUFRKWWJ2Y19ubDBHTFBMRHJlVUhuM2c5SHhEeHI?oc=5)
 
@@ -481,16 +481,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVT
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
----
-
-### [Intestinal Obstruction | Bowel Obstruction Causes and Pathophysiology #medicine #surgery #nurses](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">intestinal obstruction</span>
-
-<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbmkzMk53TWphTzdJQm9Fc3lGbmJuVW91OGFPbndBQW5GSFJiMFd5cjgtOFVQYkk5V2JzYXJBSnJmdw?oc=5)
 
 ---
 

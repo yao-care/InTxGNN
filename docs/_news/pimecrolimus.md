@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [Can Tobacco Smoke Residue Enter Your Body Through the Skin? Study](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
 
@@ -494,16 +494,6 @@ Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
-
----
-
-### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication; “dermatitis” → original (approved) indication</span>
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
 
 ---
 

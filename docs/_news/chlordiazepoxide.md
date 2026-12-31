@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Chlordiazepoxide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 </div>
 
 ## Related News (50)
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
+
+---
 
 ### [Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOVFJGeTFEbV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
-
----
-
-### [Anti-conversion law created a climate of anxiety and insecurity: Bishop - The Hindu](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandxZ1djUXV0bUZ3LW8xVXVUMzFKbkZWTmhMZ3VaQjNXVEV1SDdKWE1BV3FBYlN1R2tEV3FSOHJ1VlEwaXRiS3ZkeGhqcG03aHRHdDlndnZLNnIxRjRTMkFFWU50ektGZjBnWlAwaTRtcFljNUppMFJ1bXpwWENKOW4xN2Q1VE53bnZjMnlUaW9KM0kxeUdUbUZxbGxIaXV6dGNmTWNOZFlYZTJCMlFfMFpmeEFoWmctZkdQMm5WQTNldXQ4MHd0X2JOdUpqUk1ZZlpqa29R0gHcAUFVX3lxTE9DakM4NXJzV0lkS3lVYU5ranVrbnRkQ05fVFVlSTZTZ2kyMVN1c3pILW1qV2MtRHRzdlhCVHZlX2tXc0k3eFkweW43Nk9CUXltN1BvWEdWR0NTRlNFMTFxTTdUR1BDdE5wanhWM0IwWlVDakpOTTQzTHlpVVl0VDlYelBrQS1JbVJxdkMzWU14QVF2NEl3VmRYMUtwazJ5ay02bFd2VC1NRVRjNlNmUzBuN0ZoYXNDV21BTWNNWFdJcThBa2JoaFpWS1Y0RmxuRTlxRzl0S1ZOY0xjOUo?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandxZ1djUXV0bUZ3LW8xVXVUMzFKbkZWTmhMZ3VaQjNXVEV1SDdKWE1BV3FBYlN1R2tEV3FSOHJ1VlEwaXRiS3ZkeGhqcG03aHRHdDlndnZLNnIxRjRTMkFFWU50ektGZjBnWlAwaTRtcFljNUppMFJ1bXpwWENKOW4xN2Q1VE53bnZjMnlUaW9KM0kxeUdUbUZxbGxIaXV6dGNmTWNOZFlYZTJCMlFfMFpmeEFoWmctZkdQMm5WQTNldXQ4MHd0X2JOdUpqUk1ZZlpqa29R0gHcAUFVX3lxTE9DakM4NXJzV0lkS3lVYU5ranVrbnRkQ05fVFVlSTZTZ2kyMVN1c3pILW1qV2MtRHRzdlhCVHZlX2tXc0k3eFkweW43Nk9CUXltN1BvWEdWR0NTRlNFMTFxTTdUR1BDdE5wanhWM0IwWlVDakpOTTQzTHlpVVl0VDlYelBrQS1JbVJxdkMzWU14QVF2NEl3VmRYMUtwazJ5ay02bFd2VC1NRVRjNlNmUzBuN0ZoYXNDV21BTWNNWFdJcThBa2JoaFpWS1Y0RmxuRTlxRzl0S1ZOY0xjOUo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dapsone. 1 predicted indications."
 permalink: /news/dapsone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dapsone News
@@ -34,6 +34,22 @@ This page combines the AI-predicted indications for Dapsone with the latest heal
 </div>
 
 ## Related News (44)
+
+### [Zee 24 Ghanta. . Life Beyond Leprosy | Gaurab Sen, CEO, S-ILF
+
+A heartfelt conversation with Gaurab Sen, a dedicated advocate for leprosy awareness and the Chief Executive Officer of Sasakawa-India Leprosy Foundation (SILF). Gaurab shares his inspiring two-decade-long journey in the development sector, his motivation to tackle the stigma surrounding leprosy, and the systemic challenges faced by marginalized communities. From SILF’s innovative educational initiatives to empowering leprosy colonies through decentralization and livelihood programs, Gaurab highlights the critical importance of advocacy and awareness. He also delves into how S-ILF has reached out to the Last mile with a purpose of “Leave No One Behind”. This episode sheds light on a largely untold story of resilience, inclusion, and hope. 🌐 www.silf.in
+
+Gaurab Sen S-ILF 
+
+#Hashtag: #Leprosy #ZeeNews #India #KnowLeprosyForNoLeprosy #SocialImpact #BreakingStigmaTowardsEquality #RestoringDignity #WestBengal #Assam #Meghalaya #](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
+
+---
 
 ### [Leprosy Village - A place where memories linger.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTb0dwcU5aZ2w5aTZCbjBjQUgzX3F5aDNod3o1czhBU1h3cmRDOGxjN1kwQi1FcWl1MFJnXzU5N3ktWnB4TlI1clJLYkJmTlZJRnA5bmRkbnFkbmh4NlJxcDNLcjFzUGR5?oc=5)
 
@@ -462,16 +478,6 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cU
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L1)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [Long-term responses to abrocitinib in atopic dermatitis may be shaped by baseline disease severity - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2g5WU5UNFN6U3BRbmgteDVIdTd2TW1lUFdTeWRuMW91eEw0VzlPUC1SLXNHcENqYVVLdHF2NnNuSXM1Z1IxS3F2RERyVXNZQlNjem15bW01WEF4eUNaTWpfZWpVOE9fcjRMVVh1RWtGYjJ3ZjkydDRRaWl2OXNwMktOek1sRVhfWC1CU3EwZ3ZwM1lXUjZ4OWFBRDN4UlQ1RVowYmlCampIWFItWWRndE95UHBYcThwT0pBQ1NhVlh1OG9yTjhJbndfbW1oOFlEOTJjU1c0NldsUThBbThNQmxpN3lXU3dUZ3c?oc=5)
 
 ---
 

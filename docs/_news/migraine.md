@@ -3,9 +3,9 @@ layout: default
 title: "severe headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe headache (migraine). 28 articles, 1 related drugs."
+description: "Health news about severe headache (migraine). 29 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # severe headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about severe headache (migraine)?">
-<strong>severe headache (migraine)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>severe headache (migraine)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “severe headache” and
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Researchers compared five everyday drinks and only tea showed a link to migraine](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+2026-12-29
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+---
 
 ### [Longer Smartphone Use Linked to Severe Headache and Back Pain](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTdTb2xBaDNtQ1I2dUZBVXY4UXJva2NBTnU1ekdQUFdjNTVTWk5TOHpLaURhLS1XQWxtRldRZUFhVXJmSzh1RWdQQ0xKRHNUZV9rYVRjWTJUb29QMjMtd2w2cHpaTWZSU1RYWGlDejl3TDRZa2tlN1ItbjNDbmNnd3I1Tm14d0pwczFyWENVNXpjX3pjYzNmQkZEcW9vVzVEQW5jQnFXbw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone - Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
 
@@ -390,16 +390,6 @@ Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUx
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
----
-
-### [Two Rhabdomyolysis-Linked Marathon Deaths In The US: Is Long COVID Driving The Risk? - Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5)
 
 ---
 

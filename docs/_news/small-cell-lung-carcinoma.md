@@ -48,6 +48,14 @@ This page brings together the latest health news about “lung cancer” and lis
 
 ## Related News (50)
 
+### [Do We Need to Start Screening Nonsmokers for Lung Cancer? - Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+2026-12-31
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+---
+
 ### [I am an oncologist, and I want non-smokers to know they can still develop lung cancer - India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
 
 2026-12-31
@@ -437,14 +445,6 @@ Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMipg
 2026-12-15
 
 Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEJPQXhzZXduNlB2QlI4dGtaZ0NXcUFPVVozcldRZGNiZU9qMVM1blBfUThKQm0zYmVtcUpBUW9XZUZBU09PU0ZSd29hdlo0eUdwWjdyMU84cTBsVDdCUE5JV01JWFhZY0lEYm5BWDMwdk9SRkV0Tm9EdmZfcmNFbURPRjBxLVgwVkpmVmlrTU05RkpHaVVFLVBkYkY5aXRk?oc=5)
-
----
-
-### [Mesothelioma and lung cancer drive 40,000 EU workplace cancer diagnoses - The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWhJemh2OFRzTzYtR09VTGZUcENyTWdscHBRYjBRb2hGTlhFd1MxeWtMSy1rYXV2OUJwWW9CM2VRcWg5TUZYaFVRb3hLdHZDTEdvcEVtRzB3OVVXa3NIdXRSX3ktOTFDWWNrVlVrbEpRTVotOTRUYlZGZ1JIQ2VlOHgxbnh2SVlfSlNua3N2V1VNOVZlSmZ1MUZiZ29uUFFMTHljOFVkaXdnZkJB?oc=5)
-
-2026-12-14
-
-Source: [The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWhJemh2OFRzTzYtR09VTGZUcENyTWdscHBRYjBRb2hGTlhFd1MxeWtMSy1rYXV2OUJwWW9CM2VRcWg5TUZYaFVRb3hLdHZDTEdvcEVtRzB3OVVXa3NIdXRSX3ktOTFDWWNrVlVrbEpRTVotOTRUYlZGZ1JIQ2VlOHgxbnh2SVlfSlNua3N2V1VNOVZlSmZ1MUZiZ29uUFFMTHljOFVkaXdnZkJB?oc=5)
 
 ---
 

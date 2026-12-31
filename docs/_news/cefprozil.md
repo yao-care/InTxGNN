@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Cefprozil News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVlVdXJ4bTRjUHVtZGhaN3JELXN4Qmp2SXB1QTlYZXJLS3RiQUlrb2VHVDQ4X0tpZE8tLVBTbzNhcUNFaTR6YldUTjFJSk9EbWVzWnZBZHZHNWpnUGxrUzEyRDZQc2xYZGJmU3VPcVR6dGIxdUtKUFNocTEwcDFvRndNNE93d0RTTlN0eW5rREc0OUxmd20wdEVQZGFIRVNNWUozaURHaFhhLTZNOU1LaWY0TDhNN1FWenlTVw?oc=5)
+
+---
+
+### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">chest pain</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
 
 ---
 
@@ -371,16 +381,6 @@ Source: [National Blood Clot Alliance](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [Pneumonia Risks Rise With Age: Choosing the Right Vaccine](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
 
 ---
 

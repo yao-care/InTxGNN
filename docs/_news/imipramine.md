@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Imipramine News
@@ -40,6 +40,66 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Elevated Psychiatry Opens Online ADHD Library With Two Free Ebooks - EIN Presswire](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDBja2xNYU5HZV85LTlLRTZrcU5pV0pQZ0RPbm5CM01Band2Mnd6RWFPUFlfdUN2alJrYTlyblZhMUVsMVRDb2UxckNOVDRNMHJmeklqNUIxM2FuZXlQWVhYZXYwdUpOX085Mzk2M25yZTRSWF9FZHE5QWtDLXNwaFlfVHJDX1dPb0t4eGFZVlZwejJaaUgyUDM4WURwYTZmQXFNVnVfRDIteUZnX2c0VTRVOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDBja2xNYU5HZV85LTlLRTZrcU5pV0pQZ0RPbm5CM01Band2Mnd6RWFPUFlfdUN2alJrYTlyblZhMUVsMVRDb2UxckNOVDRNMHJmeklqNUIxM2FuZXlQWVhYZXYwdUpOX085Mzk2M25yZTRSWF9FZHE5QWtDLXNwaFlfVHJDX1dPb0t4eGFZVlZwejJaaUgyUDM4WURwYTZmQXFNVnVfRDIteUZnX2c0VTRVOA?oc=5)
+
+---
+
+### [ADHD and Comorbid SUD: Can One Approach Treat Both?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+---
+
+### [Can’t get started? A Newquay man with ADHD built a free app for that](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PZ19IRDlXdC14Yy0tdE96ZzJ6Q1A5TlZFR0NDeTE4VFdRM0V0djhoNUNKUnNVWFBSY1NqUThjYmJuNTJ4QUxKVUlR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PZ19IRDlXdC14Yy0tdE96ZzJ6Q1A5TlZFR0NDeTE4VFdRM0V0djhoNUNKUnNVWFBSY1NqUThjYmJuNTJ4QUxKVUlR?oc=5)
+
+---
+
+### [Parental Trust Linked to Stimulant Refills in Children With ADHD](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVZWWHpCQ3VPbVAwUVMxb0U3azFlbjZ0dGFnRXVIZVJuM19KNkFBaXJ5UUdpc3RPMVRPWXg1QXFkMEtYM0hrXy03R0xaS1lXMDNKOGVYSG1fX1lQMldpX3dDNHpuUzFRWVcyRXNZekR6TlMwbUJWUGw2RVJoZkVEdTRGSGRJakxYMzZQZFlIQmc3ZXM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVZWWHpCQ3VPbVAwUVMxb0U3azFlbjZ0dGFnRXVIZVJuM19KNkFBaXJ5UUdpc3RPMVRPWXg1QXFkMEtYM0hrXy03R0xaS1lXMDNKOGVYSG1fX1lQMldpX3dDNHpuUzFRWVcyRXNZekR6TlMwbUJWUGw2RVJoZkVEdTRGSGRJakxYMzZQZFlIQmc3ZXM?oc=5)
+
+---
+
+### [Eating a colourful diet may help ADHD, say scientists - The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+---
+
+### [NHS pays two private ADHD clinics $65Mn in 10 months - Outsource Accelerator](https://news.google.com/rss/articles/CBMifEFVX3lxTE51NkdlUTVqOF80UFl5QUVyQVJEQVktYVQ2eTBEQkZVczhDd3pBV3BLbDRNSXVja0VmU2p6NlV6VzRPVWVYTFY2ZUFBLXFHbUJvY2pkaHhwQzBqZ0lqVnpRYXFXamZtMnFGNlpxcWwyY0ZfdVJvSmU1eFpvdUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Outsource Accelerator](https://news.google.com/rss/articles/CBMifEFVX3lxTE51NkdlUTVqOF80UFl5QUVyQVJEQVktYVQ2eTBEQkZVczhDd3pBV3BLbDRNSXVja0VmU2p6NlV6VzRPVWVYTFY2ZUFBLXFHbUJvY2pkaHhwQzBqZ0lqVnpRYXFXamZtMnFGNlpxcWwyY0ZfdVJvSmU1eFpvdUQ?oc=5)
+
+---
 
 ### [Fitness Trackers Can Help Build Healthy Habits, but They May Also Trigger Guilt and Anxiety in Some Users - Discover Magazine](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVJSZDU5a2ZXTmlSVksxUGlqQWpSUUJyc214anYwb21TbVkzem5EWXpMMGFadXItWUNzclgzU3JDZ2RQVGZka2N0RUJMb2p2U0xUbUo1eGtvbWZRMFJzaTlSRWxBTTB6Y0hlYWxQVURqSk5POHEyR0tZeGJJSUpzUTZSTllIdzFEeXhSQWZVZGlKUzd5UmJyRkNRTVVJSkhtMC1pNDlxN1ktM3JZVXVpeW1VakVMd3d2Ylladk1Zbk03MjY4R3NXS1RLTEphZlJFZXhiZE5SX1Q4VHc?oc=5)
 
@@ -478,66 +538,6 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkF
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0twWXVoWGZOejQxRF9aR3F2U1JwWTQ2STktQXp4SjJXekkxZ25pVkVwOUtnQjY0WDN1VGVWRElaR0k1N2YwLW5JNDA2ZjB1T2NBNldkQnM5S21Idy1ZYUdEZzRPeVJhaVpxS0VsaEhfQ1pEa05tWHEwQTVUOTdYNjVMYVRmaEI0b2NNNkNlbjFnM3c1bjRGdV9oMVdsWXFLR0hJaDRCcHpQb25IdHc?oc=5)
-
----
-
-### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
-
----
-
-### [Pain and Anxiety Predict Expectations in an Endometriosis Cohort](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">endometriosis</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVzR3Qxam9WVjVTUkg4V1lCYjJpS2xTSmRNOG84VVZPblVDTkREZUs5NzEyUm55YnN6UmVDdEo1a002MmtfV1NHRzA2cmFVS3lzZnpyR1d5UmlZX2ZQRUswaGtxaDVqd0JZTjg3eEFFQmdoc0ZZbWtXVkZOM2dzVHpyZFNJbEw0R21kLUhlMTNhLVE?oc=5)
-
----
-
-### [Neurosis Are Already Planning Their Next Album After 2026 Comeback - The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
-
-2026-12-20 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zRmxacjg1aWl6RTFjVUt0ekJlUTFvdXdzbHBfQjBxNmZQU2ZhazZpTHZGa0pZOVRncmt4RDgya1otZXFVNnZSNWh2UExrSkxBc2RLMGhNNW5HS0FFRDliU0E3MDVsWVU?oc=5)
-
----
-
-### [Reuters finds AI anxiety reaching beyond jobs to purpose and humanity’s future - Superpower Daily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWlfSDlWd1E3RXc2eDVlVDdDV0VKcU1XUURhN0kwTUJyWjlfMExoNDdtcHA1aldrZndEOHpxMW94ZnVXd3gtLXlqam9RSFlRaU13UHdSZnRxYW9lQ001UVRDRVdOeFg4V2tlak1la3l3NkM2MmxLVDBUR21MMnFwMDdVLVYwNFJTaldIS0JOMjRuU01yMlc1OERrSnIzNHd0b1hucEpqSjVaMGdTUko0Y3BR?oc=5)
-
-2026-12-20 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Superpower Daily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWlfSDlWd1E3RXc2eDVlVDdDV0VKcU1XUURhN0kwTUJyWjlfMExoNDdtcHA1aldrZndEOHpxMW94ZnVXd3gtLXlqam9RSFlRaU13UHdSZnRxYW9lQ001UVRDRVdOeFg4V2tlak1la3l3NkM2MmxLVDBUR21MMnFwMDdVLVYwNFJTaldIS0JOMjRuU01yMlc1OERrSnIzNHd0b1hucEpqSjVaMGdTUko0Y3BR?oc=5)
-
----
-
-### [Taking magnesium for better sleep and less anxiety? Science says you shouldn't](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Firstpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZWaXJSVkZjdk43dzJuenhWeHpqQWRmWHNpWTA5V09KSE9mUGh1ZFJIRGdjZ2dBV0kyT3Npbk9EeFVpQzhwZ2RXVlJDRE5JV25SLVlmWjYtOTNOVXB5VWVUQVdvanM4dlFIMGV5SUdUQWZaSm0zSDNrdl93eDczSEFpOG54OXhkUFFDcnpwWVJIcGVJZ1NRUXFEb3Q4UE5JeXU3c1dwcC1PR2Fjc3hQbHJ0YS1tQlFnY1hwVGR0cnJjLWE0LXc?oc=5)
-
----
-
-### [Neurosis already looking towards their next album following 2026 comeback](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
-
-Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9rWklLTVFVMVlZNmtFRHZTTHg4S3U0ZjFRZXF4Y1I0bUNZbGpiR2RKRzlENUtnbzlpaXBNY0ZhRVIxeTBOVDZMTld6ZWtwbS1ram16dENFS0IzQjlGbkt3Wk5iWGVuOXRMbTJlWTZPWXB4VXI2ZlVYdlJpTVBwV2J2SElaUjF3Sk1KR2VJZEdXbzFvd2k4WHk?oc=5)
 
 ---
 

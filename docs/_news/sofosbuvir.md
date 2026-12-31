@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Abbott Launches Next-Gen Alinity Anti-HCV Assay For Early Hepatitis C Detection - The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
 
@@ -309,16 +309,6 @@ Source: [Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
-
-Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
 
 ---
 

@@ -31,13 +31,23 @@ This page combines the AI-predicted indications for Chlorambucil with the latest
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
-<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung carcinoma</span></li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 lung cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Do We Need to Start Screening Nonsmokers for Lung Cancer? - Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+---
 
 ### [I am an oncologist, and I want non-smokers to know they can still develop lung cancer - India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNV
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGFhWEVUeWZaUUxxZHRPSEkxX0hWTGpVdUF4WDJfNk5PaGpkcHJqVF8tMUJFRi1feHhLVGJLMkg0elpwRU1VNXpTaEJMUGJkdDlqbGFvVWNqZEZYRGRqVThwbDBCVThCNnBvcXhqZEF0YzJRWmRyRjZLeTlub3QyOFpTRnY1eWxGV3JITlZaNjJRRTVLWXVzMnBHRTMtS1Y0ZjJ1S2pHTkE0amZ2NWpNa3lhU1YtSnNCdm9lTnNoMXZnMTQ?oc=5)
-
----
-
-### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
-
-2026-12-17 <span class="news-indication-tag">small cell lung carcinoma</span> <span class="news-indication-tag">non-small cell lung carcinoma</span>
-
-<span class="news-basis">Link: “small cell lung carcinoma” → predicted indication “small cell lung carcinoma” (L5); “non-small cell lung carcinoma” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
 
 ---
 

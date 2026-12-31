@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aprepitant. 10 predicted indications."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Aprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Aprepitant?">
-<strong>Aprepitant</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Aprepitant</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
 
@@ -51,6 +51,22 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Zee 24 Ghanta. . Life Beyond Leprosy | Gaurab Sen, CEO, S-ILF
+
+A heartfelt conversation with Gaurab Sen, a dedicated advocate for leprosy awareness and the Chief Executive Officer of Sasakawa-India Leprosy Foundation (SILF). Gaurab shares his inspiring two-decade-long journey in the development sector, his motivation to tackle the stigma surrounding leprosy, and the systemic challenges faced by marginalized communities. From SILF’s innovative educational initiatives to empowering leprosy colonies through decentralization and livelihood programs, Gaurab highlights the critical importance of advocacy and awareness. He also delves into how S-ILF has reached out to the Last mile with a purpose of “Leave No One Behind”. This episode sheds light on a largely untold story of resilience, inclusion, and hope. 🌐 www.silf.in
+
+Gaurab Sen S-ILF 
+
+#Hashtag: #Leprosy #ZeeNews #India #KnowLeprosyForNoLeprosy #SocialImpact #BreakingStigmaTowardsEquality #RestoringDignity #WestBengal #Assam #Meghalaya #](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
 
 ---
 

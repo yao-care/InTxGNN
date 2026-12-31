@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Trametinib?">
-<strong>Trametinib</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
+<strong>Trametinib</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trametinib with the latest h
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [Air Quality and Skin Cancer Risk: Strong Associations](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2hRZHZJMzRsSTNQZ1I4OENBUGlaNno1enY0dXVLMlVPTzh1Q3FQYnZwMV91eFl2a2pNdWc5bE90b3NSQy1KNE9fV1VXWm5KTTJMSThSM2ZTYURkUThvTVZRbVJGRHhjTHNiYVE4elM1UjU0SHo3QlZ2eC1oTG16QzFXd2szRTRtWE14TDNERFNWb21rMlhrQ2VmZTRhZw?oc=5)
 
@@ -392,16 +392,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQVlBUUZYbVNyREJXd04xRDZwWWtWT3pzQTJjTUoyRDRTamNubk9pU2hFd1RnR1FLeDZLSGxsLURZdHRZTVFvSTY3cmgweThvMWFkQVNTZm5GdEdzWVNsSXgyOUJGTTQtNFBDTUNB?oc=5)
-
----
-
-### [Smartphone Apps Poor at Detecting Skin Cancer - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmV4U3Z4LU1jaWo0WUhNWmRSRXB6UklEOExISTBScEFVSzFBVHI3NkhYWXk1REhuN1NxN3B3NzhYZ1dLTmpRVDZuRlpKZU1aV0ZoT0hjWlhxVUxaV3NFMlVfN29KOUwyb05xbWlVSF9UZ0dZVjQ4R2hNVkM4ZEN6ZTRaLXVYTVNxMVRyNUU3OFMyTF9aZXk5NW1nOWZ1NTh5aFR1TTJxZUpVUQ?oc=5)
 
 ---
 

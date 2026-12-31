@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 
 ## Related News (50)
 
+### [Do We Need to Start Screening Nonsmokers for Lung Cancer? - Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
+
+---
+
 ### [I am an oncologist, and I want non-smokers to know they can still develop lung cancer - India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -531,16 +541,6 @@ Source: [Neuroblastoma UK](https://news.google.com/rss/articles/CBMib0FVX3lxTE5G
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxObExsb0U3aU9fZGJuaXhTTnc3elFMdkVPelhuSkZoeUVaOE1mQk95TGpHSEJvMVNZYWpPWlkyelBQbXFSc1YySkdwRWNCSC0xc3QwWEh1RFBsY1JDbHhxZGlkVkNka2haS25wSHd3eW5ST291aEdPVjlpUXpjbkF5RWtac3hhZmV4RkRwRDIyV3kyUlIwUk1qVUUzc2tITExxUk5EN3B2T09NZDBxcWNmWmlLWTlBQQ?oc=5)
-
----
-
-### [Benjamin Ebert: Scott Armstrong Recognized for Transformative Contributions to Leukemia Research](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
 
 ---
 

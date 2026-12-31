@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Favipiravir. 3 predicted indications."
 permalink: /news/favipiravir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Favipiravir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 </div>
 
 ## Related News (22)
+
+### [Italy's Perijove Covid variant more frequent than seasonal flu, data show](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">seasonal flu</span>
+
+<span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5)
+
+---
 
 ### [Proactively prevent seasonal influenza – protect your health, your family, and your community.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmZYX3VnY2xkVVFwS2MwZEdEV3dmSzJjTFBUeDJxSFJlRk9ldkt0UXJSQUttUkw4U1BicDZaYkNfT2ZIeEJYdFJLR04zMnBfbW9ocGlLVTdUT2duZ0FIZlRtdnlfVC1NRHFLSk1jeDBkU0RhZ09ySjVobjlhdS02TnFVOWNBWW56cGFBZHBCMllqd2xLLTdzeE94SzJhMHAzRHR5V09aWms1QQ?oc=5)
 
@@ -244,16 +254,6 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
-
----
-
-### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “influenza” → original (approved) indication</span>
-
-Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flucloxacillin News
@@ -91,6 +91,22 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNz
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOG9QUElfUVozZXlaWDkta21rVEhubWFIb1ZzT2luSURMcTBqRmRvdEk0cHR0QjVoTmlUQnlxTlhTejRoN0c1czc0WnVFLXc5UlF2MVJiM3g3S1k0SVVORnpDcFp2eWE4WXc?oc=5)
+
+---
+
+### [Zee 24 Ghanta. . Life Beyond Leprosy | Gaurab Sen, CEO, S-ILF
+
+A heartfelt conversation with Gaurab Sen, a dedicated advocate for leprosy awareness and the Chief Executive Officer of Sasakawa-India Leprosy Foundation (SILF). Gaurab shares his inspiring two-decade-long journey in the development sector, his motivation to tackle the stigma surrounding leprosy, and the systemic challenges faced by marginalized communities. From SILF’s innovative educational initiatives to empowering leprosy colonies through decentralization and livelihood programs, Gaurab highlights the critical importance of advocacy and awareness. He also delves into how S-ILF has reached out to the Last mile with a purpose of “Leave No One Behind”. This episode sheds light on a largely untold story of resilience, inclusion, and hope. 🌐 www.silf.in
+
+Gaurab Sen S-ILF 
+
+#Hashtag: #Leprosy #ZeeNews #India #KnowLeprosyForNoLeprosy #SocialImpact #BreakingStigmaTowardsEquality #RestoringDignity #WestBengal #Assam #Meghalaya #](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBxa0lMbXV1cVlLS0lWRlFMTU9KWnR2T3FhN3pIZ2pjOG5oU2lLZVdYRUc5a1JubkhLSl85dDNlUFpFeXR1LUNjcHF4dGwyaEVuQUk1Ri14Z3cxWUQ5UFZ4N1pNN0pzZFdfeFhtUnJPSXhRSTI1bHBudEd2WW9uZkhHQzkydC02azNUNEJXUjltZUNyMThHb2lfN0FSRzdrU1gwaXJDZ2ZEeE9UUHZNMjNVM0xESkV1ZzhqNEMtbVczbjdkZVIxRVY0cjNJS1VQc3dodkJHdnA2dw?oc=5)
 
 ---
 
@@ -531,16 +547,6 @@ Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUW
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
----
-
-### [Study Links Body Composition and Fatty Liver Through Uric Acid, Insulin](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxORi00S3ZQem10SU9xOGRuOXJSMmRENEhCMVJYbXR3b3FCd0REUzVJRm13Qy1wdVVOelQtWlFOVUlmRTJnQXc4OEpqa1RFenlzWWMtVmN0a3FyUXRNZm9wSTh0dFhuRUxwWlp2Tl9BSE9WdEVhczdjYjlqS01PenJzMzBKVThqeW93a01EVTJjbHZNSGZjeU9nZGMycw?oc=5)
 
 ---
 

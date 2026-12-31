@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # heart attack (myocardial infarction) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “heart attack” and li
 </div>
 
 ## Related News (50)
+
+### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+2026-12-31
+
+Source: [Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+---
+
+### [Scientists reveal why human heart can't heal itself | Heart's regenerative ability falls after birth | Inshorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGVTWWJuN1EwbnJxZ21mU2FselR2c1pnME1vM2JZUXdGeERLZGh2ekUxMk9aWWlBZTNoUC1Fdno2UXZ5M2E5VzhBRXRCNk5vUjJ1b0JoYnhxQXlkeEp5T0hpZE1Qa1Rfc1VYTWpxU2FQNmEtRVlRRUU2MEFoMjZ1c2ttc0JIUzdVbldFb1ZtODRxdzBrTGttZnNn0gGfAUFVX3lxTFBLT3pKUV9VYXplZ2ZuQ251Y21vWEJ0WHVFUENpTVVFcHZ2MFJaQU5EWVBhMlRBcXVqeUxrcFhlcXdIUmM4aWFqRmRmZG9kREttaVZjTks3a2pIenA3NHRUQjVtckMxSkEzdDc1RGJ5VFFYMGZYYnh2NHZwblhmaVRZUEhlUmZ0eUxGeGozTm1ESFRvdFRoWnYxSmZFcUMtOA?oc=5)
+
+2026-12-31
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGVTWWJuN1EwbnJxZ21mU2FselR2c1pnME1vM2JZUXdGeERLZGh2ekUxMk9aWWlBZTNoUC1Fdno2UXZ5M2E5VzhBRXRCNk5vUjJ1b0JoYnhxQXlkeEp5T0hpZE1Qa1Rfc1VYTWpxU2FQNmEtRVlRRUU2MEFoMjZ1c2ttc0JIUzdVbldFb1ZtODRxdzBrTGttZnNn0gGfAUFVX3lxTFBLT3pKUV9VYXplZ2ZuQ251Y21vWEJ0WHVFUENpTVVFcHZ2MFJaQU5EWVBhMlRBcXVqeUxrcFhlcXdIUmM4aWFqRmRmZG9kREttaVZjTks3a2pIenA3NHRUQjVtckMxSkEzdDc1RGJ5VFFYMGZYYnh2NHZwblhmaVRZUEhlUmZ0eUxGeGozTm1ESFRvdFRoWnYxSmZFcUMtOA?oc=5)
+
+---
 
 ### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
 
@@ -413,22 +429,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNLXFzbGxXTn
 2026-12-21
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGQ0YkRoVDBRYXNwWkhNcU9xYnd3MVdLZXphSXpuLVNoYmZnOXhwNzE2bDRDZGpjblRVZTRvTUprY3Jya3VoSmVoaThZcVpvLTZwbVBabjNUZkxOTTdORXNUUEpFNVREcmstczFQWE9nQ0RzOXdsWk1wekQ1R3JsUGt1aUVSczFjUDdDZ0hadV9hRVBqRjJHTFNKMkQ2NUZXSkVhWjJ5eHU0enhBaDRZQ1VSb0pFOGJidUVKN0RQb1Zqajk4SDRiNm1SSUNucVBOaGhJWlNScE80dXdrX3NwTmpkcmtYQdIB6wFBVV95cUxOdEUzNG1PMEM3M1FjTVhKRDh2SG1ZYjMyQndFLTBqcEdEeGt2Q2JBOHFVSktFUWJfc0k0SGFmMFktazU5djNId241ZFZ4a0RTbDdqN2Iza01ZYzd3aXJ2ZnJaY2RhQUNGaHhPZENMYWM0bnJJcFZFVXhuUmQyYWRLSlBTUi1weTdjdVZLVnVkSTEtWVl2MFZSYXhXYVVPandZOWRBTXFYRjVoYU9vZ0VKVklFNDRvVU1tUG9iOExjMWRKdFFjS2lqX18tLTB5YlJ0SkFkbGNHREFQN2M4LXJfRFRYY3NxdEk5RHZB?oc=5)
-
----
-
-### [Fifth Heart Attack Definition Recasts MINOCA as a Working Diagnosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxNczR2Vzl3UV8xSHAxMW0ybmxVYy1kS1lUbVZ5ME5yaXktU3RLRDhiZl93SnlXZWtJYXlfZmlLWl9ESWJDczRoSV9oM2xkUmtFOWxaa3RrR2l6UDYxWUpPZzJ5TzRUNFRpVnJ1ZmUzV0tvN1VzLVBUR3UyQy1wQ3VMX2pxc2N5czRpeDhRNUd6MzZkV1F3YkRv?oc=5)
-
-2026-12-21
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNczR2Vzl3UV8xSHAxMW0ybmxVYy1kS1lUbVZ5ME5yaXktU3RLRDhiZl93SnlXZWtJYXlfZmlLWl9ESWJDczRoSV9oM2xkUmtFOWxaa3RrR2l6UDYxWUpPZzJ5TzRUNFRpVnJ1ZmUzV0tvN1VzLVBUR3UyQy1wQ3VMX2pxc2N5czRpeDhRNUd6MzZkV1F3YkRv?oc=5)
-
----
-
-### [Stroke Thrombolysis Was Followed by Arrest After a Recent Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
-
-2026-12-21
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEo0aFFWR01VTXZ3b05RdlFGNUFULXlubmNkNWdGY2FYOVlTWVdrb29wX3ZseXcyd3JjcUFUdWtnX1FYSHU2YnFqVDlrNndVd2k5NGJSRkN1SlRVdDBtSFBiOWN4R1FnYUhRYW5YV2dFMWdEN2d1OUp0eks0LU8ydU01MUxKWHRJbEFoblVaT0pQclQ0ZUQ2MEVZZw?oc=5)
 
 ---
 

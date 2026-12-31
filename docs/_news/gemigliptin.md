@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Gemigliptin with the latest 
 
 ## Related News (50)
 
+### [2026 Breakthroughs: New Drugs and the Rise of 3D Printing](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcmw0Q3BEYnVTZWFRYVpIWThMc3MxVlZzRTgzQzREVXJzVnh5Z3VNVi1QZEoxRS1US2hO?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcmw0Q3BEYnVTZWFRYVpIWThMc3MxVlZzRTgzQzREVXJzVnh5Z3VNVi1QZEoxRS1US2hO?oc=5)
+
+---
+
+### [DUSP26 and MAMs–Ca²⁺ Dysregulation in Diabetes-Related Foot Ulcer | DMSO - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG9QUUZUOGp3UUNMcWJ3OWM5SG1lbXdVbUctcXIyTElqMFhPQmstZUJQeDNwWjFaV1hzdkhaaUlyVzNBb0lTMTlWdGo5OGRWYS1BaEVURjJYcG9PWlJIdkZFcXYxaUlnMU1jM2RibjZFZW5lLXNLWjBFeXhyZXRZNWFDY2FjTkpMUVdDdkpkSWx5YnNKSG03cWlpQW9ISjZiUXdxaExjcUYtektnVUxwRDczcUNhcUQtN1lGY21FMFFsS2hQa3lqSmpuWWw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG9QUUZUOGp3UUNMcWJ3OWM5SG1lbXdVbUctcXIyTElqMFhPQmstZUJQeDNwWjFaV1hzdkhaaUlyVzNBb0lTMTlWdGo5OGRWYS1BaEVURjJYcG9PWlJIdkZFcXYxaUlnMU1jM2RibjZFZW5lLXNLWjBFeXhyZXRZNWFDY2FjTkpMUVdDdkpkSWx5YnNKSG03cWlpQW9ISjZiUXdxaExjcUYtektnVUxwRDczcUNhcUQtN1lGY21FMFFsS2hQa3lqSmpuWWw?oc=5)
+
+---
+
 ### [Vitamin D in Newly Diagnosed Type 2 Diabetes Mellitus: From Molecular Mechanisms to Clinical Realities](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWZ2ZFRUR25mZlJBY3FFQ0tTdWNoYUhpZVFVM1dSN1o2Sjk1MzNNTmxfckFfaDlUSXdpejh0Zl9kdmNGTmg1ZzJ3TmpWczdYX3VvSjFIaXBnc2dCMlZSbmxLSnY0eGE4bjhUMmJ2LUd2REZwSnBVRXFrdlVtSTFRR3EtdVRQVHZDVG45ZnNETU1wUG0xcmp3b2ZaZURQMGVCQW5YTFJtWVk4c3huZkJ6dE5iYnRfSmlYX2ZRRkFxVGRQSTRUak9OT3JqRlJ1eW1LOEt6VnV6ZTNkODRqM3RDdDBfa0N1U3NuRUI2dWlseXU?oc=5)
 
 2026-12-31 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
@@ -195,6 +215,16 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMivwFBVV95cUxNe
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Patient Care Online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbmFQQ1lMV1EzdEpQT0JUUEctR3JobGttNHlhaklFN3h6X3k0blZKY1NKYmlzNTMzVXN5V2Q5clR2TUFTQWp3a2stdm5QY0VTeXdWYTdPX0xpbkR1VDdGV2M4UkJWVUd5MjBlZXJDbGZFUFBBSGlNVk9RNXZuenIxMTFYMU5pYW1vamlFRzQza1BGUV9EWjc4SzdYQVBRN0RkMlFrd3B0bHpZQkNjRlhMVXJvRzAzM3pIdy0xeGFlQmg?oc=5)
+
+---
+
+### [Supplements & Blood Sugar: What Could Help, What Doesn’t & What to Know Before Trying Something New - Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDZ1WkhXR2hyNlBUR0NyTEcwUTR0aXhwOGRJQnN0Z3A3Z2E5TzdZbWFzUXBpT0pXMWhHcUxFMGdCNTFkQ0czTlZSY19MbzJmWk5fOS1nek1XaHFKRDlXcWJPQmdiZU80X2dlVnJ2ZlNaNFpFR0FEQlNfSUF0NWpaUUg3VzNERzR3aWN4WmRuc2c2eVF4bUhjUUxUVGNtS0o2SjhVS0JZd3J6R0JsT2p2VlpQNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDZ1WkhXR2hyNlBUR0NyTEcwUTR0aXhwOGRJQnN0Z3A3Z2E5TzdZbWFzUXBpT0pXMWhHcUxFMGdCNTFkQ0czTlZSY19MbzJmWk5fOS1nek1XaHFKRDlXcWJPQmdiZU80X2dlVnJ2ZlNaNFpFR0FEQlNfSUF0NWpaUUg3VzNERzR3aWN4WmRuc2c2eVF4bUhjUUxUVGNtS0o2SjhVS0JZd3J6R0JsT2p2VlpQNA?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Source: [EU-Startups](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzR
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
-
----
-
-### [A New Chapter in Type 2 Diabetes Care - Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Making Sense of Diabetes](https://news.google.com/rss/articles/CBMifkFVX3lxTE1UY2RhTHIzYzFjYXB2VDRVZWh1c0NDSDdjSE1DWF9aUC0tOUpfVVhlODFrOHAxZjM0WE1peFZLbG9oT3pLajgtV0toQWVXWU9DUVFGVEphU25sdWNuNUZ5Vy1aZjQ2TzlBeTZMZVdQeDc5ekRUanZnV2diSzFSZw?oc=5)
-
----
-
-### [Years of Uncontrolled Type 1 Diabetes Leave British Woman in Her 30s With End-Stage Kidney Failure](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVFVT2V0QWFFSVVOam5SOHlMZlNFdFNQV2VDY0g1Rm5kVC1RN3BWLWVCUVV3VTRQNm9mdGg0YmVaa1RWZkduNWM4T19MbkR2U0JUakhDMkdmcGxhX2RHWnVXdldkcjRvRndFZHdGTTA0R0w5TTlGTjhVNHhSSXdIT3lfM2dXMzJmbkE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVFVT2V0QWFFSVVOam5SOHlMZlNFdFNQV2VDY0g1Rm5kVC1RN3BWLWVCUVV3VTRQNm9mdGg0YmVaa1RWZkduNWM4T19MbkR2U0JUakhDMkdmcGxhX2RHWnVXdldkcjRvRndFZHdGTTA0R0w5TTlGTjhVNHhSSXdIT3lfM2dXMzJmbkE?oc=5)
-
----
-
-### [Clinical Trial Finds Topical CBD Significantly Reduces Nerve Pain in Patients With Diabetes - The Marijuana Herald](https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGUway1PbmhmMXQyam1ua19KSXRieVFIQzZhN3ZrcG5LbW9ySndCTkdDbmJ3aFFsTWlWd0xPUVhBbFJacy1FZnFoLWctS0lQalJnX2Z1MlJERFFXYjE5dkVBdmZnRXJjV1Z5ZllvQUV5LTNnRVBTaWUya01xZmF0TGx1SmktSEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">nerve pain</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Marijuana Herald](https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGUway1PbmhmMXQyam1ua19KSXRieVFIQzZhN3ZrcG5LbW9ySndCTkdDbmJ3aFFsTWlWd0xPUVhBbFJacy1FZnFoLWctS0lQalJnX2Z1MlJERFFXYjE5dkVBdmZnRXJjV1Z5ZllvQUV5LTNnRVBTaWUya01xZmF0TGx1SmktSEE?oc=5)
 
 ---
 

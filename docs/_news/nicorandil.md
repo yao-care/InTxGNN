@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 
 ## Related News (50)
 
+### [Chest pain and shortness of breath at age 65 unexpectedly led to the discovery of a congenital ductus arteriosus.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWDBDdDBQUW1VZEZ4bVVNUVRjZ1JsbmNtSmU1QlNFZ0xLblF0Rk5uNzI4aEVqS1R6SXJtQVBFcV9JcXM1dE5kVzhIUi1yaDlWMnlsZnVIaEg0cDViUUJiSmwwaUF5UUlUblV4OUFicjhwVmpmSXl6MV8yT1JNN3NNMHhnRHZod3RmbGNmY0Q5X1hRZjAwei1zb1dITUtyMHF3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWDBDdDBQUW1VZEZ4bVVNUVRjZ1JsbmNtSmU1QlNFZ0xLblF0Rk5uNzI4aEVqS1R6SXJtQVBFcV9JcXM1dE5kVzhIUi1yaDlWMnlsZnVIaEg0cDViUUJiSmwwaUF5UUlUblV4OUFicjhwVmpmSXl6MV8yT1JNN3NNMHhnRHZod3RmbGNmY0Q5X1hRZjAwei1zb1dITUtyMHF3?oc=5)
+
+---
+
 ### [Substantial Hair Regrowth in Severe Alopecia Areata With Siddha Medicine: A Case Report on Integrative Dermatology](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
 
 2026-12-31 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -137,6 +147,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [BuzzFeed](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
+
+---
+
+### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">chest pain</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
----
-
-### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">angina</span> <span class="news-indication-tag">vasospastic angina</span>
-
-<span class="news-basis">Link: “angina” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
-
----
-
-### [Vitamin D in winter: Why sun through a window won't help - The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
-
-2026-12-20 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Weather Channel](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW8tX19rV2V1MzVJc0t1eVFCSDFUemJmVS1CNmJmdksyczdXNlBJLWtkSWJJY0FDTS13RXVNNzBabHV2RFpJcmt2Tmp5M2VNYms2QWRmVVhsOXNXd045NWdDUE14eHBINWwwOUVQQ0ZuY1E5bGU5QjRZcjB0ZVlkN3EzeDRZMUlTVVhTbUNPcHo5WHluaHpyYXBjRWlJSDd5al9ZMjJHeDA3UjUxYjRj?oc=5)
 
 ---
 

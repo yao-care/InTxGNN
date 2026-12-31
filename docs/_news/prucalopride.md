@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <li>amyloidosis (disease)</li>
 <li>strongyloidiasis</li>
 <li>HIV infectious disease</li>
-<li class="indication-matched">primary amyloidosis<span class="indication-tag">📰 AL amyloidosis</span></li>
+<li>primary amyloidosis</li>
 <li>acquired amyloid peripheral neuropathy</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (12)
 
 ### [Why we get constipation or diarrhoea when we travel and what to do about it - The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjJYYUZXYlZXTG1NS3l4dFk0UkFaclllVm51V2ZYeU9LdW5mYzNCMjNjWmxQZFhVOEphYkJKWUdTMWRab0x6Vmh0MVlKVkgwbWZLM1hhUG9RMUR0M3NkNWF1MHZtdmlkVjRvRjhlN1lBQkFCa04zNWZpZUVBcUtkUDRsNTN0VEJwYmJJTUk5LXRIelRxSlpQSjBxRkhLaDIxaWI3NWhaaUJ0VDQxeTVBZ0cxM0UtR1JVSHY4anNZRUJjM3RIdzZMeTdyclViY2FVd1HSAdgBQVVfeXFMUEt6NnhhQjdrYnhvSk52eGx0N01USWJ0aU9wRGROTHBIX0pYdks5ZjlEV1N5RzJaQnZ1Xy1aM2N0eDlzTklkT1ZvTU5XWkhoaWRkVzB1eFNGWUdidTlCTE5jekhmVXRXX2NMbldGMWl6QklxbVZZOXhhdkpseW45MFZWRHlFU1lNYUpaR1NsQzRZZ3FvdWVuMTRzZ09SOThqR2xpcV82dUxxTHdJblpzZDZ5UG9VRHozWXQtTGRLeHlXalJPUUdPTTlaWFVweG5NcWF6dS1TZmF3?oc=5)
 
@@ -161,26 +161,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3Qz
 <span class="news-basis">Link: “constipation” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
-
----
-
-### [Potential new option to treat AL amyloidosis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oNWZ2dDJ1emVET212cjlTWWtLdndPNS1IV3M3dDcxU3NRZ2pJb25IcFR1T0ZGdVRhM05zMFphTURjVkFpWVpyb0RxUm44XzQxbDM1ajlicTQ2WnlX?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AL amyloidosis</span>
-
-<span class="news-basis">Link: “AL amyloidosis” → predicted indication “primary amyloidosis” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oNWZ2dDJ1emVET212cjlTWWtLdndPNS1IV3M3dDcxU3NRZ2pJb25IcFR1T0ZGdVRhM05zMFphTURjVkFpWVpyb0RxUm44XzQxbDM1ajlicTQ2WnlX?oc=5)
-
----
-
-### [New immunotherapy may expand treatment options for AL amyloidosis - Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnlWSzBlcE5xSk9aR3BTYldkWHJNcGlIdW1MYmREbFpCUXhBcFJVOUd6QTcwZm8wNWdLNTFGdjY5ZzlzSnFSTGRoOEcwbkl2MlM2UVhvTjVWckR6cW52YW9PR09XSXZmdjM2OTItaTdiYm15cXBpbFNjUUhsUkVwWXdYQWJsOWwyRGNSeHl5Tk1OWjR6?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AL amyloidosis</span>
-
-<span class="news-basis">Link: “AL amyloidosis” → predicted indication “primary amyloidosis” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnlWSzBlcE5xSk9aR3BTYldkWHJNcGlIdW1MYmREbFpCUXhBcFJVOUd6QTcwZm8wNWdLNTFGdjY5ZzlzSnFSTGRoOEcwbkl2MlM2UVhvTjVWckR6cW52YW9PR09XSXZmdjM2OTItaTdiYm15cXBpbFNjUUhsUkVwWXdYQWJsOWwyRGNSeHl5Tk1OWjR6?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 34 articles, 2 related drugs."
+description: "Health news about asthma. 35 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Adiposity and Metabolic Indicators Linked to Adult Asthma](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
+
+2026-12-31
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
+
+---
 
 ### [Antiviral Response Linked to Milder Asthma Attacks in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaSENuWTZ6a2dRUDVvZmctWGVQY3JEamNMa1JIQWMxMGtjTmNGYjBQNjZmWk9qdEtSOTMtc0RvcFFVQ0ZZVWw3WFJ6ZkJCdWh5QVB5S0FEUWhjNkhqY1MzeXB1MEI0ZHNEOUtmdW15NFB2T2k4NFpjX2dhTkJfWDFCSjdvT09LeDJzbVJQQXhnWm9GTkVpclJINjJLV0V1SjhIUUk?oc=5)
 

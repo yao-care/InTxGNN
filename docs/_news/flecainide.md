@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [Eye stroke explained: Ophthalmologist reveals why ignoring sudden blurriness could cost your sight](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1hKTXl0TzNTcWhRdWJ2MVBjXzBqdnFLdHBLcEY4Zm5talo2V1FDeTFqQnhUbWx0RWNMY19udENGcng2WWdJRTl2VDdyblhZbHMzSlo3bGE0OHRWVlA5dzNrNnd2WkM3My1DQjY0ZEZHQ0l2R3RoRERZTGdkY2laS1BvSWwzaUwyeUNrRVRaSkFKS1ZFVm5ZM1B4cFM1SGFwZ1lFZmFjZVZqaUxVREJsdnp5MzZaclVmMFphLVFLcDZ0T19rWnB3dVRIS2N5aXVw0gHWAUFVX3lxTFBuQ2E2MXFSZzkwVDdMZk14eVpIbFNQUm95b1Njamt0WUpqVjRoQ2V5M2g0VkpoSmx6S0cwUXVuUFZ6UzQyWVlNaFZ3RVl0cHlwSzMySTMxcksyQXZKZVFhc2tTdnRPQVZ4ZjVyZG5qWF9RTWxrcUU1WDhLMm40X29pcmhnblE1dzBGU2lKcGUxR1FyZlVjRHdsay1aQTh0Z0h1MWhwMkdnVXQzdjFfQlMzZW5yQ3doX3I2UmpXczM2QWxua0NZcktKaHY2UjlTWUdWSllNalE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [India.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1hKTXl0TzNTcWhRdWJ2MVBjXzBqdnFLdHBLcEY4Zm5talo2V1FDeTFqQnhUbWx0RWNMY19udENGcng2WWdJRTl2VDdyblhZbHMzSlo3bGE0OHRWVlA5dzNrNnd2WkM3My1DQjY0ZEZHQ0l2R3RoRERZTGdkY2laS1BvSWwzaUwyeUNrRVRaSkFKS1ZFVm5ZM1B4cFM1SGFwZ1lFZmFjZVZqaUxVREJsdnp5MzZaclVmMFphLVFLcDZ0T19rWnB3dVRIS2N5aXVw0gHWAUFVX3lxTFBuQ2E2MXFSZzkwVDdMZk14eVpIbFNQUm95b1Njamt0WUpqVjRoQ2V5M2g0VkpoSmx6S0cwUXVuUFZ6UzQyWVlNaFZ3RVl0cHlwSzMySTMxcksyQXZKZVFhc2tTdnRPQVZ4ZjVyZG5qWF9RTWxrcUU1WDhLMm40X29pcmhnblE1dzBGU2lKcGUxR1FyZlVjRHdsay1aQTh0Z0h1MWhwMkdnVXQzdjFfQlMzZW5yQ3doX3I2UmpXczM2QWxua0NZcktKaHY2UjlTWUdWSllNalE?oc=5)
+
+---
+
 ### [Stroke can affect seemingly healthy people and children too: Warning signs you should never ignore](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWRCbG1TNk1TZXJkYXR3bW1tYUp0ZlFRTHF5ZzNxQVp2QjNXZEFyR2puMUpXa2pUNkdjdWwzczBRcmk1UTdZMVdPR2xUdmZCWGRGMXB6ekpVcjJ1V1Y0S3dXUHI2bFU2UTFaN2xoQzUzZUZFLXM0cXJqQW1mdkUwYXZiaDZZNE1YbGo2am1kMFAybGdPWWgxQWxWNEpieFJhaWZ1V0pzeTJaQk9taUpOTEhBS2xLRVB5U1VYeGhiVE5jX1ZFV3ZpRFpOQUl6R1ZvRVFaNjBHZXRSN25RWl9zQdIB6AFBVV95cUxQYjZPZ05NUGh0aDlfRWFmYWc3TVg4R1E3UFlvV3NoNEZsTVc4QmNLNmVJV1piTk16QVhZcDVieWpBZHlaa3RlNy1QUnAyVlVjOW9xTnB4NU43QmNYeUxPM2YxTGxSQTN4bDVpWGtOS01OeE5GNFNiZzNadEt3WmwxX0pseWNQZHpWMzh2VHFOZGhpRUFESVhfTjR2Z3lMQ053ZDZqbE9Cb2RwMVNLVzF6U1pDajVmTWdES0lINk5UTWxhVnR4YzBMWjRnQ2tTNHBLLWxxa3BKVm1OU1poRVZhVnZqT1Z4UDA1?oc=5)
 
 2026-12-31 <span class="news-indication-tag">stroke</span>
@@ -60,6 +70,16 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWR
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSUpnT0RVVENUa0FId1lhMWhraHR2WkEwYXRWS2NuUGlUSEV0RmpYdzhRX0hlTVhraV9hY0wwQ1oyNFRKN3ZvZkRjOWhZd2tRMmZWYjFPbVVZSEVkUWxnTUFXdUFCOWJGSHNLNC14Ykg3ZEdENldsV2IyQzM1dlNiNzNxWXlNVTZUNGRXSTBza09nTk93NFZmRTdoNjhvRFpONUJodEp3enBFR0tGWGNVR2NRaldiODZpYWFhZFNKWVlSM0tkaFE5T0xRWDRtMTBvVzNZQUxCdjg5YnZqQWpvS0k3bmJrTUlYeEpZVXFONFVsdWs?oc=5)
+
+---
+
+### [Multifocal Ischemic Stroke and an Aortic Valve Lesion With Negative Blood Cultures: Infective or Sterile?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
 
 ---
 
@@ -160,6 +180,16 @@ Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95c
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDl5ZEpjVFo5dFpNV0pYaWhLWTdoRVZ6RThJQldDZFFmZmlEaF9EMDB5bWM4MTJjM1lVSmFKcHB0VERxVkp1VHdHZUNkcWdtc2JuUEdjZzBGVDRmVEN6NGFZdkd2cHZWTWlQU084ODFfd3VkZ2Y0RjJYZDdpbHhMaDRLYzlNYXNGU29QTkJTMWVJRXpLalJtNkpGV2R3bnRtaE5SdEEyVVFmSy1fREQtMVdQSlNjc1h5WEpQeG5VbTljWjg?oc=5)
+
+---
+
+### [Male patient with stroke symptoms and possible shunt infection, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTN2YzBuUFJjUUIteUxBRUpyeXBxdV9mUzNNMDZmRHFsOTZ0S1FnQWp0elFhcnQ2c2ZyTnEyNzlkUzBKZmFNQjRuWTYxVElia3k3Tkc3R3ZkNjJ1czBtREVTeldPbDFWbVpFVTNJNGMzTm9Nd0NVM2lDTlVkcFhSazFkbjlsSV9ibm1TOFh3dTNJU2k2dnplcTQyeVc1SHhmbnFSbERZakQtQVFhMkY0SXkwQXM1c09XbS04bWgzU0lnYTEzQ3R5Q21jbG5ac3g0eWt4LXhfRTVQdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTN2YzBuUFJjUUIteUxBRUpyeXBxdV9mUzNNMDZmRHFsOTZ0S1FnQWp0elFhcnQ2c2ZyTnEyNzlkUzBKZmFNQjRuWTYxVElia3k3Tkc3R3ZkNjJ1czBtREVTeldPbDFWbVpFVTNJNGMzTm9Nd0NVM2lDTlVkcFhSazFkbjlsSV9ibm1TOFh3dTNJU2k2dnplcTQyeVc1SHhmbnFSbERZakQtQVFhMkY0SXkwQXM1c09XbS04bWgzU0lnYTEzQ3R5Q21jbG5ac3g0eWt4LXhfRTVQdw?oc=5)
 
 ---
 
@@ -295,9 +325,9 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC
 
 ### [Scientists find a surprisingly effective way to reduce irregular heartbeats - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">atrial fibrillation</span>
+2026-12-25 <span class="news-indication-tag">irregular heartbeat</span>
 
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
 
@@ -510,36 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNK
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
-
----
-
-### [US researchers revive dormant spinal circuits in 47 paralyzed volunteers](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
-
-2026-12-22 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
-
----
-
-### [Implanted stimulator helps 47 people with paralysis move again](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXAwX3g0Nm56RWZmV2FVTmN4UGhRTEFUZURmUGlSSHpNbnhoTWVLWWJvR0JlMnhOWDlsMjFYV3pCQVU4MURTNDJvNFo5WVdSajhHVzdSS1hKdm83MWxJbzJhTm0zN0tVQ0dRLTBiNm5MZzg3aVc3VmlCLU45WnRZRExxQnBKOHBqaFdVOFdUMG9BY19BQkRScUZDSnhEc2MtRDNvRjdUZzBFaHl1THc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [NewsBytes](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXAwX3g0Nm56RWZmV2FVTmN4UGhRTEFUZURmUGlSSHpNbnhoTWVLWWJvR0JlMnhOWDlsMjFYV3pCQVU4MURTNDJvNFo5WVdSajhHVzdSS1hKdm83MWxJbzJhTm0zN0tVQ0dRLTBiNm5MZzg3aVc3VmlCLU45WnRZRExxQnBKOHBqaFdVOFdUMG9BY19BQkRScUZDSnhEc2MtRDNvRjdUZzBFaHl1THc?oc=5)
-
----
-
-### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
 
 ---
 

@@ -37,6 +37,66 @@ This page combines the AI-predicted indications for Emtricitabine with the lates
 
 ## Related News (50)
 
+### [Elton John: Against HIV/Aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [IOL](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+---
+
+### [How the world's longest-running AIDS study went from heartbreaking to hopeful | The Hawk Eye - Burlington, Iowa - Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+---
+
+### [Kenya’s race to end AIDS is leaving women and girls at risk - Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+---
+
+### [First Lady Calls For Equitable Access To HIV/AIDS Treatment - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
 2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -84,16 +144,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZW
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
-
----
-
-### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
-
-2026-12-25 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
 ---
 
@@ -484,56 +534,6 @@ Source: [www.thereportingtimes.com](https://news.google.com/rss/articles/CBMinAF
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Press Trust of India](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHBMa1VLODlYaHFKTUJyb0dhWDhSVVNld2VqOXNBaVc5aXR5OVZGaWhOYmJCTGsyRFNrZDRfQV9sc1gtLVgwemFFTjJWRDF4RndJX1VKR0V0Z0lvdlg5bk11bDRlbmNFbEpfYVdFNk91OVlwblJfT3poeW96NzNIR2o0b2xEaXJjVHczWFlqZUUtQ19nT0xEOWctOFlvdWRQTnpCYXFLZktpaGF5ZDBTNXRwb2lIWmtvc1F0eFV3UkFIdm9sdG1j?oc=5)
-
----
-
-### [[HIV Glasgow 2026] TheBodyPro | Weekly pills? Annual injections? Roy Gulick, M.D., reviews the HIV treatment pipeline - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTBiNTFHOEVvQjJTNDV0cWFydXpNRVhhMkNfNThITVZkRUVaeHpOQTVaWlBWNmRwX2tFbVVwczZzdjc0VWV2UnFPQmlTdDdRSjVfLTU3emJZQkFpWnRVUkJjTE5XVnN2N1V3TlQ0YTM4OFFvZmZGOGVLbjRBY1pLV3JFZVoyNUZEZDRfcmlHMjVLM2w1elBWdEpZVHh1bzZIMzRtQWc4T29iNzc0Z1ZHcGZMRzBLMDlGdG9iMG1sdldiaXRmMG0taklHLWFvYnhqb3NBTjlR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTBiNTFHOEVvQjJTNDV0cWFydXpNRVhhMkNfNThITVZkRUVaeHpOQTVaWlBWNmRwX2tFbVVwczZzdjc0VWV2UnFPQmlTdDdRSjVfLTU3emJZQkFpWnRVUkJjTE5XVnN2N1V3TlQ0YTM4OFFvZmZGOGVLbjRBY1pLV3JFZVoyNUZEZDRfcmlHMjVLM2w1elBWdEpZVHh1bzZIMzRtQWc4T29iNzc0Z1ZHcGZMRzBLMDlGdG9iMG1sdldiaXRmMG0taklHLWFvYnhqb3NBTjlR?oc=5)
-
----
-
-### [The Lancet | World AIDS Day 2026: ending preventable deaths from advanced HIV disease - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFIeTA5WWxlaHd6V1NhOXVIazZaVVkyNkJFSHVaNC1meEtMeWFwUDJjcF9lMmkwMmlfbFFXZjJnZVYyRXZoSzFTYXpENVFESWtMVXB3TDFsZmZmckRvTUhjVldIbDFoLWhRRjJ4WEFXcm93SHlsU1BqbnNjQnEwQkJMX2xNcHRTR05KSjE1Y0lxQkV6RjFEMS1fLXdvelBFeHRzVG5rT1g2QTQwUFVVeEc3WQ?oc=5)
-
----
-
-### [World AIDS Day: Health Minister J P Nadda highlights over 89% decline in AIDS-related deaths since 2010 - News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnbGsxUm5GQjUtR1FaWFF1b1ljbXJFRmxJM2NJcVRpOXlGZnZ5b1ZBbzk5ejUwbkN1ZUgxSWJIMmg2TWdMeDNXVlRtNWU2c1JicXRUV3RSemhPb3JCUXI1SEJFNDJ0U1VFVkgxQ0I0SnlicGxSOWRTQmVzRmhfanNoZkhXV1JFejU4Y09rYk9aTG5MRmtpQmV3emZ1WXJJUFlZajZTXzZSMjJqZ0tGeXdycmVTVkJSbTNmMTROa0k5a0dRZnc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnbGsxUm5GQjUtR1FaWFF1b1ljbXJFRmxJM2NJcVRpOXlGZnZ5b1ZBbzk5ejUwbkN1ZUgxSWJIMmg2TWdMeDNXVlRtNWU2c1JicXRUV3RSemhPb3JCUXI1SEJFNDJ0U1VFVkgxQ0I0SnlicGxSOWRTQmVzRmhfanNoZkhXV1JFejU4Y09rYk9aTG5MRmtpQmV3emZ1WXJJUFlZajZTXzZSMjJqZ0tGeXdycmVTVkJSbTNmMTROa0k5a0dRZnc?oc=5)
-
----
-
-### [Know Your Status: Why Early, Accessible HIV Testing Is the Fastest Route to an AIDS-Free India - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
----
-
-### [Nagaland’s HIV prevalence remains high as Northeast records uneven progress against infections - Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
 
 ---
 

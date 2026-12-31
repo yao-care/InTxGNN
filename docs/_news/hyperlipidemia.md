@@ -3,7 +3,7 @@ layout: default
 title: "high cholesterol (hyperlipidemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high cholesterol (hyperlipidemia). 10 articles, 1 related drugs."
+description: "Health news about high cholesterol (hyperlipidemia). 9 articles, 1 related drugs."
 permalink: /news/hyperlipidemia/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about high cholesterol (hyperlipidemia)?">
-<strong>high cholesterol (hyperlipidemia)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>high cholesterol (hyperlipidemia)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “high cholesterol” an
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Healthy lifestyle but worrying LDL? Cardiac surgeon explains 6 reasons why - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
 
@@ -101,14 +101,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUFSSUt
 2026-12-07
 
 Source: [First India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHpCUE8wUDh6cG1kSy1zX2VZeHpOU19semJOaW5jVEdtTW9vWW84ZGtQNEYzOHNoR2VGT284dVo0ZVVYSDc3SFBrcFNET3JBWTJtWjNvM0I3UktWSkNyMU9RaV9lY0piUXdLZ3JveGo0cWpVa1k0WS1VU2IxZFBNU2EwcFlVWm5qME9IT0Fhcl9RT3NiYldtNzlCTVVjcWdsNkV4OHA3VWdJN1gwM3dNS1pHQ0l1WlRwWUg0a1dXdkNLOXUtNU9WZ3hWWi1KUGtaQ3h5R2RjOGVrMldWdVdFWHJ2RzM?oc=5)
-
----
-
-### [High cholesterol six leg warning signs you should never ignore](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYjRHaGdCOUo1cG9xWGx3RmQ0NFpoMy05VUhMakxaMk5mNTRaRWEtb1VCS3ZTUFZkRndtSnlqRldyRXBMVG5lemVvSzJtRDNOaDc2aENiY1ZxanUyVVRtcW9DejJGUDR4OWZFeXpCVGNxUE8xZDlMNUJISVM2NkNkMWRWd2s?oc=5)
-
-2026-12-01
-
-Source: [Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYjRHaGdCOUo1cG9xWGx3RmQ0NFpoMy05VUhMakxaMk5mNTRaRWEtb1VCS3ZTUFZkRndtSnlqRldyRXBMVG5lemVvSzJtRDNOaDc2aENiY1ZxanUyVVRtcW9DejJGUDR4OWZFeXpCVGNxUE8xZDlMNUJISVM2NkNkMWRWd2s?oc=5)
 
 ---
 

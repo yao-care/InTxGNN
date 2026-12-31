@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "influenza News"
+title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about influenza. 22 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 22 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# influenza News
+# seasonal flu (influenza) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about influenza?">
-<strong>influenza</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
+<strong>seasonal flu (influenza)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “influenza” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “seasonal flu” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “influenza” and lists
 </div>
 
 ## Related News (22)
+
+### [Italy's Perijove Covid variant more frequent than seasonal flu, data show](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5)
+
+2026-12-31
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5)
+
+---
 
 ### [Proactively prevent seasonal influenza – protect your health, your family, and your community.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmZYX3VnY2xkVVFwS2MwZEdEV3dmSzJjTFBUeDJxSFJlRk9ldkt0UXJSQUttUkw4U1BicDZaYkNfT2ZIeEJYdFJLR04zMnBfbW9ocGlLVTdUT2duZ0FIZlRtdnlfVC1NRHFLSk1jeDBkU0RhZ09ySjVobjlhdS02TnFVOWNBWW56cGFBZHBCMllqd2xLLTdzeE94SzJhMHAzRHR5V09aWms1QQ?oc=5)
 
@@ -197,14 +205,6 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 2026-12-09
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY3Q1V0daOTJfU1hqZUdrOWozUllDRnlpWGRCUDByRUszS3BwOHBld1F0ZTRENmNPNExSNXFLdHRlZjF2bF9fTEkxaUJqUzVIcEE4c0VGN2tSRk9PU2VjUVJ3N1FCaTJVc1RwMGFsc2thTUdQY01iTVZvZ0MxUEhLdXdpRGFaVFFsSmlTWDNjQ1pDZlJJR1JBdkI4MWdrLUlSNWxKYXZXdFhJZEZrclZfUllGUHViMWFwTWNVc1hDa1JHcmg0dmViaEdFc0ZWRFlFS1dYOHllWFJ5UXZYYnVj?oc=5)
-
----
-
-### [In-hospital influenza shot decreases risk of death in those with heart attacks](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
-
-2026-12-01
-
-Source: [Substack](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXV5TjU4cGYwY3ZCZXgwTjNXRWJDVk5mMkRLRmFzbWpidkxhNlVWeEhVSHVJY0dRbjNiZkt6OGdRSVh4NDBQNkZXdnNERnNZVGVPWWVnQkRDMTdva1BYYXNPZ0hoYV81d0V5UDRwVjUxWWFVMXdtUUJlVndfa2twQjRB?oc=5)
 
 ---
 

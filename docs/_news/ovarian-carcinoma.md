@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer (ovarian carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer (ovarian carcinoma). 29 articles, 1 related drugs."
+description: "Health news about ovarian cancer (ovarian carcinoma). 28 articles, 1 related drugs."
 permalink: /news/ovarian-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ovarian cancer (ovarian carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer (ovarian carcinoma)?">
-<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>ovarian cancer (ovarian carcinoma)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 
@@ -253,14 +253,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Hek9KdmFQdH
 2026-12-04
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTlOTEtVTlo5VTBIdEF6eFJtUXJVelZKdWdXNTluU2l2QURjRkpYd1V4a0VoTlJPbUUzSjNTcXVpczBPa1lkSk1LU3JuSFZrSW5rSzQ2c0RtVTJueG1raVdrV0RPdVg0NFpXUjNKT0VGMG90T0NGdFktRGU5eEtqQlJLcGtqa0UwV2FNN0RYckhSX2oxOU9GZnVQQU9vNlI3YlN6THpkRVNVeko0VTMzVFdRSEZULXUxUWh3bUxBWWtlMFJ5MVdtYzRnbmtmZ2NyMHRoMU5YMA?oc=5)
-
----
-
-### [AI Model Reads Tumor Slides to Predict Ovarian Cancer Drug Response - Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
-
-2026-12-01
-
-Source: [Gadget Review](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXhraGd0Z2RNXzlQSU5ZR2ZvcTRvTjBFY3hPNWE5a3J6bzhpbEd0dVctUnFxTTFRV3NUd0JaZW9UQWFCZHV2dEhCRXlGbWNXekJfbk1IY1JiMnlqNnBSellfdDlfWG03T1FOSkZJTFpySWEtMEdibC1JWWU5OEM2Z1VaUXo0b1ltM3Mtek9tTnVpSVJBd25KNHFTWFk?oc=5)
 
 ---
 

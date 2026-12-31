@@ -49,6 +49,54 @@ This page brings together the latest health news about “aids” and lists the 
 
 ## Related News (50)
 
+### [Elton John: Against HIV/Aids](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+2026-12-31
+
+Source: [IOL](https://news.google.com/rss/articles/CBMic0FVX3lxTE5NekNhbjN4YkNuM0lXT0VBa3lXYno4U2Z2eTdQbnBlcllQSmtJV1ZFQjVLbE40SGFRVE1kamE1OUNiS21OSElCWTBrSHB6WV9MRGRZQ3o5LUVSd2JnVmhNSXhqUW1Bc1U3blN3azN5emw1ZU0?oc=5)
+
+---
+
+### [How the world's longest-running AIDS study went from heartbreaking to hopeful | The Hawk Eye - Burlington, Iowa - Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+2026-12-31
+
+Source: [Daily Gate City](https://news.google.com/rss/articles/CBMikAJBVV95cUxOejFLT09kOUlaa2U2d080ZjRFX1FMbnpNVmRGWTRrSlAtd0FOam1zQUpmaS1HOGV5RG5YZW9SVG42N1lUUnFPdkZIbFZnZE90Rk52VTF4QWVEWnNVVlYzcnp4anVoR2FrcTVIY3d6dmRzVTB4SGROcjVNaThqSTVJTjFvS3JwZjRVRUpxN21nRl9CRmo5TlVLalA3YnprTUl3Zi1FclotQlBibV9pWmhIV25ueW1nLWQ1dEZxLWxZU1luMkdOZnB5azc3Y2ZzM09EOUxQeVVORWM4cXBIRkp0TWFJLWxqd1JKazBlMnE1c1BNT280MWFILW1BRVd0ZTNSWE5EamwyU1FFSHdzNnp3Zg?oc=5)
+
+---
+
+### [Kenya’s race to end AIDS is leaving women and girls at risk - Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+2026-12-31
+
+Source: [Talk Africa](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHkwblA5c01HbEN1LXozamluN200WnFNb1JTRkRicUR2U3VYRUtoQW9xcHBsS3duQzQ4Z2VrZU5lek1GNVRXelZQWEY0MDBPZFFCOFNYZlN0azc0Y2R5QXBhb3ctSkg3V0dpeGNYOUJmMW1KNmRCdTNmRC1WSWpVR1FMaHowVjV2S3JGZ2x3blMwdw?oc=5)
+
+---
+
+### [First Lady Calls For Equitable Access To HIV/AIDS Treatment - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+2026-12-31
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOVBwcEZQZjNtaHhYcXBkVkZxdWhLa0N0TjktdzNwblpfTXFELUdWR1NKaGVBMkpNRVppUnBEcW9qWmtzVUZfc1pDWFphOHJ0aHJJTjlJcFF1WXE5RThCZ2lPbFJ4cHNOTi1xVHJiaXQ0ck1fYkZvOEZKUkZRdmFlWVplNExrdjhOc3c?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-31
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+2026-12-31
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
+
+---
+
 ### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
 
 2026-12-30
@@ -86,14 +134,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZW
 2026-12-28
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUNNSDNrXzhkWGs2YUdDQjJrZmFxZmNHenpwX0drT1JqV0ZJWkhSbm5wVHVxTWNWV0JURTJEV2FEZWh6VVQyaTZsTkRlSXZZaDRFMEFsSElWRHBpRHRMVjg1RGFGNmotdmF3VkROUlh4OFdfVjJoblY0Nk1LSGw2Si1TWUc3SVlHRFk5OUhWdmpybnktb3pBMmIxQlg5dDlHaHluY1VzT1lwQklqYVHSAbIBQVVfeXFMTmZ6S09DSllDUjFLdVdoMzQwQ2lUSHZGYno4NWQ1a1FMY3hQUm04LW5QNWdzNkJha3pycjB2VnVjOUpvbVBxcGkzeXl2Z3dUYzFjLTl5dmZpVm9zdW5qSnRjZlZ0TU5NZkV4Q2dhWHByeDRBMEJ1b1pqWkhVV0FEUmZ2WjltTmphdTdtUkJ0NDNCdExZY0RyY1B3Y1lxOVh5OWR3cXpNai1rX2puU0pWNUltZw?oc=5)
-
----
-
-### [How Sokoto State Is Fighting To Curb The Spread Of HIV/AIDS - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
-
-2026-12-25
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZ3T1FoN043SnZGUzhJT3Ffb0stSVR6VFpQSUVLMDY4SHAxbEJpdVk3Mkt2S1lBRTJESWdfQklIQS1QNFZGaDVTRERsbzRRa0pBV3FzT1pfM1U0Qkx1cVZtekVFc3c0YnF3N1lRbjlOVDlpOTAxU01abDR2NHRJNEtwZDc3SlVXNUE?oc=5)
 
 ---
 
@@ -406,46 +446,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 2026-12-05
 
 Source: [News On AIR](https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHBnbGsxUm5GQjUtR1FaWFF1b1ljbXJFRmxJM2NJcVRpOXlGZnZ5b1ZBbzk5ejUwbkN1ZUgxSWJIMmg2TWdMeDNXVlRtNWU2c1JicXRUV3RSemhPb3JCUXI1SEJFNDJ0U1VFVkgxQ0I0SnlicGxSOWRTQmVzRmhfanNoZkhXV1JFejU4Y09rYk9aTG5MRmtpQmV3emZ1WXJJUFlZajZTXzZSMjJqZ0tGeXdycmVTVkJSbTNmMTROa0k5a0dRZnc?oc=5)
-
----
-
-### [Know Your Status: Why Early, Accessible HIV Testing Is the Fastest Route to an AIDS-Free India - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
-2026-12-05
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
----
-
-### [Nagaland’s HIV prevalence remains high as Northeast records uneven progress against infections - Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
-
-2026-12-05
-
-Source: [Nagaland Tribune](https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0psYVF4a055eVZCWkktRmF2enN6QTNHV2RYZ2NUUGxQYU9Ocm9fQmFuUmlBMG9RTGx3YjRkb2JKbTZ6aERLcUF6VlVrbzNEdHc0WmxUQ0RmNTVraEZaNXA1V2xGMWVwVXU0SF9saDl3UVk4QUNVanJoQVY5TEl6Tm1PR2QtX2dUUmtsdm1xLTUySFNWMkFodnpaMGt2TDFfNHVGczJ3aU9mUVFncUhTdFVTNlBESHlEMEkzWlVB?oc=5)
-
----
-
-### [JIAS viewpoint for World AIDS Day | The end of AIDS exceptionalism: What must survive? - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
-2026-12-05
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJybXhiTHdPdE1xQlJBRVFMZ2ZmcUVRTzh2V3NWTXd5Y29TLU82SzQyaGt4bXlyeU5fVWp6UnZZSzJTWkVWU0c5UkZ6N3JFN1ktYnpNNkNJQW5ka3JRbTNsNm10NnlidWQwOHkxcDRGV25JTlVhbGdrT2RFVUFPOTBsZURXSHlqamRldkpMdEJaMEtPb0YtUWxCZm5kVnhVQndxZGhXY203UFFpT0xTV2hEOA?oc=5)
-
----
-
-### [Doctor explains when one should get tested for HIV: Exposure risk, testing windows and diagnosis | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTk44S1NReGN4V1hRODlpcHlieThCbEhsRzF3T2pfbXZTT1V0Z0dtb1MxcHdvdEt4MFE5MkN2RUl1cFk5ZkNvQmVZXzgzeWQyRlE0bnA5ODgzNnNJOExRdlhzdi13cDVEaXZLVGs1eGYxTmtMOVhZSEEySXVYbjYyN2dzNm43MlhJZzNfV2JqTGE4ckU5M0t2Z1RlRVZzWTJMLTRrVlQzZHBiVXl2ZWhwM2N2akZrV2xfS0ZIVmswVlhRQ1dWa005UVJzcUQ1eUdDbzV5dGtvRU1EX0NJU1NnTjVJcGdMUTFEUnI2ejJqT09vN3BaWGfSAfsBQVVfeXFMTUhnS0VnTzNrVHBIMkhSZG9NUlVkQ0xMaVJUZDRHZGlyVFlqS0QxbGExcDhwLUdMcXN6Ti1QZ2NwWGZOV0JpNVI4ZERybFB3SU01dUd1MGY0a2FQRGZURG16TE1OVVRSUmVkaUlMSGFUM1pPLXRUZVFORmwzS3NTQnNkdVQwaEh3M0dscHo1cDJKelJsWDh5eDVYNTVSTUo2SGlLSXVib3J1Zllsd1BLX2d3eDgyX0JZYzFEX2k0X3UxbnhOOU16Y1VVS0tXbnk3UXgwbEF2OGx4dXdoS011cERQdGppaVMyeEY0ckJPZm5YelFEdGpKaFk1RDg?oc=5)
-
-2026-12-05
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTk44S1NReGN4V1hRODlpcHlieThCbEhsRzF3T2pfbXZTT1V0Z0dtb1MxcHdvdEt4MFE5MkN2RUl1cFk5ZkNvQmVZXzgzeWQyRlE0bnA5ODgzNnNJOExRdlhzdi13cDVEaXZLVGs1eGYxTmtMOVhZSEEySXVYbjYyN2dzNm43MlhJZzNfV2JqTGE4ckU5M0t2Z1RlRVZzWTJMLTRrVlQzZHBiVXl2ZWhwM2N2akZrV2xfS0ZIVmswVlhRQ1dWa005UVJzcUQ1eUdDbzV5dGtvRU1EX0NJU1NnTjVJcGdMUTFEUnI2ejJqT09vN3BaWGfSAfsBQVVfeXFMTUhnS0VnTzNrVHBIMkhSZG9NUlVkQ0xMaVJUZDRHZGlyVFlqS0QxbGExcDhwLUdMcXN6Ti1QZ2NwWGZOV0JpNVI4ZERybFB3SU01dUd1MGY0a2FQRGZURG16TE1OVVRSUmVkaUlMSGFUM1pPLXRUZVFORmwzS3NTQnNkdVQwaEh3M0dscHo1cDJKelJsWDh5eDVYNTVSTUo2SGlLSXVib3J1Zllsd1BLX2d3eDgyX0JZYzFEX2k0X3UxbnhOOU16Y1VVS0tXbnk3UXgwbEF2OGx4dXdoS011cERQdGppaVMyeEY0ckJPZm5YelFEdGpKaFk1RDg?oc=5)
-
----
-
-### [Four Nagaland districts achieve ‘SURAKSHIT’ status - Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
-
-2026-12-04
-
-Source: [Nagaland Post](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWGF5WURjVXB5WThuSnpwQzhHWHJLYjk0bG5uTXhxcVQ1eDRKeVFBRTBodi1xUWxTUDRWdVNUWnlFdm5VeEx5bllvZUNycUVjTWN2Q19rMFkxN3FRNGtKS3V6NGpqY080NExmOGRCREFyUlNRNFg0ZjR6dUV4OGM?oc=5)
 
 ---
 

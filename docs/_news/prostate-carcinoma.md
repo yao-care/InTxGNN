@@ -3,7 +3,7 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 34 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 32 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (34)
+## Related News (32)
 
 ### [A Case of Prostate Cancer Metastatic to the Penis in a 68-Year-Old Man](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
 
@@ -285,22 +285,6 @@ Source: [TheLandOnline](https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmt
 2026-12-02
 
 Source: [Healthcare Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWt2NGYzem5UV0Y2NDYwdUc0Vll0NXh3aWNyb2RuYW55ZGMxclViM25LVFpVVTVCWHYzdHdEVmNyRmI5WU1fSWZGR1ZqVG9PdnhQdm5IZFNxdHVHSXplNGI4N2NxeWNsNGdicUMwY1MyTS1rUUZNbklWeGhJb0dDYU9JTTVaU3lTVWUyLW1ZNU1VdE0?oc=5)
-
----
-
-### [High-Grade B-cell Lymphoma Presenting as Cholestatic Liver Injury in a Patient With Presumed Metastatic Prostate Cancer](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
-
-2026-12-01
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOR293QWMzcVJfckxXM3NuUGFMUnlZWmNVVUZ1T2ZqMmhWMmVFVHUwamhPa3ZIaG0zTkdsd0s3NDBUenZfYTVGdWdIdEdMemNHakJIdHZYT3dyUTVWWnlvWDQ3NlBlcUJ4eU44bnF4cV9tSzI2NmRKNEF1bk54SGlDMHpKaHNHbHFSRXo5MGw3dHVzVm83amluRHMtdkN4a0Y5OHZzdXU0RXl3WXZxaWxnZVJVa0MxTDhJeDh4SVpDOV9oaWJwbVFTMlNmdjdKTzM2ZFdYYnVWd0RiYnJrZnM1dGdUQVN2ZkN3M3pZUnpmbw?oc=5)
-
----
-
-### [Frequent night-time urination in men: When could it signal an underlying prostate problem? - The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
-
-2026-12-01
-
-Source: [The Week](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckxuNE1sMlR4T1Q4M2VZalg1d1dQbHBuZWF3Ymw5UFFjdnZyWDFqcXN3UjB0ZE1uemZYRnFQR0cwYmxrTnFLR0cwY1h1Q2g0R1F4NS1uaXpFWDkxS0NCYnpLRm1fZ0xNUmhaRWFyN3RYNFg0emFGc2Ftak5wZDJTb05mSzBrLU1wTjM3RmpQejJYLVBIS3RjLUJkM2pvZUxWVWV6WkV5OUtYZnZKdnYxMVlRN1RCMVNVRVVIamJIMV9QX25HUlhVcU85NEUzRWtPWG11am1n0gHbAUFVX3lxTFBlVjA4aV9jNS1KMUQ0Z3huR3czQkt2dTd0ZnF2VDJiWHV6bDlZS1E5UHV6QzY0N0hzako2Y2l4S3RIdzJESDFsazYyNllmOWcxQXB1MUZNZnlLSFJQLVppSXN6clNvWUJpblB4WTN3VmRoN2dNVVJ2bzlTSWFwcFdtbWdMTDRuVlVRS0dGRTQzZU5BQ0Y3WjRMV0o1aXJrNzRKendMZTd5emRXUC1aMFI0WDNQTHVyRGxScjdYN2R3RVM4WjJmbXp1MDlsYVhHVHJpZzdWc1dmR1RzQQ?oc=5)
 
 ---
 

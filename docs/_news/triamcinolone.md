@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Triamcinolone. 8 predicted indications."
 permalink: /news/triamcinolone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Triamcinolone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Triamcinolone?">
-<strong>Triamcinolone</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Triamcinolone</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Triamcinolone with the lates
 <p><a href="{{ '/drugs/triamcinolone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Adrenal insufficiency due to painkiller abuse.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsN1V2M1VVcjc3SUVObTZlY2xuMzl0ZHJyQkNXVWJ2RmtoN0pLWnVvejFyNk1jMW8tQ3VEUzhPS2pBVUJNUTlXSXJEQ183dzlzTlRKZWpxNVpWcVY0SExGWDVBd2ZCN0xkeVdNMFJUSDBrVWdLcjc1d2d4WlJxQTA?oc=5)
 
@@ -89,16 +89,6 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cU
 <span class="news-basis">Link: “adrenal insufficiency” → original (approved) indication</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
-
----
-
-### [The Addison's Disease Market Is Projected to Grow to $3.53 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Addison's disease</span>
-
-<span class="news-basis">Link: “Addison's disease” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
 
 ---
 

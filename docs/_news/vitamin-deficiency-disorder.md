@@ -3,9 +3,9 @@ layout: default
 title: "vitamin deficiency (vitamin deficiency disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin deficiency (vitamin deficiency disorder). 3 articles, 3 related drugs."
+description: "Health news about vitamin deficiency (vitamin deficiency disorder). 6 articles, 3 related drugs."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # vitamin deficiency (vitamin deficiency disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin deficiency (vitamin deficiency disorder)?">
-<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “vitamin deficiency” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [This Common Vitamin Deficiency Could Be Disrupting Your Sleep, New Study Suggests - Martha Stewart](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3d3VkZFSXNNOXhSV1EtUG5val8zenVDWWkydGdtZk1nNWx6VHgyaTg3ZDJwdlp4VlNjWTFCWUJOcjZCdlVTRXlSUTI2Q1MydHp2bnlMcktWX3BjcTh2RlNoeUpYZ0F3bFZzeUFKQmJ5RVN0dnJTTG02eVNpMWhINEdBTzdRQ3BreTNr?oc=5)
+
+2026-12-30
+
+Source: [Martha Stewart](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3d3VkZFSXNNOXhSV1EtUG5val8zenVDWWkydGdtZk1nNWx6VHgyaTg3ZDJwdlp4VlNjWTFCWUJOcjZCdlVTRXlSUTI2Q1MydHp2bnlMcktWX3BjcTh2RlNoeUpYZ0F3bFZzeUFKQmJ5RVN0dnJTTG02eVNpMWhINEdBTzdRQ3BreTNr?oc=5)
+
+---
+
+### [This Common Vitamin Deficiency Could Be Costing You 20 Minutes of Sleep a Night - Parade Magazine](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWlHbTd4YW9PVWpnMk5YaDFrUGZiWkVaMHEtYm5HQTN6bEg3djEtTDVjaDk1SVoxcHVmbm9MWjJZdlB4VGZaWXVPQ0xCeXJUS0JZOVBGZ2U2clBaYzJwc0JRQ0p0X3BwbG5SaERFWm4?oc=5)
+
+2026-12-29
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWlHbTd4YW9PVWpnMk5YaDFrUGZiWkVaMHEtYm5HQTN6bEg3djEtTDVjaDk1SVoxcHVmbm9MWjJZdlB4VGZaWXVPQ0xCeXJUS0JZOVBGZ2U2clBaYzJwc0JRQ0p0X3BwbG5SaERFWm4?oc=5)
+
+---
+
+### [Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+2026-12-28
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+---
 
 ### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
 

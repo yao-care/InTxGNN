@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+2026-12-31
+
+Source: [Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+---
+
 ### [Advanced Carcinoid Heart Disease With Extensive Hepatic Metastases](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3NtUU1Sc1FsYlB3V2xnQjd3cG5rOUQ5ZkRsc3ZkbHFrQnlDbVR6aFZOMnRESmNkNGQ0ZkVpeVhxNFhwQTdRUXFvcXdtNU9tNzNnU2lDZ3I3QV9MUmotYm92VDJOUGF2TXVhYmt1b3RFclM3b0RfUWQ0RWhObVAza3VlQWZEU1oxYjA3bkNRUjFzemc5UEwxT25CVlNtSEt2STdHbDRmXzU?oc=5)
 
 2026-12-30
@@ -45,14 +53,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3NtUU1Sc1
 2026-12-30
 
 Source: [Medical News Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVQN1A0a1JlYmNwdXlXa3Y2S2cxMEhxYzA0UUw4YWx2SERuSHBKYzFWMTNQendkeUs0clh5dTc5aDRQRm5pZWtwVUZyWjcwZlEtN09QaFBlOGozVVFzdmdiWXpaX1J3bklhb3B3Mm1GdU5OSVBYbHRDLVJoV2RONmtCc1BKbk11WXM1amo0aHI0RmFrRTRFOWI4QQ?oc=5)
-
----
-
-### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
-
-2026-12-30
-
-Source: [Resultsense](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
 
 ---
 

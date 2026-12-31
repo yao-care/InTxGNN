@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+---
+
+### [Scientists reveal why human heart can't heal itself | Heart's regenerative ability falls after birth | Inshorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGVTWWJuN1EwbnJxZ21mU2FselR2c1pnME1vM2JZUXdGeERLZGh2ekUxMk9aWWlBZTNoUC1Fdno2UXZ5M2E5VzhBRXRCNk5vUjJ1b0JoYnhxQXlkeEp5T0hpZE1Qa1Rfc1VYTWpxU2FQNmEtRVlRRUU2MEFoMjZ1c2ttc0JIUzdVbldFb1ZtODRxdzBrTGttZnNn0gGfAUFVX3lxTFBLT3pKUV9VYXplZ2ZuQ251Y21vWEJ0WHVFUENpTVVFcHZ2MFJaQU5EWVBhMlRBcXVqeUxrcFhlcXdIUmM4aWFqRmRmZG9kREttaVZjTks3a2pIenA3NHRUQjVtckMxSkEzdDc1RGJ5VFFYMGZYYnh2NHZwblhmaVRZUEhlUmZ0eUxGeGozTm1ESFRvdFRoWnYxSmZFcUMtOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGVTWWJuN1EwbnJxZ21mU2FselR2c1pnME1vM2JZUXdGeERLZGh2ekUxMk9aWWlBZTNoUC1Fdno2UXZ5M2E5VzhBRXRCNk5vUjJ1b0JoYnhxQXlkeEp5T0hpZE1Qa1Rfc1VYTWpxU2FQNmEtRVlRRUU2MEFoMjZ1c2ttc0JIUzdVbldFb1ZtODRxdzBrTGttZnNn0gGfAUFVX3lxTFBLT3pKUV9VYXplZ2ZuQ251Y21vWEJ0WHVFUENpTVVFcHZ2MFJaQU5EWVBhMlRBcXVqeUxrcFhlcXdIUmM4aWFqRmRmZG9kREttaVZjTks3a2pIenA3NHRUQjVtckMxSkEzdDc1RGJ5VFFYMGZYYnh2NHZwblhmaVRZUEhlUmZ0eUxGeGozTm1ESFRvdFRoWnYxSmZFcUMtOA?oc=5)
+
+---
+
 ### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
 
 2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -51,7 +71,7 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 
 ### [Oxford AI finds hidden heart inflammation in routine calcium scans](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpendac04xZXZXNXdWc3pWZ0pDa1JZN1VVYlp2UGJ6SXN0dUJKMmhHd25SWlpDM1VlVnFmM0REcXc5eGhtYk9HdUstR0ZKOW5meDNHaDlfOHdVWThlS3Z2NGVTbDIzcVozTWQ0QlhyTzd4TlItQnlyRzJuUENSUWdIS1pnb1VzR2ZfOFBZREs?oc=5)
 
-2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">cardiovascular</span>
+2026-12-30 <span class="news-indication-tag">heart attack</span>
 
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
@@ -516,26 +536,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa
 <span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
 
 Source: [mnews.sbs.co.kr](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUEwV3NrVzJQRXZHRmxQX0IyQkh0MEpGUXVBY09WZEwtNm9CRUFCUjlkN05OR0I1UEpGRzh4UW1BdWRVZEQ3S3JnS2l4TzdWY3JLRF9PR3VBeFBLbXE5ZF9EMEhqQnpFQjY2a0o0T0hHXzk4a0gtM3RIRjBmT245R3lrVFdrMXdlNnVVMHM5eF8wc25xQjRCS1V3Zw?oc=5)
-
----
-
-### [Doctors could predict heart attack and stroke risk up to 30 years earlier - Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
-
----
-
-### [Former Rennes footballer suffers cardiac arrest during training](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QOEhwS1VNRVBjcEhLZXQzV2pXam5rMzZlR0x5eG9Pb2s5emQ3YXZQQVJiV0xZRjNkVUhuWWpraE1QQVVjNW9hY091SkhhN3Y0bEFLdlQ3UDRRN3o2dlVnVw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [İdman.Biz](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QOEhwS1VNRVBjcEhLZXQzV2pXam5rMzZlR0x5eG9Pb2s5emQ3YXZQQVJiV0xZRjNkVUhuWWpraE1QQVVjNW9hY091SkhhN3Y0bEFLdlQ3UDRRN3o2dlVnVw?oc=5)
 
 ---
 

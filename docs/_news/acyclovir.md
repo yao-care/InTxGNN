@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (49)
+
+### [Guangzhou Xinhongda Trading Service Updates DailyMed Documentation for Gemachlich Zuhause Wart Remover](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dhQlZtMWI5ZWFaR21PZkZ1WGZjdVUtZEZHdXk2VzAtLTdpT0ZtMWdteS1Db0l3TmV6WjdsdVVnQzFvS25rZG41RnJXbTdqM0ozV1RURlpFTVhIbnVWRkZ1WWI1S2tyVU9KcWRhazQ1blJ2Wlg3aGNRdDJnbGZrOTUyeEg5WDJhUzh2REUxVWRjU3FocmVvUk9hcUJ5UnFuaWRsNi1XdGtDNWlGNVQxSUFFRExjRFFHQUdIQkxuY2xLdzU1UTB2SlZn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dhQlZtMWI5ZWFaR21PZkZ1WGZjdVUtZEZHdXk2VzAtLTdpT0ZtMWdteS1Db0l3TmV6WjdsdVVnQzFvS25rZG41RnJXbTdqM0ozV1RURlpFTVhIbnVWRkZ1WWI1S2tyVU9KcWRhazQ1blJ2Wlg3aGNRdDJnbGZrOTUyeEg5WDJhUzh2REUxVWRjU3FocmVvUk9hcUJ5UnFuaWRsNi1XdGtDNWlGNVQxSUFFRExjRFFHQUdIQkxuY2xLdzU1UTB2SlZn?oc=5)
+
+---
+
+### [Hubei Minxin Pharmaceutical Updates Documentation for 40% Salicylic Acid Wart Remover Patches](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEtSenctQ2dyTlBiTWNOanhwMGI4WFdXR3kzMU10R0pzbHBkMVhUQzNyaTU0eUFvd2NuejhITmRfVk9oSUFMY0x2eXhyVFdBdHJpZUg4eWM0ODZMaFM2RWtVcHU2b05XaFZoM0VNM1lISi1RLU4tYTFsV1NIZHBXVWY2VVNoNDVRSHlXQ3VnUDRRV00zWEpSWFNQanlIcG11ZmhzMTkwUXh0YUpRTFFKZjY5ZURyTFdlel9BMw?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Salicylic Acid</span> <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEtSenctQ2dyTlBiTWNOanhwMGI4WFdXR3kzMU10R0pzbHBkMVhUQzNyaTU0eUFvd2NuejhITmRfVk9oSUFMY0x2eXhyVFdBdHJpZUg4eWM0ODZMaFM2RWtVcHU2b05XaFZoM0VNM1lISi1RLU4tYTFsV1NIZHBXVWY2VVNoNDVRSHlXQ3VnUDRRV00zWEpSWFNQanlIcG11ZmhzMTkwUXh0YUpRTFFKZjY5ZURyTFdlel9BMw?oc=5)
+
+---
+
+### [Could Beneficial Soil Microorganisms Help Canadian Potato Growers Manage Potato Wart?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHpqUFY0Tmhtc0E5bUY0UUp1c19GVWJWQTU2MnZPejFOQTdKWm9LMTJQZnN0Q1NEOW9aM180Y3RyUVkyck5MRUp1NWdZbEZ2cXVlRjNrSmRnd2NSbkFQSWp4WDdacGI1eEJsV0hKUTBiUE5Qd0Jxc3FieUxtcEVfZHJwQi1iN0UxX1JGNDFERUtWcW4yRnIzNGV6NFpkdEM3bWxLNlFBZkhEOWZyOHRJazFwRnpXTjYtbzY5Qg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHpqUFY0Tmhtc0E5bUY0UUp1c19GVWJWQTU2MnZPejFOQTdKWm9LMTJQZnN0Q1NEOW9aM180Y3RyUVkyck5MRUp1NWdZbEZ2cXVlRjNrSmRnd2NSbkFQSWp4WDdacGI1eEJsV0hKUTBiUE5Qd0Jxc3FieUxtcEVfZHJwQi1iN0UxX1JGNDFERUtWcW4yRnIzNGV6NFpkdEM3bWxLNlFBZkhEOWZyOHRJazFwRnpXTjYtbzY5Qg?oc=5)
+
+---
+
+### [Rainblessings Inc. Updates Elavae Wart Remover Labeling in DailyMed Database](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnJhVlVRSVJpT1dkaFc2UjZQWE5YdFlKUkNvcGNBdkZyQzZUWXd4QnJJMVEzMFZHdmhHQXBRY0JwYjEtQ3ZBeGpjeXFQVGgwbkplQXlRbFMzNTUwREtRRXFDMVI1STZlSWFQdWRTZ0t0VDN0Ujl3emxCOG9UX2FYQjFhNVc3QW9RRWpPNWlaWkZfVXdFWm1tTTRmbmRJekFxdnJSMXVR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnJhVlVRSVJpT1dkaFc2UjZQWE5YdFlKUkNvcGNBdkZyQzZUWXd4QnJJMVEzMFZHdmhHQXBRY0JwYjEtQ3ZBeGpjeXFQVGgwbkplQXlRbFMzNTUwREtRRXFDMVI1STZlSWFQdWRTZ0t0VDN0Ujl3emxCOG9UX2FYQjFhNVc3QW9RRWpPNWlaWkZfVXdFWm1tTTRmbmRJekFxdnJSMXVR?oc=5)
+
+---
+
+### [Zooming in on potato wart: new genomics research giving scientists a high-definition view of different potato wart strains - Agriculture and Agri-food Canada](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOVVtMXdQZVJnYnQ1QTdQY3A2SmNFdjJkMGZBZG03QnVXQlllNmpQV2wwQ1ZUS1BteGNiYUZPbnVNRDRBaGlWWGdSM1RNTlI0ZTVxRlpxUVlfY2FkN3ZPRDNUWlVmT0JlUzY2Q0RZZFNsUnplVW9hcmoyU1NCR1RwaEVnV1FNd2twbm9KcFU0UzBFQU5QS3M1Zld0LXdrOTJFLTlGR3E4d1hNb1hkbm9sSFY5ZUZjNUFvMk1WRHlFdFl6dHhxR1RFcWFoTTVyRFFEZ1JhN01aU1J5WmhsbXZiVGd4T3hQMEdi?oc=5)
+
+2026-12-30 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Agriculture and Agri-food Canada](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOVVtMXdQZVJnYnQ1QTdQY3A2SmNFdjJkMGZBZG03QnVXQlllNmpQV2wwQ1ZUS1BteGNiYUZPbnVNRDRBaGlWWGdSM1RNTlI0ZTVxRlpxUVlfY2FkN3ZPRDNUWlVmT0JlUzY2Q0RZZFNsUnplVW9hcmoyU1NCR1RwaEVnV1FNd2twbm9KcFU0UzBFQU5QS3M1Zld0LXdrOTJFLTlGR3E4d1hNb1hkbm9sSFY5ZUZjNUFvMk1WRHlFdFl6dHhxR1RFcWFoTTVyRFFEZ1JhN01aU1J5WmhsbXZiVGd4T3hQMEdi?oc=5)
+
+---
+
+### [Against the odds: The warts and all life of an Aussie actor - The New Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXNyTFJDVms1UExlZzFCeEs2WlAtOURQelJZYmR3azUzbjI5QzNGRWdseHNnQk5XRmRtOTBkTzBLdGVBT0xsU0diQk5LRy12YldzaFNiZ3cwZGR2Y1RPZ3JBcFdkLTBPLVBmTUZfaVNxYzQ5SmNSUGVXWlI4WFF0cHpwTmczSGpUbk1SeXBVMF8xQWZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [The New Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXNyTFJDVms1UExlZzFCeEs2WlAtOURQelJZYmR3azUzbjI5QzNGRWdseHNnQk5XRmRtOTBkTzBLdGVBT0xsU0diQk5LRy12YldzaFNiZ3cwZGR2Y1RPZ3JBcFdkLTBPLVBmTUZfaVNxYzQ5SmNSUGVXWlI4WFF0cHpwTmczSGpUbk1SeXBVMF8xQWZY?oc=5)
+
+---
+
+### [College football has its warts, but the playoff gets one thing right - New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+---
 
 ### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
@@ -461,26 +531,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
-
----
-
-### [‘Wings Over America’ Remains a Pinnacle for Paul McCartney, Warts and All - Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
-
----
-
-### [Two Rhabdomyolysis-Linked Marathon Deaths In The US: Is Long COVID Driving The Risk? - Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">long covid</span>
-
-<span class="news-basis">Link: “long covid” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VhUFN4T0lhWHVNM0hRQXlydGpKSjhKS1FFdGpHcmFtZUQ3WlBSZkY0ZFZnak1JS1ZsZ1ltdnhGbFg2aVlzR1R4RDVuQzZXV2ZsVG44OEFnLXNHOW56a09tUFpTb0t4WEEtZGEtWUpaYlZqY3NDZUswZkVhaDQzYk9GNUYxMXN0ZTdnOEg0S1Vud2lpdm5CQmJRaVlCMFhVY3FiWDZ0TEREUjVsSU9SXzBKSExNUVlkSkNGbDl4WnlUd1N0Y0pCUXpfRE1YeDlPNHRUVkNhMnBodHVhdGRIZFFR?oc=5)
 
 ---
 

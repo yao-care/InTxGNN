@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Imipenem News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 </div>
 
 ## Related News (50)
+
+### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">chest pain</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
+
+---
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -540,16 +550,6 @@ Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZ
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [PWMania](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0xWVkdfNi1oYU51MEJwa3VHR1kwQWUzcUItX2kycFdqa1pGRjlzN25YTk1KT0ZkUXE3TU92MUFwUE5iVVpiUmhfYmV3V0RYWGpqNEUwWUhqQjJpQWZldU8zdmhpendHOUlkb1V2TkpMbE5KVUZ1R2NrOVFDNEdFMzRRckcxZHM2bjJReEtNTGt0Q3M?oc=5)
-
----
-
-### [Malakai Black And Xelina Pull Out Of Steel City Con Due To Pneumonia](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjlnRkwtbW1sRjgydDZ4eDh1RXVMZnlNQVc2MWMwWERSX1VWNWxfQjBWS1JGR2lSSEZfTlBnTV9SSDc0R3hDV19OR2tVRjM2VEdPSS1rMlowRmRJZnJDYktrY0V1SnBKX054d3BWalNfYVgtcHlDU21MWjk2QmJtUFlmdnFkSjVHWGdWN0JPRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [411Mania.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjlnRkwtbW1sRjgydDZ4eDh1RXVMZnlNQVc2MWMwWERSX1VWNWxfQjBWS1JGR2lSSEZfTlBnTV9SSDc0R3hDV19OR2tVRjM2VEdPSS1rMlowRmRJZnJDYktrY0V1SnBKX054d3BWalNfYVgtcHlDU21MWjk2QmJtUFlmdnFkSjVHWGdWN0JPRQ?oc=5)
 
 ---
 
