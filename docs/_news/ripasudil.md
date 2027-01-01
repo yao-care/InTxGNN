@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ripasudil. 8 predicted indications."
 permalink: /news/ripasudil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ripasudil News
@@ -52,6 +52,16 @@ Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1
 
 ---
 
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
 ### [Ophthalmologists emphasize early detection for glaucoma to prevent vision loss - KTBS 3](https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXlsdmo3NVBpRnhyT0ZQT2tEc1NEOUdRN1YyOGkwNkZpcDByV1J3YUt1UWZmSVlGWXFVVlR3a1c5MmhsU2h1NS1IWW9CV2dzTWNXR3BRc29ZaEl0ZThrU2xOb0p1V3BsTC1Ta0RhTUhqeTdGM0h2Y3lwWnhGWVc4c19IQ244RW1Qajk3TTRUdURaVHRKUGZ1M05iMnBySkNUNDJqMXBqN0hGM1VpUFRrc3Y0NFcwVURVdkR1MWY4SURZbFYweS1jd3NDckZlNXdUNDVReVpNWWVZam9oNXpKMkVQNjhOVk9xeGZWLUZZM3R0MzdyUnZnQzFvMG1WanlJNUlSazVaS3BNWnpDaUE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">glaucoma</span>
@@ -89,6 +99,16 @@ Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdn
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+---
+
+### [New hypertension drug gets US FDA nod: Hope for patients with uncontrolled BP? - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOakt
 <span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
 
 Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTh2ZFgwNE41bkNXLTVLZERlRXhMZVY4eFdqbkQ5ZW5nOVd6SEZESDAxdTBTeXktQ1dyV1V2ZjNNQTVscFlBamdzV1Y2b2lJeXNmVGk0NGlMRTVrMnFTN0JqUGszU3QtemIwaFYySE1ialUyczlUajNDVEFfUWNXeEt2VzZ1NldCYXc3TUZ3?oc=5)
-
----
-
-### [‘Heart attacks, hypertension, strokes, and Alzheimer’s’: The health risks of bad sleep - The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Post NZ](https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2pFRkppbUljSGhjZ2ZPMlVPUU1fSmR2bUpVLWxpOWd3TlppbUxjWE9FSVppNzNEeURoSEJRZnYxNUE2MmtGd2xiY29Ca3ltMGp1NnlNSEkxSzNOa3VEWGhOQVQ0QmpEZ2dIRVJQdXRZNEVpazZfSjZ6bjJsc0E2WkxSNGlCXzhfZnpVcWRHZDlGUlQ5REJhVS15SzZGaDZNV0xld3RHR3JNUlRodHhfeFE1VGg0Nk0?oc=5)
-
----
-
-### [Fresh NCD Funding Signals Hope For Hypertension, Diabetes Care- CSOs - News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News Agency of Nigeria](https://news.google.com/rss/articles/CBMijwFBVV95cUxNak9XMWg0Ynd0ZHhJX1pBRXk3eXdhZ0FBLWlsejFZQzNmd1RPanVwSFFfZWdESFZTS1hacnRlZUdmV3MtSmtOcUxvRUsyNWRZNU0xRkNTek1NSTdWZzNmSDJZSUE5NGhhUzFJZ1JKWktmaW9qYm43dk5kYVBDSUpOOXJ0UDVuYUoxM2JQbFV6QQ?oc=5)
 
 ---
 

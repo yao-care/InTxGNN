@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Chlordiazepoxide News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 </div>
 
 ## Related News (50)
+
+### [In Adults With Insomnia Symptoms, GV20 Session Linked to MRI Change](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ZBdVR3OVlLN09ZSEdYZE5DcFlOaVFMMWdLT0xBUHEtb25qQVJxOXRhSkFRSEdOUXdjTkxuUFB6T1ZQTU9RUk1CcUlWRFNMRnpqcnJWM3Z3dXNfR1dxczc4dmYtTkFySWE1VWZvV0MybUNmQTE0SVREVGR1UXEzOW9kakh3eUM2NmJEQWZ1OHByVE5XOUE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ZBdVR3OVlLN09ZSEdYZE5DcFlOaVFMMWdLT0xBUHEtb25qQVJxOXRhSkFRSEdOUXdjTkxuUFB6T1ZQTU9RUk1CcUlWRFNMRnpqcnJWM3Z3dXNfR1dxczc4dmYtTkFySWE1VWZvV0MybUNmQTE0SVREVGR1UXEzOW9kakh3eUM2NmJEQWZ1OHByVE5XOUE?oc=5)
+
+---
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+---
 
 ### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
 
@@ -521,26 +541,6 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVl
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUnBlcmc0Rm1hSGc2NmhqakZxaHE3ckRqSVlrMUZGT01Oc1c0NjBRbldYTFBqbjNkcjA2UXZzRGZqT1JsSHhWRlgtQWhRLXpsSkhoUHVhU2dDd2FLQXFLX3JDMlYtaXNWZU5VNmI0OHE3eldMNnZEazZPZ0xRVzBMZERkc19fWkdtWFNldzduQXFXckQ5ekJTZFg1SjFBT2F4U3RkTFBRZzJlWkhvcmhndnFIbWhzOEl0by1HcUtxOE81SlRFbFRzQ2Qxc0FpaVN1eGhOb2NxUDZUOGVZUFA0bjhKZ9IB6AFBVV95cUxQTXEya2hLS3R2MjRRbE9DUmxHUzhKWGJJLTJfOG96SmRyRjRFMEVXbXZobGZyTEpTRjlqb2xUX1A5RkMyN3FUTG4yOXNlTkx0bThnMlZSU2lPdXVfcnczVU42OTJBTDlHam5pTGU2MDlCTUJPNG5LU3o5Q1VuVW11ZDEzVTZuNW9LMkg0U3pHX0p4LTFiRFQ2V1BxYzNjMnBjdk5jdzBCcURtQW1MdVdUMGdYUzJXeFhmVmdFU0h3UEw1ZEZ5eGgtcEFUdHJKaUM3R0gtbEtJUDBnZ21rYVNIcTFhMWdmZ2Vq?oc=5)
-
----
-
-### [Longitudinal Brain Perfusion Findings in a Young Woman With Severe Anxiety and Treatment Intolerance: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxOVFJGeTFEbVYwREdrNU0zQzhVa2VzdUtMMGpTQmlQZ0RQWXFoeDc3c1Q4cHFqb0wzUFRvSkZpbFBnaTN6SWNXRVpGeUsxTmNNbkt2TTJpUlBRcnFtS1FNZW9fbktSS0duNFdUUkwweHQ4Yzdqb0Fsa2E5M0JoaWJwenpfX1pFMUQ5QU1vUEtWUlVRanBmNUR0d19GSlhoaVZYNjFtLWlrdEhvZkY4SVhTU1doWXZZVzBoY0UzYkdiUVRmaGFMdXNXWTE0dlBURFRKamN5dDFWeVdiazJ3NUtrRlhxLWZuZU1Fa0JEcUhJbWtOblhCQmhKZlQ2TXB1LVItS1E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOVFJGeTFEbVYwREdrNU0zQzhVa2VzdUtMMGpTQmlQZ0RQWXFoeDc3c1Q4cHFqb0wzUFRvSkZpbFBnaTN6SWNXRVpGeUsxTmNNbkt2TTJpUlBRcnFtS1FNZW9fbktSS0duNFdUUkwweHQ4Yzdqb0Fsa2E5M0JoaWJwenpfX1pFMUQ5QU1vUEtWUlVRanBmNUR0d19GSlhoaVZYNjFtLWlrdEhvZkY4SVhTU1doWXZZVzBoY0UzYkdiUVRmaGFMdXNXWTE0dlBURFRKamN5dDFWeVdiazJ3NUtrRlhxLWZuZU1Fa0JEcUhJbWtOblhCQmhKZlQ2TXB1LVItS1E?oc=5)
-
----
-
-### [One veteran’s solution for pain and anxiety will go up in smoke with the new hemp ban - NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNmoydFdaakZGSWY5bFZJbVJFeG5YT2d6S1JTdEFRVlBUcXowWmlSSWpEdHFxNFFYV0d3X203Qnk1VjB4dDFpSF90MUV1b2ZabWNnSHdKaEdwU01faEN5YWxzTjdQWm5HRDJPWHM4clVobFhwX1k4aVBDcmZEQWNzZm1qRllNeWUxc0RNZm5WTFhrUUE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fimasartan. 3 predicted indications."
 permalink: /news/fimasartan/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Fimasartan News
@@ -64,6 +64,16 @@ Source: [WHP Harrisburg](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdn
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+---
+
+### [New hypertension drug gets US FDA nod: Hope for patients with uncontrolled BP? - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
----
-
-### [Association between caregiving duration and hypertension among family caregivers: the TMM CommCohort study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
 
 ---
 

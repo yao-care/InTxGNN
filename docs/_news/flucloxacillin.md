@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Flucloxacillin News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -527,26 +547,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
----
-
-### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
-
----
-
-### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
 
 ---
 

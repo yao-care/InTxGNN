@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cetuximab News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 
 ## Related News (50)
 
+### [43 Registries Warn: Colorectal Cancer Rising Past Age 40 - OC Academy](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3lxRG5WSDV0OXhHbnNfc0pZQldYY0VsRW9xMVh1TUxhdjVtNTNkd1lvLTROczFfU3lhLVNoeklBbnlBejZJTS1hcXdnd0IwQVlZU09lY3BCUzdMOEJKclB6X2RsMVpFTFVkbDMycjFGTS1yc1NzTmU3MTJId2pDNjZzUGNLMWZWVThB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3lxRG5WSDV0OXhHbnNfc0pZQldYY0VsRW9xMVh1TUxhdjVtNTNkd1lvLTROczFfU3lhLVNoeklBbnlBejZJTS1hcXdnd0IwQVlZU09lY3BCUzdMOEJKclB6X2RsMVpFTFVkbDMycjFGTS1yc1NzTmU3MTJId2pDNjZzUGNLMWZWVThB?oc=5)
+
+---
+
 ### [India's population registries reveal colorectal cancer affecting both younger, older adults - ET HealthWorld](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWF5V052QlYydjFFaWR0S0IwY0JLdEdYdmxNT0hVbGhIR1U1Y2Q4b3FnQldGNkVIdk4xNi1pQVN0STBKcS00elpRTm5LWUNMTkh5Z3Q2STlEOHdnUk5qTW9uaG5VazBSSXVwSjdxbWJYZE1GaURqcEJFSXJQQWd5T2J0RUNBclVBdktHYWp2aGhWX2lWMlczUW8zSFdiUVJ2VnB4bVdMS3Q5ZUk0ZzFoc3BZR1g5TjU3bkZXanRCTTdNTEdKVlVZczB3SnhDY29KemdJNjN1RGNWeW1ya2lCMk5nUU5CMnZLcldOeUFn0gHzAUFVX3lxTFBaOTdYb3N2dUpjcjVKVFNGaVQwRHM2WE5mN2hBb1hXbHQzVGtta3JNU2hmaWIwcEZuYWdCUWFmR0Q4cFVsZmlKeG5kdGNCVVJmQ2NzNllqLWVRRDk0VWFWWVJvUDJVMnVlVER2N1VHM3JKdzVUaV9rVUctWlV2ZGFwU2RmWEFXYWdVUVZ1cjZFZzRhQy1wVzRhN3hSUURIR3hzcmZaa05ZOVBYODJtRjk5N1BXQTlLYXhrdmxtSFZQNGd4dnBZR1BqUHNoTVZrbHNkemhnX3JfVXdYS2N2VmFpa0VacXZmcHg4bHpkbTZaX3RtUQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWF5V052QlYydjFFaWR0S0IwY0JLdEdYdmxNT0hVbGhIR1U1Y2Q4b3FnQldGNkVIdk4xNi1pQVN0STBKcS00elpRTm5LWUNMTkh5Z3Q2STlEOHdnUk5qTW9uaG5VazBSSXVwSjdxbWJYZE1GaURqcEJFSXJQQWd5T2J0RUNBclVBdktHYWp2aGhWX2lWMlczUW8zSFdiUVJ2VnB4bVdMS3Q5ZUk0ZzFoc3BZR1g5TjU3bkZXanRCTTdNTEdKVlVZczB3SnhDY29KemdJNjN1RGNWeW1ya2lCMk5nUU5CMnZLcldOeUFn0gHzAUFVX3lxTFBaOTdYb3N2dUpjcjVKVFNGaVQwRHM2WE5mN2hBb1hXbHQzVGtta3JNU2hmaWIwcEZuYWdCUWFmR0Q4cFVsZmlKeG5kdGNCVVJmQ2NzNllqLWVRRDk0VWFWWVJvUDJVMnVlVER2N1VHM3JKdzVUaV9rVUctWlV2ZGFwU2RmWEFXYWdVUVZ1cjZFZzRhQy1wVzRhN3hSUURIR3hzcmZaa05ZOVBYODJtRjk5N1BXQTlLYXhrdmxtSFZQNGd4dnBZR1BqUHNoTVZrbHNkemhnX3JfVXdYS2N2VmFpa0VacXZmcHg4bHpkbTZaX3RtUQ?oc=5)
+
+---
+
+### [People are being warned not to brush off common bathroom symptom linked to colon cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXhHWEtONm40N0pKMUpTS0Iwc2lyTVZHWTN5YlFiTHh3UFBick1DX3I4WWxXVVBSVW5kQnFZM2txX2kyTDFOb3VpU3VvME52SElUUGlLR2drVEZCbFBweEYyNEI0ejM1MzFoOVlZdzdmZWFlcHJsUl9qUUs4cDJ4Szd3YURadjBfblk0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [UNILAD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXhHWEtONm40N0pKMUpTS0Iwc2lyTVZHWTN5YlFiTHh3UFBick1DX3I4WWxXVVBSVW5kQnFZM2txX2kyTDFOb3VpU3VvME52SElUUGlLR2drVEZCbFBweEYyNEI0ejM1MzFoOVlZdzdmZWFlcHJsUl9qUUs4cDJ4Szd3YURadjBfblk0?oc=5)
 
 ---
 
@@ -256,7 +276,7 @@ Source: [13newsnow.com](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaTF
 
 ### [Colorectal cancer patients with more of these gut bacteria tended to live longer](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
 
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">sugar</span>
 
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFV1UUFWSzl6dldiSi1qUW00cHd4eGw1QVpFYUhMUVR3Zy1KU3EtTnVsUW5jNl8zTzFMNlhUTjVfbTBJMlhoOFZZc1AyR3I3dUpfdnBONXhPaFRET1dwcTRiZ1dVNEstLWU0MHpyUXpVLUxydVNkQzlVcWV3U3RfcUhyS0Vxai1iRUJYazZtTDZCQWVfZ3c?oc=5)
-
----
-
-### [Colorectal cancer: When to call a doctor and how to reduce your risk - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yS0tzZkk1bmFGVV82aVVYcjJiZmZpcEo3eGFtaWdHT24zeGZzb0RxekFWT2paX1EwR3pqbG5YQmtJclREcGFCVkR4cjNFRW91UVQ4UXF3OGVlM1o5d0Yw0gFcQVVfeXFMUHVVNlRZUlhPUWExd3EzSHFxMldGQTcyTzJfcHdheWZuSTlaMzBKZ3plYkhaMjlhWTBydVZxN1NjajZ5em4wWEtuV2pQdFZHaEZKcWJzQlFzcVpDQUQ?oc=5)
-
----
-
-### [I dismissed my bloating... it turned out to be stage four bowel cancer - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
-
-<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxOREd1SWJMdFF4UTBBOTZhNzlidkpaZ2tCLWJPR3JSTFBFYUZBZXVQNG9MLWRkR1Z5M3U4MktSWlM2X3Z4TlFkS1doMkRFQWpNYnYyd0p6RXlyS2JyMkFENkVTcnFDNXV1X3d1UXlPUi13Y0ctb1hfTWlmbldvN1VVakJOZ2F6b2J6aS1OWTFkcDZXcEdheURFTUxtbGNJc3lXV0g0eA?oc=5)
 
 ---
 

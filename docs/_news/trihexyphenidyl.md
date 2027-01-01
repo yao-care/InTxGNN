@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trihexyphenidyl. 10 predicted indications."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Trihexyphenidyl News
@@ -101,6 +101,16 @@ Source: [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVg
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Outsource Accelerator](https://news.google.com/rss/articles/CBMifEFVX3lxTE51NkdlUTVqOF80UFl5QUVyQVJEQVktYVQ2eTBEQkZVczhDd3pBV3BLbDRNSXVja0VmU2p6NlV6VzRPVWVYTFY2ZUFBLXFHbUJvY2pkaHhwQzBqZ0lqVnpRYXFXamZtMnFGNlpxcWwyY0ZfdVJvSmU1eFpvdUQ?oc=5)
+
+---
+
+### [Top 10 Parkinson’s disease stories of 2026 - Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQe
 <span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdE1MX29SYl9HdUJmZUhlT1Btdko3blFySUVmNmZwSVJObUZoYy1KaFZ5aEItN0Q1c21Yb2p4Q2pWSkJzaU9hMl9lUUhZdWhIUHJRbVRQZGJyRG9WN0NJOWlWS3ViOXVCdldIY2hLREdsZEw5Nkp6dnBBU19tSjJZUXZlRE1tcTlzTmU2R29ZaEVKMzgzSGl1cERrREp2RDhSaVhRRFdwWDhUWl9qTkk1dDVZYkRac0NEVlk0OEUyUEVqYVNZeFh2RjVIWERFU193MU01Y2NfWWgzRGNtV1V6TNIB5gFBVV95cUxPV1daQ2lsQkJFVUlmbjR0a3dnXzhuUGlFYXJQZGlwQ3B0ajVkU1JHcVJtS1IwWTVibVJhanRvdlRXZTJkNVBOaVVJSkZjZ2VCM3didS1VZlF6ek9WTlZiMXBoRjUtazgxdVlVazZSaDZEbUFTSDl0WkU4ZHV6VktianBXSk8xbEpmMHE1N3RDWnQ0TVQ4ekFZQmFjUjczZm5GQVpRcHZaRUIxSmlTVnpTZ2s4OC1NTkxsNTB5eURDSzFCSjZ5YkJlSGlFZ3RQRUs5cjRMWDJtTjhyMGx4dWFzcFlZN0pCUQ?oc=5)
-
----
-
-### [Centanafadine Trials Show ADHD Symptom Gains, With Important Limits](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmpEbmNTc0p6aUoxZG81c0Y3LUFrMW1MZ19HYWJXb3hWeHRiOFRTbVg2aWRaSlM3SU1vR0dXVXhFZGI3LTBXME93REVKNHY4RlA3R1ZxWHVyX1k0U3NkV09pNjdDa0N5OTJPZ1BVYlJzaDZ6aHBaRWZHNXYwS3dIT28wbWFzWWozSUc2YjZST0ZCYm1uMFE?oc=5)
 
 ---
 

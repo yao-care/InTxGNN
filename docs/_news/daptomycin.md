@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Daptomycin News
@@ -28,8 +28,8 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -520,26 +540,6 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
-
----
-
-### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L5), predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
 
 ---
 

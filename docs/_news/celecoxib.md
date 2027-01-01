@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Celecoxib. 7 predicted indications."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Celecoxib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Celecoxib?">
-<strong>Celecoxib</strong> currently has <strong>40 news articles</strong>, with 7 predicted indications.
+<strong>Celecoxib</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Celecoxib with the latest he
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -428,16 +448,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “axial spondyloarthritis” → original (approved) indication</span>
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
-
----
-
-### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “ankylosing spondylitis” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
 
 ---
 

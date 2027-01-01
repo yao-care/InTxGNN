@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart disease (cardiovascular) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart disease” and l
 2026-12-31
 
 Source: [Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
+
+---
+
+### [Hybrid Treatment Preserved Options in One Young Patient’s Complex Heart Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
 
 ---
 
@@ -213,14 +221,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlOR
 2026-12-27
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeThpSVhsWGdRVHNkX1pER3hfRldocXE0YjRUamJwWkxiUEhhblVJWlZyTHBrVzR2QlBpUUtvd1VPeWZYVExKczZfVkRuRkRHRW5IbnFyX1NWSXVhak9fYlBhRmlaWGxsVmd1a3J6VzJld0FONFFmSlcxU0NRczZ5S0tBT01Cc09pWHg5LXZCUVBLaHBVWkdkS3JRdDhKcWpYRFZDclNrTWkwVGtUTVAzZW16ZGpsZDFJUnluOEpTMG4zeWVkdnYtNENhdGZXQmk4Qnc1cWUzOHJ2N2E1ZFAwRGc5empLTUZvcmc?oc=5)
-
----
-
-### [Sustained Statin Use Linked to Lower ASCVD Risk in High-Risk Adults Under 40 - Patient Care Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFlSQWoySHFWdkJUTkJLRzVkZFNib3kyQktyZmVrT2xSVG85Qkx5NVlsMmp3aks4UHE2aWZTMFRTbUsyRTN0SkhmRFR1dDBmdXBhLTVCSG0xUFdybWgtOXZFWFlQNTVxckxuUEtmanZuUDNhOTY5TWFXU29DMjYydWVBNjFBcFNfZzlnQzFuTzNvejBuRzg2c0M1UjJEd0JHMWlMQ3Azak1ya0xFS3NIaVZ1Vng0Zw?oc=5)
-
-2026-12-26
-
-Source: [Patient Care Online](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFlSQWoySHFWdkJUTkJLRzVkZFNib3kyQktyZmVrT2xSVG85Qkx5NVlsMmp3aks4UHE2aWZTMFRTbUsyRTN0SkhmRFR1dDBmdXBhLTVCSG0xUFdybWgtOXZFWFlQNTVxckxuUEtmanZuUDNhOTY5TWFXU29DMjYydWVBNjFBcFNfZzlnQzFuTzNvejBuRzg2c0M1UjJEd0JHMWlMQ3Azak1ya0xFS3NIaVZ1Vng0Zw?oc=5)
 
 ---
 

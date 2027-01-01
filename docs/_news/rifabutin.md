@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Rifabutin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 </div>
 
 ## Related News (27)
+
+### [Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+2026-12-30 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -317,16 +327,6 @@ Then in August, just months after being discharged, Miranda felt slightly off on
 <span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWtGZzJyX2Y5R1poa0Myd3djUGJLaExPNVBVVlFJdFllX0praEhoTGo0QUZocFRCLTE4SnIzdGRRdWliVk9kNlUyX1B1c0ZkbnJ5TmtMVDVBYlpWTHZpUXpGeFd2RC1aRXh6YjQ3SUtub1AxbDB5bm5MRTI5M3hObEliZElDbGVLWWpFeGRTcEprTnc3RmRSbDNLR1NIcllRNm4wODhTQzd6TlhhZzV3MjNBbHRTTGg0LTVhbVlPVWF5OWhkVEhkbnNLbWVNLXBJR20zQ1dKcU1ncnJ6N2JpTzRwVjdNeTg?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

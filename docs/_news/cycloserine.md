@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cycloserine. 7 predicted indications."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cycloserine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cycloserine with the latest 
 </div>
 
 ## Related News (40)
+
+### [Age-Stratified Imaging Patterns of Pulmonary and Extrapulmonary Tuberculosis in Children: A 10-Year Retrospective Study in a High-Burden Setting](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+---
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -428,16 +438,6 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Isolated Tuberculosis of the Soft Palate: A Case Report](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
 
 ---
 

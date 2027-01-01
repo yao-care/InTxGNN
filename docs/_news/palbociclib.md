@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Palbociclib. 4 predicted indications."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Palbociclib News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 joint pain</span></li>
 <li>thrombotic disease</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 </ul></li>
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 </div>
 
 ## Related News (50)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -515,26 +535,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRH
 <span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
-
----
-
-### [5 tips: Optimizing glucocorticoid use in rheumatoid arthritis - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5DeVpVZjE2d3lvTUc5UUlLUUxkZkQ5SDZpVDNFZ0xoYnkwNFBleUdlSjlXVV82Tm9qNmpmcEtFYy1HZlUzcURvaTgzcEJidk1IMTFwd0FLczdGR1AyU0I3YXg4aVlXSFU3RUs2eFVJSjhCX2paVHN2eEw0dEI4ZjNpbks3Zmd2dW92aXFrYnZYS2JURkttTUJ3?oc=5)
-
----
-
-### [Early Detection of Rheumatoid Arthritis Years Before Symptoms Using Artificial Intelligence](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Inkorr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZk9NaVRzR2R5STB3T1J1Ykw5M2ZtY0F6bU5FVXRYbVpsaHlmbnRpbE85bDZ6UE5nT3FIYlhsYi16aXVRb0d5azIwUjJHZGNJd3hFX0cxbnlUNTNhUm5scUtHb2s4VmNvV0w2endzM1NFaU9fYnluaHQ5eW95SldJRWxCd1AwOFlDRVU2cER4cG1YajFJWG9LS1Y3ZjQ2aFdLaUYzRS1GSWpmeGM4dHpzatIBtgFBVV95cUxOaUNfZVZsSkFJNndJZTB3ZjZTZ2d1U0JMbGFwOWtIczVRQ1NwQUgzWnNnTlFUcTgwUXhNUEkyVGs1ODhBeEkydTVaWGt2OU9ER2dLM05LRUZfU3BuaV9FLWw0dV9EUFdYdEhtRm1Sd2FXcGpMUzdZYl9tMlNWQ0V2bzZHZm44TGlDbEduOE1fODY3SFVyXzRKSDlLaUpDRS1pQm84UTV0bXMtcVVCR19GaVozNUNWQQ?oc=5)
 
 ---
 

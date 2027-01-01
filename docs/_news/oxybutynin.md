@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxybutynin. 3 predicted indications."
 permalink: /news/oxybutynin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Oxybutynin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Oxybutynin?">
-<strong>Oxybutynin</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Oxybutynin</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oxybutynin with the latest h
 <p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">peptic ulcer</span>
+
+<span class="news-basis">Link: “peptic ulcer” → predicted indication “peptic ulcer disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+---
 
 ### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
 

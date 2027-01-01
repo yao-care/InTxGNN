@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "low blood (anemia) News"
+title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low blood (anemia). 47 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 48 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
-# low blood (anemia) News
+# anaemia (anemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about low blood (anemia)?">
-<strong>low blood (anemia)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about anaemia (anemia)?">
+<strong>anaemia (anemia)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “low blood” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaemia” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “low blood” and lists
 </ul>
 </div>
 
-## Related News (47)
+## Related News (48)
+
+### [Beyond Anaemia Severity: Exploring Haemoglobin and Ferritin as Predictors of Small-Bowel Capsule Endoscopy Findings in a Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMitgJBVV95cUxNc2U2Xzh6clRMT3RvU0hUalFwaXdmZFk4b2dfWVQ3eGZ4elVjcThlYldtMWFsN1N3aU8tQnVyU25YbmNPS1hteFlsOUY4b19OUnBJVWhYclQtS09QZ1dfdG1QYnp2dHdoMmJzZDRVWlZ4MjZrampaVXh3WWZtYlBydkxsNF9xbVJyZlNzZmp4TnFvNUgzNTBNNldZTjl4V2hWRjRSR0RmNmk4XzVxdDNZbmJlMjJtNDhoc0N5Z0h5d2xWdG4wZVpxR19Sdng0TUY5QlBBamJkNklyZG9rSFFZWXI1RUNKZmQ2UnVfVW0xekh1RC1NbFZ0bk1nRTgyd0tCcmhiRVVDckxMelJYd01iZXpfTDd6a3Z4UFo5VHVubExUX09LVTFwbVhFcE03LWRmaEo3S1pR?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNc2U2Xzh6clRMT3RvU0hUalFwaXdmZFk4b2dfWVQ3eGZ4elVjcThlYldtMWFsN1N3aU8tQnVyU25YbmNPS1hteFlsOUY4b19OUnBJVWhYclQtS09QZ1dfdG1QYnp2dHdoMmJzZDRVWlZ4MjZrampaVXh3WWZtYlBydkxsNF9xbVJyZlNzZmp4TnFvNUgzNTBNNldZTjl4V2hWRjRSR0RmNmk4XzVxdDNZbmJlMjJtNDhoc0N5Z0h5d2xWdG4wZVpxR19Sdng0TUY5QlBBamJkNklyZG9rSFFZWXI1RUNKZmQ2UnVfVW0xekh1RC1NbFZ0bk1nRTgyd0tCcmhiRVVDckxMelJYd01iZXpfTDd6a3Z4UFo5VHVubExUX09LVTFwbVhFcE03LWRmaEo3S1pR?oc=5)
+
+---
 
 ### [Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
 
 2026-12-28
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+---
+
+### [Beyond iron pills : Punjab women need more to battle anaemia - The Tribune](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTlBSXo0cUIzbXFGZ1A5N0NfY2hHdGdLRzRTWlh4N2JzeUZzYkJ6U2ZYQWZjNTdTc3BfNWpYXzVSajRrbi12THU3UnVxTmNMR2FUU2xNbGNCTXhLcnozcFk0UmpwUEU3N1R6blpkR0d4a1VZZHpQTXBoYUhXSjFPTWZHVWo3S09fNllFdUpsaXItMUJTaTV5ZUZ1UkxoMFFpUUVPeUVxMVB1Q2pCcmV4emxpYTVvdkV6YUFyQjI0S0ozS1NETENn0gHHAUFVX3lxTE5BOUFJejRxQjNtcUZnUDk3Q19jaEd0Z0tHNFNaWHg3YnN5RnNiQnpTZlhBZmM1N1NzcF81alhfNVJqNGtuLXZMdTdSdXFOY0xHYVRTbE1sY0JNeEtyejNwWTRSanBQRTc3VHpuWmRHR3hrVVlkelBNcGhhSFdKMU9NZkdVajdLT182WUV1Smxpci0xQlNpNXllRnVSTGgwUWlRRU95RXExUHVDakJyZXh6bGlhNW92RXphQXJCMjRLSjNLU0RMQ2c?oc=5)
+
+2026-12-28
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTlBSXo0cUIzbXFGZ1A5N0NfY2hHdGdLRzRTWlh4N2JzeUZzYkJ6U2ZYQWZjNTdTc3BfNWpYXzVSajRrbi12THU3UnVxTmNMR2FUU2xNbGNCTXhLcnozcFk0UmpwUEU3N1R6blpkR0d4a1VZZHpQTXBoYUhXSjFPTWZHVWo3S09fNllFdUpsaXItMUJTaTV5ZUZ1UkxoMFFpUUVPeUVxMVB1Q2pCcmV4emxpYTVvdkV6YUFyQjI0S0ozS1NETENn0gHHAUFVX3lxTE5BOUFJejRxQjNtcUZnUDk3Q19jaEd0Z0tHNFNaWHg3YnN5RnNiQnpTZlhBZmM1N1NzcF81alhfNVJqNGtuLXZMdTdSdXFOY0xHYVRTbE1sY0JNeEtyejNwWTRSanBQRTc3VHpuWmRHR3hrVVlkelBNcGhhSFdKMU9NZkdVajdLT182WUV1Smxpci0xQlNpNXllRnVSTGgwUWlRRU95RXExUHVDakJyZXh6bGlhNW92RXphQXJCMjRLSjNLU0RMQ2c?oc=5) · [The Tribune](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHliYkQ3Smh5QXM0OTIwSXJzSkc1ZEJydFcyS0I5bE5JVk9sRzZQeGFEYlpfMXZLcmxDS1VTcWFmcWdfTDc1RWlScjQwRGN6bnllNFBpSzB2NEtSMkNPa1prbUJtQXA5R1ZyanlYS0ZTeW5PT1lzeHowNzd3T3ZadU9IMzh3cjQ5OGU1dW4xZ21ULXRSVnBuNmsyNE5MenRkelVSVDZfa9IBqwFBVV95cUxNbVFLY1luSTZwbkNfVDdYME80aC16bHo1R21OeTNQYmtUR3dYbGFRWUoxakl3MlZ3YVVld2NwRUxCZHdzdnFybVlKUnBLb3V2VFNib2ZBdEFXZTEyaTREeG4ydDZIeG9Wb0hidlEteHNlamtRekc0UWp3SzRhbUxkSUpaaUU3NFFPbzZhVFhscGI1RWhNODlIR1g1Yy1sSjVoT3FqUEFTb0JzTnM?oc=5)
 
 ---
 
@@ -398,14 +414,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcH
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUS1JaURnUkpNeHpCak8zYWl3N1BMSm53cFlKb0l6bmJEbk5wR0piT2t4dGJzcE5ZYTRrcW1oMUhlLV9xbG5WTTl1RWc5cU40eEZNeW5WT3hhSVgyUXZZRG5HZlk1a2YxdGRtTEp1RUV6a1dNZC1penRSN2lCSmJNYTg1SVBPSTZ2eFIwRE5fLXphRmZkcEdKQ3FPS095RHVUcjFpa2tFaFpNQVNZR3A4QVFZLU9HYUd1ZlhCRkVJaTl1LWVCal9ZRVhEWjl6UVFlRnFwTjlqeFpLQmNXTGlBaUtUaUJWMGh2c3NVSGlLZzIwV1UyVm43QnFkY2FmTEdiQjF3bjFkSUFING5HRlhaamRCT1pUbEdCV015c0I0WDA2RGpmLWJsdmFRYw?oc=5)
-
----
-
-### [Beyond Iron: Vitamin D Supplementation Enhances Anemia Recovery, Finds AIIMS New Delhi Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
-
-2026-12-02
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
 
 ---
 

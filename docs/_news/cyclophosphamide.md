@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclophosphamide. 2 predicted indications."
 permalink: /news/cyclophosphamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Cyclophosphamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclophosphamide?">
-<strong>Cyclophosphamide</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Cyclophosphamide</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Cyclophosphamide with the la
 <p><a href="{{ '/drugs/cyclophosphamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Rituximab-cyclophosphamide combination speeds disease control in severe lupus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk5mYXlmR2xHVk5pSG1tQWJ3TXkxak9LZjRlckFaVGlhUGVDdERBelE1NVc4MDdIZktKbEVDQm9KbHVWNS1rU1RTbUtIT215MlVMUzhQRWRMVER1a29udXQ4dUhfM1hzdzJoMkRxNVpIbF9EWnp0anVRM2lvR3lYWllqY3J3UGFuYTNnYUNCcEVrdDZVRWlXTVZzR1pQdmlzWEFsWU9DM2M0YXYtVE9SdmlmUVJSVGRnMElFbklYdmxYUTQ?oc=5)
 
@@ -63,16 +63,6 @@ Source: [Scientific Frontline](https://news.google.com/rss/articles/CBMiW0FVX3lx
 <span class="news-basis">Link: “cyclophosphamide” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUNPTmpvbXVoaDh6UXlsQ2tuTTNFaE1wTnNpVnlrUmdxRDZOX3Fick14cC1VRU1Dc1RYM0hPRW1sSVhHTnc1eERBcEY4bkplVGpSOFVJczJ3cjIxaXpsU3h6dW1kNzZxZUtwQWdyRzY0elB2UlBZdHRtSllyVVFudlphbmNZSjU4TTdTV1d4YS1VWkdEOE1POUw0bkEyRHZBQmlHMHRR?oc=5)
-
----
-
-### [Cyclophosphamide chemotherapy induces early p53-directed cytotoxic gene expression changes in ovarian gonadotoxicity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SEJRWDNZbWNDLUJibldsRFRzeUUxSU56TU5DU182M25tM3BJNzExeU1yc293eTZKOUhJbW81OURpbkZXMTJBVWMxdUtWRGFvc1lwU3ZGdFg3MnpnTlFJ?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Cyclophosphamide</span>
-
-<span class="news-basis">Link: “cyclophosphamide” → the news mentions this drug</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SEJRWDNZbWNDLUJibldsRFRzeUUxSU56TU5DU182M25tM3BJNzExeU1yc293eTZKOUhJbW81OURpbkZXMTJBVWMxdUtWRGFvc1lwU3ZGdFg3MnpnTlFJ?oc=5)
 
 ---
 

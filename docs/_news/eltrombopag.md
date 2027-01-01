@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eltrombopag. 1 predicted indications."
 permalink: /news/eltrombopag/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Eltrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Eltrombopag?">
-<strong>Eltrombopag</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Eltrombopag</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Eltrombopag with the latest 
 <p><a href="{{ '/drugs/eltrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
 
 ### [Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5)
 

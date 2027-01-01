@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Apomorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Top 10 Parkinson’s disease stories of 2026 - Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">parkinson's</span>
+
+<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+---
 
 ### [Human iPSC-Derived Tissue-Engineered Nigrostriatal Pathway for Chronic Restoration of Dopaminergic Axon Tracts in a Rat Parkinson's Model (Adv. Healthcare Mater. 48/2026) - John Wiley & Sons](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocFRIYkJnb3RzaENiN3c1UVZuSUl4MEdDTW5KZVBvRDBRQ3VtWHdacThYc3pOVDk4SXByeFNLVDlTTHlrVDE3S1BQdE5KeFpSS1BUWGJpM192WDFsV0R5SGJIOGFkVkhyY29ydmRzNTZaVnVqb1E?oc=5)
 

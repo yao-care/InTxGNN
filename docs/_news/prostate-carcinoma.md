@@ -3,9 +3,9 @@ layout: default
 title: "prostate cancer (prostate carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prostate cancer (prostate carcinoma). 32 articles, 1 related drugs."
+description: "Health news about prostate cancer (prostate carcinoma). 31 articles, 1 related drugs."
 permalink: /news/prostate-carcinoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # prostate cancer (prostate carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about prostate cancer (prostate carcinoma)?">
-<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>prostate cancer (prostate carcinoma)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “prostate cancer” and
 </ul>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [A Case of Prostate Cancer Metastatic to the Penis in a 68-Year-Old Man](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVIaEdXNFBON0dnS182R0toN2hWcHQ1UW5VOVBFeElXWF9YOTQ4dDFtbDA5cWF3d09xOHVUdHdhNFAxaXV2V3RKN29fcE9IRjg3OHU1MGhDU05pVDhJdnVwN3FZd3FUSTVWTGRzN0tqUXRZV3BXakFEQ05kV01rTm1sY2FfSl91SVUzbEZWc0huNTMtTkllLVRzRVpRMjRGdV9BYmRsa3RUYm83VFE?oc=5)
 
@@ -277,14 +277,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOZmEyaWV1QVJja
 2026-12-04
 
 Source: [TheLandOnline](https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmtqYVQ3YXQ5RjBwZlZlaHVHSGdJNTc1WkZtZUM1bk8tY1dBSTZPYlhlVXJRSkxQM0gwZUZBOFI1TUtFSTUwcWNENUlodXpoS183X0pndHlIRl94RUxLWE0tMDJfU3p4b2M0R3RjU0VqelpvUWJZTFZZbmVsY2k2NEdzOGEwRnhqNjRIMVI3RUhSNHMtcm9nMXRURXpiQS1zNk1zX1ZjR0ZwbTRVd2phbjNhTElfT1VTRFlQSUJ0TzFNazdKeWxoTTZDQzZlYWxTcHlibGh5eGNQUlNqUkFaRlN0WEZaTElNSDVqREJyS2xlbkdwWTQ0aHJHQ01pVnZr?oc=5)
-
----
-
-### [NICE recommends AI tools to help spot prostate cancer - Healthcare Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWt2NGYzem5UV0Y2NDYwdUc0Vll0NXh3aWNyb2RuYW55ZGMxclViM25LVFpVVTVCWHYzdHdEVmNyRmI5WU1fSWZGR1ZqVG9PdnhQdm5IZFNxdHVHSXplNGI4N2NxeWNsNGdicUMwY1MyTS1rUUZNbklWeGhJb0dDYU9JTTVaU3lTVWUyLW1ZNU1VdE0?oc=5)
-
-2026-12-02
-
-Source: [Healthcare Today](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWt2NGYzem5UV0Y2NDYwdUc0Vll0NXh3aWNyb2RuYW55ZGMxclViM25LVFpVVTVCWHYzdHdEVmNyRmI5WU1fSWZGR1ZqVG9PdnhQdm5IZFNxdHVHSXplNGI4N2NxeWNsNGdicUMwY1MyTS1rUUZNbklWeGhJb0dDYU9JTTVaU3lTVWUyLW1ZNU1VdE0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>infectious otitis media</li>
+<li class="indication-matched">infectious otitis media<span class="indication-tag">📰 middle ear infection</span></li>
 <li>middle ear disease</li>
 <li>otosalpingitis</li>
 <li class="indication-matched">chronic otitis media<span class="indication-tag">📰 chronic otitis media</span></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Age-Stratified Imaging Patterns of Pulmonary and Extrapulmonary Tuberculosis in Children: A 10-Year Retrospective Study in a High-Burden Setting](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+---
+
+### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">paralysis</span> <span class="news-indication-tag">middle ear infection</span>
+
+<span class="news-basis">Link: “middle ear infection” → predicted indication “infectious otitis media” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
+
+---
 
 ### [When Tuberculosis Is Not the Culprit: A Necrotic Lung Mass With Bronchial Cutoff Revealing Poorly Differentiated Carcinoma](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc0FSeXZCZGVLNkVvaDJrU0lmdFYzQ2w5c1c0YXdPS2hIYlpBNFJTM2JiR1Rka29JRTBUdl9DRjZRaV83RVNSMEg5OUlGa05nOEVKb1RTWVhMMFhXcE5wbmZqNW9DeWJHQzlUd1M4QXVONzVZNi1hc1dueG5fSVNUbFF3X2twemZocEFZWkNIbnFaVXNKMUNjRG5sSHByMGljcGNVNndJdmU0T1hOSkZ1RmdOMGxBSXRUZlpVMUtyT3VOZkVzZXltNTNqOGhPQ0ZKS2FGU0JLUVdXR2JXdTBnS2txUFJOMjM4RXd1enc5dGlwZw?oc=5)
 
@@ -411,16 +431,6 @@ Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVgxV3
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Isolated Tuberculosis of the Soft Palate: A Case Report](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXFwNmVKSVJCM2FMWVN1dEtmNXBKcDFLSjREam0wZ2xvbjUwTXJCbzAxMHFkQVA1VlJSUmFDRUhraGYwUGQ4RzlyeGJwaFJqVnBHSDdIT1daQUhIS09rcklCX1JvWkU1MEZ2WGFlYVU0SjR6NTRwVm90bFlLSkdPLTR3ZTRBNHYzMV9LUHBuM0lESThCVW51ZA?oc=5)
 
 ---
 

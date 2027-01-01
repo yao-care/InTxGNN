@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Urofollitropin. 9 predicted indications."
 permalink: /news/urofollitropin/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # Urofollitropin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Urofollitropin?">
-<strong>Urofollitropin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Urofollitropin</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Urofollitropin with the late
 <p><a href="{{ '/drugs/urofollitropin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Pregnant patient with junctional tachycardia transported by EMS, Dunn NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkFralhMeWQ3aDNiVFRrd0ZaT3JrQUxyc3F6bjhEZ0loYU1lVkVubFNGSlZSOFU0Rk04Q3VZTVJmLU9qUXN2Z2R1Wlg2MjdPSXQ2NmhycGZjVzlyX2NLZ29PM0l4Q1AybzJ1LXMtcG5QTTIwckRQUGtmWDRibXBGZk9TVXBpdVh5b3ZDSmdLZlJ3azVrTUgwX3RyMXUwVUYzalcwcnk2RDNVQkE2OEEwaTY3ODRsbUJvQWN1a3pfdmRXVW1tWlpoMmFmWHNKMGs?oc=5)
+
+2026-12-28 <span class="news-indication-tag">junctional tachycardia</span>
+
+<span class="news-basis">Link: “junctional tachycardia” → predicted indication “His bundle tachycardia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkFralhMeWQ3aDNiVFRrd0ZaT3JrQUxyc3F6bjhEZ0loYU1lVkVubFNGSlZSOFU0Rk04Q3VZTVJmLU9qUXN2Z2R1Wlg2MjdPSXQ2NmhycGZjVzlyX2NLZ29PM0l4Q1AybzJ1LXMtcG5QTTIwckRQUGtmWDRibXBGZk9TVXBpdVh5b3ZDSmdLZlJ3azVrTUgwX3RyMXUwVUYzalcwcnk2RDNVQkE2OEEwaTY3ODRsbUJvQWN1a3pfdmRXVW1tWlpoMmFmWHNKMGs?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjMwZ1J2bjU3cEhWNVU2UlJnSXlmSHN4Q2daNlU5M3M0Qmt3azUtejJoMFpxbkgzdDJvWlJWYWVmeXF4ZDRrVW5ibFJPSk9UX0VaNnhLM09ReUlTcnBaaGxYekp4SEpieWJoODZ5NFh2cWx6YXN1M3BqUEVWeG9NNXJ1eUFSUmpaY3dkSFJIdzF5U19rYUM3c095b25hZ0xIMkNxV2VJYi1JY0wyRmx0N2p6YWRFcVJ0cFRnUHlwRlhLb3RtWHc?oc=5)
+
+---
 
 ### [Paediatric neurologist explains why children have migraines, shares symptoms parents should recognise - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWWpBSE9nNGZFS0FiUHdvOWRYSGNhdi13SzFSVnQtRUdBQXFSNU9HU2kwd0JIRkhUVTd6bTljSnVYeklRS1NqcHYySUYzcHVtV3JRUXdIOE1PZXJnXzVJMzdQQTBZQ0YwVHZpRUppbVh3ck9jZnkyTHlyLTYxSE5ONlNqY1dhM1BKZkxlZ29jSG5ZZW9QWGdodnBidmtDYTMzLWJIQkxMeXJEX3FKcGZjU1pxVllOWDdXQjJsNXF0T0FpUmdVUjhQMk5DeFZ6YWlSTTMwU2ZpcTFFYU15dm50Qy1BRjRNd01UcnBrZXVyaHpGbWkyY19tYnU3OHNvQQ?oc=5)
 

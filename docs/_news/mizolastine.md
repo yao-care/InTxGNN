@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mizolastine. 10 predicted indications."
 permalink: /news/mizolastine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Mizolastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Mizolastine?">
-<strong>Mizolastine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Mizolastine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Mizolastine with the latest 
 <p><a href="{{ '/drugs/mizolastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Oral Estrogen Therapy Associated with Increased Risk of Porphyria Cutanea Tarda: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+---
 
 ### [Why is the diagnosis of porphyria for George III disputed by some medical experts?](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzFfX2hDSE1SUC05eXhwVWU4UzJ0T2RxSmFBeVZHZEVpUlV3VDJzM21FZTEyQk1JeVQ3NHd1Ym96elNmZFZUNy05Y2JNUFZ5NWJydkdQd3ZJSEZSMkl2N0RFR1hqd08tUkJrOFNod0ZNT3AzZW1LcmFzSk1HVlVWQnBpUUJMS2pKd0RCajQ4c2FSRkZDQ012OGVkX1BSWEtCbElWak90WDJ0T0p0dDJnSjEwQ0syWjBPYkE?oc=5)
 

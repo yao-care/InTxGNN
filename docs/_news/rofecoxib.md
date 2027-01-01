@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rofecoxib. 9 predicted indications."
 permalink: /news/rofecoxib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Rofecoxib News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Rofecoxib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -520,26 +540,6 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE80MV92bjBRLW5WNk02cG1ZT0FLcjN5SWlMeFozS21WazdTSFlSTEFxS04zSXVuNGhaZWVpcjVmYnVxbzdTTFo2ZjhjRi1rYmpDVTJlSE1YWm1ja1hmbFBuT01XSklJem9VQ0tXUWk4MUZGQlpKVmR3?oc=5)
-
----
-
-### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [Sandia National Laboratories scientists create insoles to help workers with joint pain](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → original (approved) indication</span>
-
-Source: [KRQE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY3ppY212S0l0RHRzTXBQcHktcXNNZl9VQW96SEhHUzZKWGFiVDBKT2l3MnFRNTJQV296ME9YSTlvVzdJSHBmQzRnSTFScklON1UxRjlDS0ZZSEdwYUVIOE1USkJfbFota211aTJOTzZNcGFhVGdrZ05sc0sxTU5DemlyZ2JDbTkwOFJBNVR3TEY4ejFSNXpIOFE3dG5iWDVuOTBwQlNzeW5nZElNYmlURV9URmNOY0dtMHhodVhxWlQ?oc=5) · [KRQE](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWm81Qk85My1RNVlqYmR3czNxaFBmUkZKR2x0WE1MT2F1SEdZVDJHelZDVjR6NzdqM0Vrb3RYUGNwcU96Xzd1d3BjM3lvaE1tREs1TV91c21zY3dqQ184bjA2YnNEMWlpa2VIbXZEamNnT2Y4SWZfTkdjYVlpOEx5b18ycTRDUDgxOVB1a0VqSE9FU3pXYVY4QmRIbWhhUWpybDkwODVzUnlUU1drT1ZDSHdaQ1JkN2Q2YUdmR1hoZWFhNGp1UFdWRWp1WdIB0AFBVV95cUxPMWJJYmZyVWJpT05kcTZUdmtWV3lucHBVMGZRcGRTaVFlTWlremowUFl4TEhnMUN3T0VickpVOFExaGdMd3hVNGxKWElhWk9pY3NObmJQcGZkZ2lZQ2dnQlZ3Nm85TGV3dW1DX0d4YndmbFZwTW5MbXAtOTJoS2ZoUnV4TGNmMDVQczgtN1JTSlhZdUxIMnhnQTJYdElydTZxY1RxN2lPVTlDb1BKTGhJV1Frd2djRDNleXlIRF80N3FRS0NKN2lHVU9yb2ZzaWdD?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "peptic ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peptic ulcer (peptic ulcer disease). 8 articles, 7 related drugs."
+description: "Health news about peptic ulcer (peptic ulcer disease). 9 articles, 7 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # peptic ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about peptic ulcer (peptic ulcer disease)?">
-<strong>peptic ulcer (peptic ulcer disease)</strong> currently has <strong>8 news articles</strong> and 7 related drugs.
+<strong>peptic ulcer (peptic ulcer disease)</strong> currently has <strong>9 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “peptic ulcer” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+2026-12-31
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
+
+---
 
 ### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5)
 

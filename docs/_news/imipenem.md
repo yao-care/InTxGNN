@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Imipenem News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Orbital abscess caused by sinusitis: 14-year-old boy undergoes emergency surgery.](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObURfWElLV2o2Vl8zaTRuYVZXN2M3RGplZmJINDVHRXY1NjR5NDhLVFpIWTN6MEZFbi1aNHE3SjdrZFdLcmhvcC1mM2ZiWTZLcTl0RzVPaG1OS0pzMUFaYlhUZHZubU1TcUgxQWxscEYzc2FmSjhmQ1EwMkN4TWxTeU1ObGxaNWtkLVRYRW42TWhLT3F1cnc?oc=5)
+
+---
 
 ### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
 
@@ -540,16 +550,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [The Sun Nigeria](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wZGQ1bml5SmxKOUZSSVcyMGZzX0doTlU4RERFbUQyb2NnY0VQSGJxWnBWMldPX3VhRDFJNTRjM3l2UG5OS0l4S21MUnBRWEg4SUNCVQ?oc=5)
-
----
-
-### [Malakai Black And Zelina Vega Cancel Appearances Due To Pneumonia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0xWVkdfNi1oYU51MEJwa3VHR1kwQWUzcUItX2kycFdqa1pGRjlzN25YTk1KT0ZkUXE3TU92MUFwUE5iVVpiUmhfYmV3V0RYWGpqNEUwWUhqQjJpQWZldU8zdmhpendHOUlkb1V2TkpMbE5KVUZ1R2NrOVFDNEdFMzRRckcxZHM2bjJReEtNTGt0Q3M?oc=5)
-
-2026-12-05 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [PWMania](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0xWVkdfNi1oYU51MEJwa3VHR1kwQWUzcUItX2kycFdqa1pGRjlzN25YTk1KT0ZkUXE3TU92MUFwUE5iVVpiUmhfYmV3V0RYWGpqNEUwWUhqQjJpQWZldU8zdmhpendHOUlkb1V2TkpMbE5KVUZ1R2NrOVFDNEdFMzRRckcxZHM2bjJReEtNTGt0Q3M?oc=5)
 
 ---
 

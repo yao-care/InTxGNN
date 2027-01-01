@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcitriol. 5 predicted indications."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Calcitriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Calcitriol?">
-<strong>Calcitriol</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Calcitriol</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Calcitriol with the latest h
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Acharya Balkrishna says don’t skip winter sunshine: Why it matters for vitamin D, bones and immunity - The Statesman](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3FjamtjU1ZWc3duWDFmZmZNVU1STFFOR2JnMzZHbFhrTXFjc19rV21xaFRHV3hFeUtiOWpobElsbjZ2NmhkcEVtRHVUb1Baa1AyVVliS3Q1NWhWWlBMYllSbzZ0Q1FjT0E0LU1mN3duUHF0emZRblRua2RJMzE4RnlRc2FVeVdDUHYzUUk0UExfWFhkcEI5NHQ0VVdTSUJ6bXByWGhOdEJOdmFZdWxkY0IwV0JhVFhEbEZkS2ZJRVNPQXJjc1VzZ2x3TkFNRWI3NkxFU3ZOWXRFWUVIX3dObXNyWG82VF90aENXbkUzTU7SAfYBQVVfeXFMT1NvaEZxczBhTWJ2UmVyRG1WQTRubzhLMGFVY3RKOVhnTUJjRk1TVERKNW5zcmltTF9sSk02Q1dnWWNkY2RmS2tQTFFQSXFJM1lQSWFzZzFRZXFOWmFEbmpiRjUwNkdIVDBWUmFhZGtLZ1hibElnZ1VyblVURlZfM1Jab2NqTDJJRXN5RlhZMXBob2lMU1BYOUZEYWFCT2c1OE1yT3hGOFdsYkNTX1NZM3hldzhVZFk1ekN5MnM4ZHljUml4RUdIaGdNZnVncUNHTDdLZXVZLUNFaml3M1VKWlB1U1RLQ2dJak0xUnZZVS1wUTZYQ3h3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3FjamtjU1ZWc3duWDFmZmZNVU1STFFOR2JnMzZHbFhrTXFjc19rV21xaFRHV3hFeUtiOWpobElsbjZ2NmhkcEVtRHVUb1Baa1AyVVliS3Q1NWhWWlBMYllSbzZ0Q1FjT0E0LU1mN3duUHF0emZRblRua2RJMzE4RnlRc2FVeVdDUHYzUUk0UExfWFhkcEI5NHQ0VVdTSUJ6bXByWGhOdEJOdmFZdWxkY0IwV0JhVFhEbEZkS2ZJRVNPQXJjc1VzZ2x3TkFNRWI3NkxFU3ZOWXRFWUVIX3dObXNyWG82VF90aENXbkUzTU7SAfYBQVVfeXFMT1NvaEZxczBhTWJ2UmVyRG1WQTRubzhLMGFVY3RKOVhnTUJjRk1TVERKNW5zcmltTF9sSk02Q1dnWWNkY2RmS2tQTFFQSXFJM1lQSWFzZzFRZXFOWmFEbmpiRjUwNkdIVDBWUmFhZGtLZ1hibElnZ1VyblVURlZfM1Jab2NqTDJJRXN5RlhZMXBob2lMU1BYOUZEYWFCT2c1OE1yT3hGOFdsYkNTX1NZM3hldzhVZFk1ekN5MnM4ZHljUml4RUdIaGdNZnVncUNHTDdLZXVZLUNFaml3M1VKWlB1U1RLQ2dJak0xUnZZVS1wUTZYQ3h3?oc=5)
+
+---
 
 ### [Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
 

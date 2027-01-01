@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaceprol. 9 predicted indications."
 permalink: /news/oxaceprol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Oxaceprol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Oxaceprol?">
-<strong>Oxaceprol</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Oxaceprol</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Oxaceprol with the latest he
 <p><a href="{{ '/drugs/oxaceprol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
 
@@ -310,16 +310,6 @@ Source: [Vet Candy](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR0czA
 <span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
----
-
-### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
 
 ---
 

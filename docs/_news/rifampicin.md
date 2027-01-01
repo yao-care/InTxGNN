@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Rifampicin News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Age-Stratified Imaging Patterns of Pulmonary and Extrapulmonary Tuberculosis in Children: A 10-Year Retrospective Study in a High-Burden Setting](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwJBVV95cUxOamR6c0ZHSDF6VXBMalF2VXFCOUlVVGNxQkVXeVl3NldhQlVjX3hSWVI5bm1Ha1p2VnptWElJcndJUFdjYkdhLU00N2pxM1FSaGZRTFFCQjRLcENHdktMdlk0aURWeHhzclBLVEpjVEtQVVlxVUZTN2xndHM2UWFqY3VYTFh3cmgwQk0zYW5HXzFSc0o1cDJzLUtiNVZQTlVGWWdmRndObGtBTk01VjhTR1h4S3AzR3BOY2Z1TjRoSW9xRGdLRWhuNEtCSnhkbS13UmJxUkxxb2hLNHRKU0FyMk92bXJTVF8wT24zM1M2czNqTi0xUmxjcVdaUnlabjA5TXQ3a1ZyTjhTeldYYW5r?oc=5)
+
+---
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -511,36 +541,6 @@ Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDRYaVdpMzlxT2N0b0hiYWo4a3g0MmpWOWF1WVhwMUdDc0FQNjAzekJrZjZPWXRianBTTGxXNXlwNEEzd0VEVjNoX1VjMGV2eHBxTkxlUnN4dkNVQmk3RlJHTzgwMHA3M1dCQWtqdDJKTDZaM0s3ckVnSWk1aERQLUJDcjZVX0trYm55cFZ6TUxJWm5ScF9yVWpKMA?oc=5)
-
----
-
-### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
-
----
-
-### [Disseminated Tuberculosis With Recurrent Hydrocephalus and Radiologically Suspected Clival Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOFFfMzVFd2lZcGpVd2I3NGhlSVh0MldXNDJsZEw5NWY2aDZfb0x5UWp3ak13bTNTZEc5SlNhNW83U2l6V1lVREZlaXlUdzVZSEVXam1lVDA3RWdydmZFSE84cWVWSTZEVjVueDVSSjk2VlBjLTgzZVFHRnYwNWJkZDJaQnZPU0ZpQi1FaUIyQnZXQkJINXAzOGxEbmhDbTRNeUo0dmNiOXFlQ19YLTBEdmsxaGp6aVA3dXRldklaTG0ycnpMTXFkaWtSZ3JyRmdsXzdHM2tJYmtUR1p6RkozY2R2eHdzNWtyWE51NTZB?oc=5)
-
----
-
-### [Iranian Interviews Trace Four Dimensions of Life With Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
-
-2026-12-18 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlgtTFpQUi03UV9qNHFYUkVmb1RPc0hPUDlVaGFQMG5heU1OTXN2NWtCd2hNa3lod01SUUpXMVpmaEpVRHhsZGFkZnR1OXpfMHBfZS1PNWJMOUR0UE5NMVpQSVgyMWhnTFFmN0lpZXMxSnFxYlJWSUJLVkxkR05fT0p3OEVOdktPR2dxTEN0dE5TZmhDRXNNNGhTN2JWYi1O?oc=5)
 
 ---
 

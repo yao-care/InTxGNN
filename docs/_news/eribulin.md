@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>autosomal recessive familial Mediterranean fever</li>
 <li>dermatofibrosarcoma protuberans</li>
-<li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 mesothelioma</span></li>
+<li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 pleural mesothelioma</span></li>
 <li class="indication-matched">malignant peritoneal mesothelioma<span class="indication-tag">📰 peritoneal mesothelioma</span></li>
 <li>pleural adenomatoid tumor</li>
 <li>pleural biphasic mesothelioma</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [When Imaging Guides Complex Visceral Surgery in a Giant Dedifferentiated Retroperitoneal Liposarcoma: A Case Report](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORGVSRmtxN1Izby1ibGN3NW9iWjFWdmNLZnRQX0FlUEVMdF9scXBSa2JqMlU5UTVQeFkzNHAtazBSVlBQV3Q5WTh3WUZ3cUp3VUNUblhrODFRcFRtOHZIdEFLdGpNUTRXZDVrS2UtcWk5Vkd6SWFmbGh2YTNFZ1ZxdnBDRUNLaG52UExBWnMtam0zSmxscUJpOWdVRmNUbVg5ZVhLeXQyMTJwanFSclphQUZjbmxUNHkxOWxGM0JUd1RVd003SmpreVFwWnVEM0RBSU5KdWpjQ285WHdINDFCemdXVFdmR1df?oc=5)
 
@@ -370,16 +370,6 @@ Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBR
 <span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblY0ZVZ4Y1hTU2l1VThSaDExdHVZTHNHOUlYT1BiVTFkWDF2ZnM2aXp0c0FXamI2ZEpaUHVuemlYVEltekxKYkJhUW5EQ3JRZFBCNTd0TW1mNVdQRmliRDE4eW14dWVQcUJ3YkJmd1hZa1AxQk04dTBWVU82QUdJaVByRXRVVGV1Y0hyWDhINFVmY2tUbW1naVEyaFBkRDFBVWpmQjVUMHZlaXBtaXNMZVVVdGNmZUk?oc=5)
-
----
-
-### [He Settles His Mesothelioma Case for $250,000 at 76. Before He Sees His Share, Medicare Will Take Back About $48,000 for the Cancer Care It Paid For - 24/7 Wall St.](https://news.google.com/rss/articles/CBMingJBVV95cUxOY0ZUZjd2MldPSzdJWkhOVzV3XzhDbFBxcWsxSzROWlI5RkdPT1RMNUdBNVQ3eUhNXzk1dWxfckk4V1c1WkpSX1JFTVYyYUQ4LTRWb2dVTDRFWDhiRGVHMm9MTllydlBldlN6UlRYTGJtTnRiVTA0eTNlSXhSOTE4Z0VLc3dqUF9IbkZNUTRqUktvX3Z2VDFjc3U3bURzUGhFSTZlU0RLeGI3ZzlLYXdqR2xWa3lnVDE1ODFQbjV4TGJhZ1BiWllmRl9yZnhTMmJGUTVFRmN3MHk1aEdVOGVjTHcwTU13ejRGZ0hCVnJaQUdyVjl6VC10dEhHZVpfZzNiSF84MkF5QlFRNHJYdWJfWUF4NHFIeUdMYmY2emZn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
-
-Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMingJBVV95cUxOY0ZUZjd2MldPSzdJWkhOVzV3XzhDbFBxcWsxSzROWlI5RkdPT1RMNUdBNVQ3eUhNXzk1dWxfckk4V1c1WkpSX1JFTVYyYUQ4LTRWb2dVTDRFWDhiRGVHMm9MTllydlBldlN6UlRYTGJtTnRiVTA0eTNlSXhSOTE4Z0VLc3dqUF9IbkZNUTRqUktvX3Z2VDFjc3U3bURzUGhFSTZlU0RLeGI3ZzlLYXdqR2xWa3lnVDE1ODFQbjV4TGJhZ1BiWllmRl9yZnhTMmJGUTVFRmN3MHk1aEdVOGVjTHcwTU13ejRGZ0hCVnJaQUdyVjl6VC10dEhHZVpfZzNiSF84MkF5QlFRNHJYdWJfWUF4NHFIeUdMYmY2emZn?oc=5)
 
 ---
 

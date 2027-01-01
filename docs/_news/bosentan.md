@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Bosentan News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
+
+---
+
+### [Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+2026-12-31 <span class="news-indication-tag">joint pain</span>
+
+<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -119,6 +139,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY04zVkt0QUV0eUNyX3k0am9IUVlPT0lTREF0SS1odlRfdXdyUUNKUTIwMTNlMFpjTmZITlBQaFIzcW05YU85VzRhMGNhTk1xV3ZrWTRhbWhqQnZyVTlIN1pWU1hIeTMxblExRldqSWp2WHBRUEtSdXZtQkNnZ2NXWnR3bkRsTlNISGZfZm1xZmdBTWU2LVZwUERYRW4tOHpVRzhzMmd2ZkdlclJRcTRjTjU0aS01UkFDbFZ5eDVEeVJ6T2lOYlp2cTBlT2NIdkx0UHF0RXJyX1NSTlVESXBkaGJES3EtcjJzUWZSMlk3ZlgybWNHZXc2N2FSWHZZdUtJNktpOGVjZkREMDh2VV8wVFkwSmxmNC1iLTMyd2NZU09FNTBJMTdLcWc2VWZn?oc=5)
+
+---
+
+### [New hypertension drug gets US FDA nod: Hope for patients with uncontrolled BP? - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0NFOUZ5aU9lRnJldThDMG1IQ0NJMDVsMmhCcDgtYkxuLVRjU2xWVjBNLXlaTDFLLW02ektjOGM5OXJVeUh1bVVLZTdfSHdJUXBpd2t6ano0Y25mZ093OUFBelcwbDQtZ1llZDg2TGczWHN2OG1nOXJFcWRha2dEZzk0dzJnUlhNY1FVYjUwOA?oc=5)
-
----
-
-### [Meta-analysis Links Higher Uric Acid to Several STEMI Outcomes](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1doN3lkdEJ1ZTczVVdHcGR3bjgtY2t0X3I5RjJGQWdFdXFZOUlKckZMQW9mYS14M2pXOGdqLXhTTGdHY0JHNUYwZ3JVanFaNVV2Wkd2WmVHQURuRnU4eVJMb29NUjRlMVhKMEtOdlg5TFVzaHV5WTVKNnRMX1U0UHpGa3NJbHFJQkVRNUNUNFE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1doN3lkdEJ1ZTczVVdHcGR3bjgtY2t0X3I5RjJGQWdFdXFZOUlKckZMQW9mYS14M2pXOGdqLXhTTGdHY0JHNUYwZ3JVanFaNVV2Wkd2WmVHQURuRnU4eVJMb29NUjRlMVhKMEtOdlg5TFVzaHV5WTVKNnRMX1U0UHpGa3NJbHFJQkVRNUNUNFE?oc=5)
-
----
-
-### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
----
-
-### [Get help for joint pain](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
-
-2026-12-21 <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “joint pain” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [WHO13.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VaGx1UTgzUTJPSDNNZGZZUFotUDlTeW90ekF2R0MtVEQtQ2h4bUFTbzdhWUJ2TzhBQVpkb1YtTWExWEMzUjRUQ1ZiMGJOLUhLUE0ydVk4VGIxMTBKVUdNZWtZb2ZRNlRu?oc=5)
 
 ---
 

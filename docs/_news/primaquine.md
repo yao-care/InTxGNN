@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primaquine. 7 predicted indications."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Primaquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Primaquine?">
-<strong>Primaquine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Primaquine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Primaquine with the latest h
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
@@ -78,16 +78,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxNdzRqLUY3SX
 <span class="news-basis">Link: “toxoplasmosis” → predicted indication “toxoplasmosis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

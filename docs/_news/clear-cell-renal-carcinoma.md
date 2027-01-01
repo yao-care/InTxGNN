@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (clear cell renal carcinoma). 16 articles, 2 related drugs."
+description: "Health news about kidney cancer (clear cell renal carcinoma). 20 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # kidney cancer (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (clear cell renal carcinoma)?">
-<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>kidney cancer (clear cell renal carcinoma)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (20)
+
+### [A tiny chip reveals a hidden weakness in a rare kidney cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzRGhqQzB5aXBWWkF0eEtxdWVwYmR4Wm0yRkdxd2NCQzhzek9ZdTFZb1pxZk8xSlVyRkFYM3FCVTdMeXV6R0JUMElmVk1POUVjQ2lTNmstRDBYM2ZvQl9sUHVia1g2dEV2VnJwMW5hVQ?oc=5)
+
+2026-12-31
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzRGhqQzB5aXBWWkF0eEtxdWVwYmR4Wm0yRkdxd2NCQzhzek9ZdTFZb1pxZk8xSlVyRkFYM3FCVTdMeXV6R0JUMElmVk1POUVjQ2lTNmstRDBYM2ZvQl9sUHVia1g2dEV2VnJwMW5hVQ?oc=5)
+
+---
+
+### [Periodontal Disease Not Significantly Associated With Kidney Cancer Risk: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzNHX29hS1BJTmd1SC1LMG1HZEQ4OEFNUVFyRTRaUU1WY3dRMUMxZGJaTDY3TUdkTkQ5dHNKV0hMZERNQjdueWZVNktoc0tvMTVHY2wwTk5vdmJFS0dpMWJYb1dGcUpsMXBuYmhuTXR4WXhDenRueW9PTnBVNFZyd3l0QTVxZkpncFk2aVVXMnpoWjBZMVdsam9rWU1DZjFWa0wyV3lpeGhPaVpXMkxjanBiS3g1cHktTFN2cnZWRnotZ3NvQ01hedIBzgFBVV95cUxPaXFjcXRXSXFvTVZxMTNKaUJ6RGlrRHB6QUpPY21yTHhoYjR3OEI4R3FBRnFHbk1qYlF2SVl0OFBERTdzRUpvQi1pTmR3TDF1QkZSTC1PdFAtWTdpbElzbnAzU0xOaktXM0NoSzhheDFFb2p1MWZQUWp3ZjhVblllNFRuMkVBVEI0U2wtUUNsbFU3VUtLX3ktOTRwVmdkNnZ2X0ZyLTF1N09aM3lEdDFFdTFhTDJIemluRmo3NHVnRFpxZjFGYTBkUE1ENjhIdw?oc=5)
+
+2026-12-31
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzNHX29hS1BJTmd1SC1LMG1HZEQ4OEFNUVFyRTRaUU1WY3dRMUMxZGJaTDY3TUdkTkQ5dHNKV0hMZERNQjdueWZVNktoc0tvMTVHY2wwTk5vdmJFS0dpMWJYb1dGcUpsMXBuYmhuTXR4WXhDenRueW9PTnBVNFZyd3l0QTVxZkpncFk2aVVXMnpoWjBZMVdsam9rWU1DZjFWa0wyV3lpeGhPaVpXMkxjanBiS3g1cHktTFN2cnZWRnotZ3NvQ01hedIBzgFBVV95cUxPaXFjcXRXSXFvTVZxMTNKaUJ6RGlrRHB6QUpPY21yTHhoYjR3OEI4R3FBRnFHbk1qYlF2SVl0OFBERTdzRUpvQi1pTmR3TDF1QkZSTC1PdFAtWTdpbElzbnAzU0xOaktXM0NoSzhheDFFb2p1MWZQUWp3ZjhVblllNFRuMkVBVEI0U2wtUUNsbFU3VUtLX3ktOTRwVmdkNnZ2X0ZyLTF1N09aM3lEdDFFdTFhTDJIemluRmo3NHVnRFpxZjFGYTBkUE1ENjhIdw?oc=5)
+
+---
+
+### [After kidney cancer, Michigan woman faces challenges returning to work - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFRTZFRCUjhjRURNc1hIX0tMRGxMeFRPRWxSMkM4TVNFcGxuVkhjOElzM2lUMGZZLXp4Rm1CemNQdGtZUnNuUHNoWlhMMTBrckt5cG5NMlFJU1RYZGZsMVU4c0ZHUklhSzJJZ1Y5WmVnd0hrazl1WU00WjBkeVFvdXQzVzBMZkJzQ3d3UHVBM003SVpYM1p0SUx1Yzc0V3lzc1g0MUZCeV9Ib3pjYktjamdlWXY?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFRTZFRCUjhjRURNc1hIX0tMRGxMeFRPRWxSMkM4TVNFcGxuVkhjOElzM2lUMGZZLXp4Rm1CemNQdGtZUnNuUHNoWlhMMTBrckt5cG5NMlFJU1RYZGZsMVU4c0ZHUklhSzJJZ1Y5WmVnd0hrazl1WU00WjBkeVFvdXQzVzBMZkJzQ3d3UHVBM003SVpYM1p0SUx1Yzc0V3lzc1g0MUZCeV9Ib3pjYktjamdlWXY?oc=5)
+
+---
+
+### [After kidney cancer, Michigan woman faces challenges returning to work - Rapid Growth](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFFHMTlieVVWMW9Hd3Z5MGtrQkN0UkpqNnNJZ2VYYjVrSEhpaHMxd0psTGd6TUo0Wm5EOFVWOVd2YlVTUFVSeW5BZ3o1RlphT1JQajJPeUtSTTl5RC1BWlduM3lsVDBjY2U4U1ZQeUdYWHNwU2RHVXRzWDBlWmN3TzE3dHBVUjBLcldYbjBObjI1eU8taUMxOUJXRmdvN0F1?oc=5)
+
+2026-12-31
+
+Source: [Rapid Growth](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFFHMTlieVVWMW9Hd3Z5MGtrQkN0UkpqNnNJZ2VYYjVrSEhpaHMxd0psTGd6TUo0Wm5EOFVWOVd2YlVTUFVSeW5BZ3o1RlphT1JQajJPeUtSTTl5RC1BWlduM3lsVDBjY2U4U1ZQeUdYWHNwU2RHVXRzWDBlWmN3TzE3dHBVUjBLcldYbjBObjI1eU8taUMxOUJXRmdvN0F1?oc=5)
+
+---
 
 ### [Kidney Cancer in 2026: Keytruda After Surgery Cut Death Risk 30% as Two Welireg Combinations Won Approval - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTdtOTJvZzdnT2hZX0N4ZWxoYUFYeERSYmw0em9ZV1AwQjhmY2FSMlFWVzNOWkltSGY3TlhDTmZBSFFadkwyOGlwNDJYSldMNzV0dHFmS0RkLXNFWm1zd0ZWTTNiQXhQTEVUNXpmY1RSN21MUzFzaDVhSXdfbkExTUd0OWk2VUty?oc=5)
 

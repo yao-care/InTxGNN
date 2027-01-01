@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 5 articles, 2 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 6 articles, 2 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “vitamin D deficiency�
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Acharya Balkrishna says don’t skip winter sunshine: Why it matters for vitamin D, bones and immunity - The Statesman](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3FjamtjU1ZWc3duWDFmZmZNVU1STFFOR2JnMzZHbFhrTXFjc19rV21xaFRHV3hFeUtiOWpobElsbjZ2NmhkcEVtRHVUb1Baa1AyVVliS3Q1NWhWWlBMYllSbzZ0Q1FjT0E0LU1mN3duUHF0emZRblRua2RJMzE4RnlRc2FVeVdDUHYzUUk0UExfWFhkcEI5NHQ0VVdTSUJ6bXByWGhOdEJOdmFZdWxkY0IwV0JhVFhEbEZkS2ZJRVNPQXJjc1VzZ2x3TkFNRWI3NkxFU3ZOWXRFWUVIX3dObXNyWG82VF90aENXbkUzTU7SAfYBQVVfeXFMT1NvaEZxczBhTWJ2UmVyRG1WQTRubzhLMGFVY3RKOVhnTUJjRk1TVERKNW5zcmltTF9sSk02Q1dnWWNkY2RmS2tQTFFQSXFJM1lQSWFzZzFRZXFOWmFEbmpiRjUwNkdIVDBWUmFhZGtLZ1hibElnZ1VyblVURlZfM1Jab2NqTDJJRXN5RlhZMXBob2lMU1BYOUZEYWFCT2c1OE1yT3hGOFdsYkNTX1NZM3hldzhVZFk1ekN5MnM4ZHljUml4RUdIaGdNZnVncUNHTDdLZXVZLUNFaml3M1VKWlB1U1RLQ2dJak0xUnZZVS1wUTZYQ3h3?oc=5)
+
+2027-01-01
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3FjamtjU1ZWc3duWDFmZmZNVU1STFFOR2JnMzZHbFhrTXFjc19rV21xaFRHV3hFeUtiOWpobElsbjZ2NmhkcEVtRHVUb1Baa1AyVVliS3Q1NWhWWlBMYllSbzZ0Q1FjT0E0LU1mN3duUHF0emZRblRua2RJMzE4RnlRc2FVeVdDUHYzUUk0UExfWFhkcEI5NHQ0VVdTSUJ6bXByWGhOdEJOdmFZdWxkY0IwV0JhVFhEbEZkS2ZJRVNPQXJjc1VzZ2x3TkFNRWI3NkxFU3ZOWXRFWUVIX3dObXNyWG82VF90aENXbkUzTU7SAfYBQVVfeXFMT1NvaEZxczBhTWJ2UmVyRG1WQTRubzhLMGFVY3RKOVhnTUJjRk1TVERKNW5zcmltTF9sSk02Q1dnWWNkY2RmS2tQTFFQSXFJM1lQSWFzZzFRZXFOWmFEbmpiRjUwNkdIVDBWUmFhZGtLZ1hibElnZ1VyblVURlZfM1Jab2NqTDJJRXN5RlhZMXBob2lMU1BYOUZEYWFCT2c1OE1yT3hGOFdsYkNTX1NZM3hldzhVZFk1ekN5MnM4ZHljUml4RUdIaGdNZnVncUNHTDdLZXVZLUNFaml3M1VKWlB1U1RLQ2dJak0xUnZZVS1wUTZYQ3h3?oc=5)
+
+---
 
 ### [Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
 

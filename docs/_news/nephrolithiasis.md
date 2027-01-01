@@ -3,9 +3,9 @@ layout: default
 title: "kidney stone (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stone (nephrolithiasis). 14 articles, 1 related drugs."
+description: "Health news about kidney stone (nephrolithiasis). 26 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # kidney stone (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
-<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,103 @@ This page brings together the latest health news about “kidney stone” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (26)
+
+### [Mirigama kidney stone centre performs 119 surgeries since July opening](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTFwUjZaSFFpNk1sTXF4MnhOaURvMVV3TWRNOUQ2VDFIcDY5Tzk0bEx3UnRiemZpZDF5dE5xU3FBUmJYT1V3YXdYQlFSUU9MTDYteUVaekJEYkdvVHc5ZmlwTzQ3MXNVRDJoMW4yYWdRTEw2dlEwVThsQ0dfdkVsanhWQzBUSjFtWmFzckdXZk9HTlREaHZCaXp6OXM1Z1k1dnZyTWdpcjBsUQ?oc=5)
+
+2026-12-31
+
+Source: [Newswire](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTFwUjZaSFFpNk1sTXF4MnhOaURvMVV3TWRNOUQ2VDFIcDY5Tzk0bEx3UnRiemZpZDF5dE5xU3FBUmJYT1V3YXdYQlFSUU9MTDYteUVaekJEYkdvVHc5ZmlwTzQ3MXNVRDJoMW4yYWdRTEw2dlEwVThsQ0dfdkVsanhWQzBUSjFtWmFzckdXZk9HTlREaHZCaXp6OXM1Z1k1dnZyTWdpcjBsUQ?oc=5)
+
+---
+
+### [Dilution Is the Solution for Kidney Stones - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmkya1QzLTViVEdZNUgyZUg2WTFLNU9Ta2kwXzJkMnJPV0QyTmctMGQtWHoyWnAtbTFHQ29hVVI3XzFnY0xBUU81cGZzR3R2Vk9SQ3FjTEhEdG5XaWQ4UHlfTDlWYnBRWkFFdjFEelg3emM4NEpqR25GekFVbTFmc0ltM3BoSUY1?oc=5)
+
+2026-12-31
+
+Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmkya1QzLTViVEdZNUgyZUg2WTFLNU9Ta2kwXzJkMnJPV0QyTmctMGQtWHoyWnAtbTFHQ29hVVI3XzFnY0xBUU81cGZzR3R2Vk9SQ3FjTEhEdG5XaWQ4UHlfTDlWYnBRWkFFdjFEelg3emM4NEpqR25GekFVbTFmc0ltM3BoSUY1?oc=5)
+
+---
+
+### [Fact Check: Can drinking black cardamom seed water help remove kidney stones? - The Healthy Indian Project (THIP)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlpQYnlRa3YwV0I5X2VzTWp2cl80TWVmaUltdHE5WEpfODFyYngxc2RYMFhhaGVhWk00akotNGpnemE4TVNUREtJd2RIVGhXXzlqQk0yRnY4YnZrWWZVT2pjTFEwbEtqQUI2ckpWS0t5WkRUaEVOYkxHV2VQalZEcmJpVEI3MlFNNWp1T2tUc1lCWUp6Ulo5V0ZVQnRWWFV3X2FtaV9Melg5U0FVbUpkaGZvVE1FbTZWazV5MWlKVG1RSWlUOEFCOQ?oc=5)
+
+2026-12-31
+
+Source: [The Healthy Indian Project (THIP)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlpQYnlRa3YwV0I5X2VzTWp2cl80TWVmaUltdHE5WEpfODFyYngxc2RYMFhhaGVhWk00akotNGpnemE4TVNUREtJd2RIVGhXXzlqQk0yRnY4YnZrWWZVT2pjTFEwbEtqQUI2ckpWS0t5WkRUaEVOYkxHV2VQalZEcmJpVEI3MlFNNWp1T2tUc1lCWUp6Ulo5V0ZVQnRWWFV3X2FtaV9Melg5U0FVbUpkaGZvVE1FbTZWazV5MWlKVG1RSWlUOEFCOQ?oc=5)
+
+---
+
+### [Poison frontman Bret Michaels, 63, shares health update after kidney stone surgery](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlJ2VlEzLU5NaEdLLTU1SXlzNUM0M0Y4SFA3djd3Rm1ZQmV3UVlnRFQ3d2ExdVJRMG4xeW9rQTk5MklETjRlQnpDVWg1TV8ydXg5WWxFN3hwV0QybEJtUlhaYTBwdVQ5WlRfVHBBZDFDc2xudTJmUnZKaEVQS0RTV3dBZkNBd2h2VHRxY2s1Rmc2LWdVWmt5dVltUERfeDdQMENJaVJTenROTF9uaEdVajFn?oc=5)
+
+2026-12-30
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlJ2VlEzLU5NaEdLLTU1SXlzNUM0M0Y4SFA3djd3Rm1ZQmV3UVlnRFQ3d2ExdVJRMG4xeW9rQTk5MklETjRlQnpDVWg1TV8ydXg5WWxFN3hwV0QybEJtUlhaYTBwdVQ5WlRfVHBBZDFDc2xudTJmUnZKaEVQS0RTV3dBZkNBd2h2VHRxY2s1Rmc2LWdVWmt5dVltUERfeDdQMENJaVJTenROTF9uaEdVajFn?oc=5)
+
+---
+
+### [Man with kidney stones experiences severe back and groin pain, Roseville MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXNPQnBRYWhFcng1NzNhRDhMUnF3RFNXMEUxYi1FUXlGMWJCb0doelVPckdwLUkyVVlLUS1yaHNlc2tWZS15UUozVjQ3cnlkWnZGV3VsM3ZVZ3Y1S2xVTUFhelE5Z2s3Qlc2MW5tc0s3VWdHLW14SGhVYWljaHo5RzdfaHdJbFU0b0hYZGg2aVhxNVRUUHp5WGZqeVlFRDQ0aEt3aG1nZWRsMnp6NXhXS2tqZGpER1Frc3RGbTlUTWNZNklZdDN0cy1DSmhtT2dCdWc?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXNPQnBRYWhFcng1NzNhRDhMUnF3RFNXMEUxYi1FUXlGMWJCb0doelVPckdwLUkyVVlLUS1yaHNlc2tWZS15UUozVjQ3cnlkWnZGV3VsM3ZVZ3Y1S2xVTUFhelE5Z2s3Qlc2MW5tc0s3VWdHLW14SGhVYWljaHo5RzdfaHdJbFU0b0hYZGg2aVhxNVRUUHp5WGZqeVlFRDQ0aEt3aG1nZWRsMnp6NXhXS2tqZGpER1Frc3RGbTlUTWNZNklZdDN0cy1DSmhtT2dCdWc?oc=5)
+
+---
+
+### [75-year-old woman with abdominal pain possibly kidney stones, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM3FEU21jVURxeVZnTHQ1Y05vSS1jSFBmT0RpR2QzMzR4VC1mbWYtZklIQjFYekxtajN5bUNQTWtaVjA2ZTExeDNLbnZBU25aRzA2Nlp4UlZSTWNSOFVQQ2JtVG5QY0xXdjhWVklHZWwycUFTQzdhRWVxdWx1TWZtOHdhNDFRWkpvemc0S2M4anV6UjFpaUJJcEJnNWFtOVUyZVZwRkk3Y0xxNlF4SHVmdUNwYmxJS1hlOERGVFNtbTdISGFmVjNSRzVQQVQtM1hmRVB0Ym1qb3g?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM3FEU21jVURxeVZnTHQ1Y05vSS1jSFBmT0RpR2QzMzR4VC1mbWYtZklIQjFYekxtajN5bUNQTWtaVjA2ZTExeDNLbnZBU25aRzA2Nlp4UlZSTWNSOFVQQ2JtVG5QY0xXdjhWVklHZWwycUFTQzdhRWVxdWx1TWZtOHdhNDFRWkpvemc0S2M4anV6UjFpaUJJcEJnNWFtOVUyZVZwRkk3Y0xxNlF4SHVmdUNwYmxJS1hlOERGVFNtbTdISGFmVjNSRzVQQVQtM1hmRVB0Ym1qb3g?oc=5)
+
+---
+
+### [Can Low Water Intake Cause Kidney Stones in Winter? | Jeevan Utsah News](https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3FPbDBBZGdmY2o0Y0xxZzZaejU5YXdTdnlXT2hSbHNpalpkUlVkcFJ3WWdFWUhXN3F2Rm8wMzJhZXhOR21qcjVnbzlUODFINnU0eU1BeUdvWnBKWlhiUzF0YlpMZFZfNE8yN1dIRzUxZ1RXUDN4a00yTzV1VC0wRHQ2RFRFOXF0U0E?oc=5)
+
+2026-12-30
+
+Source: [jeevanutsahnews.in](https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3FPbDBBZGdmY2o0Y0xxZzZaejU5YXdTdnlXT2hSbHNpalpkUlVkcFJ3WWdFWUhXN3F2Rm8wMzJhZXhOR21qcjVnbzlUODFINnU0eU1BeUdvWnBKWlhiUzF0YlpMZFZfNE8yN1dIRzUxZ1RXUDN4a00yTzV1VC0wRHQ2RFRFOXF0U0E?oc=5)
+
+---
+
+### [73-year-old woman with kidney stones near Cemetery St, Pittston PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFJKMnktY3BscDJNdnV2OGFVbkZSV2I4QlhfVkRlQ0NDenNsUEpmXzJ0VTJHTzM1MWpaY2tPZ1R3eEdkOVhTNklyWnA2M0RfaksyUWYtaGZ4NXY5NWU5LUpPUDRHdXZ6WEpkYU9lVEJXT1c2ODEyZFBVajhzNTR0MHZDRk9GXzc4R3hJbVRURTNZTW5CU2tvbmNlckZaaE5yR1MxT3BkYWxwU3ZWYjdSMGNudng0d0piNW5scm9pYmQ?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFJKMnktY3BscDJNdnV2OGFVbkZSV2I4QlhfVkRlQ0NDenNsUEpmXzJ0VTJHTzM1MWpaY2tPZ1R3eEdkOVhTNklyWnA2M0RfaksyUWYtaGZ4NXY5NWU5LUpPUDRHdXZ6WEpkYU9lVEJXT1c2ODEyZFBVajhzNTR0MHZDRk9GXzc4R3hJbVRURTNZTW5CU2tvbmNlckZaaE5yR1MxT3BkYWxwU3ZWYjdSMGNudng0d0piNW5scm9pYmQ?oc=5)
+
+---
+
+### [Woman with abdominal pain and kidney stone history en route to hospital, Delray Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFZORVJ5Qk1fNEMyQ1duRTNLaUVIaWl6U3cxdEJHM0ZVRjJYMVl3OWpPdHNjWDgxd19rUE1QcktoSGdhUWZUb0JGVEVRLUg3VDg0cTI1ZE9vMnBmbk5ab2k1RUROYnpnWmpFcVZFVGtaTnZUUFpQYUxPWTRhOFhoZEFMQnYycmhmNVJvZTRZaHd5Y2tRb3JhelhsYVNROXUySUkyeWV1TFBITXExcHYzQktXU1YzbEVhQzlhUmdieXhnVDJZS0wwQ3d2WkZEMnZrUEpZUGswaHVZeGZXbVJwaUZVTQ?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFZORVJ5Qk1fNEMyQ1duRTNLaUVIaWl6U3cxdEJHM0ZVRjJYMVl3OWpPdHNjWDgxd19rUE1QcktoSGdhUWZUb0JGVEVRLUg3VDg0cTI1ZE9vMnBmbk5ab2k1RUROYnpnWmpFcVZFVGtaTnZUUFpQYUxPWTRhOFhoZEFMQnYycmhmNVJvZTRZaHd5Y2tRb3JhelhsYVNROXUySUkyeWV1TFBITXExcHYzQktXU1YzbEVhQzlhUmdieXhnVDJZS0wwQ3d2WkZEMnZrUEpZUGswaHVZeGZXbVJwaUZVTQ?oc=5)
+
+---
+
+### [Man with kidney stone pain calls 911 in La Mesa, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSERuZm5zUkczVVYzeTlPTkdsTW1HTW16ZTZGWURCR3BaWHhBMFVSR1pnangyd2VCSUNJVjA2bEpUX3JLY3dDWWo5Nlh1WnE1UFVsNlF2Tm15alpYTUNObDhPak1xaWozMmN6TmdtVXBnN2FpcG5Pcml6YTdZU0VaYUhfZ18wT1F0ZWZXa3YwaTlheWhjLVN1cDhTMlZxbEUtWXIwRzh3TmpNaXBSUUlqb2FfUmk5ZjM3OU1EWg?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSERuZm5zUkczVVYzeTlPTkdsTW1HTW16ZTZGWURCR3BaWHhBMFVSR1pnangyd2VCSUNJVjA2bEpUX3JLY3dDWWo5Nlh1WnE1UFVsNlF2Tm15alpYTUNObDhPak1xaWozMmN6TmdtVXBnN2FpcG5Pcml6YTdZU0VaYUhfZ18wT1F0ZWZXa3YwaTlheWhjLVN1cDhTMlZxbEUtWXIwRzh3TmpNaXBSUUlqb2FfUmk5ZjM3OU1EWg?oc=5)
+
+---
+
+### [66-year-old man with kidney stone unable to urinate, East Syracuse NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTY3a3Rpa0JIbFgyb2ZROGdyY1NhYmstb09qdnpFUjczZTRmc3BzTlZfR3p5bnFsdVJMTktIZi1mNU9BaWRkNFRlQ2tmdVdGYWp4UEFDSnF1SjhKVnZ2M2lTOGRmSTUxTkZxWWZhSWlzRWRRa0ZvZDVRX1Zkdzduckc1S2FsNDZyRUdOZzFGS0x6WHlQWV9XSGZLaGVUeHQyRXdCS3BQZ0Y4Y3Iyd3BwWVdZVHA1X19HVjFVZjExWnBHYndU?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTY3a3Rpa0JIbFgyb2ZROGdyY1NhYmstb09qdnpFUjczZTRmc3BzTlZfR3p5bnFsdVJMTktIZi1mNU9BaWRkNFRlQ2tmdVdGYWp4UEFDSnF1SjhKVnZ2M2lTOGRmSTUxTkZxWWZhSWlzRWRRa0ZvZDVRX1Zkdzduckc1S2FsNDZyRUdOZzFGS0x6WHlQWV9XSGZLaGVUeHQyRXdCS3BQZ0Y4Y3Iyd3BwWVdZVHA1X19HVjFVZjExWnBHYndU?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaXFHbU9Ram1ja0g4MEp2SG90WTJKRFh0RjFYb3gxQmUwYW9OTzNBNmd3a3dmUU9qMU9aZDhiZTdxcHVNZ2xvMEQ2X3NWMjZoUktJWXk2bXU3WGlVRXVibWx4ajcyWEtHMlJwZmFER2dOY0JEeTlLYkN2ZjB3Rl83QmtqdkJTYXBBWkwwb25WTHlleXNaaVNublJDUFZUZzJEd19wWVhOM0hDemV3SnE5RVVjZ28tMmRTcFkydi1FbkpYdUxCYy14azhJQmhqUTVfblFzdjVaZ1FpdG13Nmc?oc=5)
+
+---
+
+### [Can Winter Increase Your Risk Of Kidney Stones? 7 Things To Know](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGFvclNpa2lmU2JWdjZObVVuZlYwSjFDMTU2d1B1WWpxZmJVOXpSbllMOG10U241SVZITEZiX1hIQ1k2YUx1OVRBaDB1YXZaa185YWt2cGE0YWNsdnFjbVBZOXlQWlpMVnRVY1NJb3BNX0REQW41RnFpdWFOdno3V255U2F0ZUFrWGJ6RmtsUGFQLVJGZC1oRzJ2dnhWdmM4VWkxMFFSX2F2RFd0X21YX3FWSnFySzZEVXZtejJkWkxfanE0c09iUC1XZXVVQms5ckhaMkw2TDIwQdIB3wFBVV95cUxQUGJLVHpXVnBYS2x5cDFXb01HVmUyXzVXRmtLTkZTczVzQWdhcjQzRGhqVjhWMk15NFIzQmZLaS01a2NRUWl3NXNZbGlZc0lXWGlzdlhFVUdxNXBycnl6UWc1UlRVUXp1UE5rZjhsMTlHMXR6NXg0SEkzbjRKRUU4OGVURm1SeWpXX1BYaE9xNXdLcHV3bVo4MlBEU0h3dzU5OG56aDVFOE5sMXlBOXpJNTltNUhGa0tNVXduQ0tQcWZQSTdRLTRpR0JlTWJYOGpKeHplZ0d6cFJfZ0gxcnNN?oc=5)
+
+2026-12-28
+
+Source: [News18](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUGFvclNpa2lmU2JWdjZObVVuZlYwSjFDMTU2d1B1WWpxZmJVOXpSbllMOG10U241SVZITEZiX1hIQ1k2YUx1OVRBaDB1YXZaa185YWt2cGE0YWNsdnFjbVBZOXlQWlpMVnRVY1NJb3BNX0REQW41RnFpdWFOdno3V255U2F0ZUFrWGJ6RmtsUGFQLVJGZC1oRzJ2dnhWdmM4VWkxMFFSX2F2RFd0X21YX3FWSnFySzZEVXZtejJkWkxfanE0c09iUC1XZXVVQms5ckhaMkw2TDIwQdIB3wFBVV95cUxQUGJLVHpXVnBYS2x5cDFXb01HVmUyXzVXRmtLTkZTczVzQWdhcjQzRGhqVjhWMk15NFIzQmZLaS01a2NRUWl3NXNZbGlZc0lXWGlzdlhFVUdxNXBycnl6UWc1UlRVUXp1UE5rZjhsMTlHMXR6NXg0SEkzbjRKRUU4OGVURm1SeWpXX1BYaE9xNXdLcHV3bVo4MlBEU0h3dzU5OG56aDVFOE5sMXlBOXpJNTltNUhGa0tNVXduQ0tQcWZQSTdRLTRpR0JlTWJYOGpKeHplZ0d6cFJfZ0gxcnNN?oc=5)
+
+---
 
 ### [Tablo recalls near-fatal kidney stone attack in London](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
 

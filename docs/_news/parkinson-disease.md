@@ -3,9 +3,9 @@ layout: default
 title: "parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about parkinson's (Parkinson disease). 18 articles, 8 related drugs."
+description: "Health news about parkinson's (Parkinson disease). 19 articles, 8 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about parkinson's (Parkinson disease)?">
-<strong>parkinson's (Parkinson disease)</strong> currently has <strong>18 news articles</strong> and 8 related drugs.
+<strong>parkinson's (Parkinson disease)</strong> currently has <strong>19 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “parkinson's” and lis
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Top 10 Parkinson’s disease stories of 2026 - Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+2026-12-29
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
+
+---
 
 ### [Human iPSC-Derived Tissue-Engineered Nigrostriatal Pathway for Chronic Restoration of Dopaminergic Axon Tracts in a Rat Parkinson's Model (Adv. Healthcare Mater. 48/2026) - John Wiley & Sons](https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocFRIYkJnb3RzaENiN3c1UVZuSUl4MEdDTW5KZVBvRDBRQ3VtWHdacThYc3pOVDk4SXByeFNLVDlTTHlrVDE3S1BQdE5KeFpSS1BUWGJpM192WDFsV0R5SGJIOGFkVkhyY29ydmRzNTZaVnVqb1E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Atenolol News
@@ -126,6 +126,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXZmLUNDY0
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
+
+---
+
+### [New hypertension drug gets US FDA nod: Hope for patients with uncontrolled BP? - The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0R2YUpQUVYxSFhmNk4zOFNQRFctalVNV2Y3a2FHMmZuVUY1VTdRLWFvRzVqQWZrVkp6UlMwcW9uNFBfYmdhQWFoQ1o0djZXZjNpX1ptRjhSdWpKckJFWGFvUk1YalhESHBRdEJpaTdDWGwtSzJKSDB3Rmt0M3RaUmZpYnNUeFpNTUF0aGVCLWtQTmgxWjlMMGJTdEpGaU1GVGFnOVRRZDJweHZPRUE2dkUyazhpVUtvX2JB0gHCAUFVX3lxTE42TlIxTEVvcllqS0l6ZEFDSTNHLTlJM2J1UTJuQTg1N1FZRWxTb2pVdUpwazRqNHRoajI5STh1MDRZeG8tZDFhZzk1dUZ6cFJFakFlem1iQnZ2dmNZT3l5ZlBmMDV4Z04wdk1MaWNaNFdIZ1pZOHNQM1dyZy1XLXhuc3F4YjY2WWZWRzd3NWhneHZ2Sm1IdnNqNTFEOGM3YW83TDBvMUpndE9ZckF0OUtKUEdxbHhLeTdjenp4clEweS13?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [fox23maine.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa3preGZORXRMWTI1emtrV1ZlX1FiTEc5eFdHUnBvS3k0M0doSm9KU0YwYVlSVHlCWU5FV3ZFOVhlRVl4d1ZUOEQ0b0gyLV9LU2VOMVE0cVQzQ3Y5ZVRRYnN5ZU5YTnZxNkloR05xUWRVdXUzZXYteVZxR3Y3TXFDNDdEZXljdzlJaVVTNlVMbVBQQklQb3g2R19zTnQ5bk5OaUtOTWZNMmc?oc=5)
-
----
-
-### [Delivery Worker Suffering Cardiac Arrest at Warehouse Revived via Video Call Guidance](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUEwV3NrVzJQRXZHRmxQX0IyQkh0MEpGUXVBY09WZEwtNm9CRUFCUjlkN05OR0I1UEpGRzh4UW1BdWRVZEQ3S3JnS2l4TzdWY3JLRF9PR3VBeFBLbXE5ZF9EMEhqQnpFQjY2a0o0T0hHXzk4a0gtM3RIRjBmT245R3lrVFdrMXdlNnVVMHM5eF8wc25xQjRCS1V3Zw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [mnews.sbs.co.kr](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUEwV3NrVzJQRXZHRmxQX0IyQkh0MEpGUXVBY09WZEwtNm9CRUFCUjlkN05OR0I1UEpGRzh4UW1BdWRVZEQ3S3JnS2l4TzdWY3JLRF9PR3VBeFBLbXE5ZF9EMEhqQnpFQjY2a0o0T0hHXzk4a0gtM3RIRjBmT245R3lrVFdrMXdlNnVVMHM5eF8wc25xQjRCS1V3Zw?oc=5)
 
 ---
 

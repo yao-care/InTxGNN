@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Metformin News
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcmw0Q3BEYnVTZWFRYVpIWThMc3MxVlZzRTgzQzREVXJzVnh5Z3VNVi1QZEoxRS1US2hO?oc=5)
+
+---
+
+### [Vitamin D in Newly Diagnosed Type 2 Diabetes Mellitus: From Molecular Mechanisms to Clinical Realities](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTRsMlZXY3RrbDNVQ3dHckk2eHM4OWw0dmU0ODB4MXNZMzlvTlk1TTJXMk15cFZMQzlGMVdEa3Q4dTZSOEcwSUlOWnBMcFlZcXNBdjhaaFg2UEZpQnJrNU5oWWctcmZ3M21tT2xnelR0SnhkdGJFSTB1YzQ2UGZnLUpsVWhQVEtEREtSclE0dFpHTE95cXR0SnN4Y3ZjbEFYdmN2Yms1dkV1a1pNOVF5bkNjRTJOVG1wY09yUmVRZlVfTHNhVk5FV1RPQjk5RmlYd3lZbm1BZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes mellitus</span> <span class="news-indication-tag">type 2 diabetes mellitus</span>
+
+<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication; “type 2 diabetes mellitus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTRsMlZXY3RrbDNVQ3dHckk2eHM4OWw0dmU0ODB4MXNZMzlvTlk1TTJXMk15cFZMQzlGMVdEa3Q4dTZSOEcwSUlOWnBMcFlZcXNBdjhaaFg2UEZpQnJrNU5oWWctcmZ3M21tT2xnelR0SnhkdGJFSTB1YzQ2UGZnLUpsVWhQVEtEREtSclE0dFpHTE95cXR0SnN4Y3ZjbEFYdmN2Yms1dkV1a1pNOVF5bkNjRTJOVG1wY09yUmVRZlVfTHNhVk5FV1RPQjk5RmlYd3lZbm1BZw?oc=5)
 
 ---
 
@@ -121,7 +131,7 @@ Source: [Digital Health News](https://news.google.com/rss/articles/CBMiugFBVV95c
 
 ### [Beyond Screening: What Early Action on Diabetes Must Mean for India](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
 
-2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+2026-12-30 <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
@@ -166,6 +176,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2Z
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Live Science](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMG5mNXlFd042NTVOdTctTU9yQjVFYnZUM2w1RW85SGd5UkpSYndobFZpZFVHaVNrc0haM2k4eWtpeUh4MFh4N1FqZnBUZUVrWmxYajhsdUNoRlpnREViZEplUWxHeGNNd0JtUUw0ZGVaVFNVSG9IVE9kMnVCZXNaWm5sR0ZKcUVOU1JHY1doVElHbjFNZWRYNHF6cTZRYmdRTzZTYnZOOW9GVHFPSmtNVDFvN2NoNFdZZGZZOXMxOE9ZWkJxd0hzWHZSdEJPY3dvSjgzWnpubzFaMVAwa2RBY1FUcTBJVWM?oc=5)
+
+---
+
+### [Case Report Links Tislelizumab Exposure to Postpartum Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3FBZ1NZOUgyUzlSNVlOQ0ZwTHNQSDNFcmZEU0lzN3FqZFI5ejRCSk5wWDh1S0N4R3RpbmtsVDZQcWZLbkxPcnJQSmNNTDdVQi1CWGtNOWxiZHprTE81UWJrbGtMbVFRdk1QSnNXVFFDUVBIVlNTOEVhcWMzWXlSTzhPOUUyajdmNC1qUHRITEs?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3FBZ1NZOUgyUzlSNVlOQ0ZwTHNQSDNFcmZEU0lzN3FqZFI5ejRCSk5wWDh1S0N4R3RpbmtsVDZQcWZLbkxPcnJQSmNNTDdVQi1CWGtNOWxiZHprTE81UWJrbGtMbVFRdk1QSnNXVFFDUVBIVlNTOEVhcWMzWXlSTzhPOUUyajdmNC1qUHRITEs?oc=5)
 
 ---
 
@@ -246,6 +266,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cU
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
+
+### [Colorectal cancer patients with more of these gut bacteria tended to live longer](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
 
 ---
 
@@ -336,6 +366,16 @@ Source: [ETV Bharat](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmdpMk
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2dmRGVUaE5ZcnVFUWtjRXE3ZlpiRnl6LWpEMWtZbk5UUExzUmRwUlNxUGdlU3N5cnNHbXhyd3FGQ3pWdkJnd2pCRnE0dkVvMzNITkxwRmZkWGVoY0NQakdRSi1rMWNuVTNlVHRFVGRzNGRsVE1zNnNXSnJjckFQa29xWS1STWNhYTg4V0k2LUlYUUNaZkViYnFob3hFYm1H?oc=5)
+
+---
+
+### [What is Type 1 diabetes, and how can India improve its diagnosis and care? - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbks2RW9IdkRsY2ZCVDg2RjFMeE5jbDJjc2F1V2FVMVpJZi16b19PNWhsWGFVdzBlTFhjZGQycC10Z0dqQjJ5bEtaemRjSjh5SzM4TEkzMUgtRkNSOXc2QjZyeWxyWnZmaXpkSDFJelpYZkpEWURZR1NtRGJZQnV0VlZpLTBVN0R5R3NnNWpTSmJTNHp0dmF6TXJDVldybjBGblNhSnBwampGQk1EN29kNzJORGVYWG5yanFQdUU4cnhQOS1oVnlxX3RPWdIB0gFBVV95cUxORS1UOVk0UFpydElMbzJ2djUxWlI2RWxnM2l5cnYtejNDdFFoOGpiUTJvZGFmR0lPbmtfSldlUXhQekVTWmdIOXUzMVpGNE9TYmxwa0ZGeE1HME9TeTRhU3ZPM0hadERMaURtZk9pSkJOdTJ0UWlkSFpCem5GSUJhYnQ2Q19CVHFzVHNjczFuV3dYTGJDX3BaTnMyZHlMN0lOX2I1T2F0Zkd6eGNrSDdwT2pMeGJIUUcyMlc0bTBJLTZGdW1fR3NLMEg2YmxWSWlVQ3c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbks2RW9IdkRsY2ZCVDg2RjFMeE5jbDJjc2F1V2FVMVpJZi16b19PNWhsWGFVdzBlTFhjZGQycC10Z0dqQjJ5bEtaemRjSjh5SzM4TEkzMUgtRkNSOXc2QjZyeWxyWnZmaXpkSDFJelpYZkpEWURZR1NtRGJZQnV0VlZpLTBVN0R5R3NnNWpTSmJTNHp0dmF6TXJDVldybjBGblNhSnBwampGQk1EN29kNzJORGVYWG5yanFQdUU4cnhQOS1oVnlxX3RPWdIB0gFBVV95cUxORS1UOVk0UFpydElMbzJ2djUxWlI2RWxnM2l5cnYtejNDdFFoOGpiUTJvZGFmR0lPbmtfSldlUXhQekVTWmdIOXUzMVpGNE9TYmxwa0ZGeE1HME9TeTRhU3ZPM0hadERMaURtZk9pSkJOdTJ0UWlkSFpCem5GSUJhYnQ2Q19CVHFzVHNjczFuV3dYTGJDX3BaTnMyZHlMN0lOX2I1T2F0Zkd6eGNrSDdwT2pMeGJIUUcyMlc0bTBJLTZGdW1fR3NLMEg2YmxWSWlVQ3c?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2cl
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
-
----
-
-### [Neurologists on What Sugar Really Does to Your Brain｜Your Brain On (The Brain Docs)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96UXlwVUdUY05qUk56YVU2a1NjcnltUWZTLXJLN3ZZVVltTlA4b2xvd192RmR2WVhvcjZsbEZaVlRlcTJfVWtIUW5qVXBWbXJyWEZUSGtxRDZkQUltOFlF?oc=5)
-
-2026-12-23 <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “sugar” → original (approved) indication</span>
-
-Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96UXlwVUdUY05qUk56YVU2a1NjcnltUWZTLXJLN3ZZVVltTlA4b2xvd192RmR2WVhvcjZsbEZaVlRlcTJfVWtIUW5qVXBWbXJyWEZUSGtxRDZkQUltOFlF?oc=5)
-
----
-
-### [Exclusive: Indians Should Not Stop Taking Metformin For GLP-1 Drugs: Top Diabetes Doctors](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
-
-2026-12-23 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “metformin” → the news mentions this drug; “diabetes” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUVfUlZhRXJZbmMzYmo3VkQwV3VubUdWZG5Ib1ZJeFBlVGRna1lNYUFhb2RCYnB5VTgzakt3QkRHYTVUVnRrWUh1VUl0YlNuNUF1LWdmaXhMZUQ5ZVk0NFE5NE56TWZ0S3lhQjhhc2tUalFZRkx2dWNSdmsyRFNLbFdWMGpyektoOHVobHZpXzlEZ0otVXVNZHN0aWUyUFotS01oUzM5aUhONUVUNkxTOURfcFoyYVFUNEZMeWh1aWJndw?oc=5)
-
----
-
-### [Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzRW5ZaXVRZFFld1B5TnRlYUNwaUlUam9paXRqdVNQY3hIbDRfVjFPWXBSS2xyYndROWtxUEhDN1BnYmxSdHpFMTBRUm5xLTZ2LVI1SUVrbnhZS2VXcnc3dVhuZzdRNy1YanZHRm94WHFsbEZmMzVTdzcwbnBiTkpyQlE3VHo3dEpiOWN5MlZqUk5ua0FNN2k0VWZnalBZZHVBaWJpX0dieHJmOHB1MDhXUmVXU3BRVE85dy1STmU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [EU-Startups](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzRW5ZaXVRZFFld1B5TnRlYUNwaUlUam9paXRqdVNQY3hIbDRfVjFPWXBSS2xyYndROWtxUEhDN1BnYmxSdHpFMTBRUm5xLTZ2LVI1SUVrbnhZS2VXcnc3dVhuZzdRNy1YanZHRm94WHFsbEZmMzVTdzcwbnBiTkpyQlE3VHo3dEpiOWN5MlZqUk5ua0FNN2k0VWZnalBZZHVBaWJpX0dieHJmOHB1MDhXUmVXU3BRVE85dy1STmU?oc=5)
-
----
-
-### [London-area teen gets diabetic alert dog to help manage Type 1 diabetes - CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
-
-2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 1 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlIxZEJhSnFXMHJvd0RlX1dIMi1IcXlOUkZtNC13TnpRaVN2MTJjanBjWXBsU21BYjNZOFFfUGtkSGp3SmpVcHJMNEQ5Z3dLVEItMTMxT2JBVTdmNDJYSWluaFcxamcwZFlaX2FTWEsyV2xKY2lVZkJLTnNCaG5YVncta1dUUFJ3Z01NUXQ3LVZycElWNFpoSjU4NUdoTlFIR1J2M1lhdXlDQTh1aVNV?oc=5)
 
 ---
 

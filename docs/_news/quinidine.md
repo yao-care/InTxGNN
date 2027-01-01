@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Quinidine News
@@ -237,9 +237,9 @@ Source: [Good News Network](https://news.google.com/rss/articles/CBMilAFBVV95cUx
 
 ### [Scientists find a surprisingly effective way to reduce irregular heartbeats - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
 
-2026-12-25 <span class="news-indication-tag">irregular heartbeat</span>
+2026-12-25 <span class="news-indication-tag">atrial fibrillation</span>
 
-<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU01VVy1JNnI0Q09TUjd5c3NoTFZ1ay1lbko3Ym1hOTd3ZXBNZ3ZPTDJwVkpfaDZpUXBwQjFwNUlFM09wU1BGVmFzUEdVTkUxSzB1djJTRTJaSEFwa3dsdWVjMXpOOWFWcmxKRy1QQQ?oc=5)
 

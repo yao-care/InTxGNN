@@ -3,9 +3,9 @@ layout: default
 title: "severe headache (migraine) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe headache (migraine). 29 articles, 1 related drugs."
+description: "Health news about severe headache (migraine). 28 articles, 1 related drugs."
 permalink: /news/migraine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # severe headache (migraine) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about severe headache (migraine)?">
-<strong>severe headache (migraine)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>severe headache (migraine)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “severe headache” and
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Researchers compared five everyday drinks and only tea showed a link to migraine](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
 
@@ -253,14 +253,6 @@ Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25p
 2026-12-04
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
-
----
-
-### [When to suspect a brain aneurysm: sudden severe headache is key warning sign - China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
-
-2026-12-01
-
-Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "constipation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about constipation. 8 articles, 4 related drugs."
+description: "Health news about constipation. 10 articles, 4 related drugs."
 permalink: /news/constipation/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # constipation News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about constipation?">
-<strong>constipation</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>constipation</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “constipation” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Ignoring constipation could invite bigger health problems: Dr Pratik Tibdewal](https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUl94ZFRLQm9TN09aNEtTcEt1a0tCZDR1ZjI5NEs5UEctNG40cVRwOElBR3Z0T1RFT2pob1JDNWlkYkZaUlN1c0Rpb0cxVl95RDJfS0hjdzVKY3pmV0NuZmpidkJRc1M1WjZ3?oc=5)
+
+2026-12-31
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUl94ZFRLQm9TN09aNEtTcEt1a0tCZDR1ZjI5NEs5UEctNG40cVRwOElBR3Z0T1RFT2pob1JDNWlkYkZaUlN1c0Rpb0cxVl95RDJfS0hjdzVKY3pmV0NuZmpidkJRc1M1WjZ3?oc=5)
+
+---
+
+### [Constipation worsens in winter: Don't ignore these 10 symptoms; drink 4 litres of water and eat these 9 foods - Bhaskar English](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVF9aQWlNRlh2WlZXdkcyYWEwLUtZR0gtYnZfdElVdGVnb0lxYndJcGdleFYwZDkwdjRQbUV5WmtKVGJ1aWpIWjIyQUJURk92VDVZMTRCeDlUa3F3ZlUzOFdIcUZXbGQxUHFrRjdROGF4eU51UVlXZUN4SXpPOHM4LW0wcDRjeTFNSHR6RGxJM0JNRml4UWtHdHVDWFZtdlpFaS00YXpKWnRhTnJKRmkzSTBiajVfQdIBuwFBVV95cUxNdGdnLVVocXkyVHE4eExaWFFmelBGcVBoQ1BxaTEtOE12QlhHMkZOMXRFWllORGJOOXQxQVdESnhldG9WNHZjeXRrVlAzaWVXbFNjUFJUV0ZNcGFWX05ncmpzQUU2VTduX2ZCNU9jby1TcGhzVzdOdzd0Q01fbzFXZEgyOEx2QjZkNm9SeUd5eDB1aEZTZ1Y3dnRRMXU3bjVzNDliQ3AwUTRJYnkzS0RYMncxNDlqa0toajJn?oc=5)
+
+2026-12-29
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVF9aQWlNRlh2WlZXdkcyYWEwLUtZR0gtYnZfdElVdGVnb0lxYndJcGdleFYwZDkwdjRQbUV5WmtKVGJ1aWpIWjIyQUJURk92VDVZMTRCeDlUa3F3ZlUzOFdIcUZXbGQxUHFrRjdROGF4eU51UVlXZUN4SXpPOHM4LW0wcDRjeTFNSHR6RGxJM0JNRml4UWtHdHVDWFZtdlpFaS00YXpKWnRhTnJKRmkzSTBiajVfQdIBuwFBVV95cUxNdGdnLVVocXkyVHE4eExaWFFmelBGcVBoQ1BxaTEtOE12QlhHMkZOMXRFWllORGJOOXQxQVdESnhldG9WNHZjeXRrVlAzaWVXbFNjUFJUV0ZNcGFWX05ncmpzQUU2VTduX2ZCNU9jby1TcGhzVzdOdzd0Q01fbzFXZEgyOEx2QjZkNm9SeUd5eDB1aEZTZ1Y3dnRRMXU3bjVzNDliQ3AwUTRJYnkzS0RYMncxNDlqa0toajJn?oc=5)
+
+---
 
 ### [Why we get constipation or diarrhoea when we travel and what to do about it - The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjJYYUZXYlZXTG1NS3l4dFk0UkFaclllVm51V2ZYeU9LdW5mYzNCMjNjWmxQZFhVOEphYkJKWUdTMWRab0x6Vmh0MVlKVkgwbWZLM1hhUG9RMUR0M3NkNWF1MHZtdmlkVjRvRjhlN1lBQkFCa04zNWZpZUVBcUtkUDRsNTN0VEJwYmJJTUk5LXRIelRxSlpQSjBxRkhLaDIxaWI3NWhaaUJ0VDQxeTVBZ0cxM0UtR1JVSHY4anNZRUJjM3RIdzZMeTdyclViY2FVd1HSAdgBQVVfeXFMUEt6NnhhQjdrYnhvSk52eGx0N01USWJ0aU9wRGROTHBIX0pYdks5ZjlEV1N5RzJaQnZ1Xy1aM2N0eDlzTklkT1ZvTU5XWkhoaWRkVzB1eFNGWUdidTlCTE5jekhmVXRXX2NMbldGMWl6QklxbVZZOXhhdkpseW45MFZWRHlFU1lNYUpaR1NsQzRZZ3FvdWVuMTRzZ09SOThqR2xpcV82dUxxTHdJblpzZDZ5UG9VRHozWXQtTGRLeHlXalJPUUdPTTlaWFVweG5NcWF6dS1TZmF3?oc=5)
 

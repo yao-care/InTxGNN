@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ceritinib News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 
 ## Related News (50)
 
+### [The deadly disease that can develop without symptoms - The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
+
+---
+
 ### [Do We Need to Start Screening Nonsmokers for Lung Cancer? - Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlctLTZDVmZzMGFoQ0NNWnNvQ0lpUHVmWlpyWmFIV0lNVUNva2tvQzJGRVlqS3NQR2szWVZLRU96OG1iWHprR2d5U0hxbXpPLTllTlNJX3g3dUZfTTA4N3loeDB3YVlLUE5sUGEwWllxUW5vWFh1dXJ3MWMtODN5cw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -60,6 +70,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN3k1TEtidjVBMHRuNTlQTVBsaXd5ZW5YRXNxdWgtc3p6TXJuRl81YzhtdEoyNm5wblJvcHNoUnROWnNjY2F4WWh2b1AxV0N2WC1hQmlBdlhJaHk1NnpfN0t5c1hvUzhiUmNZcXFUMHBjdUdYVmdOTnItQlJlbzFVWU8yUlpFemRQMExjU1AyTUQybXNFczFrSWYzdkVnREtCMGZxWE9vQWhDZ1B6TDdPYmk0a1FPOFNhYzRxeWVvcXNPNWhwOGh4WTNnNjJTMWRXQklycVRFYlNhQdIB3wFBVV95cUxQazluRERicUZOMTVoWkFSU3MzMkljN0lmY1A1NmtFYkl0VllwWnoyZ1RiNldGMm5tZUlnV1pSRW5oMzNHUUVZb2VIeUxESWZGYVF6Ulk4WjFkRGY1cFB5VXgtQjVXNzRtRDBJYVVwYzlTbXQzd2xUR0pXOERBLXlDeXhzaGIzSUJKQUxVY0xiYzlscHp3Nmp5bWRXVHJ1b3BzVF8tOC1KazBlSzVaZl9SaHlDYXNJTXRrNmFoNmpFZFVvbEFNMkFuclNacEYyZXpJUU0yUmtwUEpmV1J0VVdv?oc=5)
+
+---
+
+### [Can air pollution cause cancer? What to know about your risk - UT MD Anderson](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOUFHSGNtMTJ2V0Q2YUVLY0U0OElHN1N3dGRiQ19UMmtSTVl0LUFLT1p4RmxUMzNON2tiSGJHd05pci1ITzMwaW9SWFg5bDc1ZllkNC1kN2xxR2kwMGlpZ3J1Y2lib0RvZHJtSkoxMUdXT2RPSTVEUXhnN3RaYy1kQk83TnRhekZYelQtOHFpemJ2Y1JLbnFOam04TGZQR25IeVNEUEt3MmN4dUZrUFJ6bklpYVpYYlBV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOUFHSGNtMTJ2V0Q2YUVLY0U0OElHN1N3dGRiQ19UMmtSTVl0LUFLT1p4RmxUMzNON2tiSGJHd05pci1ITzMwaW9SWFg5bDc1ZllkNC1kN2xxR2kwMGlpZ3J1Y2lib0RvZHJtSkoxMUdXT2RPSTVEUXhnN3RaYy1kQk83TnRhekZYelQtOHFpemJ2Y1JLbnFOam04TGZQR25IeVNEUEt3MmN4dUZrUFJ6bklpYVpYYlBV?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2NMNlU5Y
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
-
----
-
-### [circNTNG1 Overexpression Slows Lung Cancer Cell Growth in Lab and Mice](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
-
----
-
-### [Racura Oncology Expands HARNESS-1 Lung Cancer Trial to Four Active Australian Sites](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGFhWEVUeWZaUUxxZHRPSEkxX0hWTGpVdUF4WDJfNk5PaGpkcHJqVF8tMUJFRi1feHhLVGJLMkg0elpwRU1VNXpTaEJMUGJkdDlqbGFvVWNqZEZYRGRqVThwbDBCVThCNnBvcXhqZEF0YzJRWmRyRjZLeTlub3QyOFpTRnY1eWxGV3JITlZaNjJRRTVLWXVzMnBHRTMtS1Y0ZjJ1S2pHTkE0amZ2NWpNa3lhU1YtSnNCdm9lTnNoMXZnMTQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGFhWEVUeWZaUUxxZHRPSEkxX0hWTGpVdUF4WDJfNk5PaGpkcHJqVF8tMUJFRi1feHhLVGJLMkg0elpwRU1VNXpTaEJMUGJkdDlqbGFvVWNqZEZYRGRqVThwbDBCVThCNnBvcXhqZEF0YzJRWmRyRjZLeTlub3QyOFpTRnY1eWxGV3JITlZaNjJRRTVLWXVzMnBHRTMtS1Y0ZjJ1S2pHTkE0amZ2NWpNa3lhU1YtSnNCdm9lTnNoMXZnMTQ?oc=5)
 
 ---
 

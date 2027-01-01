@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about type 1 diabetes (iddm 1). 32 articles, 2 related drugs."
 permalink: /news/iddm-1/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # type 1 diabetes (iddm 1) News
@@ -32,11 +32,11 @@ This page brings together the latest health news about “type 1 diabetes” and
 
 ## Related News (32)
 
-### [Beyond Screening: What Early Action on Diabetes Must Mean for India](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+### [What is Type 1 diabetes, and how can India improve its diagnosis and care? - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbks2RW9IdkRsY2ZCVDg2RjFMeE5jbDJjc2F1V2FVMVpJZi16b19PNWhsWGFVdzBlTFhjZGQycC10Z0dqQjJ5bEtaemRjSjh5SzM4TEkzMUgtRkNSOXc2QjZyeWxyWnZmaXpkSDFJelpYZkpEWURZR1NtRGJZQnV0VlZpLTBVN0R5R3NnNWpTSmJTNHp0dmF6TXJDVldybjBGblNhSnBwampGQk1EN29kNzJORGVYWG5yanFQdUU4cnhQOS1oVnlxX3RPWdIB0gFBVV95cUxORS1UOVk0UFpydElMbzJ2djUxWlI2RWxnM2l5cnYtejNDdFFoOGpiUTJvZGFmR0lPbmtfSldlUXhQekVTWmdIOXUzMVpGNE9TYmxwa0ZGeE1HME9TeTRhU3ZPM0hadERMaURtZk9pSkJOdTJ0UWlkSFpCem5GSUJhYnQ2Q19CVHFzVHNjczFuV3dYTGJDX3BaTnMyZHlMN0lOX2I1T2F0Zkd6eGNrSDdwT2pMeGJIUUcyMlc0bTBJLTZGdW1fR3NLMEg2YmxWSWlVQ3c?oc=5)
 
-2026-12-30
+2026-12-25
 
-Source: [orfonline.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlQ3TUp1ZW15eXRGY2RIZzB5OXFOSUhINkZYYWR0ekFnQUlKOXZUck5XNlVNd0FtVzQ3N1lJcG80ZXB4c2VvdE40VnJUUi1TWUd1SU1nRTROajVjU0NyaWFrY3lLQkN4VmY3ZkNFLWxqdjhVWHhIY3FXZ09QWV9NRWlsWndGNEdqYTNKMUh2Q1pBdktWUk1fT0lDRHpNcTJCcjVDQkpJNE4?oc=5)
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbks2RW9IdkRsY2ZCVDg2RjFMeE5jbDJjc2F1V2FVMVpJZi16b19PNWhsWGFVdzBlTFhjZGQycC10Z0dqQjJ5bEtaemRjSjh5SzM4TEkzMUgtRkNSOXc2QjZyeWxyWnZmaXpkSDFJelpYZkpEWURZR1NtRGJZQnV0VlZpLTBVN0R5R3NnNWpTSmJTNHp0dmF6TXJDVldybjBGblNhSnBwampGQk1EN29kNzJORGVYWG5yanFQdUU4cnhQOS1oVnlxX3RPWdIB0gFBVV95cUxORS1UOVk0UFpydElMbzJ2djUxWlI2RWxnM2l5cnYtejNDdFFoOGpiUTJvZGFmR0lPbmtfSldlUXhQekVTWmdIOXUzMVpGNE9TYmxwa0ZGeE1HME9TeTRhU3ZPM0hadERMaURtZk9pSkJOdTJ0UWlkSFpCem5GSUJhYnQ2Q19CVHFzVHNjczFuV3dYTGJDX3BaTnMyZHlMN0lOX2I1T2F0Zkd6eGNrSDdwT2pMeGJIUUcyMlc0bTBJLTZGdW1fR3NLMEg2YmxWSWlVQ3c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "iron overload (hemosiderosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about iron overload (hemosiderosis). 3 articles, 2 related drugs."
+description: "Health news about iron overload (hemosiderosis). 4 articles, 2 related drugs."
 permalink: /news/hemosiderosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 ---
 
 # iron overload (hemosiderosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about iron overload (hemosiderosis)?">
-<strong>iron overload (hemosiderosis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>iron overload (hemosiderosis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “iron overload” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Novartis Updates Exjade Prescribing Information for Chronic Iron Overload Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9SRm9SWm5PWXNHWkc3WGEyQUI0QjFQLTRyRThWMVJ0c0JQdXNjTWZjb3VsU0g4MTRVdzFTZjlSckZNY2dzLThjb0ozMVJDUHRHQ1JfUXRZcUdZWnZDT2wtRFhSdVZCbDdfY0daU3VBYk1QOE9pM1dHREtCZTJXTVBJQ2VoSWhFNWRwVE5qdXJZMUZIX0luRGZtOXlPVGRsMkxzaXdOTXVlSUE5TFdqMg?oc=5)
+
+2026-12-28
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9SRm9SWm5PWXNHWkc3WGEyQUI0QjFQLTRyRThWMVJ0c0JQdXNjTWZjb3VsU0g4MTRVdzFTZjlSckZNY2dzLThjb0ozMVJDUHRHQ1JfUXRZcUdZWnZDT2wtRFhSdVZCbDdfY0daU3VBYk1QOE9pM1dHREtCZTJXTVBJQ2VoSWhFNWRwVE5qdXJZMUZIX0luRGZtOXlPVGRsMkxzaXdOTXVlSUE5TFdqMg?oc=5)
+
+---
 
 ### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
 

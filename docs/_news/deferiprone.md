@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Deferiprone. 8 predicted indications."
 permalink: /news/deferiprone/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 ---
 
 # Deferiprone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Deferiprone?">
-<strong>Deferiprone</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Deferiprone</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Deferiprone with the latest 
 <p><a href="{{ '/drugs/deferiprone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Novartis Updates Exjade Prescribing Information for Chronic Iron Overload Treatment](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9SRm9SWm5PWXNHWkc3WGEyQUI0QjFQLTRyRThWMVJ0c0JQdXNjTWZjb3VsU0g4MTRVdzFTZjlSckZNY2dzLThjb0ozMVJDUHRHQ1JfUXRZcUdZWnZDT2wtRFhSdVZCbDdfY0daU3VBYk1QOE9pM1dHREtCZTJXTVBJQ2VoSWhFNWRwVE5qdXJZMUZIX0luRGZtOXlPVGRsMkxzaXdOTXVlSUE5TFdqMg?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">iron overload</span>
+
+<span class="news-basis">Link: “iron overload” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbl9SRm9SWm5PWXNHWkc3WGEyQUI0QjFQLTRyRThWMVJ0c0JQdXNjTWZjb3VsU0g4MTRVdzFTZjlSckZNY2dzLThjb0ozMVJDUHRHQ1JfUXRZcUdZWnZDT2wtRFhSdVZCbDdfY0daU3VBYk1QOE9pM1dHREtCZTJXTVBJQ2VoSWhFNWRwVE5qdXJZMUZIX0luRGZtOXlPVGRsMkxzaXdOTXVlSUE5TFdqMg?oc=5)
+
+---
 
 ### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
 

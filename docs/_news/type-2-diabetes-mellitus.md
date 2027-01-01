@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about sugar (type 2 diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/type-2-diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # sugar (type 2 diabetes mellitus) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “sugar” and lists the
 </div>
 
 ## Related News (50)
+
+### [Vitamin D in Newly Diagnosed Type 2 Diabetes Mellitus: From Molecular Mechanisms to Clinical Realities](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTRsMlZXY3RrbDNVQ3dHckk2eHM4OWw0dmU0ODB4MXNZMzlvTlk1TTJXMk15cFZMQzlGMVdEa3Q4dTZSOEcwSUlOWnBMcFlZcXNBdjhaaFg2UEZpQnJrNU5oWWctcmZ3M21tT2xnelR0SnhkdGJFSTB1YzQ2UGZnLUpsVWhQVEtEREtSclE0dFpHTE95cXR0SnN4Y3ZjbEFYdmN2Yms1dkV1a1pNOVF5bkNjRTJOVG1wY09yUmVRZlVfTHNhVk5FV1RPQjk5RmlYd3lZbm1BZw?oc=5)
+
+2026-12-31
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRTRsMlZXY3RrbDNVQ3dHckk2eHM4OWw0dmU0ODB4MXNZMzlvTlk1TTJXMk15cFZMQzlGMVdEa3Q4dTZSOEcwSUlOWnBMcFlZcXNBdjhaaFg2UEZpQnJrNU5oWWctcmZ3M21tT2xnelR0SnhkdGJFSTB1YzQ2UGZnLUpsVWhQVEtEREtSclE0dFpHTE95cXR0SnN4Y3ZjbEFYdmN2Yms1dkV1a1pNOVF5bkNjRTJOVG1wY09yUmVRZlVfTHNhVk5FV1RPQjk5RmlYd3lZbm1BZw?oc=5)
+
+---
 
 ### [Vitamin D in Newly Diagnosed Type 2 Diabetes Mellitus: From Molecular Mechanisms to Clinical Realities](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRWZ2ZFRUR25mZlJBY3FFQ0tTdWNoYUhpZVFVM1dSN1o2Sjk1MzNNTmxfckFfaDlUSXdpejh0Zl9kdmNGTmg1ZzJ3TmpWczdYX3VvSjFIaXBnc2dCMlZSbmxLSnY0eGE4bjhUMmJ2LUd2REZwSnBVRXFrdlVtSTFRR3EtdVRQVHZDVG45ZnNETU1wUG0xcmp3b2ZaZURQMGVCQW5YTFJtWVk4c3huZkJ6dE5iYnRfSmlYX2ZRRkFxVGRQSTRUak9OT3JqRlJ1eW1LOEt6VnV6ZTNkODRqM3RDdDBfa0N1U3NuRUI2dWlseXU?oc=5)
 
@@ -427,14 +435,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNR01vZ2JEM0
 2026-12-05
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmtnSG8zVk1oSE1raEZpVDZLN2RvWmFpUTd2Qzk2eG5qVzJqX1Bjd3FrMVo1a2dqUmtCQl9kN2oxUTVYcGlsYkhlVmZzWlB6UDlmaDJUcE9GeWlUeHR2SmxndHFYMXdjYmFlV2h0YTl4amNrSjJtRmdCcTdzckZFWFRJSS1ydFBxVTl5R0pkOENadlpmUkhsM0U5Zm5laVd2Qm1Vb2tlb1laX0F2TUozVnV6aFRCNnRMY1M5X2VuVm9wUHVaRGcxSWg1QXpLVkFzYzFYRWNnN002SERENGhGLWVn?oc=5)
-
----
-
-### [Understanding PCOS: From hormonal imbalance to metabolic health | The Daily Guardian - newspaper](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjODlfR2N2bTBaZEtMSzhvLXNvelV4N1lWLUFuNEtFRFBRRTk0b1FFM1FTU1F4aGNmcU9wN1NlQWVHdFVLVlNSQzRJYXI5NUM1OEtpSkp6dkI1T1ZSelJwU05rcFJuWXZ0bHFoQUxqQmxoRzI0Q0w1REw5OWh0anY5UVB2SlFSM0g3bkJMdmh2ZlNyWUVqTTA3N0NtTEMtWXdfYUU2eEluV2F3UzczQy0tWmdlTzFuX0dDTEs?oc=5)
-
-2026-12-05
-
-Source: [Magzter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjJTM1NjODlfR2N2bTBaZEtMSzhvLXNvelV4N1lWLUFuNEtFRFBRRTk0b1FFM1FTU1F4aGNmcU9wN1NlQWVHdFVLVlNSQzRJYXI5NUM1OEtpSkp6dkI1T1ZSelJwU05rcFJuWXZ0bHFoQUxqQmxoRzI0Q0w1REw5OWh0anY5UVB2SlFSM0g3bkJMdmh2ZlNyWUVqTTA3N0NtTEMtWXdfYUU2eEluV2F3UzczQy0tWmdlTzFuX0dDTEs?oc=5)
 
 ---
 

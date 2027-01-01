@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Oral Estrogen Therapy Associated with Increased Risk of Porphyria Cutanea Tarda: JAMA - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L4)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTzN0Y3llM3hJejBtMHktMW1tVWZDeEd3UjZKR245dG9aaUthTWRDZ3BqN3dRWmRBXzAybGszdTB5ZXMyeWZOSnBlb2J3VVVPazdfdU1tRm1lQ3FBbm1PRnFLUjJXOE5vekVKRjMxNU8zcnl6X2hqbFBpc2xIMHM1MlFneUtJaHhZM2JNR2hQY0FJRHNXMFFaY0thV1FSREtjSC1rTjZsZEpmSE5xcWNJeDJNZmVtenlfWVZfTEQwbVloRlRfb05mWHBqd1lTSU5FRkE?oc=5)
+
+---
 
 ### [NADA India teaches schoolchildren the difference between doping and substance abuse at KIYG](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFh0bl9NU1FUcE9QU3F2ZUJUMUNKY2VVTUZ3OEJZaFVodkVFLTRUel95d2xYVnIzbWpDcGd5ZjJhTmdpUWhOYkhrQl9TaEJoRUp6UnFlYksxSTVCaEJTMFdoTXRxeFJMc1BINFB0YzNfUmJlaHlGSzFnZmNPY0JuNmtPMU84S3VRR1dreWF0THVRaGRST1owbjZSRFg5cDEwVkNjZmF2Ml9WMmlIR1RTeGpXV3RMejZNMGg4RDZR0gHLAUFVX3lxTE05UE44bWl5VVNkUVNOMWxYcTRsa092ZWE1cG1CVGFxY3pVVnV1TEtaY3RCS1loR0ZfYlFpWVpwRml6WlpnU0luRWtheGhDeWJQT2VBNjhQbjVvMi1BNXp0U2pJbkJ3RFctSGV1LWt4TGJiMEZob09QbEZTRmZsV29QS21GMzFpZktGVWFPVW1IcnVwOXRXa1o2Qk5HWm16ZjFscW1HVEstTjBKaU1DNC1KUm5QYVVIMldwRzFLQnlrSTU4aldkMTdPOHJr?oc=5)
 

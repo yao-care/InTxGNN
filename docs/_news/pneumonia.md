@@ -3,9 +3,9 @@ layout: default
 title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung infection (pneumonia). 27 articles, 8 related drugs."
+description: "Health news about lung infection (pneumonia). 26 articles, 8 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # lung infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
-<strong>lung infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 8 related drugs.
+<strong>lung infection (pneumonia)</strong> currently has <strong>26 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “lung infection” and 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
 
@@ -251,14 +251,6 @@ Source: [411Mania.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjlnRkw
 2026-12-04
 
 Source: [National Blood Clot Alliance](https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3NmYjNoazlTV2R6c3pwSjZzbmVDeE40NFNNTmlQTXRCbUxBOUg1Q0ZQRDh1QktRN1VPVzcxZFJ0c3piQjN5OHRZWHFPSzNvRFJBZ3ZTWE9pOFJYUDk5U1g4SlBqYmRrTGZ5OVZsMFpVaUJoalNjeVlZNC1pRTNlNkx1Rk9uYXRRaHhQeTJ1ZjBERmxwRnAtX0hFdUozcTN4TENMekREdEY3ajZrdkNpWmlGdGt2Ync?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 24 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 22 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # cholangiocarcinoma (bile duct neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (22)
 
 ### [mTOR Blockade Boosts FGFR Inhibition in Preclinical Cholangiocarcinoma Models](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVBBR0cxSTdQODlac2ppODJmV3dyLWtpWlNjeHIzdGhVb3paWmxOQUtxZUtReXVOVVpLR0kwZERabVVUV0RXOTdxMWtJN2FDNkxMUjVYR1BaNUc1T2NrZTBac2RsZFU3MjlzbkZwWmdnWVc2UFZ0YWhtS0RNZGoxUDI0VVRQcHVPYTRyczRhalF3c3pOaWVSeWVGeUJEeWNrcmY2Ng?oc=5)
 
@@ -205,22 +205,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0dNSUxuejBmbThPZ0oyYmhQZ3F2MFZUNDRMb093RFlwV0xkWkNKM1R2UDBybDlOZnRLZkVIbEt5VWg0aU1RZEtNdnFSbWpVRTV5NXhkVjlGOFdTclZ0TTJaM0wxSGVfZUJma0wzdjYwdXNPcmsyMlBGbWFYNWUtNHNmM1ZmZUxiQnFjMGtGU2E?oc=5)
-
----
-
-### [Retrospective Model Links Blood Inflammatory Indices to Intrahepatic Cholangiocarcinoma Prognosis](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2JGd2NFanZfWWhJOTZvUVhwc3F1WFQ1Z2lqa2V6UmNITGIwbG03NFRVRXAyeDEzSFJDZTdyVUF5VTNHOXUzbDREYUNaa01odWc5UzdhSk9SVDlnUDBCdUxGam82aWNqejZyNG1RM1ZLTlUyWnBrRzdnLXFjalM2QzBqTmZJOHZzRk9HcjVVZ3BxTjFsVkpURFB3LURWQzZrZzJaNk83OXo0N2dzZDVaenRoM2UzVlZOQmlYUVU5RQ?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2JGd2NFanZfWWhJOTZvUVhwc3F1WFQ1Z2lqa2V6UmNITGIwbG03NFRVRXAyeDEzSFJDZTdyVUF5VTNHOXUzbDREYUNaa01odWc5UzdhSk9SVDlnUDBCdUxGam82aWNqejZyNG1RM1ZLTlUyWnBrRzdnLXFjalM2QzBqTmZJOHZzRk9HcjVVZ3BxTjFsVkpURFB3LURWQzZrZzJaNk83OXo0N2dzZDVaenRoM2UzVlZOQmlYUVU5RQ?oc=5)
-
----
-
-### [Editorial Synthesizes 19 Studies on Intrahepatic Cholangiocarcinoma Subtypes, Biomarkers, and Therapies](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2RZYzd0UUlNX1BEMlFKeV82aHlDbDIzeG04ekp6Q3VVelR3QXFaaG1DVkhsSVhlYkU5OXJkYlZFVTBOcWpNdlExOWZ4R0xlVU1uZUJSQkpDNnNnQkRVVVdqekx3LS1FWUJjNnZ1ell2TVdWTk9Bb21JZ3VDMGRSdVZzdXFwdWxZOTJmQzhaOWljejdUN3daT2hrY2FyYWZxdFRDVWV2QjdHNmxpdGFJbVdrOUI0X2ZPZWJIV3Q5REFUQUl5?oc=5)
 
 ---
 

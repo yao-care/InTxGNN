@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "irregular heartbeat (atrial fibrillation) News"
+title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irregular heartbeat (atrial fibrillation). 20 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 20 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# irregular heartbeat (atrial fibrillation) News
+# AFib (atrial fibrillation) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
-<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “irregular heartbeat” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AFib” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Orlistat News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 </div>
 
 ## Related News (50)
+
+### [More than 1,000 under-fives with obesity treated in English hospitals in 2026 - The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+---
 
 ### [Rising Heart Attacks In The Young: The Role Of Diabetes, High BP And Obesity - Dr. Jeewan Kumar - Outlook India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWZuT2stWkh2NTZSaW5PLXo3Z0o5RnljdGF3STB3ZUhfaXMycFhDblptZDNVUmNFbGxzekgyeGxZc0VqNi1mZ1FUZTUwSFJEWWk0QmhFQXpEUFI5YzloR1F4TTY3SkQzck5yQWRqTTJpTHRCTW9scHdTblA3OXczbXdpSlFTMUJialU3SkZCNUtBdzNVTjNsYTViVENIVUIwTV91Q2ZwcjFsOEZzZ1QxbTJhNUJRdXVtTzU0cmNab1ZlZi1iM1hLUDdlSko4SU1sdkVzakdUaw?oc=5)
 
@@ -522,16 +532,6 @@ Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFV
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5hOG5Xb0dsQ1FKcjU5ZDdVT3REeDlqcmlmcTZTMGNnWnNZMXVwUTNTMHcteHQ0Q1VidjdzVi01azQ0N3RGSTNkdEh3blZPdEhIREY4U2hWOUt1SG5pUnRzYWJkNDdzMVNvQjlLb2pqRGE3LXZBQnpOQTdTVVN6ZGlobDVuUU9sTkdpUmpNYm1Ec1l6WUdON2o4c3FSUDNyX1dKXy1RWWwtUDVfUXNhQ3pjQ1o3em44akNyYWMxa1JVVFBEc0dtbG96ckxQVXFUdnc3dGQxbThOb0XSAeABQVVfeXFMUGJub0tBamRoMzVkeFhlSmhFakI2Ry1uWXRsNll5eHkwcGEtcnN5OGk3bm9NbzRDR2tFbjdtRTk4c00yY1dJTEMyQ3dBU0MxSnNfeHY1akExMUliZ0dtV3gyUkgtM1QtdVVqTWkyS0VRaUZrNWZlcnJmd3lub2N4U01XTERYaTJrWFg4aVdqM3FEOV8yR0ZUemVIeUhBeFVwbWlIemhYbDlESXVLSWplVlNQMUs5MDZTZUFjZ000Ql8ycF9HRVYtWmRIWlhkWWd5OVlrSDNSMXJJdHltUGRBME8?oc=5)
-
----
-
-### [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5)
 
 ---
 
