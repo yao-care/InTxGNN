@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Troxipide?">
-<strong>Troxipide</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Troxipide</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Troxipide with the latest he
 <p><a href="{{ '/drugs/troxipide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
 
@@ -118,16 +118,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU
 <span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
 
 Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
-
----
-
-### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">duodenal ulcer</span>
-
-<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 
 ---
 

@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 
 ## Related News (50)
 
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
 ### [The deadly disease that can develop without symptoms - The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV
 <span class="news-basis">Link: “myeloid leukemia” → original (approved) indication; “leukemia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bFZoYzVBX3N0UmZNX294aGl5ZERJU09EM1NYTE02bkFNN2VJYzktaUdPWkx2Z0RQaHNOWlVVcV9pMjQ2WEF1QkRTaFZqanpDdzJfYjNEdHpUWVJSalRr?oc=5)
-
----
-
-### [Community rallies around Eberle family following 10 year old’s leukemia diagnosis - Sandhills Express](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWhyUXRJTk82ZHFJR0lGY2dpeGs4TnVWU0x5bTVpeHI4WE1LU3J0QzRDSkI1Z1ZTeU5VN2hnWkhodmktd0dMVVV5OWlFbTFsZmR2Z2M4akhhQ09xaEl6Qm11R2tTM3RNZVVQV1M3U0FzaU5vVTdyck5TWmVGWTdQekh0RWpZbWxDazFzUnIza0xBOVlPZ2VXa29xQkpoeEhHSGtzSmp4MS01Mmo5N1lmTWJKX25NbURibWRTSUpB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Sandhills Express](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWhyUXRJTk82ZHFJR0lGY2dpeGs4TnVWU0x5bTVpeHI4WE1LU3J0QzRDSkI1Z1ZTeU5VN2hnWkhodmktd0dMVVV5OWlFbTFsZmR2Z2M4akhhQ09xaEl6Qm11R2tTM3RNZVVQV1M3U0FzaU5vVTdyck5TWmVGWTdQekh0RWpZbWxDazFzUnIza0xBOVlPZ2VXa29xQkpoeEhHSGtzSmp4MS01Mmo5N1lmTWJKX25NbURibWRTSUpB?oc=5)
 
 ---
 

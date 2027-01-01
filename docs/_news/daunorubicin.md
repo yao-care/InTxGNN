@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 
 ## Related News (50)
 
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
 ### [The deadly disease that can develop without symptoms - The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -531,16 +541,6 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2ROOX
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IYTZQb2tfcVl4Q080YkY1N2V0RlI0c0FVOFUyeVFpd3luVllkVHdxZjlLdFZRUHVsWVV5VVJ2RzdzU1A1UGRza1g4WEx4c1lNTmJ0RzZmMGo?oc=5)
-
----
-
-### [Vietnamese fashion designer, 25, reveals two-year battle with leukemia - VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
 
 ---
 

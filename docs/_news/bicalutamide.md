@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bicalutamide. 10 predicted indications."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Bicalutamide News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bicalutamide with the latest
 </div>
 
 ## Related News (50)
+
+### [How AI is changing oncology drug development](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
+
+---
 
 ### [Activating STING improves efficacy of HER2-positive breast cancer therapy - Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
 
@@ -537,16 +547,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3VvdnlaVHVqWFJqWGFPWldnelRJMmhHY3pwcnZGSGhJRnBxVVNSdGs0RVZNUUdqV1QxS1ZmZmpPNTE2TmRwekFpbHJDOUlZWF9pOHhsV2xvZVlzdVNhWjEtcmVpcXlVT2N5dWhRcUM0YW5HTGlJdmIwX0hiNWRCOW1Gc3d1MUNUZG85Um1IaVV3bkl3N0xHWmxiZ0pjYTFqUjNValFGRmgtazg?oc=5)
-
----
-
-### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
-
-2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
 
 ---
 

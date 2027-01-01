@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
 ### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span>
@@ -86,6 +96,16 @@ Source: [Resultsense](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkNpe
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1h5QWdhc282QTFrRXAyTjlMcHo1Z0VraUxpSzMzeFNQWFNaLUpDdWQ3WlRKOXNzbHotTVNVa3lwV1pYTmF6SEEtaVlvem8xdnVLU00xYTdIaDQxZUowemtkbDRyaDNnTUJEOE5aQnFsdU9QTURoT1BXYmttck9FYlZYeFQzbXUxajhvZUtHU2lTMHlKVnFmWGtid1JpN29KekRCODBB?oc=5)
+
+---
+
+### [Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB - Canadian Running Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ21qTV93VV9GTC13UTM5STN5WUpaQUUtUWdKOXB6QlNPejRiTS1HbGFLV3F4NThWN2R1blByLXZZNGNuUWFFaEpYSjZzaU5WZ201MG9ZbHVXVExNbXpFa0VnUG1CaVdDdElIbTVRdVpNZ3puRW1CSG9DajNjbFdueWlMOERVeVluY2hKSFpmY1pxLURyR1hEOTFoaHN2RFJ1V21sSHdwRnFaV1dHc2JjOHA0RVM3WFUyMEsyMA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cardiac arrest</span>
+
+<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
+
+Source: [Canadian Running Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ21qTV93VV9GTC13UTM5STN5WUpaQUUtUWdKOXB6QlNPejRiTS1HbGFLV3F4NThWN2R1blByLXZZNGNuUWFFaEpYSjZzaU5WZ201MG9ZbHVXVExNbXpFa0VnUG1CaVdDdElIbTVRdVpNZ3puRW1CSG9DajNjbFdueWlMOERVeVluY2hKSFpmY1pxLURyR1hEOTFoaHN2RFJ1V21sSHdwRnFaV1dHc2JjOHA0RVM3WFUyMEsyMA?oc=5)
 
 ---
 
@@ -176,6 +196,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYk
 <span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
+
+---
+
+### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVN
 <span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
 
 Source: [Your Thurrock](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjdoNGNSOGRwMlFoWmJZN2RnZ29wNElYazlRelhxSTY5MG1uRWdsZFE2VU5PUlA4aEN5RWJRR01QYXdISUlrUlNKVmtyejhPWGRaazdLWW0yS04tTzJnSE1XT3M0V2NkbkR1SzR6OFN6djFacUFqOGJ4bDFKVHhpV3EzTW5tOUJXb1hnWnlVRkNaZ3dJVE5vTUUtUG1KZzJILTdUSUdXbjllTGZxZWRkeFVZelJLbHV3QkhJc1lDWmhPVFdkOWFqTGZaN242dw?oc=5)
-
----
-
-### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
-
----
-
-### [First responders save life after person suffers cardiac arrest at Oxford Casino](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1lpR0hLMGlKbnhFUVM5Nl9XZmFLVGdwRmlTdEhva1RRQmxfb0JEUU9kWlZja1lxYldjNFZjeVB4bkVfSHU5Y0d0c3A5bjNmaHJvR2M0RzQtQmc2VzFlTDU2NTg4Vm5JcG5WNjZIV3I2N19Tckpqc2FrcXgyWmIxd01Iek1TNk04aG92V3JwTlRqSUZybzBnRHJjaGpiazh6NF9KdlA4RlFGNjhoSjBvTjRRTQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cardiac arrest</span>
-
-<span class="news-basis">Link: “cardiac arrest” → original (approved) indication</span>
-
-Source: [fox23maine.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1lpR0hLMGlKbnhFUVM5Nl9XZmFLVGdwRmlTdEhva1RRQmxfb0JEUU9kWlZja1lxYldjNFZjeVB4bkVfSHU5Y0d0c3A5bjNmaHJvR2M0RzQtQmc2VzFlTDU2NTg4Vm5JcG5WNjZIV3I2N19Tckpqc2FrcXgyWmIxd01Iek1TNk04aG92V3JwTlRqSUZybzBnRHJjaGpiazh6NF9KdlA4RlFGNjhoSjBvTjRRTQ?oc=5)
-
----
-
-### [Nyrada (ASX:NYR): Heart Attack Drug Trial Passes First Safety Review](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa3preGZORXRMWTI1emtrV1ZlX1FiTEc5eFdHUnBvS3k0M0doSm9KU0YwYVlSVHlCWU5FV3ZFOVhlRVl4d1ZUOEQ0b0gyLV9LU2VOMVE0cVQzQ3Y5ZVRRYnN5ZU5YTnZxNkloR05xUWRVdXUzZXYteVZxR3Y3TXFDNDdEZXljdzlJaVVTNlVMbVBQQklQb3g2R19zTnQ5bk5OaUtOTWZNMmc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3AyYTVPa3preGZORXRMWTI1emtrV1ZlX1FiTEc5eFdHUnBvS3k0M0doSm9KU0YwYVlSVHlCWU5FV3ZFOVhlRVl4d1ZUOEQ0b0gyLV9LU2VOMVE0cVQzQ3Y5ZVRRYnN5ZU5YTnZxNkloR05xUWRVdXUzZXYteVZxR3Y3TXFDNDdEZXljdzlJaVVTNlVMbVBQQklQb3g2R19zTnQ5bk5OaUtOTWZNMmc?oc=5)
 
 ---
 

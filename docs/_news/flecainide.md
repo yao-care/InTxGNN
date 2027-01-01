@@ -303,6 +303,16 @@ Source: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjJCU0
 
 ---
 
+### [Regular exercise cuts atrial fibrillation burden by 45%, clinical trial finds - DT Next](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUR1NGo4N196cDNfUG9mZURsc1BvV2VJcUZmODZnMXpPRVBTdGh0RTRJZXFBelp0OEE3eS1zOEs4QlV0di1qbVVuS00tb2NSOE5wX0NUbmlWUFpKMmRiYnVoVUZVWnBpczdFTEVvWXpNbFZPSHZEbHdOSDYyajZQdTVySjJiNEFKWkVXV0cyZi1mOGNNaDhJM2o0bXlNeXVIb1FEMi1sQldRNThxRHZZeUNZLWdXUWI30gHGAUFVX3lxTE5ubGUxU05UTGlkUG9MZ2tiVEtVWUNOclRDRURKdVloM0FIYXBKa1NMTHFUa0NuWXN4Y0J2SE0wNjRBNmlGWWQwcnhwMGdnN1dHMjhOejA4ZGtBYl9weGVKZzNQVUQ3NHBCeE11bmVPY3pxQWRFOUR6YlExdW5oT0dxTnFYQ1RQdGVuSHdLNGdvQ2xhTzZhd040UkpBcHUtUkNZOTlOOFVlUF9zZnk0NmJ5aWU1Qmk3MDM4QXB5cUdKS1FTcVVGUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUR1NGo4N196cDNfUG9mZURsc1BvV2VJcUZmODZnMXpPRVBTdGh0RTRJZXFBelp0OEE3eS1zOEs4QlV0di1qbVVuS00tb2NSOE5wX0NUbmlWUFpKMmRiYnVoVUZVWnBpczdFTEVvWXpNbFZPSHZEbHdOSDYyajZQdTVySjJiNEFKWkVXV0cyZi1mOGNNaDhJM2o0bXlNeXVIb1FEMi1sQldRNThxRHZZeUNZLWdXUWI30gHGAUFVX3lxTE5ubGUxU05UTGlkUG9MZ2tiVEtVWUNOclRDRURKdVloM0FIYXBKa1NMTHFUa0NuWXN4Y0J2SE0wNjRBNmlGWWQwcnhwMGdnN1dHMjhOejA4ZGtBYl9weGVKZzNQVUQ3NHBCeE11bmVPY3pxQWRFOUR6YlExdW5oT0dxTnFYQ1RQdGVuSHdLNGdvQ2xhTzZhd040UkpBcHUtUkNZOTlOOFVlUF9zZnk0NmJ5aWU1Qmk3MDM4QXB5cUdKS1FTcVVGUQ?oc=5)
+
+---
+
 ### [Acute Ischaemic Stroke During Hospitalisation for Recurrent Takotsubo Cardiomyopathy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMTVuZjVOSWZqYkIyN3k0UjFZdEttZkxkRlkwRkFUemRZaTVxSjNWNXVKYWlNdmpuM1p4cmI4OVloM3FCMlN4cWpreUZxMDBtUE1ETWtDang5YWpjWm53Sjl4VzR0UWRWS05VWmdVaTBaMndSWXBxYTNJUy1BV0VqUWdENWpWQ1FNN09PSGZ0djI1WnZsTE9VdXh5Ui02eGxqVWYyX0xZUEEyZTg1cnNKeHYtMmZNVjRPTXVRbDc1N1dERG1RLUZzU21WOFpEMG5RbUpB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPW
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
-
----
-
-### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
-
-2026-12-22 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
 
 ---
 

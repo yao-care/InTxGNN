@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Altretamine with the latest 
 
 ## Related News (50)
 
+### [How AI is changing oncology drug development](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
+
+---
+
 ### [Activating STING improves efficacy of HER2-positive breast cancer therapy - Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">HER2-positive breast cancer</span>
@@ -507,16 +517,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUZ
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTE5oUUFwcjNTeWhkZldsRTVkZXJUbWxENDN2VnROZkVmQXFLbUc3WmVKNUtzSGZJeGdndXkxcHpTdTVUeTcydkNEMHVybkMxRW11V201NXRqbWhCdnl5UllBY3Fkb3gwa2RSTk50NnQwVEF3UQ?oc=5)
-
----
-
-### [Cancer Begins Before Symptoms - Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW1SRGVUall4R1JRUGlSQU1iS3JQM1JSMmRlZDF4aE1NOHZaOFNuWE5CT0syT2F4RUw4eEFYY3BlUnZRbG5hX1hqR2dQdWVVZHVndXN3S0RBQk9HSnByX0l3Wk5BYzhxblQ4aFNKa1RuTmtWRVE?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Kashmir Reader](https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTW1SRGVUall4R1JRUGlSQU1iS3JQM1JSMmRlZDF4aE1NOHZaOFNuWE5CT0syT2F4RUw4eEFYY3BlUnZRbG5hX1hqR2dQdWVVZHVndXN3S0RBQk9HSnByX0l3Wk5BYzhxblQ4aFNKa1RuTmtWRVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (44)
+
+### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+---
+
+### [Person in anaphylactic shock at Toledo apartment, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGcxblBBTHVlRDBBOE1xbEhpRFM5dTB6UHp1ZEZOX2YxMGVIa2N5MElPbHJQQ1hacjZuTVRKeE92MzhpV1FNUWgxR3JaMjRfR3Y1ZXdJMUNQOTFlMEdFUnZicXYyVjFxdDllanlZOHJkQWRhTDlTVDZsa0hScUNGbVYxemo2Vk02Wko2el9iYWszX2x2V1NIUHM5WjRuaTdtb0xmd3UxbndYUEk3NHBmLXNVYw?oc=5)
+
+---
+
+### [27-year-old female with possible anaphylaxis at Boston Rd, Framingham MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+---
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 
@@ -51,6 +81,26 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <span class="news-basis">Link: “red eye” → predicted indication “conjunctivitis” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
+
+---
+
+### [Person suffering anaphylactic shock at Pelham Manor Apartments, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+---
+
+### [Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
 
 ---
 

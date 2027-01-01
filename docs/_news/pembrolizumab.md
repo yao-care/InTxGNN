@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 
 ## Related News (50)
 
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
 ### [The deadly disease that can develop without symptoms - The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -530,16 +540,6 @@ Source: [Philippine Information Agency](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2NMNlU5YllPaHBMajJzYl9ZRHVPdEFGSWQ3ZVBtLWUxcVVPSGdsZTJzaGpQU3M4c3JBX3hoZlMyYk42V2dNYmhEbWpCdnRFbzRpZEtycUwxTDVHZU1qU3hRNFpDSU1WekpTeFFwb2VFaUdJMDV3eGYya1NXdjJrWXFoUlhDbVRTYUpnRDZVUngwa0F2V3Fvc2MxU1RRVV94OW42eFk3TW1WckdfemFFUGRKakxieWk5VXdTZ1YzMDhscmFGOWdF?oc=5)
-
----
-
-### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
 
 ---
 

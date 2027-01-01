@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 
 ## Related News (50)
 
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
 ### [The deadly disease that can develop without symptoms - The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaS1MRU1iU3RxQ2pvYzVpa0hXdUxRRk9Ha3N2cTNSenpDNS1ESW5VQmZKOEdjclZoYnAybW9zbnNrR01KbFdqVElYdWhjVlFHYjlRdDU4V09jSnFiSTVYdXVoc181WEV1dW1VN2hCV1RhS2Znc2JPdkVnc0NuRDh4SXpkUFktOVJRWGxNQ2QwS0EwOTAybGxpVA?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
@@ -528,16 +538,6 @@ Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBV
 <span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1ubVpOcjM3bU9vc3Baa2syQXVWUTZLRFlEVW5ma2lNVzRKNnU3ZS1CT0JnY3A5Q1Q1VFBkWnI0M0oxOHpmOXlIYXZURnhJcmhFZ3llQTRocF9ucW5icm5CbG4yV19FeEh0X3NnY3ZXMzR6Z1BCVQ?oc=5)
-
----
-
-### [A blood-count model classified leukemia against healthy controls at four hospitals](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
-
-2026-12-22 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
 
 ---
 

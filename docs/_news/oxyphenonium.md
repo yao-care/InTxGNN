@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Oxyphenonium with the latest
 
 ## Related News (11)
 
+### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+---
+
 ### [Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFltaTNBb1J1UG9kSU43MjM3aWhScEtsVEtSdjI2ckprZlA4NWRSSmVzeko2VFU5MVF4NGc0S0NuU2xaUFBUWW90dTUyTVBOdlpLWkhTdlFqMmMwNjNpQXFwSndkWVBpWUZkT2hmVmNMVzdxNE9IQU9xSW1XWmJGWGlPeWMwaGttOHhVa2ltN2ZoaDh6ZkJ0NkY5Y3FRTXJNZ1NoMGF3LTlOZ1pDOUpFaldMTVU2S29ycEZBclNzeWlKYWNPVEZIRnI5bVpNdjVjdFNzUVBGOHl0OGl0c0ZKOThMSXNEMy1PSHJ3bUlneFkzTzVrekE?oc=5)
 
 2026-12-31 <span class="news-indication-tag">peptic ulcer</span>
@@ -132,16 +142,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU
 <span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
 
 Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5R3RBTEJ0ZWRJSFE5UDFzeVd0VjMzeFE3c3djTmswTllqNHN4TzRCdUpJbXhYWFpoc0hoZjNLRWdBRnIxSTZ6YUV2TW1Vb1pvWE9Ub1ZiRzJ3Q2pXbUxKRXlzM3dVQjR5SVdTNXBvSXhRNlFkNHpzS3M0eFNtZjlQa0NGcGpPWW40ellTaVRyUDZhMXllMUlYNHJPMXRCVzhtYjRrOWg0NDJtS0hBS1BxTTY1QXFLUWQzMjFrM1VPUDEzQ1VvbEdZWjE0LVk4cTZxNlFTMNIB3gFBVV95cUxQSk1rZHlxa1FzZVZCZGl3clo0YURnYS1zSmF2cy1sNjlFWk1Dbms0SWJOM3F1R2dUT3JheEJoLXJnYjBYMFM0bGZkcHdNUHVZT01HZnJPaU90WkhrSXc4VnRYUEdYY2xXWHRtY0RJVmwwU2lfMDJUOWtTWk8yal9LanpsVWtCLTJlTDdZTWU0RUsydXlMeXlZNDRPRlc2b3pDYjdSZFB5QTBFYkNlVTlhd0lEcDZkRFlkTk82alVzcDZ5blpkdVlaRlNsZGVsdzR4WFZWXzhkdHpDeUc2UGc?oc=5)
-
----
-
-### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">duodenal ulcer</span>
-
-<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 
 ---
 

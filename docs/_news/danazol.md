@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Danazol. 9 predicted indications."
 permalink: /news/danazol/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Danazol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Danazol?">
-<strong>Danazol</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Danazol</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Danazol with the latest heal
 <p><a href="{{ '/drugs/danazol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Minimally Invasive Surgery for Deep Endometriosis: A Narrative Review of Surgical Approaches and Bowel Techniques](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVlk5aWJXWDJaelgwWkFsVk9OV1ZQUm1xajJLYjhmbXljNjdHblBOOXNjTmN1d1phTUo0aGpMcVBOOGNTM19sWHJjbjdmUEFfVkFyX2Q2czJGazFvd2k1ZlFyTURoSUNkZnMtSVNydlo4cDhZVEF3NVRJc1RUZ01fSWVad1NSaFNGWTFIYXJfZEdjR2FVY2NqNnl5UVlfTTFyX255MzNLZ3lpQ0pRVGFUS3BWSWl5akxxRUQwYmkzN1pTNjJDTWRfakFpMDh1Unl2WFBkMm9DNGs2MXpBdWJPdEY2NzdHQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVlk5aWJXWDJaelgwWkFsVk9OV1ZQUm1xajJLYjhmbXljNjdHblBOOXNjTmN1d1phTUo0aGpMcVBOOGNTM19sWHJjbjdmUEFfVkFyX2Q2czJGazFvd2k1ZlFyTURoSUNkZnMtSVNydlo4cDhZVEF3NVRJc1RUZ01fSWVad1NSaFNGWTFIYXJfZEdjR2FVY2NqNnl5UVlfTTFyX255MzNLZ3lpQ0pRVGFUS3BWSWl5akxxRUQwYmkzN1pTNjJDTWRfakFpMDh1Unl2WFBkMm9DNGs2MXpBdWJPdEY2NzdHQQ?oc=5)
+
+---
 
 ### [Why I have travelled to India for endometriosis treatment](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN19Oc3ktcG05ZElUSmxudlR6UnlZVlZMS2R1dXhfdG9qTUw1c1Z1NEJ0eG5KZFJ5U2wyQnVTWkNsTHYwWkIzR2dxSUhqa2tBYlh3RS1aMDNCWDU0c1E?oc=5)
 

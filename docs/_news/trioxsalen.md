@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trioxsalen. 10 predicted indications."
 permalink: /news/trioxsalen/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Trioxsalen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Trioxsalen?">
-<strong>Trioxsalen</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Trioxsalen</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Trioxsalen with the latest h
 <li>vaginitis (disease)</li>
 <li>leukoplakia of vagina</li>
 <li>vaginal discharge</li>
-<li class="indication-matched">bacterial vaginosis<span class="indication-tag">📰 bacterial vaginosis</span></li>
+<li>bacterial vaginosis</li>
 <li>vulvar inverted follicular keratosis</li>
 <li>postmenopausal atrophic vaginitis</li>
 <li>vulvitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Trioxsalen with the latest h
 <p><a href="{{ '/drugs/trioxsalen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
 
@@ -61,16 +61,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa
 <span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
 
 Source: [Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
-
----
-
-### [Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally - MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bacterial vaginosis</span>
-
-<span class="news-basis">Link: “bacterial vaginosis” → predicted indication “bacterial vaginosis” (L5)</span>
-
-Source: [MIT News](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEhhOWR0ejlFSE5DX1NZNmJJN2tHMjJ3UHl0amhIdzlZNG5JdGNIazdTVmhWbktOWmFhMjFnNmd5dTlaczQyRDNiMExsbGpvM0dGY2VMMU9haDlwY3FVSGpHaEJSM29ZYkMtUUdOUENwYzc0aW1Ienc5LVN6WnROdl9MZjZuekZQTWppQnkzaTc5VndZb2E2UG5tUDY5VlU?oc=5)
 
 ---
 

@@ -32,6 +32,22 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+2027-01-01
+
+Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
+### [Maternal Autoimmune Disease Linked to Higher Risk of Congenital Heart Disease in Children: Lupus Mothers at 2.01 Times the Risk - VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTFA2TkNoUnhYczdSZHdfT0VpWEc5djZ1TURxRHRpWTViM0ZTdTJ3SXlIMUVHcS1YMXZaOTBSal9DTmc4X3BMaWtoUi1LTGJaWmtIZEZ4bDBfVkxjejR4VzJBVlNDeGdjWWdnSG9lR1p6VVdobW9wUmZRSmhzVQ?oc=5)
+
+2026-12-31
+
+Source: [VOCO News](https://news.google.com/rss/articles/CBMie0FVX3lxTFA2TkNoUnhYczdSZHdfT0VpWEc5djZ1TURxRHRpWTViM0ZTdTJ3SXlIMUVHcS1YMXZaOTBSal9DTmc4X3BMaWtoUi1LTGJaWmtIZEZ4bDBfVkxjejR4VzJBVlNDeGdjWWdnSG9lR1p6VVdobW9wUmZRSmhzVQ?oc=5)
+
+---
+
 ### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
 
 2026-12-31
@@ -413,22 +429,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZf
 2026-12-23
 
 Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
-
----
-
-### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWsweTVQYjN1M0lGNnBDb3UtYmhleXV1M2p5dXVaYVZ3aURfeXFTS2t5NGFxSUZFTlJwOTh2Y1JQVXJwMHF4bkNBQ3EweHcxcEFYQTZ1Q3M4R0QxQmwwbXVISVpad1Ixa2ZjcDBuamR0T1NmaFhBeTIxZkpLOVRheg?oc=5)
-
-2026-12-23
-
-Source: [AOL.ca](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWsweTVQYjN1M0lGNnBDb3UtYmhleXV1M2p5dXVaYVZ3aURfeXFTS2t5NGFxSUZFTlJwOTh2Y1JQVXJwMHF4bkNBQ3EweHcxcEFYQTZ1Q3M4R0QxQmwwbXVISVpad1Ixa2ZjcDBuamR0T1NmaFhBeTIxZkpLOVRheg?oc=5)
-
----
-
-### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk - Yahoo News UK](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSE56UHlRdkhEd1NhSTMzdHFtN1hGbW5hb0xoTTlKbFB6OVI5eEFBcnRTR3cyemhGTE9ZcDFfZ1N6bkU3WG4tWkFGbDN5VUZ4Qk1wR29iSVVoR21TRUY3dmlLbWtHQW5jN202S04wZE9KdWhMQWxTRDlITkNuQQ?oc=5)
-
-2026-12-23
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSE56UHlRdkhEd1NhSTMzdHFtN1hGbW5hb0xoTTlKbFB6OVI5eEFBcnRTR3cyemhGTE9ZcDFfZ1N6bkU3WG4tWkFGbDN5VUZ4Qk1wR29iSVVoR21TRUY3dmlLbWtHQW5jN202S04wZE9KdWhMQWxTRDlITkNuQQ?oc=5)
 
 ---
 

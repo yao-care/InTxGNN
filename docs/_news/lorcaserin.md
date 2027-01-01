@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 
 ## Related News (50)
 
+### [Post-load Dysglycemia as an Indicator of Metabolic Dysfunction Beyond BMI, Fasting Glucose, and HbA1c in Individuals With Overweight or Obesity](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX3FfY0llaXEtX0N5Wk53YUVBdDFpeG9DUWFDWS1KM0czclBGRmJ0dUp5Q2xDd3dNLUd1Rm5jbGY0aTVUVnlIcFhkV0c4ZTBtV2ZsWDg4VEdDQUZ4aGFxNUZRQkRES2ZEc2ZySENGUWxVX2Z1NVN5aWRidVpMb1pjUnZ2ZTlNV0F6aC1tWjBfa1dBb0NtQlZPR1RsblpCZXFHekhIZzdRYmF6N2NxcHFDU0c4ekNnTEZnenIwODJ4VzViNVBIY19GbFgycDc2azdENlVRUWpJX2RIYVlhekJzN2xiaHFVZ1FFZXNCT0RjZ055TDk0NjBoVFQ3WEtiVHI3Um9HQ3NzSXFCY1NOXzJPOVVsSDIwMjF0T0tnUm0xbW5taTY5N2c?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX3FfY0llaXEtX0N5Wk53YUVBdDFpeG9DUWFDWS1KM0czclBGRmJ0dUp5Q2xDd3dNLUd1Rm5jbGY0aTVUVnlIcFhkV0c4ZTBtV2ZsWDg4VEdDQUZ4aGFxNUZRQkRES2ZEc2ZySENGUWxVX2Z1NVN5aWRidVpMb1pjUnZ2ZTlNV0F6aC1tWjBfa1dBb0NtQlZPR1RsblpCZXFHekhIZzdRYmF6N2NxcHFDU0c4ekNnTEZnenIwODJ4VzViNVBIY19GbFgycDc2azdENlVRUWpJX2RIYVlhekJzN2xiaHFVZ1FFZXNCT0RjZ055TDk0NjBoVFQ3WEtiVHI3Um9HQ3NzSXFCY1NOXzJPOVVsSDIwMjF0T0tnUm0xbW5taTY5N2c?oc=5)
+
+---
+
 ### [More than 1,000 under-fives with obesity treated in English hospitals in 2026 - The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">obesity</span>
@@ -45,6 +55,16 @@ This page combines the AI-predicted indications for Lorcaserin with the latest h
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3VWVFdoa0JfcDRPdFEwaU41NUdjdFkyemtwRjJfSmVzS1lJZUJ4WkdaeTFuSTJFcjE4bGFxNkF4MkNqeW9ycEtHQXdaV05naFFtRU9WeHU4T2NabjFxY0FLVEk1NTYyeVp4Uk9rSnVTQlFrVEF4WjE5cDdrMkZZXzV6dmZRaUhhMElXSWlpVEp1dnZfMXNXaXJsdTRsTDNDd3NzN2x6bklkeWJUTndzckpHWVp0OWczUHFNVFUtRlNyZw?oc=5)
+
+---
+
+### [Adiposity and Metabolic Indicators Linked to Adult Asthma](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGUzWTlp
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
-
----
-
-### [Born by C-section – bound for obesity?](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2blZVa2l6S3JOOW43M2hmYnRPc3dPN2VFRDVjSUpzSXoyYjZZZGhoNV80WkpvbXNoZVNvYzBXRHpYUXB1amYyNHJacE9LMDd1N3hONVpPVm9WWUh5dWpWQzRMUFpudjhMbHMwWmJVdVZDUEFCR3FHMg?oc=5)
-
----
-
-### [GLP-1 Receptor Agonists May Complement CPAP in Obesity-Related Sleep Apnea: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5hOG5Xb0dsQ1FKcjU5ZDdVT3REeDlqcmlmcTZTMGNnWnNZMXVwUTNTMHcteHQ0Q1VidjdzVi01azQ0N3RGSTNkdEh3blZPdEhIREY4U2hWOUt1SG5pUnRzYWJkNDdzMVNvQjlLb2pqRGE3LXZBQnpOQTdTVVN6ZGlobDVuUU9sTkdpUmpNYm1Ec1l6WUdON2o4c3FSUDNyX1dKXy1RWWwtUDVfUXNhQ3pjQ1o3em44akNyYWMxa1JVVFBEc0dtbG96ckxQVXFUdnc3dGQxbThOb0XSAeABQVVfeXFMUGJub0tBamRoMzVkeFhlSmhFakI2Ry1uWXRsNll5eHkwcGEtcnN5OGk3bm9NbzRDR2tFbjdtRTk4c00yY1dJTEMyQ3dBU0MxSnNfeHY1akExMUliZ0dtV3gyUkgtM1QtdVVqTWkyS0VRaUZrNWZlcnJmd3lub2N4U01XTERYaTJrWFg4aVdqM3FEOV8yR0ZUemVIeUhBeFVwbWlIemhYbDlESXVLSWplVlNQMUs5MDZTZUFjZ000Ql8ycF9HRVYtWmRIWlhkWWd5OVlrSDNSMXJJdHltUGRBME8?oc=5)
-
-2026-12-12 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5hOG5Xb0dsQ1FKcjU5ZDdVT3REeDlqcmlmcTZTMGNnWnNZMXVwUTNTMHcteHQ0Q1VidjdzVi01azQ0N3RGSTNkdEh3blZPdEhIREY4U2hWOUt1SG5pUnRzYWJkNDdzMVNvQjlLb2pqRGE3LXZBQnpOQTdTVVN6ZGlobDVuUU9sTkdpUmpNYm1Ec1l6WUdON2o4c3FSUDNyX1dKXy1RWWwtUDVfUXNhQ3pjQ1o3em44akNyYWMxa1JVVFBEc0dtbG96ckxQVXFUdnc3dGQxbThOb0XSAeABQVVfeXFMUGJub0tBamRoMzVkeFhlSmhFakI2Ry1uWXRsNll5eHkwcGEtcnN5OGk3bm9NbzRDR2tFbjdtRTk4c00yY1dJTEMyQ3dBU0MxSnNfeHY1akExMUliZ0dtV3gyUkgtM1QtdVVqTWkyS0VRaUZrNWZlcnJmd3lub2N4U01XTERYaTJrWFg4aVdqM3FEOV8yR0ZUemVIeUhBeFVwbWlIemhYbDlESXVLSWplVlNQMUs5MDZTZUFjZ000Ql8ycF9HRVYtWmRIWlhkWWd5OVlrSDNSMXJJdHltUGRBME8?oc=5)
 
 ---
 

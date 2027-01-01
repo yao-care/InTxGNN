@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Abbott Launches Next-Gen Alinity Anti-HCV Assay For Early Hepatitis C Detection - The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
 
@@ -154,16 +154,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMijwJBVV95cUxPYnJNVHRkR
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUC0wS2VoRm1NNXN3ODdNeF9IUzUtOGp5aVZ4Z25DNTNpeDh2TzhrYnVwYVp0TnRtd1FFVGVlTm5rZF9mVVVNS2hhRFR6LUpKdmxRR1Y3NmVYNjlYbnUyN0ZycGdJdDRkb09qOW1qV1BYMU9QUEQ2Q3FRTk9na25HV3dMV1VHSHBBQ0ZXLWtCV1VGb2EtenAtZ044QW8zRFJnOWcyLTdpdHNZVWt4bnQxQ1EtOFkzUGxwMTN3bFMzdWhJc0UxbzV1bnVkeVp2Y1U5TERNX2NKRDlQajdTeDRuRTB1Z05nNG5XX1N0SE1QVHBndUhqSmRLcDhGcDMtZm5xZWlIVGdR?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

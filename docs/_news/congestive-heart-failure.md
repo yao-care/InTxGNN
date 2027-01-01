@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure (congestive heart failure). 50 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # heart failure (congestive heart failure) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
 
 ### [TK Carter cause of death: Systolic heart failure at 69, examiner reported](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
 
@@ -421,14 +429,6 @@ Source: [FoodNavigator.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 2026-12-06
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RWnlqM1Jva0xkTG1tc2lqYXlWRTFFTEFUWHk2WVZuWGdwdjZqR2d3Z1VPbnU0aDhhLUNGcEI0VGR4eDEyVDFHQm1ocUNwMVR1UEhv?oc=5)
-
----
-
-### [Machine learning-based survival prediction model for 28-day mortality in intensive care unit patients with sepsis and heart failure: a multicenter interpretable study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
-
-2026-12-06
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oekZqbmlGYWlzTzBCQ2hHWnVqNUZaVnMwM0tFdS16a3VCR012VmNEZjY0V0tXVHJQeFh6OHg4Ty1mdmUtbXFRNThsQUFaaFFMdkFldm1uM2VRRU9fcllz?oc=5)
 
 ---
 

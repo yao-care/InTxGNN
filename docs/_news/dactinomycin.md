@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>46 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>45 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [HBV-Related Liver Cancer Reflects Diverse Viral and Immune Pathways](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdCODd0Y0N4VjJIUnVEeWxMVnhYT1E2OXloOEF4cVM2U285REdHQkNBWHpPdjZFLURYOWplcGMxd1NzRVVuSHY0T3VneDQxQWE5ejNZa0E0R1h4QlQ2OUlFLWhodVlON3pta1V4aTVKckpNa1hJRG5vV3pNbDlTMlE5U0U4QkFRTnJRYUZGQ2NoYzloNllr?oc=5)
 
@@ -485,16 +485,6 @@ Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS
 <span class="news-basis">Link: “oral cancer” → predicted indication “head and neck cancer” (L5)</span>
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver cancer</span> <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “liver cancer” → predicted indication “liver sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

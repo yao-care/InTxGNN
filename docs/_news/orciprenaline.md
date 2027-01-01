@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orciprenaline. 6 predicted indications."
 permalink: /news/orciprenaline/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Orciprenaline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Orciprenaline?">
-<strong>Orciprenaline</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Orciprenaline</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Orciprenaline with the lates
 <p><a href="{{ '/drugs/orciprenaline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [Person in anaphylactic shock at Toledo apartment, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWprX1pXa2lONlI2RkVTZm5Xc3Y3b0hpV2V0ZEJQNFBGdTRlVFNubHNUcEJidmh2cWdRdlM3dzQtdjd6WGJUQ1FjNzlIcDJaQXkzb2lqa1Q2NVJCVDNMNWxORlVkWEZiWS13TGFlcGlRZEFvVmZhRUEtZnJqTlB6RjFUYlNTT3lpcHFBdXdHeXlMU2xFcjdVMU9CbjdYUWtkd3VLc2x5a1lsVVlnMVJlSjVwRS1DYnc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNd3Y0cHJyb0JpYXlaYURIUmpRUDEtbllTcDlwbnh1eTJfSF95UG9icm1HUEZtT3V1OGdnbXBkTG94N1Q5U3hXSTk4UHI1RDViRlhyQ3hTalhZWmpVOWlwREwycWswSktEUUNrc3pfLTZiSTRUSDl2WUhYRnRWZmE2a2JMZTlTeFV4bXdQUXhCT1FDak1iMnoxbkU3eWZjcGY0YjMzOHpyb2I2dExzS24waktxZlg0RVhiYjhJWDI2RDJGMFNNa2c?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGcxblBBTHVlRDBBOE1xbEhpRFM5dTB6UHp1ZEZOX2YxMGVIa2N5MElPbHJQQ1hacjZuTVRKeE92MzhpV1FNUWgxR3JaMjRfR3Y1ZXdJMUNQOTFlMEdFUnZicXYyVjFxdDllanlZOHJkQWRhTDlTVDZsa0hScUNGbVYxemo2Vk02Wko2el9iYWszX2x2V1NIUHM5WjRuaTdtb0xmd3UxbndYUEk3NHBmLXNVYw?oc=5)
+
+---
+
+### [27-year-old female with possible anaphylaxis at Boston Rd, Framingham MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkVQU09tczhmZFJLcy1wZG1jUGxhZU5xZGhNTkhINDRjWkVReExWZ2tBN3hxWEZvWTM1MzBaQmFzUk04bHRaLWd0dDNHUThzTXVaUTBwNjhYYkx3TTN1ZGkxdmZqd1FqM25tbk56eVVUSjBrSjdzM0ppNkFRYzRMeFR0WW1WbWpWYTVMRTZaNElMVVZsUXYzRk95bXIyd1B2MUlzbkVidS1HRzNrLUM1bFk2UGxldWZWRHVpLVRac3Bqc3Q5SUE?oc=5)
+
+---
+
+### [Person suffering anaphylactic shock at Pelham Manor Apartments, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUNhdkdwN1VqRzNzX2JvR1REYjBIUHVWd3ZiWFU1dlI4cFIyWENTU0RWNXVKM3p6bnF6QzJMQmNCanVpMlhJWVRuVmV1bFRmb0RlMEw1Nm8tSEFmVVoyNXJwdjc3TzBjbEY4UWd6WlJYWTVSUWN1V3M4eG9yOXRKdnI3WFpFbDNmU190N2g2R2JGMV9VSVlxNWZ6OUlfY0NZSUVBWVVvQWtFVEJoSnN3bnN3OEhKeVUyUUpBeFVvUnhGdFpOZGFkVDYtQzlVYVR4?oc=5)
+
+---
 
 ### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
 

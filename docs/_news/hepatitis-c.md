@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 13 articles, 5 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 12 articles, 5 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>13 news articles</strong> and 5 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Abbott Launches Next-Gen Alinity Anti-HCV Assay For Early Hepatitis C Detection - The Quint](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHFGcm5UcXFhSFJJWFRzbUxIYzRRU1NMdE15Q3c2bFdYbzRFdWpWLTczV3kyYkxXUjRsbkJldmVGdVpLSDNraC0tWTQzZzlUUnBQNTdHVTFzUFE3TVY0NzlNeV9EZHAtU2FFcFBpWnNVZ3FSVnRBUFNZdWhiVjJCQXdQeGdxMERBZmp4M2hidDdwd0h4WFJuRTFBeWNHOGtMX0hmZNIBsgFBVV95cUxNX0hTcS1KdkV2MW96OXA1YUhaZ2J0UFAwSlcyZTJDVlY0anlTd2JuSFFIUU4tbVR6TEpMWVlMUnRaR0FvN0otS3dtVU54cWt3dHozeTN6VnhRVE1yU0hnVWxpUnZhMDZPWG1GX0VIc0Y0bFVGS3dwTk9TYURHN0NyRzc2SDdTT0Q2RXlFVE12VVdnNUlwMDRpek1lU3l0U29ST3dFYnhKNU1yMkJrTW9WNDNR?oc=5)
 
@@ -129,14 +129,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMijwJBVV95cUxPYnJNVHRkR
 2026-12-11
 
 Source: [Magzter](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUC0wS2VoRm1NNXN3ODdNeF9IUzUtOGp5aVZ4Z25DNTNpeDh2TzhrYnVwYVp0TnRtd1FFVGVlTm5rZF9mVVVNS2hhRFR6LUpKdmxRR1Y3NmVYNjlYbnUyN0ZycGdJdDRkb09qOW1qV1BYMU9QUEQ2Q3FRTk9na25HV3dMV1VHSHBBQ0ZXLWtCV1VGb2EtenAtZ044QW8zRFJnOWcyLTdpdHNZVWt4bnQxQ1EtOFkzUGxwMTN3bFMzdWhJc0UxbzV1bnVkeVp2Y1U5TERNX2NKRDlQajdTeDRuRTB1Z05nNG5XX1N0SE1QVHBndUhqSmRLcDhGcDMtZm5xZWlIVGdR?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

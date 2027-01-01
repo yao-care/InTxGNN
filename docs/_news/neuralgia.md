@@ -3,7 +3,7 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 12 articles, 3 related drugs."
+description: "Health news about nerve pain (neuralgia). 11 articles, 3 related drugs."
 permalink: /news/neuralgia/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
 
@@ -119,14 +119,6 @@ Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95c
 2026-12-03
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXlfOURfdW5zbHprLTNIeEVWbXZKVlJpOTN1QnBvS2diNWxma2RuQ0dDVmNhbHFRcVJRZ24wbDdqeGQ3WlJlMS1qRzdCSTBCMVdCX2tfUE0wTU9NWjUwX3UwUUVpVERfb0RIaU9haVE5ekRnbFRNdkk3RUh6UjFBY3h3c2plWkVzTkNmemQxTi1vR0lLTTUwTl9QM1U3bzFCRGhERC1HZGJEN1lDZEpPUzdlaVFGdV9zOUE?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

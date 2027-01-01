@@ -3,7 +3,7 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 17 articles, 2 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 16 articles, 2 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [In Adults With Insomnia Symptoms, GV20 Session Linked to MRI Change](https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ZBdVR3OVlLN09ZSEdYZE5DcFlOaVFMMWdLT0xBUHEtb25qQVJxOXRhSkFRSEdOUXdjTkxuUFB6T1ZQTU9RUk1CcUlWRFNMRnpqcnJWM3Z3dXNfR1dxczc4dmYtTkFySWE1VWZvV0MybUNmQTE0SVREVGR1UXEzOW9kakh3eUM2NmJEQWZ1OHByVE5XOUE?oc=5)
 
@@ -158,14 +158,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dwZ3
 2026-12-06
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3FBSVQ1MGhfaUF2em0wNkJlN0M3TEd2TnBSVTNLRUxBVm1VQjk5LXY1eV81YXBNM05mUWpBdDgzNnVfNXl5Rk5jSjM2UjRfbEhzaElHSGRydURYRjBZaWJsckRJQ1dDdHZqeFJfYjh4V01uM1Z0MEZraDRXLVJXczBBSWR6SDFiemlKLUplWm5rOVhqMXJtaTR3RFh5VkZKRktPWmhpZkZwcGx0aHF6eTQ0VDY3d2JLOC1UV21SSHk?oc=5)
-
----
-
-### [Anita Shelgikar, M.D., on sleep apnea, insomnia and menopause in women - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xFRVFoOXBIODVJTjNrTVRITzFPcTRvSzhkMTVNTW1ENkRFdDBCNVcxNHFObENBNEVEX1pTTzFGT05IX0Jxc3pIb0I4UnVJSFBWNzdtNVJCeU5ZTl9Lc1pOLTB2c3dRWnZ3b0hxejIwMmdxdExFUlZubWRPdFhOSWg2M1RHYVJhNmpkLXRtZnIxdjhERWlfeTE4bHJ6UQ?oc=5)
-
-2026-12-02
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xFRVFoOXBIODVJTjNrTVRITzFPcTRvSzhkMTVNTW1ENkRFdDBCNVcxNHFObENBNEVEX1pTTzFGT05IX0Jxc3pIb0I4UnVJSFBWNzdtNVJCeU5ZTl9Lc1pOLTB2c3dRWnZ3b0hxejIwMmdxdExFUlZubWRPdFhOSWg2M1RHYVJhNmpkLXRtZnIxdjhERWlfeTE4bHJ6UQ?oc=5)
 
 ---
 

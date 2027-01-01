@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [7 Health Numbers Worth Tracking In 2027: From Blood Pressure To Waist Size](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkxudFFBbEIxMl95RlBobGJLb2hPY21KN3YydC15eFlDcENCblVWSEdjU3FhRjlzUzkybjZBQU1HYUk0c2RBMldZQU1YVG5TNE1CczlTRG1RdUoxaFJadUZ2cUN2cjdkNUZ2SjhlVzFkOGhoQ2V1azd1SGluQ2FrOEgtbHNjRGlDaEtYTGpFN0N5aVNCd1JRNTZQQTZtVlFyYzB1NDJMcG1WdlBoanNJT3pwbWNBcU1vWXpZWUFFVm9ENTA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkxudFFBbEIxMl95RlBobGJLb2hPY21KN3YydC15eFlDcENCblVWSEdjU3FhRjlzUzkybjZBQU1HYUk0c2RBMldZQU1YVG5TNE1CczlTRG1RdUoxaFJadUZ2cUN2cjdkNUZ2SjhlVzFkOGhoQ2V1azd1SGluQ2FrOEgtbHNjRGlDaEtYTGpFN0N5aVNCd1JRNTZQQTZtVlFyYzB1NDJMcG1WdlBoanNJT3pwbWNBcU1vWXpZWUFFVm9ENTA?oc=5)
+
+---
+
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
+### [Cardio-Renal-Metabolic Protection With Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists: Bridging Endocrinology, Nephrology, and Internal Medicine in Type 2 Diabetes](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Glucagon</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
+
+---
+
 ### [2026 Breakthroughs: New Drugs and the Rise of 3D Printing](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQW01am5kTS14c0NIczFhNVE0T0hVSkRkMW00V2lpQ24xTzVQOUtfbEJBUDNKMHNBcGk1QWJTWGxCaHgzWXducjR4bWhVbkNlTTBkUnhzTElzaHdsaXJONkV3UWtNQXhCSHVBM3Itcmw0Q3BEYnVTZWFRYVpIWThMc3MxVlZzRTgzQzREVXJzVnh5Z3VNVi1QZEoxRS1US2hO?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">diabetes</span>
@@ -351,7 +381,7 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORDVIb0J5S3
 
 ### ['Strictly Limit Sweets': Hyderabad Gastroenterologist Warns Against Sugar During Antibiotic Use, Cites Springer Nature Journal Study - ETV Bharat](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmdpMk52Q0ktVlJ3NThFSjZqaGx1TWFoaTJnVjFvTDh0QXZCa193dkwtd1RHRTV1MG5rOUVXVEpDOTlicVc2UFpXYVQ2dTFUX0w4VkpwWExqY3lZOUlBZ2ZkTWktanRWbl9aU3VuQ3lVdGRpN1BTU1UyRk1nYlladlY0c0xjVGdPVzI2bnFVUDdZd2pXejNBQ0c3N0FON1dLU2hUUUx4cVVLeC14WUU0UExOdjc0Z1FmVkR5T1ctOTZrdjd6X0JmLUI1alJ5TkhYR0g3SU1lODhQaDktRzdLS2JrZVZKV3Q3RkQzUFoxMjhMa3V50gH6AUFVX3lxTE5LQzl0S2YtSkJSVjVEcnh0T1lheGxxZHk4alQ1VzA1OURqMk1LSk44ek9jVmVBY3g3MThPRm5QR1cyVGd3V1VtNDFHMVpkVU0xMjZOUzlVMEhMVzlHZFZqYVB0R0ZZNDlGSkdOZkRCWDluYmJJaUdXd1RqVDBqTnp4RHY2XzNEbHUyM2pscEV0T0Vvb2ZielZoSzJ0cnJxQjBoTFdLc0FWdVR1M045aUZlQkR0VDFPNGRoNVNzZ3VGaWJxZmVuVkRuX0xfVy1pX0hmOXA3THNqNXZvbkFPeGMtX0pfeDIxbHBMZlp3RG85RVJkcE9QNW9CcFE?oc=5)
 
-2026-12-26 <span class="news-indication-tag">sugar</span>
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">sugar</span>
 
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
@@ -506,36 +536,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTV9z
 <span class="news-basis">Link: “sugar” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdU93YmtsQTJpeTVfNDNsUmhPaE5kaFNzc3lNa08ySzZlZkg2c2s1d1AyUTM0WEtGZDhWQlZrUlIwamIxNEpsVlRxb1BMTlgtMUZyQmVqWjNzZ0JnWndwVEttRmkyN3pYOEFxMjhYQnNkRGhYVWlqYmYxZ2pzQnIyOXk5V2dpWEtzaUUtNTR2WGFsMDVCQnIyQzVoc01zUTd2bGFoZXB6UWVMOWM?oc=5)
-
----
-
-### [Rethinking Fructose Metabolism in Type 2 Diabetes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
-
-2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMldUb3VNM3Ffd2VqMHlDdFBTbjU5Qk9ucHgwNFNsa1duOEFMM3J1ZEpDa3lRUWNXcVR1TFdyTGZ0ZHdrTGpreUo2eWlMdXp1VXc0NWdSblpVMmlqWkU3V0lJa2hEdFVyVWhBRWp6bFNqT3dsdnRZZjNONHdNdGF1M29DUkhCaVhfX2hCUlFwWGtzMXpQWnc?oc=5)
-
----
-
-### [A digital twin framework for predicting kidney outcomes in type 2 diabetes using longitudinal electronic health records](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVFNKdVM2clI5OWVHYk01dzY1cnhWckFGTWpMM1JLTnJMT0J0cHpURldHS3RvaUFZM3RsRUh4ZGVYOWVRX2NYSG5hUmhKRGRYQWNuODZqdEM1RVp5LVJJ?oc=5)
-
----
-
-### [Clinical Insights Into Diabetes and Obstructive Airway Diseases: Exploring the Overlap](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
 
 ---
 

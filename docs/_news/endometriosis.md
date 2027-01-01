@@ -3,9 +3,9 @@ layout: default
 title: "endometriosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about endometriosis. 9 articles, 4 related drugs."
+description: "Health news about endometriosis. 10 articles, 4 related drugs."
 permalink: /news/endometriosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # endometriosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about endometriosis?">
-<strong>endometriosis</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>endometriosis</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “endometriosis” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Minimally Invasive Surgery for Deep Endometriosis: A Narrative Review of Surgical Approaches and Bowel Techniques](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVlk5aWJXWDJaelgwWkFsVk9OV1ZQUm1xajJLYjhmbXljNjdHblBOOXNjTmN1d1phTUo0aGpMcVBOOGNTM19sWHJjbjdmUEFfVkFyX2Q2czJGazFvd2k1ZlFyTURoSUNkZnMtSVNydlo4cDhZVEF3NVRJc1RUZ01fSWVad1NSaFNGWTFIYXJfZEdjR2FVY2NqNnl5UVlfTTFyX255MzNLZ3lpQ0pRVGFUS3BWSWl5akxxRUQwYmkzN1pTNjJDTWRfakFpMDh1Unl2WFBkMm9DNGs2MXpBdWJPdEY2NzdHQQ?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVlk5aWJXWDJaelgwWkFsVk9OV1ZQUm1xajJLYjhmbXljNjdHblBOOXNjTmN1d1phTUo0aGpMcVBOOGNTM19sWHJjbjdmUEFfVkFyX2Q2czJGazFvd2k1ZlFyTURoSUNkZnMtSVNydlo4cDhZVEF3NVRJc1RUZ01fSWVad1NSaFNGWTFIYXJfZEdjR2FVY2NqNnl5UVlfTTFyX255MzNLZ3lpQ0pRVGFUS3BWSWl5akxxRUQwYmkzN1pTNjJDTWRfakFpMDh1Unl2WFBkMm9DNGs2MXpBdWJPdEY2NzdHQQ?oc=5)
+
+---
 
 ### [Why I have travelled to India for endometriosis treatment](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UN19Oc3ktcG05ZElUSmxudlR6UnlZVlZMS2R1dXhfdG9qTUw1c1Z1NEJ0eG5KZFJ5U2wyQnVTWkNsTHYwWkIzR2dxSUhqa2tBYlh3RS1aMDNCWDU0c1E?oc=5)
 

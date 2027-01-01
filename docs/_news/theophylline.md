@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Theophylline News
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 
 ### [Adiposity and Metabolic Indicators Linked to Adult Asthma](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
 
-2026-12-31 <span class="news-indication-tag">asthma</span>
+2026-12-31 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primidone. 3 predicted indications."
 permalink: /news/primidone/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Primidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Primidone?">
-<strong>Primidone</strong> currently has <strong>25 news articles</strong>, with 3 predicted indications.
+<strong>Primidone</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <p><a href="{{ '/drugs/primidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 
@@ -274,16 +274,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUUtb0Y3O
 <span class="news-basis">Link: “seizures” → original (approved) indication</span>
 
 Source: [Portal.hr](https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2dZRmNBUnI0N0M5NU5ScVRtQ2ZrWXJQRUFqRWpqOXFxNGlrVGxtRkx5Y2kzZ0FNNjNTajdmWE02RWxYbXl6RFJzSnBTbk9MMHNlVUUzYlZaZVZIakJOSks2SkhMVTJVSVY1MnRSelJVSUVmM3p6bVJkSlNZRWNXZ09MTDdySjJkbTlwbGxFenB3aHVReEw5Y0toajFmcW5jUlE?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

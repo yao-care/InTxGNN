@@ -225,6 +225,16 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1VfUnZQRDVz
 
 ---
 
+### [Regular exercise cuts atrial fibrillation burden by 45%, clinical trial finds - DT Next](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUR1NGo4N196cDNfUG9mZURsc1BvV2VJcUZmODZnMXpPRVBTdGh0RTRJZXFBelp0OEE3eS1zOEs4QlV0di1qbVVuS00tb2NSOE5wX0NUbmlWUFpKMmRiYnVoVUZVWnBpczdFTEVvWXpNbFZPSHZEbHdOSDYyajZQdTVySjJiNEFKWkVXV0cyZi1mOGNNaDhJM2o0bXlNeXVIb1FEMi1sQldRNThxRHZZeUNZLWdXUWI30gHGAUFVX3lxTE5ubGUxU05UTGlkUG9MZ2tiVEtVWUNOclRDRURKdVloM0FIYXBKa1NMTHFUa0NuWXN4Y0J2SE0wNjRBNmlGWWQwcnhwMGdnN1dHMjhOejA4ZGtBYl9weGVKZzNQVUQ3NHBCeE11bmVPY3pxQWRFOUR6YlExdW5oT0dxTnFYQ1RQdGVuSHdLNGdvQ2xhTzZhd040UkpBcHUtUkNZOTlOOFVlUF9zZnk0NmJ5aWU1Qmk3MDM4QXB5cUdKS1FTcVVGUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUR1NGo4N196cDNfUG9mZURsc1BvV2VJcUZmODZnMXpPRVBTdGh0RTRJZXFBelp0OEE3eS1zOEs4QlV0di1qbVVuS00tb2NSOE5wX0NUbmlWUFpKMmRiYnVoVUZVWnBpczdFTEVvWXpNbFZPSHZEbHdOSDYyajZQdTVySjJiNEFKWkVXV0cyZi1mOGNNaDhJM2o0bXlNeXVIb1FEMi1sQldRNThxRHZZeUNZLWdXUWI30gHGAUFVX3lxTE5ubGUxU05UTGlkUG9MZ2tiVEtVWUNOclRDRURKdVloM0FIYXBKa1NMTHFUa0NuWXN4Y0J2SE0wNjRBNmlGWWQwcnhwMGdnN1dHMjhOejA4ZGtBYl9weGVKZzNQVUQ3NHBCeE11bmVPY3pxQWRFOUR6YlExdW5oT0dxTnFYQ1RQdGVuSHdLNGdvQ2xhTzZhd040UkpBcHUtUkNZOTlOOFVlUF9zZnk0NmJ5aWU1Qmk3MDM4QXB5cUdKS1FTcVVGUQ?oc=5)
+
+---
+
 ### [Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria - Good News Network](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWEwZzJqSzJaNjdYQXJHcVBwMF9IT1V5SFBNSUtpNEp5WDRDcmdyaDFzbEMyZ012N2xKWF9BTDNmbnpuak1yVVZzOXE3MlRfRlhmY1RVQmc0XzJjSEwyYll4Rk5MQ2owb2dXNUUxRFlZNmNadWczcl81WEJ2ODh0ckpjLWZhUmZqSnYwOXh0UEJTcFhr?oc=5)
 
 2026-12-25 <span class="news-indication-tag">malaria</span>
@@ -522,16 +532,6 @@ Source: [The Naked Scientists](https://news.google.com/rss/articles/CBMihwFBVV95
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
-
----
-
-### [Bhutan Certified Malaria-Free by WHO - Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Link: “malaria” → original (approved) indication</span>
-
-Source: [Drishti IAS](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVltbWl6bDBDbERoQ1E4Yk51NXBVMU5rMzlZNUZvenJFUmpGZTV0MmFEcWpiV1JwcmNiYkozNnVqTTl0OGxOSUpFWHJDV1RQZ1VuWGdwbW53NDRlNVFnU0xUTzJmdUVPWGtjT0V3MlczTldCV05wbXZReGN5c3BmaUx2NHFrXzlVaHl5aTl2ekRyV2loak1JTjJTLVowUQ?oc=5)
 
 ---
 

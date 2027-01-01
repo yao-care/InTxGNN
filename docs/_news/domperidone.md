@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Domperidone?">
-<strong>Domperidone</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Domperidone</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Domperidone with the latest 
 <p><a href="{{ '/drugs/domperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Clinical Outcomes Following Use of a Digestive Enzyme Formulation Containing Fungal Diastase, Papain, and Activated Charcoal in Patients With Functional Dyspepsia: Real-World Evidence From India](https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Papain</span> <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwJBVV95cUxNQUJicVU0Vkk2V3FGWVhtTTZZS1NueExhNGZEX2tlREp0OXNoUVBBeFFRQnVJSi1mYXhwZ0xuZHdxZzR6OWVSaHlGZi04LXRXMFFjS3E2bm5mZmUxZVgyaFN3OXRXQ0Z1TDh6X25qTlFXRnoyUUZpcVplRmowbDFnLTFyRFhsVmNCNjl6dGJTOFdleGJHa0NiSUgya1k2TGI1Z3lUYmhrTkx3dVN4UHllSU80Tzh2WHg5d2RnZWUzekI0ZDRTTlJhX05uLTZXbnloRHFhaWg4aDdMNmh5UmVFV0stVXdxTV91bE1CUlFPYUhqc0tRbC1kY0d0MHE4ckZ6N0RTYzdGT0dUNVA2ckhQTXVveWpmLVl0cVhCekdUdGc1b1BlSHZURmNCYVBSQjZzR1dyWlRweGFQV1JFdnduMW5kWUNqdG82OC0tU3FLSQ?oc=5)
+
+---
 
 ### [K-Celeb Moon Chae Won, Indigestion After Rice Cakes and the Medical Risks of Finger Pricking](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLW5CUUJpWjFsRUVULThROWFRSzJuQXJuSlRFekN3alNwcUFqZFRiNkhNVXdNRDE5WC1vNGdiUW0tUGxma2xtTVg4LUluWFJ2RW1sQU5tOU03a3ZYa1k4YXhwLUpuMEdZaFpUY0RpWkUzd1pSdEc3TURQTFNtRmhtSlVnb3NiSkFNZGc?oc=5)
 

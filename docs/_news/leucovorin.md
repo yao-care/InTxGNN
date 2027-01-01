@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Leucovorin?">
-<strong>Leucovorin</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
+<strong>Leucovorin</strong> currently has <strong>49 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Leucovorin with the latest h
 <p><a href="{{ '/drugs/leucovorin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Steroid-Dependent Anemia in Ghosal Hematodiaphyseal Dysplasia: A Case Report of a Rare Genetic Disorder in the Kingdom of Bahrain](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmZTNlRYQUFWUC1rZGlDdmJmaUQwNmhSeGhoMVZZeGVoSkhEY1Y5MUlFcUppeDh5S1kyaHRySTVTM29OUjFUZkZhTVNNZG9vLWtPSnNGLW1yN3ktYmp2eGlobjA2VmZUZFhsVlg3OTdwLXZPTFdzUTNWd244aTVFZDh0YUJMMXJuLWR1ZjlhM08tRzJ4c1FTTlJqRzJOTFVXQlJVeVF6cFhUUFZjLVJZSi0yc054TE9Ga0pkN2c5TFo4Yk51TzVKcE5YVlg5YVl4RWVYcVF2bjlHUThuX3BfUkJEWWtmd2NCZEFrQ3F0d01BMHM5dkF5QVVSSQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anemia</span>
+
+<span class="news-basis">Link: “anemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmZTNlRYQUFWUC1rZGlDdmJmaUQwNmhSeGhoMVZZeGVoSkhEY1Y5MUlFcUppeDh5S1kyaHRySTVTM29OUjFUZkZhTVNNZG9vLWtPSnNGLW1yN3ktYmp2eGlobjA2VmZUZFhsVlg3OTdwLXZPTFdzUTNWd244aTVFZDh0YUJMMXJuLWR1ZjlhM08tRzJ4c1FTTlJqRzJOTFVXQlJVeVF6cFhUUFZjLVJZSi0yc054TE9Ga0pkN2c5TFo4Yk51TzVKcE5YVlg5YVl4RWVYcVF2bjlHUThuX3BfUkJEWWtmd2NCZEFrQ3F0d01BMHM5dkF5QVVSSQ?oc=5)
+
+---
 
 ### [Beyond Anaemia Severity: Exploring Haemoglobin and Ferritin as Predictors of Small-Bowel Capsule Endoscopy Findings in a Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMitgJBVV95cUxNc2U2Xzh6clRMT3RvU0hUalFwaXdmZFk4b2dfWVQ3eGZ4elVjcThlYldtMWFsN1N3aU8tQnVyU25YbmNPS1hteFlsOUY4b19OUnBJVWhYclQtS09QZ1dfdG1QYnp2dHdoMmJzZDRVWlZ4MjZrampaVXh3WWZtYlBydkxsNF9xbVJyZlNzZmp4TnFvNUgzNTBNNldZTjl4V2hWRjRSR0RmNmk4XzVxdDNZbmJlMjJtNDhoc0N5Z0h5d2xWdG4wZVpxR19Sdng0TUY5QlBBamJkNklyZG9rSFFZWXI1RUNKZmQ2UnVfVW0xekh1RC1NbFZ0bk1nRTgyd0tCcmhiRVVDckxMelJYd01iZXpfTDd6a3Z4UFo5VHVubExUX09LVTFwbVhFcE03LWRmaEo3S1pR?oc=5)
 

@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>acute urate nephropathy</li>
-<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stones</span></li>
+<li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stone</span></li>
 <li>obstructive jaundice</li>
 <li>bile duct disease</li>
 <li>biliary tract disease</li>
@@ -72,6 +72,16 @@ Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUl9
 
 ---
 
+### [Fat distribution linked to immunotherapy for bile duct cancer — News-Medical](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5)
+
+---
+
 ### [Fact Check: Can drinking black cardamom seed water help remove kidney stones? - The Healthy Indian Project (THIP)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlpQYnlRa3YwV0I5X2VzTWp2cl80TWVmaUltdHE5WEpfODFyYngxc2RYMFhhaGVhWk00akotNGpnemE4TVNUREtJd2RIVGhXXzlqQk0yRnY4YnZrWWZVT2pjTFEwbEtqQUI2ckpWS0t5WkRUaEVOYkxHV2VQalZEcmJpVEI3MlFNNWp1T2tUc1lCWUp6Ulo5V0ZVQnRWWFV3X2FtaV9Melg5U0FVbUpkaGZvVE1FbTZWazV5MWlKVG1RSWlUOEFCOQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">kidney stones</span>
@@ -99,6 +109,16 @@ Source: [dukagjini.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlJ
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXNPQnBRYWhFcng1NzNhRDhMUnF3RFNXMEUxYi1FUXlGMWJCb0doelVPckdwLUkyVVlLUS1yaHNlc2tWZS15UUozVjQ3cnlkWnZGV3VsM3ZVZ3Y1S2xVTUFhelE5Z2s3Qlc2MW5tc0s3VWdHLW14SGhVYWljaHo5RzdfaHdJbFU0b0hYZGg2aVhxNVRUUHp5WGZqeVlFRDQ0aEt3aG1nZWRsMnp6NXhXS2tqZGpER1Frc3RGbTlUTWNZNklZdDN0cy1DSmhtT2dCdWc?oc=5)
+
+---
+
+### [Body fat distribution may help predict immunotherapy outcomes in patients with advanced bile duct cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5)
 
 ---
 
@@ -179,6 +199,26 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjJYYUZ
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTY3a3Rpa0JIbFgyb2ZROGdyY1NhYmstb09qdnpFUjczZTRmc3BzTlZfR3p5bnFsdVJMTktIZi1mNU9BaWRkNFRlQ2tmdVdGYWp4UEFDSnF1SjhKVnZ2M2lTOGRmSTUxTkZxWWZhSWlzRWRRa0ZvZDVRX1Zkdzduckc1S2FsNDZyRUdOZzFGS0x6WHlQWV9XSGZLaGVUeHQyRXdCS3BQZ0Y4Y3Iyd3BwWVdZVHA1X19HVjFVZjExWnBHYndU?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaXFHbU9Ram1ja0g4MEp2SG90WTJKRFh0RjFYb3gxQmUwYW9OTzNBNmd3a3dmUU9qMU9aZDhiZTdxcHVNZ2xvMEQ2X3NWMjZoUktJWXk2bXU3WGlVRXVibWx4ajcyWEtHMlJwZmFER2dOY0JEeTlLYkN2ZjB3Rl83QmtqdkJTYXBBWkwwb25WTHlleXNaaVNublJDUFZUZzJEd19wWVhOM0hDemV3SnE5RVVjZ28tMmRTcFkydi1FbkpYdUxCYy14azhJQmhqUTVfblFzdjVaZ1FpdG13Nmc?oc=5)
+
+---
+
+### [What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5)
+
+---
+
+### [How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
+
+<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQS
 <span class="news-basis">Link: “constipation” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
-
----
-
-### [Drinking Less Water in December-January? Your Kidneys Could Be At Risk!](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelVOZ1N5MEVYVnhrZnVpSUpwVnRUdEE4czdmQ0N1QVpNZkktUFRPOUNSM2dQTGFlVUs0aWJ0Szd4bVdTY1A1ejU4VjQzRmhvYXJBT2lpbVUtR01QNGs1RWFLTFp3S01LaXRrTnBVTmlaamxUQTJCUlpLa1JzZmhLMThTbzNVcDNMQmFNQm51WnBjcFZvUnhwbTdxS2FudTFsMHFGVjVzVGJFd0NxRWM4MFRYZm9DZUNoNlBBOU5FOVRTUWFlQ1ZBRS1ObjdaRGJmU19uaEc0eDZ5Q3ljd3NyMVBMMDhYaVBk0gHuAUFVX3lxTFA1SkpSUUdoTFZlMDZwUUJSV2YxQ1lGZEZEQnVDZHNsSV9BeFFzQlRwRjBHSF9QNjdWY0xucnRDaVB3SXhCT1ViN2JCVC1Dd2ptTS1GaFRhMWxVNWNwQzZEVXZOWERVN3FRWW1TRmlhUDZzNFhOZ3VGQ19wa0ZwaG1FTjdlZWR5ZUZwLUFIczNNSFgxTWx4Y1ZRS185OU5wTjVPYUlPSDhWcnpOOVRPeDN4SFJnRVh6czBFVmdvLVpuNVU1aElKYkxselpYWTk2Sk9ydExPLXZWcUZwWUVUTy01QmxSRkxHYThqaVgyb1E?oc=5)
-
-2026-12-08 <span class="news-indication-tag">kidney stones</span>
-
-<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNelVOZ1N5MEVYVnhrZnVpSUpwVnRUdEE4czdmQ0N1QVpNZkktUFRPOUNSM2dQTGFlVUs0aWJ0Szd4bVdTY1A1ejU4VjQzRmhvYXJBT2lpbVUtR01QNGs1RWFLTFp3S01LaXRrTnBVTmlaamxUQTJCUlpLa1JzZmhLMThTbzNVcDNMQmFNQm51WnBjcFZvUnhwbTdxS2FudTFsMHFGVjVzVGJFd0NxRWM4MFRYZm9DZUNoNlBBOU5FOVRTUWFlQ1ZBRS1ObjdaRGJmU19uaEc0eDZ5Q3ljd3NyMVBMMDhYaVBk0gHuAUFVX3lxTFA1SkpSUUdoTFZlMDZwUUJSV2YxQ1lGZEZEQnVDZHNsSV9BeFFzQlRwRjBHSF9QNjdWY0xucnRDaVB3SXhCT1ViN2JCVC1Dd2ptTS1GaFRhMWxVNWNwQzZEVXZOWERVN3FRWW1TRmlhUDZzNFhOZ3VGQ19wa0ZwaG1FTjdlZWR5ZUZwLUFIczNNSFgxTWx4Y1ZRS185OU5wTjVPYUlPSDhWcnpOOVRPeDN4SFJnRVh6czBFVmdvLVpuNVU1aElKYkxselpYWTk2Sk9ydExPLXZWcUZwWUVUTy01QmxSRkxHYThqaVgyb1E?oc=5)
-
----
-
-### [GENFIT (GNFT) Advanced GNS561 Program After Positive Early-Stage Results In Bile Duct Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3diZTNwUmwxdG1ZZjZyV0N3OGNvSkZVQ2NmT2Vsd0dLbFh0WDBMSE1mZjRsUlE0MVlUUnRQMDFrbUVQYjkxX1BLb3MwZFpPT1E4cXZZM1M1eXRzTnk2VmhUb2d4VXdfTVhtY1ZibjBKcnI2dGh4NFl4WWozX1RoZ200dmhpWGxPOHNDc0J6TWhPSFJzclpuM2FlbE5NT3JCanFERzdRTEpuR282Y1JHQXp1aThRbkpqckMw?oc=5)
-
----
-
-### [Machine learning simplifies classification of rare bile duct cancer subtypes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXd0WmxTOHVNZVZJSkFCU0VLQUZTeVVkSXpMX01HaGJBdnE1dmNLeFJrbEt6LU90eTIyZG5Zdjl2a1FZU2pjS1RLWTl2eXpVR1ZaWkJYczhwS01HRm95UTlXdmdqLXN3Zkd1N2R0eW4tMVNVQTk3X096NFRIRGFoQjhSdzFfYk1raDVPSjRJNEhKVkhlakUyb3o1NzJJcnpkQzRyVDBrbDRJRmxBbkdRQ0FUWlRtU1ZUc05FOU5QS0tlUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXd0WmxTOHVNZVZJSkFCU0VLQUZTeVVkSXpMX01HaGJBdnE1dmNLeFJrbEt6LU90eTIyZG5Zdjl2a1FZU2pjS1RLWTl2eXpVR1ZaWkJYczhwS01HRm95UTlXdmdqLXN3Zkd1N2R0eW4tMVNVQTk3X096NFRIRGFoQjhSdzFfYk1raDVPSjRJNEhKVkhlakUyb3o1NzJJcnpkQzRyVDBrbDRJRmxBbkdRQ0FUWlRtU1ZUc05FOU5QS0tlUQ?oc=5)
-
----
-
-### [New machine learning method could make bile duct cancer molecular subtyping faster, more accessible - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXVUZ3VyS192bDN4Y1BMQkIyUFRGdWRiOGF0V2c4Y2VXejRieTBLZFo4SUZmbEVqaTZjVFcxZjU1WF9IV2dyX2VoY0o2SlBsRmgtcTlGMTVqWmM3OTRXMWxEYXNoandZdXgwZTJWcXh1N1F1Wl9iWm9ZdjBJQjJ5eg?oc=5)
 
 ---
 

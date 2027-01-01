@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 48 articles, 2 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 47 articles, 2 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
 
@@ -413,14 +413,6 @@ Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTd
 2026-12-05
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
-
----
-
-### [Darzalex coverage gap leaves transplant-ineligible myeloma patients paying full price - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwd9IBckFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwdw?oc=5)
-
-2026-12-02
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwd9IBckFVX3lxTE4zTDVtcXdQdWFFNG9QTFd5YU9MRG91NERSV2hBMWZBclBkRGVOYU90NlRhQVFyck5OWmtaUUYyemtDamJtQzBudXlOanFHSlI1THJ5UWVtVjBIU3B5WjBFc1U5Zk1rak9SY0txdlhuNkdwdw?oc=5)
 
 ---
 
