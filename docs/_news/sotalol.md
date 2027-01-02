@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>29 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [StimCardio begins patient enrollment in NeuroPulse pivotal study for atrial fibrillation](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+2027-01-02 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+---
+
+### [Song Tu Tay Island military doctors rescue Quang Ngai fisherman suspected of brain stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → predicted indication “stroke disorder” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+---
 
 ### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
 

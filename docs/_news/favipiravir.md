@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Favipiravir?">
-<strong>Favipiravir</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
+<strong>Favipiravir</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Favipiravir with the latest 
 <p><a href="{{ '/drugs/favipiravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [New COVID variant, Ebola, Yellow Fever: What India's airport rules say, and where they clash - Governance Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTk1pZ2p1TDlkUzA5OU9UT0lFOVd4SkRGN2dyRXV6X2gzZ1QtSzRJaVM3eXlwQkI1QnBrQjBGZGlMNE9ubE9JUWI5cjBHbU1wWFFnRkRGdFVJaC0wdkhtRVE4NnQwaTRzNVp3dFQyWlFJTWNQQTljdERCZjlLZWJJcktGTnREODNBYmFkNWR0SGo2QVZaMHpGNUFVdm5odGZBY25ndEppcVB4Rkg4am5EVHJGcGc1VWcxSzhxb2FheWU4OGptQXNweElKOA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">seasonal flu</span>
+
+<span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
+
+Source: [Governance Now](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTk1pZ2p1TDlkUzA5OU9UT0lFOVd4SkRGN2dyRXV6X2gzZ1QtSzRJaVM3eXlwQkI1QnBrQjBGZGlMNE9ubE9JUWI5cjBHbU1wWFFnRkRGdFVJaC0wdkhtRVE4NnQwaTRzNVp3dFQyWlFJTWNQQTljdERCZjlLZWJJcktGTnREODNBYmFkNWR0SGo2QVZaMHpGNUFVdm5odGZBY25ndEppcVB4Rkg4am5EVHJGcGc1VWcxSzhxb2FheWU4OGptQXNweElKOA?oc=5)
+
+---
 
 ### [El-Sisi's advisor clarifies the truth about detecting the new COVID-19 variant in Egypt - شبكة يافا الإخبارية](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMZkRDNmRGekl4VEFpbW1YNDk3V1d4eGhhbkpZbUNmd1FET1Nma3NCQUxSY3ZtZTVlcF8yandmS184UTJWTGlIbXNWeU5BQWlv?oc=5)
 

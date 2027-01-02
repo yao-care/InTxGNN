@@ -101,6 +101,26 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0
 
 ---
 
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [BLOOD CANCER RESEARCH, SUPPORT & ADVOCACY WITH BLOOD CANCER UNITED | The Donna Drake Show - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+---
+
 ### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span>
@@ -518,26 +538,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG8
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJiRU9YYmlOWE1wc19ZVXhqYjd4OWU4eFRNRUg5Q1hwM3JoZW5YWE4yQVpHVDhkczN5Q002VU54aUQ2eWxZN1VzR0V5QU5BNUM1ZjBBcUFtQ3NzM3lPNF85d3lLUGJCck1PZXNWTWFTckFsOXBydGJHaGE4NTZNS0YtTjNaamZJUlRfalBRdWpNSTBQa3c?oc=5)
-
----
-
-### [A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “myeloid leukemia” (L5)</span>
-
-Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
-
----
-
-### [Smoking doesn't just cause lung cancer—it shapes which mutations help tumors grow - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXU0dm1zTDNtN2g0UzU3WHA5RGJVRVFrdG1DeEtCS3Q1T0NQQm5oSXZLeFFjX19BU1BZME1sUmJXMTJRZlZmLTFzT2hCNGh5cEpPZHJ5djdSOUdZdENzMG9pM3Y4aVF0T2pEdko1REZ5R2xTM2NtWTFvOXAweUtXZUVJRWg4UQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXU0dm1zTDNtN2g0UzU3WHA5RGJVRVFrdG1DeEtCS3Q1T0NQQm5oSXZLeFFjX19BU1BZME1sUmJXMTJRZlZmLTFzT2hCNGh5cEpPZHJ5djdSOUdZdENzMG9pM3Y4aVF0T2pEdko1REZ5R2xTM2NtWTFvOXAweUtXZUVJRWg4UQ?oc=5)
 
 ---
 

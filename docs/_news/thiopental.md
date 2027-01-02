@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thiopental. 8 predicted indications."
 permalink: /news/thiopental/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Thiopental News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Thiopental?">
-<strong>Thiopental</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Thiopental</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Thiopental with the latest h
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
 
@@ -319,16 +319,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
----
-
-### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
 
 ---
 

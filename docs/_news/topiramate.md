@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topiramate. 1 predicted indications."
 permalink: /news/topiramate/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Topiramate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Topiramate?">
-<strong>Topiramate</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
+<strong>Topiramate</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Topiramate with the latest h
 <p><a href="{{ '/drugs/topiramate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [The State of Menopause in Review for 2026: The Claims, the Commerce, and the Consequences - The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">fits</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+---
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 

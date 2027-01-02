@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 18 articles, 4 related drugs."
+description: "Health news about bipolar (bipolar disorder). 22 articles, 4 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,39 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Brain Network Disruption Was Greater in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+2027-01-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+---
+
+### [Person with bipolar disorder confused near Babylon rail station, Babylon NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeC1nazVaNXpLOVllekR5MlV0WXoyN0RwZHdNRWk5UnRLQzBoTTd0MU4yUV9EUzE0Mml6dzRmQkY4ZU9iQmd5eUdtUDE5RFlkdnFsZU52eTI1ZGVvS1BCcEhHQ3M5b3RUejBYZXBoWmFSU0dyTURfbmxSR1FBVEVBaTFST2tXeU42OWVRbmlwcUliNUt2dElFcjNvWThVMmpKVldmQ084em1UOU12dm5XNGEwT1FaaC1wb1dBMTU3S2VsT2tRcFh4VF9pR3c?oc=5)
+
+2027-01-02
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeC1nazVaNXpLOVllekR5MlV0WXoyN0RwZHdNRWk5UnRLQzBoTTd0MU4yUV9EUzE0Mml6dzRmQkY4ZU9iQmd5eUdtUDE5RFlkdnFsZU52eTI1ZGVvS1BCcEhHQ3M5b3RUejBYZXBoWmFSU0dyTURfbmxSR1FBVEVBaTFST2tXeU42OWVRbmlwcUliNUt2dElFcjNvWThVMmpKVldmQ084em1UOU12dm5XNGEwT1FaaC1wb1dBMTU3S2VsT2tRcFh4VF9pR3c?oc=5)
+
+---
+
+### [Welfare check requested for woman with bipolar disorder, Las Cruces NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0locnB6QlhZQl9TQS1FeFZnQVhzMkhXU1UwSExIN0dPRy1JYVFuN3RrVUtydE9tQnVVRkZidWdNdzdIem1laGJ3M3NBRmpBRUdZTHBfM3VHcDdvY3RpSE1HRDRlUk53ZHNBQk56QWM3THpwR1lnTTJWZFgwQ1NCaTQ2V2VOdC1sbEw5NVJaR28xdEdzcDhQQmN4VDNWZkZnclpqd0FadjZqeVhFWTBTM29SdllSN1p5VlZwcllRWUtvNjA3bHdpRS1ZUC1DZw?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0locnB6QlhZQl9TQS1FeFZnQVhzMkhXU1UwSExIN0dPRy1JYVFuN3RrVUtydE9tQnVVRkZidWdNdzdIem1laGJ3M3NBRmpBRUdZTHBfM3VHcDdvY3RpSE1HRDRlUk53ZHNBQk56QWM3THpwR1lnTTJWZFgwQ1NCaTQ2V2VOdC1sbEw5NVJaR28xdEdzcDhQQmN4VDNWZkZnclpqd0FadjZqeVhFWTBTM29SdllSN1p5VlZwcllRWUtvNjA3bHdpRS1ZUC1DZw?oc=5)
+
+---
+
+### [Welfare check for person with bipolar disorder on meds, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1lZSHg5b2UySWhualV3NjJfbzgzMnJrT0JsRDg0bUl4WV9rZVBCNjRQSzhkc1JOZGJZWGxuTVd4MXhWbXBVSDlXbmd5cW5kQXNiZTY0WW55RnNMaGZ2LXByNlJMRU9uNWpFLXJQTWlMU1RfZ0xmci1RZkNXMllLODNhSXVvRWRqeUVESVVDbHBTSnhqTVA5SjBZeXNhblBHalI4bzNPU0NYNDFYYVM3cFdwTUFUcTFVTHlTVWlWMU0?oc=5)
+
+---
 
 ### [‘In Sickness and in Health’: What Kanye West’s Bipolar Crisis Asked of Wife Bianca Censori - EEW Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFc2RkhESWZRd3pRTkgxU0d5RkJ2VV9hUjlab0Mwc2ZDdG56N04zem5OMnA4V2g4akthR09raW00a1hwWU9hYjZyVXRCWktGX1Jvd2Z3UVo3SmlDWmk2NzlCR3pSd0VBYnNGdzdaMXc2YklDZHJVMzhHOXhBUVE3TW5icDFuVldRQ3RCYktMMzUtR3FEeVdpRjBUSS1mWHp3WndnYkNRanQ0TVBs?oc=5)
 

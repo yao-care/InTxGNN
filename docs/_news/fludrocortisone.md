@@ -34,13 +34,23 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <li>disease of orbital part of eye adnexa</li>
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye disease</span></li>
 <li>disease of orbital region</li>
-<li>exostosis</li>
+<li class="indication-matched">exostosis<span class="indication-tag">📰 bone spur</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Do it Baron. Or do you also have a bone spur????????🤔 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+2027-01-01 <span class="news-indication-tag">bone spur</span>
+
+<span class="news-basis">Link: “bone spur” → predicted indication “exostosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+---
 
 ### [Romidepsin (Istodax): An Established Epigenetic Therapy for Cutaneous T-Cell Lymphoma – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5)
 
@@ -529,16 +539,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZT0hyUGxpSnZwUjNMUjJpN25jOUZHV21sVlZ5c2g3SVlXclNmbmRsZ0Z1M1VTWnhZenNEZGVXOXQ0SkItbnZPd2VoTjNyaHZ0dV94U2pFbUxieUVWNnF3?oc=5)
-
----
-
-### [Pulmonary and Gastrointestinal Amyloidosis Mimicking Sarcoidosis in a Young Adult With Suspected Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
 
 ---
 

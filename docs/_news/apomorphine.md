@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Apomorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
+
+### [Brain Network Disruption Was Greater in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+2027-01-02 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+---
 
 ### [Top 10 Parkinson’s disease stories of 2026 - Parkinson's News Today](https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzVMdWI1NjF1WjVNcFZuVGV1WldEdHJPX0JodmUweFRiYTNIcTNKOFhhUjJzbEdZT09rdWdyMkVUMGwwX1A5XzRwZUNYdmFIRmxaM1V4MmJxZ0N3d19ob0hGNkJ4MUdCWHhnV0xxUmd2ZVBhTEs0anppZzd0aVJpSFNn?oc=5)
 
@@ -461,26 +471,6 @@ Source: [BusinessLine](https://news.google.com/rss/articles/CBMijgJBVV95cUxNVEZO
 <span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF9BcFU5dURpRDZabEg1RkhIRkxkdHpPeEt6QUl6NFlMUkItQ0RrVGtGRlpWb3ZoY1JjNVpWVTFjbkFGT0VvWUd1ajd1TG5wYUotMXFaX0dpcUpGa1ZHazlrSGRNVVJHM3VpejdTd0g3THo4LWNDS2dvOXNETWJ0Y3RnVjI?oc=5)
-
----
-
-### [Discarded strawberry leaves show potential to help prevent Parkinson's disease](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2RxUmI1bGZXWGNyZS1ZRlp0aEZDaTRhUFlxTVBFY2p1ZmxNNlo2VUxFNzE0N2FmZVc0Y0FBWkFVQ2R4R3MwOWZOMnBMQ19CNDN4ZW5BUktMaUczbmVsYy1KWlNxVEx3V21ENm5RLTZ6TDNjUjlqcWZNNVNURS11dVdWdC1aV2VVZ1lqWFlqQTFCc0ZKS3pxVk5KR2MxQlpkSDBkNVg1eGM5SmZ4cHFDc042eHhOWHJ4NWU1Y0JBTWF5eUU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">parkinson's</span>
-
-<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2RxUmI1bGZXWGNyZS1ZRlp0aEZDaTRhUFlxTVBFY2p1ZmxNNlo2VUxFNzE0N2FmZVc0Y0FBWkFVQ2R4R3MwOWZOMnBMQ19CNDN4ZW5BUktMaUczbmVsYy1KWlNxVEx3V21ENm5RLTZ6TDNjUjlqcWZNNVNURS11dVdWdC1aV2VVZ1lqWFlqQTFCc0ZKS3pxVk5KR2MxQlpkSDBkNVg1eGM5SmZ4cHFDc042eHhOWHJ4NWU1Y0JBTWF5eUU?oc=5)
-
----
-
-### [Waste product from strawberries may fight Parkinson's disease - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlUX3pNM2FOZk1RZE1mbm9zUWlLQUFZTTRJelQzbmRYTTgzc3VHZDBfUmZCdGR5S1E5TUpRb1ktbHdTbHJVOE5LOVhJOWZHd05ncWJfdVhIQ2JMUEQ4SHhwU0piWTlQTHJldlBYWUxZZ2swS1R3Uk9uei1sbHlsMDNhM3ctYVpIdWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">parkinson's</span>
-
-<span class="news-basis">Link: “parkinson's” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlUX3pNM2FOZk1RZE1mbm9zUWlLQUFZTTRJelQzbmRYTTgzc3VHZDBfUmZCdGR5S1E5TUpRb1ktbHdTbHJVOE5LOVhJOWZHd05ncWJfdVhIQ2JMUEQ4SHhwU0piWTlQTHJldlBYWUxZZ2swS1R3Uk9uei1sbHlsMDNhM3ctYVpIdWc?oc=5)
 
 ---
 

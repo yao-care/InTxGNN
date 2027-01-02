@@ -3,9 +3,9 @@ layout: default
 title: "chronic obstructive pulmonary disease (obstructive lung disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 8 articles, 2 related drugs."
+description: "Health news about chronic obstructive pulmonary disease (obstructive lung disease). 7 articles, 2 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # chronic obstructive pulmonary disease (obstructive lung disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about chronic obstructive pulmonary disease (obstructive lung disease)?">
-<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>chronic obstructive pulmonary disease (obstructive lung disease)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “chronic obstructive pu
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Chronic obstructive pulmonary disease (COPD) causes an economic burden of 2.6 trillion VND annually.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0p2V3g3YVBfWkJtWjZaQVNrWlpoU3NBRWF1Rzg4c3VuSGdjSnRWdmk1cTlUYko1S2FlcmpRMHRveTk3NWlHb29YdGVkdjIyZlhGZ0F0alRQRGZDUXB3U1R3bldDVjd0RldZMmt4cWRlN3diaFJxdnV1ZTdTN0ZMQ25HYllxZXk0Y0t3dnZqOE8zNWJvY2JkYVFWOGg3UHc?oc=5)
 
@@ -86,14 +86,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0W
 2026-12-04
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQdkRRNDBVZXkyT0J6S1VpRVZaUUs0RlhDRFQtR0l3Ui11bC0wNkZOZElTWjNXb0JYLTlZR3ktekZUMEpoMUFjdi01TTdPc3JKdUd2aTR6ekhZTjIyRTEwRlRQU0h0amlGNFV2WjQ1dXlSUUpnZlBaUXlFOEtzZXZTLWUtT3E4RmVqRDlleFRKcmVXUDdneTBzZXpNQXFJdTc5YzJfS3U1dFMwcFZaMFliQy1iX2VQVk5WSWR3eHVFMEhtSW1mZi1HbWhCdEc4RnFtXzFOaHB1MlRyU2RabVhyWF9SaUxWa0hEaUxTOTczYmx6ZGllSjRmTW95aUhDdU9QX0phZmxuYWMyNmgxU0JHbl9FTndKLXFKQ1JkRXJCNDN4NHNqdGRFMFdjejBlbFFlVThwU2FMNENyUXdkS25aSGt2cUd4U3dvaXVOaGZEeHkzQmlYLWo5R0JCZ01CZm8?oc=5)
-
----
-
-### [Drivers of the Chronic Obstructive Pulmonary Disease Virtual](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3BIa1FiVTRjMVRZSnJvcFpKOUIxSlYzcEdWUzl6U0Z5VEpCdjlxSkRxYjA4NUZyalp1X3BUdTdQUzNRR0lsVElyM3JMelNwUkI2akR3QXcwWWM2Z01XbXpTU3VSSEJ3SUF2VFlMTW5ob2xWZFk4SEJBai1oSE1TYk5EU0g0eURFVUZySzBFci1mMFNrcnlGTG9na3o?oc=5)
-
-2026-12-03
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3BIa1FiVTRjMVRZSnJvcFpKOUIxSlYzcEdWUzl6U0Z5VEpCdjlxSkRxYjA4NUZyalp1X3BUdTdQUzNRR0lsVElyM3JMelNwUkI2akR3QXcwWWM2Z01XbXpTU3VSSEJ3SUF2VFlMTW5ob2xWZFk4SEJBai1oSE1TYk5EU0g0eURFVUZySzBFci1mMFNrcnlGTG9na3o?oc=5)
 
 ---
 

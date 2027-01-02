@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Conivaptan. 7 predicted indications."
 permalink: /news/conivaptan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Conivaptan News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Conivaptan?">
-<strong>Conivaptan</strong> currently has <strong>28 news articles</strong>, with 7 predicted indications.
+<strong>Conivaptan</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Conivaptan with the latest h
 <p><a href="{{ '/drugs/conivaptan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
 
@@ -308,16 +308,6 @@ Source: [Newspatrolling.com](https://news.google.com/rss/articles/CBMi8AFBVV95cU
 <span class="news-basis">Link: “peripheral artery disease” → predicted indication “peripheral arterial disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXRCRUtFTlhzRHhraklwbFJpTllQSVJHbnhuTlhEdjlKdjRFSVUxcGRHQVJDMHlMb3FmcG1VR2w4OGVDUko1aFR2YXZFWFhmVzFCRk1WRzJDQzJya3M2cGtUT2dPRzVHYWpKVjBmOGJxSWRrRERHenRndGdPcjdZbGxWWTY5SlhLZVFLS2lHaWV5cndYamtRN3RQZHJvUXZ1ejEtbF95QQ?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L4)</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 
 ---
 

@@ -87,6 +87,22 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0
 
 ---
 
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [BLOOD CANCER RESEARCH, SUPPORT & ADVOCACY WITH BLOOD CANCER UNITED | The Donna Drake Show - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+---
+
 ### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
 
 2026-12-31
@@ -436,22 +452,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnVUb3dH
 2026-12-19
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
-
----
-
-### [Director of the Leukemia Center speaks about blood cancer treatment.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
-2026-12-18
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
----
-
-### [E. Anders Kolb։ Reflecting on Blood Cancer United’s Research and Initiatives at ASH 2026](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
-2026-12-18
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
 
 ---
 

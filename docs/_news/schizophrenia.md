@@ -3,9 +3,9 @@ layout: default
 title: "mental disorder (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mental disorder (schizophrenia). 25 articles, 13 related drugs."
+description: "Health news about mental disorder (schizophrenia). 26 articles, 13 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # mental disorder (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about mental disorder (schizophrenia)?">
-<strong>mental disorder (schizophrenia)</strong> currently has <strong>25 news articles</strong> and 13 related drugs.
+<strong>mental disorder (schizophrenia)</strong> currently has <strong>26 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ This page brings together the latest health news about “mental disorder” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Brain Network Disruption Was Greater in Schizophrenia and Bipolar Disorder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+2027-01-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPejVvbmNyOFNXbG1RcHQ2cWl4aFdHRGVyZEkwQTQyelFBb3JZTE5JbnJ3Nms5MDB3T2VSSWNXdzEtWTdONkd0VzVfSTNqZHltOTdHRVdCemJwc3dXMzJkelhobjk3TWQwZkVSN2h0b0tOZHNKdnBPZWNZY0JqcGF1Mk9NcVE2QXRidUIzMEE5am44OVh4T3U3NVg5MFpQQjhD?oc=5)
+
+---
 
 ### [One in seven people worldwide has a mental disorder, and most of them never get treated](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tRHBMMGg3czA5a2FmYm03aG5aeEVwbno5c2pKUl9nWFlTWG9kcXA0UzNwMWJ4YzhwYkpWMThJNVdma1VBQ01CWVdJOW53UdIBWEFVX3lxTE1OX1oteVpPM0RDXzFqRkIyTlBmQ1JGdzlyWlg4aEptZ2pHZkluLU1nX2lTS3E4Y1RDX3pLSXlCenA1aXN1XzNFeW0tZVEyRVdkU0hmdjBtWV8?oc=5)
 

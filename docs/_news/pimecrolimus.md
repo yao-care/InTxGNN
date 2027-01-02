@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimecrolimus. 3 predicted indications."
 permalink: /news/pimecrolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Pimecrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Pimecrolimus?">
-<strong>Pimecrolimus</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
+<strong>Pimecrolimus</strong> currently has <strong>44 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,17 +35,7 @@ This page combines the AI-predicted indications for Pimecrolimus with the latest
 <p><a href="{{ '/drugs/pimecrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
-
-### [Can Tobacco Smoke Residue Enter Your Body Through the Skin? Study](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
-
-2026-12-28 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
-
----
+## Related News (44)
 
 ### [Tobacco Smoke Residue Can Enter Through the Skin](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjFWY0dOT1BqblpnamhidXllbmlwd0lRYnJZRXJRM2FMejQ2NmUtRllUR2dpcWxNNEp6VXN0cUx0MnlEc3RjR0hZckRpdV92UDJtZkRnbGlmQ1ZSZWJXREhXWXYtaWN0R3U5MjVvUjZuRDBYb0kyd1RUYXFPZktjczhNbWFmR1Y2RTNzV1B3NXZmbmd2X0NlNNIBngFBVV95cUxNSTdqeG0xZzl1NFo3bHo1TjBUQ1FqZTVnTFlFT2tRYWNTRV9lakJocVRqbmJwOVR1Sl9hRFdrUVpOcUgwZzE4ZUJFMEZma1p6dHNCaGlpVUUzYzU3UlNZZFAyQlMzUXZGM3RqNUxUUTFzMkxWTklDYW1BZ21lY2Z5TmJyV0RmQy1sYnVEc1p0TlVKaGYxa2o3WHZYZmpIUQ?oc=5)
 
@@ -484,16 +474,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01vVEozdUdkTUFvbVpwTUVpQXlfM2lxck1tWG9sZi16MzRWZTU4d3BOei0yQzlXZEVJalp5RFlrcDl6bHVNTk5jTi1ab0ctbXZmRjNtMTJraFIyN3lQLWxJOUVZdk1NVHkzYnZiZFptTnlubTNDbmZlQXMwZlU4Z29LTXFhdU5EQ0E?oc=5)
-
----
-
-### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
 
 ---
 

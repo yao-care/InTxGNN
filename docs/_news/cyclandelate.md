@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclandelate. 9 predicted indications."
 permalink: /news/cyclandelate/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cyclandelate News
@@ -32,16 +32,26 @@ This page combines the AI-predicted indications for Cyclandelate with the latest
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
-<li class="indication-matched">gout<span class="indication-tag">📰 uric acid</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>kyphoscoliotic heart disease</li>
 <li>benign prostatic hyperplasia (disease)</li>
-<li>exostosis</li>
+<li class="indication-matched">exostosis<span class="indication-tag">📰 bone spur</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cyclandelate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Do it Baron. Or do you also have a bone spur????????🤔 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+2027-01-01 <span class="news-indication-tag">bone spur</span>
+
+<span class="news-basis">Link: “bone spur” → predicted indication “exostosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+---
 
 ### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Deccan Herald](https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzh
 <span class="news-basis">Link: “joint pain” → predicted indication “gout” (L5)</span>
 
 Source: [The Weather Channel](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmtIQUxLWW4xVXB0bVh5R01rZXZ5bTExNWZSZjBWOEJZb29mVlZVSDcxanRQZGx0bVNlOVdVdHRVWkFSenA0WmFuMUdST3QyOGtaOTc4b0hzajd0eUh3S0xFT0NkX0JKejBLZnFYLTY2WERrNEhFMURrNzVhSV9taFRMZXg?oc=5)
-
----
-
-### [Fruit rich in vitamin C can help control uric acid, protect joints](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0RUSEhHVS1FanhXV2RXZ0Ewd29kajBleHlvWllFNk1xR0dMd2lkSF9Jc3VVN3NadHVCVnVXdXNINmV2LUhWVFdqTGczdnFkSTdQTlc0NU5zWHpiQVpxYkNuVUFsZDJ2SzFtX01IUUlMQXFXVlFlUXZIeHVMX1l2MmFRdHVwdVc1el9KQTZ4aFUyVjNpVl8yY18wQ2dxTjc2NzhtOUpFcGRQcGtKcm94dS10Z2hFUmhtMjRSNUJOQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">uric acid</span>
-
-<span class="news-basis">Link: “uric acid” → predicted indication “gout” (L5)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0RUSEhHVS1FanhXV2RXZ0Ewd29kajBleHlvWllFNk1xR0dMd2lkSF9Jc3VVN3NadHVCVnVXdXNINmV2LUhWVFdqTGczdnFkSTdQTlc0NU5zWHpiQVpxYkNuVUFsZDJ2SzFtX01IUUlMQXFXVlFlUXZIeHVMX1l2MmFRdHVwdVc1el9KQTZ4aFUyVjNpVl8yY18wQ2dxTjc2NzhtOUpFcGRQcGtKcm94dS10Z2hFUmhtMjRSNUJOQQ?oc=5)
 
 ---
 

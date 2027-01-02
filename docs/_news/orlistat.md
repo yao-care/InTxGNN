@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Orlistat News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipgJBVV95cUxNX3FfY0llaXEtX0N5Wk53YUVBdDFpeG9DUWFDWS1KM0czclBGRmJ0dUp5Q2xDd3dNLUd1Rm5jbGY0aTVUVnlIcFhkV0c4ZTBtV2ZsWDg4VEdDQUZ4aGFxNUZRQkRES2ZEc2ZySENGUWxVX2Z1NVN5aWRidVpMb1pjUnZ2ZTlNV0F6aC1tWjBfa1dBb0NtQlZPR1RsblpCZXFHekhIZzdRYmF6N2NxcHFDU0c4ekNnTEZnenIwODJ4VzViNVBIY19GbFgycDc2azdENlVRUWpJX2RIYVlhekJzN2xiaHFVZ1FFZXNCT0RjZ055TDk0NjBoVFQ3WEtiVHI3Um9HQ3NzSXFCY1NOXzJPOVVsSDIwMjF0T0tnUm0xbW5taTY5N2c?oc=5)
+
+---
+
+### [Post-load Dysglycemia as an Indicator of Metabolic Dysfunction Beyond BMI, Fasting Glucose, and HbA1c in Individuals With Overweight or Obesity](https://news.google.com/rss/articles/CBMijAJBVV95cUxNSUZ6QkxST1ZPczRMaEZVbEJMRTV5ZUwxYnFCUnpLWXRaM2RQS3FUMENULVJYVEx4Y18wMEpseWN1R2RUSktuaDJYMXdpQThlMW1oVE9RTGFvTVpVbzlFcU05cDU1cUpKUWRraGVUNmxDWkFHQlNzcFZjVWo0ZTNPMWN2OEFPZDh5ZlZnTzNHaUg2bGtBQkNZRENRal9IOEdaZHN4dVduMm5rLVo5M1FXQjJCU0k1eThHczlvaGItZG5iNHNxWElJOGE5T2hiSVltY1FjN1E4azVzbDdxSmxaVFM4NEFQdGVhN1pqT0YwR1NjOS1VOUw2dzVpV0l2Mm9oUWpzZW5iUHhmNjRS?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijAJBVV95cUxNSUZ6QkxST1ZPczRMaEZVbEJMRTV5ZUwxYnFCUnpLWXRaM2RQS3FUMENULVJYVEx4Y18wMEpseWN1R2RUSktuaDJYMXdpQThlMW1oVE9RTGFvTVpVbzlFcU05cDU1cUpKUWRraGVUNmxDWkFHQlNzcFZjVWo0ZTNPMWN2OEFPZDh5ZlZnTzNHaUg2bGtBQkNZRENRal9IOEdaZHN4dVduMm5rLVo5M1FXQjJCU0k1eThHczlvaGItZG5iNHNxWElJOGE5T2hiSVltY1FjN1E4azVzbDdxSmxaVFM4NEFQdGVhN1pqT0YwR1NjOS1VOUw2dzVpV0l2Mm9oUWpzZW5iUHhmNjRS?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [DD News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVBxemxDV
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGUzWTlpWTNlUlVfNm83b0hOUlV6UllTS1dpUXJhWlhmQ0ZYY3lkV1ZlNjNpdWF4VnFPMDlEWmI2VVZDZU9nQjZoU2hReGRKenF3QkIyUHlzRS1XWDFraGg3YVJjaDR1UUtrbjdRXy1hNjJ2T3M5cllPNTVCY2VqWlA2amxaaGp2dmlVbG9LMFJBaU5KX2RZZ2laLUZZS184NWtfSjdDNUJCQ2J2TksxdjB0Q0RGSWN0UXRGYXFPY0gyS2dQUnfSAcsBQVVfeXFMT3p0dEQ0QnE2Q3BSajZvM29EQnd4ZnpzdUw0RlJjNVFQRlNXZ3h1TUNWUEtrRjM5LWhnbWJCanV3VUxLVEh3bzhQWUxzQTY3aTA0UWJsWGU2aHYtNzlYY2VsbTdrSkFCV3JWNVBsSVNOUldpUzB3Wlo4S2V2dC03UlM4U1J5ZHRKS2ZkOUJuY0trcXBLOVdfT0s5QXk2TkxRcllTMnEtUWZtcGZiMlNJVDJ4S1pFSG5VTGNGMTVPWlZZUldtRlZnUkNnWEE?oc=5)
-
----
-
-### [Cost-utility analysis of adding a digital intervention to health behavior counseling to prevent childhood obesity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
-
-2026-12-12 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80a0drbkR4TGlEUy1GQXNGOUlTdVY1T0FPSmZRcUk2a1J2dEVhWlRqOENRZS1MbV93YV9RdVE5RlZVME1IQjRBcEdhTGNRYnJlRHlTdUdGaUZEUDY4NEU4?oc=5)
 
 ---
 

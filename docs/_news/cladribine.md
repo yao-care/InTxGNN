@@ -81,6 +81,26 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0
 
 ---
 
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [BLOOD CANCER RESEARCH, SUPPORT & ADVOCACY WITH BLOOD CANCER UNITED | The Donna Drake Show - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+---
+
 ### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span>
@@ -518,26 +538,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihwJBVV95cUxOV
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb04wM3Q4TWdCQTRDS0J6X1RPRm4yNnVYanNCNW9VckMzZ2lCMXRHcXE4UW10VjJhaVJxMzl3LTF1d2NpX2x6Tlkxd0JsaHVuOHFQRVJRS0dxSTVtMVhiYVdxOXVORFhUazBXN1JRZTJqOFBYX1hhT05NZXVpcDlLT0xjN0dxMmp2MkZKTUVTMXltZUE?oc=5)
-
----
-
-### [Following the passing of Hau Hoang, what should be done to detect leukemia early?](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxObVYtcDBuVm1mSmNvb3g2RnFBZjZEZm1GU3g3Z3pfRGJnVC1KckxaNU1YZGhORjA5ejJZMW12b0NXV2M0QV9YbkZSTk5lUUxkc1F3QUdGS2toY05TYnFzby1PZ1RtNTBwQ2ptWjFjQk5reGl1TnF2TFlCZDZ6LTBodklUcDhVUUZmVkJyR1h2TGFsU0ZObFE?oc=5)
-
----
-
-### [7 signs that may indicate leukemia and require immediate medical attention.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
-
-2026-12-19 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
 
 ---
 

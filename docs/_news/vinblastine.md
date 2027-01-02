@@ -84,6 +84,26 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0
 
 ---
 
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [BLOOD CANCER RESEARCH, SUPPORT & ADVOCACY WITH BLOOD CANCER UNITED | The Donna Drake Show - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+---
+
 ### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
 
 2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
@@ -521,26 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TY29mdk1
 <span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblo5X3gwR0hsUUlZRi1XUDd0LVZSTGNaME4zRjFEZFEtVi1SbWRLNWhaVWtDVEk1TFlZOWUwejM5WHlrcjBXLTByX2RUN2NBMlBxVVdIQmEzU3lNcTh6cmVsYmR6a01JRVlSeV9aMnBYS3I4Z1RFTmhuOVpfWkZNbDk1ZlBDYkw3cDVEWDdiV2liLVkydl9zTzRMaHNzamtNa25mamxuenoyY0E?oc=5)
-
----
-
-### [BSV to market ImmunoACT’s blood cancer CAR-T in Philippines](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnhnVzltTU16dlBmQlRzT19TMk42MGRERGtYdUdmalhVYW5qMXlVSWlscnlhdVBnR3pYeTJfQmJ0UTlmM3ZVdmY3Z1JjV1NVVnl3Q19jWkE1aUNhT3dVM2thb0pRZW56dHZNZjNRRWppQWlNcTYwVk0yRWdFZHF4NURlVk9TMW54MHYwcVBnd3NxcU8ya1M1N2ZmQjhUMjlqUUtRcFkycVFZOU5kREtlZUVLUFBMczYyT0pwMERDUUR0dmZVV2FIanRQVkdRQdIB0wFBVV95cUxOS1dLTzNHblFINlhEMmtCeE1tcGlTYzNVU1p5amhmbGVXWHJrd19PTkJvRnRSZUVkVVhUYXVhcHdUQ2JKUktLOFUzNVFBeTktaXZzNTFCZi0zNFdCb3ktcmQ1Vl8zWkRZV1ZQTUxJUHpkSHh3VzBqZUJSbWNabTh1Wk5tU2RPNWM0WXB3Z09CcFh2aE5TcWVNMlNOaEFoclQ0dUZYTnpfMzBfRTFRdEU2MlREeUVoYlFKeXd5QkVZdmlSV01VclgyRjRDYS1YbU1WY0lV?oc=5)
-
----
-
-### [Chicago Cubs Star Anthony Rizzo Ready to Help Boy Battling Leukemia “Fly the W” for #CuresNow](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → predicted indication “monocytic leukemia” (L5)</span>
-
-Source: [House.gov](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xLWl0SFR0Njhoc3FIazJELWJ5RXRseV9NV1ZYZVhuZ0lSWlAzekMtanVibElNbXJqTzFkbExkMFJsU2x6MTJWX3JVQ29QcFQ0Mnd5YjNTaDZfeVRnQ2dOUlplUEJPbDZoYmJoRlVldGRCYjRJc2x6aTJCLUFuNEE?oc=5)
 
 ---
 

@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
-<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 mouth cancer</span></li>
+<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 oral cancer</span></li>
 <li>bladder exstrophy-epispadias-cloacal exstrophy complex</li>
 </ul></li>
 </ul>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Mitoxantrone with the latest
 </div>
 
 ## Related News (50)
+
+### [The Top Head and Neck Cancer News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN05WNFBtbmNjM0RWZW1kbFVCSTQ5VnpoT1lDN1RDajcxT2lHTFAycEp3LWpYMi1qYVVJaUNPVnZLRkE4N1Y2LTRqd0I3OGFPZHhDc01FMUszeS1maTJkb2lncng5MHl1Zk1ScDJtal9QRzVmMU9PLWNyQ2xrRlliUUVUc3k2MVN3ZTdYSDd6MA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">head and neck cancer</span>
+
+<span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN05WNFBtbmNjM0RWZW1kbFVCSTQ5VnpoT1lDN1RDajcxT2lHTFAycEp3LWpYMi1qYVVJaUNPVnZLRkE4N1Y2LTRqd0I3OGFPZHhDc01FMUszeS1maTJkb2lncng5MHl1Zk1ScDJtal9QRzVmMU9PLWNyQ2xrRlliUUVUc3k2MVN3ZTdYSDd6MA?oc=5)
+
+---
 
 ### [“Had Both Breasts Removed to Prevent Breast Cancer”; Famous Singer: “Battled Leukemia as a Teenager”](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTZKY2x2QVdrRWg3bU1GV18yTk9aU0IxMjhSeVNWaUMzM3dIa2FxNGJ3UGtsTEZENTl5VWNHNlJfYTRFaU9WNUJ2S0x3ajFxM2lzRmROZGxId1ZZYVRjeGdoTWl5WkI3YVZhY0xPVlBSbVR1NnotQnl0NTdNVWhIQ3UtYw?oc=5)
 
@@ -98,6 +108,26 @@ Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMimAFBVV95cU
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0FncmM3U21mTjZ5bExRSFl0U3ZFNGhWOElJT0s3eEJ2cW4yXzd1aFNrZ3FpUFVPOEZNV2h6bl8wZ0VpUWlxQURpbHgwcmUzaWhzNy04VXVDYTVPeWNWZTE3ZjJZeEhqU3BpMA?oc=5)
+
+---
+
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [BLOOD CANCER RESEARCH, SUPPORT & ADVOCACY WITH BLOOD CANCER UNITED | The Donna Drake Show - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX2FHSzRxNi1BN1k5SGRwc05fZHNjY3NkZ2pacS1vNjZTNTM1cmJnQkpGUE5VR1hqRkJPSE1IUnZITXRLWEZoVVJBdHhLeGJXUzh4QjJsT0NIdUMyMTVNWHlUb3MzbGt2R0VqMEFiQ05TbjA2ajRpNzFlRHFYTm1RRzVUY3lQaDBYYllNdklyaklBT1h0ZUJ4NUNlVlVEUGlBdWFYQ3FueFNQSGRNbTJaTG1qWE03QzNNc0pnaTFVMzB5bG1uSW9iMlRpUlAzWlhxcUxtRWVzUk5MdDVxSzZiN3J4SlRhNTJpRUlZ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzJFd2NtTW5E
 <span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTJqd2lsNkhMUE5BVG5jQktMQml3WE9LY05UbkNjS0t1TU9aVnJycjg4QjZhS0JMQndPTHB0OWVzbThlME5zak5KX0NoYlA0cnF3cU1sMWJrcDFHekVnVVVlSUFqVnowS2ltSTdwZkV0OEtYMTBBQS1sX0lRZWh0eG92TFVPb1JIWGI5RjFUTDFuWldmM1BjQW1XZlprTTFFRWVzQjl0TmpnN0k1dHJNVlFFQ085UDhlR3FVeHZWOWxXZw?oc=5)
-
----
-
-### [Rajat Thawani: New Options and Safety Questions in EGFR-Mutant Lung Cancer](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalZiakNjZ3hvYS01bm4xdHlGUGpCUkx6OHVHcXR5UE8xOEdZREk2M0hMa05RNHU1c2dONlQzRjEtVWprWnFtek1ORlJuMHhDRkpYSlZwVlBtREVaY2J4TFJHbUVRWFk?oc=5)
-
----
-
-### [Nehemias Guevara Rodriguez: Recognizing Lung Cancer Risk Beyond Age and Tobacco Exposure](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNHA4UGxpalR4ZzlfaUthQzJqOVZUbTdMY29BUFNRbDNiTXZQMEdBc0kyS3JWR3piUExSUVNENVRQTlRaNGl1b0F1SGtTS1VwNTlJNUgxNXNkTEZVbGdBMTNKWVlIa3A3YXNmcDNhdENQRGp5M3Q4TmNCcDM2Qlk?oc=5)
-
----
-
-### [Easy to miss mouth cancer sign that could save your life - Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">mouth cancer</span>
-
-<span class="news-basis">Link: “mouth cancer” → predicted indication “head and neck cancer” (L5)</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEVhR3pGM09kR0V6aHplM0RhVlJydEdJelIwMFZVYy1ScU13T1hOMTBwMmp0MVdHc2lod05jX2pEYzRxYWl0QzlEdGxLaC04cEZ0a2VUOHRPREZYUlRRVHVlaUVsQmM0NXJIZ3UxcnBCZk01XzJzNF91SXlHcFE2ei1DLW02X3NmS1ZJMtIBkgFBVV95cUxPRlJFYS1FMjFzc3EtMjRZbExOUjBCT3dWT0VvWUxUaWZZQllXdVRlSVJMeXFEQ1NGMjVxM3hoVFJiR2NOOUhmck9ybC1RcWlGRTRISUxfVUZMXzVEVDFJWTV2ODIxMzd3S0hPX2JXaXVJUmE0MFBTMU1yREJ3b1pmUTQ1N0E2SnZWRWc1MGpUT0tlQQ?oc=5)
 
 ---
 

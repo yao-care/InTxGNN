@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [Occlusion Myocardial Infarction Criteria Versus ST-Elevation Myocardial Infarction Criteria for Detecting Acute Coronary Occlusion: A Systematic Review](https://news.google.com/rss/articles/CBMimAJBVV95cUxPc0NhWE9lamFxMlF2Y3BXSkNnQ1RIUkwzZlB2SkZQMVphb2FNemlGaXRfTWhGUUpMNXdwQVJnSW9hLWZXdkJybjZqQnlSVlJHdmRZUEFsOWM3YlZIeFctdVZKa2pPRk82N20xN3U4bUkyeXdrV2RKNk51ekpiOWt4X0p2cmJtUUhjQ1VRSDh6Si1qdC1helpwMnBCdkQtM0FpR05SaWR2b0p5dVoyU2F5bC10b0JCNVFyZEFCT29VTVlnM2hRWGo3THRpMUlQMG13dW1RQXFVZ2ZJZlRUeGJpcUlLMFpKYUxvQlhGLU1HQnd4ZEc2OW5HYkdPY1BYbjVzRTBkOEhxYWNMNmlhWUwteFdsWHZ2ckRr?oc=5)
+
+2027-01-02 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPc0NhWE9lamFxMlF2Y3BXSkNnQ1RIUkwzZlB2SkZQMVphb2FNemlGaXRfTWhGUUpMNXdwQVJnSW9hLWZXdkJybjZqQnlSVlJHdmRZUEFsOWM3YlZIeFctdVZKa2pPRk82N20xN3U4bUkyeXdrV2RKNk51ekpiOWt4X0p2cmJtUUhjQ1VRSDh6Si1qdC1helpwMnBCdkQtM0FpR05SaWR2b0p5dVoyU2F5bC10b0JCNVFyZEFCT29VTVlnM2hRWGo3THRpMUlQMG13dW1RQXFVZ2ZJZlRUeGJpcUlLMFpKYUxvQlhGLU1HQnd4ZEc2OW5HYkdPY1BYbjVzRTBkOEhxYWNMNmlhWUwteFdsWHZ2ckRr?oc=5)
+
+---
+
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
 2027-01-01 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
@@ -276,16 +286,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTGM4MmxuYk
 <span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
-
----
-
-### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
 ---
 

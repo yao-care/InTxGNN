@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Edaravone. 2 predicted indications."
 permalink: /news/edaravone/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-02
 ---
 
 # Edaravone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Edaravone?">
-<strong>Edaravone</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Edaravone</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Edaravone with the latest he
 <p><a href="{{ '/drugs/edaravone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Song Tu Tay Island military doctors rescue Quang Ngai fisherman suspected of brain stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “brain stroke” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+---
 
 ### [Aster Prime Hospital Neuro Spine Surgeon Advises Caution And Take Necessary Precautions During Winter - Mena FN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGF5MXJyNWx4OXNRRFhTSENyUkQwTHVaa1V3M0xTNjVBZWgxZDhvZFRNYzhrRm1tYjlza1NEZnkxNm9GRk1CdFI2REU3NktPRVhtVGJTWDRJcG5HNUtqMnNNczJQZ1M5Y09pTUVLZ1FJeE1sN1QzQmhpMUpNaE1OVlg2TnpKOU5FT2lsZGpWc3lIbERBUHltb0hPVWVrXzlGUWFCTncxZ29TRkZhcGZkTGNWUjJlckIxQ3FMSWpyckd2ZWlqSXBMU0V2MA?oc=5)
 

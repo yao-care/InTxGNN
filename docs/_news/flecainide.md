@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 
 ## Related News (50)
 
+### [AIIMS-led Indian Trial Supports European Certification Of Novel Stroke Device - Deccan Chronicle](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnlxeHROQTZuLTNrTzJXS3VTV0pXVGUzNVZGcHBIdjM1eDB6dTFaaDBFcWxfZkFLemFGT18xeDJqSUNyZDF2QjNwZWtjSWxqQzlrZWk1UDNBM0t3YUhZVXNlcWdMSk51R3h0Vy0tOGdFbV9vak9PZWx5ek8zR3NfUDFQZE9zOUduUTkyOFQxZjRkOHRudDVfU2RjQUlLaThMOWV5WDRMUm9HWWxDTVg2VWRyTHR6UEtISTNBT1VaVGhyWWdGV1JR0gHMAUFVX3lxTE41VWphVS1JVmxTTExTTjJHcGQwRkI2ZzdWbVRqMHZRZXJUNEZJQTJfZ0p2cVNHbDVfUnB2MTRqM3VUeU5pSHhIclFlbm94TGNMaFdCeVhBS3Y3R0ZabENJNTlTaEd3U2VCYkkxTTQ5dlQ2UVRSd3BFZ01WcTFkQ3IwdlpXV2EyVEoxYllaUlZyZXZKR2JTeWhrYmdGRWdwVFVLRHoyaHZOeWxsLUlRZEU2ZEJ5ZWI2WFYxMndiZzBMSmNMZ1h4dV8yMVlyRw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnlxeHROQTZuLTNrTzJXS3VTV0pXVGUzNVZGcHBIdjM1eDB6dTFaaDBFcWxfZkFLemFGT18xeDJqSUNyZDF2QjNwZWtjSWxqQzlrZWk1UDNBM0t3YUhZVXNlcWdMSk51R3h0Vy0tOGdFbV9vak9PZWx5ek8zR3NfUDFQZE9zOUduUTkyOFQxZjRkOHRudDVfU2RjQUlLaThMOWV5WDRMUm9HWWxDTVg2VWRyTHR6UEtISTNBT1VaVGhyWWdGV1JR0gHMAUFVX3lxTE41VWphVS1JVmxTTExTTjJHcGQwRkI2ZzdWbVRqMHZRZXJUNEZJQTJfZ0p2cVNHbDVfUnB2MTRqM3VUeU5pSHhIclFlbm94TGNMaFdCeVhBS3Y3R0ZabENJNTlTaEd3U2VCYkkxTTQ5dlQ2UVRSd3BFZ01WcTFkQ3IwdlpXV2EyVEoxYllaUlZyZXZKR2JTeWhrYmdGRWdwVFVLRHoyaHZOeWxsLUlRZEU2ZEJ5ZWI2WFYxMndiZzBMSmNMZ1h4dV8yMVlyRw?oc=5)
+
+---
+
+### [StimCardio begins patient enrollment in NeuroPulse pivotal study for atrial fibrillation](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+2027-01-02 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+---
+
+### [Over the past two years, the National Children's Hospital has received nearly 200 cases of stroke in children.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTFwTTU5ZUV0MlZ4MXprMjZyT2h4azdPZWpmeUdBaG1PX2ZGWGZlX3QxMlc5QmJ5Y2ZpNWFlU0RLaTRrcmJ6VVdac2k4YjRUcW9UcHZmcTVGUXpmNG95ejBZaDNldjNmTF9yNzJKUEJJblNtNHNLVmNnN3JaR1ljSmtNUWpJNjRkc3pSY3dZOXVsQUVlcTdnazhHZlZxVlpzTkJOVFpxdw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTFwTTU5ZUV0MlZ4MXprMjZyT2h4azdPZWpmeUdBaG1PX2ZGWGZlX3QxMlc5QmJ5Y2ZpNWFlU0RLaTRrcmJ6VVdac2k4YjRUcW9UcHZmcTVGUXpmNG95ejBZaDNldjNmTF9yNzJKUEJJblNtNHNLVmNnN3JaR1ljSmtNUWpJNjRkc3pSY3dZOXVsQUVlcTdnazhHZlZxVlpzTkJOVFpxdw?oc=5)
+
+---
+
 ### [Ramsay Hunt Syndrome Diagnosis Follows Ear Pain and Sudden Facial Paralysis](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE1WLV9xWC1RaE9MTmQ0Z2tiNVZYcWxoNEoxZ3JuWGYxTlhrM1o3eWZsdTVDZ0JPMlVOS1JsOVNvNVFsaVdZNlJ4UE5yRnJrWTNuTTU5TkF2V3hDRWQ3anBKYkxLaVlkazZudDllQ0hMUTIyV3U2S1ZTbEt6Yzd0N2RFSExRVGZXazZJSw?oc=5)
 
 2027-01-02 <span class="news-indication-tag">paralysis</span>
@@ -80,6 +110,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTm
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWRCbG1TNk1TZXJkYXR3bW1tYUp0ZlFRTHF5ZzNxQVp2QjNXZEFyR2puMUpXa2pUNkdjdWwzczBRcmk1UTdZMVdPR2xUdmZCWGRGMXB6ekpVcjJ1V1Y0S3dXUHI2bFU2UTFaN2xoQzUzZUZFLXM0cXJqQW1mdkUwYXZiaDZZNE1YbGo2am1kMFAybGdPWWgxQWxWNEpieFJhaWZ1V0pzeTJaQk9taUpOTEhBS2xLRVB5U1VYeGhiVE5jX1ZFV3ZpRFpOQUl6R1ZvRVFaNjBHZXRSN25RWl9zQdIB6AFBVV95cUxQYjZPZ05NUGh0aDlfRWFmYWc3TVg4R1E3UFlvV3NoNEZsTVc4QmNLNmVJV1piTk16QVhZcDVieWpBZHlaa3RlNy1QUnAyVlVjOW9xTnB4NU43QmNYeUxPM2YxTGxSQTN4bDVpWGtOS01OeE5GNFNiZzNadEt3WmwxX0pseWNQZHpWMzh2VHFOZGhpRUFESVhfTjR2Z3lMQ053ZDZqbE9Cb2RwMVNLVzF6U1pDajVmTWdES0lINk5UTWxhVnR4YzBMWjRnQ2tTNHBLLWxxa3BKVm1OU1poRVZhVnZqT1Z4UDA1?oc=5)
+
+---
+
+### [Song Tu Tay Island military doctors rescue Quang Ngai fisherman suspected of brain stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brain stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3); “brain stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
 
 ---
 
@@ -183,6 +223,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ueFQ
 
 ---
 
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
 ### [Kolkata hosps grapple with ‘winter heart syndrome’, report spurt in cardiac cases - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">stroke</span>
@@ -230,6 +280,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication; “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [Brain Cooling in Stroke: Promising, but Is It Ready?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [India Education Diary](https://news.google.com/rss/articles/CBMiwwFBVV9
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Healthcare Today](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFrVnRkOHlqbGZpWU1CSnp6QUhTX21OWFc2VEE1UWVxeEZlZm4zOG9ycTh4czVGVEZuMlJjQ1MtYkl6ZUF2VW16cVZFcXJ2R0RSM1pnTVl6YS0wT1Z3ZDZ5UjN3ejd1UWhMMUt0bFc3MFA0ejl3VFcyX2NhdTg2WjJHRmRfOWcxcDV0Y0cyZlU3Y2lHUWVYOVNsT2ZRakx6OG4zVlk3WXdPbzE4bFE?oc=5)
-
----
-
-### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">cardiomyopathy</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
-
----
-
-### [‘I was in ICU, paralysed down my left side with significant vision loss, which is now permanent’: Newry woman shares story of having a life-changing stroke at just 20 years old - The Irish News](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYnFUeThLVWNKVDkxaHYxNzl3UzZQdWpOUTV4STZ3MFRxb0lSZUhYNW1MT3k4TU5KRWJzeEN0bWpPX0RhYVlXMEVhVktla2pzTmFsOUtVVDRTWk1RYnhDeHdUNzRUeEZkSDhSTHc1VVFzaUdDWmc5QlZkVGMwYXJIOTJWY0pXR0U0VUZLNjUzT1c2NDN1V3Y1NHBSaXZGeURQcTBtZU5oNW5RSkZScGNKaHVadG8xZjFIZXlfTUlQanlVY2ZVcVhVR3pXMHZwLVNQNUY1Zm1HaWlqV1RnU0JuVUxjUXJjYTBxT0NPU2lmenJJNmQ3WnBaNXhOVmhWVlN6S3NiV29CdF9SZWFnczNzbWJZSW54eDNnQ1RTWENiYktJamZ3ekVpYTV6bWhKa0J5dHNvRk54MWl2czFlbVhXX1Q2d2JKby1ZQkEwUVFhWXBlSVduSFVJWg?oc=5)
-
-2026-12-24 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Irish News](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOYnFUeThLVWNKVDkxaHYxNzl3UzZQdWpOUTV4STZ3MFRxb0lSZUhYNW1MT3k4TU5KRWJzeEN0bWpPX0RhYVlXMEVhVktla2pzTmFsOUtVVDRTWk1RYnhDeHdUNzRUeEZkSDhSTHc1VVFzaUdDWmc5QlZkVGMwYXJIOTJWY0pXR0U0VUZLNjUzT1c2NDN1V3Y1NHBSaXZGeURQcTBtZU5oNW5RSkZScGNKaHVadG8xZjFIZXlfTUlQanlVY2ZVcVhVR3pXMHZwLVNQNUY1Zm1HaWlqV1RnU0JuVUxjUXJjYTBxT0NPU2lmenJJNmQ3WnBaNXhOVmhWVlN6S3NiV29CdF9SZWFnczNzbWJZSW54eDNnQ1RTWENiYktJamZ3ekVpYTV6bWhKa0J5dHNvRk54MWl2czFlbVhXX1Q2d2JKby1ZQkEwUVFhWXBlSVduSFVJWg?oc=5)
-
----
-
-### [Atrial fibrillation in type 2 diabetes: An underrecognized endpoint in cardiovascular outcome trials - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span> <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
-
----
-
-### [BioAge Labs showed its drug could reduce heart attack and stroke risk. Here's why the stock still fell. - The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcEtMMTFOa3pqa1F1OWQxck1VbUc2ZVBadTVVM2tCclVXODkyTk81M1B4eDNnWk1HMEVUS1RJTndXcC1FeGp0Q3k2RW1xdG92RkFCZ3htTThkWXhsb1ZJejVicUItalFpeV91SGJVSjhsaW0wMldITHpCd0d5Y3NNSTRDS2dwRFJtUWZHRUZtUjM5N1VEOXpEckNFS2l4Q2F1OTVOWUJENA?oc=5)
-
----
-
-### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">paralysis</span> <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
-
----
-
-### [Thinner retinal layer tied to higher risk of new atrial fibrillation - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
 
 ---
 

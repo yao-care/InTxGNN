@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Hydroxyurea with the latest 
 
 ## Related News (50)
 
+### [GLP-1s and Breast Cancer Prevention: Association or Causation? - MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HTmQ5SVNzQ3VwUEZrZWhQckhMX0JkWGZnMUVNN202YVd4cV91SGN1dGJ0bkRfOGJ1ZEI3bUhxLVV6X0hwWDh6WjF3NHpPUlU2ZS1JTlpYbHNPa1dOMG9wWEc3dUg4TXYyTHlrLUhqRFcyOWFOblE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HTmQ5SVNzQ3VwUEZrZWhQckhMX0JkWGZnMUVNN202YVd4cV91SGN1dGJ0bkRfOGJ1ZEI3bUhxLVV6X0hwWDh6WjF3NHpPUlU2ZS1JTlpYbHNPa1dOMG9wWEc3dUg4TXYyTHlrLUhqRFcyOWFOblE?oc=5)
+
+---
+
+### [Luminal B/HER2-Negative Breast Cancer Identified as Most Common Subtype in Ten-Year Sulaymaniyah Study](https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0UtTUVFWmpxMWVNVG10eFNyTExRZkpUQWx1U09kcmFwcFJManhDbU0ydnFqekhuWVRQX3BsVHJHSTdxbzMtdWxybmVWTkNlZWhhU1RwUklxbWVnZzF1OVpvR3BJVjAzMFh2MEkwcjRUUmVSY2FMNmhlQkxvSXV2THdIdERobTc3R0tGOHl6YXpGaTVNaS05WWh3eFlEM01Vc0hWVlV6Z08zcjhYM1U4cTJpRl9JTWthOGE5THJxY3BjRlFpMHJvY2F3?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0UtTUVFWmpxMWVNVG10eFNyTExRZkpUQWx1U09kcmFwcFJManhDbU0ydnFqekhuWVRQX3BsVHJHSTdxbzMtdWxybmVWTkNlZWhhU1RwUklxbWVnZzF1OVpvR3BJVjAzMFh2MEkwcjRUUmVSY2FMNmhlQkxvSXV2THdIdERobTc3R0tGOHl6YXpGaTVNaS05WWh3eFlEM01Vc0hWVlV6Z08zcjhYM1U4cTJpRl9JTWthOGE5THJxY3BjRlFpMHJvY2F3?oc=5)
+
+---
+
+### [Boticaria García, 44, shares breast cancer diagnosis after routine check-up](https://news.google.com/rss/articles/CBMiowFBVV95cUxON3gzRDUtOThqZVYyMVZ6T1hPdzc5T0ZjOUNUeDBmMlRBQTlHYWNaZDhvVmxCTVN4Z2Q1alo1a0ZsU0xaSjZ2NnllR3QzSEMzc2VhTGgxcklCSmRaZEhLZ0xTUWc1OGkxNTFXNUprVkF4em14VmNWY0RUam9nNjhMZk5zR0JiaUd0cmFwWFJMYmZHby13cmRWeF9jWHNlaTY2NnFn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxON3gzRDUtOThqZVYyMVZ6T1hPdzc5T0ZjOUNUeDBmMlRBQTlHYWNaZDhvVmxCTVN4Z2Q1alo1a0ZsU0xaSjZ2NnllR3QzSEMzc2VhTGgxcklCSmRaZEhLZ0xTUWc1OGkxNTFXNUprVkF4em14VmNWY0RUam9nNjhMZk5zR0JiaUd0cmFwWFJMYmZHby13cmRWeF9jWHNlaTY2NnFn?oc=5)
+
+---
+
 ### [Immediate Complete Revascularization in STEMI Patients with baseline anemia Linked to Higher Mortality :... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbVBZTUczWVhSaU1EN1Mxa20wcFFKbldROEM0OXd5N3EybU9zSkFrR3FjZk9yQ2NqSGhYOEF2bTBSa0I0Rlk4QkNIWVZTRmN4bkR0cVNYbDE2TTdUYUdvSzRYSVY1c00ybzV1WURnOXpwenowcVFRVFBvbjdIdUR2b2dCNm5zcW1tM2hORlp4azdubTR3YVA5RDRlV2xlNkttV2R6Yk5YdEp2YWUzd2prZXlDdGoxaE52X1phMzJDOHBMTUVNMnBEeFJJWEdYNllPYUNzMG9DWWQtQUZpU0owN0U1elppb1F4UlJJZ1ZLOUVjLWdhdkHSAfsBQVVfeXFMTjFxSThLS0JGbEhCMENzOF92VWRoWVUzTm42Wnc0MWs4dWhxT2NxZ2J5LThzNVhxbS0ycm9XOVdteG1PQjA4cTVad3ZlSmFIUmJKUG1RN0dEQmtWYWYyc0JZVFFjcy15czl5ZVA0TWJEQTdhTDhKWUJIQ0NxUzQ0eEdkTWt4QXBiZXQ1WnpRQ3k3cWVhODk5SkVFZ3NoUld6ZWxNMGNSR1V5dEJiTXJ4WjhJWlRxcGlQRjM3RTB2U3VJQWRZcjJ2WVVxZno5Y0ZOSjNwZU9PLXRBTHM5V2s2Q282QmJfSk9wWnM0MFdXNWJRd0NjclZWZTBwUHc?oc=5)
 
 2027-01-02 <span class="news-indication-tag">anemia</span>
@@ -60,6 +90,46 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM
 
 ---
 
+### [Port of Tauranga funds early bowel cancer tests for 100+ staff - B2B News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEtjbmV3b1doLUlYdTFOcmg1eHlBenpvVXF0QzNhVTRhR1dWWDJkVl9yVUNXcHJ5aFk2RV9aYnJKbVJKS3JhblRKR2VTOGxnc3h1MUdiM3dyb0FGbWotMlpKV0hMVGs0VFdKdjV1b0JyLWhpbVVXSnVmM1hzRjFqQllUbm9BZDB0OF90QVZlaG9aMjA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [B2B News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEtjbmV3b1doLUlYdTFOcmg1eHlBenpvVXF0QzNhVTRhR1dWWDJkVl9yVUNXcHJ5aFk2RV9aYnJKbVJKS3JhblRKR2VTOGxnc3h1MUdiM3dyb0FGbWotMlpKV0hMVGs0VFdKdjV1b0JyLWhpbVVXSnVmM1hzRjFqQllUbm9BZDB0OF90QVZlaG9aMjA?oc=5)
+
+---
+
+### ['Could save lives': Port workers offered early bowel cancer screening - NZ Herald](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDIxZU5vQW9jcGhENEpCQlRIRjVyMWIxV1dDLWx0Uzg2aS1vaVBKZ1lOYUpaSjdsWnJFZHpwMndVY2k2OEl5X1JfZ05Tb0FsS0JleHkzWUJWbEFqSkFBV2pnMDk5Q04wWDZZcnp0elZOcjd2Mnl4bURyQXUtZG93YTA2OU1oc2Y3YndROFBuYTc1NF9VUldSUUFwdXhJY3pocGFCWkE2YXBJRE00TkV4MEhzemt1S2ZodnFVeF9jR1VXZVpCTF9LU3dMV0Q5bVRHRmMxWmN4U1RpMUJuQWdvb0JWQ1ppU3FxV0tn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDIxZU5vQW9jcGhENEpCQlRIRjVyMWIxV1dDLWx0Uzg2aS1vaVBKZ1lOYUpaSjdsWnJFZHpwMndVY2k2OEl5X1JfZ05Tb0FsS0JleHkzWUJWbEFqSkFBV2pnMDk5Q04wWDZZcnp0elZOcjd2Mnl4bURyQXUtZG93YTA2OU1oc2Y3YndROFBuYTc1NF9VUldSUUFwdXhJY3pocGFCWkE2YXBJRE00TkV4MEhzemt1S2ZodnFVeF9jR1VXZVpCTF9LU3dMV0Q5bVRHRmMxWmN4U1RpMUJuQWdvb0JWQ1ppU3FxV0tn?oc=5)
+
+---
+
+### [The invisible burden of living with incurable breast cancer - Starts at 60](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFMc1VEVkdBeFZDSXd6eWwzOHUzMTl2MmJjeVQwWTNDMW92YXM3N0R6TWdmQ0hkcWJZZUZ0UjdYMVQ3TVhuVnZIdUpUNUtEdVFXYWQzWkJaWldSZUNfSUJCMDYxYU5nNnhLTVA3VmJyUUdZVEZvcFZKWmpvYy00V0M4d21oc29sanRqNzlLeDdJQ2Q0X3daMw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Starts at 60](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlFMc1VEVkdBeFZDSXd6eWwzOHUzMTl2MmJjeVQwWTNDMW92YXM3N0R6TWdmQ0hkcWJZZUZ0UjdYMVQ3TVhuVnZIdUpUNUtEdVFXYWQzWkJaWldSZUNfSUJCMDYxYU5nNnhLTVA3VmJyUUdZVEZvcFZKWmpvYy00V0M4d21oc29sanRqNzlLeDdJQ2Q0X3daMw?oc=5)
+
+---
+
+### [Shorter radiation treatment could ease burden on breast cancer patients after reconstruction: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRBRWF3ZVFHclFmeGN1ckp4bTlMVktXRk5OZ2JUcHoxb0EwcG1qVzllYWpJbmlEalFNWXNtQTFNVW5VQTZfSkxFUkxvUU1uQkdIM1ktM3hQLWxLN3hqbFFBQ0trSWFHeUNEZFkzSEdMNlBFeGRWWEpfV1NMRlRPZ280dUN5ejU0TC1tbmc5UDYya2h0RW5zZ2dCRWZaaFJHTTc5OTFheXg5UjRaT25xR0VudVlBNTF3ZmZ2QUNsdTIwajk4RXdsTVJEUmpFRjVwSWo5aVB0RXDSAd4BQVVfeXFMT0NoR0o3SzMwQ01OdmNrRVJMeFJqNTU5SWxIUlJuTGlTcjhwclRuZXVjbnBCNHpINFptWndyUER1d3hQNC1aZUNPMjF1N3ljWEZGNlRTSDU3eDh3TEVkWm5zT205THV4SXJ0aWV6dHQ5M2ZGTlBCcVRYUUpVZmRCMmpNbU1QYjhqSVFCZlNYTW0zbVN6U3d5M0FyZ3RtUXNFTGtLakVMTkE0VTdocE9RZzV6WjZ6ODhTa3NacUtJb1hNbUtNT0kwSVZUUzVSaXZqZk80X1otTHRHdkVPLTln?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzRBRWF3ZVFHclFmeGN1ckp4bTlMVktXRk5OZ2JUcHoxb0EwcG1qVzllYWpJbmlEalFNWXNtQTFNVW5VQTZfSkxFUkxvUU1uQkdIM1ktM3hQLWxLN3hqbFFBQ0trSWFHeUNEZFkzSEdMNlBFeGRWWEpfV1NMRlRPZ280dUN5ejU0TC1tbmc5UDYya2h0RW5zZ2dCRWZaaFJHTTc5OTFheXg5UjRaT25xR0VudVlBNTF3ZmZ2QUNsdTIwajk4RXdsTVJEUmpFRjVwSWo5aVB0RXDSAd4BQVVfeXFMT0NoR0o3SzMwQ01OdmNrRVJMeFJqNTU5SWxIUlJuTGlTcjhwclRuZXVjbnBCNHpINFptWndyUER1d3hQNC1aZUNPMjF1N3ljWEZGNlRTSDU3eDh3TEVkWm5zT205THV4SXJ0aWV6dHQ5M2ZGTlBCcVRYUUpVZmRCMmpNbU1QYjhqSVFCZlNYTW0zbVN6U3d5M0FyZ3RtUXNFTGtLakVMTkE0VTdocE9RZzV6WjZ6ODhTa3NacUtJb1hNbUtNT0kwSVZUUzVSaXZqZk80X1otTHRHdkVPLTln?oc=5)
+
+---
+
 ### [How AI is changing oncology drug development](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
@@ -67,6 +137,16 @@ Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQM
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [STAT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5)
+
+---
+
+### [Bowel Cancer Found in Poltava Hospital Patient - Полтавська Хвиля | Новини Полтави](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUcyZHA4NFNJUVV0eVV1RzQzTVVVN1diaVNVekNqVFEwai0yN3Jyemd0cmlpdUJmc3BXYzhyNGRIY3ZnTTRUNy0wR1lhN1ZUX0FNd0tpaS1BNDc5YjlfWS16VExWYndXQVZFbFctWHFYd2ZscFBLLWZ0ZllzR25WMFVxNldoLWRLTFd6b0dkbmM3SFczTlpFdWQtN3k1b1RTZEZOcXo1cWszRE1rZXlLS1dER1I0R21GYWlRWFBWMm54TW8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
+
+Source: [Полтавська Хвиля | Новини Полтави](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUcyZHA4NFNJUVV0eVV1RzQzTVVVN1diaVNVekNqVFEwai0yN3Jyemd0cmlpdUJmc3BXYzhyNGRIY3ZnTTRUNy0wR1lhN1ZUX0FNd0tpaS1BNDc5YjlfWS16VExWYndXQVZFbFctWHFYd2ZscFBLLWZ0ZllzR25WMFVxNldoLWRLTFd6b0dkbmM3SFczTlpFdWQtN3k1b1RTZEZOcXo1cWszRE1rZXlLS1dER1I0R21GYWlRWFBWMm54TW8?oc=5)
 
 ---
 
@@ -457,86 +537,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OeHFibm
 <span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
 
 Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQTZod3d2UHI4RzFSWURiOGpoNm1oS3hkcG9DYWY4VmRoOHJSU1loVFpPb3BQQnBZb2VhVkNpWkh6M09uc01PNnBLUFdVOFJrblJ5b1BUR3REVVlKNDBnVGVfRkI2Sy15WFVF?oc=5)
-
----
-
-### [Air Quality and Skin Cancer Risk: Strong Associations](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2hRZHZJMzRsSTNQZ1I4OENBUGlaNno1enY0dXVLMlVPTzh1Q3FQYnZwMV91eFl2a2pNdWc5bE90b3NSQy1KNE9fV1VXWm5KTTJMSThSM2ZTYURkUThvTVZRbVJGRHhjTHNiYVE4elM1UjU0SHo3QlZ2eC1oTG16QzFXd2szRTRtWE14TDNERFNWb21rMlhrQ2VmZTRhZw?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">skin cancer</span>
-
-<span class="news-basis">Link: “skin cancer” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2hRZHZJMzRsSTNQZ1I4OENBUGlaNno1enY0dXVLMlVPTzh1Q3FQYnZwMV91eFl2a2pNdWc5bE90b3NSQy1KNE9fV1VXWm5KTTJMSThSM2ZTYURkUThvTVZRbVJGRHhjTHNiYVE4elM1UjU0SHo3QlZ2eC1oTG16QzFXd2szRTRtWE14TDNERFNWb21rMlhrQ2VmZTRhZw?oc=5)
-
----
-
-### [Colorectal cancer patients with more of these gut bacteria tended to live longer](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">sugar</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQklSN0RGMVNuSlVGRGJBVlhEX2pnV3FuRkVCY0RjUGpCZVhrZHFtZ2FHYnlGRVBWY0pobm5vVzJjOVdMN0UtRTBicjFFS25MVUR1ei1xT0pISFVfeXRjUlgyaUVQWk1IMTVwOEM0NnFEcDRqc0lVVXE3RXZhZ09ZQjlZeVpodFZyY0ZXOUJUWmNaSF9EbUpvTEtxOFhGNS1VRVkxaUJSeVA4ZXRNSWRDYXFnaVdnbkhVZkViYV9GZW9LMXAyVXlN?oc=5)
-
----
-
-### [Serene Goh: Which Tracer Should We Use to Identify the Sentinel Node in Breast Cancer?](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBoa19JN241bDFhZUtpVUxockxMTkZ3OWVMNG01OUU5RjRIY21EcmFMY2RnMGh2d0Q2VlVPSHFKcU5NbHNURllzV1hQUW4wMm1VUWlNRENIcXFwdlRyRXhOb01TVlRZQTZEOVA1bm5R?oc=5)
-
----
-
-### [Said Dermime Explores Immune Reprogramming in Triple-Negative Breast Cancer](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMie0FVX3lxTE00b3g3YTFpeWwzMzR4WFlXblp4WU1JdDZUYndUSVhpWW96bDRZVXdSNi1HazZXYW9YMHJQVHE0TzB1bzJJbHV6QjE4M0hLaUxUVlhYZEFBRndLblBaU041V3ZjcjYxMTJhTnZsRDJVcG4ySHhoY0JCVTFJcw?oc=5)
-
----
-
-### [Bowel Cancer: The ‘normal’ symptom hiding Monique’s deadly disease](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRPTzlEbVVaZzBFV2xSbzNvWG5qcl95UGpDdnR6Vm5yaXlfUi1tMHN1eHM1TTZGX0Z3clpxdGtHYXI3VVRjY1FyQzFaa3NldFBadGpVZlhKMHVfSXpQYW96SmNXYkRscGtFZUljN1BleFczWC1JLWRDcmI4WEFfNjVfYjNyd1J4T2ZDSHVQMmZzTlVYbS1IcXU4b0lQSU92dVBLaElsaWFOYVpiQVYxaUV5eXNTb19NcDhndjZ6QQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
-
-<span class="news-basis">Link: “bowel cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Nine.com.au](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRPTzlEbVVaZzBFV2xSbzNvWG5qcl95UGpDdnR6Vm5yaXlfUi1tMHN1eHM1TTZGX0Z3clpxdGtHYXI3VVRjY1FyQzFaa3NldFBadGpVZlhKMHVfSXpQYW96SmNXYkRscGtFZUljN1BleFczWC1JLWRDcmI4WEFfNjVfYjNyd1J4T2ZDSHVQMmZzTlVYbS1IcXU4b0lQSU92dVBLaElsaWFOYVpiQVYxaUV5eXNTb19NcDhndjZ6QQ?oc=5)
-
----
-
-### [Davina McCall Opens Up About Breast Cancer, Radiotherapy and Finding a Sense of Safety Againv](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcVNiSW15eFpBV3MwM2hYN2NWLUwyaHZaQThEcWhFSWZkNFlqUTFSc3AxMjVUaEV1MC1qRFlxLWR1bGtnUGh4eG5FM3lOWXNaV1ZDYkN0SGlXUG5QTG9ucWVwWkhUZw?oc=5)
-
----
-
-### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “colon mucinous adenocarcinoma” (L5), predicted indication “rectum mucinous adenocarcinoma” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
----
-
-### [Low CSF Glucose Linked to Shorter Survival in Breast Cancer LMD](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → predicted indication “female breast carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVTl6Mmp4aEtTSURrVjhodWZ0UkVCNndqY0plUFBUYnFXMGVaR1FoOXJkUFEzalA1SmFjWHlVX21STk0wRm5rcjRLTEl2dXRremZjUnBXZG1hSWd1ZmczVHRvYW1SQzJVeE94VjNQYXNhXzAxbkc4UTI4Mlp5OHRvYmgtMnFidUEyQldQcUtvQmhQUQ?oc=5)
 
 ---
 

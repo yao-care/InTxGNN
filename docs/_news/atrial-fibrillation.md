@@ -3,7 +3,7 @@ layout: default
 title: "AFib (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AFib (atrial fibrillation). 22 articles, 4 related drugs."
+description: "Health news about AFib (atrial fibrillation). 23 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about AFib (atrial fibrillation)?">
-<strong>AFib (atrial fibrillation)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
+<strong>AFib (atrial fibrillation)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “AFib” and lists the 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [StimCardio begins patient enrollment in NeuroPulse pivotal study for atrial fibrillation](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+2027-01-02
+
+Source: [Pharmabiz.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6dmhkMXJTZFZSX1o5OXQxUXhKZnlFemkzZXNpS1RpTkl1T3FQdVg5dTNubEFOeDc2czlLOUJWZTE1LVNTRElUelN1QkVOV1JnRTFDYWFZMTdkQzlrOTRhMVhZSTlBWEtHNUJB?oc=5)
+
+---
 
 ### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
 

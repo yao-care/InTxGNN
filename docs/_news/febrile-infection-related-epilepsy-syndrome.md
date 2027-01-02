@@ -3,7 +3,7 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 45 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 41 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (45)
+## Related News (41)
 
 ### [Khandre fires back at Chouhan over K’taka’s VB-G RAM G-fund utilisation - The Hans India](https://news.google.com/rss/articles/CBMixwFBVV95cUxORjRpMnlBTW9UNllxdmRERjBBWHRuQjNrM1FXN3V2NWtMMkdTVS1obDViMVAzMmM3alhHMkJwN2pkYThYZmw5M1lIUWZZU3dQRnJJcVVLazFMMzRVNV9IX1JXRWJ4SmR4Nk9IMkwxR1FMdngyR3pUMDd2aDNZYzRuWjlvU0pvTXZmQVo3ZHVvcEI2QnllZ2liNmR2LUlYc0wxT0N1QWZwOFJSYklYVEE0bG5kVGNmSWYteXVyWVNxazJYUGdkUENR0gHMAUFVX3lxTE02RDRHYjN6bDVMVUJpVU1ZenpqM3VBY05OQ3FTNEMyakxzczlsOVV2NWEyQndhWmpVdDJjZUxMUFlZcFN5RVdCbWtjMW9BbVNZdFN2c0VsTHJVd2JuOTRhbW80bzd2eC1OZk5BbGF6RERsT0FDbDIzR1dhOTl2b1R3bFVDQmpuTHRHV2xrdHVUUDM2dHNqbUx5dHBBT21kQlo1UnFlLXNzbTVGNHgteGRwRjNpa1RSTV81dmxIWlhWLWMwTGJpTGVWVmc0RQ?oc=5)
 
@@ -357,38 +357,6 @@ Source: [News.by](https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1RoNGI2T
 2026-12-18
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
-
----
-
-### [Residential fires and fire safety in Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTFNqRTZpcVlSelVsa24zZlBZZFJZQWY1N0VMeWljTkk4aC1tOHF1cXFnY05fLWFwRzdmU1hoYkJScHRTVnROUDB0NVVkOF91MXNnbTBDVmVENGRpRHN4VTJvcXVEenAxTzVvYURJc0pZOHdxdEZj?oc=5)
-
-2026-12-03
-
-Source: [https://www.tabla.com.sg/](https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTFNqRTZpcVlSelVsa24zZlBZZFJZQWY1N0VMeWljTkk4aC1tOHF1cXFnY05fLWFwRzdmU1hoYkJScHRTVnROUDB0NVVkOF91MXNnbTBDVmVENGRpRHN4VTJvcXVEenAxTzVvYURJc0pZOHdxdEZj?oc=5)
-
----
-
-### [Cadillac fires back at Toto Wolff accusations amid F1 team sale rumours](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTR6NWF1RnRiN2lYRGhlQlJzamNBc2JQUEtMa0ZZRTA1Z3pjTk5Nb1cyRVFLZEU1a05DLVdDY19TdmZPR1dpelVNQlI0cE1NaWZ6TnN5LVRIVGEtMjBHQXNiNFVTWjhZc0pyYVl5Nk50eHljRWU5eHFrTW1WU1lxbldEd2REMGdRTkdadHVZTnNDOVNnbmlSTGNXOS1zaW00WVZ4TE5DM2h4dG1h?oc=5)
-
-2026-12-03
-
-Source: [Crash.net](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTR6NWF1RnRiN2lYRGhlQlJzamNBc2JQUEtMa0ZZRTA1Z3pjTk5Nb1cyRVFLZEU1a05DLVdDY19TdmZPR1dpelVNQlI0cE1NaWZ6TnN5LVRIVGEtMjBHQXNiNFVTWjhZc0pyYVl5Nk50eHljRWU5eHFrTW1WU1lxbldEd2REMGdRTkdadHVZTnNDOVNnbmlSTGNXOS1zaW00WVZ4TE5DM2h4dG1h?oc=5)
-
----
-
-### [Weatherald misses out as Bell ringer fires Tasmania](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFFSblZ5cjE4cjJMby1wbUFpMllHOFdBS2NCZURhV2ZCLVo5OENNanFQSjJ2SjRsakdjN3NQUUNSSjJOVWtmR3hBckNMY21WbVFrVXFYMllSTGIwQ2haOUdmNnhnMGU4czZDSFRTVXc2dHR6UW5Fc3lBbEVCZVdrb0VZaE5LSUF6TWU0MGZ1QTZCbENrRHFKYW51eEZvaWxaZy0wR2tVckRPMTFvMkxPQ0t5MFhxVXlfQm9Ja3hoaHNwQm9vWlRfc0JMeWFXZjF6ZGRTYTRLUWhOdUxTdWRUeU5WendobUtVM3ZQcTRVamhfSHR6OGc?oc=5)
-
-2026-12-03
-
-Source: [cricket.com.au](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFFSblZ5cjE4cjJMby1wbUFpMllHOFdBS2NCZURhV2ZCLVo5OENNanFQSjJ2SjRsakdjN3NQUUNSSjJOVWtmR3hBckNMY21WbVFrVXFYMllSTGIwQ2haOUdmNnhnMGU4czZDSFRTVXc2dHR6UW5Fc3lBbEVCZVdrb0VZaE5LSUF6TWU0MGZ1QTZCbENrRHFKYW51eEZvaWxaZy0wR2tVckRPMTFvMkxPQ0t5MFhxVXlfQm9Ja3hoaHNwQm9vWlRfc0JMeWFXZjF6ZGRTYTRLUWhOdUxTdWRUeU5WendobUtVM3ZQcTRVamhfSHR6OGc?oc=5)
-
----
-
-### [Brazil Amazon Fires Reach 21,638 November Hotspots, Most Since 2004; Satellites Cannot Show Cause - Tech Times](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa25yTUpPWlhkc1RZeFo2aENzb3RUc2tmSklmbnRRUkpEN1NLOHRNVXZvQWREcUcyN2k0WFVRYXBCcEtqUGNlZWhHMjFzU2NDZ1l3QXZQWERIekhmYWd6eUVENnVhWTBCdVVsblFoZnhSNk5Jc2tZcVZwdllJMm1ST0x4MktRNlZBakpjUTVKWlBWQS1nZFZXbmV3dEVVQ1JFMHpUcDBBZ2Y1Q21TM0N3M2lnel9iTlB1RTZtQ1E0ZVZ4dHdRczBOQTNqU0x3SzRielRCNVd1RXo4dHZRV2JHNmRLNA?oc=5)
-
-2026-12-03
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa25yTUpPWlhkc1RZeFo2aENzb3RUc2tmSklmbnRRUkpEN1NLOHRNVXZvQWREcUcyN2k0WFVRYXBCcEtqUGNlZWhHMjFzU2NDZ1l3QXZQWERIekhmYWd6eUVENnVhWTBCdVVsblFoZnhSNk5Jc2tZcVZwdllJMm1ST0x4MktRNlZBakpjUTVKWlBWQS1nZFZXbmV3dEVVQ1JFMHpUcDBBZ2Y1Q21TM0N3M2lnel9iTlB1RTZtQ1E0ZVZ4dHdRczBOQTNqU0x3SzRielRCNVd1RXo4dHZRV2JHNmRLNA?oc=5)
 
 ---
 

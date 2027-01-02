@@ -3,7 +3,7 @@ layout: default
 title: "constipation News"
 parent: Health News
 nav_exclude: true
-description: "Health news about constipation. 11 articles, 4 related drugs."
+description: "Health news about constipation. 12 articles, 4 related drugs."
 permalink: /news/constipation/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about constipation?">
-<strong>constipation</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>constipation</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “constipation” and li
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Constipation Affects Nearly One in Five Indian Adults; Gastroenterologist Warns Against Self-Medication and Delayed Treatment - The Indian Practitioner](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbzc1eXVGTG91Y1hDYWpTaWgxcE8tNkFvZnZvUE5wSHdISG1uN1kzVTZsN1NWYmQ5SjZSMEdsME9qNEpPb3ZXZ0pvMmlKWWt3YlRBVDZtMEpVM195WEFlVFdVWjJhOWlVY1htZ1IyWVF5X1E5bHhrTUpkajhzTm1ndngxU20xRmJXdmQyRTVZRklEM3owd19uN1Q4cktUaTdVWVNobzFkQThpVk9VTkdMM0NUQktZd2p0eUxmZUg3R2lCQ284d0JSbWRlN0o1eks5ZTBEdzd5T0tNN1dUZG1yZHZyTm5jTTNsRUkzaUY1bVQ?oc=5)
+
+2027-01-02
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbzc1eXVGTG91Y1hDYWpTaWgxcE8tNkFvZnZvUE5wSHdISG1uN1kzVTZsN1NWYmQ5SjZSMEdsME9qNEpPb3ZXZ0pvMmlKWWt3YlRBVDZtMEpVM195WEFlVFdVWjJhOWlVY1htZ1IyWVF5X1E5bHhrTUpkajhzTm1ndngxU20xRmJXdmQyRTVZRklEM3owd19uN1Q4cktUaTdVWVNobzFkQThpVk9VTkdMM0NUQktZd2p0eUxmZUg3R2lCQ284d0JSbWRlN0o1eks5ZTBEdzd5T0tNN1dUZG1yZHZyTm5jTTNsRUkzaUY1bVQ?oc=5)
+
+---
 
 ### [3 Things to Do When You Haven’t Pooped in Days](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
 

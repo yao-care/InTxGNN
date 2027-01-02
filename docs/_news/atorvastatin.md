@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-02
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>HIV infectious disease</li>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>cholesterol-ester transfer protein deficiency</li>
 <li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
 </ul></li>
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
 
 ### [Pharmacist fresh warning to Atorvastatin, Simvastatin, and Lovastatin users over 'strangest' side effect - Wales Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXFnSVNaNlk1YkgwTTdEa1d2R0RjR1BGYVlUWTRrblpobk5mc0h4MVNPYnI2VmxpYmNNZG9NQ0M3MHZuVFEwZHhzeHBGSTVJUmtRZEpOcXpxTl9RaEtEWXRjS01kMzRLcDJYWTltaFlDRFI4UklyUnFkdFd4cWJWMGhiSk4xekd5MzhtNjF5TEVCVzBxYnNOckI2UXphRUVybVHSAacBQVVfeXFMUHZaWU9HZ0did1BmMEF0WkNvbVJCZmRSQXNyZGNpYUNwdUJwem11NjNMc1hPSmtkTm5mcWFQMzVaRzIwOHZYTlk4Q2NiMFVoZjhmNmpSLVRxTTNKSGd5SmlTbzlBVWxqOFRFV29SOFlEbEtIS2JDYnZDei11Y2ktWUZNZ0Q4dnR3ODduSHNHWEduUmdGTEdydThrMGtINkNMNm1IWnVHa1E?oc=5)
 

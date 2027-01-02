@@ -3,7 +3,7 @@ layout: default
 title: "varicella (chickenpox) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about varicella (chickenpox). 15 articles, 1 related drugs."
+description: "Health news about varicella (chickenpox). 13 articles, 1 related drugs."
 permalink: /news/chickenpox/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about varicella (chickenpox)?">
-<strong>varicella (chickenpox)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>varicella (chickenpox)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “varicella” and lists
 </ul>
 </div>
 
-## Related News (15)
+## Related News (13)
 
 ### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
 
@@ -133,22 +133,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5
 2026-12-04
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnZJWnVYcW1TLVN6c0dwbjBuVExOUl9tY01lR0RSeFJDb2FSRzRCUnJRQVdDblZlLWxpVUpBYVNxdVRLb3p2bFVYSXJqcEtNekN6dU12cnJpU1E5azhuUFlDRmhQdmszUFl2VFN0YTV3Z1BqQW5teTU0NWdnd0loVFR6R19UR29wWWJGRjYxWGI2U2RseDFTQ0d3?oc=5)
-
----
-
-### [Chickenpox in adults: Don't underestimate the risk of serious complications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
----
-
-### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
-2026-12-03
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
 
 ---
 

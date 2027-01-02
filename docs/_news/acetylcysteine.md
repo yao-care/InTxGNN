@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (15)
 
 ### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
 
@@ -191,36 +191,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWpqZGRvY3hNdWNsU1l1TDBBTkpOcmhVUE5ZSnJNM3g4SlBzdGZ0YzEzdWtiVHdIWWpNMUJLVGlrejVMcmYySzdwRjgwanJuQVJHcTRhOXptdEdIMnA1NGtqOVJZTUVvTzZqQUdSMnlyRnF3NjE3MHVWYWtObUx5ZDNDTURCdG92RWlkZnhScGZrb2xuVXR5dTg2ZVJxbGRQRUgyT08xY3BlbUtoT1U0b2VXVVU2UVY1TC1ULTJBREdpSnN0NlVIbTU1NnVoV1ZpVjhROA?oc=5)
-
----
-
-### [SPONSORED The Place: Missouri Eye Institute shares information about dry eye syndrome](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGtJc1NaN2RieUJtMjh5bDJKUzc0X0RjWGk4SG1sNHR6OENfNFpETmR2RFhUNnBPOW1TUVlxVGpqRnNTQ1lXc3l3R0g3RDZTN1NvYlhaN3pDRm1VZnpRWVV0YlE2R1F5VlNnX1NROFFWSHFGbDh0aFo2RXUwQ2NtRllpS3huT3l6T3otMmtqYk9laWlWZTRFT3VlQWs3VlluS2NLeGtFZExMTXh2VFM5Y2h6d0VwLS1YM2c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [KY3](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGtJc1NaN2RieUJtMjh5bDJKUzc0X0RjWGk4SG1sNHR6OENfNFpETmR2RFhUNnBPOW1TUVlxVGpqRnNTQ1lXc3l3R0g3RDZTN1NvYlhaN3pDRm1VZnpRWVV0YlE2R1F5VlNnX1NROFFWSHFGbDh0aFo2RXUwQ2NtRllpS3huT3l6T3otMmtqYk9laWlWZTRFT3VlQWs3VlluS2NLeGtFZExMTXh2VFM5Y2h6d0VwLS1YM2c?oc=5)
-
----
-
-### [Trends and Forecast Analysis of the Dry Eye Syndrome Market Indicate Significant Long-Term Growth Potential - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye syndrome</span>
-
-<span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQi1LbFNjSGd1Z1kxTGJLY2ZaT1hnX0hXSVNWdVBYN3REb1hCZGE0dUxsUlI3T3FMRUM2UjA3RWNYNElmTGRFUUh3V2lWakRMQXBFYmlEZTRfMzhic1N0emVSUnk3RlkzSXlXYk5VZG5kcnNIZ0NBT3pubFNfQmNjS3BlbGthVkxUeGJNY1F4YnI3WXVHVkk1M0c1WFREeDJSNVpudUtJalBfdEt1V0RESnloR2JNNW1FdXozU0pHeXNKdnhBUjAxWlgwN3NGMkpqU3Zib3huZlhacEZhVWVmcGVpdw?oc=5)
-
----
-
-### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
 
 ---
 

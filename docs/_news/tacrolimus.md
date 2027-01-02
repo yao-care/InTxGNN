@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>45 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (45)
 
 ### [Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSGxoaGl6LUhuZUx4UHNkbUFLMWEtU3FtVXB1YVh2cmN2T09ZSXVpeWZ6Vkh4MnFKdDJ3SFV4azJLelhNQl9jUlhBOHdXaFkzZUlJVnE4a3M5UmsxdWZZUXY5NGlPSlQySWpvS0lhTnJCYlpvSzQyeGRISmJ3ZVdJVXRBM28ybzBiakFERzEwejExNk9JblhsOEUzYW4wVVdTVXlfaE5kU0ZEY1FpcmhGbnZqWTRIM0R5TFBtbDg5RzIxZk1UQVc0aE9oSFIwNGdmYVhWWmg2dGotTGUyVVdWS25MbVJ4TE8wOWZwUjN0UHpHNTc0VVBmdzZ0TkhTMG5zTjB0YUlJeGV6dkMwME54US1aa04xY0tfVXVtX3JZb2JuaEl1TzVWSlNBZ0hMaS0xZHpoTXBKb3R6ZlpiWUVRczVBXzNsYlZwSkR3YVMySmlXSmpuS3pEV1o3VHZtRkhFOUJMSWJUVXo2UUk?oc=5)
 
@@ -43,16 +43,6 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <span class="news-basis">Link: “tacrolimus” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSGxoaGl6LUhuZUx4UHNkbUFLMWEtU3FtVXB1YVh2cmN2T09ZSXVpeWZ6Vkh4MnFKdDJ3SFV4azJLelhNQl9jUlhBOHdXaFkzZUlJVnE4a3M5UmsxdWZZUXY5NGlPSlQySWpvS0lhTnJCYlpvSzQyeGRISmJ3ZVdJVXRBM28ybzBiakFERzEwejExNk9JblhsOEUzYW4wVVdTVXlfaE5kU0ZEY1FpcmhGbnZqWTRIM0R5TFBtbDg5RzIxZk1UQVc0aE9oSFIwNGdmYVhWWmg2dGotTGUyVVdWS25MbVJ4TE8wOWZwUjN0UHpHNTc0VVBmdzZ0TkhTMG5zTjB0YUlJeGV6dkMwME54US1aa04xY0tfVXVtX3JZb2JuaEl1TzVWSlNBZ0hMaS0xZHpoTXBKb3R6ZlpiWUVRczVBXzNsYlZwSkR3YVMySmlXSmpuS3pEV1o3VHZtRkhFOUJMSWJUVXo2UUk?oc=5)
-
----
-
-### [Can Tobacco Smoke Residue Enter Your Body Through the Skin? Study](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
-
-2026-12-28 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUZyczlFYzJENmtLY0RCRkVxQWJiSW5Lam00Zk9OLWFiQ2NoZzRNNjd3QjhqZDk0WDAyRDlaSVYwTFRiMFpta3Mybk5TN3hrS3RGZW0zZ3F5emFtck1xNDNkdzJPcUJubkNuS3VRVVBpMUNqS00zc3JkX0lfckdraTdaZVV0WWN6cV9JZlAxZXUwc0lLZUZDTzlvcXEyUzNj?oc=5)
 
 ---
 
@@ -493,16 +483,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [The Irish Sun](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb01vVEozdUdkTUFvbVpwTUVpQXlfM2lxck1tWG9sZi16MzRWZTU4d3BOei0yQzlXZEVJalp5RFlrcDl6bHVNTk5jTi1ab0ctbXZmRjNtMTJraFIyN3lQLWxJOUVZdk1NVHkzYnZiZFptTnlubTNDbmZlQXMwZlU4Z29LTXFhdU5EQ0E?oc=5)
-
----
-
-### [Eczema breakthrough as new daily pill ‘cures’ condition in weeks – without side effects - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eczema</span>
-
-<span class="news-basis">Link: “eczema” → original (approved) indication</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlBrbjVyZnE1dDRGQm5XbTVQM1c1R3dROFVVdzVqU2tzc1NZUktzWnpWU0MwQ0ltemNTQVhzMEhYMVhjSXdxMmhmVm5COUJHQkd6QmdiclB2REtCVmNVTUoyVHU1MUNuUldXN1pjVUhGSDNSeGRLRUh0aURfX093QjV0TjhJYmxjeG9nZA?oc=5)
 
 ---
 

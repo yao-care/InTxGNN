@@ -3,7 +3,7 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 50 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 47 articles, 2 related drugs."
 permalink: /news/anemia/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (50)
+## Related News (47)
 
 ### [Immediate Complete Revascularization in STEMI Patients with baseline anemia Linked to Higher Mortality :... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbVBZTUczWVhSaU1EN1Mxa20wcFFKbldROEM0OXd5N3EybU9zSkFrR3FjZk9yQ2NqSGhYOEF2bTBSa0I0Rlk4QkNIWVZTRmN4bkR0cVNYbDE2TTdUYUdvSzRYSVY1c00ybzV1WURnOXpwenowcVFRVFBvbjdIdUR2b2dCNm5zcW1tM2hORlp4azdubTR3YVA5RDRlV2xlNkttV2R6Yk5YdEp2YWUzd2prZXlDdGoxaE52X1phMzJDOHBMTUVNMnBEeFJJWEdYNllPYUNzMG9DWWQtQUZpU0owN0U1elppb1F4UlJJZ1ZLOUVjLWdhdkHSAfsBQVVfeXFMTjFxSThLS0JGbEhCMENzOF92VWRoWVUzTm42Wnc0MWs4dWhxT2NxZ2J5LThzNVhxbS0ycm9XOVdteG1PQjA4cTVad3ZlSmFIUmJKUG1RN0dEQmtWYWYyc0JZVFFjcy15czl5ZVA0TWJEQTdhTDhKWUJIQ0NxUzQ0eEdkTWt4QXBiZXQ1WnpRQ3k3cWVhODk5SkVFZ3NoUld6ZWxNMGNSR1V5dEJiTXJ4WjhJWlRxcGlQRjM3RTB2U3VJQWRZcjJ2WVVxZno5Y0ZOSjNwZU9PLXRBTHM5V2s2Q282QmJfSk9wWnM0MFdXNWJRd0NjclZWZTBwUHc?oc=5)
 
@@ -406,30 +406,6 @@ Source: [Hyderabad Mail](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2
 2026-12-07
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5)
-
----
-
-### [Anemia Linked to Higher Intracranial Hypertension Risk in Young Adults](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
-2026-12-03
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnF0ckhBM2c2QXdfZmFqTHIwVDdvYzJuNGsxQV8xTURIcWU3aGhwdGo0eG0tTWdzNG03NElYTkdVMnlpQ0JsZ1JZVS1YME1KSU5SM3M3V1JaOXVGdnpzWFNXSTYtSWY2cnB2bldCczZfV0JXLUV2Zk9DZkZEbnZaXzJpTnFXcmRDNjRtZGhuWnpBYWRSMEZFNkVTUXFHUVNINkM4b0FpbkVXODU3bWF3cUxpTQ?oc=5)
-
----
-
-### [A Study of the Efficacy of Desidustat Versus Darbepoetin Alfa for the Treatment of Anemia in Patients With Chronic Kidney Disease on Hemodialysis](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRUNJUDFlcHdVbTk4VW5sdEFmU01PaVRSWW9HUm93bjhfUGg1SlFzNjdHZnJ4QV9FTjFaMUlueDBFMmZUdWhhdlRlTUdMYU9oM2FwLUx4ckJQTG52MHRoMlJzTGRRRlo2eXNnVjh5WHBPQlZkb1NkSS1HS0pHeEs4TkV6d3pQMV9KS2VINFZyQXNwYjZTWnpoX2xMWGxSVTlqckRHeWpDSVNWbHBwbGlHYVQwV25zc1NlREhPdnl6dUt5WjBVSkt3V1d6VkZxaUpIZUlrRFdvdGtVZTNKVVlNSzVtcDJWZGVsN3RVTnJsUFFwTUs0cmpqWW9TZ3FSRTVUeUQyb2JPdFhpRXVPWmszdmNB?oc=5)
-
----
-
-### [A Study of the Efficacy of Desidustat Versus Darbepoetin Alfa for the Treatment of Anemia in Patients With Chronic Kidney Disease on Hemodialysis](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUS1JaURnUkpNeHpCak8zYWl3N1BMSm53cFlKb0l6bmJEbk5wR0piT2t4dGJzcE5ZYTRrcW1oMUhlLV9xbG5WTTl1RWc5cU40eEZNeW5WT3hhSVgyUXZZRG5HZlk1a2YxdGRtTEp1RUV6a1dNZC1penRSN2lCSmJNYTg1SVBPSTZ2eFIwRE5fLXphRmZkcEdKQ3FPS095RHVUcjFpa2tFaFpNQVNZR3A4QVFZLU9HYUd1ZlhCRkVJaTl1LWVCal9ZRVhEWjl6UVFlRnFwTjlqeFpLQmNXTGlBaUtUaUJWMGh2c3NVSGlLZzIwV1UyVm43QnFkY2FmTEdiQjF3bjFkSUFING5HRlhaamRCT1pUbEdCV015c0I0WDA2RGpmLWJsdmFRYw?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUS1JaURnUkpNeHpCak8zYWl3N1BMSm53cFlKb0l6bmJEbk5wR0piT2t4dGJzcE5ZYTRrcW1oMUhlLV9xbG5WTTl1RWc5cU40eEZNeW5WT3hhSVgyUXZZRG5HZlk1a2YxdGRtTEp1RUV6a1dNZC1penRSN2lCSmJNYTg1SVBPSTZ2eFIwRE5fLXphRmZkcEdKQ3FPS095RHVUcjFpa2tFaFpNQVNZR3A4QVFZLU9HYUd1ZlhCRkVJaTl1LWVCal9ZRVhEWjl6UVFlRnFwTjlqeFpLQmNXTGlBaUtUaUJWMGh2c3NVSGlLZzIwV1UyVm43QnFkY2FmTEdiQjF3bjFkSUFING5HRlhaamRCT1pUbEdCV015c0I0WDA2RGpmLWJsdmFRYw?oc=5)
 
 ---
 

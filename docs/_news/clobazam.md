@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (47)
 
 ### [Khandre fires back at Chouhan over K’taka’s VB-G RAM G-fund utilisation - The Hans India](https://news.google.com/rss/articles/CBMixwFBVV95cUxORjRpMnlBTW9UNllxdmRERjBBWHRuQjNrM1FXN3V2NWtMMkdTVS1obDViMVAzMmM3alhHMkJwN2pkYThYZmw5M1lIUWZZU3dQRnJJcVVLazFMMzRVNV9IX1JXRWJ4SmR4Nk9IMkwxR1FMdngyR3pUMDd2aDNZYzRuWjlvU0pvTXZmQVo3ZHVvcEI2QnllZ2liNmR2LUlYc0wxT0N1QWZwOFJSYklYVEE0bG5kVGNmSWYteXVyWVNxazJYUGdkUENR0gHMAUFVX3lxTE02RDRHYjN6bDVMVUJpVU1ZenpqM3VBY05OQ3FTNEMyakxzczlsOVV2NWEyQndhWmpVdDJjZUxMUFlZcFN5RVdCbWtjMW9BbVNZdFN2c0VsTHJVd2JuOTRhbW80bzd2eC1OZk5BbGF6RERsT0FDbDIzR1dhOTl2b1R3bFVDQmpuTHRHV2xrdHVUUDM2dHNqbUx5dHBBT21kQlo1UnFlLXNzbTVGNHgteGRwRjNpa1RSTV81dmxIWlhWLWMwTGJpTGVWVmc0RQ?oc=5)
 
@@ -511,36 +511,6 @@ Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 <span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
 
 Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
----
-
-### [Residential fires and fire safety in Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTFNqRTZpcVlSelVsa24zZlBZZFJZQWY1N0VMeWljTkk4aC1tOHF1cXFnY05fLWFwRzdmU1hoYkJScHRTVnROUDB0NVVkOF91MXNnbTBDVmVENGRpRHN4VTJvcXVEenAxTzVvYURJc0pZOHdxdEZj?oc=5)
-
-2026-12-03 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
-
-Source: [https://www.tabla.com.sg/](https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTFNqRTZpcVlSelVsa24zZlBZZFJZQWY1N0VMeWljTkk4aC1tOHF1cXFnY05fLWFwRzdmU1hoYkJScHRTVnROUDB0NVVkOF91MXNnbTBDVmVENGRpRHN4VTJvcXVEenAxTzVvYURJc0pZOHdxdEZj?oc=5)
-
----
-
-### [Cadillac fires back at Toto Wolff accusations amid F1 team sale rumours](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTR6NWF1RnRiN2lYRGhlQlJzamNBc2JQUEtMa0ZZRTA1Z3pjTk5Nb1cyRVFLZEU1a05DLVdDY19TdmZPR1dpelVNQlI0cE1NaWZ6TnN5LVRIVGEtMjBHQXNiNFVTWjhZc0pyYVl5Nk50eHljRWU5eHFrTW1WU1lxbldEd2REMGdRTkdadHVZTnNDOVNnbmlSTGNXOS1zaW00WVZ4TE5DM2h4dG1h?oc=5)
-
-2026-12-03 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
-
-Source: [Crash.net](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTR6NWF1RnRiN2lYRGhlQlJzamNBc2JQUEtMa0ZZRTA1Z3pjTk5Nb1cyRVFLZEU1a05DLVdDY19TdmZPR1dpelVNQlI0cE1NaWZ6TnN5LVRIVGEtMjBHQXNiNFVTWjhZc0pyYVl5Nk50eHljRWU5eHFrTW1WU1lxbldEd2REMGdRTkdadHVZTnNDOVNnbmlSTGNXOS1zaW00WVZ4TE5DM2h4dG1h?oc=5)
-
----
-
-### [Weatherald misses out as Bell ringer fires Tasmania](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFFSblZ5cjE4cjJMby1wbUFpMllHOFdBS2NCZURhV2ZCLVo5OENNanFQSjJ2SjRsakdjN3NQUUNSSjJOVWtmR3hBckNMY21WbVFrVXFYMllSTGIwQ2haOUdmNnhnMGU4czZDSFRTVXc2dHR6UW5Fc3lBbEVCZVdrb0VZaE5LSUF6TWU0MGZ1QTZCbENrRHFKYW51eEZvaWxaZy0wR2tVckRPMTFvMkxPQ0t5MFhxVXlfQm9Ja3hoaHNwQm9vWlRfc0JMeWFXZjF6ZGRTYTRLUWhOdUxTdWRUeU5WendobUtVM3ZQcTRVamhfSHR6OGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L4)</span>
-
-Source: [cricket.com.au](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFFSblZ5cjE4cjJMby1wbUFpMllHOFdBS2NCZURhV2ZCLVo5OENNanFQSjJ2SjRsakdjN3NQUUNSSjJOVWtmR3hBckNMY21WbVFrVXFYMllSTGIwQ2haOUdmNnhnMGU4czZDSFRTVXc2dHR6UW5Fc3lBbEVCZVdrb0VZaE5LSUF6TWU0MGZ1QTZCbENrRHFKYW51eEZvaWxaZy0wR2tVckRPMTFvMkxPQ0t5MFhxVXlfQm9Ja3hoaHNwQm9vWlRfc0JMeWFXZjF6ZGRTYTRLUWhOdUxTdWRUeU5WendobUtVM3ZQcTRVamhfSHR6OGc?oc=5)
 
 ---
 

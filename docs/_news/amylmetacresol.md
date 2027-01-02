@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
 
@@ -201,16 +201,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF
 <span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1VaVzZNZDlPRy1KeXhENFBRMHdyRjI5c2hWdWNYUTBlUG1ycW1XU3AwOE1sMEt6QlpQVXd0b1JlazduSl9KaDhnZW1XVGtsYllmb2xWSFN5SGlIRFNqR1dUZHotdDB4U194Y3JUSm9oXzkybG85ck81b1hzeHlKSUpiQWRnTUtsdmpuYXJ5dVNuMjMxb19wRXZSLUlTcjZtUjc5VzFsM1JNX29i?oc=5)
-
----
-
-### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
-
-2026-12-03 <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "uveitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uveitis. 14 articles, 4 related drugs."
+description: "Health news about uveitis. 13 articles, 4 related drugs."
 permalink: /news/uveitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # uveitis News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about uveitis?">
-<strong>uveitis</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
+<strong>uveitis</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “uveitis” and lists t
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
 
@@ -143,14 +143,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF
 2026-12-09
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1VaVzZNZDlPRy1KeXhENFBRMHdyRjI5c2hWdWNYUTBlUG1ycW1XU3AwOE1sMEt6QlpQVXd0b1JlazduSl9KaDhnZW1XVGtsYllmb2xWSFN5SGlIRFNqR1dUZHotdDB4U194Y3JUSm9oXzkybG85ck81b1hzeHlKSUpiQWRnTUtsdmpuYXJ5dVNuMjMxb19wRXZSLUlTcjZtUjc5VzFsM1JNX29i?oc=5)
-
----
-
-### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
-
-2026-12-03
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
 
 ---
 

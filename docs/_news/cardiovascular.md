@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart disease” and l
 
 ## Related News (50)
 
+### [AI can Predict Cardiovascular Risk Using Dental Radiographs](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVdSWVdfUkhaS1lrYWt3aDZpR3QxRG05VXZ1a0Z0dDdreVdHdmY2LVhzZmx5MXRzU1JESzVmVnRrUS12M3BHM1NkVWtBX3Z3SVZ0dVhUUzVkM3RSalhGWjFLQ0JUajdxcTRvU3ZHWkRNb3RfOHZRWEZ2UXFLeFpocmpHaE83X1NOTENhRHBsTUtHU0xVLTVncWhEaDRSVWpIeHVZY053?oc=5)
+
+2027-01-02
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVdSWVdfUkhaS1lrYWt3aDZpR3QxRG05VXZ1a0Z0dDdreVdHdmY2LVhzZmx5MXRzU1JESzVmVnRrUS12M3BHM1NkVWtBX3Z3SVZ0dVhUUzVkM3RSalhGWjFLQ0JUajdxcTRvU3ZHWkRNb3RfOHZRWEZ2UXFLeFpocmpHaE83X1NOTENhRHBsTUtHU0xVLTVncWhEaDRSVWpIeHVZY053?oc=5)
+
+---
+
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
 2027-01-01
@@ -421,14 +429,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 2026-12-24
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
-
----
-
-### [BNP Heart Disease Test Cartridges Market in Argentina: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
-
-2026-12-23
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
 
 ---
 

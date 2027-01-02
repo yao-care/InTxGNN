@@ -32,6 +32,22 @@ This page brings together the latest health news about “paralysis” and lists
 
 ## Related News (50)
 
+### [AIIMS-led Indian Trial Supports European Certification Of Novel Stroke Device - Deccan Chronicle](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnlxeHROQTZuLTNrTzJXS3VTV0pXVGUzNVZGcHBIdjM1eDB6dTFaaDBFcWxfZkFLemFGT18xeDJqSUNyZDF2QjNwZWtjSWxqQzlrZWk1UDNBM0t3YUhZVXNlcWdMSk51R3h0Vy0tOGdFbV9vak9PZWx5ek8zR3NfUDFQZE9zOUduUTkyOFQxZjRkOHRudDVfU2RjQUlLaThMOWV5WDRMUm9HWWxDTVg2VWRyTHR6UEtISTNBT1VaVGhyWWdGV1JR0gHMAUFVX3lxTE41VWphVS1JVmxTTExTTjJHcGQwRkI2ZzdWbVRqMHZRZXJUNEZJQTJfZ0p2cVNHbDVfUnB2MTRqM3VUeU5pSHhIclFlbm94TGNMaFdCeVhBS3Y3R0ZabENJNTlTaEd3U2VCYkkxTTQ5dlQ2UVRSd3BFZ01WcTFkQ3IwdlpXV2EyVEoxYllaUlZyZXZKR2JTeWhrYmdGRWdwVFVLRHoyaHZOeWxsLUlRZEU2ZEJ5ZWI2WFYxMndiZzBMSmNMZ1h4dV8yMVlyRw?oc=5)
+
+2027-01-02
+
+Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnlxeHROQTZuLTNrTzJXS3VTV0pXVGUzNVZGcHBIdjM1eDB6dTFaaDBFcWxfZkFLemFGT18xeDJqSUNyZDF2QjNwZWtjSWxqQzlrZWk1UDNBM0t3YUhZVXNlcWdMSk51R3h0Vy0tOGdFbV9vak9PZWx5ek8zR3NfUDFQZE9zOUduUTkyOFQxZjRkOHRudDVfU2RjQUlLaThMOWV5WDRMUm9HWWxDTVg2VWRyTHR6UEtISTNBT1VaVGhyWWdGV1JR0gHMAUFVX3lxTE41VWphVS1JVmxTTExTTjJHcGQwRkI2ZzdWbVRqMHZRZXJUNEZJQTJfZ0p2cVNHbDVfUnB2MTRqM3VUeU5pSHhIclFlbm94TGNMaFdCeVhBS3Y3R0ZabENJNTlTaEd3U2VCYkkxTTQ5dlQ2UVRSd3BFZ01WcTFkQ3IwdlpXV2EyVEoxYllaUlZyZXZKR2JTeWhrYmdGRWdwVFVLRHoyaHZOeWxsLUlRZEU2ZEJ5ZWI2WFYxMndiZzBMSmNMZ1h4dV8yMVlyRw?oc=5)
+
+---
+
+### [Over the past two years, the National Children's Hospital has received nearly 200 cases of stroke in children.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTFwTTU5ZUV0MlZ4MXprMjZyT2h4azdPZWpmeUdBaG1PX2ZGWGZlX3QxMlc5QmJ5Y2ZpNWFlU0RLaTRrcmJ6VVdac2k4YjRUcW9UcHZmcTVGUXpmNG95ejBZaDNldjNmTF9yNzJKUEJJblNtNHNLVmNnN3JaR1ljSmtNUWpJNjRkc3pSY3dZOXVsQUVlcTdnazhHZlZxVlpzTkJOVFpxdw?oc=5)
+
+2027-01-02
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTFwTTU5ZUV0MlZ4MXprMjZyT2h4azdPZWpmeUdBaG1PX2ZGWGZlX3QxMlc5QmJ5Y2ZpNWFlU0RLaTRrcmJ6VVdac2k4YjRUcW9UcHZmcTVGUXpmNG95ejBZaDNldjNmTF9yNzJKUEJJblNtNHNLVmNnN3JaR1ljSmtNUWpJNjRkc3pSY3dZOXVsQUVlcTdnazhHZlZxVlpzTkJOVFpxdw?oc=5)
+
+---
+
 ### [Ramsay Hunt Syndrome Diagnosis Follows Ear Pain and Sudden Facial Paralysis](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE1WLV9xWC1RaE9MTmQ0Z2tiNVZYcWxoNEoxZ3JuWGYxTlhrM1o3eWZsdTVDZ0JPMlVOS1JsOVNvNVFsaVdZNlJ4UE5yRnJrWTNuTTU5TkF2V3hDRWQ3anBKYkxLaVlkazZudDllQ0hMUTIyV3U2S1ZTbEt6Yzd0N2RFSExRVGZXazZJSw?oc=5)
 
 2027-01-02
@@ -61,6 +77,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTm
 2026-12-31
 
 Source: [Firstpost](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMGxZbWRCbG1TNk1TZXJkYXR3bW1tYUp0ZlFRTHF5ZzNxQVp2QjNXZEFyR2puMUpXa2pUNkdjdWwzczBRcmk1UTdZMVdPR2xUdmZCWGRGMXB6ekpVcjJ1V1Y0S3dXUHI2bFU2UTFaN2xoQzUzZUZFLXM0cXJqQW1mdkUwYXZiaDZZNE1YbGo2am1kMFAybGdPWWgxQWxWNEpieFJhaWZ1V0pzeTJaQk9taUpOTEhBS2xLRVB5U1VYeGhiVE5jX1ZFV3ZpRFpOQUl6R1ZvRVFaNjBHZXRSN25RWl9zQdIB6AFBVV95cUxQYjZPZ05NUGh0aDlfRWFmYWc3TVg4R1E3UFlvV3NoNEZsTVc4QmNLNmVJV1piTk16QVhZcDVieWpBZHlaa3RlNy1QUnAyVlVjOW9xTnB4NU43QmNYeUxPM2YxTGxSQTN4bDVpWGtOS01OeE5GNFNiZzNadEt3WmwxX0pseWNQZHpWMzh2VHFOZGhpRUFESVhfTjR2Z3lMQ053ZDZqbE9Cb2RwMVNLVzF6U1pDajVmTWdES0lINk5UTWxhVnR4YzBMWjRnQ2tTNHBLLWxxa3BKVm1OU1poRVZhVnZqT1Z4UDA1?oc=5)
+
+---
+
+### [Song Tu Tay Island military doctors rescue Quang Ngai fisherman suspected of brain stroke](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
+
+2026-12-31
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOalNsaWF1RkFtemlsbktUOHVFdFVndkJjOTR0TUVIUHhkX2lkMXc0d0RmQWJFdnpGbVp5OUlUSDNKcl9DWjJ5cUtSSHE0STdzNTY1SEMzV2p5endPSm1xQTllVlhYblNKekFYRC1ZNmJHZ3VZZnEzWFJzOG1wbGlDek1lZzBkUk5TYi1uN1ZSRTBpZ2ZMMVpXVTNrX3BkT015cE5LcENmREJpWEZxTVM3OA?oc=5)
 
 ---
 
@@ -128,6 +152,14 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWp
 
 ---
 
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
 ### [Kolkata hosps grapple with ‘winter heart syndrome’, report spurt in cardiac cases - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS09YWXpwRFQtRDgwTEZHbEhkclh2VVEtZkZBVWtMYW9DYlRLcXVMVDFRbi1TUDVKVHg4cFpnRnVfOGFkTG9TM3hXbURXTUlBSDd6bUlBX2R0dW4tejJMU2NjODZwVDM4UGhnWXFvZkZVVHYwMExyd215anU4Z3BkVzdsY0ZpSjBpY0t0T2lNNEhmM3p0Zk1GODZXakV2S1pVd3ZON0cteTRLUXRFNnAydm04ak80QXdVcFBTNTM0SC02THM2OW1UNTE2OWNudmt1OHdfMW53ZmhSM1JZanF4YXhuOHFDSG120gHuAUFVX3lxTE8wWklRZTREd1lsRU1GeV91eEFqVzF1R1FXdUlrNXd0RlVfQnpyQkxtNHc0b1o0U2NfN3FtM0lVRDVHMTRnMW9DWmhLR0d0QjRweGdseDRDUF81UVg2el9welh0dlZiRXljWXZkdkVld015S01rcDZmWFduZW9hVTd1V25xZFVFdThTTDRjWUZFbmRfaTNJS1UxaGxnZENTT1dKaFBRYlFUWG9HMXVIM0VZSjMxU1JMb0F0QV8wVFVIcUdsNGhkNE0tcTVMNVNXTXNpOGhrX1o3Z0dnWUIwQ2FwYzlGMnV6QjFGeHE2dXc?oc=5)
 
 2026-12-29
@@ -165,6 +197,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-28
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [Brain Cooling in Stroke: Promising, but Is It Ready?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
+
+2026-12-28
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHprUk04SGNLS09PZEs0WXBNVkh2cHRRZWJUQWFUNlBlYmRiZWtpX3JqdV9rLXFoZTZkTktwREJJYmpkRDBsUldMaEgwandmQkk4VHlodlpFOXlTUFBMeVVqcmdKQ3RWdnpHczlxWDZVQWlXVG9ibHNtZHJVMkhiNU9TS0NpaXBYa2VTQk5KWnNIaEU?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPW
 2026-12-23
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
-
----
-
-### [Combining exercise with RNA therapy boosts stroke recovery in rats](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
-
-2026-12-22
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXNKZUVsdE5JY1FlVTBhdXZIT01TbWRIVEJ2YW5VdEZvQVY5MFltdkplVEJpcllGZnE4WDhfbFFEZGpFak1ZdHhFckJqdGtmUzdEZ19BVDZMVmVpbW0tM1E3NV9fOHBTUWEzX2VpaE5PM19SejlRTVcyWTdUV1hUV0J6SG1yUmVGYVVrcVhnME9vTy11VDR1RUo5SDdjdTdWZlhWNUswQkRkdmNzaldaUDAzM3g?oc=5)
-
----
-
-### [High-sensitivity C-reactive protein and ischemic stroke in young migraine patients: a case-control study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
-
-2026-12-22
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVkw0R1d5Q3VrQW9CdExFeFlJcFBGMkQzT0VYaWhkT2pjb3V6VDFya3FHODRHODRWUElZd1l5alpBaXJEQ2lqTEdiWFo2MVZoaG5KY0VRdUVqQ2tsLVgw?oc=5)
-
----
-
-### [US researchers revive dormant spinal circuits in 47 paralyzed volunteers](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
-
-2026-12-22
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04TV9sWm9sRGVuSVJSdjVUOHRkQ0wxLWpWbnNnN3dsaWFpXzBhQzVoUzJlSmpGanhRMmdTRXdNYk44SzE3ZnFYU0NuUExLbzRRd0ZF?oc=5)
-
----
-
-### [Implanted stimulator helps 47 people with paralysis move again](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXAwX3g0Nm56RWZmV2FVTmN4UGhRTEFUZURmUGlSSHpNbnhoTWVLWWJvR0JlMnhOWDlsMjFYV3pCQVU4MURTNDJvNFo5WVdSajhHVzdSS1hKdm83MWxJbzJhTm0zN0tVQ0dRLTBiNm5MZzg3aVc3VmlCLU45WnRZRExxQnBKOHBqaFdVOFdUMG9BY19BQkRScUZDSnhEc2MtRDNvRjdUZzBFaHl1THc?oc=5)
-
-2026-12-22
-
-Source: [NewsBytes](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXAwX3g0Nm56RWZmV2FVTmN4UGhRTEFUZURmUGlSSHpNbnhoTWVLWWJvR0JlMnhOWDlsMjFYV3pCQVU4MURTNDJvNFo5WVdSajhHVzdSS1hKdm83MWxJbzJhTm0zN0tVQ0dRLTBiNm5MZzg3aVc3VmlCLU45WnRZRExxQnBKOHBqaFdVOFdUMG9BY19BQkRScUZDSnhEc2MtRDNvRjdUZzBFaHl1THc?oc=5)
-
----
-
-### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
-
-2026-12-22
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
 
 ---
 

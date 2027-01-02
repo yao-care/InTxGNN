@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ## Related News (50)
 
+### [AI can Predict Cardiovascular Risk Using Dental Radiographs](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVdSWVdfUkhaS1lrYWt3aDZpR3QxRG05VXZ1a0Z0dDdreVdHdmY2LVhzZmx5MXRzU1JESzVmVnRrUS12M3BHM1NkVWtBX3Z3SVZ0dVhUUzVkM3RSalhGWjFLQ0JUajdxcTRvU3ZHWkRNb3RfOHZRWEZ2UXFLeFpocmpHaE83X1NOTENhRHBsTUtHU0xVLTVncWhEaDRSVWpIeHVZY053?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVdSWVdfUkhaS1lrYWt3aDZpR3QxRG05VXZ1a0Z0dDdreVdHdmY2LVhzZmx5MXRzU1JESzVmVnRrUS12M3BHM1NkVWtBX3Z3SVZ0dVhUUzVkM3RSalhGWjFLQ0JUajdxcTRvU3ZHWkRNb3RfOHZRWEZ2UXFLeFpocmpHaE83X1NOTENhRHBsTUtHU0xVLTVncWhEaDRSVWpIeHVZY053?oc=5)
+
+---
+
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
 2027-01-01 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
@@ -251,7 +261,7 @@ Source: [DT Next](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNk9felNla
 
 ### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
-2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span>
+2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
@@ -526,16 +536,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE1INFhtNjR6NEJBUVFTUlU1dVRhcWwyR1JER1k1YjYzaXltWkdEcWlTU1VsRExIUFVYWlJzYWlMbEI1d2R1YWQ5VjQ2ajRqZ1pLLS1PQzQtSUZ4cmJMZm1oX1dTSnFrdVhXNnU0?oc=5)
-
----
-
-### [BNP Heart Disease Test Cartridges Market in Argentina: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
 
 ---
 

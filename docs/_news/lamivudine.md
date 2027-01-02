@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lamivudine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (28)
 
 ### [A man with chronic hepatitis C was taken from his own yard to the Territorial Recruitment and Social Support Center and mobilized despite caring for his seriously ill mother — what the court decided - Судово-юридична газета](https://news.google.com/rss/articles/CBMingJBVV95cUxOb1NTRlBycU16VzZrRWp5akdFSi1IRWJzLUlRMzhyWUU1aGgxOEZBTHo3TDhiTWQtRWNZd3BwSXhMT21uNktvMnl6TlZsNUlUVl9IdFNRS1k1dU5tb2x6X3g2TnhRRU5oOHZDWHhsNnlFdldCTmlKTkpoQ1J4enFTWFpoUE9nZEZCNUphUzFGSFNxTzVFa0J6S1lXdF9kYzhFZGI5YWtaS0xrQW5Qd2FicW5tLWNrYzJ0MVo3aGpsQnZrRURQV0tROHRuZ3hRSERib3Z1SURWSkhOM0dLMDI2N2d2eGJtWjluTTd0TG5zVzNQaDRHaDctVnZfMy1hMVVZTFRSdFNCNXgtN2Q2XzZCYUtGU1JCMW1ic0dNR3RR?oc=5)
 
@@ -316,56 +316,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3VFcD
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1naHlmc1Z1TElGcXFTdEVuUGpQMlRKb1hLVUpOMHdlYVo1ZmxLNlhJV1FCWFZSLV96dEVibERKUXB1UUM5X2Z4TjJqNXVGV2JtbDB4V1NIMFNHR3NKLV9nYzItSW1Qbnc4?oc=5)
-
----
-
-### [Chronic Hepatitis B Virus Pipeline Insights 2026: Novel](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2JyZ0g3Q3dqX3ViZjVtNHB4dEoyYVpSQng3RXhMOXF6SWQyTDRqZHFxT0M4Q3NBd1lqQzd2Zko0YTNnc3A2Nk5DMl8xTlIycmVLcDQ2RjVBZmNKUFFiYnhfMm5jLUwxZURnQTVKSXYtWEhqNWpUM0V3NGQ4c1FNOWZuZ29sRnVOSFUzanp0VUs0Tnhi?oc=5)
-
----
-
-### [GSK Updates Hepatitis B Follow-Up Study as Investors Await Long-Term Bepirovirsen Data](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUgyLWpOeTB3TGRYWFJFZURmSTQ0ckZzNmZyNGNDNU4yQ3dkcnFwMXdVa0hyRlNDLURIQnM3cEZBeEhYTzVFM3ctN3ptZVEyNTROSlBOMGtRVmR4UFpWY2Q3T2k5Yll2MlFVNFlxenZiWnBFNy11S194OExmZ1FIaE9pdk93TEhBLUZkbFZ1SDZzMmluaThNYmFxeEVETVJOY0NoNmxTa3JZZTR6NkdteG15NU1HRk9TTHV0UnJaaFNISWtzNUFlbk5JcG03bC12eXBlcw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUgyLWpOeTB3TGRYWFJFZURmSTQ0ckZzNmZyNGNDNU4yQ3dkcnFwMXdVa0hyRlNDLURIQnM3cEZBeEhYTzVFM3ctN3ptZVEyNTROSlBOMGtRVmR4UFpWY2Q3T2k5Yll2MlFVNFlxenZiWnBFNy11S194OExmZ1FIaE9pdk93TEhBLUZkbFZ1SDZzMmluaThNYmFxeEVETVJOY0NoNmxTa3JZZTR6NkdteG15NU1HRk9TTHV0UnJaaFNISWtzNUFlbk5JcG03bC12eXBlcw?oc=5)
-
----
-
-### [Record number of hepatitis B diagnoses in 2025](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjNZTmk2SzF2M2NBRkxFb2hTY1dvVm1hc003bTRmMUdIa1dqeEhUZjBUNjdDUGVhN3IzOTFzckZMZVRxNS15T1RtVDItd21TdFppT1lGUjc2TTk1TS0xTHlidWtrUFhrd1Npa0pndGc1dnl1dzQ5cENCczNwQkNqcHNDV2ZuSkY3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
-
-Source: [GOV.UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjNZTmk2SzF2M2NBRkxFb2hTY1dvVm1hc003bTRmMUdIa1dqeEhUZjBUNjdDUGVhN3IzOTFzckZMZVRxNS15T1RtVDItd21TdFppT1lGUjc2TTk1TS0xTHlidWtrUFhrd1Npa0pndGc1dnl1dzQ5cENCczNwQkNqcHNDV2ZuSkY3?oc=5)
-
----
-
-### [New hepatitis B treatment bepirovirsen (Hibsago), recently approved in Canada, can result in a functional cure](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
-
-Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
-
----
-
-### [Decrease in hepatitis B newborn vaccination could lead to disease resurgence](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis b</span>
-
-<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
-
-Source: [Substack](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWRjcEFLQ0xOeEVMT2xzUU1jMVlxZF9RanNFb3RlT3dzSDZOeTJmRWYzNGdvNWt4MEJFa3lBN25qeTk3b1h0SEFUdnR1aFNrTDBER2JMM2FRQVZjVTRad1FHdUxscDRYQkpibURTTnl2QklBUjMzblVTd3M2VFV2S09rRFRhNmIxSVY0?oc=5)
 
 ---
 

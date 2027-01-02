@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 15 articles, 3 related drugs."
+description: "Health news about eye disease. 14 articles, 3 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
+<strong>eye disease</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [A rare gene change in Pomeranians could help scientists study an inherited human eye disease](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMC1hYmZGbU5Ta0lzWDJ0bnZ6OEhNU09INDBTYmk4a2JlMzRBLWhfMFM2VUhCRUlPTXoxVkhyUGJkY2tvVWc4azZ0dXMxaEJ3TlJXaV9McExDMUhZX3BqLUVDdGRTMFhkYkdiR1VXVktCamozc2JaUFByY3pST053dVFRaUZ4SFB6TG1Say15S0kyN3MtMDkwNkJzVEcyRlJ1SkRfSXBBUDRDOG5DTnBlYkNsemxyZ0gxMUZ0Nm5QY1I?oc=5)
 
@@ -143,14 +143,6 @@ Source: [WREG.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzAycjhW
 2026-12-09
 
 Source: [Investing.com India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlZMLTRVVE53S2FxUXhUbVpQd3VqVzFhbkhROHNNbkdMZGp3N2Z6MGNUbHJKbkNzTGc1dGNFcS1iSDlCanFaWUl2RHZabnp6cllSZ09Jc21xWkhmUk51M0NJX2lwRGRqeWIzQldGdmZqX21MVTRxdGUzZDYtb3VxaTVzZk9IWHM3V0xwSEtITGp0YUM3bW94ekp5a3d5OTRXbEFUM3JEZWtBMDNDTTlMNzk1OFRfOUJEaE5TcWRJLUZERU8tbmhDQm5tWVpNSDlOR0liaGpMcDUxcGJMZnc?oc=5)
-
----
-
-### [Dry Eye Disease Market Outlook 2036: Growth Trends, Competitive Landscape, and Future Opportunities - DelveInsight](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
-
-2026-12-03
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Zydk9HaVJENUNnNlZsY0l2eWlqM1NjMDZfaVpOUVFtMXQ1YURablk5RmhWTk1BX2VESmRpY3NhZGRvME1HczlqUDkwOGE0TTZpcFFUaEs4U3RDdmQ3Zk9FMEprZkRrMUdubkFQa3dvNEdfQ3RjTHo4Y2QzVDVJSkFtdXR5aGdDRVpIY0RzTkVydmZUdDlILWdPbU8tUQ?oc=5)
 
 ---
 

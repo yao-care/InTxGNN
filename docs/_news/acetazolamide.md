@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [Management of Small Bowel Obstruction Following Laparoscopic Totally Extraperitoneal Inguinal Hernia Repair and the Importance of Closing Peritoneal Defects: A Case Study and Discussion](https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5)
+
+---
+
+### [79-year-old male with bowel obstruction at Fryeburg, Fryeburg ME - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnV6WGE4dXhvR0FqVUZKV3h3bThwdTRsVThMV1VmejFCenoyMWRTSmNEVndIQzVoQ041dHVJeHBSQzE3M1RqaktSZWRQaEFsdVN4N2dKMG4tUU9vbk90WDFiaUNjVXg4ZklzclpJSTg1Ym16TFk3SHJXN3VnQXRJWXJ5ejVLVjA3bXFHeWFfNjh1dENZd3RqdHlRaG9wMmtGRUNZaWZMWENjVENUZ3J3ZFdnenpKWGxROHpGNmNn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnV6WGE4dXhvR0FqVUZKV3h3bThwdTRsVThMV1VmejFCenoyMWRTSmNEVndIQzVoQ041dHVJeHBSQzE3M1RqaktSZWRQaEFsdVN4N2dKMG4tUU9vbk90WDFiaUNjVXg4ZklzclpJSTg1Ym16TFk3SHJXN3VnQXRJWXJ5ejVLVjA3bXFHeWFfNjh1dENZd3RqdHlRaG9wMmtGRUNZaWZMWENjVENUZ3J3ZFdnenpKWGxROHpGNmNn?oc=5)
+
+---
+
+### [Elderly man en route for possible bowel obstruction evaluation, Waynesboro VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJINGtFaWhOaUhSOW9ObjhNdmVQNWJvM1pSamFEanBDOUpvU29VMzVUOEhQVC1TckRrdE9yang4SlhzU3ZvNndXdTBQQW1SNmlkMHlFNWRUMVh1RW1PVVdJSUFsa2FULXVrSWNBODlKV2ZJdEplSmZCTWZPREVObGItcDBmZkpZMXhlOExpSmlqS2llQm8tT3liSi1yMmo0UXRESFRncjhoTFBsck1EVE02LV95MGZSaTc2cG1iMGJMN1JUcEJXYTJ0aHVoR0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJINGtFaWhOaUhSOW9ObjhNdmVQNWJvM1pSamFEanBDOUpvU29VMzVUOEhQVC1TckRrdE9yang4SlhzU3ZvNndXdTBQQW1SNmlkMHlFNWRUMVh1RW1PVVdJSUFsa2FULXVrSWNBODlKV2ZJdEplSmZCTWZPREVObGItcDBmZkpZMXhlOExpSmlqS2llQm8tT3liSi1yMmo0UXRESFRncjhoTFBsck1EVE02LV95MGZSaTc2cG1iMGJMN1JUcEJXYTJ0aHVoR0E?oc=5)
+
+---
 
 ### [Reverse Takotsubo Cardiomyopathy Secondary to Traumatic Subarachnoid Hemorrhage: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTk11UlVHXzRiekpSOVhsWjBXNXItWHpWLXQwMloxVzdVekFkcnpESmVEY2pFNXY1cXg5cGlyZmtsRm9aby1XdVZCNFo5X2FyLU8yd2FwOWtqVnQxYlEwZGZRdHFFdnc3UXE5OG9hYjBNMWJvTjk5bGtEMnl4Smg1azhBVlRJODhDUG10UVpWcTFvTS1wanFaWVNNYVBKSUh5Q2dFcUJJZ1ZkbFh0VUgyUFRKWWJ2Y19ubDBHTFBMRHJlVUhuM2c5SHhEeHI?oc=5)
 
@@ -74,6 +104,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM
 
 ---
 
+### [72-year-old female with possible small bowel obstruction, New Albany IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHcxUXA2eVpmV3V1bF9IU0h5NHJ6Nnc5S0ZwMFV2TWFBU2d1T19EdjhaTTNmSWtiYk0yQzc5dElXdzkyel8zU05WQkhSQnM5MDhMeVl3NVotNGFtejNyZ21GWTFjYzk2NDJiR0xoMmgyQ19NSjI5U3d0a1Z3ZHFPbVpOdlh6TnJCVk9xSG5MQ2lZeGd0MWFmTUxibVh6OE8xYW5FMkVEYXotRHpSN2ZDWGd5UUEyVGtHTmliRkw3SWE4RGlBbDM0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHcxUXA2eVpmV3V1bF9IU0h5NHJ6Nnc5S0ZwMFV2TWFBU2d1T19EdjhaTTNmSWtiYk0yQzc5dElXdzkyel8zU05WQkhSQnM5MDhMeVl3NVotNGFtejNyZ21GWTFjYzk2NDJiR0xoMmgyQ19NSjI5U3d0a1Z3ZHFPbVpOdlh6TnJCVk9xSG5MQ2lZeGd0MWFmTUxibVh6OE8xYW5FMkVEYXotRHpSN2ZDWGd5UUEyVGtHTmliRkw3SWE4RGlBbDM0?oc=5)
+
+---
+
 ### [Be vigilant for end-of-year heart attack spike, NHS warns](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">cardiomyopathy</span>
@@ -81,6 +121,46 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOM
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9za2YzVFRjSDFMUTUzaU9scFNxOERVSzdwWjAyNTdYVXVVS2dHTEUtM1dFbjZyb0kxRmhiLVp3dmhzQ1pWVXdBYVloa1VxM1ByTmprbW9ObFRIbzQ?oc=5)
+
+---
+
+### [Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+---
+
+### [68-year-old woman transported for bowel obstruction, Cedar Falls IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0Q1eko5UGNDZzA1T2FudEdrUjdwNVRnaFZsY2RIbE43dVIxTXhHcUw2Nm5aSXJWWkRpSUJnb1dlVlc0ckhyZk5KcmxOS2F4d193eUxkekJzc1otakVqM0gxSUxMWTU2S1F2UmxpS1JPRVZMZXQ0a0tMTnFVemExN3JRS1d0YUFkc3V2OUR4SE9xUEd3VUFyVF9IUjA0NWJpZGZiWG5NMEh3ZEw1a3AxNzhVUjBEaGdCY2NsNG80VE5VUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0Q1eko5UGNDZzA1T2FudEdrUjdwNVRnaFZsY2RIbE43dVIxTXhHcUw2Nm5aSXJWWkRpSUJnb1dlVlc0ckhyZk5KcmxOS2F4d193eUxkekJzc1otakVqM0gxSUxMWTU2S1F2UmxpS1JPRVZMZXQ0a0tMTnFVemExN3JRS1d0YUFkc3V2OUR4SE9xUEd3VUFyVF9IUjA0NWJpZGZiWG5NMEh3ZEw1a3AxNzhVUjBEaGdCY2NsNG80VE5VUQ?oc=5)
+
+---
+
+### [Woman with small bowel obstruction transferred to hospital, Pittsburgh PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXl0Vjd0TUhnVFZKY3N5eTJObno3SVNpNW5JX2QxbDNUUk5Gemp4VEQxVllhU1FoZ0J6NHhyeGN5b1ZicnlZN1NfdzhVWGNIUmZrSG1fYmxqbnE3YmhIUzFsb29JbGhyaGt3dWtXLWdybTFkQXpVZ2hyeVZEVU9ienVHRHJWdUtYd0xNZG5FamRjWmJpaTlqWjB5Z0FaejlXMkkzaXFPSFd0YTlTREZVVlljT3JlSXhPZEFobmpmSWhDQkFCZGxFdFh3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXl0Vjd0TUhnVFZKY3N5eTJObno3SVNpNW5JX2QxbDNUUk5Gemp4VEQxVllhU1FoZ0J6NHhyeGN5b1ZicnlZN1NfdzhVWGNIUmZrSG1fYmxqbnE3YmhIUzFsb29JbGhyaGt3dWtXLWdybTFkQXpVZ2hyeVZEVU9ienVHRHJWdUtYd0xNZG5FamRjWmJpaTlqWjB5Z0FaejlXMkkzaXFPSFd0YTlTREZVVlljT3JlSXhPZEFobmpmSWhDQkFCZGxFdFh3?oc=5)
+
+---
+
+### [66-year-old man with bowel obstruction and vomiting, Irwin PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXhsOXBmUjRjQUc3TFhZbzFCN0pXTWFPbDNQVi1scGttTzI1TjZ1MkJ0aldpMjdiNmxtX0Zob1ZhclVsQ2RhOFU2TnBScWhzdHRDTUNNc0syMmJxWmJ1SWZwTE5hVXBrUGxYakdYV0FXQ2hXMVpEUnpHOGtWdjZ4VnlmYktKdDBseUVVeVZyQ2tHZUVLMVBNQ01Kc2hqMmhoU0h6UkNlMHRfcG03YjdPOWdtc3dfaVF2eUFCRUdB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXhsOXBmUjRjQUc3TFhZbzFCN0pXTWFPbDNQVi1scGttTzI1TjZ1MkJ0aldpMjdiNmxtX0Zob1ZhclVsQ2RhOFU2TnBScWhzdHRDTUNNc0syMmJxWmJ1SWZwTE5hVXBrUGxYakdYV0FXQ2hXMVpEUnpHOGtWdjZ4VnlmYktKdDBseUVVeVZyQ2tHZUVLMVBNQ01Kc2hqMmhoU0h6UkNlMHRfcG03YjdPOWdtc3dfaVF2eUFCRUdB?oc=5)
 
 ---
 
@@ -461,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE95WGpPRnZlZm13WVRteEFld1k3cTk1TFZ0V2Z0cVNUb2MwSFk2bUlxNFpKYmJhakpLM1JlYkE5Mko2OGRGMDYwZ2ZqSy1nY0FvRDF4T01KTTlHblkxQjFadF9DY2FhWGpUNHZRYkEwMkxpdjJQOHFyS0Nvam1acU5OVFV4QW5tMUZrY3lxdw?oc=5)
-
----
-
-### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">arrhythmogenic right ventricular cardiomyopathy</span>
-
-<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 
 ---
 

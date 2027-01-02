@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 
 ## Related News (50)
 
+### [Constipation Affects Nearly One in Five Indian Adults; Gastroenterologist Warns Against Self-Medication and Delayed Treatment - The Indian Practitioner](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbzc1eXVGTG91Y1hDYWpTaWgxcE8tNkFvZnZvUE5wSHdISG1uN1kzVTZsN1NWYmQ5SjZSMEdsME9qNEpPb3ZXZ0pvMmlKWWt3YlRBVDZtMEpVM195WEFlVFdVWjJhOWlVY1htZ1IyWVF5X1E5bHhrTUpkajhzTm1ndngxU20xRmJXdmQyRTVZRklEM3owd19uN1Q4cktUaTdVWVNobzFkQThpVk9VTkdMM0NUQktZd2p0eUxmZUg3R2lCQ284d0JSbWRlN0o1eks5ZTBEdzd5T0tNN1dUZG1yZHZyTm5jTTNsRUkzaUY1bVQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbzc1eXVGTG91Y1hDYWpTaWgxcE8tNkFvZnZvUE5wSHdISG1uN1kzVTZsN1NWYmQ5SjZSMEdsME9qNEpPb3ZXZ0pvMmlKWWt3YlRBVDZtMEpVM195WEFlVFdVWjJhOWlVY1htZ1IyWVF5X1E5bHhrTUpkajhzTm1ndngxU20xRmJXdmQyRTVZRklEM3owd19uN1Q4cktUaTdVWVNobzFkQThpVk9VTkdMM0NUQktZd2p0eUxmZUg3R2lCQ284d0JSbWRlN0o1eks5ZTBEdzd5T0tNN1dUZG1yZHZyTm5jTTNsRUkzaUY1bVQ?oc=5)
+
+---
+
 ### [3 Things to Do When You Haven’t Pooped in Days](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
 
 2027-01-02 <span class="news-indication-tag">constipation</span>
@@ -529,16 +539,6 @@ Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTd
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
-
----
-
-### [Trial will compare two endoscopic ablation therapies for bile duct cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span>
-
-<span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carboplatin. 9 predicted indications."
 permalink: /news/carboplatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Carboplatin News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Carboplatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Port of Tauranga funds early bowel cancer tests for 100+ staff - B2B News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEtjbmV3b1doLUlYdTFOcmg1eHlBenpvVXF0QzNhVTRhR1dWWDJkVl9yVUNXcHJ5aFk2RV9aYnJKbVJKS3JhblRKR2VTOGxnc3h1MUdiM3dyb0FGbWotMlpKV0hMVGs0VFdKdjV1b0JyLWhpbVVXSnVmM1hzRjFqQllUbm9BZDB0OF90QVZlaG9aMjA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [B2B News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEtjbmV3b1doLUlYdTFOcmg1eHlBenpvVXF0QzNhVTRhR1dWWDJkVl9yVUNXcHJ5aFk2RV9aYnJKbVJKS3JhblRKR2VTOGxnc3h1MUdiM3dyb0FGbWotMlpKV0hMVGs0VFdKdjV1b0JyLWhpbVVXSnVmM1hzRjFqQllUbm9BZDB0OF90QVZlaG9aMjA?oc=5)
+
+---
+
+### ['Could save lives': Port workers offered early bowel cancer screening - NZ Herald](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDIxZU5vQW9jcGhENEpCQlRIRjVyMWIxV1dDLWx0Uzg2aS1vaVBKZ1lOYUpaSjdsWnJFZHpwMndVY2k2OEl5X1JfZ05Tb0FsS0JleHkzWUJWbEFqSkFBV2pnMDk5Q04wWDZZcnp0elZOcjd2Mnl4bURyQXUtZG93YTA2OU1oc2Y3YndROFBuYTc1NF9VUldSUUFwdXhJY3pocGFCWkE2YXBJRE00TkV4MEhzemt1S2ZodnFVeF9jR1VXZVpCTF9LU3dMV0Q5bVRHRmMxWmN4U1RpMUJuQWdvb0JWQ1ppU3FxV0tn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [NZ Herald](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDIxZU5vQW9jcGhENEpCQlRIRjVyMWIxV1dDLWx0Uzg2aS1vaVBKZ1lOYUpaSjdsWnJFZHpwMndVY2k2OEl5X1JfZ05Tb0FsS0JleHkzWUJWbEFqSkFBV2pnMDk5Q04wWDZZcnp0elZOcjd2Mnl4bURyQXUtZG93YTA2OU1oc2Y3YndROFBuYTc1NF9VUldSUUFwdXhJY3pocGFCWkE2YXBJRE00TkV4MEhzemt1S2ZodnFVeF9jR1VXZVpCTF9LU3dMV0Q5bVRHRmMxWmN4U1RpMUJuQWdvb0JWQ1ppU3FxV0tn?oc=5)
+
+---
+
+### [Bowel Cancer Found in Poltava Hospital Patient - Полтавська Хвиля | Новини Полтави](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUcyZHA4NFNJUVV0eVV1RzQzTVVVN1diaVNVekNqVFEwai0yN3Jyemd0cmlpdUJmc3BXYzhyNGRIY3ZnTTRUNy0wR1lhN1ZUX0FNd0tpaS1BNDc5YjlfWS16VExWYndXQVZFbFctWHFYd2ZscFBLLWZ0ZllzR25WMFVxNldoLWRLTFd6b0dkbmM3SFczTlpFdWQtN3k1b1RTZEZOcXo1cWszRE1rZXlLS1dER1I0R21GYWlRWFBWMm54TW8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
+
+Source: [Полтавська Хвиля | Новини Полтави](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUcyZHA4NFNJUVV0eVV1RzQzTVVVN1diaVNVekNqVFEwai0yN3Jyemd0cmlpdUJmc3BXYzhyNGRIY3ZnTTRUNy0wR1lhN1ZUX0FNd0tpaS1BNDc5YjlfWS16VExWYndXQVZFbFctWHFYd2ZscFBLLWZ0ZllzR25WMFVxNldoLWRLTFd6b0dkbmM3SFczTlpFdWQtN3k1b1RTZEZOcXo1cWszRE1rZXlLS1dER1I0R21GYWlRWFBWMm54TW8?oc=5)
+
+---
 
 ### [43 Registries Warn: Colorectal Cancer Rising Past Age 40 - OC Academy](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3lxRG5WSDV0OXhHbnNfc0pZQldYY0VsRW9xMVh1TUxhdjVtNTNkd1lvLTROczFfU3lhLVNoeklBbnlBejZJTS1hcXdnd0IwQVlZU09lY3BCUzdMOEJKclB6X2RsMVpFTFVkbDMycjFGTS1yc1NzTmU3MTJId2pDNjZzUGNLMWZWVThB?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNY
 <span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWVjVVViRGpKbFFhN2tLMnJnZ3F6enJwa0pqRjM2djg4bkNfdGRrOW9vWHlmbnlkMGlKdzNra3VKbTh5Qmdza2x5cEY3blpvQVZHanBGVkJPZ1VrbWdXaVlEOWVVS2Q3R0dJOGtsNS1Ub1M4Z2ExNWJRTmdMbTVRVUtUQ3pnWWs4WWc4ZDdydExSSFVjekxMYzB3?oc=5)
-
----
-
-### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
----
-
-### [Three children all diagnosed with colorectal cancer; doctors point out a common habit.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUlTU0c3dDNJZDd2VnQxbE5LNHJOQUxKSHgzNWI2ZmRmLUNzYWNrMkR3SXpwcUNrRlNqR1NnUnZSRGlfVmo2TllCcHZvY2FMQ0JWX2ZHUGdtcFJaWVdxcl9OcWZmWkotcDVTcndDTU5MR0JQX1k2NEk2SEpXM2VSQkw3V2FpTGZkTTRCcHA1eUFhZXByUWE3d2Jn?oc=5)
-
----
-
-### [Three Mitochondrial Gene Subtypes Track Colorectal Cancer Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → predicted indication “rectum mucinous adenocarcinoma” (L5), predicted indication “colon mucinous adenocarcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU2h4ODJ1SXZ5bGRXT25QcTI2bjBTS3BMelkzbFY3SFFuTkNFSlJZeVdqVmdrc0VsOTg3S0tiREpoWlJ0aUxJODUyd2tIN1M5WWdHQTZDSE5fUFBvYVFndkEzUTRyWGp1N0RFdHdjNzRtd0xIcWJCSDNEejVXbC1LU09DM2dSbXFiNDVPTG5UcTZnR1JSOFE?oc=5)
 
 ---
 

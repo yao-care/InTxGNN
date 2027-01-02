@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [From skipping breakfast to late-night dinners: Doctor explains how irregular eating patterns affect metabolic health | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQQTJhSEc3SEg0d2h2Y2t6NmJvU1p4UnctYmlmMGhzOGRKN0ZDSjhwUmIxV0RDdW9hd2NzVnA0WHU5RGFZOTVqWU0xV0JKY3JhZzNGOUJsVnpqNkhBQ2hPRkg3eV9WNEcxVXdaZUpGLUVvWGZzZWc0RURVVVNpNENQMzZsUmZDN01rWGs3b0pvajlqaC1zdm9QQmdpNVZCbmxvelphYnc1cUh4VFJ4aHFqdXlqUjNJeE5NdzVWcWduWmhjZWVOR2VQN2xBel9RQUNsc19Td080SmZSdXYyOHR0TzRfeU9rbDdMZktGc2FZTEdXUGFDUURvVDFkLUpGRmdlWE5SNTdDWlBxcHNxRWR5Y0VR0gGXAkFVX3lxTFBCWjJjVGJ1M1F2WnBFX0VaQy1Tc2F1NHBUZDBqd2dtZXRaTGlmZWdzSFdURG9hQ1dlVkRtWE5LRDdBdUVVdTYwT2J4VTZSQlZieHlYZnZoVnM3cV9KdWFkQjJVTWZxbGU5cHh5djVzbnpiaHdPWnlBcHJtNkl0WGt2a2VDSC1YTWgxaTcyUkN5M2owbFhmYzRmc0tDREdSMFFVMG82X1ZnWjhLbjE3dWdGdXFkV1lxWlVINkkxNWVGWUQ2WGItLTJJLWFSZ09iTE4zUnhoaUJDX0QtM3p6ZXRaRFFiMmdVS1g4eWx0OUhxU1lSWWNoUDh3Rm1oZ1VoQjh4dkJXVTN0Y01KdTluRjlyREVrbzY2Yw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQQTJhSEc3SEg0d2h2Y2t6NmJvU1p4UnctYmlmMGhzOGRKN0ZDSjhwUmIxV0RDdW9hd2NzVnA0WHU5RGFZOTVqWU0xV0JKY3JhZzNGOUJsVnpqNkhBQ2hPRkg3eV9WNEcxVXdaZUpGLUVvWGZzZWc0RURVVVNpNENQMzZsUmZDN01rWGs3b0pvajlqaC1zdm9QQmdpNVZCbmxvelphYnc1cUh4VFJ4aHFqdXlqUjNJeE5NdzVWcWduWmhjZWVOR2VQN2xBel9RQUNsc19Td080SmZSdXYyOHR0TzRfeU9rbDdMZktGc2FZTEdXUGFDUURvVDFkLUpGRmdlWE5SNTdDWlBxcHNxRWR5Y0VR0gGXAkFVX3lxTFBCWjJjVGJ1M1F2WnBFX0VaQy1Tc2F1NHBUZDBqd2dtZXRaTGlmZWdzSFdURG9hQ1dlVkRtWE5LRDdBdUVVdTYwT2J4VTZSQlZieHlYZnZoVnM3cV9KdWFkQjJVTWZxbGU5cHh5djVzbnpiaHdPWnlBcHJtNkl0WGt2a2VDSC1YTWgxaTcyUkN5M2owbFhmYzRmc0tDREdSMFFVMG82X1ZnWjhLbjE3dWdGdXFkV1lxWlVINkkxNWVGWUQ2WGItLTJJLWFSZ09iTE4zUnhoaUJDX0QtM3p6ZXRaRFFiMmdVS1g4eWx0OUhxU1lSWWNoUDh3Rm1oZ1VoQjh4dkJXVTN0Y01KdTluRjlyREVrbzY2Yw?oc=5)
+
+---
+
+### [Splitting exercise into shorter bursts may steady blood sugar | Hindustan Times Mumbai - newspaper](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHVMMUpSTldRTHNNUDNYaUJKWjRNQWktQVJ6RFBpdS1tVnNmbllsRURTc2Jqa2NGS2w3Mm51RWJrOFg0SzJrU1RJVjJrTy1YbTlOaTRnRlU4eEVkNk9YVnZxU0g0MTNCdkpEZmVvRDBSWldvMXotWG15M0loTU53TlVPM0p3SlRTOGtWRTFOM0hlV3gxYlhtQ3czRTZEQmdBZTA2Uy13RjUtWWtRQ2V5a2JycjdiWjNpdW5MYXYtSWhoZTFF?oc=5)
+
+2027-01-02 <span class="news-indication-tag">sugar</span>
+
+<span class="news-basis">Link: “sugar” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHVMMUpSTldRTHNNUDNYaUJKWjRNQWktQVJ6RFBpdS1tVnNmbllsRURTc2Jqa2NGS2w3Mm51RWJrOFg0SzJrU1RJVjJrTy1YbTlOaTRnRlU4eEVkNk9YVnZxU0g0MTNCdkpEZmVvRDBSWldvMXotWG15M0loTU53TlVPM0p3SlRTOGtWRTFOM0hlV3gxYlhtQ3czRTZEQmdBZTA2Uy13RjUtWWtRQ2V5a2JycjdiWjNpdW5MYXYtSWhoZTFF?oc=5)
+
+---
+
 ### [Splitting exercise into shorter bursts may steady blood sugar | Hindustan Times Noida - newspaper](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXA2RWtQSXhuZy0tb1pUd1NGOVczSHEwb1lubS1yVFFuZGE2TURDTTJwa0VObHA5WVcwaU5Ba2Z2T2tESThselRSMWExNXIzWVlCMVQ5Z2RHOVU5Zk9mYVUtOV9HWXdrVmczdEc2WWRHRXhyOHN5VnpHbWk5SjhTZ0NwY1ZEZmNjZUpTdXJtY0U3N0p1YnlSYTRjS3ZGckx0cTZtSlFtX2xaUmRPTmhCX0Y5X0I3YUIwM0toZkJxa1NnYjQ?oc=5)
 
 2027-01-02 <span class="news-indication-tag">sugar</span>
@@ -516,26 +536,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWFNU2trczJZUDl2T0VCazdOSWJaT1l1dzc2U0xmdnl2NzdfdTgyd2RPQUZNRkViRWFrSFhHaFIyVzBTQTBEM2Zpd05wZ2ZtVUI3SkJuRl9sRlpJZldGRmkxM2RjV0dxaS1HdUdQZGtjaWVPQnRNR21NU2MxWmhrZHNMU1RWUGtCQUJJUXMwd2pSei1QZmo5cEQySWxRVmhCZXNVTkhyelB4bzEzc3NrQnR4STJvUzBjel9Ndl9MaFk?oc=5)
-
----
-
-### [Diabetes Mellitus in 49,XXXXY Syndrome: A Rare Association](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">diabetes mellitus</span>
-
-<span class="news-basis">Link: “diabetes mellitus” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SGVBeC1iLVlOSXFadENvdDVpRVhzcC1PQXlROEVVb0hZcmFtUTYza2F5VkRkeDAtYTdSelBwTm9iNHpLbGhzU3RUbDhXcm9TQ0NMRnFnTVU1aGZDVmxUWkhvbWU5VktZLTdaRG1TeE5ob0k1b1lYd196ZWtBOU5aVjlDYkxLbVdRc0J3WnhwYjdzMWtsaw?oc=5)
-
----
-
-### [Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">type 2 diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “type 2 diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
 
 ---
 

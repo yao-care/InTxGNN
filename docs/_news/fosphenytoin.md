@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [The State of Menopause in Review for 2026: The Claims, the Commerce, and the Consequences - The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">fits</span>
+
+<span class="news-basis">Link: “fits” → original (approved) indication</span>
+
+Source: [The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+---
 
 ### [Red Eye - Los Angeles Premiere](https://news.google.com/rss/articles/CBMid0FVX3lxTE93NnY0YmdISVNzRVhKREs1aUVoemRSLTdIamJMUWltWmdoWGhiMzFrQS00MGd1X1hXNC1oSFptZ3hrUllJU2prbC1hS2VsNmxocWFBSElRLWVxWG9OZTd1OGJZbkgtUTFTZXgxTnBadk5BNjJaeEMw?oc=5)
 

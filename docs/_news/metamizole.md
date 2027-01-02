@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metamizole. 9 predicted indications."
 permalink: /news/metamizole/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Metamizole News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Metamizole with the latest h
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li>exostosis</li>
+<li class="indication-matched">exostosis<span class="indication-tag">📰 bone spur</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>antithrombin deficiency type 2</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Metamizole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Do it Baron. Or do you also have a bone spur????????🤔 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+2027-01-01 <span class="news-indication-tag">bone spur</span>
+
+<span class="news-basis">Link: “bone spur” → predicted indication “exostosis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9PZzJ3Q3l6VGdhN0thVFlvSk1UVGZkYkRLbXk1NS1FMmItMEFBNk5UYk02VkQwMGZlUDN4X2hBTWRWX3JBZmJUVEh5clJMZ19DYkcyNFBLU1FLRGJTSGxLOUhCNmE3YThzWGMtOW9xcEVDd2Vsa3VNRURacjlmZ2tlSngwWFNzLTN5aHZnVHNGRzBUZ1FzbzRxbjljZjBybFNqRkJvQndOVEtS?oc=5)
+
+---
 
 ### [Ageing people listen up: Moderate low-impact exercise effectively reduces joint pain - The Standard (HK)](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmpCYzlxN0RtbFgtVUZhNVhYYnVBaFU3UExOVHdQdE1VRC0xeTNoemF0SWdiR3VtV2pzcWdVb1hPdUhMb1MtOWlqUm5oeURwRWFHbWM4Wm4yTHhNX3VnMldZb1NKbm1FbWlqaS1VdVp3WkNCanZTTWJsRTRmVkltbFFFSjNINENudFFRdGpfanJBYUJoM3JORmVqQXllVzhoYUh5RGh1TXR2S0RMSnVJNzR2X2JEcTYxVFA3THNRYlRqUzZWbnZCRVg4NUg0NjllcE1ZMA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR
 <span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
-
----
-
-### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “rheumatoid arthritis” (L4), predicted indication “gout” (L5)</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
 
 ---
 

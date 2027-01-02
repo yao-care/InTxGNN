@@ -3,7 +3,7 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 13 articles, 3 related drugs."
+description: "Health news about nerve pain (neuralgia). 12 articles, 3 related drugs."
 permalink: /news/neuralgia/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Elderly man with widespread and nerve pain at Clinton care home, Clinton IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGhzT0d4LUhJWWhtQUNnenZGYTFuZlpyZUlGTkU0OGFvMVdXa3Y3UFlBaEVKWEFyamJudHBBVFQtZnFCdlU5MXVIaWc4UU5pWjVpa3J1YUFJRkU1VHppT1dFMW5mVEVPVGR5NnVnRENncHVickJleHpEY1UwVEZMT0VnLWduSU4zRkFBOVRQXzh6QmNYQUtiVVVMdVdJVzVla3ljUXBISEJvLUxFWGZPS0VxSVdZalRIYnFWVTBXSUJMNUJnaWlMa3ppTmY?oc=5)
 
@@ -127,14 +127,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRj
 2026-12-08
 
 Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
-
----
-
-### [Dual sacral nerve stimulation eases refractory perineal postherpetic neuralgia in one patient](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXlfOURfdW5zbHprLTNIeEVWbXZKVlJpOTN1QnBvS2diNWxma2RuQ0dDVmNhbHFRcVJRZ24wbDdqeGQ3WlJlMS1qRzdCSTBCMVdCX2tfUE0wTU9NWjUwX3UwUUVpVERfb0RIaU9haVE5ekRnbFRNdkk3RUh6UjFBY3h3c2plWkVzTkNmemQxTi1vR0lLTTUwTl9QM1U3bzFCRGhERC1HZGJEN1lDZEpPUzdlaVFGdV9zOUE?oc=5)
-
-2026-12-03
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXlfOURfdW5zbHprLTNIeEVWbXZKVlJpOTN1QnBvS2diNWxma2RuQ0dDVmNhbHFRcVJRZ24wbDdqeGQ3WlJlMS1qRzdCSTBCMVdCX2tfUE0wTU9NWjUwX3UwUUVpVERfb0RIaU9haVE5ekRnbFRNdkk3RUh6UjFBY3h3c2plWkVzTkNmemQxTi1vR0lLTTUwTl9QM1U3bzFCRGhERC1HZGJEN1lDZEpPUzdlaVFGdV9zOUE?oc=5)
 
 ---
 

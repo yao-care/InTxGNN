@@ -3,9 +3,9 @@ layout: default
 title: "fits (epilepsy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about fits (epilepsy). 17 articles, 5 related drugs."
+description: "Health news about fits (epilepsy). 18 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # fits (epilepsy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about fits (epilepsy)?">
-<strong>fits (epilepsy)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
+<strong>fits (epilepsy)</strong> currently has <strong>18 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “fits” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [The State of Menopause in Review for 2026: The Claims, the Commerce, and the Consequences - The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+2027-01-01
+
+Source: [The Vajenda](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTV80T01FT3Rja0ZweFA4S1I3OWc1dG5NXzlLaWUyb3FtRU0zb3M2X1dDbFdXZi1ZS3F1VGdWUVRzTkhaN0txN3dKTlpzQnpjQkpULUFkb3psMl93TWZwNlhBV00xb3l0dHhvQ3J1TGQ?oc=5)
+
+---
 
 ### [Christie Brinkley, 72, Fits Leg Lifts Into Brushing Her Teeth. A Study of 25,000 Adults Linked 1-Minute Bursts to Longer Lives](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1EzaGxELVNfT2hKNzA5OElPQjhXVWtvSThLNTFHYTdSZFVpazhJb1U1WjRnakxhWmdFWmxyTjlwVFZkdl9ZU20tRnpRN09CZXctUXhydGp2S2VBLS1QOGpEUXViTW00Y0tLcGh3bFRnVUcyYWZfSE5PX3NnYkhCSWRzX0NIc3Naa0J1LXlwNVlLT2RMalBqbzZIVkk0dXhCYUNsbkF2SFZrMzN3bjNyUjcydTFXNVc4X0Z0alpQWW91eG9FdXBVLUJDbGp0YkJ1bGJsRHdZTS1ZOVFwNXVRdXBIelRmQnpIYS1fTXpfYWt2d2c1dDVnd2xVcF8?oc=5)
 

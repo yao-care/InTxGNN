@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about oral cancer (head and neck cancer). 26 articles, 2 related drugs."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # oral cancer (head and neck cancer) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “oral cancer” and lis
 </div>
 
 ## Related News (26)
+
+### [The Top Head and Neck Cancer News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN05WNFBtbmNjM0RWZW1kbFVCSTQ5VnpoT1lDN1RDajcxT2lHTFAycEp3LWpYMi1qYVVJaUNPVnZLRkE4N1Y2LTRqd0I3OGFPZHhDc01FMUszeS1maTJkb2lncng5MHl1Zk1ScDJtal9QRzVmMU9PLWNyQ2xrRlliUUVUc3k2MVN3ZTdYSDd6MA?oc=5)
+
+2027-01-02
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN05WNFBtbmNjM0RWZW1kbFVCSTQ5VnpoT1lDN1RDajcxT2lHTFAycEp3LWpYMi1qYVVJaUNPVnZLRkE4N1Y2LTRqd0I3OGFPZHhDc01FMUszeS1maTJkb2lncng5MHl1Zk1ScDJtal9QRzVmMU9PLWNyQ2xrRlliUUVUc3k2MVN3ZTdYSDd6MA?oc=5)
+
+---
 
 ### [Jesús Leyva: The Essential Role of Radiotherapy in Head and Neck Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZ29xaHY0cTdNTUxNa0llN0tJdkU5VV82NGtyc2ZqTzNkWGUzV2xoTlN3OURRdE8zWFNPcVg4STZ4ZG9SVWhjR2RaQnpRTTdQS3BjM21RTldYSzdlLTV2M19rZ2tZamJ3TnZITg?oc=5)
 
@@ -230,14 +238,6 @@ Source: [RNZ](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZExBQVk4Q2JXY
 2026-12-03
 
 Source: [Marianas Press](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS1WTjVUTFg5QVFTdEpnUkRWOE5uNHZVNEcyQzRud0NNS0ZhejBWTnNRRi1XUmpwWllUalM1Z25mekVXYmJuMzlHbWktTzZTVVJ3eld4UGJ0ZVFFX3Y1Z0szLU1UdXpoeXFYeXpFcTVjQ1JSU3BSTEpjangtLUdNTklqNGgydUkwWUJ2cV9zYnotTk5mbkp3eWstdHRIQzQyNUtDaGt6R0IzOTh3ZmZUY05Kaw?oc=5)
-
----
-
-### [Faeth Therapeutics at Citi annual global healthcare conference: oral cancer bet - Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
-
-2026-12-03
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2gzWUVrLUNJVXRSXzI5NE1obVBKRWw5blN6YWZVMDRpYUx6NllKUURscDYzSVZ3LTFMUlVPdUdnczNHNEpjLUc2bVZibE9udnR1VlZjY3J5NDV2MXdGem1xTXNBcHNaQ19uLU5wLWlWZXp4X0hfeXZtTFYtZXNSY1o3V0FmU0VQaGw0MGVQeTYwQTBlQVZjWEdoYzA2VldURVF3S2NDODBhQ1p0MmctQWpjUFhPNG5QOXdDeXhraFRBeHV0QlA3dHVzZzRSeFpfX2FBaVZR?oc=5)
 
 ---
 
