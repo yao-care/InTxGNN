@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "sugar (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 9 related drugs."
+description: "Health news about sugar (diabetes mellitus). 50 articles, 9 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# diabetes (diabetes mellitus) News
+# sugar (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
+<p class="key-answer" data-question="What news is there about sugar (diabetes mellitus)?">
+<strong>sugar (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “sugar” and lists the drugs in the InTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Splitting exercise into shorter bursts may steady blood sugar | Hindustan Times Noida - newspaper](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXA2RWtQSXhuZy0tb1pUd1NGOVczSHEwb1lubS1yVFFuZGE2TURDTTJwa0VObHA5WVcwaU5Ba2Z2T2tESThselRSMWExNXIzWVlCMVQ5Z2RHOVU5Zk9mYVUtOV9HWXdrVmczdEc2WWRHRXhyOHN5VnpHbWk5SjhTZ0NwY1ZEZmNjZUpTdXJtY0U3N0p1YnlSYTRjS3ZGckx0cTZtSlFtX2xaUmRPTmhCX0Y5X0I3YUIwM0toZkJxa1NnYjQ?oc=5)
+
+2027-01-02
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXA2RWtQSXhuZy0tb1pUd1NGOVczSHEwb1lubS1yVFFuZGE2TURDTTJwa0VObHA5WVcwaU5Ba2Z2T2tESThselRSMWExNXIzWVlCMVQ5Z2RHOVU5Zk9mYVUtOV9HWXdrVmczdEc2WWRHRXhyOHN5VnpHbWk5SjhTZ0NwY1ZEZmNjZUpTdXJtY0U3N0p1YnlSYTRjS3ZGckx0cTZtSlFtX2xaUmRPTmhCX0Y5X0I3YUIwM0toZkJxa1NnYjQ?oc=5)
+
+---
 
 ### [7 Health Numbers Worth Tracking In 2027: From Blood Pressure To Waist Size](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkxudFFBbEIxMl95RlBobGJLb2hPY21KN3YydC15eFlDcENCblVWSEdjU3FhRjlzUzkybjZBQU1HYUk0c2RBMldZQU1YVG5TNE1CczlTRG1RdUoxaFJadUZ2cUN2cjdkNUZ2SjhlVzFkOGhoQ2V1azd1SGluQ2FrOEgtbHNjRGlDaEtYTGpFN0N5aVNCd1JRNTZQQTZtVlFyYzB1NDJMcG1WdlBoanNJT3pwbWNBcU1vWXpZWUFFVm9ENTA?oc=5)
 
@@ -59,6 +67,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMG
 2027-01-01
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxQY0lGSGR4UF83Zk1Ca093c05HNDJ1NEEwRmJVX3Jmam5xOGUzS1NIQzFvLVdnSDRyYS1TOWZVdHBMVWpsVDdySFFXd1VhN3pWc1ZFRlN3cGZQUVoyWmQ3akVkNEFXLWw2MWk5cXA4eURNTUstWjA4MEptUFdZYTlUMHhPMjF1aTNOdUNtd3g5V3dQcmgtOGs2eG1SY2U1anJQZ25qeXF4bHYxU25KN3RtUndqRkRaUWFaWGlqMWRST1ZrdGF2VU5QdHZhTnc0dlJkRmI4WDVPOE1CSTRXa21kV0RRTExETnJSWVdTWFNjb0RLSlBITXo4ZFAzWXp6UDJ1U3hnaXAxOEV4NzFNUVg4Z2YzUlZ6SWIyZW9MTlFhUDRaUG5qQjRr?oc=5)
+
+---
+
+### [Undefeated and undaunted, No. 2 Utah rolls into the CFP semifinals: Next stop, Sugar Bowl - Midland Reporter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbThBb3o1U3JKcHVfQjc5S3o4azhtS1RTM29WY0NQZjZVOVNGZE92dVlpamoyS2hTX3FZYnpRVWVuODQ4ZWxHWFBJcEpjbXQwcTVuN3ZCY3lhY0ZjV1l0Vk1ia3E5WmZkUTFrYzctVlFfcm1KMHBCVV80X2ZDakhDcVhPRzNoYklVMEowdlRiWnBpUjJBQVVXXw?oc=5)
+
+2027-01-01
+
+Source: [Midland Reporter-Telegram](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbThBb3o1U3JKcHVfQjc5S3o4azhtS1RTM29WY0NQZjZVOVNGZE92dVlpamoyS2hTX3FZYnpRVWVuODQ4ZWxHWFBJcEpjbXQwcTVuN3ZCY3lhY0ZjV1l0Vk1ia3E5WmZkUTFrYzctVlFfcm1KMHBCVV80X2ZDakhDcVhPRzNoYklVMEowdlRiWnBpUjJBQVVXXw?oc=5)
 
 ---
 
@@ -419,22 +435,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1BXckM0SG
 2026-12-24
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ROUZlWEdMOGY0THJwaTBxRGhfWFd6U2hTQmNZSG1NQ0h3d1dBUzJadEZMZld4WnlUTzBFV1I2dF84WWNoN0RJa0F0UGV6TGxYTk9CNElJOGxwRnNKLUdz?oc=5)
-
----
-
-### [Common diabetes medications linked to higher risk of phimosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTV9zYXdIcmhCcVNvVjBtYlNuY0x6ZW5EYTdHWXBSM3FXSWt6cDJLN0dFRjh5MFNCRGdRb2praFZnellpeV96NzZrb0k5MTNGV25Xb2FDbk91VlJuay1Uakg2LVNFVTZEemNKTlRQYU1QNTRQYmJ4MHdRT09NZFl0dHZxMC00ZFBMNUNOTENrZHQwWlFfVEg0MTRuZDQyVHdJM1NJMWhvSUowVC0xYkE?oc=5)
-
-2026-12-23
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTV9zYXdIcmhCcVNvVjBtYlNuY0x6ZW5EYTdHWXBSM3FXSWt6cDJLN0dFRjh5MFNCRGdRb2praFZnellpeV96NzZrb0k5MTNGV25Xb2FDbk91VlJuay1Uakg2LVNFVTZEemNKTlRQYU1QNTRQYmJ4MHdRT09NZFl0dHZxMC00ZFBMNUNOTENrZHQwWlFfVEg0MTRuZDQyVHdJM1NJMWhvSUowVC0xYkE?oc=5)
-
----
-
-### [Beat the Holiday Sugar High: Exercise for 1-2 Minutes After Eating](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdU93YmtsQTJpeTVfNDNsUmhPaE5kaFNzc3lNa08ySzZlZkg2c2s1d1AyUTM0WEtGZDhWQlZrUlIwamIxNEpsVlRxb1BMTlgtMUZyQmVqWjNzZ0JnWndwVEttRmkyN3pYOEFxMjhYQnNkRGhYVWlqYmYxZ2pzQnIyOXk5V2dpWEtzaUUtNTR2WGFsMDVCQnIyQzVoc01zUTd2bGFoZXB6UWVMOWM?oc=5)
-
-2026-12-23
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdU93YmtsQTJpeTVfNDNsUmhPaE5kaFNzc3lNa08ySzZlZkg2c2s1d1AyUTM0WEtGZDhWQlZrUlIwamIxNEpsVlRxb1BMTlgtMUZyQmVqWjNzZ0JnWndwVEttRmkyN3pYOEFxMjhYQnNkRGhYVWlqYmYxZ2pzQnIyOXk5V2dpWEtzaUUtNTR2WGFsMDVCQnIyQzVoc01zUTd2bGFoZXB6UWVMOWM?oc=5)
 
 ---
 

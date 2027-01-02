@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Metronidazole News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5)
+
+---
+
+### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
 
 ---
 
@@ -161,26 +171,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWE
 <span class="news-basis">Link: “peritonitis” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXVmSWdYMkhmbS0zeVRBN3QxbGpoWFhnWHdYRGM0MVdzeUFTa0x6MVppT3VqSkdnVTN1bnF5WUwyUkdnZWlYMzNTQ2FvSDRPdkJWUWplaU1EOE13UFFhaEFvaVJJR1MwWmdYV2xaVlJjb0RsOVdBOEtUQVNBVGxHajc3SW1MVzlDQUtOOUxvRnpKa19vSzExTG5CSDNmelBETDRqc25ULWtGTGlkU212bmxLenEwVGYyWkFFWjZiWDFURUVreW9xV2ZpR2I2T2ttLThzRzRBM2ltQlVfRV95eUxKdlZaUnNtMTBkSk5uTjdyZnZCZ1NZTkdkMA?oc=5)
-
----
-
-### [This is Miranda. She thought she had the flu until notifications from her Apple watch led to her getting her heart checked. Weeks later, she was on the operating table having open heart surgery 😯
-
-In May this year the 23-year-old animator and artist started feeling exhausted, nauseous, feverish, and began vomiting, so she stayed away from the doctor believing it was just the flu.
-
-Yet her Apple Watch kept sending notifications alerting her to a high heart rate.
-
-When she finally went to the doctor and showed the statistics proving her heart rate was consistently staying around 120bpm, medical staff rushed her through for checks and diagnosed endocarditis, an infection and inflammation of the inner lining of the heart 💔
-
-Weeks later, Miranda was undergoing open heart surgery to repair the damage before spending around a month recovering at Liverpool Heart and Chest Hospital.
-
-Then in August, just months after being discharged, Miranda felt slightly off one day and ran an ECG on her watc](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWtGZzJyX2Y5R1poa0Myd3djUGJLaExPNVBVVlFJdFllX0praEhoTGo0QUZocFRCLTE4SnIzdGRRdWliVk9kNlUyX1B1c0ZkbnJ5TmtMVDVBYlpWTHZpUXpGeFd2RC1aRXh6YjQ3SUtub1AxbDB5bm5MRTI5M3hObEliZElDbGVLWWpFeGRTcEprTnc3RmRSbDNLR1NIcllRNm4wODhTQzd6TlhhZzV3MjNBbHRTTGg0LTVhbVlPVWF5OWhkVEhkbnNLbWVNLXBJR20zQ1dKcU1ncnJ6N2JpTzRwVjdNeTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWtGZzJyX2Y5R1poa0Myd3djUGJLaExPNVBVVlFJdFllX0praEhoTGo0QUZocFRCLTE4SnIzdGRRdWliVk9kNlUyX1B1c0ZkbnJ5TmtMVDVBYlpWTHZpUXpGeFd2RC1aRXh6YjQ3SUtub1AxbDB5bm5MRTI5M3hObEliZElDbGVLWWpFeGRTcEprTnc3RmRSbDNLR1NIcllRNm4wODhTQzd6TlhhZzV3MjNBbHRTTGg0LTVhbVlPVWF5OWhkVEhkbnNLbWVNLXBJR20zQ1dKcU1ncnJ6N2JpTzRwVjdNeTg?oc=5)
 
 ---
 

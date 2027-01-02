@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ambroxol. 4 predicted indications."
 permalink: /news/ambroxol/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Ambroxol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ambroxol?">
-<strong>Ambroxol</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
+<strong>Ambroxol</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Ambroxol with the latest hea
 <p><a href="{{ '/drugs/ambroxol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Eagle Syndrome With Cervical Spondylosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEtnOU9KS3o5NUtUbjJITWZZM2hPanpoLTJlTE54X2xybjJGM3hSdHpTN0V6T1VqYXpVOHkwajE5NmJUaVl2YktJQzg2dmZReVNqeDBXQU42Z2swWWtMdkc1VXlmcHNfcGEtUHVETHVkU2ZHV3ZZc0NfUl9XcWg4N2ZCR1NpOG9sX0xONFlyMGhWTUFOZHE2d25XWDBFQzA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cervical spondylosis</span>
+
+<span class="news-basis">Link: “cervical spondylosis” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEtnOU9KS3o5NUtUbjJITWZZM2hPanpoLTJlTE54X2xybjJGM3hSdHpTN0V6T1VqYXpVOHkwajE5NmJUaVl2YktJQzg2dmZReVNqeDBXQU42Z2swWWtMdkc1VXlmcHNfcGEtUHVETHVkU2ZHV3ZZc0NfUl9XcWg4N2ZCR1NpOG9sX0xONFlyMGhWTUFOZHE2d25XWDBFQzA?oc=5)
+
+---
 
 ### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 

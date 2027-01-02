@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Goserelin. 3 predicted indications."
 permalink: /news/goserelin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Goserelin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Goserelin?">
-<strong>Goserelin</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Goserelin</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Goserelin with the latest he
 <p><a href="{{ '/drugs/goserelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [PCOS TO ENDOMETRIOSIS: WOMEN’S HEALTH CONDITIONS WE TEND TO USUALLY IGNORE](https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzFNeEt2Y0pYbDB0VDBrZEVFd3BvUkpod19MSDZoUUNNM093bl9JSFZqc3JwLXYyYTRVaWw2SzRhMVJFVmpZVmdpNEg2TVk2TmJrVVJ4SFpLQzlsOHBjbmNpd1I1Wkc5cnVubVRyRGNDU1lMQmFvNUtCckc2emdhMlNtUFY0RHl6WmtyV1ZoRFgyWEhFSmdGRFpFN1h3ZktteG1pUnNxWnhfSWZkWkxJMHFMRlg4NVljQVR4RlJjMWRJbDRPQ1EzcVMtd0JFZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">endometriosis</span>
+
+<span class="news-basis">Link: “endometriosis” → original (approved) indication</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzFNeEt2Y0pYbDB0VDBrZEVFd3BvUkpod19MSDZoUUNNM093bl9JSFZqc3JwLXYyYTRVaWw2SzRhMVJFVmpZVmdpNEg2TVk2TmJrVVJ4SFpLQzlsOHBjbmNpd1I1Wkc5cnVubVRyRGNDU1lMQmFvNUtCckc2emdhMlNtUFY0RHl6WmtyV1ZoRFgyWEhFSmdGRFpFN1h3ZktteG1pUnNxWnhfSWZkWkxJMHFMRlg4NVljQVR4RlJjMWRJbDRPQ1EzcVMtd0JFZw?oc=5)
+
+---
 
 ### [Minimally Invasive Surgery for Deep Endometriosis: A Narrative Review of Surgical Approaches and Bowel Techniques](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVlk5aWJXWDJaelgwWkFsVk9OV1ZQUm1xajJLYjhmbXljNjdHblBOOXNjTmN1d1phTUo0aGpMcVBOOGNTM19sWHJjbjdmUEFfVkFyX2Q2czJGazFvd2k1ZlFyTURoSUNkZnMtSVNydlo4cDhZVEF3NVRJc1RUZ01fSWVad1NSaFNGWTFIYXJfZEdjR2FVY2NqNnl5UVlfTTFyX255MzNLZ3lpQ0pRVGFUS3BWSWl5akxxRUQwYmkzN1pTNjJDTWRfakFpMDh1Unl2WFBkMm9DNGs2MXpBdWJPdEY2NzdHQQ?oc=5)
 

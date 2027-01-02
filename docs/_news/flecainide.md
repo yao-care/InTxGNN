@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Flecainide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Ramsay Hunt Syndrome Diagnosis Follows Ear Pain and Sudden Facial Paralysis](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE1WLV9xWC1RaE9MTmQ0Z2tiNVZYcWxoNEoxZ3JuWGYxTlhrM1o3eWZsdTVDZ0JPMlVOS1JsOVNvNVFsaVdZNlJ4UE5yRnJrWTNuTTU5TkF2V3hDRWQ3anBKYkxLaVlkazZudDllQ0hMUTIyV3U2S1ZTbEt6Yzd0N2RFSExRVGZXazZJSw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">paralysis</span>
+
+<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE1WLV9xWC1RaE9MTmQ0Z2tiNVZYcWxoNEoxZ3JuWGYxTlhrM1o3eWZsdTVDZ0JPMlVOS1JsOVNvNVFsaVdZNlJ4UE5yRnJrWTNuTTU5TkF2V3hDRWQ3anBKYkxLaVlkazZudDllQ0hMUTIyV3U2S1ZTbEt6Yzd0N2RFSExRVGZXazZJSw?oc=5)
+
+---
 
 ### [Eye stroke explained: Ophthalmologist reveals why ignoring sudden blurriness could cost your sight](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1hKTXl0TzNTcWhRdWJ2MVBjXzBqdnFLdHBLcEY4Zm5talo2V1FDeTFqQnhUbWx0RWNMY19udENGcng2WWdJRTl2VDdyblhZbHMzSlo3bGE0OHRWVlA5dzNrNnd2WkM3My1DQjY0ZEZHQ0l2R3RoRERZTGdkY2laS1BvSWwzaUwyeUNrRVRaSkFKS1ZFVm5ZM1B4cFM1SGFwZ1lFZmFjZVZqaUxVREJsdnp5MzZaclVmMFphLVFLcDZ0T19rWnB3dVRIS2N5aXVw0gHWAUFVX3lxTFBuQ2E2MXFSZzkwVDdMZk14eVpIbFNQUm95b1Njamt0WUpqVjRoQ2V5M2g0VkpoSmx6S0cwUXVuUFZ6UzQyWVlNaFZ3RVl0cHlwSzMySTMxcksyQXZKZVFhc2tTdnRPQVZ4ZjVyZG5qWF9RTWxrcUU1WDhLMm40X29pcmhnblE1dzBGU2lKcGUxR1FyZlVjRHdsay1aQTh0Z0h1MWhwMkdnVXQzdjFfQlMzZW5yQ3doX3I2UmpXczM2QWxua0NZcktKaHY2UjlTWUdWSllNalE?oc=5)
 
@@ -120,6 +130,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2Z
 <span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [Common Dreams](https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeHBmaVMySUlESE80Y2s2bGZrVV83ZktEeEpWODBFM2daQWtMaDlGZmN6UXYxOFk0WGhmQndCbjNtOWRVVFpHdzNLZFd3Tm9ENXJUczNUeXVoMWpnMzVWSFpYM1VOQWJoR2xjUQ?oc=5)
+
+---
+
+### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">dyslipidemia</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 ---
 
@@ -260,6 +280,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZzVVWW94VD
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
 
 Source: [India Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHlORE9STUFNb1VyT1VOaUZxb0h3aVVQbFVka3pGSEthM09DS2FHQmRHWWdLNWdOYmFQd20wR0dSLTFod1Ixdkc4TWlGcGNZZC1nQmh5bHd4RC0zVk9fNEsxY01ZT1ZHOVlLWU9kRUVaaDVtOEwzcldKc3ZNbk9ndHl3dk5RY1VHaGxQY0lXcW1rREZzeEp5SkpXUUZxWVZIU3h1N0MtMWI2ZzJ4VzhZMmpzNNIBuAFBVV95cUxOb0NlLUxqM0VFRHVnQ214eHpFQ3BtRlFlSDIzR1ZrMElaNXVYRkdodU9MbTNwWmZYQVdESlIxVnFSZDJzaVVRRnlXWnA3ZWlTd2pZd1p4RDQzZEJ1aUhnTkpEYl80ckdwd0oxX0l2eTBWOGJuYUo4Tm9vS2ZUR0VnUHdPUWsxWnhTOUROLXh6YTJZUFBNT25TaHo3V19Na2FlM1BTWi0wcWFZR0diN2ozbTNpY20taGUz?oc=5)
+
+---
+
+### [Study finds exercise lowers atrial fibrillation time - The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEUzQ2FIVm5WZVJmMzNCa1dNY2tHeXRnRy1mSEt5QURSaktnTlJmMzFRMlQ2Q2FuOGUxVjVXYnFDWVdvc1BGUC0tMHh2bWdKRkg3amZxdko5QnEyMFdjYzdPMFd4dVBtUE42RkVhTS1KMVhpUUs2SlViVmFXOWhTd24yZTNUcE95QmJXV2dlVzVfdURwaGJVR1dfbjJWa084UUtTSmxjOFIweUtzZllxbVJPdzF3MmxVRUhWbWpn?oc=5)
-
----
-
-### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
----
-
-### [Protocol Sets Out Rodent Review of Acupuncture for Post-Stroke Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVBVWGhfdWhyOUZMeWRueHJRTVFGdmhPb2l2MUY3cG5rREpIbzZlS2xUenBqT3U1YWtWLW1BZ2FWZUV5SC1LVUEwQ2ZXWlVwUjZidWIzQ1pxUWFUVVFvWFdwTTYzS1NJUFFwNHc3T2hPQWgwb2RVbGhUdDBPUVpqQzBGZEVhX01RYzI3Qm9MSHo2VGd6b0EzVjdXTjZhaTg?oc=5)
-
----
-
-### [Infected Wisdom Tooth Caused Five Cranial-Nerve Paralysis and Threatened Her Cornea - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
-
-2026-12-23 <span class="news-indication-tag">paralysis</span>
-
-<span class="news-basis">Link: “paralysis” → predicted indication “stroke disorder” (L3)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMTJHeGlqMGZnWHJKVWpCcURVaFBJbWdXMUU1OVp6eXYxUnd3UEdGYmpkckhRZFZSUlpiNFhJMGpYdUVoZ2JVYVpvZ2tua1RPQnhsTUp2dEZleEJvVEQxTThQYUh4TmY2aG93V2xYa0VYdzJtZXg2Ulh1Q1RyYk1EV29OTFBLcG0wOURz?oc=5)
 
 ---
 

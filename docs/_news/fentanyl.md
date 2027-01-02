@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [FDA authorizes 2 tests to screen urine for xylazine - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQelZrNlA5V3pDMkQ1WUlQbExwWDU4cjdlelo3QVY4TGw3OHVlYTROZnVyR2VVWWhJNF9UaGt0UzZKTkYxTDhQZDdPcjB3MDF0Y1hUUnVYazhUMG5kaUZyN1N5MjMtZE13UURyUXFnRnFoR3dKVFlvOTZYMVk1amNaaEVyWUlIUEU?oc=5)
 
@@ -143,16 +143,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZ
 <span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMnVJRmt4VkJNUXEwZlA2WHFmSlJMdm9MZ1lLZUhKaGphbHhYeVpyUFB0TEstYm5haEwxMUIxUkNWVEdwaDZNWEg0bmJvNmQzT0tuLWVic19hX0hvY2QxdVFYMlNaMEJHQXRwbzhtLW1aVE9LWWhVb3N1SlVESlFkMnR3bnpmeFZyQS1tdkNQYVNkMi1pYUl1ZVpPMEFzOE5vOGgtcmNNWXBjNXZSYVlwbzIwNW1ER29h?oc=5)
-
----
-
-### [Ryan De Nino Died From Cocaine and Fentanyl Effects](https://news.google.com/rss/articles/CBMibEFVX3lxTE53OEhvdEo0LW9aeWpCNmFGbnVfZENhM2lfTGpQbVVEWTRwbU1yTzRILW11WEgyQXl1aG1wRE4yWmtRcHBsUm9KeUM5YXhHR0xWR2lPUVJUdkFQVndpdEh5cUgzN3FSa2xMR1hiNQ?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Fentanyl</span>
-
-<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMibEFVX3lxTE53OEhvdEo0LW9aeWpCNmFGbnVfZENhM2lfTGpQbVVEWTRwbU1yTzRILW11WEgyQXl1aG1wRE4yWmtRcHBsUm9KeUM5YXhHR0xWR2lPUVJUdkFQVndpdEh5cUgzN3FSa2xMR1hiNQ?oc=5)
 
 ---
 

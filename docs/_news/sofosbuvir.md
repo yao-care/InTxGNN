@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
 
 ### [Knowledge Nugget | What is Monkey fever? The tick-borne infection raising concern in Karnataka - The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFFlLS1iNHc3eks0VThpZUxIa2gzN0c5VDNQeHFrZzZyVWF6NTlEYWtJZU4waUdZNldYMXY1MlFSM0ZING4zaUYyZjV1WGhlN3A5R1BtbjByYWtrNTN6WTdMMmRBc2R2VlFoRTJrMVNjYk5PY1ZqUDFiTDllM2pfc0YtbWFFekJ1VEdCTDNOOU43alJNaEE2TlBMNVVycFBVVkk4U3o4dGhwdWIyZWZPWm4ybjdKUVpOLXJiRFdUUmlpcEZSekRIbzlab9IB0gFBVV95cUxQeDBNb3d0S2JKamlDcnhoT09McjN5azFUd1hHVkFTZlNsalRONmNfeDJrbjVBM1lzWldOclZVLUxVRkJucl9EVVZtc1IxVmg1STc4aXVMLUJKOHBaV28wdnpzak43RGFZVktDcnU0dXpJRzdjU0w0UEI5bEk5WHF5cklXcHRFenJmSjlVQTRnVWNBdFhibnhmMVJQaUFDemRoaUNKRGNIUEFuVHN0cDZjQWpSQTJ1YmRDS1RGM2RHM2xVMExZS3FuWlpfcjFMV1dFRUE?oc=5)
 
@@ -59,6 +59,16 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Rahnuma Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXAzRmRIX1dYZTk4c1Yxam12aklTOFZwLWNsTXBKOWh6NXJVS2tyOTFxTE5QZkk4TmhBTjU0NGJzSUlCLWxZOS1wMm9pejFIall0TlBOcGZRWW1Da25lOWdoMGp5TmlBU094QVpuXy1LNDl3MFFwblBnOGh2X1drd1FHRFJELWNBYzhCSU9KZ29NOF9Mak9UTWdLOEppQTRTNF9LSjI1NkRzWDJ1ODh4bE8wMjI?oc=5)
+
+---
+
+### [Monkey fever in Karnataka: Beyond reactive measures - Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2wxVl9iOEhiaThQS2J6Q1Q4THhsSk9EV2VMX3VyR21lekxRdGc1LUl6N2JncTA1eEg0S0ZqbEpjT0h2VzVEVDBXazFid01uZEo0RDFzYUxjRk9jQ2luYUxsWldLYk5xWDJHRHY0UzNOT19nR3hkakVJZERmenVpNUh0NkQ4ZWNCbTdZbVdCakUyc190T2RDUHU2QjhDZjh2ZHZ2SUlhb0c?oc=5)
 
 ---
 
@@ -82,6 +92,16 @@ Source: [coastaldigest.com](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 
 ---
 
+### [Minister visits monkey fever patients in Shivamogga, orders protection for plantation workers - The Meghalayan Express](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGFHQjNvSHFNSUMwYlNYY3JSQmJ0eW5lTEVNc3RmNksxTWVMUjNPTlZyUUxQSEJ1NFJSWU42ODB3X3ZhMDJUeUxoX2UtZkdMTEJYMGgyR3pweWxBTlpMMndoaGtYeV95bTF0YU81Nmw3eEppQkJoYV9DcW90UXdOUERjdF81QmNnNEduaWluY3o2bG1WS3JFSFFpSXJ2QzNvSDhTUmRHeEZfcm1FaGhsZ1JLOWhhWk03aWs5RVkxNmkzLVk0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Meghalayan Express](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGFHQjNvSHFNSUMwYlNYY3JSQmJ0eW5lTEVNc3RmNksxTWVMUjNPTlZyUUxQSEJ1NFJSWU42ODB3X3ZhMDJUeUxoX2UtZkdMTEJYMGgyR3pweWxBTlpMMndoaGtYeV95bTF0YU81Nmw3eEppQkJoYV9DcW90UXdOUERjdF81QmNnNEduaWluY3o2bG1WS3JFSFFpSXJ2QzNvSDhTUmRHeEZfcm1FaGhsZ1JLOWhhWk03aWs5RVkxNmkzLVk0?oc=5)
+
+---
+
 ### [Monkey Fever: Khader Makes Mestris Responsible For Workers; Free Tick Oil - The Bengaluru Live](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0xjXzk5b2RPRlR3SlU2VlFQTG9BRWs0V05fUndieUpRRExtQmVCYlV5RkN6UDlRbWJtSjVWNklDV3FiTWFFSFdJXzEtLWUwZ2JfaXRObHZVMHRXSHlaRVItbmRtdFNDUkEtOXJPUVByZGpyeW1nMEF1NXhzNTAyRUNZNGxHMmo0OUJUUWlFakI3V2R3YzVYZ3NoTXpoYU5yTGVtdDhrblBSYm9RRThyRTN1SDBsX2gwWEhJc0dRT2EyQ0w1N1o3WjJmSjlFai1YbmZWM3lNQ2Q2WTg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">monkey fever</span>
@@ -89,6 +109,16 @@ Source: [coastaldigest.com](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [The Bengaluru Live](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0xjXzk5b2RPRlR3SlU2VlFQTG9BRWs0V05fUndieUpRRExtQmVCYlV5RkN6UDlRbWJtSjVWNklDV3FiTWFFSFdJXzEtLWUwZ2JfaXRObHZVMHRXSHlaRVItbmRtdFNDUkEtOXJPUVByZGpyeW1nMEF1NXhzNTAyRUNZNGxHMmo0OUJUUWlFakI3V2R3YzVYZ3NoTXpoYU5yTGVtdDhrblBSYm9RRThyRTN1SDBsX2gwWEhJc0dRT2EyQ0w1N1o3WjJmSjlFai1YbmZWM3lNQ2Q2WTg?oc=5)
+
+---
+
+### [Health Minister UT Khader confirms 'monkey fever' death in Karnataka's Thirthahalli - Deccan Herald](https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVlQZTc1RExLYVg3c1I0bzlBaHl1bnhnSGtZTUcwV3F6SUcwU0FHOS1sM3JGUDVYeTV5R1VnWTFERXZ2RkE0a1EybDB5M2toMkQ1a29UcGE4eWJYcFh1RFI4TkpBN3JCWlVrTnQ2bHZiVk5oQ0g0VHV0MDNDWmJOb0JGc2FZOWNINk5heVB4NWZfaEJ2UElHSnZPSkxyY19ZMWE3ZmRrUmdsLVdUUXFNdnFLN0E2U2E1cDJkaGNJQV9QMjVhalFzejh5Y0U3dw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVlQZTc1RExLYVg3c1I0bzlBaHl1bnhnSGtZTUcwV3F6SUcwU0FHOS1sM3JGUDVYeTV5R1VnWTFERXZ2RkE0a1EybDB5M2toMkQ1a29UcGE4eWJYcFh1RFI4TkpBN3JCWlVrTnQ2bHZiVk5oQ0g0VHV0MDNDWmJOb0JGc2FZOWNINk5heVB4NWZfaEJ2UElHSnZPSkxyY19ZMWE3ZmRrUmdsLVdUUXFNdnFLN0E2U2E1cDJkaGNJQV9QMjVhalFzejh5Y0U3dw?oc=5)
 
 ---
 

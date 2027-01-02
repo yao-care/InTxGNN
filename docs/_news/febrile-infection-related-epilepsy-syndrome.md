@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 50 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 45 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>45 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (50)
+## Related News (45)
 
 ### [Khandre fires back at Chouhan over K’taka’s VB-G RAM G-fund utilisation - The Hans India](https://news.google.com/rss/articles/CBMixwFBVV95cUxORjRpMnlBTW9UNllxdmRERjBBWHRuQjNrM1FXN3V2NWtMMkdTVS1obDViMVAzMmM3alhHMkJwN2pkYThYZmw5M1lIUWZZU3dQRnJJcVVLazFMMzRVNV9IX1JXRWJ4SmR4Nk9IMkwxR1FMdngyR3pUMDd2aDNZYzRuWjlvU0pvTXZmQVo3ZHVvcEI2QnllZ2liNmR2LUlYc0wxT0N1QWZwOFJSYklYVEE0bG5kVGNmSWYteXVyWVNxazJYUGdkUENR0gHMAUFVX3lxTE02RDRHYjN6bDVMVUJpVU1ZenpqM3VBY05OQ3FTNEMyakxzczlsOVV2NWEyQndhWmpVdDJjZUxMUFlZcFN5RVdCbWtjMW9BbVNZdFN2c0VsTHJVd2JuOTRhbW80bzd2eC1OZk5BbGF6RERsT0FDbDIzR1dhOTl2b1R3bFVDQmpuTHRHV2xrdHVUUDM2dHNqbUx5dHBBT21kQlo1UnFlLXNzbTVGNHgteGRwRjNpa1RSTV81dmxIWlhWLWMwTGJpTGVWVmc0RQ?oc=5)
 
@@ -389,46 +389,6 @@ Source: [cricket.com.au](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcF
 2026-12-03
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa25yTUpPWlhkc1RZeFo2aENzb3RUc2tmSklmbnRRUkpEN1NLOHRNVXZvQWREcUcyN2k0WFVRYXBCcEtqUGNlZWhHMjFzU2NDZ1l3QXZQWERIekhmYWd6eUVENnVhWTBCdVVsblFoZnhSNk5Jc2tZcVZwdllJMm1ST0x4MktRNlZBakpjUTVKWlBWQS1nZFZXbmV3dEVVQ1JFMHpUcDBBZ2Y1Q21TM0N3M2lnel9iTlB1RTZtQ1E0ZVZ4dHdRczBOQTNqU0x3SzRielRCNVd1RXo4dHZRV2JHNmRLNA?oc=5)
-
----
-
-### [Mt. Pulag enforces cooking ban to prevent forest fires - Philippine News Agency](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUtmTjhyVndjZzA0YUlBWHd0b0MybzJCUUdoVE53SUxPVFp5MWZBQmo3U21zWmdUWVY0ZnZTYlRneGVoSVhwWmtDeWR6UXYxb2RHeFYzd2w2RUtScmpRclR0bzd0dnVIZkc4RWJXTkJxamtycU9mRmhxTEV5OGJTeEtFcUlQUHBhTmQ1dg?oc=5)
-
-2026-12-03
-
-Source: [Philippine News Agency](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUtmTjhyVndjZzA0YUlBWHd0b0MybzJCUUdoVE53SUxPVFp5MWZBQmo3U21zWmdUWVY0ZnZTYlRneGVoSVhwWmtDeWR6UXYxb2RHeFYzd2w2RUtScmpRclR0bzd0dnVIZkc4RWJXTkJxamtycU9mRmhxTEV5OGJTeEtFcUlQUHBhTmQ1dg?oc=5)
-
----
-
-### [Brandon Thomas-Asante brace fires Coventry to crucial win over Ipswich - Nagaland Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOalVSeUV4aVA3QS1WVm1IczdCUjJzUWNTWEw1UnE2WTdZU09WaG04b1VIX0JUdm43T2lmX0U2NmJtcDNNVE9ZZGRhQl9oNWxRLXpnOVhpODZCX0QwbXdjWVJDTW1ncWl3VXBNdlBKZm0wNGVFYUF1cTRBV2tKVzlQTFFzWHhUS1ZOUEZfSHlIZlo0UHk0N1dvRUJVSDU?oc=5)
-
-2026-12-03
-
-Source: [Nagaland Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOalVSeUV4aVA3QS1WVm1IczdCUjJzUWNTWEw1UnE2WTdZU09WaG04b1VIX0JUdm43T2lmX0U2NmJtcDNNVE9ZZGRhQl9oNWxRLXpnOVhpODZCX0QwbXdjWVJDTW1ncWl3VXBNdlBKZm0wNGVFYUF1cTRBV2tKVzlQTFFzWHhUS1ZOUEZfSHlIZlo0UHk0N1dvRUJVSDU?oc=5)
-
----
-
-### [Video: NBC Nightly News Reports on CAIR's Announcement of $20K Reward for Info on Texas Mosque Fires](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUZMYmtRT2xiOEpBNWlPVDB2UjluejJ6SEtaRFpia2ZjeTRXcUdLSDAzMVBseDFsbXpjd0VjUVNENDBKOXI5d0RkUzg0R2JsSldXSzQwN29yc1o4bzRKclU5eERvRUtsWWtqRGxPM09uQzd5cHR5ZGpzcVZGODF5Ti1qWHNCMW5uLW9NX2w2dEZNMXptREdKYkR0anFGNjMzVnczOHRmYnRIdzVqXzhXRm9BMVBXOEVtRmRqb3lzQndOaEhLbXM0MFRBTW5fMTQ?oc=5)
-
-2026-12-03
-
-Source: [CAIR](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUZMYmtRT2xiOEpBNWlPVDB2UjluejJ6SEtaRFpia2ZjeTRXcUdLSDAzMVBseDFsbXpjd0VjUVNENDBKOXI5d0RkUzg0R2JsSldXSzQwN29yc1o4bzRKclU5eERvRUtsWWtqRGxPM09uQzd5cHR5ZGpzcVZGODF5Ti1qWHNCMW5uLW9NX2w2dEZNMXptREdKYkR0anFGNjMzVnczOHRmYnRIdzVqXzhXRm9BMVBXOEVtRmRqb3lzQndOaEhLbXM0MFRBTW5fMTQ?oc=5)
-
----
-
-### [CBS Evening News Reports on Fires at Texas Mosques (Video)](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlvQVpOTlN3elVxaEJwT0lyNTlXRVpJRjA5dkFzSy11aVlKb3RvX2Y0MGxsa05uMHRQSzNZSVJQVHZrRHlCM2lsTWxqUG1ySVlNRk54YmdkdHg0RzdiS25RVWFyeUx0NnNoN25KX0hCNHAtcVl5SFZkcDUtQTdaN0hfcy1USEFKMVVXUG9IaGNrVlQ4dHRqQXVDUFl5eU0?oc=5)
-
-2026-12-03
-
-Source: [CAIR](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzlvQVpOTlN3elVxaEJwT0lyNTlXRVpJRjA5dkFzSy11aVlKb3RvX2Y0MGxsa05uMHRQSzNZSVJQVHZrRHlCM2lsTWxqUG1ySVlNRk54YmdkdHg0RzdiS25RVWFyeUx0NnNoN25KX0hCNHAtcVl5SFZkcDUtQTdaN0hfcy1USEFKMVVXUG9IaGNrVlQ4dHRqQXVDUFl5eU0?oc=5)
-
----
-
-### ["Islamophobia has no place in Texas": State Rep. Lalani condemns mosque fires](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0lTR2FLeVMzdG9Qb1dPNUNuSU1lWmlNVG1CV2g5Rmp4X3l5M2VOWEMzeExpS1ZhTklwWXlLdHlEWjJ6dGM3SDcwakRHdndONEd2RVM0bnFsU1JJcmNmTlZZTFIyZFVnRVFBaTVxRG9qMXF4dEZSd3NjdjB4cjFxUEFpalZfWWxUZ0gwSDF6aXJ4UUE5N2lkSWdYWUIwQVE1aEtB?oc=5)
-
-2026-12-03
-
-Source: [KFDM](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0lTR2FLeVMzdG9Qb1dPNUNuSU1lWmlNVG1CV2g5Rmp4X3l5M2VOWEMzeExpS1ZhTklwWXlLdHlEWjJ6dGM3SDcwakRHdndONEd2RVM0bnFsU1JJcmNmTlZZTFIyZFVnRVFBaTVxRG9qMXF4dEZSd3NjdjB4cjFxUEFpalZfWWxUZ0gwSDF6aXJ4UUE5N2lkSWdYWUIwQVE1aEtB?oc=5)
 
 ---
 

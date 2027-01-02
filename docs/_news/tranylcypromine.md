@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tranylcypromine. 7 predicted indications."
 permalink: /news/tranylcypromine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Tranylcypromine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 </div>
 
 ## Related News (50)
+
+### [For the first time, scientists pinpoint two types of brain cells linked to depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Sonic Perspectives](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZUZMem40MnpTbUt6bFdiX0ZROFU2V3FtOGNpMTBkNUtvYWRHMm1SUDBTTXY5Uk5BQ1pXSDM0dlk3ekozLVM4Nmw3NURqaWVYSXBRLWNzSnEwNFFYc0FpN1drSThpNUgtSzhESE0tZHd4QlBQdXFkQzNCVmUyeDRfZnhheEVCM2Q1ZWY1MUVaU21NOTZtV29RM2RoYVl3aVlqMHp5dnBCN01IZXRFVnhoX1RISDFDQlJnV0pFc1FfZnVuWTU5?oc=5)
-
----
-
-### [Young Koreans Grapple With 'AI Depression' Amid Rapid Tech Change](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFxUmg1RlhEbWVfRnhzeEYxYThZMW9YdjBCWnlPdExlSUhnckVLOFFkMzgxc1VpZXczcDZPN1dpbGtEbW5tQ25JdmNLaFVnZEQ1TGN3ZG5aRV9FQ3BUNk40Zll6MHlPOGxJYkJnYzA2WHRfYl9EaDZUWHZSN0dGbHJ5bXNHeGhl?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTFxUmg1RlhEbWVfRnhzeEYxYThZMW9YdjBCWnlPdExlSUhnckVLOFFkMzgxc1VpZXczcDZPN1dpbGtEbW5tQ25JdmNLaFVnZEQ1TGN3ZG5aRV9FQ3BUNk40Zll6MHlPOGxJYkJnYzA2WHRfYl9EaDZUWHZSN0dGbHJ5bXNHeGhl?oc=5)
 
 ---
 

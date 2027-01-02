@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Milrinone. 9 predicted indications."
 permalink: /news/milrinone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Milrinone News
@@ -45,7 +45,7 @@ This page combines the AI-predicted indications for Milrinone with the latest he
 
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
-2027-01-01 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
+2027-01-01 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “acute pulmonary heart disease” (L1)</span>
 
@@ -190,6 +190,16 @@ Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Indian Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEdxOGV1RlFIQ2dyMU4xS2ZNX0JCVk5rdkFucUpYMFBZbHoyYnlNbk4xR1VaQTB0MDJybEZfT2pPMWJYMm9JX0hCdEVnRWJHQk1MYk12UVpOYWtqMDRFc1hYZk90Z3UwZnVkbXA5czdtNDNfdXRLUFMxOTV5XzB3OXVYTGRGRW5yLWtUNWZKUlU1dmtGd1lOQU5PTdIBogFBVV95cUxQMXRCbkZyZWgtc290S2pMbDhhNmk2cWNrTTJaTVE2cm9OU1BTdm5wS2pwMzVMTThfcWFiYUhBY3ZmRThhVDZoWFN1TDFDcDI1cWh4ZDFYX185XzNTcUtxempxQUdlWnhZdDdtOHVvRU1sVlNpLW5sclVQNVhiblpLdmVUSTNTWDZFMkplODBZWW9FaTdINXloc0hybm8yU2pVMHc?oc=5)
+
+---
+
+### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “acute pulmonary heart disease” (L1)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
-
----
-
-### [4 predictions for women’s heart care in 2027, per 1 Mass General Brigham’s leader - Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">fits</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “acute pulmonary heart disease” (L1)</span>
-
-Source: [Becker's Cardiology](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMm1QeDAxaG1kb0xna0NVQktqd2hhT1BJUUNsSEJ1YWlEajJONU1oMUF3Q3JraUo0ZkxDQUtrelZyTll2aDFRdGV3RmZkU29JYmQ3QVFvbnFGOXFJQnBmcVR6czQ4blRKMXNJYWNUVFdPRUluZ0cxc1FDN0RCV3kwZGM5SVEtc1hRY2NNbVZ1LXZQQ1dEbW5faDJIUmhabkQ5a1ZGT1B4WnRxMEJNbl9kSk1DemMySnhpNDZmb3k0VVgxUUVLR3c?oc=5)
 
 ---
 

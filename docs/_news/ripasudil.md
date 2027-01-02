@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ripasudil. 8 predicted indications."
 permalink: /news/ripasudil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ripasudil News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Ripasudil with the latest he
 </div>
 
 ## Related News (50)
+
+### [FLI1 Variant Linked to Thrombocytopenia in a Child’s Case Report](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHdUZlplNEhMbVRvNXVhZHdhSXhfVDMwY2ZmYWZqV1o0M0FqX3lGYU9sNVlMTGNDQ3pTNFJhQ1NQTjlRX0JLc2ZWMHdCLXJGRHd3NGhCSmNDS1U1bC1wQ0o5TzlyN293SkNaRFdFVUtubUx6MzRVR1pNOTAzU1g1eDFHLUJLMUliUE5DUU5OQnVSdw?oc=5)
+
+---
 
 ### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
----
-
-### [Novartis' ianalumab flunks immune thrombocytopenia trial](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTh2ZFgwNE41bkNXLTVLZERlRXhMZVY4eFdqbkQ5ZW5nOVd6SEZESDAxdTBTeXktQ1dyV1V2ZjNNQTVscFlBamdzV1Y2b2lJeXNmVGk0NGlMRTVrMnFTN0JqUGszU3QtemIwaFYySE1ialUyczlUajNDVEFfUWNXeEt2VzZ1NldCYXc3TUZ3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">thrombocytopenia</span>
-
-<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
-
-Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTh2ZFgwNE41bkNXLTVLZERlRXhMZVY4eFdqbkQ5ZW5nOVd6SEZESDAxdTBTeXktQ1dyV1V2ZjNNQTVscFlBamdzV1Y2b2lJeXNmVGk0NGlMRTVrMnFTN0JqUGszU3QtemIwaFYySE1ialUyczlUajNDVEFfUWNXeEt2VzZ1NldCYXc3TUZ3?oc=5)
 
 ---
 

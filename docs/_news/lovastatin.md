@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lovastatin. 1 predicted indications."
 permalink: /news/lovastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lovastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lovastatin?">
-<strong>Lovastatin</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
+<strong>Lovastatin</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lovastatin with the latest h
 <p><a href="{{ '/drugs/lovastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Neuroprotective Efficacy of Astaxanthin Against Cerebellar Damage Associated With Triton WR-1339-Induced Hyperlipidemia in Albino Rats](https://news.google.com/rss/articles/CBMigwJBVV95cUxNNUgyNUdjMnAzSWpDRENHS2JVVTRQTlZnX2loN0dyVFp4Q19Tb0JvOXlrQzRiTFVtWGJYMDRCNDM5WHVkZWFEVVBHUHFNWjRRTC10NW02QzM3N2RTcWlvbnZKaEs1VkVhQWRUZHhDeFFUTnBUVGc1TmFfR1pJRmpjRzFacE9iQXNNQ2ZHRmZUMHVBMUk3VzBjdjNGRTd6dUZOZ1RxdlBiUVhPZXIwYVhWb0t4ZWFMRExWVU5tTVBmb0VpOU1tampLTjZjeEtFd21lMUdick5tNVdobXNzbGVlSlFUOW9WUThoc1lUR3NVdm52d29sa3dwcmdxUVZQaW1uNHFn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hyperlipidemia</span>
+
+<span class="news-basis">Link: “hyperlipidemia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxNNUgyNUdjMnAzSWpDRENHS2JVVTRQTlZnX2loN0dyVFp4Q19Tb0JvOXlrQzRiTFVtWGJYMDRCNDM5WHVkZWFEVVBHUHFNWjRRTC10NW02QzM3N2RTcWlvbnZKaEs1VkVhQWRUZHhDeFFUTnBUVGc1TmFfR1pJRmpjRzFacE9iQXNNQ2ZHRmZUMHVBMUk3VzBjdjNGRTd6dUZOZ1RxdlBiUVhPZXIwYVhWb0t4ZWFMRExWVU5tTVBmb0VpOU1tampLTjZjeEtFd21lMUdick5tNVdobXNzbGVlSlFUOW9WUThoc1lUR3NVdm52d29sa3dwcmdxUVZQaW1uNHFn?oc=5)
+
+---
 
 ### [Healthy lifestyle but worrying LDL? Cardiac surgeon explains 6 reasons why - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTlU0SWRjZWFaMnhReTVLRjliekpSZjVYclRFNDJpeGppQVYtejV0NFhxU011djEweEk4RklEZVpDTDNjUEc2bmNKUXRzX1BtR0NhOW80QVltZnRUMUltQmtxMHFOb3JnWElDbzJ2UjhOdk0zeF9WRXBFUWFJeEFyQ2ZJN0xsbXYtWnk5Szc2RldDYl9tTTZ4UzNxM2tWbmNCWGxoakNTZG9haEdrVXYxeUROb2g1dmdBLVJlb2x0SXI1TklNLXBKTDhTVS1xM0lVQ0lFUC1iTDdGdw?oc=5)
 
@@ -45,13 +55,13 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cU
 
 ---
 
-### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
+### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
-2026-12-27 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-29 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">dyslipidemia</span>
 
-<span class="news-basis">Link: “high cholesterol” → original (approved) indication</span>
+<span class="news-basis">Link: “dyslipidemia” → original (approved) indication</span>
 
-Source: [The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 ---
 

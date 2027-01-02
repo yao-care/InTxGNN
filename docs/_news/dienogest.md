@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Early menopause: Why greater awareness, research and support are essential for women’s health - The Hans India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaTMxc08xTnFHSWhQY21TTm9YajBRMXptb0VjZW1aUWp0UWxzTDFIUkJ3WXZRcWlBODlrNXo5a2M0S2VKOXZ4dVhfY2YySjJVQVlfUExjUVVIdnZqeWJfczZ5WENENm9hbFZ1WWU5cFo3ZnlJQS00LUt2TXI2T2lhQlNsck55VmRpdFNEQnhfUkxKWnUxb0MyckxUQjVqdTFLMFdCWTBlcjNRQ1NmVi1LSzBBMndGa1dPdVB5MTgyUm53U3BEQzNGZHdjckFtV2JtZnBJS2FOQTVEQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaTMxc08xTnFHSWhQY21TTm9YajBRMXptb0VjZW1aUWp0UWxzTDFIUkJ3WXZRcWlBODlrNXo5a2M0S2VKOXZ4dVhfY2YySjJVQVlfUExjUVVIdnZqeWJfczZ5WENENm9hbFZ1WWU5cFo3ZnlJQS00LUt2TXI2T2lhQlNsck55VmRpdFNEQnhfUkxKWnUxb0MyckxUQjVqdTFLMFdCWTBlcjNRQ1NmVi1LSzBBMndGa1dPdVB5MTgyUm53U3BEQzNGZHdjckFtV2JtZnBJS2FOQTVEQQ?oc=5)
+
+---
 
 ### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
 

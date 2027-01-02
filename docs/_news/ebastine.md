@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ebastine. 2 predicted indications."
 permalink: /news/ebastine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Ebastine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Ebastine?">
-<strong>Ebastine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Ebastine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Ebastine with the latest hea
 <p><a href="{{ '/drugs/ebastine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Personalised Diagnosis of Coronary Artery Disease: CCTA from the Physician's Perspective - Medical Dialogues](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFV3dmt4a1JyRnN6dnVEZTkwNGw4MF9hYXpsZjFhQkhZdk1SYXJNa0lqTG1EZTN6M3ZBX2RieGtBRldpd3Z4djlvOU5WSTU3WGdwai03S2NoeVBodmVZaGVFRWlEUTRXajVPM0pPZmUtTEtuZnl2bDJEYUwtS2tOQmlyVnJncFJpZXhqZXpFQjlXcVZpYWM4WS16bllEaDlIYnZpYm1JdzF4VmlyYlF3TDZRWEI5bWVoZ09YaDYtb203cXpXT2hYSEFvVUNVdzYwTzVSU1pZLU9qVWpCVGI2ODJkb9IB6AFBVV95cUxNU2J5Wk5nLVJ2bFExZ2JoV1hpdGdORHp1elZOcFpQOVNhRWl5d0I3ZUxWa1J0ZEtOYU1Pa2JwT3ZCVTFmZmJMemczaEZwQ3RteThqOHJyU3VkRlZiQUZlUGVqbmhSXzRvYjF6YWNLQ1NURl9rNVhhejZBVzlBbVRTdVJzcUx0VzZJaS1qVzNqUzZjbXdmMG5CcW5RcUtPTElsdFlORE5pb1lfSkh6UzF4Q2RpY1hWUERTa3BaYmVtci1MX3ViRVBMenZ1T3M2TGg3cmFwWXNmNGFNRlZJNThWLUdfQjdCaFhE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFV3dmt4a1JyRnN6dnVEZTkwNGw4MF9hYXpsZjFhQkhZdk1SYXJNa0lqTG1EZTN6M3ZBX2RieGtBRldpd3Z4djlvOU5WSTU3WGdwai03S2NoeVBodmVZaGVFRWlEUTRXajVPM0pPZmUtTEtuZnl2bDJEYUwtS2tOQmlyVnJncFJpZXhqZXpFQjlXcVZpYWM4WS16bllEaDlIYnZpYm1JdzF4VmlyYlF3TDZRWEI5bWVoZ09YaDYtb203cXpXT2hYSEFvVUNVdzYwTzVSU1pZLU9qVWpCVGI2ODJkb9IB6AFBVV95cUxNU2J5Wk5nLVJ2bFExZ2JoV1hpdGdORHp1elZOcFpQOVNhRWl5d0I3ZUxWa1J0ZEtOYU1Pa2JwT3ZCVTFmZmJMemczaEZwQ3RteThqOHJyU3VkRlZiQUZlUGVqbmhSXzRvYjF6YWNLQ1NURl9rNVhhejZBVzlBbVRTdVJzcUx0VzZJaS1qVzNqUzZjbXdmMG5CcW5RcUtPTElsdFlORE5pb1lfSkh6UzF4Q2RpY1hWUERTa3BaYmVtci1MX3ViRVBMenZ1T3M2TGg3cmFwWXNmNGFNRlZJNThWLUdfQjdCaFhE?oc=5)
+
+---
 
 ### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
 

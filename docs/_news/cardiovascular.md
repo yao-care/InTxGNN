@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart disease (cardiovascular). 50 articles, 1 related drugs."
 permalink: /news/cardiovascular/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # heart disease (cardiovascular) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart disease” and l
 2027-01-01
 
 Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
+### [Review Finds ECG Leads AI Cardiovascular Studies, Combined Tests Rare](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVhtdW55YlpnZXdUdEdFYXpmaTlXSF92eTZpaXBzU2dNbGN6akRISHM5WVNzX1FwRWRLb3dlcmxDdjA0ZXgwdkk0STlRaUdRNTRWdUF5d1QzOVFubXhrREthdGlQX2gxVjFhVDg0TlVDUElndVl2VjdZSUNaRzdvRkYwbTBvc1hLMHBONkFVb0o0QzM3S1M4dw?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVhtdW55YlpnZXdUdEdFYXpmaTlXSF92eTZpaXBzU2dNbGN6akRISHM5WVNzX1FwRWRLb3dlcmxDdjA0ZXgwdkk0STlRaUdRNTRWdUF5d1QzOVFubXhrREthdGlQX2gxVjFhVDg0TlVDUElndVl2VjdZSUNaRzdvRkYwbTBvc1hLMHBONkFVb0o0QzM3S1M4dw?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 2026-12-23
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
-
----
-
-### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
-
-2026-12-23
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
 
 ---
 

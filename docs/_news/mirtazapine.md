@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mirtazapine. 3 predicted indications."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Mirtazapine News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Mirtazapine with the latest 
 </div>
 
 ## Related News (50)
+
+### [For the first time, scientists pinpoint two types of brain cells linked to depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -524,16 +534,6 @@ Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBV
 <span class="news-basis">Link: “sadness” → original (approved) indication</span>
 
 Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
----
-
-### [Nebraska Sadness Levels Rebound From 2020 Peak](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sadness</span>
-
-<span class="news-basis">Link: “sadness” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WWFNiWHUxR3lvTU92bUZLa3Rxc25zUHk0aG5sdENlbVk4OWU1SDYyTEtSOWFfS2dkU2sydHJmdWNKanpMSHJEWDN6QkpqanVwcUJ4VGpXdG1RM1F5OVJLM3NHYTB2UFAyQkxCU3JKbEY0TkhKa1NqQXdtelhqVTY4ZU9zWUwwYkNEMUVB?oc=5)
 
 ---
 

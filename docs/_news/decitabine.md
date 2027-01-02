@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Decitabine. 1 predicted indications."
 permalink: /news/decitabine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Decitabine News
@@ -34,6 +34,96 @@ This page combines the AI-predicted indications for Decitabine with the latest h
 </div>
 
 ## Related News (50)
+
+### [“Had Both Breasts Removed to Prevent Breast Cancer”; Famous Singer: “Battled Leukemia as a Teenager”](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTZKY2x2QVdrRWg3bU1GV18yTk9aU0IxMjhSeVNWaUMzM3dIa2FxNGJ3UGtsTEZENTl5VWNHNlJfYTRFaU9WNUJ2S0x3ajFxM2lzRmROZGxId1ZZYVRjeGdoTWl5WkI3YVZhY0xPVlBSbVR1NnotQnl0NTdNVWhIQ3UtYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">breast cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTZKY2x2QVdrRWg3bU1GV18yTk9aU0IxMjhSeVNWaUMzM3dIa2FxNGJ3UGtsTEZENTl5VWNHNlJfYTRFaU9WNUJ2S0x3ajFxM2lzRmROZGxId1ZZYVRjeGdoTWl5WkI3YVZhY0xPVlBSbVR1NnotQnl0NTdNVWhIQ3UtYw?oc=5)
+
+---
+
+### [Enliven (NASDAQ:ELVN) Doses Its First Phase Three Patient in a Leukemia Study Race - Kalkine Media](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWllPVDVDc2M1MDZTNUpIbzd4eWFrSF9IX0tmMXFIVDdlU1VjOHlIUWVUUkRRa0V2bHZOODlNaDJjMEhPUnFGYkFDYUM1TkktMEtUanNMZ0VXaFVnXzZUZ2lKdTVHblVFa2ZpdWROQ2dJWmJuWTU3dkgzUmEyUFBQdGpETHRHSjVkdHZWMHhxUHNwdEZteWtaLUstTk9vWTZ5V09ubVVtMjhmeThSVzk2S2U2LXFwa05UQmVCaFZ3VkMwS2s?oc=5)
+
+2027-01-01 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWllPVDVDc2M1MDZTNUpIbzd4eWFrSF9IX0tmMXFIVDdlU1VjOHlIUWVUUkRRa0V2bHZOODlNaDJjMEhPUnFGYkFDYUM1TkktMEtUanNMZ0VXaFVnXzZUZ2lKdTVHblVFa2ZpdWROQ2dJWmJuWTU3dkgzUmEyUFBQdGpETHRHSjVkdHZWMHhxUHNwdEZteWtaLUstTk9vWTZ5V09ubVVtMjhmeThSVzk2S2U2LXFwa05UQmVCaFZ3VkMwS2s?oc=5)
+
+---
+
+### [SLS Stock Extends Rally Overnight: CEO Says ‘Bullish’ Leukemia Data Could Drive NCCN Recognition For GPS](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3FnT2FYX2FnMU5HR2I5TWJuWUZjaHY3aFJCZHY5TVlmd1d6LUxCX3dUcFppV3FpOTRyelA4Ui1HUXRLUjE5R0JCanBjZlFVVnZ1LVByUVhFNmJHNXVYTEZrMlpXN19wQ1o5TnJBUW5jWjAzWXdRZ0E5bnNOUEJVWjVwdjFFNnlWbDBNMENBRFotaFlCZkdtV185UDNRQ2NfdFVybUIteDREMUJOZDh3amZDWUY?oc=5)
+
+2027-01-01 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3FnT2FYX2FnMU5HR2I5TWJuWUZjaHY3aFJCZHY5TVlmd1d6LUxCX3dUcFppV3FpOTRyelA4Ui1HUXRLUjE5R0JCanBjZlFVVnZ1LVByUVhFNmJHNXVYTEZrMlpXN19wQ1o5TnJBUW5jWjAzWXdRZ0E5bnNOUEJVWjVwdjFFNnlWbDBNMENBRFotaFlCZkdtV185UDNRQ2NfdFVybUIteDREMUJOZDh3amZDWUY?oc=5)
+
+---
+
+### [Top 5 Leukemia Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0FncmM3U21mTjZ5bExRSFl0U3ZFNGhWOElJT0s3eEJ2cW4yXzd1aFNrZ3FpUFVPOEZNV2h6bl8wZ0VpUWlxQURpbHgwcmUzaWhzNy04VXVDYTVPeWNWZTE3ZjJZeEhqU3BpMA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE04dFNHT0FncmM3U21mTjZ5bExRSFl0U3ZFNGhWOElJT0s3eEJ2cW4yXzd1aFNrZ3FpUFVPOEZNV2h6bl8wZ0VpUWlxQURpbHgwcmUzaWhzNy04VXVDYTVPeWNWZTE3ZjJZeEhqU3BpMA?oc=5)
+
+---
+
+### [Emily In Paris Star Ashley Park Was Diagnosed With Cancer At 15: What Is Acute Myeloid Leukaemia?](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">myeloid leukaemia</span>
+
+<span class="news-basis">Link: “myeloid leukaemia” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlZWVVU4WUNHeElTcng1dGdvMWh4bEc5VVhUaFk5dlByOWxiLTAyb0IxY29xX1NMUmszVDd6b0Q5d2UybVpEMWQ0YW0yS0hlRHNOZ0VtNFFEWDFMM3RBOU1tWUJ1NUZWMnpvYTZpMnJlOHlfQjlXWHg3ckctcmtNcy1pU3d0S1JPRmQ2eEdPVTFBell2U0o5UThXUVhINnd5bWZsYUU3YkdwN09CYjMxYUdILVA2RVhyS0xVdFlVOXBBZ1lGMzQwX3h2VTA?oc=5)
+
+---
+
+### [CD123-targeted antibodies in acute myeloid leukemia | Jankowska | Hematology in Clinical Practice - Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+2026-12-31 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1E5MlQ1bDc1cE03SXhkcTdqVTRMTV9Ecjd2Y1hjcGphTGo3NVBSM2JKWF9PcGJjWFBwS0tDVktScWZzQjdBV01OTmJ1X3I3QjBRNFY2a2RMdVIwWHZwdy12WHBnS0JYejVPOXljSGdoQWtfQUZzMkQ5bnAtQnlMYlBNS2drZEUy?oc=5)
+
+---
+
+### [South Korea to Cover Blood Cancer Drug Costing 25 Million Won a Month](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+---
+
+### [Enliven Therapeutics Says First Patient Dosed in Phase 3 Trial of Relcobatinib to Treat Myeloid Leukemia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+2026-12-30 <span class="news-indication-tag">myeloid leukemia</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → original (approved) indication</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBCcGYzRGxhak90OFQ2SDFxUUI0VXo2SGJOdzhuQjQzakZmZzJKVjdDVTdrMUtLbjlWTVlLY2tidGcyVmVLdGQ0ZU82UC13SXJrWlkzZE1NNDRPT1hQWDZ5Wmlkb3N0UmNwcHJxR0NKMEs1dDRjTjlIRmVRTndFTGp2cXpqMW5LLWtFa2hzU3RjYmdpWVhyTzRHOVdnTDhtRkkzLTdQbzN1bDhSMElpY0Jaa18xdUpvYVBESm1OT08yUndHa2V5XzVadVJ2YXpSWkhLWENFOHlnbjduTVlDTFZEcXh1T0VP?oc=5)
+
+---
+
+### [Enliven Therapeutics Stock Drops 7% as Leukemia Drug Maker Cools After Tripling in One Remarkable Year - International Business Times Australia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZi1TMEpyajIxZExYR2pZdDV3QXQxVzJEUjItUDlYbFpFakFfUnJOWkhDQlRGTmpqeGgzUjZYbWxTWXh6YkR1cUUwS3k5ZHdRTlBoWlVDNFp6bzE3UTZWMFI1Y0RER19aczM0cXFCaHp3N1RGRXFjSnBFTmlha05SMTZmenduaFNhU2hkUlk1WGk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZi1TMEpyajIxZExYR2pZdDV3QXQxVzJEUjItUDlYbFpFakFfUnJOWkhDQlRGTmpqeGgzUjZYbWxTWXh6YkR1cUUwS3k5ZHdRTlBoWlVDNFp6bzE3UTZWMFI1Y0RER19aczM0cXFCaHp3N1RGRXFjSnBFTmlha05SMTZmenduaFNhU2hkUlk1WGk?oc=5)
+
+---
 
 ### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
 
@@ -442,96 +532,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
----
-
-### [Agent Orange Exposure Linked to Parkinson Disease in US Veterans](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">parkinson disease</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wajl2VW9wNzRHR184ejY3bkZscExJbFhxQXhyY2NjRFhFa19hOXM1YmdHMk9RNlFCYTZrckxoaE90SXFvZWlDVTh1VWJHTng1RmJkZFo4RFZ6bHVONzNOOGNIcDNWZGZB?oc=5)
-
----
-
-### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
-
-2026-12-18 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
-
----
-
-### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
-
----
-
-### [Persistent joint pain: Beware of warning signs of acute leukemia.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">joint pain</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [The next frontier in blood cancer research is between hospital visits - Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Distilled Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXZHdURpbVBHSEE5MjRFNV9xSnhnSEFuQmpoMVpWdTUxdE8wa0dodWFUZmtJNHpPNXFlWld2SGpLaDN5MmFQLVBDbDE4X2x0YXhYTHFHM2JxaklnR2taX0ZoMmVYZlRmaVQ1NVJ3S01aRVZFcXJsS2ZaVWVKM1NOYU9tVjZ0ZGNDUG9YcXNLU01CdkprY3hUTzgxdkJEckdNM01XSFJocw?oc=5)
-
----
-
-### [Agent Orange linked to blood disorders in Vietnam veterans — News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFRBRzM1NFF0bGJDOFFFbDBXbFpxQ0VrYzI2SHUyazBuTU93NlU0TTFJa092azFsQ0RsU1dBUC1QTDZ0TWpSaW4tY3FZRVgydDU4bFQ1QU9RTDlQbHd6Sy1WM1JvcUNQOFhSbXUtRGhQMm0yNjZsU1Z5M0VQZEgzN2FrZEl2ZFR1ME1lWkJvbDBoeDJnb3hxWl9KMm1ianZvSURDZ3UxU2hhYmQxZkNoeVlkUHIzZzJxaXc?oc=5)
-
----
-
-### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
----
-
-### [Doctors Called a 2-Year-Old’s Swollen Mouth and Bruised Eyes an Allergic Reaction and Ordered No Blood Tests. Less Than a Week Later, Blood Work Found Leukemia](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6SkxZai1zWjNqVXlXNkZIdXB3b0c4bUE0czQ5MXdnWVVMaHZIOVQyeU1LNl9JbEZ2MHNzNlVGNTA0OFFmR3V5UDZZVElnNGtTTXFfUGRmakdHUWo5emItS2pEbGJxbzMyWlNpZGRPUnJuc3dQWlk?oc=5)
-
----
-
-### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">MGUS</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYUtwREtEMURybzJJTHlTell1d2tiVk0zNHZNbER0a2dZOG5nU3E2c0xHRU5COTZZdk85aWNJVlBldWhWb2dhcnVoOGRRODg2c3hPUEV2SS1acUxa?oc=5)
 
 ---
 

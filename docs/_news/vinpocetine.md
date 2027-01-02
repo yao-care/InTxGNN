@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vinpocetine. 7 predicted indications."
 permalink: /news/vinpocetine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Vinpocetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Vinpocetine?">
-<strong>Vinpocetine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Vinpocetine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vinpocetine with the latest 
 <p><a href="{{ '/drugs/vinpocetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Personalised Diagnosis of Coronary Artery Disease: CCTA from the Physician's Perspective - Medical Dialogues](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFV3dmt4a1JyRnN6dnVEZTkwNGw4MF9hYXpsZjFhQkhZdk1SYXJNa0lqTG1EZTN6M3ZBX2RieGtBRldpd3Z4djlvOU5WSTU3WGdwai03S2NoeVBodmVZaGVFRWlEUTRXajVPM0pPZmUtTEtuZnl2bDJEYUwtS2tOQmlyVnJncFJpZXhqZXpFQjlXcVZpYWM4WS16bllEaDlIYnZpYm1JdzF4VmlyYlF3TDZRWEI5bWVoZ09YaDYtb203cXpXT2hYSEFvVUNVdzYwTzVSU1pZLU9qVWpCVGI2ODJkb9IB6AFBVV95cUxNU2J5Wk5nLVJ2bFExZ2JoV1hpdGdORHp1elZOcFpQOVNhRWl5d0I3ZUxWa1J0ZEtOYU1Pa2JwT3ZCVTFmZmJMemczaEZwQ3RteThqOHJyU3VkRlZiQUZlUGVqbmhSXzRvYjF6YWNLQ1NURl9rNVhhejZBVzlBbVRTdVJzcUx0VzZJaS1qVzNqUzZjbXdmMG5CcW5RcUtPTElsdFlORE5pb1lfSkh6UzF4Q2RpY1hWUERTa3BaYmVtci1MX3ViRVBMenZ1T3M2TGg3cmFwWXNmNGFNRlZJNThWLUdfQjdCaFhE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">coronary artery disease</span>
+
+<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFV3dmt4a1JyRnN6dnVEZTkwNGw4MF9hYXpsZjFhQkhZdk1SYXJNa0lqTG1EZTN6M3ZBX2RieGtBRldpd3Z4djlvOU5WSTU3WGdwai03S2NoeVBodmVZaGVFRWlEUTRXajVPM0pPZmUtTEtuZnl2bDJEYUwtS2tOQmlyVnJncFJpZXhqZXpFQjlXcVZpYWM4WS16bllEaDlIYnZpYm1JdzF4VmlyYlF3TDZRWEI5bWVoZ09YaDYtb203cXpXT2hYSEFvVUNVdzYwTzVSU1pZLU9qVWpCVGI2ODJkb9IB6AFBVV95cUxNU2J5Wk5nLVJ2bFExZ2JoV1hpdGdORHp1elZOcFpQOVNhRWl5d0I3ZUxWa1J0ZEtOYU1Pa2JwT3ZCVTFmZmJMemczaEZwQ3RteThqOHJyU3VkRlZiQUZlUGVqbmhSXzRvYjF6YWNLQ1NURl9rNVhhejZBVzlBbVRTdVJzcUx0VzZJaS1qVzNqUzZjbXdmMG5CcW5RcUtPTElsdFlORE5pb1lfSkh6UzF4Q2RpY1hWUERTa3BaYmVtci1MX3ViRVBMenZ1T3M2TGg3cmFwWXNmNGFNRlZJNThWLUdfQjdCaFhE?oc=5)
+
+---
 
 ### [Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score](https://news.google.com/rss/articles/CBMihAJBVV95cUxQZGxCTDF3YlBxSGQzanlId0p3YjkwczFkTDh3WkVqR2t0TkVRMG1hQkt1ZVNrWk83WHNwcUE4TzlJaGptT1gybW11OUREamtZU044SGhYM0pmZ1FPQXhzTHpiZDNueXIxaG1uN0ZyOUJzV1F3SUJhT01HU1M1VGxmMUU4ZGNBYlBkbVZ0RFMzMmpEd08tb0p0UmxEZS1CS1FBY0twVGZockQtNVZBMHNla2pCaUJuWlVzNmFoOWk4TDhYdk96MFhNYkFCUjA5dzZSVmlaUkRnTDJEM2NWUm5PdFlWODR6dHluRHhJWGZGdmNwUmNnWmZZV2xJT3BrZ1JkT1RzTw?oc=5)
 

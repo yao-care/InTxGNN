@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Maraviroc News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <span class="news-basis">Link: “HER2-positive breast cancer” → predicted indication “HER2 positive breast carcinoma” (L5)</span>
 
 Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXRaeFZqODV3RlREa29IR1RKVTZRV3N3eHVubUwzaGJBcUVMbk1qWUxqX3RwNkM5aGJrbmE1TF9PMzhnNkw1bkpRcTRZM3ZPQ3pyLWVCTjFJc3RqNWk3Y09Kc1RjWWxGRncta3pOYlVDQk85a21Qdkx2RVFhRlNYdnRoUHEyalN1Uzcwc1ZRX2JWTmhoanMtM2tTQ3lkQ2FCNWg2dW1PZHRQWVU?oc=5)
+
+---
+
+### [Romidepsin (Istodax): An Established Epigenetic Therapy for Cutaneous T-Cell Lymphoma – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZG96R2NfV2dIV2ZSUUJTMUhHZkF2V2kwYXlWeW1scHRjLTdZdGhZVzJIVFBvU2N6dFJSMVZ1TWlib0Z4RjFBeTZ6M3ppaHZOZVJmQlBTTVVJd3F2d2dz?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZT0hyUGxpSnZwUjNMUjJpN25jOUZHV21sVlZ5c2g3SVlXclNmbmRsZ0Z1M1VTWnhZenNEZGVXOXQ0SkItbnZPd2VoTjNyaHZ0dV94U2pFbUxieUVWNnF3?oc=5)
-
----
-
-### [Pulmonary and Gastrointestinal Amyloidosis Mimicking Sarcoidosis in a Young Adult With Suspected Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
 
 ---
 

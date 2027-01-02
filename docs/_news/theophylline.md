@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>40 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Adiposity and Metabolic Indicators Linked to Adult Asthma](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5)
 
@@ -57,16 +57,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwS
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaSENuWTZ6a2dRUDVvZmctWGVQY3JEamNMa1JIQWMxMGtjTmNGYjBQNjZmWk9qdEtSOTMtc0RvcFFVQ0ZZVWw3WFJ6ZkJCdWh5QVB5S0FEUWhjNkhqY1MzeXB1MEI0ZHNEOUtmdW15NFB2T2k4NFpjX2dhTkJfWDFCSjdvT09LeDJzbVJQQXhnWm9GTkVpclJINjJLV0V1SjhIUUk?oc=5)
-
----
-
-### [Poor Skin Barrier May Increase Smoke Exposure in Children](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
-
-2026-12-29 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxObWxudk9IME1SNDlBYjg5MW15N1J1Y293YTExOEdkaFhlamdTRFM4WkRNT0s2ZERuZ2JvV3ZON0xBWmZSdzFMV2hkQjZmc3FLWGFKQWdzSHFPX1BNRFo2R21mUmM4Rmx4elI4STlPemRMS3lpd21OWXpKcTljMmtMVXhSUXhEcmNlQ3oxSmZUck9iSENOV0RKTUdwZ1RFRDVWY1hkUDM5TE5MX016TGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 50 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # heart attack (myocardial infarction) News
@@ -40,6 +40,22 @@ Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMis
 
 ---
 
+### [Nationwide Temporal Trends in Myocardial Infarction-Related Mortality Among United States Adults With Co-recorded Dyslipidemias: A Population-Based Analysis](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVGpUbkFXemFCVFZva29SaHFzbG4yWkMyMVJfOUZxNF9uSzRXNGlGTWpNaXZLaFNqRUNSb2FqQy03N1VIRDdka2pYRi1iT2sxeDVtUTFJWFd0MmNGWkdESUVoNnlMX0VLUGEzNlg2SnVQTGJ3NGlmNmNRZUtDM3d3N2tkdmg1eFpZQTBIV0NLWkJvY1o4MkhWMnVaamxXb1RaSEtTTzR2RkdZSW1UTlhVdWFuc1F4SFkybnJlUkRCZ3JZb251dzlaNE9BVlBGcWNKSnB0T3ltWWRUb0tXcFpzLXBtUUlpUUNsVEpFZmlNaFpIWkYzS0VuaGdRZHdTa2xuX09lR0lmZEJnVllKZjVsTV9jakFFNl9nLU1sZGRYYw?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVGpUbkFXemFCVFZva29SaHFzbG4yWkMyMVJfOUZxNF9uSzRXNGlGTWpNaXZLaFNqRUNSb2FqQy03N1VIRDdka2pYRi1iT2sxeDVtUTFJWFd0MmNGWkdESUVoNnlMX0VLUGEzNlg2SnVQTGJ3NGlmNmNRZUtDM3d3N2tkdmg1eFpZQTBIV0NLWkJvY1o4MkhWMnVaamxXb1RaSEtTTzR2RkdZSW1UTlhVdWFuc1F4SFkybnJlUkRCZ3JZb251dzlaNE9BVlBGcWNKSnB0T3ltWWRUb0tXcFpzLXBtUUlpUUNsVEpFZmlNaFpIWkYzS0VuaGdRZHdTa2xuX09lR0lmZEJnVllKZjVsTV9jakFFNl9nLU1sZGRYYw?oc=5)
+
+---
+
+### [High levels of bad cholesterol, even without symptoms, can still increase the risk of heart attack.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXUwZ3RGWTM4M0NQWHhucTRuZ3JnTkdCZW9KZ1J4eGpSaHJ0dkJqODlXWWkxUVVjZUtNSU9Ya1laaFlGRW1fTEoxRzF5bjRoOGJCWU9hTnpvOThhOTFPdjBRNGthbExpWldxZUYydjJPN3Aya2ZWbWp4RGpkLWxOYXp3eWs3aXZJaWZ1TWhvdzNIZVN0Rk5xNXcwcUFJbi1oWXl6Xw?oc=5)
+
+2027-01-01
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXUwZ3RGWTM4M0NQWHhucTRuZ3JnTkdCZW9KZ1J4eGpSaHJ0dkJqODlXWWkxUVVjZUtNSU9Ya1laaFlGRW1fTEoxRzF5bjRoOGJCWU9hTnpvOThhOTFPdjBRNGthbExpWldxZUYydjJPN3Aya2ZWbWp4RGpkLWxOYXp3eWs3aXZJaWZ1TWhvdzNIZVN0Rk5xNXcwcUFJbi1oWXl6Xw?oc=5)
+
+---
+
 ### [New AI tool could reveal heart attack risk years in advance - Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW5jcE1LT2EyZGZfQzk2QzdwZWxTbm5wZkdhb3pGeE92Q05kVTBLQWZrcEJtZmdieXEwR1hxRy1NeVFoRmt6QXBXQko1V2d0SnRoc1hyYmFYX2Z4Q1BNZmdTajd2YkFiVHdUQlZIbWEtZUNnY0Fzc0xiWmtoYVhadWhtTTJHTmhpX2tianlyVDNkeDlBdUVTOVhRbkotUmRjYnBCNA?oc=5)
 
 2026-12-31
@@ -53,6 +69,46 @@ Source: [Jewish Rhode Island](https://news.google.com/rss/articles/CBMipAFBVV95c
 2026-12-31
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGVTWWJuN1EwbnJxZ21mU2FselR2c1pnME1vM2JZUXdGeERLZGh2ekUxMk9aWWlBZTNoUC1Fdno2UXZ5M2E5VzhBRXRCNk5vUjJ1b0JoYnhxQXlkeEp5T0hpZE1Qa1Rfc1VYTWpxU2FQNmEtRVlRRUU2MEFoMjZ1c2ttc0JIUzdVbldFb1ZtODRxdzBrTGttZnNn0gGfAUFVX3lxTFBLT3pKUV9VYXplZ2ZuQ251Y21vWEJ0WHVFUENpTVVFcHZ2MFJaQU5EWVBhMlRBcXVqeUxrcFhlcXdIUmM4aWFqRmRmZG9kREttaVZjTks3a2pIenA3NHRUQjVtckMxSkEzdDc1RGJ5VFFYMGZYYnh2NHZwblhmaVRZUEhlUmZ0eUxGeGozTm1ESFRvdFRoWnYxSmZFcUMtOA?oc=5)
+
+---
+
+### [Successfully resuscitated a patient with a 25-minute cardiac arrest on Tho Chau Island](https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0pDNTZIbUwxY3RwTWNjRXVDQTUtb3c5ckRBeklwMXhiZmgtRWh3Z2FzTlctNFRhcGJZUlhuTkw2TllLbEd2LUt4MDdHMHJ6NUVQNFpyVnBxVkNSVXNOa25DUFVMVXZscXhZT25wVUhLdU5hNG9HU081NHhpQ19PNm5lSklsRjNYek9JLW9uX3dObGJwNG9hblFfb2hTcjQ1OUpWcGptbldhVzE1MEE?oc=5)
+
+2026-12-31
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0pDNTZIbUwxY3RwTWNjRXVDQTUtb3c5ckRBeklwMXhiZmgtRWh3Z2FzTlctNFRhcGJZUlhuTkw2TllLbEd2LUt4MDdHMHJ6NUVQNFpyVnBxVkNSVXNOa25DUFVMVXZscXhZT25wVUhLdU5hNG9HU081NHhpQ19PNm5lSklsRjNYek9JLW9uX3dObGJwNG9hblFfb2hTcjQ1OUpWcGptbldhVzE1MEE?oc=5)
+
+---
+
+### [Even without chest pain, there is still a risk of heart attack due to high levels of bad cholesterol.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
+
+---
+
+### [Two heart attack patients treated at Boniyar PHC - Rising Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDRTSm9UeDNXVkJDbmNWUUhyZ3RKelFZdHFSNk10djFQU1lqLTVjZEJ6Ujh5TDJuS2Jwcm5lS3VGYjBUSXd6WndjTVh5VFlGOW4zMVJiQllSc3lhVEhDMktITUphUkQ0QXZLMDBEaEJBNlRmR0lrbkM3S2FsMGx3TzdfZV9yQkN1UmwyZ1Z2ZFM3aVdnUDRucG1JWmdWTVRJUTdmbU13QzAyMm9IZzEtdWJxc1Y?oc=5)
+
+2026-12-30
+
+Source: [Rising Kashmir](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDRTSm9UeDNXVkJDbmNWUUhyZ3RKelFZdHFSNk10djFQU1lqLTVjZEJ6Ujh5TDJuS2Jwcm5lS3VGYjBUSXd6WndjTVh5VFlGOW4zMVJiQllSc3lhVEhDMktITUphUkQ0QXZLMDBEaEJBNlRmR0lrbkM3S2FsMGx3TzdfZV9yQkN1UmwyZ1Z2ZFM3aVdnUDRucG1JWmdWTVRJUTdmbU13QzAyMm9IZzEtdWJxc1Y?oc=5)
+
+---
+
+### [Emergency consultation between the island and the mainland to save a patient suffering from acute myocardial infarction.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMk50dzZaZ3M3SGZ2SkNBQ2otZ3laWlgzang4RDFoUEFMX0x0LUVrLUs2Y3hmRjNMMjNVOEoyRDhHQU5ldnBLNHI5eTVJbm5nbXU3a2piZi10TUpCVFpsRTNDV2FlWmptMUxJbDkyQ0pWakNTUDNxLTlXQTZlU3lGM3E3cHNvem4zLWhKd1lXVTJKWmo5dWJ1OW5R?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMk50dzZaZ3M3SGZ2SkNBQ2otZ3laWlgzang4RDFoUEFMX0x0LUVrLUs2Y3hmRjNMMjNVOEoyRDhHQU5ldnBLNHI5eTVJbm5nbXU3a2piZi10TUpCVFpsRTNDV2FlWmptMUxJbDkyQ0pWakNTUDNxLTlXQTZlU3lGM3E3cHNvem4zLWhKd1lXVTJKWmo5dWJ1OW5R?oc=5)
+
+---
+
+### [Can Tho: 49-year-old patient saved from cardiac arrest and cardiogenic shock due to myocardial infarction.](https://news.google.com/rss/articles/CBMingFBVV95cUxQWXl2cWp5blctalVMNmt5NDVKNFJsRTVRRXFyajZHNE9JZ2ktZDlrUUppV25PSWc5TE9PamVVRzM1ak1BTG13UWlpcFhfMmNBUm1IeE15Yl81cmRKMlN2bG9nVTNIUG1Nb19CZ3oxTHFscGlLNkFRM3luZ2VQNWNnYjhUVW94RDNMazlKM290Uy1CMXBROXIwcnU4bW9QZw?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQWXl2cWp5blctalVMNmt5NDVKNFJsRTVRRXFyajZHNE9JZ2ktZDlrUUppV25PSWc5TE9PamVVRzM1ak1BTG13UWlpcFhfMmNBUm1IeE15Yl81cmRKMlN2bG9nVTNIUG1Nb19CZ3oxTHFscGlLNkFRM3luZ2VQNWNnYjhUVW94RDNMazlKM290Uy1CMXBROXIwcnU4bW9QZw?oc=5)
 
 ---
 
@@ -77,6 +133,14 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMipgFBVV95cU
 2026-12-29
 
 Source: [Canadian Running Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ21qTV93VV9GTC13UTM5STN5WUpaQUUtUWdKOXB6QlNPejRiTS1HbGFLV3F4NThWN2R1blByLXZZNGNuUWFFaEpYSjZzaU5WZ201MG9ZbHVXVExNbXpFa0VnUG1CaVdDdElIbTVRdVpNZ3puRW1CSG9DajNjbFdueWlMOERVeVluY2hKSFpmY1pxLURyR1hEOTFoaHN2RFJ1V21sSHdwRnFaV1dHc2JjOHA0RVM3WFUyMEsyMA?oc=5)
+
+---
+
+### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 ---
 
@@ -365,70 +429,6 @@ Source: [The Business Journals](https://news.google.com/rss/articles/CBMipwFBVV9
 2026-12-23
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbExOMXZvdTJoVEhvR3pYMmxzNW9GdG51cDVYTC1xcFNSRHlGNVVhbFN2eDBmUThUZ25KRWp6LTZYWk1rWjY2bERadkVHV01DME9vbHIwaHc0YXVyd09MSEhwT3hIdWlmR05sc2IxSFA5MFJFUlc0TU5keFloeFh5elFOdFFHU3NiczJTTEhJV203M3ZYRE1xdVlIcTNtTVZYWS1WN3lNU0hLTzlJcTRrdXN4bXZ5dl9HbGRJeW9xT0dTVHlvWDdzcVNiR3dacUkyVnl1VXhR?oc=5)
-
----
-
-### [Study links GLP-1 drugs to lower heart attack risks in adults with steatotic liver disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1ctTWFPVUlPT0xGRXZmdDdMYzFHUWRXREpuQjNUeEJfQllIa0dQeW9yTzF2Y3pGZzVWTzJGbWRaM3hIT3FIUjlBdE1IS0J5ZDlrb2dyZnhIZEtMeFVBTWlFVVg4Y1FVdGpMMEtMdk55Rlg4VW8zQWJRSzdmdFZiamFtWGwwZGowa3o4Ny10YUZ4YmozcEJ3dEdfZThtZ1I2RkNBWnhRVHgwdU4xY2VUSHdHcU95d3N0bjBRLXVybThYclZiMTlydVZQd3ZzcUxkVlhoYw?oc=5)
-
-2026-12-23
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1ctTWFPVUlPT0xGRXZmdDdMYzFHUWRXREpuQjNUeEJfQllIa0dQeW9yTzF2Y3pGZzVWTzJGbWRaM3hIT3FIUjlBdE1IS0J5ZDlrb2dyZnhIZEtMeFVBTWlFVVg4Y1FVdGpMMEtMdk55Rlg4VW8zQWJRSzdmdFZiamFtWGwwZGowa3o4Ny10YUZ4YmozcEJ3dEdfZThtZ1I2RkNBWnhRVHgwdU4xY2VUSHdHcU95d3N0bjBRLXVybThYclZiMTlydVZQd3ZzcUxkVlhoYw?oc=5)
-
----
-
-### [Heart attack risk tends to go up during the Holiday period](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJhOWhsbk1GNjNteHh4dDFxd2Q0bENUWk53cThac3g5MDVoUXkwQ014dDV5ZGhON1dCTnZrUzRjSDRBNmlrVFFYR21LOUFwelcxd05GdkN3X2tiQlM1VHU2Zk1kM3hqZHNoTE1MUjFiSVRfemtQeXBqdDVFOGFEaDkwekVpU2J5S3pRN19NN0g0Y0JiVkFkTVd2ZXNRazhxNnBzMjU5V25xY1U2TXBMaE1sN2FaRHFyRWpzZGZJZDN4Q1pQajRQOUVHR2JITTg?oc=5)
-
-2026-12-23
-
-Source: [WAOW](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUzJhOWhsbk1GNjNteHh4dDFxd2Q0bENUWk53cThac3g5MDVoUXkwQ014dDV5ZGhON1dCTnZrUzRjSDRBNmlrVFFYR21LOUFwelcxd05GdkN3X2tiQlM1VHU2Zk1kM3hqZHNoTE1MUjFiSVRfemtQeXBqdDVFOGFEaDkwekVpU2J5S3pRN19NN0g0Y0JiVkFkTVd2ZXNRazhxNnBzMjU5V25xY1U2TXBMaE1sN2FaRHFyRWpzZGZJZDN4Q1pQajRQOUVHR2JITTg?oc=5)
-
----
-
-### [83-year-old male with heart attack symptoms in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
-
-2026-12-23
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
-
----
-
-### [Beaufort Memorial urges people to know heart attack warning signs during the holidays](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTRMd3gzN2xMNlFkMk5qQ2FHdUY3VVo2QUUzR3hfa3ltaGNpSGpCRXl4aVk2NjFRUDNUbFItZjh3d21YNHkxcHRjZHBEdVJJNThnOFdsTWRYTXEwT3Jvb1M0NE1tRGJJV0N1cTRBRG1IcHZaNlNLNEN1dDFvWUx3cmpSeFFTd0x3QUE?oc=5)
-
-2026-12-23
-
-Source: [WJCL](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTRMd3gzN2xMNlFkMk5qQ2FHdUY3VVo2QUUzR3hfa3ltaGNpSGpCRXl4aVk2NjFRUDNUbFItZjh3d21YNHkxcHRjZHBEdVJJNThnOFdsTWRYTXEwT3Jvb1M0NE1tRGJJV0N1cTRBRG1IcHZaNlNLNEN1dDFvWUx3cmpSeFFTd0x3QUE?oc=5)
-
----
-
-### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
-
-2026-12-23
-
-Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
-
----
-
-### [Caring for your Heart in Winters: Recognizing Early Warning Signs of a Heart Attack and the Importance of Timely Action](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
-
-2026-12-23
-
-Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
-
----
-
-### [Dr P Ranganadham Explains Winter Stroke Risks and Prevention - Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
-2026-12-23
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUnU2WlZVcjhGWDBPSUFEWFI2TUFNdXM1R2FIaS1HT2RRZTJxTGtGVms4cHBpLTN3a1BVRDVTX1oySTVTQWtpMk5Oa0ZQdXhSeXhSZG4zV3I3RmZrU0hDQzRLdThSV0lCNEczVzlEbS1JRzJXSmQ1WEN5LUk3eUNocDB6Mk9fdlc4VkhEMVN2bmZ0MmtzWG1KNnhhU0lEV0JGdkJDOVNyQXVTLWJoUUhBNHNaSG9Ba0pyWXlaZHlZRy1LVHNHejY5SWxYWW4?oc=5)
-
----
-
-### [The Masquerade: Large Anterior ST-Elevation Myocardial Infarction Presenting as a Neurological Emergency in a Patient With Secondary Progressive Multiple Sclerosis](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSWdRME96Zm03VXJBLWNvMFJVa3RHSjRNbmp2WF9Idlo3OGItMnI5emViZ0hMeHNjN3RlWUdDd3NoYm1kai1NS3RBd1hfWXhXT3pjZ3ZWZGJVbVh0UjNVZ0dzN3RZR2IxN2RLTjRkT3RsZXRTbWNQX0ZzOEZLbzNxamplZU1qS2pscHlpdlpJald1UGNPeGg5ZlB0d3VMUDZjNnRLcXZnVFBGLTUyRjdHQklWUjFlS0lOajBUTGZYbEIwRVphcEt4b19xY0cxZW56b1A1THptWjJYUERHbWxlV1lISkVRV0JVYXVfV2s1bWtZZ3FmRmNLVV9CY1RIQi1UXzZUOVhFTjI0R05qV0pYTUduaXhqOWZBWXRmQ2xGa1hHRzd3a1NQbDk1SkNVd1JJa1VOLUUyYndLOW0zZF9fOGlR?oc=5)
-
-2026-12-22
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSWdRME96Zm03VXJBLWNvMFJVa3RHSjRNbmp2WF9Idlo3OGItMnI5emViZ0hMeHNjN3RlWUdDd3NoYm1kai1NS3RBd1hfWXhXT3pjZ3ZWZGJVbVh0UjNVZ0dzN3RZR2IxN2RLTjRkT3RsZXRTbWNQX0ZzOEZLbzNxamplZU1qS2pscHlpdlpJald1UGNPeGg5ZlB0d3VMUDZjNnRLcXZnVFBGLTUyRjdHQklWUjFlS0lOajBUTGZYbEIwRVphcEt4b19xY0cxZW56b1A1THptWjJYUERHbWxlV1lISkVRV0JVYXVfV2s1bWtZZ3FmRmNLVV9CY1RIQi1UXzZUOVhFTjI0R05qV0pYTUduaXhqOWZBWXRmQ2xGa1hHRzd3a1NQbDk1SkNVd1JJa1VOLUUyYndLOW0zZF9fOGlR?oc=5)
 
 ---
 

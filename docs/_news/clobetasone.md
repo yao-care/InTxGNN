@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Clobetasone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Clobetasone with the latest 
 </div>
 
 ## Related News (50)
+
+### [Romidepsin (Istodax): An Established Epigenetic Therapy for Cutaneous T-Cell Lymphoma – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZG96R2NfV2dIV2ZSUUJTMUhHZkF2V2kwYXlWeW1scHRjLTdZdGhZVzJIVFBvU2N6dFJSMVZ1TWlib0Z4RjFBeTZ6M3ppaHZOZVJmQlBTTVVJd3F2d2dz?oc=5)
+
+---
+
+### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+---
 
 ### [Rare T-Cell Lymphoma Presented in Both Breasts of One Patient](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVNkTXRuSG9OZjAxYkdYc0tST05XNnc5VnZuN3QxdDk5TE9DQTFJV0VFTkxMLWpHUzRSVzdMbllWRTFOSnc3YmNkNmdieTNpdFpQRTlsT2ItUndQZ3BVNHY0Um04ZHM4dHZhQW1aS1kxb2pnZC1FOGQzOWstaVliOU1WV2lFeEJTOWdOd2t6QQ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZT0hyUGxpSn
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
-
----
-
-### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
-
-<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
-
----
-
-### [Stroke after lymphoma diagnosis associated with higher risk of early death - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5), predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXg2VGYyNnlyNGdrR2ZfVlpQaGhlS0w2QVJpTno4RDd3bkU1VUxYeThNWEtIRlRZbjNvSS14YTZYR3dkMHVpWHR3TmhzU3BpZDZoWkhuMi1aellFLXJWUmtPNElyWGhFeHBleXNZbzFNcjlHeHRyb0d0b2FwSGl2WU1Rd0ZZQUlX?oc=5)
 
 ---
 

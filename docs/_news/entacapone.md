@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">myelitis</span> <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+---
 
 ### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
 

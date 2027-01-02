@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Halometasone. 10 predicted indications."
 permalink: /news/halometasone/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Halometasone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Halometasone with the latest
 </div>
 
 ## Related News (50)
+
+### [Romidepsin (Istodax): An Established Epigenetic Therapy for Cutaneous T-Cell Lymphoma – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZG96R2NfV2dIV2ZSUUJTMUhHZkF2V2kwYXlWeW1scHRjLTdZdGhZVzJIVFBvU2N6dFJSMVZ1TWlib0Z4RjFBeTZ6M3ppaHZOZVJmQlBTTVVJd3F2d2dz?oc=5)
+
+---
 
 ### [Rare T-Cell Lymphoma Presented in Both Breasts of One Patient](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVNkTXRuSG9OZjAxYkdYc0tST05XNnc5VnZuN3QxdDk5TE9DQTFJV0VFTkxMLWpHUzRSVzdMbllWRTFOSnc3YmNkNmdieTNpdFpQRTlsT2ItUndQZ3BVNHY0Um04ZHM4dHZhQW1aS1kxb2pnZC1FOGQzOWstaVliOU1WV2lFeEJTOWdOd2t6QQ?oc=5)
 
@@ -531,16 +541,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0x
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
-
----
-
-### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
 
 ---
 

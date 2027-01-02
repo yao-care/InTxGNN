@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lactulose News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 </div>
 
 ## Related News (50)
+
+### [3 Things to Do When You Haven’t Pooped in Days](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
+
+---
 
 ### [Mirigama kidney stone centre performs 119 surgeries since July opening](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTFwUjZaSFFpNk1sTXF4MnhOaURvMVV3TWRNOUQ2VDFIcDY5Tzk0bEx3UnRiemZpZDF5dE5xU3FBUmJYT1V3YXdYQlFSUU9MTDYteUVaekJEYkdvVHc5ZmlwTzQ3MXNVRDJoMW4yYWdRTEw2dlEwVThsQ0dfdkVsanhWQzBUSjFtWmFzckdXZk9HTlREaHZCaXp6OXM1Z1k1dnZyTWdpcjBsUQ?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
-
----
-
-### [Doctors explain constipation in young adults: Effects of sedentary lifestyle, stress and eating habits on gut health | Health - Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">constipation</span>
-
-<span class="news-basis">Link: “constipation” → original (approved) indication</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPT1o3M1J4UFl0UEpYd1hqdFZ3N3I4MUVEaUpWeS1JMl9oZUNjdjg2YU5yMTlGWUZ3MXhkSzNxa0tQWnZ2Q0hBVnR2TmpGMHoyT3l4N3dKdTBVb3VNY2owcjRtNDU2a2MtSWhUTzQteU5ETUxvVFV1RkZLQ0FoeHhYenI5RlF6U0tGSk5uQUQ3a2xzd2JxN3QwbHYwZmhGeHk1bXJPT09oUHJVQ0dnZmxBcVZSaGFDSVZuNENhdVdlandGSXhtZmxyVDVHYVJUaExJTjBWRGNuWVZRcGFVOUhDQ2NDZ0sxUDFkeFVNSWlkTkNOYXRHNkMyM2Eybjh5QXM2Z1dISWJLUW5nb2dVTXI0WdIBlgJBVV95cUxOSXlIN3JUeG5DNEFUcC1od19ELUtEd2xkU1U5ZFpRMUtwQThQU2NBSlM0d21JVmh6bzhIbW9tZ1gtakZudG91TEoxSDNlLWJ3SFJHelFBdXFucWdTUm1GZHZBRVpkblRURXFodkpkVzFjUDBKYzZZdC1HTV83SS1EallWSnVFWUtCTEI4SUswNWRVMk5oMjhUTE9TWGQ0aGVQbnRoaDd3Y29ZWVAwNnRpQmFaclprM2RyTlNWc2swb3VoRkxTVGtQUVN4SWVQd1VXalFITHBPckdqTkdPWm1WZFpsdHloajVHQ3h0Qk9FU3VodEVfNVFUd2RvRFhkZVNRM1d0eFVvTW9WcnlDYi1mRkxGMjR5QQ?oc=5)
 
 ---
 

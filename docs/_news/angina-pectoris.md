@@ -3,9 +3,9 @@ layout: default
 title: "chest pain (angina pectoris) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chest pain (angina pectoris). 13 articles, 1 related drugs."
+description: "Health news about chest pain (angina pectoris). 15 articles, 1 related drugs."
 permalink: /news/angina-pectoris/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # chest pain (angina pectoris) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about chest pain (angina pectoris)?">
-<strong>chest pain (angina pectoris)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>chest pain (angina pectoris)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “chest pain” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Zero Coronary Artery Calcium Score Predicts Lower Risk of Obstructive CAD and MACE in Stable Chest Pain:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbDV0ZmhleThFM3F6czV0ZDBLSmZIYnpXV240d0xQRnF3eUc4RGlEb0xQVUQxVzFkX0lOLXpuUFdBUDJKNG10eGsxWEgxYldPMWU4eDNRRDRnVHItTTAtZ1V3Z1JMc2lQaFlWZVZTdi1JUHlHdU5jbHhpNkM5VFRpVXRtR1owYUVtNjgtZ1NrYmhuVllRMHJ3Z0F4cUlZdDhzb3dWSlZSekx3TWt6MTdQQWE5dzdyNy1GaXUxa25IRVgwQXJDMHY0S0l6MjQ2V1hMSjdDNFRadUJrZnhCNzVxbUZQWHBuaDdpUUlQek5TdnZqTi1wYmZzR9IB_gFBVV95cUxOdE95SGV3bTVRX1p1Y2VmVmhDeUt3R21yaUE0c1Bpa1o2M0NwR1BWODRsR1J1S0o1T1RjY3dPXzhjS3FWbTlTblJEMjRPS3JFOTdXOFNNQlZzd2Q1NjdEbFZUNDVaeUR1M1o0WjNvekpaVkZrWjdQQ202M1ZsNkFzdWYyMnExajJta2ZqUnM1NEN1VnJfNDZCXzQ0akd2TXAxbVhmbkx5TXM4U3ZLaE5STXgwcVhrQWRyVnlFS3UwRVM5aXU2ZWprVXZnX2pQczZwbEFLb0M2blFXT2FacFE1Z1A1aTZhNG5JNzZROUwwV0E2QXdiMWl1c2czUk1hZw?oc=5)
+
+2027-01-02
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbDV0ZmhleThFM3F6czV0ZDBLSmZIYnpXV240d0xQRnF3eUc4RGlEb0xQVUQxVzFkX0lOLXpuUFdBUDJKNG10eGsxWEgxYldPMWU4eDNRRDRnVHItTTAtZ1V3Z1JMc2lQaFlWZVZTdi1JUHlHdU5jbHhpNkM5VFRpVXRtR1owYUVtNjgtZ1NrYmhuVllRMHJ3Z0F4cUlZdDhzb3dWSlZSekx3TWt6MTdQQWE5dzdyNy1GaXUxa25IRVgwQXJDMHY0S0l6MjQ2V1hMSjdDNFRadUJrZnhCNzVxbUZQWHBuaDdpUUlQek5TdnZqTi1wYmZzR9IB_gFBVV95cUxOdE95SGV3bTVRX1p1Y2VmVmhDeUt3R21yaUE0c1Bpa1o2M0NwR1BWODRsR1J1S0o1T1RjY3dPXzhjS3FWbTlTblJEMjRPS3JFOTdXOFNNQlZzd2Q1NjdEbFZUNDVaeUR1M1o0WjNvekpaVkZrWjdQQ202M1ZsNkFzdWYyMnExajJta2ZqUnM1NEN1VnJfNDZCXzQ0akd2TXAxbVhmbkx5TXM4U3ZLaE5STXgwcVhrQWRyVnlFS3UwRVM5aXU2ZWprVXZnX2pQczZwbEFLb0M2blFXT2FacFE1Z1A1aTZhNG5JNzZROUwwV0E2QXdiMWl1c2czUk1hZw?oc=5)
+
+---
 
 ### [Chest pain and shortness of breath at age 65 unexpectedly led to the discovery of a congenital ductus arteriosus.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWDBDdDBQUW1VZEZ4bVVNUVRjZ1JsbmNtSmU1QlNFZ0xLblF0Rk5uNzI4aEVqS1R6SXJtQVBFcV9JcXM1dE5kVzhIUi1yaDlWMnlsZnVIaEg0cDViUUJiSmwwaUF5UUlUblV4OUFicjhwVmpmSXl6MV8yT1JNN3NNMHhnRHZod3RmbGNmY0Q5X1hRZjAwei1zb1dITUtyMHF3?oc=5)
 
 2026-12-31
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWDBDdDBQUW1VZEZ4bVVNUVRjZ1JsbmNtSmU1QlNFZ0xLblF0Rk5uNzI4aEVqS1R6SXJtQVBFcV9JcXM1dE5kVzhIUi1yaDlWMnlsZnVIaEg0cDViUUJiSmwwaUF5UUlUblV4OUFicjhwVmpmSXl6MV8yT1JNN3NNMHhnRHZod3RmbGNmY0Q5X1hRZjAwei1zb1dITUtyMHF3?oc=5)
+
+---
+
+### [Even without chest pain, there is still a risk of heart attack due to high levels of bad cholesterol.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
 
 ---
 

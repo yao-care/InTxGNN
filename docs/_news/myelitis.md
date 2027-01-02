@@ -3,9 +3,9 @@ layout: default
 title: "myelitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelitis. 2 articles, 6 related drugs."
+description: "Health news about myelitis. 3 articles, 6 related drugs."
 permalink: /news/myelitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # myelitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about myelitis?">
-<strong>myelitis</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>myelitis</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “myelitis” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+2027-01-02
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+---
 
 ### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmRkYkhKWHdMay1GZXJyTFV5a1V0RWdPMXIxNDdVYlNMT2dxQVpmZUhxR0FlSVEzeWtSeHpSakZ1OENOODlkdzZwM3VDYTZNcWI0SVJSWHhtYU94MDJEWFp4Vmx1MDNROERodWhFRUoxQjB2UmFoVGlzTGdmZnRsYmdQUHIzZzlvRGltZ3VjbVB2SlhpaXNKMEVnSUdaMmtjSG5oUzV4cXNPSmt3eWMtMGdKZkNtaC1PemVFY0F6bEpyeWJmTlhnV1Y0eG9PS0c4Snp1RmdkeHNRd3h1c0hSbXZR?oc=5)
 

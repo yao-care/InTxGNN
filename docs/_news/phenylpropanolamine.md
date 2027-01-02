@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-02
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Eagle Syndrome With Cervical Spondylosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEtnOU9KS3o5NUtUbjJITWZZM2hPanpoLTJlTE54X2xybjJGM3hSdHpTN0V6T1VqYXpVOHkwajE5NmJUaVl2YktJQzg2dmZReVNqeDBXQU42Z2swWWtMdkc1VXlmcHNfcGEtUHVETHVkU2ZHV3ZZc0NfUl9XcWg4N2ZCR1NpOG9sX0xONFlyMGhWTUFOZHE2d25XWDBFQzA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cervical spondylosis</span>
+
+<span class="news-basis">Link: “cervical spondylosis” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEtnOU9KS3o5NUtUbjJITWZZM2hPanpoLTJlTE54X2xybjJGM3hSdHpTN0V6T1VqYXpVOHkwajE5NmJUaVl2YktJQzg2dmZReVNqeDBXQU42Z2swWWtMdkc1VXlmcHNfcGEtUHVETHVkU2ZHV3ZZc0NfUl9XcWg4N2ZCR1NpOG9sX0xONFlyMGhWTUFOZHE2d25XWDBFQzA?oc=5)
+
+---
 
 ### [RIT Research Minute: Stem Cell Therapy for Degenerative Disc Disease - Rochester Institute of Technology](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHpFLTZoTXlpcUxlVzFrTXZyTWlhbkRiYkpqRWhrc1IyM1FQakZIY3M4b2RfWjUwdHVBeGZ4X2dPRXROd2FfMjFlZlJYQ1NRSWJPcjRPQmlwYTJ1enNaTWgxenRfbHp0OXBYeEZQNTZ6V0tnX3drcDc2NFJwZk1pbkJzd1RvWWlLdzh0OHZtNkpFYjJBOGRaVGhR?oc=5)
 

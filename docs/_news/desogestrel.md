@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-02
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Early menopause: Why greater awareness, research and support are essential for women’s health - The Hans India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaTMxc08xTnFHSWhQY21TTm9YajBRMXptb0VjZW1aUWp0UWxzTDFIUkJ3WXZRcWlBODlrNXo5a2M0S2VKOXZ4dVhfY2YySjJVQVlfUExjUVVIdnZqeWJfczZ5WENENm9hbFZ1WWU5cFo3ZnlJQS00LUt2TXI2T2lhQlNsck55VmRpdFNEQnhfUkxKWnUxb0MyckxUQjVqdTFLMFdCWTBlcjNRQ1NmVi1LSzBBMndGa1dPdVB5MTgyUm53U3BEQzNGZHdjckFtV2JtZnBJS2FOQTVEQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaTMxc08xTnFHSWhQY21TTm9YajBRMXptb0VjZW1aUWp0UWxzTDFIUkJ3WXZRcWlBODlrNXo5a2M0S2VKOXZ4dVhfY2YySjJVQVlfUExjUVVIdnZqeWJfczZ5WENENm9hbFZ1WWU5cFo3ZnlJQS00LUt2TXI2T2lhQlNsck55VmRpdFNEQnhfUkxKWnUxb0MyckxUQjVqdTFLMFdCWTBlcjNRQ1NmVi1LSzBBMndGa1dPdVB5MTgyUm53U3BEQzNGZHdjckFtV2JtZnBJS2FOQTVEQQ?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

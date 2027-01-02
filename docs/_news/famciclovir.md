@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (32)
+
+### [Teaching NeuroImage: The Dorsal Horn Signature of Varicella Zoster Virus Myelitis - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">myelitis</span> <span class="news-indication-tag">varicella</span>
+
+<span class="news-basis">Link: “varicella” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5kYWx0X3V4RlBuZHIyUnZsaVMtck9oLU5ITUVOQ3RDeEVYV0pxWWNqREJOaEJBZEJiQXFkcVdaOXRfZWZOcTU3RFlxLVFadFY0OWtQbzFiaDNCVHd6YklkNnRTR0lhTV9vbnc?oc=5)
+
+---
 
 ### [NIH Long COVID Trial for Youth Tests Low-Dose Naltrexone - Lynnwood Times](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcDJwS0ZrdmR4c0xrb3d0OHEzRVBzRDQ2MVJic1JBWjlVNk1YZ0l3ZE90NTJRbDhBczBQNEg2VFQ4TXRNWk1mU01sajE1bGtaMjNDSGtYdHJlczhm?oc=5)
 
@@ -350,36 +360,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN0
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
----
-
-### [Chickenpox in adults: Be aware of the risk of dangerous complications.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
----
-
-### [VERIFY: What the difference between chickenpox and shingles?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
----
-
-### [Wellness Wednesday: Health experts urge chickenpox precautions as holidays near](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
 
 ---
 

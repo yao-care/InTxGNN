@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nicorandil. 6 predicted indications."
 permalink: /news/nicorandil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nicorandil News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Nicorandil with the latest h
 </div>
 
 ## Related News (50)
+
+### [Zero Coronary Artery Calcium Score Predicts Lower Risk of Obstructive CAD and MACE in Stable Chest Pain:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbDV0ZmhleThFM3F6czV0ZDBLSmZIYnpXV240d0xQRnF3eUc4RGlEb0xQVUQxVzFkX0lOLXpuUFdBUDJKNG10eGsxWEgxYldPMWU4eDNRRDRnVHItTTAtZ1V3Z1JMc2lQaFlWZVZTdi1JUHlHdU5jbHhpNkM5VFRpVXRtR1owYUVtNjgtZ1NrYmhuVllRMHJ3Z0F4cUlZdDhzb3dWSlZSekx3TWt6MTdQQWE5dzdyNy1GaXUxa25IRVgwQXJDMHY0S0l6MjQ2V1hMSjdDNFRadUJrZnhCNzVxbUZQWHBuaDdpUUlQek5TdnZqTi1wYmZzR9IB_gFBVV95cUxOdE95SGV3bTVRX1p1Y2VmVmhDeUt3R21yaUE0c1Bpa1o2M0NwR1BWODRsR1J1S0o1T1RjY3dPXzhjS3FWbTlTblJEMjRPS3JFOTdXOFNNQlZzd2Q1NjdEbFZUNDVaeUR1M1o0WjNvekpaVkZrWjdQQ202M1ZsNkFzdWYyMnExajJta2ZqUnM1NEN1VnJfNDZCXzQ0akd2TXAxbVhmbkx5TXM4U3ZLaE5STXgwcVhrQWRyVnlFS3UwRVM5aXU2ZWprVXZnX2pQczZwbEFLb0M2blFXT2FacFE1Z1A1aTZhNG5JNzZROUwwV0E2QXdiMWl1c2czUk1hZw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbDV0ZmhleThFM3F6czV0ZDBLSmZIYnpXV240d0xQRnF3eUc4RGlEb0xQVUQxVzFkX0lOLXpuUFdBUDJKNG10eGsxWEgxYldPMWU4eDNRRDRnVHItTTAtZ1V3Z1JMc2lQaFlWZVZTdi1JUHlHdU5jbHhpNkM5VFRpVXRtR1owYUVtNjgtZ1NrYmhuVllRMHJ3Z0F4cUlZdDhzb3dWSlZSekx3TWt6MTdQQWE5dzdyNy1GaXUxa25IRVgwQXJDMHY0S0l6MjQ2V1hMSjdDNFRadUJrZnhCNzVxbUZQWHBuaDdpUUlQek5TdnZqTi1wYmZzR9IB_gFBVV95cUxOdE95SGV3bTVRX1p1Y2VmVmhDeUt3R21yaUE0c1Bpa1o2M0NwR1BWODRsR1J1S0o1T1RjY3dPXzhjS3FWbTlTblJEMjRPS3JFOTdXOFNNQlZzd2Q1NjdEbFZUNDVaeUR1M1o0WjNvekpaVkZrWjdQQ202M1ZsNkFzdWYyMnExajJta2ZqUnM1NEN1VnJfNDZCXzQ0akd2TXAxbVhmbkx5TXM4U3ZLaE5STXgwcVhrQWRyVnlFS3UwRVM5aXU2ZWprVXZnX2pQczZwbEFLb0M2blFXT2FacFE1Z1A1aTZhNG5JNzZROUwwV0E2QXdiMWl1c2czUk1hZw?oc=5)
+
+---
 
 ### [Let's be honest about men's hair loss, barber urges](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LXzVuaUpaUGZMb1dCM1pxU3JHMmlqeHZNNlF6bDJUbzJGeTJWUEc1MTJhTDI4UVQ2WlczS0pyTHZTVU4wVERoa0M0ZmRFY2ZEVy02bGxRelpwUFU?oc=5)
 
@@ -77,6 +87,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWD
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
+
+---
+
+### [Even without chest pain, there is still a risk of heart attack due to high levels of bad cholesterol.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">chest pain</span>
+
+<span class="news-basis">Link: “chest pain” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXdhT2tCRUx3ejBqWW1rYndvUmlDYmlyaE9LNEx6OEhfZ3ZPbWM0eWxsTDVQaVlFdE0xQUlqSDFKc0FUVW1LazVteUEyR2Z4NU4yWkRUYWwwbHlUTlU4WU5ab00tQ0tuQU44Vld1V3pld2FzZEIyNlZDLVBaazRtdzdnczgySS02a2d5dGFDTkc4RWNxRTNtUTk4S0tEb3FB?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
----
-
-### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
----
-
-### [Nektar Therapeutics Announces Start Of Phase 3 Zenith Aa Study Evaluating Rezpegaldesleukin In Severe-To-Very-Severe Alopecia Areata](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQS2d6V1Biclg2RmhmSEItUDJsRVJPeDBDXzJqbXZhdjR1VERaeTFjQk5TeW45MGhNdjhiQ0hCX3pPVU1XQnpfT2JpZmx3Wmk5eWs5X1IwWGRCZnhDcXZkc0tIWkd6WEN6V0NTYXJKSmxoNXFhQVZkUDFpaGtXQjBQam96cGpUSzFDVWJJTUY4aUZSaXVONHBJVjRoZkQ1WDJVSjMzd1kzMmxuNV8zdXdUTE1Bdm4xeERvZ2V5Zy1PWGRBRzNZYl9fc3BKS1B3czhjdklQZ3NhN2tJYUVia1J4dDY4UnNUWE5KLXJTNV9WSFNjNE1Ra3B5WEoxdS1CM3JPZDJmaFhmZG9iU0s5c2dKbkI4SDNBV3oyOXc1RFZVUjZFWW13ZXdjMG93?oc=5)
 
 ---
 

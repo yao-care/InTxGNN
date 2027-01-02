@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotalol. 6 predicted indications."
 permalink: /news/sotalol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sotalol News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sotalol?">
-<strong>Sotalol</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
+<strong>Sotalol</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Sotalol with the latest heal
 <p><a href="{{ '/drugs/sotalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Atrial Fibrillation Length of Stay Predicts Long-Term Mortality](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUxRZjAtOHpyWVRzWHlfS0doUHlBVWhZaUpKdjJJNTQzbmFZdFpPZHRPVlE1cGxHVEtJelpSMTQ1aWNYVmotVy1QUkhhODdYcmZ0dDhwYVprUjIyOC1xdVlmZmk5RHBJWVowVmR1dmY3eHJ1czJndkJXUU9DSWxtRENTRTRwRzdlQWhTaHpfalNEck1jVVJUdGlTZzM5TGo0SnZGQnpxQnIwQWc?oc=5)
 
@@ -77,6 +77,16 @@ Source: [FOX 29 Philadelphia](https://news.google.com/rss/articles/CBMisAFBVV95c
 <span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZobnZ4YjYzaGE3S09Zek50ejJJQTdQV1E2VmI2R0lwOVpQUVQ4eDJ1MDYta3pnZEw2NXRqS3NQQ0t1TjYxMGZqdy1zakFnTlNGNWF4dUxDanBoZ3lJT1ZYVWlIb0N2R2NaeENMd3plc1RQb1EzTklrZ2wybTFFTDIzRmJ5MmZyLVc1UWJONWVlQ2ROM1A5VldnQ1FsSTUxY21ZeklyYXF1b0dZd1hQRHowTWJWWElmb09LUHdyX3BacE1uN3pIY1ZJVFlFczVmQkdtMnlKWUpmYWZR?oc=5)
+
+---
+
+### [Study finds exercise lowers atrial fibrillation time - The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
 
 ---
 

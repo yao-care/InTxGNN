@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Prucalopride News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [3 Things to Do When You Haven’t Pooped in Days](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">constipation</span>
+
+<span class="news-basis">Link: “constipation” → original (approved) indication</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTnB0eFhZOUdpUzh5VmZNNnlST1Y1em5BeWtJcHlPZS1NcmxvME5weWdxamNNcjhneFg3QXpQMTdZUURMMzd6VnQxWnRRMlUzTm5zV0FkbmxyNU14U3JLZ1A0Um9BWjNzUzRrVVY4TFRWUUN5V2hDVDZoUUxhb1NpejlvV1NwQQ?oc=5)
+
+---
 
 ### [Ignoring constipation could invite bigger health problems: Dr Pratik Tibdewal](https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUl94ZFRLQm9TN09aNEtTcEt1a0tCZDR1ZjI5NEs5UEctNG40cVRwOElBR3Z0T1RFT2pob1JDNWlkYkZaUlN1c0Rpb0cxVl95RDJfS0hjdzVKY3pmV0NuZmpidkJRc1M1WjZ3?oc=5)
 

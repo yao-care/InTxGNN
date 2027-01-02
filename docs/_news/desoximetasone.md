@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desoximetasone. 10 predicted indications."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Desoximetasone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Desoximetasone with the late
 </div>
 
 ## Related News (50)
+
+### [Romidepsin (Istodax): An Established Epigenetic Therapy for Cutaneous T-Cell Lymphoma – Mechanism of Action, Dosage, Clinical Uses, and Side Effects](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VUY5UHlCTi1zS1p0ZlA1akhjWFNNWFpxUjRleTdsZFU1SzdJOXRxbFVrbkFwX1U5cTJldTNhc0FncDhIRUNMMUpIdjdsTWY2Rlo5MFJUM2x0UkpRaWVj?oc=5) · [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZG96R2NfV2dIV2ZSUUJTMUhHZkF2V2kwYXlWeW1scHRjLTdZdGhZVzJIVFBvU2N6dFJSMVZ1TWlib0Z4RjFBeTZ6M3ppaHZOZVJmQlBTTVVJd3F2d2dz?oc=5)
+
+---
 
 ### [Substantial Hair Regrowth in Severe Alopecia Areata With Siddha Medicine: A Case Report on Integrative Dermatology](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPemtRX213LWh4Ny10SktvTloyaWdIOXd1SXB5WUlmYUxvOFF5T1IyclBqTXV1UndDNjExQ05jVW5VX2NCRUo3M2U1Mzh2aXVDVXZsQ1ZWRWpudUN6WW5rS1pGSjk5TFMxYmhKTmphTEFmb1JLTjFiMnFYdG9RTWJwYmd2Z1RnTTUxMS1kRHJUeHdERDZJcFpsdGlRMHFSeXF4NFhHdElhUmIzMHRQUTFZRm9HZS1MMVZHN3JmaFNuRVZvV2hhdEhUT2hIMkxxVElTSndQZDB2WXNub0lfZENTV3l5LW5fQ1U?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcl9
 <span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
-
----
-
-### [Now Enrolling: EA4241/TARGET-HL for Patients With Hodgkin Lymphoma - ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → predicted indication “primary cutaneous B-cell lymphoma” (L5)</span>
-
-Source: [ECOG-ACRIN Cancer Research Group](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbS15YnZWQU95SVczUFRMdEc4MWxrbmREM3RTa3lvZzVadlNnZjRTSmtTMl9ad2p1R1dyOVBHNEVRZHNfMDdpZWpwYWd2WTdDTU9ZTGszSDUzRThFWDVhTkZneGJjdlR1OFpoeWFiUGxld2hlQ29tWmVzNjBVVl9wQmhpVXFtblJLclFfR3ZpLUFMV0Vvb2drRkpR?oc=5)
 
 ---
 

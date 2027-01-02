@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Quinidine. 1 predicted indications."
 permalink: /news/quinidine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Quinidine News
@@ -192,6 +192,16 @@ Source: [Hub News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnp4YmE4
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [Tunesloaded](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVWhfLWJEcFE3Tm9SeWFIcmVfX1ZMVlJOZ0NPR2prbk9SWklMcHp4NHdzXzNrd0taa3pHaE9hZF95MnM4YlZYbFkwU0t2eU1DWDdvYnpQWjJndzloMnFsVXJ4RkdRb2JYdHNzVi1pMWlydzd5VHJ5bXRXUlRWdw?oc=5)
+
+---
+
+### [Study finds exercise lowers atrial fibrillation time - The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [The Shillong Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzZkYkJIYnBEdDdOYTN6YTQtNHR5ZW1xekJ3QlpWZ0QzMVVyNHdrZFBHU1pWUW5COHFNVFNDUE5nOUllT3g2cmNCMTlrUE1xOFl1RjZIS2lSY0xfWFY0M0hwNmtraUVHZk5vSE1UY2ZQeWJ6Z0JKN3gwNVhSa211LXA5WUhkbDFaakpaWi1Fc2swUDBLd0xXRg?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMizwFBVV95cUxOenM3Mm
 <span class="news-basis">Link: “malaria” → original (approved) indication</span>
 
 Source: [The Naked Scientists](https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3lrRTdTS2t2MHpYNHozeUhKTS1lR001a2loZ2RZakFzSWwtY0h0UmFiZWlyQldrbFhjUmFXd0QyaC1OLXVPYzFESHhTeThoWnY1NFJhOG0zeGRwemUyRHVxX242TFZXUFpkdUxPZExoVTIzTzlMT0s5SUtWYjVVR1hiOHVNcWs?oc=5)
-
----
-
-### [AIG Hospitals launches dedicated atrial fibrillation and anticoagulation clinics in Hyderabad - BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
-
-2026-12-18 <span class="news-indication-tag">atrial fibrillation</span>
-
-<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
-
-Source: [BioSpectrum India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3RjQi1kTGJHV0Q5eGtFVmdNam03enE4VV9VWGhWWHJKUVVUZGc1bXJ4SHVDcXZpOHJ6TjhoLU1IcDNoTWFiY01yekFYTWFoYW1NSHhQVlVReU5JcDZLaVdpWDZLNTAxMEtnZGRjejJUdENpakpVS0h3c0g1NTkwS0FIOU9PU0ZlS0IwbHE4NExSNFJ4NkJ3Q0YtVUtEWGZ1QVBJRzJvUlNEQ2d3ME5UNDlPN2xaWE94bDhNNWlVVHpoVzI1Qk13T3l4TXpFeHhtTHNUcjlQc0h6SkJyWFRR?oc=5)
 
 ---
 

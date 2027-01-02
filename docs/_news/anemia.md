@@ -3,9 +3,9 @@ layout: default
 title: "anaemia (anemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaemia (anemia). 49 articles, 2 related drugs."
+description: "Health news about anaemia (anemia). 50 articles, 2 related drugs."
 permalink: /news/anemia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # anaemia (anemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about anaemia (anemia)?">
-<strong>anaemia (anemia)</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
+<strong>anaemia (anemia)</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “anaemia” and lists t
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Immediate Complete Revascularization in STEMI Patients with baseline anemia Linked to Higher Mortality :... - Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbVBZTUczWVhSaU1EN1Mxa20wcFFKbldROEM0OXd5N3EybU9zSkFrR3FjZk9yQ2NqSGhYOEF2bTBSa0I0Rlk4QkNIWVZTRmN4bkR0cVNYbDE2TTdUYUdvSzRYSVY1c00ybzV1WURnOXpwenowcVFRVFBvbjdIdUR2b2dCNm5zcW1tM2hORlp4azdubTR3YVA5RDRlV2xlNkttV2R6Yk5YdEp2YWUzd2prZXlDdGoxaE52X1phMzJDOHBMTUVNMnBEeFJJWEdYNllPYUNzMG9DWWQtQUZpU0owN0U1elppb1F4UlJJZ1ZLOUVjLWdhdkHSAfsBQVVfeXFMTjFxSThLS0JGbEhCMENzOF92VWRoWVUzTm42Wnc0MWs4dWhxT2NxZ2J5LThzNVhxbS0ycm9XOVdteG1PQjA4cTVad3ZlSmFIUmJKUG1RN0dEQmtWYWYyc0JZVFFjcy15czl5ZVA0TWJEQTdhTDhKWUJIQ0NxUzQ0eEdkTWt4QXBiZXQ1WnpRQ3k3cWVhODk5SkVFZ3NoUld6ZWxNMGNSR1V5dEJiTXJ4WjhJWlRxcGlQRjM3RTB2U3VJQWRZcjJ2WVVxZno5Y0ZOSjNwZU9PLXRBTHM5V2s2Q282QmJfSk9wWnM0MFdXNWJRd0NjclZWZTBwUHc?oc=5)
+
+2027-01-02
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbVBZTUczWVhSaU1EN1Mxa20wcFFKbldROEM0OXd5N3EybU9zSkFrR3FjZk9yQ2NqSGhYOEF2bTBSa0I0Rlk4QkNIWVZTRmN4bkR0cVNYbDE2TTdUYUdvSzRYSVY1c00ybzV1WURnOXpwenowcVFRVFBvbjdIdUR2b2dCNm5zcW1tM2hORlp4azdubTR3YVA5RDRlV2xlNkttV2R6Yk5YdEp2YWUzd2prZXlDdGoxaE52X1phMzJDOHBMTUVNMnBEeFJJWEdYNllPYUNzMG9DWWQtQUZpU0owN0U1elppb1F4UlJJZ1ZLOUVjLWdhdkHSAfsBQVVfeXFMTjFxSThLS0JGbEhCMENzOF92VWRoWVUzTm42Wnc0MWs4dWhxT2NxZ2J5LThzNVhxbS0ycm9XOVdteG1PQjA4cTVad3ZlSmFIUmJKUG1RN0dEQmtWYWYyc0JZVFFjcy15czl5ZVA0TWJEQTdhTDhKWUJIQ0NxUzQ0eEdkTWt4QXBiZXQ1WnpRQ3k3cWVhODk5SkVFZ3NoUld6ZWxNMGNSR1V5dEJiTXJ4WjhJWlRxcGlQRjM3RTB2U3VJQWRZcjJ2WVVxZno5Y0ZOSjNwZU9PLXRBTHM5V2s2Q282QmJfSk9wWnM0MFdXNWJRd0NjclZWZTBwUHc?oc=5)
+
+---
 
 ### [Steroid-Dependent Anemia in Ghosal Hematodiaphyseal Dysplasia: A Case Report of a Rare Genetic Disorder in the Kingdom of Bahrain](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmZTNlRYQUFWUC1rZGlDdmJmaUQwNmhSeGhoMVZZeGVoSkhEY1Y5MUlFcUppeDh5S1kyaHRySTVTM29OUjFUZkZhTVNNZG9vLWtPSnNGLW1yN3ktYmp2eGlobjA2VmZUZFhsVlg3OTdwLXZPTFdzUTNWd244aTVFZDh0YUJMMXJuLWR1ZjlhM08tRzJ4c1FTTlJqRzJOTFVXQlJVeVF6cFhUUFZjLVJZSi0yc054TE9Ga0pkN2c5TFo4Yk51TzVKcE5YVlg5YVl4RWVYcVF2bjlHUThuX3BfUkJEWWtmd2NCZEFrQ3F0d01BMHM5dkF5QVVSSQ?oc=5)
 

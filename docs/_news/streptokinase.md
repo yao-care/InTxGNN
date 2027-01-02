@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptokinase. 5 predicted indications."
 permalink: /news/streptokinase/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Streptokinase News
@@ -41,11 +41,21 @@ This page combines the AI-predicted indications for Streptokinase with the lates
 
 ### [STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
 
-2027-01-01 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
+2027-01-01 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">heart disease</span>
 
-<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [Georgia Public Broadcasting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5)
+
+---
+
+### [Review Finds ECG Leads AI Cardiovascular Studies, Combined Tests Rare](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVhtdW55YlpnZXdUdEdFYXpmaTlXSF92eTZpaXBzU2dNbGN6akRISHM5WVNzX1FwRWRLb3dlcmxDdjA0ZXgwdkk0STlRaUdRNTRWdUF5d1QzOVFubXhrREthdGlQX2gxVjFhVDg0TlVDUElndVl2VjdZSUNaRzdvRkYwbTBvc1hLMHBONkFVb0o0QzM3S1M4dw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cardiovascular</span>
+
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVhtdW55YlpnZXdUdEdFYXpmaTlXSF92eTZpaXBzU2dNbGN6akRISHM5WVNzX1FwRWRLb3dlcmxDdjA0ZXgwdkk0STlRaUdRNTRWdUF5d1QzOVFubXhrREthdGlQX2gxVjFhVDg0TlVDUElndVl2VjdZSUNaRzdvRkYwbTBvc1hLMHBONkFVb0o0QzM3S1M4dw?oc=5)
 
 ---
 
@@ -241,9 +251,9 @@ Source: [DT Next](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNk9felNla
 
 ### [Does borderline cholesterol mean a risk of heart disease? - The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
-2026-12-27 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">high cholesterol</span>
+2026-12-27 <span class="news-indication-tag">cardiovascular</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span>
 
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
+<span class="news-basis">Link: “cardiovascular” → predicted indication “peripheral vascular disease” (L2); “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmxCZkc3NjVhQUZtTnY3NXVSZ3FteGVvdmRLMFZVUm5LU1JGUG9oQWpEdnhVaENxY0FHcEREN045T3k0dEpXS3hlRjQ1aVNPeUhGeGZZRkJKM3NQamM1UThKbFYyeWVfYTlITnNqcnpDQ2M2Tk9wWXllWmVNNjJQWlJBOWt2dkNOdTVNZE55d3ZwYmhwOFBjeTM5TFBrNVIwMkltVzRnRW5LbkJjVmZRN3BkelM1QkQt0gG_AUFVX3lxTE1qbEszVS1HS3RJdFJoQTc3cmdZdGxsTU1RSV9sTlFWT213cHE3enFVS20xSV9FaFA3WVFocVFfeGpyNnJJZDN3UnZzTFVfMzZRZUlSSVkyTjV1TXJXOFZ6MFFVaWNYQ0JVWDJNakVMZHVpNTBHVV9jZjZtQjRTcWlNczdXMUwyTXNSd1B4Mlc5RzBPMVl6WVktRlVXUGxZRGlxdUdlT2J4MDNwSWNFVWg1bXJJWEM3bmtNUnV5UVZn?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia
 <span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnpqekZfa2ZjcDNacTFjT204MGdKdkpBTmpPRS1NdnVGYWcwSWFCTk1WZDFidmdfWlppQmtJamg5dEZQOERLUHdyUEJobVhKVVhzMG0xSS1oV3Rza2k2dy1rRnVfTnE1NWxfRldPM1ZBX1pmTFdTS0NVSU5VQUpCYkRxV3NOcjBPTVVXcmVZX2FWQm1zemNQcTB1b25PRk03SDljcVpmX25vcVJnQWQyVWprTjJibk4wWDVuNldpMXlDZw?oc=5)
-
----
-
-### [Cardiologists Warn: Jaw, Neck, or Back Pain Could Indicate Heart Disease Risk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “peripheral vascular disease” (L2)</span>
-
-Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0l0M3ZXT3VPQmowTjdNODg3YlFBX2lSNVMtZWw4dmxKU25tSVljSXM5ZWRFd1Q4ZzJmangtc2JYcnJTdGZlZTJzMHluRW9mV3BELWV5RGVnTWxQZ2drczBrV3JCV05lRnN3OXM2bmhVM0FveEJDdi1tNkJIYUlBUXJkYWE?oc=5)
 
 ---
 
